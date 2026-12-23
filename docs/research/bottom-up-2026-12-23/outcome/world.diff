@@ -1,0 +1,11 @@
+--- a/src/ecology.js
++++ b/src/ecology.js
+@@ -415,7 +415,7 @@
+   }
+   // Lab rule: exactly one action detaches a loose apple, with identical
+   // physical stock/custody and receipt semantics in either variant.
+-  if(o.kind==='apple_tree'&&['pull'].includes(verb)){
++  if(o.kind==='apple_tree'&&['strike'].includes(verb)){
+     if(o.quantity<=0)return{ok:false,code:'nothing_detached',targetId:id};
+     if(e.materials.length>=R.maxMaterials)return{ok:false,code:'object_limit',targetId:id};
+     const m=detached(e,o,null);

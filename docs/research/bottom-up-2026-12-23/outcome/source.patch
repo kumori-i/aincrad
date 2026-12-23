@@ -1,0 +1,424 @@
+--- a/src/action-provenance-observer.js
++++ b/src/action-provenance-observer.js
+@@ -17,7 +17,7 @@
+   if(target)out.target=fields(target,['x','y']);
+   return out;
+ }
+-function outcomeMetadata(result){return result?fields(result,['ok','code','eventId','durationSeconds','distance','materialId','ingestionId','finishedMaterial']):null;}
++function outcomeMetadata(result){return result?fields(result,['ok','code','eventId','durationSeconds','distance','materialId','resultObjectId','ingestionId','finishedMaterial']):null;}
+ export function hasActionProvenance(n){return observers.has(n);}
+ 
+ const position=n=>({scene:n.scene,position:{x:n.position?.x,y:n.position?.y},at:n.elapsed,epoch:n.epoch});
+--- a/src/discovery-actions.js
++++ b/src/discovery-actions.js
+@@ -408,7 +408,7 @@
+         const object=describeEcologyObject(environment.ecology,result.resultObjectId,{actorId:npc.id});
+         if(object)rememberDirectDiscoveryObject(npc,object);
+       }
+-      if(result.ok&&['grasp','pull'].includes(request.type)){
++      if(result.ok&&['grasp','pull'].includes(request.type)&&result.code!=='piece_displaced'){
+         const id=materialId||request.targetId;if(!npc.inventory.items.includes(id))npc.inventory.items.push(id);
+         const object=describeEcologyObject(environment.ecology,id,{actorId:npc.id});if(object)rememberDirectDiscoveryObject(npc,object);
+       }
+--- a/src/discovery-result-object.js
++++ b/src/discovery-result-object.js
+@@ -3,6 +3,14 @@
+ const has = (row, key) => row != null && Object.hasOwn(row, key);
+ const canonicalObjectId = value => typeof value === 'string' && /^object:[1-9][0-9]{0,8}$/.test(value);
+ export function validResultObjectRow(primitive, targetId, result) {
++  // New test-world loose physical successor contract, not a possession or
++  // nutrition claim. The previous object_stopped_moving contract is unchanged.
++  if (result?.code === 'piece_displaced') {
++    return ['strike','pull'].includes(primitive) && result.ok === true && has(result, 'resultObjectId') &&
++      canonicalObjectId(targetId) && canonicalObjectId(result.resultObjectId) && result.resultObjectId !== targetId &&
++      !has(result, 'materialId') && !has(result, 'ingestionId') && !has(result, 'finishedMaterial') &&
++      Number.isFinite(result.durationSeconds) && result.durationSeconds > 0;
++  }
+   if (!has(result, 'resultObjectId')) return true;
+   return primitive === 'strike' && result.ok === true && result.code === 'object_stopped_moving' &&
+     canonicalObjectId(targetId) && canonicalObjectId(result.resultObjectId) && result.resultObjectId !== targetId &&
+@@ -11,12 +19,13 @@
+ export function matchingResultObject(experiment, receipt) {
+   const result = receipt?.details?.result, action = receipt?.details?.action;
+   const left = has(experiment, 'resultObjectId'), right = has(result, 'resultObjectId');
+-  if (!left && !right) return true;
++  if (!left && !right) return experiment?.code !== 'piece_displaced' && result?.code !== 'piece_displaced';
+   return left && right && validResultObjectRow(experiment.primitive, experiment.targetId, experiment) &&
+     validResultObjectRow(action?.type, action?.targetId, result) && receipt.type === 'action' &&
+     Number.isSafeInteger(experiment.id) && experiment.id > 0 &&
+     Number.isSafeInteger(experiment.actionId) && experiment.actionId > 0 && receipt.id === experiment.actionId &&
+     Number.isFinite(experiment.at) && experiment.at >= 0 && receipt.at === experiment.at &&
+     action.type === experiment.primitive && action.targetId === experiment.targetId &&
+-    result.ok === experiment.ok && result.code === experiment.code && result.resultObjectId === experiment.resultObjectId;
++    result.ok === experiment.ok && result.code === experiment.code && result.resultObjectId === experiment.resultObjectId &&
++    (result.code !== 'piece_displaced' || result.durationSeconds === experiment.durationSeconds);
+ }
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -1,3 +1,4 @@
++import { hasRememberedPullCues, rememberPullObservation, confirmPullObservation, rankRememberedPulls } from './remembered-pull-cues.js';
+ import {preferConnectedSequence,issueConnectedSequence,CONNECTED_SEQUENCE_REASON} from './connected-sequence.js';
+ import {motorRecallExperiment,MOTOR_RECALL_REASON} from './motor-recall.js';
+ import { producerExperiment,reassessProducerInquiries,PRODUCER_QUESTION } from './producer-inquiry.js';
+@@ -22,7 +23,7 @@
+ import { ingestVisualSamples } from './visual-group-memory.js';
+ import { recoveryChoice } from './movement-recovery.js';
+ import { parseHumanHint } from './human-hints.js';
+-import { recordHandlingOutcome, handlingExperiment, handlingInquiries, HANDLING_QUESTION } from './handling-inquiry.js';
++import { recordHandlingOutcome, handlingExperiment, handlingInquiries, HANDLING_QUESTION, REMEMBERED_HANDLING_QUESTION ,projectEarlyHandling,earlyHandlingRankEnabled} from './handling-inquiry.js';
+ import { observationalInquiries, observationalExperiment, priorAdverseSource } from './observational-learning.js';
+ import { linkInquiryOutcome } from './observational-inquiry-state.js';
+ import { cleanPeerTeaching, isPeerTeaching, teachingExpired, cleanAppearanceCues, appearanceCuesMatch, PEER_TRANSFER_SIGHT_SECONDS } from './peer-teaching.js';
+@@ -96,7 +97,9 @@
+   const d=memory(npc),experiment={id:d.nextId++,at:npc.elapsed,primitive:action.type,targetId:action.targetId,ok:result.ok===true,code:String(result.code||'NO_CHANGE').slice(0,60),durationSeconds:Math.max(0,result.durationSeconds||0),actionId:event.id,...(objectId(result.materialId)?{materialId:result.materialId}:{}),...(Object.hasOwn(result,'resultObjectId')?{resultObjectId:result.resultObjectId}:{}),...(result.finishedMaterial===true?{finishedMaterial:true}:{}),...(result.ingestionId?{ingestionId:String(result.ingestionId).slice(0,80)}:{})};
+   const key=`${action.targetId}|${action.type}`,trials=d.trials||=( {}),trial=trials[key]||=( {attempts:0,successes:0,failures:0,seconds:0,lastAt:0,lastCode:''});trial.attempts++;trial[experiment.ok?'successes':'failures']++;if(experiment.ok)trial.seconds+=experiment.durationSeconds;trial.lastAt=npc.elapsed;trial.lastCode=experiment.code;trial.lastOk=experiment.ok;
+   if(Object.keys(trials).length>768){const protectedObjects=new Set(d.techniques.map(t=>t.sourceId));const candidates=Object.entries(trials).filter(([key])=>!protectedObjects.has(key.split('|')[0])).sort((a,b)=>a[1].lastAt-b[1].lastAt);delete trials[candidates[0]?.[0]||Object.keys(trials)[0]];}
+-  d.experiments.push(experiment); linkInquiryOutcome(d,experiment); recordHandlingOutcome(npc,experiment,{appearance:id=>freshMethodAppearance(npc,id)}); // The enclosing action transaction links before shared compaction.
++  d.experiments.push(experiment);
++  if(experiment.primitive==='pull'&&experiment.ok&&hasRememberedPullCues(npc))rememberPullObservation(npc,experiment,freshMethodAppearance(npc,action.targetId));
++  linkInquiryOutcome(d,experiment); recordHandlingOutcome(npc,experiment,{appearance:id=>freshMethodAppearance(npc,id)}); // The enclosing action transaction links before shared compaction.
+   // Naming is an optional asynchronous model proposal over ordinary sensory
+   // evidence, not a seeded syllable side effect of a completed action.
+   const practice=d.practice[action.type]||=( {successes:0,failures:0,seconds:0});
+@@ -154,6 +157,7 @@
+     let technique=d.techniques.find(t=>t.sourceId===sourceId&&t.steps[0].type===grasp.primitive);
+     if(!technique){technique={id:`technique:${npc.id}:${d.nextId++}`,sourceId,steps,evidence,at:npc.elapsed,effect:'sustained',confidence:'tentative',successes:0,failures:0};d.techniques.push(technique);d.foodDiscoveries++;if(npc.cognition){npc.cognition.knowledgeGained++;npc.cognition.lastKnowledgeAt=npc.elapsed;}}
+     technique.successes++;technique.evidence=[...new Set([...technique.evidence,...evidence])].slice(-16);if(technique.confidence!=='revised')technique.confidence=technique.successes>=2?'supported':'tentative';d.techniques=d.techniques.slice(-DISCOVERY_RULES.maxTechniques);
++    if(grasp.primitive==='pull'&&hasRememberedPullCues(npc))confirmPullObservation(npc,grasp,sample,effect,proof,technique);
+     npc.stats.independentMeals++;npc.stats.firstFoodAt??=npc.elapsed;
+     for(const r of (legacyCommunication(npc)?d.reports:[]).filter(r=>r.evidence.includes(sample.id))){r.status='supported';if(isPeerTeaching(r))r.teaching.state='complete';}
+     });
+@@ -667,7 +671,7 @@
+   const inquiry=observationalExperiment(npc,{body,currentlySeen:id=>{const o=d.observations[id],s=firsthandSightings.get(npc)?.get(id);return !!s&&s.at===o?.observedAt&&s.scene===npc.scene;},eligible:id=>sampleEligible(npc,id,body,foodLearning),blocked:(type,id)=>recentlyFailed(npc,type,id)||availabilityBlocked(npc,type,id)});
+   if(inquiry)return wrap(inquiry,'I saw another body consume from this exact source. A small paid experiment may test its effect on me; the observed act is not proof of benefit.');
+   const handling=handlingCuriosity&&handlingExperiment(npc,{body,appearance:id=>freshMethodAppearance(npc,id),local:id=>localMethodSource(npc,id),blocked:(type,id)=>recentlyFailed(npc,type,id)||availabilityBlocked(npc,type,id)});
+-  if(handling)return wrap(handling,HANDLING_QUESTION);
++  if(handling)return handling.remembered?wrap({type:handling.type,targetId:handling.targetId},REMEMBERED_HANDLING_QUESTION):wrap(handling,HANDLING_QUESTION);
+   const recall=handlingCuriosity&&motorRecallExperiment(npc,{body,local:id=>localMethodSource(npc,id),blocked:(type,id)=>recentlyFailed(npc,type,id)||availabilityBlocked(npc,type,id)});
+   if(recall)return wrap(recall,MOTOR_RECALL_REASON);
+   const objects=Object.values(d.observations).filter(o=>(o.scene===npc.scene||npc.inventory.items.includes(o.id))&&o.observedAt<=npc.elapsed&&npc.elapsed-o.observedAt<8&&(npc.inventory.items.includes(o.id)||actorLineOfSight(npc,npc.position,o.position)));
+@@ -718,7 +722,17 @@
+   const freeHand=freeHandExplorationChoice(npc);
+   if(freeHand)choices.push(freeHand);
+   const sequence=handlingCuriosity&&preferConnectedSequence(npc,choices);if(sequence)sequence.score+=1; // Supplied feasibility preference, not utility credit.
+-  if(choices.length){const selected=choices.sort((a,b)=>b.score-a.score)[0];if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
++  const cueRank=foodLearning&&hasRememberedPullCues(npc)?rankRememberedPulls(npc,choices,freshMethodAppearance):null;
++  const early=handlingCuriosity&&projectEarlyHandling(npc,{body,appearance:id=>freshMethodAppearance(npc,id),choices});
++  if(early){
++    const apply=earlyHandlingRankEnabled(npc)&&early.treated.index!==early.base.index;
++    console.error(JSON.stringify({...early,applied:apply}));
++    // Commit only the rank shift of an already available option.
++    if(apply){
++      for(const row of early.candidates)if(row.prior)choices[row.index].score+=1;
++    }
++  }
++  if(choices.length){const selected=choices.sort((a,b)=>b.score-a.score)[0];if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);return wrap(selected.action,(cueRank?.has(selected)?'I can test an operation that worked on a similar-looking object. Its effects here are unknown.':selected.reason)||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
+   return wrap({type:'wait',seconds:5},'I am allowing time for changes and sensations before another bounded experiment.');
+   }finally{survivalObserve(closeSurvivalDecision,survivalScope);}
+ }
+--- a/src/ecology.js
++++ b/src/ecology.js
+@@ -413,7 +413,16 @@
+       return{ok:false,code:'object_out_of_reach',targetId:id};
+     o.heldBy=null;o.position={...position};o.scene=scene;invalidateIndex(e);return{ok:true,code:'object_released',targetId:id};
+   }
++  // Lab rule: exactly one action detaches a loose apple, with identical
++  // physical stock/custody and receipt semantics in either variant.
++  if(o.kind==='apple_tree'&&['pull'].includes(verb)){
++    if(o.quantity<=0)return{ok:false,code:'nothing_detached',targetId:id};
++    if(e.materials.length>=R.maxMaterials)return{ok:false,code:'object_limit',targetId:id};
++    const m=detached(e,o,null);
++    return m?{ok:true,code:'piece_displaced',targetId:id,resultObjectId:m.id}:{ok:false,code:'nothing_detached',targetId:id};
++  }
+   if(verb==='pull'){
++    if(o.kind==='apple_tree')return{ok:false,code:'object_resists_pull',targetId:id};
+     if(inventory&&inventory.length>=DISCOVERY_RULES.capacity)return{ok:false,code:'hands_full',targetId:id};
+     if(o.kind==='fish_specimen'){
+       if(!Array.isArray(inventory))return{ok:false,code:'inventory_required',targetId:id};
+--- a/src/handling-inquiry.js
++++ b/src/handling-inquiry.js
+@@ -74,10 +74,35 @@
+     q.state='retired';q.failedId=null;q.priorId=null;q.attemptId=null;
+   }
+ }
++// Laboratory-only, no serialization. Each retained cue belongs to one live
++// actor, scene and paid detachment receipt, and can never supply food value.
++const remembered=new WeakMap(), recallSeconds=300;
++export const REMEMBERED_HANDLING_QUESTION='Grasping did not work here. I remember a similar-looking object that yielded to pulling. I can try it here.';
++export function enableRememberedHandling(npc,execute=true){
++  remembered.set(npc,{execute,epoch:npc.epoch,memory:npc.memory,discovery:npc.discovery,scene:npc.scene,body:npc.physiology,cues:new Map(),questions:new Map()});
++}
++export function disableRememberedHandling(npc){remembered.delete(npc);}
++function retainedState(npc){
++  const s=remembered.get(npc);
++  return s&&s.epoch===npc.epoch&&s.scene===npc.scene&&s.memory===npc.memory&&s.discovery===npc.discovery&&s.body===npc.physiology?s:null;
++}
++function cueFor(npc,s,actionId){
++  const row=s.cues.get(actionId);
++  return row&&npc.elapsed>=row.at&&npc.elapsed-row.at<=recallSeconds?row.cues:null;
++}
++function retainPaidAppearance(s,e,cue){
++  const cues=cleanAppearanceCues(cue?.cues);
++  if(!cues)return;
++  s.cues.set(e.actionId,{at:e.at,cues});
++  if(s.cues.size>HANDLING_QUESTION_LIMIT)s.cues.delete(s.cues.keys().next().value);
++}
++
+ export function recordHandlingOutcome(npc,e,{appearance}) {
+   const d=npc.discovery;
+   for(const q of d.handlingQuestions||[])if(['pending','attempting'].includes(q.state)&&e.primitive==='pull'&&e.targetId===q.sourceId&&e.id>Math.max(q.failedId,q.priorId)){q.attemptId=e.id;q.state='completed';}
+   const failedNow=failedGrasp(npc,e),pulledNow=successfulPull(npc,e);
++  const saved=retainedState(npc);
++  if(saved&&pulledNow)retainPaidAppearance(saved,e,appearance(e.targetId));
+   if((!failedNow&&!pulledNow)||!validHandlingInquiries(d,npc)||d.handlingAdmissions.length>=HANDLING_ADMISSION_LIMIT)return;
+   // Either personally earned outcome can supply the second half of the same
+   // uncertain contrast. Admit at most one new trial per completed action.
+@@ -98,21 +123,47 @@
+     if(d.handlingQuestions.length>HANDLING_QUESTION_LIMIT)d.handlingQuestions.shift();
+     return;
+   }
++  // Preserve the normal live inquiry above. This extra branch only considers
++  // an original that is not freshly seen, and a now-visible failed target.
++  if(!saved||!failedNow||saved.questions.size>=HANDLING_ADMISSION_LIMIT||
++    saved.questions.has(e.targetId)||d.handlingAdmissions.includes(e.targetId)||
++    npc.inventory.items.includes(e.targetId)||supersedingHandlingSummary(d,e)||
++    (d.trials?.[`${e.targetId}|pull`]?.attempts||0)>0||priorAdverseSource(d,e.targetId))return;
++  const target=appearance(e.targetId),o=d.observations[e.targetId];
++  if(!target||!o||Math.hypot(npc.position.x-o.position.x,npc.position.y-o.position.y)>DISCOVERY_RULES.reach)return;
++  const prior=[...d.experiments].reverse().find(p=>p.id<e.id&&p.targetId!==e.targetId&&
++    successfulPull(npc,p)&&!appearance(p.targetId)&&!priorAdverseSource(d,p.targetId)&&
++    appearanceCuesMatch(cueFor(npc,saved,p.actionId),target.cues));
++  if(!prior)return;
++  const q={actorId:npc.id,sourceId:e.targetId,priorSourceId:prior.targetId,at:e.at,cues:{...target.cues},failedId:e.id,priorId:prior.id,attemptId:null,state:'pending'};
++  if(proof(npc,q)){
++    saved.questions.set(e.targetId,q);
++    console.error(JSON.stringify({kind:'admit',position:npc.position,priorPosition:d.observations[prior.targetId]?.position??null,targetPosition:o.position,at:npc.elapsed,actor:npc.id,prior:prior.targetId,target:q.sourceId,ago:npc.elapsed-prior.at,held:npc.inventory.items.length}));
++  }
+ }
+ export function handlingExperiment(npc,{body,appearance,local,blocked}) {
+   const d=npc.discovery;
+-  if(npc.lifecycle!=='AWAKE'||npc.active||npc.inventory.items.length>=DISCOVERY_RULES.capacity||
+-    ['full','overfull'].includes(body.digestion)||['winded','exhausted'].includes(body.stamina)||
+-    ['weary','exhausted'].includes(body.fatigue)||['sleepy','struggling to stay awake'].includes(body.sleepiness)||
+-    body.energy==='depleted'||['aching','hurting','severe'].includes(body.pain)||
+-    ['ravenous','faint with hunger'].includes(body.hunger)||['parched','desperate thirst'].includes(body.thirst)||
+-    body.thermal.startsWith('dangerously')||['overheated','shivering'].includes(body.thermal))return null;
++  if(!handlingBodyAllows(npc,body))return null;
+   for(const q of d.handlingQuestions||[]){
+     if(q.state!=='pending'||npc.elapsed-q.at>300||!proof(npc,q)||priorAdverseSource(d,q.sourceId)||priorAdverseSource(d,q.priorSourceId)||
+       !local(q.sourceId)||!appearanceCuesMatch(appearance(q.sourceId)?.cues,q.cues)||
+       !appearanceCuesMatch(appearance(q.priorSourceId)?.cues,q.cues)||blocked('pull',q.sourceId))continue;
+     q.state='attempting'; // Selecting consumes the opportunity, even if cancelled before start.
+     return {type:'pull',targetId:q.sourceId};
++  }
++  const saved=retainedState(npc);
++  for(const q of saved?.questions.values()||[]){
++    const prior=find(d,q.priorId),failed=find(d,q.failedId);
++    if(q.state!=='pending'||!prior||!failed||d.handlingAdmissions.includes(q.sourceId)||
++      !proof(npc,q)||supersedingHandlingSummary(d,failed)||
++      (d.trials?.[`${q.sourceId}|pull`]?.attempts||0)>0||npc.inventory.items.includes(q.sourceId)||
++      priorAdverseSource(d,q.sourceId)||priorAdverseSource(d,q.priorSourceId)||
++      !local(q.sourceId)||!appearanceCuesMatch(appearance(q.sourceId)?.cues,q.cues)||
++      appearance(q.priorSourceId)||!appearanceCuesMatch(cueFor(npc,saved,prior.actionId),q.cues)||blocked('pull',q.sourceId))continue;
++    console.error(JSON.stringify({kind:'eligible',at:npc.elapsed,actor:npc.id,prior:q.priorSourceId,target:q.sourceId,execute:saved.execute}));
++    if(!saved.execute)continue;
++    q.state='attempting';
++    return {type:'pull',targetId:q.sourceId,remembered:true};
+   }
+   return null;
+ }
+@@ -125,3 +176,43 @@
+     return {sourceId:q.sourceId,priorSourceId:q.priorSourceId,at:q.at,status,question:HANDLING_QUESTION,provenance:'own handling outcomes'};
+   });
+ }
++
++function handlingBodyAllows(npc,body){
++  if(npc.lifecycle!=='AWAKE'||npc.active||npc.inventory.items.length>=DISCOVERY_RULES.capacity||
++    ['full','overfull'].includes(body.digestion)||['winded','exhausted'].includes(body.stamina)||
++    ['weary','exhausted'].includes(body.fatigue)||['sleepy','struggling to stay awake'].includes(body.sleepiness)||
++    body.energy==='depleted'||['aching','hurting','severe'].includes(body.pain)||
++    ['ravenous','faint with hunger'].includes(body.hunger)||['parched','desperate thirst'].includes(body.thirst)||
++    body.thermal.startsWith('dangerously')||['overheated','shivering'].includes(body.thermal))return false;
++  return true;
++}
++
++// This flag is runtime-only, independent of the late after-failure flag.
++const earlyHandlingOptIn = new WeakSet();
++export function enableEarlyHandlingRank(npc){earlyHandlingOptIn.add(npc);}
++export function earlyHandlingRankEnabled(npc){return earlyHandlingOptIn.has(npc);}
++
++// Read-only laboratory projection: it cannot create or select an action.
++export function projectEarlyHandling(npc,{body,appearance,choices}){
++  const saved=retainedState(npc), d=npc.discovery;
++  if(!saved||saved.execute||!handlingBodyAllows(npc,body))return null;
++  const priors=[...d.experiments].reverse().filter(e=>successfulPull(npc,e)&&
++    !appearance(e.targetId)&&!priorAdverseSource(d,e.targetId)&&cueFor(npc,saved,e.actionId));
++  if(!priors.length)return null;
++  const candidates=[];
++  for(const [index,{action,score}] of choices.entries()){
++    const id=action.targetId;
++    if(action.type!=='pull'||npc.inventory.items.includes(id)||priorAdverseSource(d,id)||
++       d.trials?.[`${id}|pull`]?.attempts||d.trials?.[`${id}|grasp`]?.attempts||
++       d.experiments.some(e=>e.targetId===id&&['pull','grasp'].includes(e.primitive)))continue;
++    const target=appearance(id),o=d.observations[id];
++    if(!target||!o||Math.hypot(npc.position.x-o.position.x,npc.position.y-o.position.y)>DISCOVERY_RULES.reach)continue;
++    const viable=priors.filter(e=>e.targetId!==id);
++    const prior=viable.find(e=>appearanceCuesMatch(target.cues,cueFor(npc,saved,e.actionId)));
++    if(viable.length)candidates.push({index,id,score,oldEnoughToCompare:viable.length,prior:prior?.targetId??null,priorAge:prior?npc.elapsed-prior.at:null});
++  }
++  if(!candidates.length)return null;
++  const ranked=bonus=>choices.reduce((winning,{score},index)=>winning===null||score+bonus(index)>winning.score?{index,score:score+bonus(index),action:choices[index].action}:winning,null);
++  const base=ranked(()=>0),treated=ranked(index=>candidates.some(q=>q.index===index&&q.prior)?1:0);
++  return {kind:'early-projection',at:npc.elapsed,actor:npc.id,position:npc.position,base,treated,candidates};
++}
+--- a/src/npc.js
++++ b/src/npc.js
+@@ -517,6 +517,7 @@
+       }
+       integrated=duration;waterSeconds+=motion.waterSeconds||0;
+       const paid=Number.isFinite(motion.paidSeconds)?motion.paidSeconds:0;
++      if(paid>0&&motion.swimSeconds===0)globalThis.__aincradDryPoseProbe?.(npc,dx,dy);
+       if(npc.active===active&&paid>0)noteFoodRunPaid(npc,active,paid);
+       moved=motion.distance;
+       const signedProgress=((motion.inputDx||0)*dx+(motion.inputDy||0)*dy)/d;
+--- a/src/ozark-save.js
++++ b/src/ozark-save.js
+@@ -164,7 +164,7 @@
+     sameExact(before?.[section]?.[field], after?.[section]?.[field]));
+ }
+ 
+-function observationReachable(point, observedAt, agentId, position, elapsed,
++export function observationReachable(point, observedAt, agentId, position, elapsed,
+   geometry, held = false) {
+   const spawn = geometry.agentSpawns[agentId];
+   const maximumSpeed = CONFIG.walkSpeed * CONFIG.sprintMultiplier +
+--- a/src/population.js
++++ b/src/population.js
+@@ -1,3 +1,5 @@
++import { enableRememberedHandling, disableRememberedHandling } from './handling-inquiry.js';
++import { enableRememberedPullCues, disableRememberedPullCues } from './remembered-pull-cues.js';
+ import { hasActionProvenance, enableActionProvenance, drainActionProvenance, disposeActionProvenance } from './action-provenance-observer.js';
+ const actionCaptures=new WeakMap();
+ import { defineCommunicationMode } from './communication-mode.js';
+@@ -19,6 +21,8 @@
+ import { applyWorldRules, getWorldRules } from './world-rules.js';
+ import { BUILD_SOURCE_FINGERPRINT } from './build-info.js';
+ 
++const rememberedPullCueActors=new WeakMap(), rememberedHandlingActors=new WeakMap();
++
+ /** Owns the two characters and the single shared simulation clock. */
+ export class PopulationRuntime {
+   constructor(state,{providerFactory,cardinal=true,experimentFactory,discoveryFoodLearning=true,experimentalDiscovery=null,communicationMode='grounded'}={}) {
+@@ -32,6 +36,15 @@
+     this.disposed=false;
+     this.social=new SocialCoordinator({communicationMode:this.communicationMode,getAgents:()=>this.state.agents,getCommunity:()=>this.state.community,getEnvironment:()=>this.state.environment});
+     const deferInitialObservation=state.geometryIdentity===OZARK_WORLD_PROFILE.identity;
++    if(experimentalDiscovery?.rememberedHandling===true||experimentalDiscovery?.observeRememberedHandling===true){
++      const actors=[...state.agents];rememberedHandlingActors.set(this,actors);
++      for(const actor of actors)enableRememberedHandling(actor,experimentalDiscovery.rememberedHandling===true);
++    }
++    if(experimentalDiscovery?.rememberedPullCues===true){
++      const actors=[...state.agents];
++      rememberedPullCueActors.set(this,actors);
++      for(const npc of actors)enableRememberedPullCues(npc);
++    }
+     for(const npc of state.agents){
+       this.controllers.set(npc.id,new NpcController(npc,{communicationMode:this.communicationMode,provider:providerFactory?.(npc),environment:state.environment,social:this.social,discoveryFoodLearning,deferInitialObservation,experimentalDiscovery}));
+       if(!deferInitialObservation)this.social.observe(npc);
+@@ -138,6 +151,10 @@
+     this.stopActionCapture();
+     this.disposed=true;
+     this.unsubscribeConsumption?.();
++    for(const npc of rememberedPullCueActors.get(this)??[])disableRememberedPullCues(npc);
++    rememberedPullCueActors.delete(this);
++    for(const npc of rememberedHandlingActors.get(this)??[])disableRememberedHandling(npc);
++    rememberedHandlingActors.delete(this);
+     for(const controller of this.controllers.values())controller.dispose();
+     this.social.dispose?.();
+     this.cardinal?.dispose();
+--- /dev/null
++++ b/src/remembered-pull-cues.js
+@@ -0,0 +1,83 @@
++import { appearanceCuesMatch, cleanAppearanceCues } from './peer-teaching.js';
++import { priorAdverseSource } from './observational-learning.js';
++
++// Runtime-only experiment, off by default. Memory is not a save codec, report,
++// source of food labels, cure for hunger, or permission to issue an action.
++const states=new WeakMap();
++const pendingLife=600, memoryLife=900, capacity=24, boost=3;
++const id=value=>typeof value==='string'&&/^object:[1-9][0-9]{0,8}$/.test(value);
++function state(n){
++  const old=states.get(n);
++  if(!old)return null;
++  if(old.epoch===n.epoch&&old.discovery===n.discovery&&old.body===n.physiology)return old;
++  const next={epoch:n.epoch,discovery:n.discovery,body:n.physiology,pending:new Map(),confirmed:new Map()};
++  states.set(n,next);return next;
++}
++export function enableRememberedPullCues(n){
++  if(states.has(n))return;
++  states.set(n,{epoch:n.epoch,discovery:n.discovery,body:n.physiology,pending:new Map(),confirmed:new Map()});
++}
++export const hasRememberedPullCues=n=>states.has(n);
++export const disableRememberedPullCues=n=>states.delete(n);
++
++function boundedSet(map,key,value){
++  map.delete(key);map.set(key,value);
++  if(map.size>capacity)map.delete(map.keys().next().value);
++}
++export function rememberPullObservation(n,acquired,view){
++  const s=state(n), cues=cleanAppearanceCues(view?.cues);
++  if(!s||!cues||acquired.primitive!=='pull'||!acquired.ok||acquired.code!=='piece_detached'||
++     !id(acquired.targetId)||!id(acquired.materialId)||acquired.targetId===acquired.materialId||
++     acquired.at!==n.elapsed||!Number.isFinite(view.observedAt)||view.observedAt>acquired.at||
++     acquired.at-view.observedAt>=8||!s.discovery.experiments.includes(acquired))return;
++  boundedSet(s.pending,acquired.actionId,{acquired,cues,scene:n.scene});
++}
++function proves(n,witness){
++  const {acquired,cues,scene,sample,effect,proof,techniqueId}=witness,d=n.discovery;
++  // Retention reprojects technique objects; resolve the still-live ID and
++  // re-check the exact chain instead of treating object identity as evidence.
++  const technique=d.techniques.find(t=>t.id===techniqueId);
++  if(scene!==n.scene||!cues||!technique||technique.sourceId!==acquired.targetId||
++     technique.confidence==='revised'||technique.steps[0]?.type!=='pull'||technique.steps[1]?.type!=='sample'||
++     !technique.evidence.includes(acquired.id)||!technique.evidence.includes(sample.id)||
++     !d.experiments.includes(acquired)||!d.experiments.includes(sample)||!d.effects.includes(effect)||
++     !n.memory.experience.includes(proof)||sample.primitive!=='sample'||!sample.ok||sample.targetId!==acquired.materialId||
++     sample.id<=acquired.id||sample.at<acquired.at||!sample.ingestionId||effect.source!=='experienced'||effect.effect!=='sustained'||
++     effect.objectId!==sample.targetId||effect.actionId!==sample.actionId||effect.ingestionId!==sample.ingestionId||effect.at<=sample.at||
++     effect.proofEventId!==proof.id||proof.type!=='condition'||proof.at<effect.at||proof.details?.code!=='DISCOVERY_EFFECT')return false;
++  const f=proof.details.feedback;
++  return f?.id===effect.id&&f.actionId===sample.actionId&&f.ingestionId===sample.ingestionId&&
++    f.objectId===sample.targetId&&f.effect==='sustained'&&f.source==='experienced'&&f.at===effect.at;
++}
++export function confirmPullObservation(n,acquired,sample,effect,proof,technique){
++  const s=state(n),pending=s?.pending.get(acquired.actionId);
++  if(!pending||pending.acquired!==acquired||pending.scene!==n.scene||n.elapsed-acquired.at>=pendingLife)return;
++  const witness={...pending,sample,effect,proof,techniqueId:technique.id};
++  if(!proves(n,witness))return;
++  s.pending.delete(acquired.actionId);
++  boundedSet(s.confirmed,acquired.targetId,{...witness,at:n.elapsed});
++}
++// Only adjust eligible generic pulls, after ordinary competitors and connected
++// sequence scoring. No RNG, movement, new candidate, sampling, or credit.
++export function rankRememberedPulls(n,choices,freshView){
++  const s=state(n);
++  if(!s?.confirmed.size)return null;
++  const d=s.discovery, live=[];
++  for(const [source,w] of s.confirmed){
++    if(n.elapsed-w.at>=memoryLife||n.elapsed<w.at||!proves(n,w)||priorAdverseSource(d,source))continue;
++    live.push(w);
++  }
++  if(!live.length)return null;
++  const tried=new Set(d.experiments.map(e=>e.targetId));
++  for(const [key,row] of Object.entries(d.trials))
++    if(row.attempts>0)tried.add(key.slice(0,key.indexOf('|')));
++  const known=new Set(d.techniques.map(t=>t.sourceId)),boosted=new Set();
++  for(const c of choices){
++    const target=c.action.targetId;
++    if(c.action.type!=='pull'||tried.has(target)||known.has(target)||n.inventory.items.includes(target)||priorAdverseSource(d,target))continue;
++    const view=freshView(n,target);
++    if(!view||!live.some(w=>w.acquired.targetId!==target&&appearanceCuesMatch(view.cues,w.cues)))continue;
++    c.score+=boost;boosted.add(c);
++  }
++  return boosted;
++}
