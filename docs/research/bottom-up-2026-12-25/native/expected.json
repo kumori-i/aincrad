@@ -1,0 +1,423 @@
+{
+  "checks": 29,
+  "results": [
+    {
+      "i": 0,
+      "status": "actual-choice-produced-change",
+      "actor": "mira",
+      "decisionAt": 103.43333333332875,
+      "source": {
+        "start": 80.14999999999674,
+        "end": 84.94999999999646,
+        "event": 60,
+        "action": {
+          "type": "pull",
+          "targetId": "object:563"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.785884190580909,
+        "verifiedChange": true,
+        "successor": "object:724"
+      },
+      "selected": {
+        "start": 103.43333333332875,
+        "end": 108.13333333332848,
+        "event": 74,
+        "action": {
+          "type": "pull",
+          "targetId": "object:565"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.686592946956381,
+        "verifiedChange": true,
+        "successor": "object:726"
+      },
+      "alternative": {
+        "start": 103.43333333332875,
+        "end": 105.03333333332866,
+        "event": 74,
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:565"
+        },
+        "code": "OBJECT_OBSERVED",
+        "ok": true,
+        "paid": 1.5900627587521914,
+        "verifiedChange": false,
+        "successor": null
+      },
+      "activeFirst": {
+        "start": 103.43333333332875,
+        "end": 108.13333333332848,
+        "event": 74,
+        "action": {
+          "type": "pull",
+          "targetId": "object:565"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.686592946956381,
+        "verifiedChange": true,
+        "successor": "object:726"
+      },
+      "withheldFirst": {
+        "start": 115.61666666666139,
+        "end": 120.31666666666112,
+        "event": 87,
+        "action": {
+          "type": "pull",
+          "targetId": "object:565"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.686592946956381,
+        "verifiedChange": true,
+        "successor": "object:726"
+      },
+      "delta": 12.18333333333264,
+      "controlCensored": false,
+      "horizon": 180,
+      "gap": 1.0747380098327994,
+      "priorSustained": [],
+      "priorFeedback": [],
+      "sampledBefore": [
+        {
+          "objectId": "object:723",
+          "at": 71.59999999999722,
+          "absorbedKcal": 2.304126984127049
+        },
+        {
+          "objectId": "object:721",
+          "at": 78.81666666666348,
+          "absorbedKcal": 1.7817777777777843
+        },
+        {
+          "objectId": "object:724",
+          "at": 100.99999999999555,
+          "absorbedKcal": 0
+        }
+      ],
+      "sustainedThroughEnd": [
+        {
+          "id": "feedback:6",
+          "at": 104.766666666662,
+          "objectId": "object:723",
+          "actionId": 52,
+          "ingestionId": "ingestion:3",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "source": "experienced",
+          "proofEventId": 73
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "actual-choice-produced-change",
+      "actor": "aster",
+      "decisionAt": 136.53333333333413,
+      "source": {
+        "start": 99.93333333332895,
+        "end": 104.73333333332867,
+        "event": 85,
+        "action": {
+          "type": "pull",
+          "targetId": "object:527"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.785884190580909,
+        "verifiedChange": true,
+        "successor": "object:725"
+      },
+      "selected": {
+        "start": 136.53333333333413,
+        "end": 141.23333333333787,
+        "event": 111,
+        "action": {
+          "type": "pull",
+          "targetId": "object:525"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.686592946956381,
+        "verifiedChange": true,
+        "successor": "object:727"
+      },
+      "alternative": {
+        "start": 136.53333333333413,
+        "end": 138.050000000002,
+        "event": 111,
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:525"
+        },
+        "code": "OBJECT_OBSERVED",
+        "ok": true,
+        "paid": 1.5064788028136364,
+        "verifiedChange": false,
+        "successor": null
+      },
+      "activeFirst": {
+        "start": 136.53333333333413,
+        "end": 141.23333333333787,
+        "event": 111,
+        "action": {
+          "type": "pull",
+          "targetId": "object:525"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.686592946956381,
+        "verifiedChange": true,
+        "successor": "object:727"
+      },
+      "withheldFirst": {
+        "start": 146.016666666675,
+        "end": 150.71666666667875,
+        "event": 117,
+        "action": {
+          "type": "pull",
+          "targetId": "object:525"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.686592946956381,
+        "verifiedChange": true,
+        "successor": "object:727"
+      },
+      "delta": 9.48333333334088,
+      "controlCensored": false,
+      "horizon": 180,
+      "gap": 1.0585474697872996,
+      "priorSustained": [
+        {
+          "id": "feedback:5",
+          "at": 101.3666666666622,
+          "objectId": "object:723",
+          "actionId": 53,
+          "ingestionId": "ingestion:2",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "source": "experienced",
+          "proofEventId": 84
+        },
+        {
+          "id": "feedback:9",
+          "at": 131.46666666666343,
+          "objectId": "object:724",
+          "actionId": 70,
+          "ingestionId": "ingestion:4",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "source": "experienced",
+          "proofEventId": 104
+        }
+      ],
+      "priorFeedback": [
+        {
+          "id": "feedback:5",
+          "ingestionId": "ingestion:2",
+          "at": 101.3666666666622,
+          "objectId": "object:723",
+          "actionId": 53,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "id": "feedback:9",
+          "ingestionId": "ingestion:4",
+          "at": 131.46666666666343,
+          "objectId": "object:724",
+          "actionId": 70,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      ],
+      "sampledBefore": [
+        {
+          "objectId": "object:723",
+          "at": 55.88333333333144,
+          "absorbedKcal": 4.2565277777777295
+        },
+        {
+          "objectId": "object:724",
+          "at": 85.98333333332974,
+          "absorbedKcal": 2.667916666666637
+        },
+        {
+          "objectId": "object:725",
+          "at": 123.19999999999429,
+          "absorbedKcal": 0
+        },
+        {
+          "objectId": "object:723",
+          "at": 130.26666666666247,
+          "absorbedKcal": 0.33074074074073867
+        },
+        {
+          "objectId": "object:724",
+          "at": 135.8833333333336,
+          "absorbedKcal": 0.03430555555555557
+        }
+      ],
+      "sustainedThroughEnd": [
+        {
+          "id": "feedback:5",
+          "at": 101.3666666666622,
+          "objectId": "object:723",
+          "actionId": 53,
+          "ingestionId": "ingestion:2",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "source": "experienced",
+          "proofEventId": 84
+        },
+        {
+          "id": "feedback:9",
+          "at": 131.46666666666343,
+          "objectId": "object:724",
+          "actionId": 70,
+          "ingestionId": "ingestion:4",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "source": "experienced",
+          "proofEventId": 104
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "status": "actual-choice-produced-change",
+      "actor": "aster",
+      "decisionAt": 96.13333333332916,
+      "source": {
+        "start": 49.14999999999849,
+        "end": 54.14999999999821,
+        "event": 53,
+        "action": {
+          "type": "pull",
+          "targetId": "object:598"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.999999999999988,
+        "verifiedChange": true,
+        "successor": "object:724"
+      },
+      "selected": {
+        "start": 96.13333333332916,
+        "end": 101.03333333332888,
+        "event": 84,
+        "action": {
+          "type": "pull",
+          "targetId": "object:602"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.890266205126607,
+        "verifiedChange": true,
+        "successor": "object:725"
+      },
+      "alternative": {
+        "start": 96.13333333332916,
+        "end": 97.69999999999574,
+        "event": 84,
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:602"
+        },
+        "code": "OBJECT_OBSERVED",
+        "ok": true,
+        "paid": 1.560797352672158,
+        "verifiedChange": false,
+        "successor": null
+      },
+      "activeFirst": {
+        "start": 96.13333333332916,
+        "end": 101.03333333332888,
+        "event": 84,
+        "action": {
+          "type": "pull",
+          "targetId": "object:602"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.890266205126607,
+        "verifiedChange": true,
+        "successor": "object:725"
+      },
+      "withheldFirst": {
+        "start": 98.36666666666237,
+        "end": 103.26666666666209,
+        "event": 86,
+        "action": {
+          "type": "pull",
+          "targetId": "object:602"
+        },
+        "code": "piece_detached",
+        "ok": true,
+        "paid": 4.890266205126607,
+        "verifiedChange": true,
+        "successor": "object:725"
+      },
+      "delta": 2.2333333333332064,
+      "controlCensored": false,
+      "horizon": 180,
+      "gap": 0.9409442124888301,
+      "priorSustained": [],
+      "priorFeedback": [],
+      "sampledBefore": [
+        {
+          "objectId": "object:724",
+          "at": 85.29999999999644,
+          "absorbedKcal": 0
+        }
+      ],
+      "sustainedThroughEnd": []
+    },
+    {
+      "i": 3,
+      "status": "no eligible gate",
+      "accepted": 9,
+      "optional": 69,
+      "withMemory": 64,
+      "proposals": 0,
+      "priorTried": 0
+    },
+    {
+      "i": 4,
+      "status": "no eligible gate",
+      "accepted": 5,
+      "optional": 53,
+      "withMemory": 45,
+      "proposals": 0,
+      "priorTried": 0
+    }
+  ]
+}

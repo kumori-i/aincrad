@@ -1,0 +1,31 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -509,7 +509,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -718,7 +718,18 @@
+   const freeHand=freeHandExplorationChoice(npc);
+   if(freeHand)choices.push(freeHand);
+   const sequence=handlingCuriosity&&preferConnectedSequence(npc,choices);if(sequence)sequence.score+=1; // Supplied feasibility preference, not utility credit.
+-  if(choices.length){const selected=choices.sort((a,b)=>b.score-a.score)[0];if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
++  if(choices.length){let selected=choices.sort((a,b)=>b.score-a.score)[0];
++    // Lab-only late interception: native scores, random draws and authored
++    // sequence/free-hand accounting have already run. Never replace care,
++    // recovery/route intent, held-food sampling, or a connected-sequence choice.
++    const contact=c=>c&&typeof c.action.targetId==='string'&&['inspect_object','strike','grasp','pull'].includes(c.action.type);
++    if(typeof chooseLateOptional==='function'&&selected!==sequence&&selected!==freeHand&&contact(selected)){
++      const index=chooseLateOptional(choices,choices.indexOf(sequence),choices.indexOf(freeHand));
++      const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate))selected=candidate;
++    }
++    if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);
++    return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
+   return wrap({type:'wait',seconds:5},'I am allowing time for changes and sensations before another bounded experiment.');
+   }finally{survivalObserve(closeSurvivalDecision,survivalScope);}
+ }
