@@ -1,0 +1,74 @@
+{
+  "actor": "mira",
+  "firstSwim": {
+    "progress": "limited",
+    "resistance": "resisted",
+    "wetness": "steady",
+    "effort": "rising",
+    "footing": "deep-water",
+    "traversal": "swimming"
+  },
+  "laterSwims": [
+    {
+      "end": 125.71666666666081,
+      "action": {
+        "type": "swim",
+        "target": {
+          "x": -6080,
+          "y": 7360
+        }
+      },
+      "result": {
+        "ok": true,
+        "code": "ARRIVED",
+        "durationSeconds": 4.616666666666404,
+        "distance": 132.9166701270594
+      }
+    },
+    {
+      "end": 130.9833333333297,
+      "action": {
+        "type": "swim",
+        "target": {
+          "x": -6160,
+          "y": 7440
+        }
+      },
+      "result": {
+        "ok": true,
+        "code": "ARRIVED",
+        "durationSeconds": 4.600000000002268,
+        "distance": 132.43333333301126
+      }
+    },
+    {
+      "end": 134.8999999999995,
+      "action": {
+        "type": "swim",
+        "target": {
+          "x": -6240,
+          "y": 7520
+        }
+      },
+      "result": {
+        "ok": true,
+        "code": "ARRIVED",
+        "durationSeconds": 3.2666666666692663,
+        "distance": 140.11181543537063
+      }
+    }
+  ],
+  "activeContacts": 5,
+  "shadowContacts": 0,
+  "positive": [
+    {
+      "target": "object:374",
+      "verb": "pull",
+      "event": 124,
+      "at": 175.45000000003176,
+      "successor": "object:726",
+      "controlReached": false,
+      "controlPositive": false
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "checks": 21,
+  "cases": [
+    {
+      "i": 0,
+      "status": "changed choice",
+      "actor": "aster",
+      "at": 81.58333333332999,
+      "source": "object:566",
+      "base": "object:567",
+      "gap": 0.3806357693357896,
+      "activeMove": {
+        "reason": "reached",
+        "left": 49.93230485598786,
+        "progress": 145.51770861362732
+      },
+      "shadowMove": {
+        "reason": "reached",
+        "left": 43.35379973087244,
+        "progress": 91.25382752991267
+      },
+      "active": {
+        "contact": {
+          "start": 83.34999999999656,
+          "end": 85.01666666666313,
+          "type": "inspect_object",
+          "code": "OBJECT_OBSERVED",
+          "event": 66,
+          "verified": false
+        },
+        "change": {
+          "start": 87.98333333332963,
+          "end": 92.88333333332935,
+          "type": "pull",
+          "code": "piece_detached",
+          "event": 70,
+          "verified": true
+        }
+      },
+      "withheld": {
+        "contact": {
+          "start": 143.6166666666731,
+          "end": 145.15000000000765,
+          "type": "inspect_object",
+          "code": "OBJECT_OBSERVED",
+          "event": 104,
+          "verified": false
+        },
+        "change": {
+          "start": 157.41666666668408,
+          "end": 162.11666666668782,
+          "type": "pull",
+          "code": "piece_detached",
+          "event": 119,
+          "verified": true
+        }
+      },
+      "delta": 69.23333333335847,
+      "controlCensored": false
+    },
+    {
+      "i": 1,
+      "status": "no gate"
+    },
+    {
+      "i": 2,
+      "status": "changed choice",
+      "actor": "aster",
+      "at": 163.3000000000221,
+      "source": "object:601",
+      "base": "object:605",
+      "gap": 0.47146972652554453,
+      "activeMove": {
+        "reason": "not-arrived",
+        "left": 308.7150348894978,
+        "progress": 16.683563974023002,
+        "visible": true,
+        "code": "ACTION_TIMEOUT"
+      },
+      "shadowMove": {
+        "reason": "reached",
+        "left": 42.66527953884538,
+        "progress": 218.765479458284
+      },
+      "active": {
+        "contact": null,
+        "change": null
+      },
+      "withheld": {
+        "contact": null,
+        "change": null
+      },
+      "delta": null,
+      "controlCensored": true
+    },
+    {
+      "i": 3,
+      "status": "no gate"
+    },
+    {
+      "i": 4,
+      "status": "changed choice",
+      "actor": "aster",
+      "at": 107.61666666666184,
+      "source": "object:525",
+      "base": "object:532",
+      "gap": 0.42146141366432843,
+      "activeMove": {
+        "reason": "not-arrived",
+        "left": 296.290245168529,
+        "progress": 43.77099794110677,
+        "visible": true,
+        "code": "ACTION_TIMEOUT"
+      },
+      "shadowMove": {
+        "reason": "not-arrived",
+        "left": 355.101777373847,
+        "progress": -7.917794888019785,
+        "visible": true,
+        "code": "ACTION_TIMEOUT"
+      },
+      "active": {
+        "contact": null,
+        "change": null
+      },
+      "withheld": {
+        "contact": null,
+        "change": null
+      },
+      "delta": null,
+      "controlCensored": true
+    }
+  ]
+}

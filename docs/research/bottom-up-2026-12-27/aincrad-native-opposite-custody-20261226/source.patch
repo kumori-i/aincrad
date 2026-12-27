@@ -1,0 +1,167 @@
+--- a/src/action-provenance-observer.js
++++ b/src/action-provenance-observer.js
+@@ -17,7 +17,15 @@
+   if(target)out.target=fields(target,['x','y']);
+   return out;
+ }
+-function outcomeMetadata(result){return result?fields(result,['ok','code','eventId','durationSeconds','distance','materialId','ingestionId','finishedMaterial']):null;}
++function outcomeMetadata(result){
++  if(!result)return null;
++  const out=fields(result,['ok','code','eventId','durationSeconds','distance','materialId','ingestionId','finishedMaterial']);
++  // Same bounded own scalar, exact actual successful output identity only.
++  // No reconstruction from live experiment/event or private physical state.
++  const id=scalar(result,'resultObjectId');
++  if(out.ok===true&&typeof id==='string'&&/^object:[1-9][0-9]{0,8}$/.test(id))out.resultObjectId=id;
++  return out;
++}
+ export function hasActionProvenance(n){return observers.has(n);}
+ 
+ const position=n=>({scene:n.scene,position:{x:n.position?.x,y:n.position?.y},at:n.elapsed,epoch:n.epoch});
+--- a/src/controller.js
++++ b/src/controller.js
+@@ -291,6 +291,6 @@
+       }
+     }
+     captureDiscoveryCandidates(this,n);
+-    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
++    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
+   }
+ }
+--- a/src/discovery-actions.js
++++ b/src/discovery-actions.js
+@@ -408,7 +408,7 @@
+         const object=describeEcologyObject(environment.ecology,result.resultObjectId,{actorId:npc.id});
+         if(object)rememberDirectDiscoveryObject(npc,object);
+       }
+-      if(result.ok&&['grasp','pull'].includes(request.type)){
++      if(result.ok&&['grasp','pull'].includes(request.type)&&!result.resultObjectId){
+         const id=materialId||request.targetId;if(!npc.inventory.items.includes(id))npc.inventory.items.push(id);
+         const object=describeEcologyObject(environment.ecology,id,{actorId:npc.id});if(object)rememberDirectDiscoveryObject(npc,object);
+       }
+--- a/src/discovery-result-object.js
++++ b/src/discovery-result-object.js
+@@ -3,6 +3,14 @@
+ const has = (row, key) => row != null && Object.hasOwn(row, key);
+ const canonicalObjectId = value => typeof value === 'string' && /^object:[1-9][0-9]{0,8}$/.test(value);
+ export function validResultObjectRow(primitive, targetId, result) {
++  // New test-world loose physical successor contract, not a possession or
++  // nutrition claim. The previous object_stopped_moving contract is unchanged.
++  if (result?.code === 'piece_displaced') {
++    return ['strike','pull'].includes(primitive) && result.ok === true && has(result, 'resultObjectId') &&
++      canonicalObjectId(targetId) && canonicalObjectId(result.resultObjectId) && result.resultObjectId !== targetId &&
++      !has(result, 'materialId') && !has(result, 'ingestionId') && !has(result, 'finishedMaterial') &&
++      Number.isFinite(result.durationSeconds) && result.durationSeconds > 0;
++  }
+   if (!has(result, 'resultObjectId')) return true;
+   return primitive === 'strike' && result.ok === true && result.code === 'object_stopped_moving' &&
+     canonicalObjectId(targetId) && canonicalObjectId(result.resultObjectId) && result.resultObjectId !== targetId &&
+@@ -11,12 +19,13 @@
+ export function matchingResultObject(experiment, receipt) {
+   const result = receipt?.details?.result, action = receipt?.details?.action;
+   const left = has(experiment, 'resultObjectId'), right = has(result, 'resultObjectId');
+-  if (!left && !right) return true;
++  if (!left && !right) return experiment?.code !== 'piece_displaced' && result?.code !== 'piece_displaced';
+   return left && right && validResultObjectRow(experiment.primitive, experiment.targetId, experiment) &&
+     validResultObjectRow(action?.type, action?.targetId, result) && receipt.type === 'action' &&
+     Number.isSafeInteger(experiment.id) && experiment.id > 0 &&
+     Number.isSafeInteger(experiment.actionId) && experiment.actionId > 0 && receipt.id === experiment.actionId &&
+     Number.isFinite(experiment.at) && experiment.at >= 0 && receipt.at === experiment.at &&
+     action.type === experiment.primitive && action.targetId === experiment.targetId &&
+-    result.ok === experiment.ok && result.code === experiment.code && result.resultObjectId === experiment.resultObjectId;
++    result.ok === experiment.ok && result.code === experiment.code && result.resultObjectId === experiment.resultObjectId &&
++    (result.code !== 'piece_displaced' || result.durationSeconds === experiment.durationSeconds);
+ }
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -509,7 +509,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -718,7 +718,18 @@
+   const freeHand=freeHandExplorationChoice(npc);
+   if(freeHand)choices.push(freeHand);
+   const sequence=handlingCuriosity&&preferConnectedSequence(npc,choices);if(sequence)sequence.score+=1; // Supplied feasibility preference, not utility credit.
+-  if(choices.length){const selected=choices.sort((a,b)=>b.score-a.score)[0];if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
++  if(choices.length){let selected=choices.sort((a,b)=>b.score-a.score)[0];
++    // Lab-only late interception: native scores, random draws and authored
++    // sequence/free-hand accounting have already run. Never replace care,
++    // recovery/route intent, held-food sampling, or a connected-sequence choice.
++    const contact=c=>c&&typeof c.action.targetId==='string'&&['inspect_object','strike','grasp','pull'].includes(c.action.type);
++    if(typeof chooseLateOptional==='function'&&selected!==sequence&&selected!==freeHand&&contact(selected)){
++      const index=chooseLateOptional(choices,choices.indexOf(sequence),choices.indexOf(freeHand));
++      const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate))selected=candidate;
++    }
++    if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);
++    return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
+   return wrap({type:'wait',seconds:5},'I am allowing time for changes and sensations before another bounded experiment.');
+   }finally{survivalObserve(closeSurvivalDecision,survivalScope);}
+ }
+--- a/src/ecology.js
++++ b/src/ecology.js
+@@ -384,6 +384,13 @@
+   invalidateIndex(e);
+   return {ok:true,code:'object_held',targetId:id,materialId:id};
+ }
++// Research-only physical law, local to an isolated simulation instance.
++const researchLaw=new WeakMap();
++export function bindResearchReversal(ecology,switchAt){
++  if(switchAt!==Infinity&&(!Number.isFinite(switchAt)||switchAt<=0))throw Error('bad research switch');
++  if(researchLaw.has(ecology))throw Error('research law already bound');
++  researchLaw.set(ecology,switchAt);
++}
+ /** Engine interaction. Reach and ownership are checked again at completion. */
+ export function interactEcologyObject(e,id,verb,{actorId,position,scene='valley',power=1,amount=.02,inventory}={}){
+   const o=lookupEcologyObject(e,id);
+@@ -397,6 +404,16 @@
+       ['apple','berry'].includes(o.materialType));
+   if(!['aster','mira'].includes(actorId)&&!playerFruit||!position||!Number.isFinite(position.x)||!Number.isFinite(position.y)||!['valley',...CAVES.map(c=>c.id)].includes(scene)||(scene!==o.scene||distance(position,o.position)>R.reach)&&o.heldBy!==actorId)return{ok:false,code:'object_out_of_reach'};
+   if(o.heldBy&&o.heldBy!==actorId)return{ok:false,code:'object_held_elsewhere'};
++  // Same visible stock and loose successor under either law. The choice of
++  // effective primitive is purely world physics, never a learner input.
++  if(researchLaw.has(e)&&['aster','mira'].includes(actorId)&&['apple_tree','bramble','grass'].includes(o.kind)&&['pull','strike'].includes(verb)){
++    const effective=e.elapsed+e.pending>=researchLaw.get(e)?'pull':'strike';
++    if(verb!==effective)return verb==='pull'?{ok:false,code:'nothing_detached',targetId:id}:{ok:true,code:'object_struck',targetId:id};
++    if(verb==='pull'&&inventory&&inventory.length>=DISCOVERY_RULES.capacity)return{ok:false,code:'hands_full',targetId:id};
++    if(e.materials.length>=R.maxMaterials)return{ok:false,code:'object_limit',targetId:id};
++    const m=detached(e,o,null);
++    return m?{ok:true,code:'piece_displaced',targetId:id,resultObjectId:m.id}:{ok:false,code:'nothing_detached',targetId:id};
++  }
+   if(verb==='inspect_object')return{ok:true,code:'object_observed',targetId:id,object:publicObject(o)};
+   if(verb==='grasp'){
+     if(o.species||o.kind==='fish')return{ok:false,code:'object_resists_grasp',targetId:id};
+--- a/src/food-source-caution.js
++++ b/src/food-source-caution.js
+@@ -29,13 +29,27 @@
+     byAction.set(actionId, value);byMaterial.set(result.materialId, actionId);
+     return null;
+   };
++  // Lab-only explicit loose-output pull is not an acquisition. Require the
++  // exact canonical paired successor proof; malformed or orphaned claims still
++  // fail closed. No material origin or ingestion authority is created.
++  const loosePair=(e,r)=>e?.code==='piece_displaced'&&e.primitive==='pull'&&matchingResultObject(e,r);
+   for (const e of experiments) if (e?.primitive === 'pull' && e.ok === true) {
++    if(e.code==='piece_displaced'){
++      const paired=events.filter(r=>r?.id===e.actionId);
++      if(paired.length!==1||experiments.filter(x=>x?.actionId===e.actionId).length!==1||!loosePair(e,paired[0]))return 'malformed-extraction-origin';
++      continue;
++    }
+     const error = claim(e.actionId, e.targetId, e, e.at, 'experiment');if (error) return error;
+     const paired = events.filter(r => r?.id === e.actionId);
+     if (paired.some(r => r.type !== 'action' || r.details?.action?.type !== 'pull' || r.details?.result?.ok !== true))
+       return 'ambiguous-extraction-origin';
+   }
+   for (const r of events) if (r?.type === 'action' && r.details?.action?.type === 'pull' && r.details?.result?.ok === true) {
++    if(r.details.result.code==='piece_displaced'){
++      const paired=experiments.filter(e=>e?.actionId===r.id);
++      if(paired.length!==1||events.filter(x=>x?.id===r.id).length!==1||!loosePair(paired[0],r))return 'malformed-extraction-origin';
++      continue;
++    }
+     const error = claim(r.id, r.details.action.targetId, r.details.result, r.at, 'receipt');if (error) return error;
+     if (experiments.some(e => e?.actionId === r.id && (e.primitive !== 'pull' || e.ok !== true)))
+       return 'ambiguous-extraction-origin';

@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';import {createNativeAdaptive} from './native-adaptive.mjs';import {classifyNativeOutcome} from './native-counterevidence.mjs';
+const base='../aincrad-native-reversal-capture-20261225';
+const j=JSON.parse(fs.readFileSync(base+'/reversed-shadow-1.json'));
+const contradiction=j.contradictions[0],actor=contradiction.record.actor,prior=contradiction.prior.priorEvent,evt=contradiction.record.event;
+const c=j.contacts.find(c=>c.actorId===actor&&c.completion.eventId===evt),t=c.completion.token;
+const before=j.contacts.filter(c=>c.actorId===actor&&c.end.elapsed<=contradiction.record.at);
+const memory=()=>createNativeAdaptive(actor,t.session,t.epoch);
+function learned(){const l=memory();for(const c of before)l.receive(c);return l;}
+const l=learned(),e=l.inspect().records.find(x=>x.cue===contradiction.record.cue&&x.verb!==contradiction.record.verb&&x.kind==='change');
+assert.ok(e&&e.event>prior);
+const scope={actor,session:t.session,epoch:t.epoch,elapsed:contradiction.record.at+1,scene:c.end.scene};
+const o={...structuredClone(c.end.objects.find(x=>x.id===c.request.targetId)),id:'object:99999999'},views=[o];
+const top={action:{type:contradiction.record.verb,targetId:o.id},score:9},other={action:{type:e.verb,targetId:o.id},score:8.4},untried={action:{type:'grasp',targetId:o.id},score:8.8};
+let checks=0;const test=(n,f)=>{f();checks++;console.log('PASS',n)};
+test('genuine native same-cue prior, newer change and contrary receipt coexist',()=>{assert.equal(l.inspect().revisions[0].event,evt);assert.ok(e.event<evt);assert.equal(l.inspect().question,null);assert.ok(l.inspect().events.some(x=>x.kind==='already-known-alternative'&&x.alternatives.includes(e.event)))});
+test('known proven alternate ranks before untested control despite lower native score',()=>{const r=l.rank(scope,[top,untried,other],views);assert.equal(r.kind,'known-reuse');assert.equal(r.evidence.event,e.event);assert.equal(r.candidate.action.type,e.verb)});
+test('no preference for absent known action',()=>assert.equal(l.rank(scope,[top,untried],views),null));
+test('native already supported is not replaced',()=>assert.equal(l.rank(scope,[{...other,score:10},top],views),null));
+test('score cap preserved',()=>assert.equal(l.rank(scope,[{...top,score:10},other],views),null));
+test('cannot invent visible nonempty target',()=>{assert.equal(l.rank(scope,[top,other],[]),null);assert.equal(l.rank(scope,[top,other],[{...o,count:0}]),null)});
+test('same previously successful source is not transfer',()=>{const a={...other,action:{...other.action,targetId:e.target}},b={...top,action:{...top.action,targetId:e.target}};assert.equal(l.rank(scope,[b,a],[{...o,id:e.target}]),null)});
+test('different cue does not use same association',()=>assert.equal(l.rank(scope,[top,other],[{...o,appearance:{...o.appearance,color:'different'}}]),null));
+test('scope rejects foreign actor, epoch and capture session',()=>{for(const q of [{actor:'foreign'},{session:'foreign'},{epoch:t.epoch+1}])assert.equal(l.rank({...scope,...q},[top,other],views),null)});
+test('proposal cannot mutate memory',()=>{const r=l.rank(scope,[top,other],views);r.evidence.kind='fake';assert.equal(l.rank(scope,[top,other],views).evidence.kind,'change')});
+test('positive with no actual contrary receipt cannot rerank',()=>{const n=memory();for(const c of before.slice(0,-1))n.receive(c);assert.equal(n.rank(scope,[top,other],views),null)});
+test('unknown contrary observation cannot open revision',()=>{const n=memory();for(const c of before.slice(0,-1))n.receive(c);const z=structuredClone(c);z.end.objects=[];n.receive(z);assert.equal(n.inspect().revisions.length,0)});
+test('genuine fresh-site unresolved case opens curiosity then actual new outcome closes it',()=>{
+ const j=JSON.parse(fs.readFileSync(base+'/reversed-shadow-2.json')),q=j.contradictions.find(x=>x.record.actor==='aster'),t=q.record,m=createNativeAdaptive(t.actor,t.session,t.epoch),cc=j.contacts.filter(c=>c.actorId===t.actor);
+ for(const c of cc.filter(c=>c.end.elapsed<=t.at))m.receive(c);
+ assert.equal(m.inspect().question.event,t.event);
+ const later=cc.find(c=>c.start.elapsed>t.at&&classifyNativeOutcome(t.actor,c).kind==='change'&&c.request.type!==t.verb);
+ assert.ok(later);for(const c of cc.filter(c=>c.end.elapsed>t.at&&c.end.elapsed<=later.end.elapsed))m.receive(c);
+ assert.equal(m.inspect().question,null);assert.ok(m.inspect().events.some(x=>x.kind==='closed'&&x.reason==='observed-change'));
+});
+test('close erases prior actor authority',()=>{const m=learned();m.close();assert.equal(m.rank(scope,[top,other],views),null);assert.equal(m.inspect().revisions.length,0)});
+console.log('Passed',checks);
+test('later confirmed old verb recovery retires stale contrary context',()=>{
+ const m=learned(),original=before.find(x=>x.completion.eventId===prior),copy=structuredClone(original);
+ const at=c.end.elapsed+1,finish=at+original.end.elapsed-original.start.elapsed,newId=evt+100;
+ for(const row of [copy.begin,copy.dispatch,copy.completion])row.token.sequence=t.sequence+1;
+ copy.begin.start.at=copy.start.elapsed=at;
+ copy.completion.end.at=copy.end.elapsed=copy.liveExperiment.at=copy.liveEvent.at=finish;
+ copy.completion.eventId=copy.liveExperiment.actionId=copy.liveEvent.id=newId;
+ assert.equal(classifyNativeOutcome(actor,copy).kind,'change');
+ assert.ok(m.receive(copy).ok);assert.equal(m.inspect().revisions.length,0);
+ assert.equal(m.rank({...scope,elapsed:finish+1},[top,other],views),null);
+});
+console.log('Final guard total',checks);

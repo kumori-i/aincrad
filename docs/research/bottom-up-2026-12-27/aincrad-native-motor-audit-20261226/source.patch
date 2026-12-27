@@ -1,0 +1,174 @@
+--- a/src/controller.js
++++ b/src/controller.js
+@@ -291,6 +291,6 @@
+       }
+     }
+     captureDiscoveryCandidates(this,n);
+-    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
++    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
+   }
+ }
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -509,7 +509,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -699,7 +699,12 @@
+   // Movement competes with object trials. Repeatedly striking/inspecting a familiar
+   // patch cannot block an unfamiliar nearby object or a remembered frontier forever.
+   const targets=objects.filter(o=>distance(o.position,npc.position)>DISCOVERY_RULES.reach&&!availabilityBlocked(npc,'inspect_object',o.id)).map(o=>({o,score:5/(1+Object.entries(d.trials||{}).filter(([key])=>key.startsWith(`${o.id}|`)).reduce((sum,[,t])=>sum+t.attempts,0))-distance(o.position,npc.position)/1500+random(npc)})).sort((a,b)=>b.score-a.score);
+-  for(const target of targets.slice(0,4)){const move=routeTarget(npc,target.o.position);if(move)choices.push({action:move,score:target.score,reason:'I can approach an unfamiliar object within my observed map.'});}
++  const routeOrigins=typeof observeLateOptional==='function'?new WeakMap():null;
++  for(const target of targets.slice(0,4)){const move=routeTarget(npc,target.o.position);if(move){
++    const choice={action:move,score:target.score,reason:'I can approach an unfamiliar object within my observed map.'};
++    choices.push(choice);
++    if(routeOrigins)routeOrigins.set(choice,{objectId:target.o.id,scene:target.o.scene,position:{...target.o.position},observedAt:target.o.observedAt});
++  }}
+   if(npc.scene==='valley'){
+     // Exploration stays local to observed terrain and bounded actions, not the first observation's coordinates.
+     const cells=Object.values(rememberedCells(npc)),candidate=cells.filter(c=>c.walkable&&distance(c,npc.position)>150&&distance(c,npc.position)<900).map(c=>({c,score:(c.visits||0)*-3+random(npc)*8})).sort((a,b)=>b.score-a.score);
+@@ -718,7 +723,27 @@
+   const freeHand=freeHandExplorationChoice(npc);
+   if(freeHand)choices.push(freeHand);
+   const sequence=handlingCuriosity&&preferConnectedSequence(npc,choices);if(sequence)sequence.score+=1; // Supplied feasibility preference, not utility credit.
+-  if(choices.length){const selected=choices.sort((a,b)=>b.score-a.score)[0];if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
++  if(choices.length){let selected=choices.sort((a,b)=>b.score-a.score)[0];
++    // Lab-only late interception: native scores, random draws and authored
++    // sequence/free-hand accounting have already run. Never replace care,
++    // recovery/route intent, held-food sampling, or a connected-sequence choice.
++    const contact=c=>c&&typeof c.action.targetId==='string'&&['inspect_object','strike','grasp','pull'].includes(c.action.type);
++    if(typeof chooseLateOptional==='function'&&selected!==sequence&&selected!==freeHand&&contact(selected)){
++      const index=chooseLateOptional(choices,choices.indexOf(sequence),choices.indexOf(freeHand));
++      const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate))selected=candidate;
++    }
++    // Read-only lab trace. Neither choice identity nor metadata enters the action,
++    // save, scores or random draw stream. Observer sees only detached copies.
++    if(routeOrigins){
++      const routeIndex=observeLateOptional(structuredClone({choices:choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})),selected:choices.indexOf(selected),sequence:choices.indexOf(sequence),freeHand:choices.indexOf(freeHand)}));
++      // Research-only: reorder existing object approaches only. Native wrap
++      // (including movement recovery) still owns the final emitted decision.
++      const alternative=Number.isInteger(routeIndex)&&routeIndex>0&&routeIndex<choices.length?choices[routeIndex]:null;
++      if(alternative&&selected!==sequence&&selected!==freeHand&&alternative!==sequence&&alternative!==freeHand&&routeOrigins.has(selected)&&routeOrigins.has(alternative)&&selected.action.type==='move'&&alternative.action.type==='move')selected=alternative;
++    }
++    if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);
++    return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
+   return wrap({type:'wait',seconds:5},'I am allowing time for changes and sensations before another bounded experiment.');
+   }finally{survivalObserve(closeSurvivalDecision,survivalScope);}
+ }
+--- a/src/motor-audit.js
++++ b/src/motor-audit.js
+@@ -0,0 +1,17 @@
++// Research-only observational module. No input from the observer ever affects
++// actions, routes, senses, body state or the native timeout-memory ledger.
++const observers=new WeakMap(),tracks=new WeakMap();
++const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
++const p=x=>({x:x.x,y:x.y});
++export function bindMotorAudit(npc,fn){if(observers.has(npc)||typeof fn!=='function')throw Error('invalid motor observer');observers.set(npc,fn);}
++export function motorAuditEmit(npc,kind,data){const fn=observers.get(npc);if(fn)fn(structuredClone({kind,actor:npc.id,epoch:npc.epoch,scene:npc.scene,at:npc.elapsed,...data}));}
++export function noteMotorAudit(npc,active,before,target,motion,end,dt,paid){
++ if(!observers.has(npc)||active.request.type!=='move')return;
++ let t=tracks.get(active);if(!t){t={start:active.startedAt,request:structuredClone(active.request),waypoints:[]};tracks.set(active,t);}
++ let w=t.waypoints.at(-1);
++ if(!w||w.index!==active.index){w={index:active.index,target:p(target),origin:p(before),startAt:npc.elapsed-dt,paid:0,wall:0,gross:0,input:0,actual:0,inputToward:0,netToward:0,passiveNet:0,water:0,drift:0,steps:0,minDistance:dist(before,target),maxDistance:dist(before,target)};t.waypoints.push(w);}
++ const d=dist(before,target),post=dist(end,target),ix=motion.inputDx||0,iy=motion.inputDy||0;
++ const net=d-post,inputToward=d>0?(ix*(target.x-before.x)+iy*(target.y-before.y))/d:0;
++ w.paid+=paid;w.wall+=dt;w.gross+=motion.distance||0;w.input+=Math.hypot(ix,iy);w.actual+=dist(before,end);w.inputToward+=inputToward;w.netToward+=net;w.passiveNet+=Math.hypot(end.x-before.x-ix,end.y-before.y-iy);w.water+=motion.waterSeconds||0;w.drift+=motion.driftDistance||0;w.steps++;w.minDistance=Math.min(w.minDistance,post);w.maxDistance=Math.max(w.maxDistance,post);w.finish=p(end);w.endAt=npc.elapsed;
++}
++export function finishMotorAudit(npc,active,event){if(!active||!observers.has(npc)||active.request.type!=='move')return;const t=tracks.get(active);tracks.delete(active);motorAuditEmit(npc,'move-finished',{eventId:event.id,result:event.details.result,request:active.request,start:active.startPosition,finish:npc.position,index:active.index,routeLength:active.route?.length,track:t??null});}
+--- a/src/npc.js
++++ b/src/npc.js
+@@ -1,3 +1,4 @@
++import { noteMotorAudit, finishMotorAudit } from './motor-audit.js';
+ import {observeChangeMemory,finishChangeMemory,interruptChangeMemory} from './change-memory.js';
+ import {observeConnectedSequence,retireConnectedSequence,noteConnectedSequenceRequest,interruptConnectedSequence} from './connected-sequence.js';
+ import {observeMotorRecallSource,retireMotorRecallHistory} from './motor-recall.js';
+@@ -95,6 +96,7 @@
+   finishChangeMemory(npc,active,event.id,result);
+   finishMotorEvidence(npc,active,event);
+   finishTimeoutRouteEvidence(npc,active,event);
++  finishMotorAudit(npc,active,event);
+   recordActionCompletion(npc,active,request,result,event);
+   npc.nextDecisionAt=npc.elapsed+.65;return {eventId:event.id,...result};
+ }
+@@ -499,6 +501,7 @@
+   const exhausted=npc.stamina<15||npc.fatigue>75||npc.energy<15||npc.physiology.sleep.inertiaHours>0,pace=exhausted?BIOLOGY_RULES.exhaustionWalkMultiplier:1;
+   const duration=Math.min(Math.min(dt,Math.max(0,active.expiresAt-(npc.elapsed-dt)))*pace,d/CONFIG.walkSpeed);
+   let moved=0,forward=0,stalled=false;
++  let motorAuditStep=null;
+   if(ozark){
+     const before={...npc.position},mode=active.request.type==='move'?'walk':active.request.type;
+     // Old adapters must not silently ignore payment and propel without funding.
+@@ -525,12 +528,14 @@
+       if(paid>0){recordMotorTrail(npc,active,before,motion);noteTimeoutRoutePaid(npc,active,before,target,paid);}
+       active.forwardProgress+=forward;
+       active.attemptedDistance+=CONFIG.walkSpeed*paid;
++      motorAuditStep={before,motion,paid};
+       if(mode==='swim')active.swimSeconds+=(motion.swimSeconds||0);
+       active.climbSeconds+=(motion.climbSeconds||0);
+       active.fallRiskSeconds+=(motion.fallRiskSeconds||0);
+       if(!paid||!forward)active.passiveDriftSeconds+=(motion.waterSeconds||0);
+     }
+     finishPassive();
++    if(motorAuditStep)noteMotorAudit(npc,active,motorAuditStep.before,target,motorAuditStep.motion,npc.position,dt,motorAuditStep.paid);
+   }else{
+     const paid=fundNpcEffort(npc,duration,1).paidSeconds;
+     if(npc.active===active&&paid>0)noteFoodRunPaid(npc,active,paid);
+--- a/src/timeout-route-evidence.js
++++ b/src/timeout-route-evidence.js
+@@ -1,3 +1,4 @@
++import { motorAuditEmit } from './motor-audit.js';
+ import { NPC_RULES } from './config.js';
+ import { bodySignals } from './interoception.js';
+ import { tileKey } from './perception.js';
+@@ -15,7 +16,9 @@
+     s={scene:npc.scene,epoch:npc.epoch,discovery:npc.discovery,at:npc.elapsed,entries:[]};actors.set(npc,s);
+   }
+   s.at=npc.elapsed;
++  const prior=s.entries;
+   s.entries=s.entries.filter(e=>npc.elapsed>=e.at&&npc.elapsed-e.at<60&&distance(e.origin,npc.position)<=NPC_RULES.tileSize*2&&e.receipts.every(r=>npc.memory.experience.includes(r)&&npc.elapsed>=r.at&&npc.elapsed-r.at<60));
++  for(const e of prior)if(!s.entries.includes(e))motorAuditEmit(npc,'timeout-entry-expired',{key:e.key,entries:e.receipts.map(r=>r.id),age:npc.elapsed-e.at,originDistance:distance(e.origin,npc.position)});
+   return s;
+ }
+ export function noteTimeoutRoutePaid(npc,active,before,target,paid){
+@@ -29,7 +32,18 @@
+   if(!ozarkPersistentWorldAgent(npc)||active?.request.type!=='move')return;
+   const s=state(npc),result=event.details?.result;
+   // Success interrupts a pair. Previously established preferences simply decay.
+-  if(result?.ok){s.entries=s.entries.filter(e=>e.receipts.length===2);return;}
++  if(result?.ok){for(const e of s.entries)if(e.receipts.length!==2)motorAuditEmit(npc,'timeout-entry-cleared-by-success',{key:e.key,entries:e.receipts.map(r=>r.id),eventId:event.id});s.entries=s.entries.filter(e=>e.receipts.length===2);return;}
++  if(result?.code==='ACTION_TIMEOUT'){
++    const reasons=[];
++    if(!w)reasons.push('no-paid-window');
++    else {if(w.index!==active.index||w.scene!==npc.scene||w.epoch!==npc.epoch||w.discovery!==npc.discovery)reasons.push('window-scope');
++      if(w.paid<8)reasons.push('insufficient-paid-window');
++      if(distance(w.origin,w.target)-distance(npc.position,w.target)>NPC_RULES.tileSize/4)reasons.push('meaningful-waypoint-progress');
++      if(tileKey(w.origin)===tileKey(w.target))reasons.push('same-tile');}
++    if(active.expiresAt-active.startedAt<NPC_RULES.maxActionSeconds-.05||npc.elapsed-active.startedAt<NPC_RULES.maxActionSeconds-.05)reasons.push('short-deadline');
++    if(!npc.memory.experience.includes(event))reasons.push('unretained-event');
++    motorAuditEmit(npc,'timeout-evaluated',{eventId:event.id,window:w?{index:w.index,origin:w.origin,target:w.target,paid:w.paid,key:timeoutDirection(w.origin,w.target),progress:distance(w.origin,w.target)-distance(npc.position,w.target)}:null,reasons});
++  }
+   if(result?.code!=='ACTION_TIMEOUT'||!w||w.index!==active.index||w.scene!==npc.scene||w.epoch!==npc.epoch||w.discovery!==npc.discovery||
+     active.expiresAt-active.startedAt<NPC_RULES.maxActionSeconds-.05||npc.elapsed-active.startedAt<NPC_RULES.maxActionSeconds-.05||w.paid<8||
+     distance(w.origin,w.target)-distance(npc.position,w.target)>NPC_RULES.tileSize/4||tileKey(w.origin)===tileKey(w.target)||!npc.memory.experience.includes(event))return;
+@@ -37,6 +51,7 @@
+   const receipts=previous?[previous.receipts.at(-1),event]:[event];
+   s.entries=s.entries.filter(e=>e.key!==key);
+   s.entries.push({key,origin:w.origin,target:w.target,finish:copy(npc.position),at:npc.elapsed,receipts});
++  motorAuditEmit(npc,'timeout-entry-retained',{key,entries:receipts.map(r=>r.id),eventId:event.id});
+   if(s.entries.length>8)s.entries.shift();
+ }
+ export function timeoutRouteBlocks(npc){
+@@ -46,5 +61,6 @@
+     ['overheated','shivering'].includes(body.thermal)||body.thermal.startsWith('dangerously')||
+     npc.memory.experience.some(e=>e.type==='condition'&&e.details?.code==='CONTACT_INJURY'&&e.details.provenance==='experienced contact'&&e.details.scene===npc.scene&&e.at<=npc.elapsed&&npc.elapsed-e.at<60))return null;
+   const keys=s.entries.filter(e=>e.receipts.length===2).map(e=>e.key);
++  if(keys.length)motorAuditEmit(npc,'timeout-block-offered',{keys});
+   return keys.length?new Set(keys):null;
+ }

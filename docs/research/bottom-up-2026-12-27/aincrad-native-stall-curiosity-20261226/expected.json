@@ -1,0 +1,145 @@
+{
+  "checks": 8,
+  "cases": [
+    {
+      "i": 0,
+      "status": "no gate"
+    },
+    {
+      "i": 2,
+      "status": "no gate"
+    },
+    {
+      "i": 4,
+      "status": "changed option",
+      "actor": "mira",
+      "at": 117.31666666666129,
+      "stall": {
+        "eventId": 79,
+        "at": 116.64999999999466,
+        "scene": "valley",
+        "epoch": 0,
+        "target": {
+          "x": -6000,
+          "y": 7280
+        },
+        "origin": {
+          "x": -5917.002904013551,
+          "y": 7278.8443039564
+        },
+        "finish": {
+          "x": -5920.790744821821,
+          "y": 7263.654471793988
+        },
+        "key": "-74,91>-75,91"
+      },
+      "active": {
+        "actor": "mira",
+        "action": {
+          "type": "swim",
+          "target": {
+            "x": -6000,
+            "y": 7280
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 3.1166666666664895,
+          "distance": 96.9511095490194
+        },
+        "endAt": 120.43333333332778,
+        "net": 93.41883758794553,
+        "towardStall": 93.01087173669013,
+        "left": 3.6675607348595225
+      },
+      "shadow": {
+        "actor": "mira",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -6080,
+            "y": 6960
+          }
+        },
+        "result": {
+          "ok": false,
+          "code": "ACTION_TIMEOUT",
+          "durationSeconds": 12.000000000000426,
+          "distance": 306.50975179174554
+        },
+        "endAt": 129.31666666666172,
+        "net": 19.049383967468554,
+        "towardStall": 16.6042735631641,
+        "left": 80.07415890838556
+      },
+      "laterActive": [
+        {
+          "at": 120.43333333332778,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -6000,
+              "y": 7280
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 3.1166666666664895,
+            "distance": 96.9511095490194
+          }
+        },
+        {
+          "at": 125.71666666666081,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -6080,
+              "y": 7360
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 4.616666666666404,
+            "distance": 132.9166701270594
+          }
+        },
+        {
+          "at": 130.9833333333297,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -6160,
+              "y": 7440
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 4.600000000002268,
+            "distance": 132.43333333301126
+          }
+        },
+        {
+          "at": 134.8999999999995,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -6240,
+              "y": 7520
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 3.2666666666692663,
+            "distance": 140.11181543537063
+          }
+        }
+      ],
+      "laterShadow": []
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "checks": 15,
+  "summary": [
+    {
+      "i": 2,
+      "mode": "active",
+      "counts": {
+        "moves": 7,
+        "timeouts": 1,
+        "accepted": 1,
+        "pairs": 0,
+        "blockQueries": 0
+      },
+      "reasons": {},
+      "gate": {
+        "actor": "aster",
+        "at": 163.3000000000221,
+        "eventId": 131,
+        "code": "ACTION_TIMEOUT",
+        "actualDistance": 348.7933236853179,
+        "qualitative": {
+          "progress": "limited",
+          "resistance": "resisted",
+          "wetness": "wetter",
+          "effort": "rising",
+          "footing": "shallow-water",
+          "traversal": "wading"
+        },
+        "source": "object:601",
+        "waypoints": [
+          {
+            "index": 0,
+            "target": {
+              "x": -1280,
+              "y": 3840
+            },
+            "origin": {
+              "x": -1199.9976008284123,
+              "y": 3842.5367081099425
+            },
+            "startAt": 163.3000000000221,
+            "paid": 0.733333333333334,
+            "wall": 0.733333333333334,
+            "gross": 77.89193606438438,
+            "input": 81.9999999999989,
+            "actual": 77.89193606438438,
+            "inputToward": 81.99999999999889,
+            "netToward": 77.67456192837794,
+            "passiveNet": 5.717584189128071,
+            "water": 0.5416666666666667,
+            "drift": 5.717584189128071,
+            "steps": 44,
+            "minDistance": 2.3680439840054173,
+            "maxDistance": 80.04260591238338,
+            "finish": {
+              "x": -1277.7597537537006,
+              "y": 3839.232582860417
+            },
+            "endAt": 164.033333333356
+          },
+          {
+            "index": 1,
+            "target": {
+              "x": -1360,
+              "y": 3840
+            },
+            "origin": {
+              "x": -1277.5233441292041,
+              "y": 3838.9961732359207
+            },
+            "startAt": 164.0500000000227,
+            "paid": 11.249999999990601,
+            "wall": 11.250000000000139,
+            "gross": 270.9013876209332,
+            "input": 361.70038968710617,
+            "actual": 270.9013876207479,
+            "inputToward": 258.0004936689587,
+            "netToward": 2.4655705630301696,
+            "passiveNet": 309.32965152948907,
+            "water": 11.249999999990601,
+            "drift": 309.3296515292256,
+            "steps": 675,
+            "minDistance": 66.48761816386194,
+            "maxDistance": 82.48276445295689,
+            "finish": {
+              "x": -1281.6037419419904,
+              "y": 3823.9757046794534
+            },
+            "endAt": 175.30000000003164
+          }
+        ],
+        "timeout": {
+          "kind": "timeout-evaluated",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 175.30000000003164,
+          "eventId": 131,
+          "window": {
+            "index": 1,
+            "origin": {
+              "x": -1277.5233441292041,
+              "y": 3838.9961732359207
+            },
+            "target": {
+              "x": -1360,
+              "y": 3840
+            },
+            "paid": 11.249999999990601,
+            "key": "-16,48>-17,48",
+            "progress": 2.4655705630301696
+          },
+          "reasons": []
+        }
+      },
+      "retained": [
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 175.30000000003164,
+          "key": "-16,48>-17,48",
+          "entries": [
+            131
+          ],
+          "eventId": 131
+        }
+      ],
+      "expired": []
+    },
+    {
+      "i": 2,
+      "mode": "shadow",
+      "counts": {
+        "moves": 7,
+        "timeouts": 0,
+        "accepted": 0,
+        "pairs": 0,
+        "blockQueries": 0
+      },
+      "reasons": {},
+      "gate": {
+        "actor": "aster",
+        "at": 163.3000000000221,
+        "eventId": 131,
+        "code": "ARRIVED",
+        "actualDistance": 317.2075143098261,
+        "qualitative": {
+          "progress": "steady",
+          "resistance": "free",
+          "wetness": "wetter",
+          "effort": "rising",
+          "footing": "dry-ground",
+          "traversal": "wading"
+        },
+        "source": "object:605",
+        "waypoints": [
+          {
+            "index": 0,
+            "target": {
+              "x": -1280,
+              "y": 3840
+            },
+            "origin": {
+              "x": -1199.9976008284123,
+              "y": 3842.5367081099425
+            },
+            "startAt": 163.3000000000221,
+            "paid": 0.733333333333334,
+            "wall": 0.733333333333334,
+            "gross": 77.89193606438438,
+            "input": 81.9999999999989,
+            "actual": 77.89193606438438,
+            "inputToward": 81.99999999999889,
+            "netToward": 77.67456192837794,
+            "passiveNet": 5.717584189128071,
+            "water": 0.5416666666666667,
+            "drift": 5.717584189128071,
+            "steps": 44,
+            "minDistance": 2.3680439840054173,
+            "maxDistance": 80.04260591238338,
+            "finish": {
+              "x": -1277.7597537537006,
+              "y": 3839.232582860417
+            },
+            "endAt": 164.033333333356
+          },
+          {
+            "index": 1,
+            "target": {
+              "x": -1280,
+              "y": 3920
+            },
+            "origin": {
+              "x": -1277.5233441292041,
+              "y": 3838.9961732359207
+            },
+            "startAt": 164.0500000000227,
+            "paid": 0.7500000000000007,
+            "wall": 0.7500000000000007,
+            "gross": 79.31557824545915,
+            "input": 83.18750000000082,
+            "actual": 79.31557824545915,
+            "inputToward": 83.18750000000082,
+            "netToward": 79.12512253369532,
+            "passiveNet": 5.445680358444812,
+            "water": 0.5583333333333333,
+            "drift": 5.44568035844481,
+            "steps": 45,
+            "minDistance": 1.9165567105511179,
+            "maxDistance": 81.04167924424645,
+            "finish": {
+              "x": -1279.8297568819828,
+              "y": 3918.0910194067183
+            },
+            "endAt": 164.8000000000233
+          },
+          {
+            "index": 2,
+            "target": {
+              "x": -1280,
+              "y": 4000
+            },
+            "origin": {
+              "x": -1279.8297568819828,
+              "y": 3918.0910194067183
+            },
+            "startAt": 164.81666666668997,
+            "paid": 0.5333333333333333,
+            "wall": 0.5333333333333333,
+            "gross": 79.9999999999955,
+            "input": 79.9999999999955,
+            "actual": 79.9999999999955,
+            "inputToward": 79.9999999999955,
+            "netToward": 79.99999999999551,
+            "passiveNet": 0,
+            "water": 0,
+            "drift": 0,
+            "steps": 32,
+            "minDistance": 1.9091575133731211,
+            "maxDistance": 81.90915751336865,
+            "finish": {
+              "x": -1279.996031934185,
+              "y": 3998.090846610321
+            },
+            "endAt": 165.35000000002373
+          },
+          {
+            "index": 3,
+            "target": {
+              "x": -1280,
+              "y": 4080
+            },
+            "origin": {
+              "x": -1279.996031934185,
+              "y": 3998.090846610321
+            },
+            "startAt": 165.3666666666904,
+            "paid": 0.5333333333333333,
+            "wall": 0.5333333333333333,
+            "gross": 79.99999999998667,
+            "input": 79.99999999998667,
+            "actual": 79.99999999998667,
+            "inputToward": 79.99999999998667,
+            "netToward": 79.9999999999867,
+            "passiveNet": 0,
+            "water": 0,
+            "drift": 0,
+            "steps": 32,
+            "minDistance": 1.9091534858082213,
+            "maxDistance": 81.90915348579489,
+            "finish": {
+              "x": -1279.9999075115986,
+              "y": 4078.090846516432
+            },
+            "endAt": 165.90000000002416
+          }
+        ],
+        "timeout": null
+      },
+      "retained": [],
+      "expired": []
+    },
+    {
+      "i": 4,
+      "mode": "active",
+      "counts": {
+        "moves": 36,
+        "timeouts": 6,
+        "accepted": 6,
+        "pairs": 3,
+        "blockQueries": 34
+      },
+      "reasons": {},
+      "gate": {
+        "actor": "aster",
+        "at": 107.61666666666184,
+        "eventId": 97,
+        "code": "ACTION_TIMEOUT",
+        "actualDistance": 356.28497389249026,
+        "qualitative": {
+          "progress": "limited",
+          "resistance": "resisted",
+          "wetness": "steady",
+          "effort": "rising",
+          "footing": "shallow-water",
+          "traversal": "wading"
+        },
+        "source": "object:525",
+        "waypoints": [
+          {
+            "index": 0,
+            "target": {
+              "x": -5920,
+              "y": 7280
+            },
+            "origin": {
+              "x": -5856.157433952115,
+              "y": 7198.7106220378455
+            },
+            "startAt": 107.61666666666184,
+            "paid": 1.3666666666666667,
+            "wall": 1.3666666666666667,
+            "gross": 101.07523368845004,
+            "input": 133.24999999999824,
+            "actual": 101.07523368845004,
+            "inputToward": 133.24999999999824,
+            "netToward": 101.02409528492235,
+            "passiveNet": 32.37273548518577,
+            "water": 1.3666666666666667,
+            "drift": 32.37273548518577,
+            "steps": 82,
+            "minDistance": 2.3385488813942974,
+            "maxDistance": 103.36264416631663,
+            "finish": {
+              "x": -5918.406341862962,
+              "y": 7278.28854897443
+            },
+            "endAt": 108.98333333332843
+          },
+          {
+            "index": 1,
+            "target": {
+              "x": -6000,
+              "y": 7280
+            },
+            "origin": {
+              "x": -5918.162509335821,
+              "y": 7278.044716447289
+            },
+            "startAt": 108.9999999999951,
+            "paid": 10.616666666666774,
+            "wall": 10.633333333333441,
+            "gross": 255.20974020404034,
+            "input": 341.0997718831474,
+            "actual": 255.6710883986123,
+            "inputToward": 243.18970933160318,
+            "netToward": 1.5989248548246167,
+            "passiveNet": 292.42063194215484,
+            "water": 10.616666666667456,
+            "drift": 291.9592837475829,
+            "steps": 638,
+            "minDistance": 66.79569149448339,
+            "maxDistance": 81.86084541452732,
+            "finish": {
+              "x": -5921.421336284257,
+              "y": 7263.648562736558
+            },
+            "endAt": 119.63333333332783
+          }
+        ],
+        "timeout": {
+          "kind": "timeout-evaluated",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 119.63333333332783,
+          "eventId": 97,
+          "window": {
+            "index": 1,
+            "origin": {
+              "x": -5918.162509335821,
+              "y": 7278.044716447289
+            },
+            "target": {
+              "x": -6000,
+              "y": 7280
+            },
+            "paid": 10.616666666666774,
+            "key": "-74,91>-75,91",
+            "progress": 1.5989248548246167
+          },
+          "reasons": []
+        }
+      },
+      "retained": [
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 104.2833333333287,
+          "key": "-74,91>-75,91",
+          "entries": [
+            86
+          ],
+          "eventId": 86
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 116.64999999999466,
+          "key": "-74,91>-75,91",
+          "entries": [
+            79
+          ],
+          "eventId": 79
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 119.63333333332783,
+          "key": "-74,91>-75,91",
+          "entries": [
+            86,
+            97
+          ],
+          "eventId": 97
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 129.31666666666172,
+          "key": "-74,91>-75,91",
+          "entries": [
+            79,
+            81
+          ],
+          "eventId": 81
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 153.8333333333479,
+          "key": "-71,88>-72,88",
+          "entries": [
+            103
+          ],
+          "eventId": 103
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 166.48333333335796,
+          "key": "-71,88>-72,88",
+          "entries": [
+            103,
+            105
+          ],
+          "eventId": 105
+        }
+      ],
+      "expired": [
+        {
+          "kind": "timeout-entry-expired",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 136.3166666666673,
+          "key": "-74,91>-75,91",
+          "entries": [
+            79,
+            81
+          ],
+          "age": 7.000000000005571,
+          "originDistance": 175.4279245899054
+        },
+        {
+          "kind": "timeout-entry-expired",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 164.86666666669,
+          "key": "-74,91>-75,91",
+          "entries": [
+            86,
+            97
+          ],
+          "age": 45.23333333336218,
+          "originDistance": 139.30805093374897
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "mode": "shadow",
+      "counts": {
+        "moves": 36,
+        "timeouts": 6,
+        "accepted": 6,
+        "pairs": 3,
+        "blockQueries": 34
+      },
+      "reasons": {},
+      "gate": {
+        "actor": "aster",
+        "at": 107.61666666666184,
+        "eventId": 97,
+        "code": "ACTION_TIMEOUT",
+        "actualDistance": 356.28497389249026,
+        "qualitative": {
+          "progress": "limited",
+          "resistance": "resisted",
+          "wetness": "steady",
+          "effort": "rising",
+          "footing": "shallow-water",
+          "traversal": "wading"
+        },
+        "source": "object:532",
+        "waypoints": [
+          {
+            "index": 0,
+            "target": {
+              "x": -5920,
+              "y": 7280
+            },
+            "origin": {
+              "x": -5856.157433952115,
+              "y": 7198.7106220378455
+            },
+            "startAt": 107.61666666666184,
+            "paid": 1.3666666666666667,
+            "wall": 1.3666666666666667,
+            "gross": 101.07523368845004,
+            "input": 133.24999999999824,
+            "actual": 101.07523368845004,
+            "inputToward": 133.24999999999824,
+            "netToward": 101.02409528492235,
+            "passiveNet": 32.37273548518577,
+            "water": 1.3666666666666667,
+            "drift": 32.37273548518577,
+            "steps": 82,
+            "minDistance": 2.3385488813942974,
+            "maxDistance": 103.36264416631663,
+            "finish": {
+              "x": -5918.406341862962,
+              "y": 7278.28854897443
+            },
+            "endAt": 108.98333333332843
+          },
+          {
+            "index": 1,
+            "target": {
+              "x": -6000,
+              "y": 7280
+            },
+            "origin": {
+              "x": -5918.162509335821,
+              "y": 7278.044716447289
+            },
+            "startAt": 108.9999999999951,
+            "paid": 10.616666666666774,
+            "wall": 10.633333333333441,
+            "gross": 255.20974020404034,
+            "input": 341.0997718831474,
+            "actual": 255.6710883986123,
+            "inputToward": 243.18970933160318,
+            "netToward": 1.5989248548246167,
+            "passiveNet": 292.42063194215484,
+            "water": 10.616666666667456,
+            "drift": 291.9592837475829,
+            "steps": 638,
+            "minDistance": 66.79569149448339,
+            "maxDistance": 81.86084541452732,
+            "finish": {
+              "x": -5921.421336284257,
+              "y": 7263.648562736558
+            },
+            "endAt": 119.63333333332783
+          }
+        ],
+        "timeout": {
+          "kind": "timeout-evaluated",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 119.63333333332783,
+          "eventId": 97,
+          "window": {
+            "index": 1,
+            "origin": {
+              "x": -5918.162509335821,
+              "y": 7278.044716447289
+            },
+            "target": {
+              "x": -6000,
+              "y": 7280
+            },
+            "paid": 10.616666666666774,
+            "key": "-74,91>-75,91",
+            "progress": 1.5989248548246167
+          },
+          "reasons": []
+        }
+      },
+      "retained": [
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 104.2833333333287,
+          "key": "-74,91>-75,91",
+          "entries": [
+            86
+          ],
+          "eventId": 86
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 116.64999999999466,
+          "key": "-74,91>-75,91",
+          "entries": [
+            79
+          ],
+          "eventId": 79
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 119.63333333332783,
+          "key": "-74,91>-75,91",
+          "entries": [
+            86,
+            97
+          ],
+          "eventId": 97
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 129.31666666666172,
+          "key": "-74,91>-75,91",
+          "entries": [
+            79,
+            81
+          ],
+          "eventId": 81
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 153.8333333333479,
+          "key": "-71,88>-72,88",
+          "entries": [
+            103
+          ],
+          "eventId": 103
+        },
+        {
+          "kind": "timeout-entry-retained",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 166.48333333335796,
+          "key": "-71,88>-72,88",
+          "entries": [
+            103,
+            105
+          ],
+          "eventId": 105
+        }
+      ],
+      "expired": [
+        {
+          "kind": "timeout-entry-expired",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 136.3166666666673,
+          "key": "-74,91>-75,91",
+          "entries": [
+            79,
+            81
+          ],
+          "age": 7.000000000005571,
+          "originDistance": 175.4279245899054
+        },
+        {
+          "kind": "timeout-entry-expired",
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 164.86666666669,
+          "key": "-74,91>-75,91",
+          "entries": [
+            86,
+            97
+          ],
+          "age": 45.23333333336218,
+          "originDistance": 139.30805093374897
+        }
+      ]
+    },
+    {
+      "i": 0,
+      "mode": "active",
+      "counts": {
+        "moves": 8,
+        "timeouts": 1,
+        "accepted": 0,
+        "pairs": 0,
+        "blockQueries": 0
+      },
+      "reasons": {
+        "meaningful-waypoint-progress": 1
+      },
+      "gate": {
+        "actor": "aster",
+        "at": 81.58333333332999,
+        "eventId": 64,
+        "code": "ARRIVED",
+        "actualDistance": 154.9999999999931,
+        "qualitative": {
+          "progress": "steady",
+          "resistance": "free",
+          "wetness": "steady",
+          "effort": "rising",
+          "footing": "dry-ground",
+          "traversal": "walking"
+        },
+        "source": "object:566",
+        "waypoints": [
+          {
+            "index": 0,
+            "target": {
+              "x": 240,
+              "y": -1840
+            },
+            "origin": {
+              "x": 239.92298677916767,
+              "y": -1762.4595322370963
+            },
+            "startAt": 81.58333333332999,
+            "paid": 0.49999999999999994,
+            "wall": 0.49999999999999994,
+            "gross": 74.99999999999673,
+            "input": 74.99999999999673,
+            "actual": 74.99999999999673,
+            "inputToward": 74.99999999999675,
+            "netToward": 74.99999999999672,
+            "passiveNet": 0,
+            "water": 0,
+            "drift": 0,
+            "steps": 30,
+            "minDistance": 2.5405060076770702,
+            "maxDistance": 77.5405060076738,
+            "finish": {
+              "x": 239.99747676975215,
+              "y": -1837.4594952453592
+            },
+            "endAt": 82.08333333332996
+          },
+          {
+            "index": 1,
+            "target": {
+              "x": 240,
+              "y": -1920
+            },
+            "origin": {
+              "x": 239.99747676975215,
+              "y": -1837.4594952453592
+            },
+            "startAt": 82.09999999999663,
+            "paid": 0.5333333333333333,
+            "wall": 0.5333333333333333,
+            "gross": 79.99999999999619,
+            "input": 79.99999999999619,
+            "actual": 79.99999999999619,
+            "inputToward": 79.99999999999619,
+            "netToward": 79.99999999999619,
+            "passiveNet": 0,
+            "water": 0,
+            "drift": 0,
+            "steps": 32,
+            "minDistance": 2.5405047932117,
+            "maxDistance": 82.54050479320784,
+            "finish": {
+              "x": 239.9999223377837,
+              "y": -1917.4594952079754
+            },
+            "endAt": 82.63333333332993
+          }
+        ],
+        "timeout": null
+      },
+      "retained": [],
+      "expired": []
+    }
+  ]
+}

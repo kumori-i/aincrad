@@ -1,0 +1,660 @@
+{
+  "checks": 42,
+  "reasons": {
+    "native-already-explores": 6,
+    "known-same-source": 33,
+    "known-reuse": 6,
+    "native-already-supported": 3,
+    "known-score-gap": 9,
+    "curiosity": 8,
+    "no-open-question": 12,
+    "no-curiosity-alternative": 4
+  },
+  "cases": [
+    {
+      "i": 0,
+      "law": "reversed",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 2,
+      "contradictions": [],
+      "opportunities": 0,
+      "stats": {
+        "optional": 59,
+        "withMemory": 0,
+        "reasons": {}
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    },
+    {
+      "i": 0,
+      "law": "stable",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 4,
+      "contradictions": [],
+      "opportunities": 0,
+      "stats": {
+        "optional": 82,
+        "withMemory": 0,
+        "reasons": {}
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    },
+    {
+      "i": 1,
+      "law": "reversed",
+      "knownBeforeSwitch": 2,
+      "afterSwitch": 4,
+      "contradictions": [
+        {
+          "actor": "mira",
+          "at": 74.2833333333304,
+          "verb": "strike",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "source": "object:527",
+          "prior": {
+            "priorEvent": 42,
+            "priorTarget": "object:528"
+          }
+        }
+      ],
+      "opportunities": 2,
+      "stats": {
+        "optional": 79,
+        "withMemory": 22,
+        "reasons": {
+          "native-already-explores": 1,
+          "known-same-source": 15,
+          "known-reuse": 2,
+          "native-already-supported": 2,
+          "known-score-gap": 2
+        }
+      },
+      "first": {
+        "t": 7306,
+        "actor": "mira",
+        "at": 121.76666666666104,
+        "proposal": {
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:532"
+            },
+            "score": 10.478867226745933,
+            "index": 0
+          },
+          "candidate": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:526"
+            },
+            "score": 9.323718533851206,
+            "index": 5
+          },
+          "gap": 1.155148692894727,
+          "question": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "strike",
+            "source": "object:527",
+            "event": 62,
+            "prior": 42,
+            "at": 74.2833333333304
+          },
+          "evidence": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 28,
+            "event": 66,
+            "at": 79.94999999999675,
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "pull",
+            "target": "object:527",
+            "kind": "change",
+            "paidSeconds": 4.999999999999988,
+            "wallSeconds": 4.999999999999716,
+            "successor": "object:725"
+          },
+          "kind": "known-reuse"
+        },
+        "previouslyTried": false
+      },
+      "status": "verified physical result",
+      "kind": "known-reuse",
+      "previous": {
+        "actor": "mira",
+        "start": 53.966666666664885,
+        "end": 57.88333333333133,
+        "event": 42,
+        "request": {
+          "type": "strike",
+          "targetId": "object:528"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 3.9122129641012853,
+          "resultObjectId": "object:723"
+        },
+        "outcome": "change"
+      },
+      "contrary": {
+        "actor": "mira",
+        "start": 70.44999999999729,
+        "end": 74.2833333333304,
+        "event": 62,
+        "request": {
+          "type": "strike",
+          "targetId": "object:527"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 3.8287073524647273
+        },
+        "outcome": "unchanged"
+      },
+      "newMethod": {
+        "actor": "mira",
+        "start": 74.94999999999703,
+        "end": 79.94999999999675,
+        "event": 66,
+        "request": {
+          "type": "pull",
+          "targetId": "object:527"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 4.999999999999988,
+          "resultObjectId": "object:725"
+        },
+        "outcome": "change"
+      },
+      "active": {
+        "actor": "mira",
+        "start": 121.76666666666104,
+        "end": 126.66666666666076,
+        "event": 99,
+        "request": {
+          "type": "pull",
+          "targetId": "object:526"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 4.890266205126607,
+          "resultObjectId": "object:726"
+        },
+        "outcome": "change"
+      },
+      "withheld": {
+        "actor": "mira",
+        "start": 121.76666666666104,
+        "end": 123.33333333332762,
+        "event": 99,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:532"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.560797352672158
+        },
+        "outcome": "unchanged"
+      },
+      "activeFirst": {
+        "actor": "mira",
+        "start": 121.76666666666104,
+        "end": 126.66666666666076,
+        "event": 99,
+        "request": {
+          "type": "pull",
+          "targetId": "object:526"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 4.890266205126607,
+          "resultObjectId": "object:726"
+        },
+        "outcome": "change"
+      },
+      "withheldFirst": {
+        "actor": "mira",
+        "start": 172.33333333336262,
+        "end": 177.13333333336644,
+        "event": 140,
+        "request": {
+          "type": "pull",
+          "targetId": "object:526"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 4.785884190580909,
+          "resultObjectId": "object:727"
+        },
+        "outcome": "change"
+      },
+      "delta": 50.46666666670568,
+      "controlCensored": false
+    },
+    {
+      "i": 1,
+      "law": "stable",
+      "knownBeforeSwitch": 2,
+      "afterSwitch": 4,
+      "contradictions": [],
+      "opportunities": 0,
+      "stats": {
+        "optional": 65,
+        "withMemory": 0,
+        "reasons": {}
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    },
+    {
+      "i": 2,
+      "law": "reversed",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 2,
+      "contradictions": [
+        {
+          "actor": "mira",
+          "at": 106.16666666666192,
+          "verb": "strike",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "source": "object:599",
+          "prior": {
+            "priorEvent": 15,
+            "priorTarget": "object:303"
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 106.86666666666189,
+          "verb": "strike",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "source": "object:599",
+          "prior": {
+            "priorEvent": 44,
+            "priorTarget": "object:598"
+          }
+        }
+      ],
+      "opportunities": 5,
+      "stats": {
+        "optional": 83,
+        "withMemory": 34,
+        "reasons": {
+          "native-already-explores": 3,
+          "known-same-source": 9,
+          "curiosity": 4,
+          "no-open-question": 6,
+          "known-score-gap": 7,
+          "known-reuse": 4,
+          "native-already-supported": 1
+        }
+      },
+      "first": {
+        "t": 7441,
+        "actor": "aster",
+        "at": 124.01666666666091,
+        "proposal": {
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:722"
+            },
+            "score": 10.244424880016595,
+            "index": 0
+          },
+          "candidate": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:599"
+            },
+            "score": 9.18508693529293,
+            "index": 8
+          },
+          "gap": 1.0593379447236657,
+          "question": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "strike",
+            "source": "object:599",
+            "event": 89,
+            "prior": 44,
+            "at": 106.86666666666189,
+            "expires": 13,
+            "deadline": 126.86666666666189,
+            "tried": [
+              "inspect_object"
+            ]
+          },
+          "kind": "curiosity"
+        },
+        "previouslyTried": true
+      },
+      "status": "changed choice without verified result",
+      "kind": "curiosity",
+      "previous": {
+        "actor": "aster",
+        "start": 41.24999999999894,
+        "end": 45.249999999998714,
+        "event": 44,
+        "request": {
+          "type": "strike",
+          "targetId": "object:598"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 3.9999999999999907,
+          "resultObjectId": "object:723"
+        },
+        "outcome": "change"
+      },
+      "contrary": {
+        "actor": "aster",
+        "start": 103.18333333332876,
+        "end": 106.86666666666189,
+        "event": 89,
+        "request": {
+          "type": "strike",
+          "targetId": "object:599"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 3.6737153555403674
+        },
+        "outcome": "unchanged"
+      },
+      "newMethod": null,
+      "active": {
+        "actor": "aster",
+        "start": 124.01666666666091,
+        "end": 126.46666666666077,
+        "event": 102,
+        "request": {
+          "type": "grasp",
+          "targetId": "object:599"
+        },
+        "result": {
+          "ok": false,
+          "code": "object_still_attached",
+          "durationSeconds": 2.4451331025633034
+        },
+        "outcome": "unchanged"
+      },
+      "withheld": {
+        "actor": "aster",
+        "start": 124.01666666666091,
+        "end": 125.4833333333275,
+        "event": 102,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:722"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.4573293464081942
+        },
+        "outcome": "unchanged"
+      },
+      "activeFirst": null,
+      "withheldFirst": null,
+      "delta": null,
+      "controlCensored": true
+    },
+    {
+      "i": 2,
+      "law": "stable",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 3,
+      "contradictions": [],
+      "opportunities": 0,
+      "stats": {
+        "optional": 87,
+        "withMemory": 0,
+        "reasons": {}
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    },
+    {
+      "i": 3,
+      "law": "reversed",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 0,
+      "contradictions": [
+        {
+          "actor": "aster",
+          "at": 75.23333333333035,
+          "verb": "strike",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "source": "object:366",
+          "prior": {
+            "priorEvent": 14,
+            "priorTarget": "object:366"
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 85.4166666666631,
+          "verb": "strike",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "source": "object:365",
+          "prior": {
+            "priorEvent": 25,
+            "priorTarget": "object:365"
+          }
+        },
+        {
+          "actor": "mira",
+          "at": 95.5333333333292,
+          "verb": "strike",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "source": "object:366",
+          "prior": {
+            "priorEvent": 33,
+            "priorTarget": "object:366"
+          }
+        }
+      ],
+      "opportunities": 4,
+      "stats": {
+        "optional": 56,
+        "withMemory": 16,
+        "reasons": {
+          "curiosity": 4,
+          "native-already-explores": 2,
+          "no-curiosity-alternative": 4,
+          "no-open-question": 6
+        }
+      },
+      "first": {
+        "t": 4554,
+        "actor": "aster",
+        "at": 75.89999999999698,
+        "proposal": {
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:365"
+            },
+            "score": 4.194718131702393,
+            "index": 0
+          },
+          "candidate": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:366"
+            },
+            "score": 4.191623141197487,
+            "index": 1
+          },
+          "gap": 0.0030949905049055815,
+          "question": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "verb": "strike",
+            "source": "object:366",
+            "event": 65,
+            "prior": 14,
+            "at": 75.23333333333035,
+            "expires": 18,
+            "deadline": 95.23333333333035,
+            "tried": []
+          },
+          "kind": "curiosity"
+        },
+        "previouslyTried": true
+      },
+      "status": "changed choice without verified result",
+      "kind": "curiosity",
+      "previous": {
+        "actor": "aster",
+        "start": 9.1166666666667,
+        "end": 13.116666666666898,
+        "event": 14,
+        "request": {
+          "type": "strike",
+          "targetId": "object:366"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "durationSeconds": 3.9999999999999907,
+          "resultObjectId": "object:721"
+        },
+        "outcome": "change"
+      },
+      "contrary": {
+        "actor": "aster",
+        "start": 71.54999999999723,
+        "end": 75.23333333333035,
+        "event": 65,
+        "request": {
+          "type": "strike",
+          "targetId": "object:366"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 3.6737153555403674
+        },
+        "outcome": "unchanged"
+      },
+      "newMethod": null,
+      "active": {
+        "actor": "aster",
+        "start": 75.89999999999698,
+        "end": 77.53333333333022,
+        "event": 67,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:366"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.620828634287838
+        },
+        "outcome": "unchanged"
+      },
+      "withheld": {
+        "actor": "aster",
+        "start": 75.89999999999698,
+        "end": 77.53333333333022,
+        "event": 67,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:365"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.620828634287838
+        },
+        "outcome": "unchanged"
+      },
+      "activeFirst": null,
+      "withheldFirst": null,
+      "delta": null,
+      "controlCensored": true
+    },
+    {
+      "i": 3,
+      "law": "stable",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 4,
+      "contradictions": [],
+      "opportunities": 0,
+      "stats": {
+        "optional": 83,
+        "withMemory": 0,
+        "reasons": {}
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    },
+    {
+      "i": 4,
+      "law": "reversed",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 3,
+      "contradictions": [
+        {
+          "actor": "mira",
+          "at": 140.98333333333767,
+          "verb": "strike",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "source": "object:526",
+          "prior": {
+            "priorEvent": 8,
+            "priorTarget": "object:367"
+          }
+        }
+      ],
+      "opportunities": 0,
+      "stats": {
+        "optional": 62,
+        "withMemory": 9,
+        "reasons": {
+          "known-same-source": 9
+        }
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    },
+    {
+      "i": 4,
+      "law": "stable",
+      "knownBeforeSwitch": 3,
+      "afterSwitch": 3,
+      "contradictions": [],
+      "opportunities": 0,
+      "stats": {
+        "optional": 71,
+        "withMemory": 0,
+        "reasons": {}
+      },
+      "first": null,
+      "status": "no eligible intervention"
+    }
+  ]
+}
