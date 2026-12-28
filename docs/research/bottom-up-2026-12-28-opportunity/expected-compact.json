@@ -1,0 +1,497 @@
+{
+  "totals": {
+    "menus": 851,
+    "choice:move": 84,
+    "outcome:noncontact": 84,
+    "body-allowed": 849,
+    "approach-alternative": 602,
+    "allowed-approach-alternative": 602,
+    "choice:inspect_object": 194,
+    "outcome:unchanged": 379,
+    "local-with-approach": 549,
+    "local-with-approach:unchanged": 277,
+    "choice:pull": 111,
+    "outcome:change": 44,
+    "local-with-approach:change": 33,
+    "choice:release": 58,
+    "outcome:unproven-success": 186,
+    "local-with-approach:unproven-success": 135,
+    "choice:grasp": 113,
+    "exact-synchronous-rejection": 125,
+    "choice:catch": 80,
+    "outcome:unpaid-or-duration-unknown-rejection": 125,
+    "local-with-approach:unpaid-or-duration-unknown-rejection": 83,
+    "catch-out-of-reach": 2,
+    "choice:strike": 145,
+    "outcome:unproven-paid-failure": 24,
+    "local-with-approach:unproven-paid-failure": 16,
+    "choice:sample": 64,
+    "outcome:incomplete": 7,
+    "local-with-approach:incomplete": 5,
+    "repeated-paid-prior": 14,
+    "non-native-match": 2
+  },
+  "sites": [
+    {
+      "dir": "social",
+      "i": 0,
+      "stats": {
+        "menus": 97,
+        "choice:move": 7,
+        "outcome:noncontact": 7,
+        "body-allowed": 97,
+        "approach-alternative": 95,
+        "allowed-approach-alternative": 95,
+        "choice:inspect_object": 22,
+        "outcome:unchanged": 47,
+        "local-with-approach": 90,
+        "local-with-approach:unchanged": 47,
+        "choice:pull": 15,
+        "outcome:change": 7,
+        "local-with-approach:change": 7,
+        "choice:release": 6,
+        "outcome:unproven-success": 23,
+        "local-with-approach:unproven-success": 23,
+        "choice:grasp": 14,
+        "exact-synchronous-rejection": 10,
+        "choice:catch": 9,
+        "outcome:unpaid-or-duration-unknown-rejection": 10,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 10,
+        "catch-out-of-reach": 1,
+        "choice:strike": 15,
+        "outcome:unproven-paid-failure": 2,
+        "local-with-approach:unproven-paid-failure": 2,
+        "choice:sample": 9,
+        "outcome:incomplete": 1,
+        "local-with-approach:incomplete": 1
+      }
+    },
+    {
+      "dir": "social",
+      "i": 1,
+      "stats": {
+        "menus": 89,
+        "choice:move": 9,
+        "outcome:noncontact": 9,
+        "body-allowed": 89,
+        "approach-alternative": 88,
+        "allowed-approach-alternative": 88,
+        "choice:pull": 12,
+        "outcome:change": 4,
+        "local-with-approach": 80,
+        "local-with-approach:change": 4,
+        "choice:inspect_object": 20,
+        "outcome:unchanged": 40,
+        "local-with-approach:unchanged": 40,
+        "outcome:unproven-success": 20,
+        "local-with-approach:unproven-success": 20,
+        "choice:release": 7,
+        "choice:strike": 13,
+        "choice:grasp": 11,
+        "exact-synchronous-rejection": 15,
+        "choice:catch": 12,
+        "outcome:unpaid-or-duration-unknown-rejection": 15,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 15,
+        "outcome:unproven-paid-failure": 1,
+        "local-with-approach:unproven-paid-failure": 1,
+        "choice:sample": 5
+      }
+    },
+    {
+      "dir": "social",
+      "i": 2,
+      "stats": {
+        "menus": 102,
+        "choice:move": 7,
+        "outcome:noncontact": 7,
+        "body-allowed": 102,
+        "approach-alternative": 55,
+        "allowed-approach-alternative": 55,
+        "choice:inspect_object": 25,
+        "outcome:unchanged": 45,
+        "outcome:unproven-success": 26,
+        "local-with-approach": 49,
+        "local-with-approach:unproven-success": 13,
+        "choice:strike": 19,
+        "choice:grasp": 14,
+        "outcome:unproven-paid-failure": 8,
+        "local-with-approach:unproven-paid-failure": 8,
+        "choice:pull": 12,
+        "outcome:change": 5,
+        "exact-synchronous-rejection": 10,
+        "choice:catch": 10,
+        "outcome:unpaid-or-duration-unknown-rejection": 10,
+        "choice:sample": 9,
+        "local-with-approach:unchanged": 20,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 5,
+        "local-with-approach:change": 2,
+        "choice:release": 6,
+        "catch-out-of-reach": 1,
+        "repeated-paid-prior": 3,
+        "outcome:incomplete": 1,
+        "local-with-approach:incomplete": 1
+      }
+    },
+    {
+      "dir": "social",
+      "i": 3,
+      "stats": {
+        "menus": 101,
+        "choice:pull": 11,
+        "outcome:change": 4,
+        "body-allowed": 100,
+        "choice:move": 9,
+        "outcome:noncontact": 9,
+        "approach-alternative": 3,
+        "allowed-approach-alternative": 3,
+        "choice:inspect_object": 29,
+        "outcome:unchanged": 42,
+        "choice:strike": 17,
+        "outcome:unproven-success": 22,
+        "exact-synchronous-rejection": 17,
+        "choice:catch": 6,
+        "outcome:unpaid-or-duration-unknown-rejection": 17,
+        "choice:sample": 8,
+        "choice:grasp": 12,
+        "outcome:unproven-paid-failure": 6,
+        "choice:release": 8,
+        "repeated-paid-prior": 7,
+        "non-native-match": 1,
+        "local-with-approach": 2,
+        "local-with-approach:unchanged": 1,
+        "local-with-approach:unproven-success": 1
+      }
+    },
+    {
+      "dir": "social",
+      "i": 4,
+      "stats": {
+        "menus": 89,
+        "choice:move": 18,
+        "outcome:noncontact": 18,
+        "body-allowed": 89,
+        "approach-alternative": 61,
+        "allowed-approach-alternative": 61,
+        "choice:inspect_object": 15,
+        "outcome:unchanged": 28,
+        "local-with-approach": 53,
+        "local-with-approach:unchanged": 20,
+        "choice:grasp": 12,
+        "choice:strike": 14,
+        "choice:pull": 12,
+        "outcome:change": 4,
+        "local-with-approach:change": 3,
+        "exact-synchronous-rejection": 20,
+        "choice:catch": 7,
+        "outcome:unpaid-or-duration-unknown-rejection": 20,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 16,
+        "outcome:unproven-success": 17,
+        "choice:sample": 6,
+        "choice:release": 5,
+        "local-with-approach:unproven-success": 12,
+        "outcome:unproven-paid-failure": 2,
+        "local-with-approach:unproven-paid-failure": 2
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "stats": {
+        "menus": 101,
+        "choice:inspect_object": 22,
+        "outcome:unchanged": 49,
+        "body-allowed": 101,
+        "approach-alternative": 101,
+        "allowed-approach-alternative": 101,
+        "local-with-approach": 94,
+        "local-with-approach:unchanged": 49,
+        "choice:pull": 12,
+        "outcome:change": 4,
+        "local-with-approach:change": 4,
+        "choice:grasp": 15,
+        "choice:strike": 18,
+        "exact-synchronous-rejection": 16,
+        "choice:catch": 12,
+        "outcome:unpaid-or-duration-unknown-rejection": 16,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 16,
+        "choice:release": 8,
+        "outcome:unproven-success": 22,
+        "local-with-approach:unproven-success": 22,
+        "outcome:unproven-paid-failure": 2,
+        "local-with-approach:unproven-paid-failure": 2,
+        "choice:sample": 7,
+        "choice:move": 7,
+        "outcome:noncontact": 7,
+        "outcome:incomplete": 1,
+        "local-with-approach:incomplete": 1
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 1,
+      "stats": {
+        "menus": 75,
+        "choice:inspect_object": 16,
+        "outcome:unchanged": 28,
+        "body-allowed": 74,
+        "approach-alternative": 36,
+        "allowed-approach-alternative": 36,
+        "local-with-approach": 34,
+        "local-with-approach:unchanged": 18,
+        "outcome:unproven-success": 12,
+        "local-with-approach:unproven-success": 5,
+        "choice:grasp": 11,
+        "choice:pull": 11,
+        "exact-synchronous-rejection": 21,
+        "choice:catch": 8,
+        "outcome:unpaid-or-duration-unknown-rejection": 21,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 7,
+        "outcome:change": 3,
+        "local-with-approach:change": 3,
+        "choice:strike": 14,
+        "choice:release": 5,
+        "choice:sample": 2,
+        "choice:move": 7,
+        "outcome:noncontact": 7,
+        "outcome:unproven-paid-failure": 2,
+        "repeated-paid-prior": 1,
+        "non-native-match": 1,
+        "outcome:incomplete": 1,
+        "local-with-approach:incomplete": 1
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "stats": {
+        "menus": 95,
+        "choice:inspect_object": 23,
+        "outcome:unchanged": 49,
+        "body-allowed": 95,
+        "approach-alternative": 67,
+        "allowed-approach-alternative": 67,
+        "local-with-approach": 60,
+        "local-with-approach:unchanged": 33,
+        "choice:move": 10,
+        "outcome:noncontact": 10,
+        "choice:grasp": 11,
+        "exact-synchronous-rejection": 7,
+        "choice:catch": 7,
+        "outcome:unpaid-or-duration-unknown-rejection": 7,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 6,
+        "choice:strike": 14,
+        "choice:pull": 14,
+        "outcome:change": 8,
+        "local-with-approach:change": 5,
+        "choice:sample": 10,
+        "outcome:unproven-success": 20,
+        "local-with-approach:unproven-success": 16,
+        "choice:release": 6,
+        "repeated-paid-prior": 3,
+        "outcome:incomplete": 1
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 3,
+      "stats": {
+        "menus": 102,
+        "choice:pull": 12,
+        "outcome:change": 5,
+        "body-allowed": 102,
+        "approach-alternative": 96,
+        "allowed-approach-alternative": 96,
+        "local-with-approach": 87,
+        "local-with-approach:change": 5,
+        "choice:inspect_object": 22,
+        "outcome:unchanged": 51,
+        "local-with-approach:unchanged": 49,
+        "exact-synchronous-rejection": 9,
+        "choice:catch": 9,
+        "outcome:unpaid-or-duration-unknown-rejection": 9,
+        "local-with-approach:unpaid-or-duration-unknown-rejection": 8,
+        "choice:release": 7,
+        "outcome:unproven-success": 24,
+        "local-with-approach:unproven-success": 23,
+        "choice:grasp": 13,
+        "choice:strike": 21,
+        "choice:sample": 8,
+        "outcome:unproven-paid-failure": 1,
+        "local-with-approach:unproven-paid-failure": 1,
+        "choice:move": 10,
+        "outcome:noncontact": 10,
+        "outcome:incomplete": 2,
+        "local-with-approach:incomplete": 1
+      }
+    }
+  ],
+  "refusalCodes": {
+    "catch|OUT_OF_REACH": 1,
+    "catch|fish_unavailable": 76,
+    "grasp|OUT_OF_REACH": 3,
+    "inspect_object|HELD_BY_ANOTHER": 9,
+    "pull|HELD_BY_ANOTHER": 5,
+    "catch|OBJECT_GONE": 1,
+    "strike|OBJECT_GONE": 2,
+    "grasp|HELD_BY_ANOTHER": 9,
+    "inspect_object|OBJECT_GONE": 5,
+    "strike|HELD_BY_ANOTHER": 9,
+    "pull|OBJECT_GONE": 1,
+    "catch|SHORE_REQUIRED": 1,
+    "strike|OUT_OF_REACH": 2,
+    "pull|OUT_OF_REACH": 1
+  },
+  "localApproach": {
+    "minGap": 2.245960142734699
+  },
+  "alternating": {
+    "candidates": 11,
+    "first": [
+      {
+        "dir": "social",
+        "i": 0,
+        "actor": "aster",
+        "t": 2261,
+        "at": 37.68333333333248,
+        "base": {
+          "type": "strike",
+          "targetId": "object:569"
+        },
+        "baseActualOutcome": "unchanged",
+        "baseActualCode": "object_recoiled",
+        "prior": [
+          {
+            "t": 1451,
+            "end": 1601,
+            "verb": "grasp",
+            "paid": 2.499999999999996
+          },
+          {
+            "t": 1921,
+            "end": 2221,
+            "verb": "pull",
+            "paid": 4.999999999999988
+          }
+        ],
+        "target": {
+          "index": 4,
+          "source": "object:568",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "gap": 4.276326980271085,
+          "left": 256.727912905654,
+          "progress": 223.6430159493237
+        }
+      },
+      {
+        "dir": "social",
+        "i": 1,
+        "actor": "aster",
+        "t": 5996,
+        "at": 99.93333333332895,
+        "base": {
+          "type": "pull",
+          "targetId": "object:527"
+        },
+        "baseActualOutcome": "change",
+        "baseActualCode": "piece_detached",
+        "prior": [
+          {
+            "t": 5370,
+            "end": 5517,
+            "verb": "grasp",
+            "paid": 2.4451331025633034
+          },
+          {
+            "t": 5691,
+            "end": 5916,
+            "verb": "strike",
+            "paid": 3.7492743575651044
+          }
+        ],
+        "target": {
+          "index": 1,
+          "source": "object:529",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "gap": 3.606126781914342,
+          "left": 128.60426209581408,
+          "progress": 91.26443455290699
+        }
+      },
+      {
+        "dir": "fresh",
+        "i": 2,
+        "actor": "aster",
+        "t": 658,
+        "at": 10.966666666666791,
+        "base": {
+          "type": "pull",
+          "targetId": "object:680"
+        },
+        "baseActualOutcome": "change",
+        "baseActualCode": "piece_detached",
+        "prior": [
+          {
+            "t": 149,
+            "end": 299,
+            "verb": "grasp",
+            "paid": 2.499999999999996
+          },
+          {
+            "t": 379,
+            "end": 619,
+            "verb": "strike",
+            "paid": 3.9999999999999907
+          }
+        ],
+        "target": {
+          "index": 1,
+          "source": "object:681",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "gap": 3.0445615159113455,
+          "left": 161.6695995324098,
+          "progress": 154.34670201498201
+        }
+      },
+      {
+        "dir": "fresh",
+        "i": 3,
+        "actor": "aster",
+        "t": 4343,
+        "at": 72.38333333333051,
+        "base": {
+          "type": "pull",
+          "targetId": "object:505"
+        },
+        "baseActualOutcome": "change",
+        "baseActualCode": "piece_detached",
+        "prior": [
+          {
+            "t": 3851,
+            "end": 4076,
+            "verb": "strike",
+            "paid": 3.7492743575651044
+          },
+          {
+            "t": 4116,
+            "end": 4263,
+            "verb": "grasp",
+            "paid": 2.4451331025633034
+          }
+        ],
+        "target": {
+          "index": 1,
+          "source": "object:506",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "gap": 3.370680712504887,
+          "left": 152.32156151898724,
+          "progress": 127.46615920756983
+        }
+      }
+    ],
+    "outcomes": {
+      "unchanged": 1,
+      "change": 8,
+      "unproven-success": 2
+    }
+  }
+}
