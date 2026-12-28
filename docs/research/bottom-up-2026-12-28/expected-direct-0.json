@@ -1,0 +1,149 @@
+{
+  "i": 0,
+  "matched": true,
+  "gate": {
+    "t": 3211,
+    "at": 53.51666666666491,
+    "actor": "mira",
+    "source": "object:563",
+    "gap": 1.098215757869184,
+    "prediction": {
+      "label": "pull",
+      "reason": "tentative-own-motion-match",
+      "distance": 0.030554741620346253,
+      "margin": 0.19068277523009844,
+      "ownEvent": 7,
+      "ownEnd": 450
+    },
+    "priorObservedAt": 50.499999999998415,
+    "peer": "aster",
+    "peerPaidEvent": 40,
+    "base": {
+      "type": "inspect_object",
+      "targetId": "object:563"
+    },
+    "choice": {
+      "type": "pull",
+      "targetId": "object:563"
+    }
+  },
+  "active": [
+    {
+      "t": 3211,
+      "at": 53.51666666666491,
+      "end": 58.31666666666464,
+      "verb": "pull",
+      "code": "piece_detached",
+      "paid": 4.785884190580909,
+      "event": 42,
+      "positive": true
+    },
+    {
+      "t": 3539,
+      "at": 58.98333333333127,
+      "end": 62.73333333333105,
+      "verb": "strike",
+      "code": "object_struck",
+      "paid": 3.7492743575651044,
+      "event": 46,
+      "positive": false
+    },
+    {
+      "t": 3804,
+      "at": 63.39999999999768,
+      "end": 65.09999999999759,
+      "verb": "inspect_object",
+      "code": "OBJECT_OBSERVED",
+      "paid": 1.687173460904297,
+      "event": 48,
+      "positive": false
+    },
+    {
+      "t": 4224,
+      "at": 70.39999999999729,
+      "end": 72.84999999999715,
+      "verb": "grasp",
+      "code": "object_still_attached",
+      "paid": 2.4451331025633034,
+      "event": 54,
+      "positive": false
+    },
+    {
+      "t": 4411,
+      "at": 73.51666666666378,
+      "end": 78.21666666666351,
+      "verb": "pull",
+      "code": "piece_detached",
+      "paid": 4.686592946956381,
+      "event": 56,
+      "positive": true
+    }
+  ],
+  "shadow": [
+    {
+      "t": 3211,
+      "at": 53.51666666666491,
+      "end": 55.216666666664814,
+      "verb": "inspect_object",
+      "code": "OBJECT_OBSERVED",
+      "paid": 1.687173460904297,
+      "event": 42,
+      "positive": false
+    },
+    {
+      "t": 3353,
+      "at": 55.88333333333144,
+      "end": 59.63333333333123,
+      "verb": "strike",
+      "code": "object_struck",
+      "paid": 3.7492743575651044,
+      "event": 44,
+      "positive": false
+    },
+    {
+      "t": 4336,
+      "at": 72.26666666666385,
+      "end": 74.71666666666371,
+      "verb": "grasp",
+      "code": "object_still_attached",
+      "paid": 2.4451331025633034,
+      "event": 54,
+      "positive": false
+    },
+    {
+      "t": 4809,
+      "at": 80.14999999999674,
+      "end": 84.94999999999646,
+      "verb": "pull",
+      "code": "piece_detached",
+      "paid": 4.785884190580909,
+      "event": 60,
+      "positive": true
+    }
+  ],
+  "firstPositive": {
+    "active": {
+      "t": 3211,
+      "at": 53.51666666666491,
+      "end": 58.31666666666464,
+      "verb": "pull",
+      "code": "piece_detached",
+      "paid": 4.785884190580909,
+      "event": 42,
+      "positive": true
+    },
+    "shadow": {
+      "t": 4809,
+      "at": 80.14999999999674,
+      "end": 84.94999999999646,
+      "verb": "pull",
+      "code": "piece_detached",
+      "paid": 4.785884190580909,
+      "event": 60,
+      "positive": true
+    },
+    "timeSaved": 26.633333333331827,
+    "wrongAttemptsBeforeActive": 0,
+    "wrongAttemptsBeforeShadow": 3
+  }
+}
