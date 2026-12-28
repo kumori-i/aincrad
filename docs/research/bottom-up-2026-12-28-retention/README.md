@@ -1,0 +1,11 @@
+# Retained social evidence (Dec 28, second checkpoint)
+
+This research-only extension of the independent peer-learning checkpoint adds a tentative association ledger and predeclared read-only screening of distinct-target opportunities. No game source, physics, rewards, defaults, saves, or production branches changed.
+
+Five 180-second shadow simulations freshly reproduced all earlier recognition and visual evidence counts (63 correct, 22 abstentions, zero incorrect; 41 paid detachments). 35 new retention guards pass. The ledger accepted two correct new-cue observations, both at site 0, and withheld five already-known and eight unrecognized/incomplete observations. Both tentative records were later superseded by exact independent own success. Across 478 native menus, 24 had retained memory. There were 27 distinct-target rows on three untouched sources, all from Mira's grass observation: 22 already available native approaches outranked by other options (gap 3.3008–5.5710, exceeding frozen 1.5 cap), five with no valid native option; 18 rows occurred more than 12 simulated seconds after observation. All three targets were beyond reach; original source remained visible. Zero qualifying interventions. That is not evidence of failed imitation: no actual test of different-object use occurred. No decision was changed. Future tests should preselect fresh starting positions on geometry/visibility alone, not relax the cap based on these results.
+
+The included guard file uses explicit synthetic perturbations of an actual fixture to verify defensive branches; these are not new simulation successes. The shadow audit uses only actor-local observations and validated own receipts in chronological order; peer receipts are used strictly after admission to score the recognition as independent evaluation.
+
+## Reproduce
+
+Run `bash run.sh` inside a checkout of the checkpoint. It uses a scratch directory and the previous checkpoint's exact frozen source at main commit 9826cc3cc9786440d9a3d703f1e37f31b7c4f0c4 (fetch that commit if absent). It checks the prior source/manifest, replays all five shadow traces, verifies earlier observation counts, runs 35 guards, and verifies the exact deterministic retained-summary hash. The compact expected summary is provided for inspection. No raw traces are committed.

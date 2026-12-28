@@ -1,0 +1,150 @@
+{
+  "totals": {
+    "menus": 478,
+    "receipt:unchanged": 202,
+    "receipt:change": 41,
+    "observation:invalid-or-unrecognized-observation": 8,
+    "receipt:no-proven-completed-contact": 36,
+    "observation:retained": 2,
+    "menusWithMemory": 24,
+    "screen:outside-score-cap": 22,
+    "receipt:ambiguous-observed-change": 13,
+    "screen:no-native-option": 5,
+    "longer-than-direct-window": 18,
+    "observation:already-firsthand-known": 5,
+    "receipt:changed-or-unusable-source": 12,
+    "ledger:retained": 2,
+    "ledger:superseded-by-own-success": 2,
+    "menu:non-native-match": 1
+  },
+  "uniqueActorTargetCue": 3,
+  "uniqueQualified": 0,
+  "scope": [
+    {
+      "i": 0,
+      "t": 3180,
+      "reason": "retained",
+      "actor": "aster",
+      "source": "object:567",
+      "verb": "pull"
+    },
+    {
+      "i": 0,
+      "t": 5924,
+      "reason": "superseded-by-own-success",
+      "actor": "aster",
+      "source": "object:567",
+      "verb": "pull",
+      "receipt": {
+        "t": 5924,
+        "at": 98.73333333332901,
+        "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "verb": "pull",
+        "kind": "change",
+        "event": 74
+      }
+    },
+    {
+      "i": 0,
+      "t": 3030,
+      "reason": "retained",
+      "actor": "mira",
+      "source": "object:563",
+      "verb": "pull"
+    },
+    {
+      "i": 0,
+      "t": 5097,
+      "reason": "superseded-by-own-success",
+      "actor": "mira",
+      "source": "object:563",
+      "verb": "pull",
+      "receipt": {
+        "t": 5097,
+        "at": 84.94999999999646,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "verb": "pull",
+        "kind": "change",
+        "event": 60
+      }
+    }
+  ],
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "menus": 97,
+        "receipt:unchanged": 47,
+        "receipt:change": 11,
+        "observation:invalid-or-unrecognized-observation": 1,
+        "receipt:no-proven-completed-contact": 5,
+        "observation:retained": 2,
+        "menusWithMemory": 24,
+        "screen:outside-score-cap": 22,
+        "receipt:ambiguous-observed-change": 5,
+        "screen:no-native-option": 5,
+        "longer-than-direct-window": 18,
+        "observation:already-firsthand-known": 1,
+        "receipt:changed-or-unusable-source": 1,
+        "ledger:retained": 2,
+        "ledger:superseded-by-own-success": 2
+      }
+    },
+    {
+      "i": 1,
+      "counts": {
+        "menus": 89,
+        "receipt:unchanged": 40,
+        "receipt:change": 8,
+        "receipt:changed-or-unusable-source": 2,
+        "observation:invalid-or-unrecognized-observation": 2,
+        "observation:already-firsthand-known": 1,
+        "receipt:no-proven-completed-contact": 6,
+        "receipt:ambiguous-observed-change": 1
+      }
+    },
+    {
+      "i": 2,
+      "counts": {
+        "menus": 102,
+        "receipt:unchanged": 45,
+        "receipt:changed-or-unusable-source": 7,
+        "receipt:change": 8,
+        "observation:invalid-or-unrecognized-observation": 1,
+        "receipt:no-proven-completed-contact": 8,
+        "receipt:ambiguous-observed-change": 3
+      }
+    },
+    {
+      "i": 3,
+      "counts": {
+        "menus": 101,
+        "receipt:change": 9,
+        "observation:invalid-or-unrecognized-observation": 2,
+        "receipt:unchanged": 42,
+        "receipt:changed-or-unusable-source": 1,
+        "observation:already-firsthand-known": 2,
+        "receipt:ambiguous-observed-change": 3,
+        "receipt:no-proven-completed-contact": 10,
+        "menu:non-native-match": 1
+      }
+    },
+    {
+      "i": 4,
+      "counts": {
+        "menus": 89,
+        "receipt:unchanged": 28,
+        "receipt:change": 5,
+        "observation:invalid-or-unrecognized-observation": 2,
+        "receipt:changed-or-unusable-source": 1,
+        "observation:already-firsthand-known": 1,
+        "receipt:ambiguous-observed-change": 1,
+        "receipt:no-proven-completed-contact": 7
+      }
+    }
+  ],
+  "approachGap": {
+    "minimum": 3.3007848749833997,
+    "maximum": 5.570998826340109
+  }
+}
