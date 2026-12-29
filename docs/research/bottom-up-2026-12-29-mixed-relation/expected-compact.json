@@ -1,0 +1,122 @@
+[
+  {
+    "law": "turn",
+    "summary": {
+      "active": {
+        "changes": 528,
+        "firstTargetChanges": 276,
+        "ranked": 225,
+        "rankedChanges": 225,
+        "bothDiscovered": 63,
+        "bothReuse": 37
+      },
+      "native": {
+        "changes": 335,
+        "firstTargetChanges": 87,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "bothDiscovered": 62,
+        "bothReuse": 0
+      },
+      "masked": {
+        "changes": 335,
+        "firstTargetChanges": 87,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "bothDiscovered": 62,
+        "bothReuse": 0
+      },
+      "blind": {
+        "changes": 362,
+        "firstTargetChanges": 121,
+        "ranked": 176,
+        "rankedChanges": 67,
+        "bothDiscovered": 63,
+        "bothReuse": 8
+      },
+      "matched": {
+        "touching": {
+          "both-controls-no-change": 47,
+          "no-gate": 15,
+          "control-also-changed": 2
+        },
+        "separated": {
+          "both-controls-no-change": 45,
+          "no-gate": 17,
+          "control-also-changed": 2
+        }
+      },
+      "bothCausal": 33,
+      "blindAtGate": {
+        "alsoChanges": 55,
+        "noChange": 41,
+        "wrongContextRank": 37
+      },
+      "pairFirstTarget": {
+        "better": 57,
+        "equal": 7,
+        "worse": 0
+      }
+    }
+  },
+  {
+    "law": "press",
+    "summary": {
+      "active": {
+        "changes": 508,
+        "firstTargetChanges": 268,
+        "ranked": 230,
+        "rankedChanges": 230,
+        "bothDiscovered": 59,
+        "bothReuse": 37
+      },
+      "native": {
+        "changes": 313,
+        "firstTargetChanges": 65,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "bothDiscovered": 59,
+        "bothReuse": 0
+      },
+      "masked": {
+        "changes": 313,
+        "firstTargetChanges": 65,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "bothDiscovered": 59,
+        "bothReuse": 0
+      },
+      "blind": {
+        "changes": 370,
+        "firstTargetChanges": 118,
+        "ranked": 173,
+        "rankedChanges": 75,
+        "bothDiscovered": 58,
+        "bothReuse": 9
+      },
+      "matched": {
+        "touching": {
+          "no-gate": 18,
+          "both-controls-no-change": 45,
+          "control-also-changed": 1
+        },
+        "separated": {
+          "both-controls-no-change": 44,
+          "no-gate": 16,
+          "control-also-changed": 4
+        }
+      },
+      "bothCausal": 36,
+      "blindAtGate": {
+        "alsoChanges": 52,
+        "noChange": 42,
+        "wrongContextRank": 39
+      },
+      "pairFirstTarget": {
+        "better": 55,
+        "equal": 9,
+        "worse": 0
+      }
+    }
+  }
+]
