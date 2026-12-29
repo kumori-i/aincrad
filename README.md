@@ -229,6 +229,10 @@ There is one supported current save format and key, `aincrad.world.v2`. This inc
 
 Cardinal diagnostic/supervision building blocks remain development work; the unified Ozark runtime does not expose the former original-world Cardinal panel. No complete ecology, reliable living, autonomous pursuit, agriculture, construction or emergent society is claimed.
 
+## Portable learning research (DNA)
+
+The research branch includes an experimental [portable DNA core](dna/README.md) and a [capability index](dna/capabilities.json) distinguishing supplied mechanisms, acquired individual memory, reproducible findings, unresolved experiments and native integration status. The package is not installed into the production game and does not modify saves.
+
 ## Development
 
 - [Architecture](docs/architecture.md)

@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "dnaVersion": "0.1.0",
+  "asOf": "2026-12-29",
+  "nativeBaseline": "9826cc3cc9786440d9a3d703f1e37f31b7c4f0c4",
+  "capabilities": [
+    {
+      "id": "body-needs",
+      "name": "Bodily drives and care",
+      "status": "authored-native",
+      "implementation": ["src/biology-config.js", "src/interoception.js", "src/cognition.js"],
+      "evidence": ["docs/food-balance/README.md", "docs/architecture.md"],
+      "finding": "Hunger, thirst, fatigue and thermal state are modeled; urgent care precedes optional exploration.",
+      "limit": "Supplied biology and priority rules, not learned survival goals or reliable autonomous survival. Not portable yet."
+    },
+    {
+      "id": "local-perception-action",
+      "name": "Local sensing and primitive action",
+      "status": "authored-native",
+      "implementation": ["src/perception.js", "src/discovery-config.js", "src/discovery-actions.js", "src/npc-effort-funding.js"],
+      "evidence": ["docs/NPC-EFFORT-FUNDING.md", "docs/architecture.md"],
+      "finding": "Local observation and paid actions support physical feedback without prescribing a complete recipe.",
+      "limit": "World-specific senses and motor affordances are authored. Inventing a new motor primitive is not demonstrated."
+    },
+    {
+      "id": "personal-experience",
+      "name": "Individual experience and proof retention",
+      "status": "native-scaffold",
+      "implementation": ["src/discovery-state.js", "src/npc-memory.js", "src/proof-retention.js", "src/ozark-save.js"],
+      "evidence": ["docs/architecture.md", "docs/HANDLING-CURIOSITY.md"],
+      "finding": "Actor-owned observations, experiments, effects and earned techniques are distinct from reports; validated persistent knowledge resumes in a save.",
+      "limit": "Memory has fixed budgets. Fresh individuals do not inherit another individual's learned skill. Not a portable persistence format."
+    },
+    {
+      "id": "firsthand-outcome-association",
+      "name": "Firsthand physical outcome association and reuse",
+      "status": "portable-research-verified",
+      "implementation": ["dna/experience-learner.mjs", "dna/adapters/relation.mjs", "dna/adapters/relation-evidence.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-29-relation/README.md", "docs/research/bottom-up-2026-12-29-mixed-relation/README.md", "docs/research/bottom-up-2026-12-25/README.md", "dna/tests/parity.mjs"],
+      "finding": "Toy relation learner causally reused both context-specific physical discoveries in 69/128 matched trials. Earlier separate native lab had three successful distinct-source physical reuse cases before nutrition from the source.",
+      "limit": "Portable core extracted from relational workbench, not wired into the native game. Native detachment research uses its own separate evidence contract. Cross-world generalization not established."
+    },
+    {
+      "id": "context-and-revision",
+      "name": "Context-specific expectation and revision",
+      "status": "portable-research-verified",
+      "implementation": ["dna/experience-learner.mjs", "dna/adapters/relation-evidence.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-29-mixed-relation/README.md", "docs/research/bottom-up-2026-12-29-reversal-relation/README.md"],
+      "finding": "In the relational workbench 455/455 ranked choices changed the relation; dropping context yielded 207/349 nonchanges. Two strict reversal cases learned and reused a new motor; no stale memory ranks followed actual contrary evidence.",
+      "limit": "Physical relationship representation is supplied. A failed attested outcome revises guidance, but no universal causal model or all-context adaptation."
+    },
+    {
+      "id": "surprise-curiosity",
+      "name": "Curiosity after contradicted expectation",
+      "status": "research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-25/curiosity/curiosity.mjs", "src/handling-inquiry.js"],
+      "evidence": ["docs/research/bottom-up-2026-12-25/README.md", "docs/research/bottom-up-2026-12-28-opportunity/README.md"],
+      "finding": "Toy reversal curiosity recovered 17 previously missed discoveries; 256 unchanged-world comparisons unchanged. Separate native audit found blindly switching away after two unsuccessful contacts would have interrupted 8/11 actual detachments.",
+      "limit": "Not extracted into the public core yet. Do not promote indiscriminate retry or exploration."
+    },
+    {
+      "id": "exploration-and-recovery",
+      "name": "Experience-guided exploration and movement recovery",
+      "status": "research-verified",
+      "implementation": ["src/movement-recovery.js", "docs/research/bottom-up-2026-12-27/aincrad-native-route-active-20261226", "docs/research/bottom-up-2026-12-27/aincrad-native-stall-curiosity-20261226"],
+      "evidence": ["docs/research/bottom-up-2026-12-27/README.md", "docs/research/bottom-up-2026-12-28-opportunity/README.md"],
+      "finding": "One native lab route reached an unfamiliar object and obtained material 69.23 simulated seconds earlier. One Mira case tried swimming after paid walking stalled and then swam three more times independently.",
+      "limit": "Other starts timed out or had no opportunity. Body primitives and native route scoring are authored; not a general navigation learner."
+    },
+    {
+      "id": "peer-motion-learning",
+      "name": "Observation and direct imitation",
+      "status": "research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-28/motion-memory.mjs", "docs/research/bottom-up-2026-12-28/social-observer.mjs", "docs/research/bottom-up-2026-12-28/direct-rank.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-28/README.md"],
+      "finding": "63/85 observed motions recognized from own movement experience, 22 abstained, zero incorrect. One Mira causal same-source imitation saved 26.63 simulated seconds compared with two controls.",
+      "limit": "Simplified supplied body movement presentation; no invented motor or cross-object imitation proof; four sites no qualifying opportunity. Research-only."
+    },
+    {
+      "id": "retained-social-transfer",
+      "name": "Retained peer observation and new-target transfer",
+      "status": "research-diagnostic",
+      "implementation": ["docs/research/bottom-up-2026-12-28-retention/retained-social.mjs", "docs/research/bottom-up-2026-12-28-deferred/deferred-recognition.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-28-retention/README.md", "docs/research/bottom-up-2026-12-28-deferred/README.md"],
+      "finding": "Two retained observations later superseded by individual success; one deferred recognition was correct before later own success (offline). No eligible causal distinct-target decision.",
+      "limit": "No demonstrated transfer to a different object or autonomous retrospective recognition in native policy."
+    },
+    {
+      "id": "sequence-composition",
+      "name": "Linking personally discovered actions",
+      "status": "research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-25/connection/connection.mjs", "docs/research/bottom-up-2026-12-25/prospective/prospective.mjs", "src/connected-sequence.js"],
+      "evidence": ["docs/research/bottom-up-2026-12-25/README.md"],
+      "finding": "Toy detached-successor sequence improved second action in 31/128 comparisons; one prospective initiation completed 7 simulated seconds sooner; two room-transition cases.",
+      "limit": "Not linked relational prerequisites, arbitrary plans, native construction or portable sequence engine."
+    },
+    {
+      "id": "relational-prerequisite",
+      "name": "Learning a physical prerequisite",
+      "status": "research-null",
+      "implementation": ["docs/research/bottom-up-2026-12-29-linked-relation/chain-memory.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-29-linked-relation/README.md"],
+      "finding": "256 ordinary runs produced no natural dependency formation; 2,196 actual changed-context opportunities had no repeat of a previously paid unchanged action.",
+      "limit": "Positive scripted guard is representation only. Next test context-aware novelty before activating sequence use."
+    },
+    {
+      "id": "communication",
+      "name": "Emergent communication and teaching",
+      "status": "native-scaffold",
+      "implementation": ["src/character-message-core.js", "src/character-message-runtime.js", "src/observational-learning.js"],
+      "evidence": ["docs/architecture.md", "docs/OBSERVATIONAL-LEARNING.md"],
+      "finding": "Current game has untrained character sequence models, supplied paid visual-reference protocol and firsthand observation-to-inquiry mechanisms.",
+      "limit": "No stable autonomous vocabulary, intentional shared signal meaning, novel grammar, or reliably transferred skill demonstrated."
+    },
+    {
+      "id": "cross-world-learning",
+      "name": "Independent learning in a genuinely different world",
+      "status": "not-demonstrated",
+      "implementation": [],
+      "evidence": ["dna/README.md"],
+      "finding": "A portable first kernel and relation adapter are now separated with behavioral parity tests.",
+      "limit": "An independently designed world, blind protocol and meaningful novel skills are required. No claim of Minecraft transfer or general learning."
+    }
+  ]
+}
