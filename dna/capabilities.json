@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "dnaVersion": "0.1.0",
+  "dnaVersion": "0.2.0",
   "asOf": "2026-12-29",
   "nativeBaseline": "9826cc3cc9786440d9a3d703f1e37f31b7c4f0c4",
   "capabilities": [
@@ -97,11 +97,20 @@
     {
       "id": "context-aware-novelty",
       "name": "Reconsidering a failed action after observed local change",
-      "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-29-context-novelty/context-novelty.mjs"],
+      "status": "portable-research-verified",
+      "implementation": ["dna/adapters/context-novelty.mjs", "dna/experimental.mjs", "docs/research/bottom-up-2026-12-29-context-novelty/context-novelty.mjs"],
       "evidence": ["docs/research/bottom-up-2026-12-29-context-novelty/README.md"],
       "finding": "112/1,184 selected retries made actual physical changes after previously unchanged paid action, including 103 new dependency records; 64 stable control pairs exact with no restored novelty.",
-      "limit": "Most retries unchanged; active total physical changes fell from 2,050 to 1,856 under fixed budget. Not in portable or native code; investigate selective information value before promotion."
+      "limit": "Most retries unchanged; active total physical changes fell from 2,050 to 1,856 under fixed budget. Experimental opt-in adapter only; broad cross-world and native validation unestablished. The selective follow-up reduces futile retries."
+    },
+    {
+      "id": "selective-curiosity",
+      "name": "Learning which unsuccessful actions are worth reconsidering",
+      "status": "portable-research-verified",
+      "implementation": ["dna/experimental/selective-curiosity.mjs", "dna/experimental.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-29-selective-curiosity/README.md", "dna/VERIFICATION-0.2.md"],
+      "finding": "Fresh matched toy-world trials: 141 dependency records in 89/128 selective trials versus 93 in 66 blanket trials and zero shadow; futile retries 208 versus 1,015 and 2,140 physical changes versus 1,910 blanket and 2,072 shadow. Forty-eight exact first-divergence cases formed a dependency unavailable to shadow on that choice.",
+      "limit": "Opt-in research extension, not a universal safe exploration policy. Fixed four-distinct-body evidence threshold, context adapter supplied; no native game or prospective learned sequence intervention."
     },
     {
       "id": "relational-prerequisite",

@@ -1,0 +1,280 @@
+{
+  "linked": {
+    "trials": 128,
+    "arms": {
+      "selective": {
+        "formRuns": 89,
+        "formations": 141,
+        "initiationGateRuns": 0,
+        "continuationGateRuns": 0,
+        "offers": 45639,
+        "discounted": 34077,
+        "restored": 11562,
+        "retry": 366,
+        "retryChange": 158,
+        "retryUnchanged": 208,
+        "retryUnknown": 0,
+        "boostedRetry": 366,
+        "changes": 2140,
+        "paid": 19976,
+        "initiationOffers": 0,
+        "continuationOffers": 1,
+        "initiationRankable": 0,
+        "continuationRankable": 0,
+        "initiationSelected": 0,
+        "continuationSelected": 1
+      },
+      "blanket": {
+        "formRuns": 66,
+        "formations": 93,
+        "initiationGateRuns": 0,
+        "continuationGateRuns": 0,
+        "offers": 23476,
+        "discounted": 12860,
+        "restored": 23476,
+        "retry": 1125,
+        "retryChange": 110,
+        "retryUnchanged": 1015,
+        "retryUnknown": 0,
+        "boostedRetry": 1125,
+        "changes": 1910,
+        "paid": 19114,
+        "initiationOffers": 0,
+        "continuationOffers": 7,
+        "initiationRankable": 0,
+        "continuationRankable": 0,
+        "initiationSelected": 0,
+        "continuationSelected": 4
+      },
+      "shadow": {
+        "formRuns": 0,
+        "formations": 0,
+        "initiationGateRuns": 0,
+        "continuationGateRuns": 0,
+        "offers": 52868,
+        "discounted": 35842,
+        "restored": 0,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "boostedRetry": 0,
+        "changes": 2072,
+        "paid": 19974,
+        "initiationOffers": 0,
+        "continuationOffers": 0,
+        "initiationRankable": 0,
+        "continuationRankable": 0,
+        "initiationSelected": 0,
+        "continuationSelected": 0
+      }
+    },
+    "paired": {
+      "selective|blanket": {
+        "diverged": 128,
+        "aOnlyChangeAtFirst": 18,
+        "bOnlyChangeAtFirst": 2,
+        "aFormationAtFirst": 0,
+        "bFormationAtFirst": 2,
+        "formationCountFewerEqualMore": [
+          5,
+          76,
+          47
+        ],
+        "physicalChangesFewerEqualMore": [
+          2,
+          17,
+          109
+        ],
+        "futileRetriesFewerEqualMore": [
+          128,
+          0,
+          0
+        ]
+      },
+      "selective|shadow": {
+        "diverged": 123,
+        "aOnlyChangeAtFirst": 51,
+        "bOnlyChangeAtFirst": 31,
+        "aFormationAtFirst": 48,
+        "bFormationAtFirst": 0,
+        "formationCountFewerEqualMore": [
+          0,
+          39,
+          89
+        ],
+        "physicalChangesFewerEqualMore": [
+          17,
+          46,
+          65
+        ],
+        "futileRetriesFewerEqualMore": [
+          0,
+          20,
+          108
+        ]
+      },
+      "blanket|shadow": {
+        "diverged": 128,
+        "aOnlyChangeAtFirst": 4,
+        "bOnlyChangeAtFirst": 15,
+        "aFormationAtFirst": 4,
+        "bFormationAtFirst": 0,
+        "formationCountFewerEqualMore": [
+          0,
+          62,
+          66
+        ],
+        "physicalChangesFewerEqualMore": [
+          85,
+          26,
+          17
+        ],
+        "futileRetriesFewerEqualMore": [
+          0,
+          0,
+          128
+        ]
+      }
+    }
+  },
+  "stable": {
+    "trials": 64,
+    "arms": {
+      "selective": {
+        "formRuns": 0,
+        "formations": 0,
+        "initiationGateRuns": 0,
+        "continuationGateRuns": 0,
+        "offers": 0,
+        "discounted": 0,
+        "restored": 0,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "boostedRetry": 0,
+        "changes": 513,
+        "paid": 3735,
+        "initiationOffers": 0,
+        "continuationOffers": 0,
+        "initiationRankable": 0,
+        "continuationRankable": 0,
+        "initiationSelected": 0,
+        "continuationSelected": 0
+      },
+      "blanket": {
+        "formRuns": 0,
+        "formations": 0,
+        "initiationGateRuns": 0,
+        "continuationGateRuns": 0,
+        "offers": 0,
+        "discounted": 0,
+        "restored": 0,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "boostedRetry": 0,
+        "changes": 513,
+        "paid": 3735,
+        "initiationOffers": 0,
+        "continuationOffers": 0,
+        "initiationRankable": 0,
+        "continuationRankable": 0,
+        "initiationSelected": 0,
+        "continuationSelected": 0
+      },
+      "shadow": {
+        "formRuns": 0,
+        "formations": 0,
+        "initiationGateRuns": 0,
+        "continuationGateRuns": 0,
+        "offers": 0,
+        "discounted": 0,
+        "restored": 0,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "boostedRetry": 0,
+        "changes": 513,
+        "paid": 3735,
+        "initiationOffers": 0,
+        "continuationOffers": 0,
+        "initiationRankable": 0,
+        "continuationRankable": 0,
+        "initiationSelected": 0,
+        "continuationSelected": 0
+      }
+    },
+    "paired": {
+      "selective|blanket": {
+        "diverged": 0,
+        "aOnlyChangeAtFirst": 0,
+        "bOnlyChangeAtFirst": 0,
+        "aFormationAtFirst": 0,
+        "bFormationAtFirst": 0,
+        "formationCountFewerEqualMore": [
+          0,
+          64,
+          0
+        ],
+        "physicalChangesFewerEqualMore": [
+          0,
+          64,
+          0
+        ],
+        "futileRetriesFewerEqualMore": [
+          0,
+          64,
+          0
+        ]
+      },
+      "selective|shadow": {
+        "diverged": 0,
+        "aOnlyChangeAtFirst": 0,
+        "bOnlyChangeAtFirst": 0,
+        "aFormationAtFirst": 0,
+        "bFormationAtFirst": 0,
+        "formationCountFewerEqualMore": [
+          0,
+          64,
+          0
+        ],
+        "physicalChangesFewerEqualMore": [
+          0,
+          64,
+          0
+        ],
+        "futileRetriesFewerEqualMore": [
+          0,
+          64,
+          0
+        ]
+      },
+      "blanket|shadow": {
+        "diverged": 0,
+        "aOnlyChangeAtFirst": 0,
+        "bOnlyChangeAtFirst": 0,
+        "aFormationAtFirst": 0,
+        "bFormationAtFirst": 0,
+        "formationCountFewerEqualMore": [
+          0,
+          64,
+          0
+        ],
+        "physicalChangesFewerEqualMore": [
+          0,
+          64,
+          0
+        ],
+        "futileRetriesFewerEqualMore": [
+          0,
+          64,
+          0
+        ]
+      }
+    }
+  }
+}

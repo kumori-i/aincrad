@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createContextNovelty,selectiveScores,discountForVerb} from '../experimental.mjs';
+const root='../../docs/research/bottom-up-2026-12-29-selective-curiosity/';
+assert.deepEqual(readFileSync(new URL('../experimental/selective-curiosity.mjs',import.meta.url)),readFileSync(new URL(root+'selective-curiosity.mjs',import.meta.url)));
+assert.deepEqual(readFileSync(new URL('../adapters/context-novelty.mjs',import.meta.url)),readFileSync(new URL(root+'context-novelty.mjs',import.meta.url)));
+assert.deepEqual(readFileSync(new URL('../adapters/relation-evidence.mjs',import.meta.url)),readFileSync(new URL(root+'relation-evidence.mjs',import.meta.url)));
+const records=[1,2,3,4].map(i=>({verb:'tap',kind:'unchanged',target:'b'+i}));
+assert(discountForVerb(records,'tap'));assert(!discountForVerb(records,'move'));
+const m=createContextNovelty('visitor'),menu=[{action:{type:'tap',targetId:'new'},score:7}];
+assert.deepEqual(selectiveScores(m,menu,[],'selective').menu,menu);
+console.log('Experimental exports and exact frozen copies verified');

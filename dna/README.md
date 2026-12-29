@@ -1,8 +1,8 @@
-# Aincrad DNA — v0.1.0 (research)
+# Aincrad DNA — v0.2.0 (research)
 
 A shared **learning mechanism**, not acquired knowledge or a collection of solutions. Aster and Mira should receive the same process for turning experience into useful behavior, while their memories develop independently. The long-term goal is to move this mechanism to unfamiliar virtual worlds without transferring knowledge of Ozark, Minecraft, food sources, recipes, or task-specific objectives.
 
-**This is an initial portable core, not a complete learning architecture.** It is a research-only package; it has no production imports, no live save migration, and no app-default changes.
+**This is an initial portable core plus opt-in research extensions, not a complete learning architecture.** It is a research-only package; it has no production imports, no live save migration, and no app-default changes.
 
 ## Where each quality belongs
 
@@ -11,6 +11,7 @@ A shared **learning mechanism**, not acquired knowledge or a collection of solut
 | Layer | Code or status |
 | --- | --- |
 | Shared DNA | [Experience learner](experience-learner.mjs) — individual firsthand outcomes, contextual associations, revision, and conservative reuse. |
+| Experimental curiosity | [Opt-in entry point](experimental.mjs): context-aware novelty and a selective retry heuristic using the actor-owned paid outcome ledger. Not active by default. |
 | Sensory/physical adapter | [Relation adapter](adapters/relation.mjs), [exact outcome validation](adapters/relation-evidence.mjs); supplies one demonstrably tested representation of physical observations, not world knowledge. |
 | Individual learned memory | Created empty per actor by the core; bounded 64 outcome records and separate session-local tried-target history. Native world currently persists different, validated individual memory via [discovery state](../src/discovery-state.js) and [save boundary](../src/ozark-save.js). No seed memories or shared acquired knowledge. |
 | Innate body, drives, sensory and action interfaces | Authored native scaffolds: [biology](../src/biology-config.js), [interoception](../src/interoception.js), [perception](../src/perception.js), [primitive config](../src/discovery-config.js), [cognition](../src/cognition.js). These are not yet extracted into the portable core. |
@@ -56,4 +57,4 @@ When adding or changing a capability:
 4. Promote to portable code only with reproducible evidence and adapter isolation. Retain old checkpoints; don't silently alter selection thresholds or erase nulls.
 5. Native integration is separate and must preserve bodily authority, save safety, entry point and supported-platform validation. General cross-world learning requires a new independent environment and preregistered assessment.
 
-The context-aware curiosity experiment now produces actual firsthand dependency records, but it also generates many unproductive retries. The next milestone is selective exploration based on expected information value, then prospective sequence use. See the [new context-novelty checkpoint](../docs/research/bottom-up-2026-12-29-context-novelty/README.md) for both the successes and the cost. Social teaching, self-directed planning, autonomous communication and cross-world generalization remain research goals, not shipped DNA.
+The context-aware curiosity experiment now produces actual firsthand dependency records, but it also generates many unproductive retries. The [selective-curiosity follow-up](../docs/research/bottom-up-2026-12-29-selective-curiosity/README.md) reduced futile retries and increased dependency discoveries by using own prior motor outcomes. This is now an opt-in research extension, not a production policy. Next solve natural new-object opportunities for prospective sequence reuse. See the [v0.2 verification](VERIFICATION-0.2.md). Social teaching, self-directed planning, autonomous communication and cross-world generalization remain research goals, not shipped DNA.

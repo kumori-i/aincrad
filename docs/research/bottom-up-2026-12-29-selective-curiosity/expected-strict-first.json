@@ -1,0 +1,1778 @@
+[
+  {
+    "seed": 5004,
+    "law": "turn",
+    "first": {
+      "step": 75,
+      "a": {
+        "type": "press",
+        "targetId": "body:9"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:30"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 75,
+      "evidence": [
+        18,
+        36,
+        75
+      ],
+      "firstTarget": "body:8",
+      "secondTarget": "body:9",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5005,
+    "law": "turn",
+    "first": {
+      "step": 64,
+      "a": {
+        "type": "press",
+        "targetId": "body:33"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:35"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 64,
+      "evidence": [
+        26,
+        56,
+        64
+      ],
+      "firstTarget": "body:32",
+      "secondTarget": "body:33",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5007,
+    "law": "turn",
+    "first": {
+      "step": 58,
+      "a": {
+        "type": "press",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:23"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 58,
+      "evidence": [
+        23,
+        52,
+        58
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5009,
+    "law": "turn",
+    "first": {
+      "step": 70,
+      "a": {
+        "type": "press",
+        "targetId": "body:36"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:16"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 70,
+      "evidence": [
+        24,
+        30,
+        70
+      ],
+      "firstTarget": "body:35",
+      "secondTarget": "body:36",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5011,
+    "law": "turn",
+    "first": {
+      "step": 84,
+      "a": {
+        "type": "press",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:23"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 84,
+      "evidence": [
+        24,
+        69,
+        84
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5016,
+    "law": "turn",
+    "first": {
+      "step": 75,
+      "a": {
+        "type": "press",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:19"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 75,
+      "evidence": [
+        51,
+        62,
+        75
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5020,
+    "law": "turn",
+    "first": {
+      "step": 88,
+      "a": {
+        "type": "press",
+        "targetId": "body:36"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:7"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 88,
+      "evidence": [
+        35,
+        75,
+        88
+      ],
+      "firstTarget": "body:35",
+      "secondTarget": "body:36",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5021,
+    "law": "turn",
+    "first": {
+      "step": 80,
+      "a": {
+        "type": "press",
+        "targetId": "body:36"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:12"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 80,
+      "evidence": [
+        22,
+        37,
+        80
+      ],
+      "firstTarget": "body:35",
+      "secondTarget": "body:36",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5022,
+    "law": "turn",
+    "first": {
+      "step": 74,
+      "a": {
+        "type": "press",
+        "targetId": "body:30"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:1"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 74,
+      "evidence": [
+        26,
+        66,
+        74
+      ],
+      "firstTarget": "body:29",
+      "secondTarget": "body:30",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5023,
+    "law": "turn",
+    "first": {
+      "step": 82,
+      "a": {
+        "type": "press",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:11"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 82,
+      "evidence": [
+        70,
+        72,
+        82
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5024,
+    "law": "turn",
+    "first": {
+      "step": 75,
+      "a": {
+        "type": "press",
+        "targetId": "body:21"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:32"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 75,
+      "evidence": [
+        23,
+        62,
+        75
+      ],
+      "firstTarget": "body:20",
+      "secondTarget": "body:21",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5026,
+    "law": "turn",
+    "first": {
+      "step": 82,
+      "a": {
+        "type": "press",
+        "targetId": "body:21"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:10"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 82,
+      "evidence": [
+        65,
+        77,
+        82
+      ],
+      "firstTarget": "body:20",
+      "secondTarget": "body:21",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5029,
+    "law": "turn",
+    "first": {
+      "step": 49,
+      "a": {
+        "type": "press",
+        "targetId": "body:33"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:9"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 49,
+      "evidence": [
+        26,
+        32,
+        49
+      ],
+      "firstTarget": "body:32",
+      "secondTarget": "body:33",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5032,
+    "law": "turn",
+    "first": {
+      "step": 47,
+      "a": {
+        "type": "press",
+        "targetId": "body:12"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:15"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 47,
+      "evidence": [
+        41,
+        44,
+        47
+      ],
+      "firstTarget": "body:11",
+      "secondTarget": "body:12",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5036,
+    "law": "turn",
+    "first": {
+      "step": 67,
+      "a": {
+        "type": "press",
+        "targetId": "body:12"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:9"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 67,
+      "evidence": [
+        33,
+        62,
+        67
+      ],
+      "firstTarget": "body:11",
+      "secondTarget": "body:12",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5039,
+    "law": "turn",
+    "first": {
+      "step": 74,
+      "a": {
+        "type": "press",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 74,
+      "evidence": [
+        38,
+        58,
+        74
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5041,
+    "law": "turn",
+    "first": {
+      "step": 88,
+      "a": {
+        "type": "press",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:13"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 88,
+      "evidence": [
+        39,
+        42,
+        88
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5045,
+    "law": "turn",
+    "first": {
+      "step": 69,
+      "a": {
+        "type": "press",
+        "targetId": "body:6"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:23"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 69,
+      "evidence": [
+        28,
+        67,
+        69
+      ],
+      "firstTarget": "body:5",
+      "secondTarget": "body:6",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5047,
+    "law": "turn",
+    "first": {
+      "step": 84,
+      "a": {
+        "type": "press",
+        "targetId": "body:3"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:20"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 84,
+      "evidence": [
+        42,
+        77,
+        84
+      ],
+      "firstTarget": "body:2",
+      "secondTarget": "body:3",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5051,
+    "law": "turn",
+    "first": {
+      "step": 80,
+      "a": {
+        "type": "press",
+        "targetId": "body:3"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:29"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 80,
+      "evidence": [
+        49,
+        77,
+        80
+      ],
+      "firstTarget": "body:2",
+      "secondTarget": "body:3",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5059,
+    "law": "turn",
+    "first": {
+      "step": 68,
+      "a": {
+        "type": "press",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:27"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 68,
+      "evidence": [
+        57,
+        65,
+        68
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5064,
+    "law": "turn",
+    "first": {
+      "step": 82,
+      "a": {
+        "type": "press",
+        "targetId": "body:3"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:9"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 82,
+      "evidence": [
+        23,
+        46,
+        82
+      ],
+      "firstTarget": "body:2",
+      "secondTarget": "body:3",
+      "firstVerb": "turn",
+      "secondVerb": "press"
+    }
+  },
+  {
+    "seed": 5001,
+    "law": "press",
+    "first": {
+      "step": 64,
+      "a": {
+        "type": "turn",
+        "targetId": "body:36"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:16"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 64,
+      "evidence": [
+        12,
+        30,
+        64
+      ],
+      "firstTarget": "body:35",
+      "secondTarget": "body:36",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5005,
+    "law": "press",
+    "first": {
+      "step": 54,
+      "a": {
+        "type": "turn",
+        "targetId": "body:18"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:19"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 54,
+      "evidence": [
+        46,
+        53,
+        54
+      ],
+      "firstTarget": "body:17",
+      "secondTarget": "body:18",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5006,
+    "law": "press",
+    "first": {
+      "step": 53,
+      "a": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:1"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 53,
+      "evidence": [
+        21,
+        23,
+        53
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5010,
+    "law": "press",
+    "first": {
+      "step": 74,
+      "a": {
+        "type": "turn",
+        "targetId": "body:9"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:11"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 74,
+      "evidence": [
+        11,
+        42,
+        74
+      ],
+      "firstTarget": "body:8",
+      "secondTarget": "body:9",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5012,
+    "law": "press",
+    "first": {
+      "step": 73,
+      "a": {
+        "type": "turn",
+        "targetId": "body:27"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:10"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 73,
+      "evidence": [
+        53,
+        54,
+        73
+      ],
+      "firstTarget": "body:26",
+      "secondTarget": "body:27",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5014,
+    "law": "press",
+    "first": {
+      "step": 74,
+      "a": {
+        "type": "turn",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:20"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 74,
+      "evidence": [
+        42,
+        46,
+        74
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5015,
+    "law": "press",
+    "first": {
+      "step": 94,
+      "a": {
+        "type": "turn",
+        "targetId": "body:6"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:9"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 94,
+      "evidence": [
+        45,
+        70,
+        94
+      ],
+      "firstTarget": "body:5",
+      "secondTarget": "body:6",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5018,
+    "law": "press",
+    "first": {
+      "step": 64,
+      "a": {
+        "type": "turn",
+        "targetId": "body:30"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:28"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 64,
+      "evidence": [
+        49,
+        62,
+        64
+      ],
+      "firstTarget": "body:29",
+      "secondTarget": "body:30",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5019,
+    "law": "press",
+    "first": {
+      "step": 83,
+      "a": {
+        "type": "turn",
+        "targetId": "body:27"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:7"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 83,
+      "evidence": [
+        46,
+        54,
+        83
+      ],
+      "firstTarget": "body:26",
+      "secondTarget": "body:27",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5022,
+    "law": "press",
+    "first": {
+      "step": 70,
+      "a": {
+        "type": "turn",
+        "targetId": "body:30"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:13"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 70,
+      "evidence": [
+        58,
+        63,
+        70
+      ],
+      "firstTarget": "body:29",
+      "secondTarget": "body:30",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5026,
+    "law": "press",
+    "first": {
+      "step": 84,
+      "a": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:28"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 84,
+      "evidence": [
+        30,
+        61,
+        84
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5028,
+    "law": "press",
+    "first": {
+      "step": 86,
+      "a": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:35"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 86,
+      "evidence": [
+        70,
+        78,
+        86
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5030,
+    "law": "press",
+    "first": {
+      "step": 64,
+      "a": {
+        "type": "turn",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:7"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 64,
+      "evidence": [
+        47,
+        50,
+        64
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5032,
+    "law": "press",
+    "first": {
+      "step": 87,
+      "a": {
+        "type": "turn",
+        "targetId": "body:6"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:5"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 87,
+      "evidence": [
+        40,
+        60,
+        87
+      ],
+      "firstTarget": "body:5",
+      "secondTarget": "body:6",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5034,
+    "law": "press",
+    "first": {
+      "step": 92,
+      "a": {
+        "type": "turn",
+        "targetId": "body:33"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:30"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 92,
+      "evidence": [
+        49,
+        70,
+        92
+      ],
+      "firstTarget": "body:32",
+      "secondTarget": "body:33",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5037,
+    "law": "press",
+    "first": {
+      "step": 92,
+      "a": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:4"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 92,
+      "evidence": [
+        45,
+        83,
+        92
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5039,
+    "law": "press",
+    "first": {
+      "step": 82,
+      "a": {
+        "type": "turn",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:3"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 82,
+      "evidence": [
+        24,
+        31,
+        82
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5046,
+    "law": "press",
+    "first": {
+      "step": 73,
+      "a": {
+        "type": "turn",
+        "targetId": "body:24"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:5"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 73,
+      "evidence": [
+        61,
+        62,
+        73
+      ],
+      "firstTarget": "body:23",
+      "secondTarget": "body:24",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5047,
+    "law": "press",
+    "first": {
+      "step": 70,
+      "a": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:24"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 70,
+      "evidence": [
+        16,
+        25,
+        70
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5049,
+    "law": "press",
+    "first": {
+      "step": 83,
+      "a": {
+        "type": "turn",
+        "targetId": "body:3"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:16"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unknown",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 83,
+      "evidence": [
+        24,
+        58,
+        83
+      ],
+      "firstTarget": "body:2",
+      "secondTarget": "body:3",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5051,
+    "law": "press",
+    "first": {
+      "step": 88,
+      "a": {
+        "type": "turn",
+        "targetId": "body:27"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:20"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 88,
+      "evidence": [
+        26,
+        31,
+        88
+      ],
+      "firstTarget": "body:26",
+      "secondTarget": "body:27",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5053,
+    "law": "press",
+    "first": {
+      "step": 76,
+      "a": {
+        "type": "turn",
+        "targetId": "body:15"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:29"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 76,
+      "evidence": [
+        15,
+        45,
+        76
+      ],
+      "firstTarget": "body:14",
+      "secondTarget": "body:15",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5055,
+    "law": "press",
+    "first": {
+      "step": 94,
+      "a": {
+        "type": "turn",
+        "targetId": "body:9"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:30"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 94,
+      "evidence": [
+        49,
+        75,
+        94
+      ],
+      "firstTarget": "body:8",
+      "secondTarget": "body:9",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5056,
+    "law": "press",
+    "first": {
+      "step": 75,
+      "a": {
+        "type": "turn",
+        "targetId": "body:27"
+      },
+      "b": {
+        "type": "press",
+        "targetId": "body:30"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 75,
+      "evidence": [
+        69,
+        74,
+        75
+      ],
+      "firstTarget": "body:26",
+      "secondTarget": "body:27",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5063,
+    "law": "press",
+    "first": {
+      "step": 94,
+      "a": {
+        "type": "turn",
+        "targetId": "body:33"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:6"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "change",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": true,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 94,
+      "evidence": [
+        41,
+        92,
+        94
+      ],
+      "firstTarget": "body:32",
+      "secondTarget": "body:33",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  },
+  {
+    "seed": 5064,
+    "law": "press",
+    "first": {
+      "step": 72,
+      "a": {
+        "type": "turn",
+        "targetId": "body:36"
+      },
+      "b": {
+        "type": "turn",
+        "targetId": "body:14"
+      },
+      "aBoosted": true,
+      "bBoosted": false,
+      "aDiscounted": false,
+      "bDiscounted": false,
+      "aOutcome": "change",
+      "bOutcome": "unchanged",
+      "aTargetChangeOnly": true,
+      "bTargetChangeOnly": false,
+      "aForm": true,
+      "bForm": false
+    },
+    "formation": {
+      "step": 72,
+      "evidence": [
+        26,
+        33,
+        72
+      ],
+      "firstTarget": "body:35",
+      "secondTarget": "body:36",
+      "firstVerb": "press",
+      "secondVerb": "turn"
+    }
+  }
+]
