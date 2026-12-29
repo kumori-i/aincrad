@@ -1,0 +1,152 @@
+[
+  {
+    "law": "turn",
+    "summary": {
+      "active": {
+        "preChanges": 137,
+        "postChanges": 500,
+        "firstTargetChanges": 186,
+        "ranked": 173,
+        "rankedChanges": 161,
+        "staleBefore": 12,
+        "staleAfter": 0,
+        "newRanked": 161,
+        "newRankedChanges": 161
+      },
+      "native": {
+        "preChanges": 33,
+        "postChanges": 419,
+        "firstTargetChanges": 51,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "staleBefore": 0,
+        "staleAfter": 0,
+        "newRanked": 0,
+        "newRankedChanges": 0
+      },
+      "masked": {
+        "preChanges": 33,
+        "postChanges": 419,
+        "firstTargetChanges": 51,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "staleBefore": 0,
+        "staleAfter": 0,
+        "newRanked": 0,
+        "newRankedChanges": 0
+      },
+      "stale": {
+        "preChanges": 137,
+        "postChanges": 350,
+        "firstTargetChanges": 42,
+        "ranked": 32,
+        "rankedChanges": 0,
+        "staleBefore": 12,
+        "staleAfter": 20,
+        "newRanked": 0,
+        "newRankedChanges": 0
+      },
+      "matched": {
+        "touching": {
+          "no-prior-positive": 54,
+          "no-contradiction": 4,
+          "no-reuse-gate": 4,
+          "no-later-new-discovery": 1,
+          "both-controls-no-change": 1
+        },
+        "separated": {
+          "no-prior-positive": 47,
+          "no-reuse-gate": 11,
+          "no-contradiction": 4,
+          "no-later-new-discovery": 1,
+          "both-controls-no-change": 1
+        }
+      },
+      "bothCausal": 0,
+      "staleAtGate": {
+        "alsoChanges": 0,
+        "noChange": 2
+      },
+      "stableRanked": 330,
+      "pairFirstTarget": {
+        "better": 49,
+        "equal": 13,
+        "worse": 2
+      }
+    }
+  },
+  {
+    "law": "press",
+    "summary": {
+      "active": {
+        "preChanges": 139,
+        "postChanges": 529,
+        "firstTargetChanges": 215,
+        "ranked": 190,
+        "rankedChanges": 184,
+        "staleBefore": 6,
+        "staleAfter": 0,
+        "newRanked": 184,
+        "newRankedChanges": 184
+      },
+      "native": {
+        "preChanges": 26,
+        "postChanges": 440,
+        "firstTargetChanges": 50,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "staleBefore": 0,
+        "staleAfter": 0,
+        "newRanked": 0,
+        "newRankedChanges": 0
+      },
+      "masked": {
+        "preChanges": 26,
+        "postChanges": 440,
+        "firstTargetChanges": 50,
+        "ranked": 0,
+        "rankedChanges": 0,
+        "staleBefore": 0,
+        "staleAfter": 0,
+        "newRanked": 0,
+        "newRankedChanges": 0
+      },
+      "stale": {
+        "preChanges": 139,
+        "postChanges": 383,
+        "firstTargetChanges": 43,
+        "ranked": 9,
+        "rankedChanges": 0,
+        "staleBefore": 6,
+        "staleAfter": 3,
+        "newRanked": 0,
+        "newRankedChanges": 0
+      },
+      "matched": {
+        "touching": {
+          "no-prior-positive": 53,
+          "no-contradiction": 4,
+          "no-reuse-gate": 5,
+          "no-later-new-discovery": 2
+        },
+        "separated": {
+          "no-prior-positive": 50,
+          "no-reuse-gate": 6,
+          "no-later-new-discovery": 3,
+          "no-contradiction": 5
+        }
+      },
+      "bothCausal": 0,
+      "staleAtGate": {
+        "alsoChanges": 0,
+        "noChange": 0
+      },
+      "stableRanked": 297,
+      "pairFirstTarget": {
+        "better": 51,
+        "equal": 11,
+        "worse": 2
+      }
+    }
+  }
+]

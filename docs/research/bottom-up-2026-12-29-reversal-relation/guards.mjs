@@ -1,0 +1,20 @@
+import a from 'node:assert/strict';import fs from 'node:fs';import {newReversalWorld} from './reversal-world.mjs';import {createRelationLearner} from './relation-learner.mjs';import {attestedRelation,pairContext} from './relation-evidence.mjs';
+let n=0;const check=(name,f)=>{f();n++;console.log('PASS',name)};
+for(const p of ['relation-evidence.mjs','relation-learner.mjs','optional-menu.mjs'])check('prior frozen bytes '+p,()=>a.deepEqual(fs.readFileSync(p),fs.readFileSync((process.argv[2]??'../mixed')+'/'+p)));
+const seed=2001,law='turn',w=newReversalWorld(seed,law),stable=newReversalWorld(seed,law,{reverse:false}),l=createRelationLearner(w.actor),stale=createRelationLearner(w.actor);
+const initial=w.observe(),targets=initial.objects.filter(o=>o.appearance.shape==='round'&&pairContext(initial.objects,o.id).band==='separated');
+check('stable and reversing worlds initially indistinguishable',()=>a.deepEqual(initial,stable.observe()));
+check('exact eight initially separated and eight touching subjects',()=>{a.equal(targets.length,8);a.equal(initial.objects.filter(o=>o.appearance.shape==='round').length,16)});
+const anchor=initial.objects[0].id,id0=targets[0].id,id1=targets[1].id,id2=targets[2].id;
+for(let i=1;i<=16;i++){const q=i===15?{type:'turn',targetId:id0}:{type:'look',targetId:anchor};const r=w.act(q),s=stable.act(q);a.deepEqual(r,s);l.receive(r);stale.receive(r)}
+check('no cue of switch at observation boundary',()=>a.deepEqual(w.observe(),stable.observe()));
+const menu=id=>[{action:{type:'look',targetId:id},score:10},{action:{type:'turn',targetId:id},score:9.4},{action:{type:'press',targetId:id},score:9.2}];
+check('positive prior expectation still present before actual contradiction',()=>a.equal(l.choose(menu(id2),w.observe().objects).selected,1));
+const failure=w.act({type:'turn',targetId:id1}),s=stable.act({type:'turn',targetId:id1});
+check('first old-rule action truly unchanged after flip, stable control changes',()=>{a.equal(attestedRelation(w.actor,failure).kind,'unchanged');a.equal(attestedRelation(stable.actor,s).kind,'change');a.deepEqual(failure.start,s.start);a.deepEqual(failure.completion.result,s.completion.result)});
+a.equal(l.receive(failure).kind,'unchanged');stale.receive(failure,{mask:true});
+check('own contrary receipt retires old guidance without hidden law cue',()=>{a.equal(l.choose(menu(id2),w.observe().objects).selected,0);a.equal(stale.choose(menu(id2),w.observe().objects).selected,1)});
+const newResult=w.act({type:'press',targetId:id1});a.equal(l.receive(newResult).kind,'change');stale.receive(newResult,{mask:true});
+check('alternative actually experienced, then new untouched target ranks',()=>{const z=l.choose(menu(id2),w.observe().objects);a.equal(z.selected,2);a.equal(z.evidence.event,18);a.equal(z.evidence.target,id1);a.equal(stale.choose(menu(id2),w.observe().objects).selected,1)});
+check('newly ranked action has actual physical consequence',()=>{const z=l.choose(menu(id2),w.observe().objects);a.equal(attestedRelation(w.actor,w.act(menu(id2)[z.selected].action)).kind,'change')});
+console.log(n,'guards passed');
