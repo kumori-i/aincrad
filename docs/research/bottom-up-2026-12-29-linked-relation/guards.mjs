@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {newChainWorld} from './chain-world.mjs';
+import {createChainMemory} from './chain-memory.mjs';
+import {attestedRelation} from './relation-evidence.mjs';
+let tests=0;function check(fn){fn();tests++;}
+const make=()=>{const w=newChainWorld(4242,'turn'),m=createChainMemory(w.actor);return {w,m,do:(type,id)=>m.receive(w.act({type,targetId:'body:'+id}))};};
+check(()=>{const z=make();assert.equal(z.do('press',3),null);assert.equal(z.do('turn',2),null);const x=z.do('press',3);assert.deepEqual(x.evidence,[1,2,3]);assert.equal(x.firstVerb,'turn');assert.equal(x.secondVerb,'press');});
+check(()=>{const z=make();z.do('turn',2);assert.equal(z.do('press',3),null);assert.equal(z.m.inspect().length,0);});
+check(()=>{const z=make();z.do('turn',3);z.do('turn',2);assert.equal(z.do('press',3),null);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',5);assert.equal(z.do('press',6),null);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);z.do('turn',5);assert.deepEqual(z.do('press',3).evidence,[1,2,4]);});
+check(()=>{const z=make();z.do('press',3);z.w.act({type:'turn',targetId:'body:2'});assert.equal(z.do('press',3),null);assert.equal(z.m.inspect().length,0);});
+check(()=>{const z=make();z.do('press',3);const r=z.w.act({type:'turn',targetId:'body:2'});r.completion.token.actor='peer';assert.equal(z.m.receive(r),null);assert.equal(z.do('press',3),null);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);const r=z.w.act({type:'press',targetId:'body:3'});r.settled.objects[0].position.x+=1;assert.equal(z.m.receive(r),null);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);const r=z.w.act({type:'press',targetId:'body:3'});r.event.handling.activeActionSeconds=0;assert.equal(z.m.receive(r),null);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);z.do('press',3);const cs=[{action:{type:'look',targetId:'body:5'},score:10},{action:{type:'turn',targetId:'body:5'},score:9}];const o=z.m.opportunities(cs,z.w.observe().objects,{selected:0,ranked:false});assert.equal(o.length,1);assert.equal(o[0].kind,'initiation');assert(o[0].rankable);assert(!z.m.opportunities(cs,z.w.observe().objects,{selected:0,ranked:true})[0].rankable);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);z.do('press',3);z.do('turn',5);const cs=[{action:{type:'look',targetId:'body:6'},score:10},{action:{type:'press',targetId:'body:6'},score:9}];const o=z.m.opportunities(cs,z.w.observe().objects,{selected:0,ranked:false});assert.equal(o.length,1);assert.equal(o[0].kind,'continuation');assert(o[0].rankable);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);z.do('press',3);z.do('look',6);const cs=[{action:{type:'look',targetId:'body:5'},score:10},{action:{type:'turn',targetId:'body:5'},score:9}];assert.equal(z.m.opportunities(cs,z.w.observe().objects,{selected:0,ranked:false}).length,0);});
+check(()=>{const z=make();z.do('press',3);z.do('turn',2);z.do('press',3);const r=z.w.act({type:'look',targetId:'body:5'});r.completion.token.actor='other';z.m.receive(r);assert.equal(z.m.inspect().length,0);});
+check(()=>{const z=make();z.do('press',3);for(let i=0;i<65;i++)z.do('look',4);z.do('turn',2);assert.equal(z.do('press',3),null);});
+check(()=>{const z=make();z.do('press',3);const r=z.w.act({type:'look',targetId:'body:1'});assert.equal(attestedRelation(z.w.actor,r).reason,'ambiguous-pair');assert.equal(z.m.receive(r),null);z.do('turn',2);assert.deepEqual(z.do('press',3).evidence,[1,3,4]);});
+console.log(tests+' guards passed');
