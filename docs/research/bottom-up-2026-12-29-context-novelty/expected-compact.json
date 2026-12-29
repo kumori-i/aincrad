@@ -1,0 +1,84 @@
+{
+  "linked": {
+    "pairs": 128,
+    "diverged": 128,
+    "strictFirst": 4,
+    "strictFirstForm": 4,
+    "activeOnlyForm": 76,
+    "shadowOnlyForm": 0,
+    "bothForm": 0,
+    "neitherForm": 52,
+    "changesPair": {
+      "fewer": 94,
+      "equal": 23,
+      "more": 11
+    },
+    "arms": {
+      "active": {
+        "formRuns": 76,
+        "formations": 103,
+        "offers": 25395,
+        "offerSteps": 7683,
+        "retry": 1184,
+        "retryChange": 112,
+        "retryUnchanged": 1072,
+        "retryUnknown": 0,
+        "changes": 1856,
+        "other": 10432
+      },
+      "shadow": {
+        "formRuns": 0,
+        "formations": 0,
+        "offers": 56871,
+        "offerSteps": 8223,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "changes": 2050,
+        "other": 10238
+      }
+    }
+  },
+  "stable": {
+    "pairs": 64,
+    "diverged": 0,
+    "strictFirst": 0,
+    "strictFirstForm": 0,
+    "activeOnlyForm": 0,
+    "shadowOnlyForm": 0,
+    "bothForm": 0,
+    "neitherForm": 64,
+    "changesPair": {
+      "fewer": 0,
+      "equal": 64,
+      "more": 0
+    },
+    "arms": {
+      "active": {
+        "formRuns": 0,
+        "formations": 0,
+        "offers": 0,
+        "offerSteps": 0,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "changes": 496,
+        "other": 2064
+      },
+      "shadow": {
+        "formRuns": 0,
+        "formations": 0,
+        "offers": 0,
+        "offerSteps": 0,
+        "retry": 0,
+        "retryChange": 0,
+        "retryUnchanged": 0,
+        "retryUnknown": 0,
+        "changes": 496,
+        "other": 2064
+      }
+    }
+  }
+}

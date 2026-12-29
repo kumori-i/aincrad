@@ -95,13 +95,22 @@
       "limit": "Not linked relational prerequisites, arbitrary plans, native construction or portable sequence engine."
     },
     {
+      "id": "context-aware-novelty",
+      "name": "Reconsidering a failed action after observed local change",
+      "status": "research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-29-context-novelty/context-novelty.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-29-context-novelty/README.md"],
+      "finding": "112/1,184 selected retries made actual physical changes after previously unchanged paid action, including 103 new dependency records; 64 stable control pairs exact with no restored novelty.",
+      "limit": "Most retries unchanged; active total physical changes fell from 2,050 to 1,856 under fixed budget. Not in portable or native code; investigate selective information value before promotion."
+    },
+    {
       "id": "relational-prerequisite",
       "name": "Learning a physical prerequisite",
-      "status": "research-null",
+      "status": "research-verified",
       "implementation": ["docs/research/bottom-up-2026-12-29-linked-relation/chain-memory.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-29-linked-relation/README.md"],
-      "finding": "256 ordinary runs produced no natural dependency formation; 2,196 actual changed-context opportunities had no repeat of a previously paid unchanged action.",
-      "limit": "Positive scripted guard is representation only. Next test context-aware novelty before activating sequence use."
+      "evidence": ["docs/research/bottom-up-2026-12-29-linked-relation/README.md", "docs/research/bottom-up-2026-12-29-context-novelty/README.md"],
+      "finding": "Prior 256 runs formed no dependency; after restoring novelty in observed changed contexts, 76/128 fresh paired trials formed 103 firsthand failure→prerequisite change→success records, versus zero in controls. Four matched first divergences formed a dependency immediately.",
+      "limit": "Research-only physical prerequisite hypothesis, not planned multi-step skill. No sequence choice activated; 1,072 unproductive retries and fewer total changes."
     },
     {
       "id": "communication",
