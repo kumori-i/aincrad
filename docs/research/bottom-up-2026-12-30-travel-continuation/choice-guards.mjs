@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {continuationGate} from './choice.mjs';
+import {newTravelWorld} from './travel-world.mjs';
+import {createChainMemory} from './chain-memory.mjs';
+import {attestTravel} from './travel-proof.mjs';
+let n=0;const check=f=>{f();n++;};
+function fixture(){
+ const w=newTravelWorld(6501,'turn'),chain=createChainMemory(w.actor),withheld=createChainMemory(w.actor,{retainAcrossTravel:false}),seen=new Map(w.observe().objects.map(o=>[o.id,0]));
+ const receive=r=>{chain.receive(r);withheld.receive(r);return r;};
+ for(const [type,id] of [['press',3],['turn',2],['press',3]])receive(w.act({type,targetId:'body:'+id}));
+ const r=receive(w.act({type:'move',targetId:w.observe().exits[0].id})),m=attestTravel(w.actor,r);for(const o of r.end.objects)seen.set(o.id,m.event);
+ receive(w.act({type:'turn',targetId:'body:14'}));
+ const view=w.observe(),menu=[{action:{type:'look',targetId:'body:14'},score:10},{action:{type:'press',targetId:'body:15'},score:9}],native={selected:0,ranked:false},offers=chain.opportunities(menu,view.objects,native,[]);
+ return {offers,menu,native,position:view.position,seen,moves:[m],chain,withheld,view};
+}
+check(()=>{const f=fixture(),g=continuationGate(f);assert(g);assert.equal(g.target,'body:15');assert.equal(g.index,1);});
+check(()=>{const f=fixture();assert(!continuationGate({...f,used:true}));});
+check(()=>{const f=fixture();assert(!continuationGate({...f,care:true}));});
+check(()=>{const f=fixture();assert(!continuationGate({...f,native:{selected:0,ranked:true}}));});
+check(()=>{const f=fixture();f.menu[0].action.type='move';assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.menu.pop();assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.menu[1].score=8.5;f.offers[0].gap=1.5;assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.offers[0].kind='initiation';assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.offers[0].blockedByKnown=true;assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.offers[0].sourcePosition=f.position;assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.seen.set('body:13',0);assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.seen.set('body:15',0);assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.moves[0].ok=false;assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.offers[0].proof=[1,3,5];assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.offers=f.withheld.opportunities(f.menu,f.view.objects,f.native,[]);assert(!continuationGate(f));});
+check(()=>{const f=fixture();f.offers[0].target='body:14';assert(!continuationGate(f));});
+console.log(n+' continuation choice guards passed');

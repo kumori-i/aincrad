@@ -124,11 +124,11 @@
     {
       "id": "retained-learning-across-travel",
       "name": "Retaining learned prerequisites after exploring a new area",
-      "status": "research-diagnostic",
-      "implementation": ["docs/research/bottom-up-2026-12-30-travel-retention/travel-proof.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/chain-memory.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/context-novelty.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-30-travel-retention/README.md"],
-      "finding": "128 matched shadow trials voluntarily traveled; 113 retained-arm runs preserved learned dependencies across movement. In 78 runs independent new-area continuation candidates met the unchanged choice gate; withholding completed chains at travel eliminated cross-area offers.",
-      "limit": "Pure shadow audit, not causal skill use. Discrete local-view travel and memory-boundary implementation; not integrated native or portable package. No initiation gate and no prospective multi-action sequence claim."
+      "status": "research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-30-travel-retention/travel-proof.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/chain-memory.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/context-novelty.mjs", "docs/research/bottom-up-2026-12-30-travel-continuation/choice.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-30-travel-retention/README.md", "docs/research/bottom-up-2026-12-30-travel-continuation/README.md"],
+      "finding": "128 matched calibration trials voluntarily traveled; 113 retained-arm runs preserved learned dependencies across movement. All 78 qualifying first continuation choices caused paid changes on untouched new-area targets while both controls left those targets unchanged. 70 controls later succeeded 3–202 simulated seconds later (mean 37.21); eight censored; 50 no gate.",
+      "limit": "Independent discrete-travel workbench, calibration panel only. One continuation intervention per run after native prerequisite; no full sequence initiation, generalization, native integration or portable package."
     },
     {
       "id": "communication",
