@@ -1,4 +1,4 @@
-# Aincrad DNA — v0.2.0 (research)
+# Aincrad DNA — v0.3.0 (research)
 
 A shared **learning mechanism**, not acquired knowledge or a collection of solutions. Aster and Mira should receive the same process for turning experience into useful behavior, while their memories develop independently. The long-term goal is to move this mechanism to unfamiliar virtual worlds without transferring knowledge of Ozark, Minecraft, food sources, recipes, or task-specific objectives.
 
@@ -15,7 +15,7 @@ A shared **learning mechanism**, not acquired knowledge or a collection of solut
 | Sensory/physical adapter | [Relation adapter](adapters/relation.mjs), [exact outcome validation](adapters/relation-evidence.mjs); supplies one demonstrably tested representation of physical observations, not world knowledge. |
 | Individual learned memory | Created empty per actor by the core; bounded 64 outcome records and separate session-local tried-target history. Native world currently persists different, validated individual memory via [discovery state](../src/discovery-state.js) and [save boundary](../src/ozark-save.js). No seed memories or shared acquired knowledge. |
 | Innate body, drives, sensory and action interfaces | Authored native scaffolds: [biology](../src/biology-config.js), [interoception](../src/interoception.js), [perception](../src/perception.js), [primitive config](../src/discovery-config.js), [cognition](../src/cognition.js). These are not yet extracted into the portable core. |
-| Curiosity, exploration, social observation, sequences | See the capability index for source and restricted evidence. Verified standalone/native-lab findings are distinct from null opportunity results. None is falsely described as integrated into the portable core. |
+| Curiosity, exploration, social observation, sequences | See the capability index for source and restricted evidence. Verified standalone/native-lab findings are distinct from null opportunity results. The experimental dependency module now preserves the specific tested continuation behavior; other abilities are not integrated into the portable core. |
 
 ## Public interface
 
@@ -39,6 +39,19 @@ The example is a wiring illustration, not an executable recipe or integrated gam
 
 The generic mechanism has no world name, food definition, motor list, pretrained weights, recipe, agent identity baked in, task reward, or hidden target injection. It remembers outcomes keyed by the adapter's perceptual context and the agent's chosen motor. Later contradictory firsthand evidence supersedes earlier expectations. Only a currently offered distinct untouched target can receive a bounded near-tie preference. A score gap of at least 1.5 preserves host priority; if the host's first choice is already supported by own memory it is preserved. Host scores themselves remain host policy, not learned. The public API accepts a trusted adapter, not a callback from an untrusted model or observation. Store one learner per actor incarnation/session. A new learner starts empty. The 64 retained records are bounded, but the separate tried-target set grows during its session; no persistent-memory API is defined yet. This limitation needs a bounded identity/epoch retention design before production.
 
+### Experimental dependency interface
+```js
+import { createDependencyLearner, relationalDependencyAdapter } from './dna/experimental.mjs';
+
+const dependencies = createDependencyLearner('aster', relationalDependencyAdapter);
+// Receive only canonical completed receipts, including attested movement.
+dependencies.receive(completedReceipt);
+// No execution: candidates use the host's existing optional menu and knowledge.
+const offers = dependencies.opportunities(menu, visibleObjects, singleStepChoice, ownOutcomeRecords);
+```
+
+A host adapter owns its actual sensing, action execution, receipt proof, context signature, observed after-key, entity equality and local site representation. The core does not import host geometry or know a specific motor name. It can remember a two-action dependency with a shared observable anchor; more general planning is not established. Keep urgent bodily priorities outside this optional gate. Refer to [verification and adapter boundary](VERIFICATION-0.3.md) before using another host.
+
 ## Verification and advancement rules
 
 ```sh
@@ -57,4 +70,4 @@ When adding or changing a capability:
 4. Promote to portable code only with reproducible evidence and adapter isolation. Retain old checkpoints; don't silently alter selection thresholds or erase nulls.
 5. Native integration is separate and must preserve bodily authority, save safety, entry point and supported-platform validation. General cross-world learning requires a new independent environment and preregistered assessment.
 
-The context-aware curiosity experiment now produces actual firsthand dependency records, but it also generates many unproductive retries. The [selective-curiosity follow-up](../docs/research/bottom-up-2026-12-29-selective-curiosity/README.md) reduced futile retries and increased dependency discoveries by using own prior motor outcomes. This is now an opt-in research extension, not a production policy. A [travel-retention audit](../docs/research/bottom-up-2026-12-30-travel-retention/README.md) identified genuine new-area continuation opportunities. Matched [calibration](../docs/research/bottom-up-2026-12-30-travel-continuation/README.md) and [fresh holdout](../docs/research/bottom-up-2026-12-30-travel-holdout/README.md) tests verified the specific second action in all 163 qualifying trials across 256 matched trials; 93 had no gate. This remains a research workbench rather than portable sequence code; the holdout had fewer total physical changes, so the local advantage is not a global efficiency claim. See the [v0.2 verification](VERIFICATION-0.2.md). Social teaching, self-directed planning, autonomous communication and cross-world generalization remain research goals, not shipped DNA.
+The context-aware curiosity experiment now produces actual firsthand dependency records, but it also generates many unproductive retries. The [selective-curiosity follow-up](../docs/research/bottom-up-2026-12-29-selective-curiosity/README.md) reduced futile retries and increased dependency discoveries by using own prior motor outcomes. This is now an opt-in research extension, not a production policy. A [travel-retention audit](../docs/research/bottom-up-2026-12-30-travel-retention/README.md) identified genuine new-area continuation opportunities. Matched [calibration](../docs/research/bottom-up-2026-12-30-travel-continuation/README.md) and [fresh holdout](../docs/research/bottom-up-2026-12-30-travel-holdout/README.md) tests verified the specific second action in all 163 qualifying trials across 256 matched trials; 93 had no gate. The [v0.3 dependency learner](experimental/dependency-learner.mjs) now separates this specific experience-to-dependency rule from the [relational adapter](adapters/relational-dependency.mjs) with exact replay parity in both panels. The opt-in [continuation gate](experimental/continuation-gate.mjs) only reorders existing choices within its verified constraints. The holdout had fewer total physical changes, so the local advantage is not a global efficiency claim. See [v0.3 verification](VERIFICATION-0.3.md) and [v0.2 verification](VERIFICATION-0.2.md). Social teaching, self-directed planning, autonomous communication and cross-world generalization remain research goals, not shipped DNA.

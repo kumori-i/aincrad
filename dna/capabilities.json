@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "dnaVersion": "0.2.0",
+  "dnaVersion": "0.3.0",
   "asOf": "2026-12-30",
   "nativeBaseline": "9826cc3cc9786440d9a3d703f1e37f31b7c4f0c4",
   "capabilities": [
@@ -124,11 +124,11 @@
     {
       "id": "retained-learning-across-travel",
       "name": "Retaining learned prerequisites after exploring a new area",
-      "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-30-travel-retention/travel-proof.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/chain-memory.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/context-novelty.mjs", "docs/research/bottom-up-2026-12-30-travel-continuation/choice.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-30-travel-retention/README.md", "docs/research/bottom-up-2026-12-30-travel-continuation/README.md", "docs/research/bottom-up-2026-12-30-travel-holdout/README.md"],
-      "finding": "128 matched calibration trials voluntarily traveled; 113 retained-arm runs preserved learned dependencies across movement. All 78 qualifying first continuation choices caused paid changes on untouched new-area targets while both controls left those targets unchanged. 70 controls later succeeded 3–202 simulated seconds later (mean 37.21); eight censored; 50 no gate.",
-      "limit": "Independent discrete-travel workbench, fresh seeds but same world. One continuation intervention after native prerequisite, zero initiation gates. Holdout total changes fell from 2,554 to 2,543 and moves from 410 to 404; no global efficiency or survival claim, full prospective sequence, native integration or portable package."
+      "status": "portable-research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-30-travel-retention/travel-proof.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/chain-memory.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/context-novelty.mjs", "docs/research/bottom-up-2026-12-30-travel-continuation/choice.mjs", "dna/experimental/dependency-learner.mjs", "dna/adapters/relational-dependency.mjs", "dna/experimental/continuation-gate.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-30-travel-retention/README.md", "docs/research/bottom-up-2026-12-30-travel-continuation/README.md", "docs/research/bottom-up-2026-12-30-travel-holdout/README.md", "dna/VERIFICATION-0.3.md"],
+      "finding": "Calibration 78/128 and fresh holdout 85/128 qualifying first continuations after voluntary travel; all 163 caused paid changes on untouched new-area targets while controls did not. In holdout 79 controls later succeeded 4–194 simulated seconds later (mean 46.03); six censored, 43 no gate. Exact extraction parity across 768 trajectories.",
+      "limit": "Opt-in shared-anchor dependency algorithm and relational adapter, not arbitrary plans or cross-world learning. First prerequisite chosen natively; zero initiation gates. Global holdout changes/moves slightly lower. No native integration, body controller or persistence."
     },
     {
       "id": "communication",

@@ -1,16 +1,17 @@
 {
   "name": "aincrad-dna",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "description": "Research-only portable firsthand experience learner",
+  "description": "Research-only portable firsthand experience and experimental dependency learning",
   "exports": {
     ".": "./index.mjs",
     "./experimental": "./experimental.mjs"
   },
   "scripts": {
-    "test": "node tests/core.mjs && node tests/index.mjs && node tests/experimental.mjs && node tests/parity.mjs",
-    "test:experimental": "node tests/experimental.mjs"
+    "test": "node tests/core.mjs && node tests/index.mjs && node tests/experimental.mjs && node tests/parity.mjs && node tests/dependency.mjs && node tests/dependency-parity.mjs",
+    "test:experimental": "node tests/experimental.mjs",
+    "test:dependency": "node tests/dependency.mjs && node tests/dependency-parity.mjs"
   },
   "engines": {
     "node": ">=22.12.0"
