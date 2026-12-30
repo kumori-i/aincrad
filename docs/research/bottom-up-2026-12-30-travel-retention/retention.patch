@@ -1,0 +1,88 @@
+--- parent/chain-memory.mjs
++++ research/chain-memory.mjs
+@@ -1,12 +1,22 @@
+ import {attestedRelation,pairContext} from './relation-evidence.mjs';
++import {attestTravel} from './travel-proof.mjs';
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),clone=structuredClone;
+ const pick=(os,ids)=>ids.map(id=>os.find(o=>o.id===id));
+ const exact=(a,b,ids)=>same(pick(a,ids),pick(b,ids));
+ const keyOf=(ctx,band)=>{const k=JSON.parse(ctx.key);k[2]=band;return JSON.stringify(k);};
+-export function createChainMemory(actor){
++export function createChainMemory(actor,{retainAcrossTravel=true}={}){
+  const history=[],chains=[],tried=new Set();let last=null;
+  function receive(r){
++  if(r?.request?.type==='move'){
++   const x=attestTravel(actor,r);
++   if(!x.ok||(!last&&x.token?.sequence!==1)||last&&(!same(last.settled,r.start)||x.token.sequence!==last.x.token.sequence+1||x.event!==last.x.event+1)){
++    history.length=0;chains.length=0;tried.clear();last=null;return null;
++   }
++   history.length=0;if(!retainAcrossTravel)chains.length=0;
++   last={x,start:clone(r.start),settled:clone(r.settled)};return null;
++  }
+   let x=attestedRelation(actor,r);
++  if(!same(r?.start?.position,r?.end?.position)||!same(r?.end?.position,r?.settled?.position)||!same(r?.start?.exits,r?.end?.exits)||!same(r?.end?.exits,r?.settled?.exits))x={ok:false,reason:'unlicensed-movement'};
+   if(!x.ok){
+    // An ambiguous nearest pair cannot supply evidence, but its already-validated
+    // scope, paid receipt and settled observations can bridge an observed interval.
+@@ -36,7 +46,7 @@
+      if(!exact(fail.settled.objects,a.start.objects,ids)||history.slice(k+1,j).some(z=>!exact(a.start.objects,z.start.objects,ids)||!exact(a.start.objects,z.settled.objects,ids)))continue;
+      const first=pairContext(a.start.objects,f.target);
+      if(!first||first.key!==f.cue)continue;
+-     const rec={firstCue:f.cue,firstAfter:keyOf(first,f.to),secondCue:x.cue,secondAfter:keyOf(sb,x.to),firstVerb:f.verb,secondVerb:x.verb,firstTarget:f.target,secondTarget:x.target,neighbor:x.neighbor,evidence:[b.event,f.event,x.event],tokens:[b.token,f.token,x.token]};
++     const rec={firstCue:f.cue,firstAfter:keyOf(first,f.to),secondCue:x.cue,secondAfter:keyOf(sb,x.to),firstVerb:f.verb,secondVerb:x.verb,firstTarget:f.target,secondTarget:x.target,neighbor:x.neighbor,evidence:[b.event,f.event,x.event],tokens:[b.token,f.token,x.token],sourcePosition:clone(a.start.position)};
+      const signature=JSON.stringify([rec.firstCue,rec.firstAfter,rec.secondCue,rec.secondAfter,rec.firstVerb,rec.secondVerb]);
+      learned={...rec,signature};const ix=chains.findIndex(z=>z.signature===signature);if(ix>=0)chains.splice(ix,1);chains.push(learned);if(chains.length>16)chains.shift();break;
+     }
+@@ -61,7 +71,7 @@
+     const target=kind==='initiation'?id:second,verb=kind==='initiation'?rec.firstVerb:rec.secondVerb;
+     const ix=cs.findIndex(z=>z.action.targetId===target&&z.action.type===verb);if(ix<0)continue;
+     const score=cs[ix].score,gap=base.score-score;
+-    result.push({kind,first:id,second,neighbor:p.neighbor.id,target,verb,selected:ix===native.selected,gap,blockedByKnown:!!native.ranked||!!known,rankable:!native.ranked&&!known&&gap>0&&gap<1.5,proof:rec.evidence});
++    result.push({kind,first:id,second,neighbor:p.neighbor.id,target,verb,selected:ix===native.selected,gap,blockedByKnown:!!native.ranked||!!known,rankable:!native.ranked&&!known&&gap>0&&gap<1.5,proof:rec.evidence,sourcePosition:clone(rec.sourcePosition)});
+    }
+   }
+   return result;
+--- parent/context-novelty.mjs
++++ research/context-novelty.mjs
+@@ -1,4 +1,5 @@
+ import {attestedRelation,pairContext} from './relation-evidence.mjs';
++import {attestTravel} from './travel-proof.mjs';
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),clone=structuredClone;
+ const contexts=views=>new Map(views.map(o=>[o.id,pairContext(views,o.id)]));
+ function context(views,id,index=contexts(views)){
+@@ -25,17 +26,23 @@
+  return different;
+ }
+ export function createContextNovelty(actor){
+- const records=[];let last=null,blocked=false;
++ const records=[];let last=null,blocked=false,generation=0;
+  function receive(r){
+   if(blocked)return null;
+-  const x=attestedRelation(actor,r),token=r?.completion?.token;
++  if(r?.request?.type==='move'){
++   const x=attestTravel(actor,r);
++   if(!x.ok||(!last&&x.token?.sequence!==1)||last&&(!same(last.settled,r.start)||x.token.sequence!==last.sequence+1||x.event!==last.event+1)){blocked=true;records.length=0;return null;}
++   last={settled:clone(r.settled),sequence:x.token.sequence,event:x.event};generation++;return null;
++  }
++  let x=attestedRelation(actor,r);const token=r?.completion?.token;
++  if(!same(r?.start?.position,r?.end?.position)||!same(r?.end?.position,r?.settled?.position)||!same(r?.start?.exits,r?.end?.exits)||!same(r?.end?.exits,r?.settled?.exits))x={ok:false,reason:'unlicensed-movement'};
+   if(!x.ok&&x.reason!=='ambiguous-pair'||!token||(!last&&token.sequence!==1)||last&&(!same(last.settled,r.start)||token.sequence!==last.sequence+1||r.event.id!==last.event+1)){blocked=true;records.length=0;return null;}
+   last={settled:clone(r.settled),sequence:token.sequence,event:r.event.id};
+   if(!x.ok)return null;
+   const c=context(r.start.objects,x.target);
+   if(!c)return null;
+   if(records.length>=128){blocked=true;records.length=0;return null;}
+-  records.push({target:x.target,verb:x.verb,kind:x.kind,event:x.event,context:clone(c)});
++  records.push({target:x.target,verb:x.verb,kind:x.kind,event:x.event,generation,context:clone(c)});
+   return x.kind;
+  }
+  function offers(menu,views){
+@@ -43,7 +50,7 @@
+   const cache=new Map(),out=[],index=contexts(views);
+   for(let i=0;i<menu.length;i++){
+    const {targetId, type}=menu[i].action;
+-   const earlier=records.filter(r=>r.target===targetId&&r.verb===type);if(!earlier.length)continue;
++   const earlier=records.filter(r=>r.generation===generation&&r.target===targetId&&r.verb===type);if(!earlier.length)continue;
+    if(!cache.has(targetId))cache.set(targetId,context(views,targetId,index));
+    const c=cache.get(targetId);if(!c||earlier.some(r=>same(r.context,c)))continue;
+    // Require the latest compatible own action to have been paid and unchanged.
