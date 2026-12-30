@@ -1,0 +1,32 @@
+{
+  "runs": 128,
+  "gateRuns": 85,
+  "noGate": 43,
+  "paidChanges": 85,
+  "strictImmediate": 85,
+  "controlLater": 79,
+  "controlCensored": 6,
+  "positiveSeconds": 79,
+  "deltaSeconds": {
+    "min": 4,
+    "max": 194,
+    "mean": 46.0253164556962
+  },
+  "totals": {
+    "active": {
+      "changes": 2543,
+      "paid": 29304,
+      "moves": 404
+    },
+    "shadow": {
+      "changes": 2554,
+      "paid": 29395,
+      "moves": 410
+    },
+    "withheld": {
+      "changes": 2554,
+      "paid": 29395,
+      "moves": 410
+    }
+  }
+}
