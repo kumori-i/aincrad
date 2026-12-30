@@ -1,0 +1,53 @@
+{
+  "runs": 128,
+  "gates": 128,
+  "noGate": 0,
+  "strictFirst": 128,
+  "firstPaid": 128,
+  "controlsLater": 128,
+  "controlsCensored": 0,
+  "seconds": {
+    "min": 3,
+    "max": 66,
+    "mean": 29.296875
+  },
+  "byOrientation": {
+    "1": {
+      "gate": 64,
+      "strict": 64
+    },
+    "-1": {
+      "gate": 64,
+      "strict": 64
+    }
+  },
+  "totals": {
+    "active": {
+      "ranks": 876,
+      "rankChanges": 876,
+      "unknown": 0,
+      "changes": 4478,
+      "newTargetsChanged": 1536,
+      "effort": 6144,
+      "energy": 9636.903876
+    },
+    "shadow": {
+      "ranks": 0,
+      "rankChanges": 0,
+      "unknown": 0,
+      "changes": 3860,
+      "newTargetsChanged": 1536,
+      "effort": 6144,
+      "energy": 8600.041463
+    },
+    "masked": {
+      "ranks": 0,
+      "rankChanges": 0,
+      "unknown": 0,
+      "changes": 3860,
+      "newTargetsChanged": 1536,
+      "effort": 6144,
+      "energy": 8600.041463
+    }
+  }
+}

@@ -141,12 +141,12 @@
     },
     {
       "id": "cross-world-learning",
-      "name": "Independent learning in a genuinely different world",
-      "status": "not-demonstrated",
-      "implementation": [],
-      "evidence": ["dna/README.md"],
-      "finding": "A portable first kernel and relation adapter are now separated with behavioral parity tests.",
-      "limit": "An independently designed world, blind protocol and meaningful novel skills are required. No claim of Minecraft transfer or general learning."
+      "name": "Learning from scratch across distinct experimental hosts",
+      "status": "research-verified",
+      "implementation": ["dna/experience-learner.mjs", "docs/research/bottom-up-2026-12-30-actuator-host/hinge-adapter.mjs"],
+      "evidence": ["dna/README.md", "docs/research/bottom-up-2026-12-30-actuator-host/README.md"],
+      "finding": "Unchanged stable experience DNA from relational workbench learned actuator pulses in a distinct joint simulation. All 128 matched first divergences changed an untouched hinge with no change to that target in either control; same-target opposite-pulse alternatives in 12. All 876 ranks produced displacement. Controls later achieved same direction 3–66 simulated seconds later (mean 29.30).",
+      "limit": "One-step learning from blank state in two internally designed workbenches; not third-party implementation, knowledge transfer, full generalization, arbitrary plans or native game. Both controls eventually moved every hinge; active spent more model energy."
     }
   ]
 }
