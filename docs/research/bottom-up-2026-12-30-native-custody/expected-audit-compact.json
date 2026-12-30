@@ -1,0 +1,452 @@
+{
+  "ordinary": {
+    "contacts": 544,
+    "old:unchanged": 379,
+    "typed:observation-without-detachment": 166,
+    "old:change": 71,
+    "typed:material-detached": 71,
+    "typed:observed-nondetachment": 213,
+    "old:unknown": 94,
+    "typed:custody-acquired": 49,
+    "native-held-code": 49,
+    "typed:unknown": 45,
+    "menus": 849,
+    "pressureOld:not-physical-contact": 480,
+    "pressureTyped:not-physical-contact": 480,
+    "custody:not-physical-contact": 480,
+    "pressureOld:insufficient-pressure": 240,
+    "pressureTyped:insufficient-pressure": 240,
+    "custody:no-custody-supported-near-tie": 80,
+    "pressureOld:no-visible-feasible-source": 124,
+    "pressureTyped:no-visible-feasible-source": 124,
+    "custody:not-visible-feasible": 124,
+    "custody:previous-motor-contact": 131,
+    "custody:preserve-known-success": 32,
+    "custody:eligible": 2,
+    "pressureOld:eligible": 3,
+    "pressureTyped:eligible": 3,
+    "menu-unmatched": 2,
+    "pressureOld:no-untested-near-tie": 2,
+    "pressureTyped:no-untested-near-tie": 2
+  },
+  "causalActive": {
+    "contacts": 203,
+    "old:unchanged": 140,
+    "typed:observation-without-detachment": 64,
+    "old:unknown": 37,
+    "typed:unknown": 21,
+    "typed:observed-nondetachment": 76,
+    "old:change": 26,
+    "typed:material-detached": 26,
+    "typed:custody-acquired": 16,
+    "native-held-code": 16,
+    "menus": 297,
+    "pressureOld:not-physical-contact": 172,
+    "pressureTyped:not-physical-contact": 172,
+    "custody:not-physical-contact": 172,
+    "pressureOld:insufficient-pressure": 80,
+    "pressureTyped:insufficient-pressure": 80,
+    "custody:no-custody-supported-near-tie": 25,
+    "pressureOld:no-visible-feasible-source": 39,
+    "pressureTyped:no-visible-feasible-source": 39,
+    "custody:not-visible-feasible": 39,
+    "custody:previous-motor-contact": 43,
+    "custody:preserve-known-success": 14,
+    "pressureOld:priority-or-no-alternative": 3,
+    "pressureTyped:priority-or-no-alternative": 3,
+    "custody:priority": 3,
+    "pressureOld:eligible": 1,
+    "pressureTyped:eligible": 1,
+    "custody:eligible": 1,
+    "pressureOld:no-untested-near-tie": 2,
+    "pressureTyped:no-untested-near-tie": 2
+  },
+  "causalControls": {
+    "contacts": 406,
+    "old:unchanged": 286,
+    "typed:observation-without-detachment": 126,
+    "old:unknown": 66,
+    "typed:unknown": 34,
+    "typed:observed-nondetachment": 160,
+    "old:change": 54,
+    "typed:material-detached": 54,
+    "typed:custody-acquired": 32,
+    "native-held-code": 32,
+    "menus": 596,
+    "pressureOld:not-physical-contact": 338,
+    "pressureTyped:not-physical-contact": 338,
+    "custody:not-physical-contact": 338,
+    "pressureOld:insufficient-pressure": 164,
+    "pressureTyped:insufficient-pressure": 164,
+    "custody:no-custody-supported-near-tie": 50,
+    "pressureOld:no-visible-feasible-source": 88,
+    "pressureTyped:no-visible-feasible-source": 88,
+    "custody:not-visible-feasible": 88,
+    "custody:previous-motor-contact": 90,
+    "custody:preserve-known-success": 28,
+    "pressureOld:eligible": 6,
+    "pressureTyped:eligible": 6,
+    "custody:eligible": 2
+  },
+  "runs": [
+    {
+      "kind": "ordinary-shadow",
+      "dir": "social",
+      "i": 0,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "social",
+      "i": 1,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 6889,
+          "at": 114.81666666666143,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 5,
+          "gap": 0.5145865166559815,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:723"
+            },
+            "score": 9.214545158669353,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 30,
+            "event": 68,
+            "at": 81.88333333332997,
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "verb": "grasp",
+            "target": "object:724",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.499999999999858,
+            "heldTarget": "object:724"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:723"
+            },
+            "score": 9.729131675325334,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ]
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "social",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 10484,
+          "at": 174.73333333336453,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 5,
+          "gap": 0.5250208312645555,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "score": 9.22908267006278,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 43,
+            "event": 110,
+            "at": 138.81666666666928,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:724",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.5000000000019895,
+            "heldTarget": "object:724"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.754103501327336,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ]
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "social",
+      "i": 3,
+      "held": 7,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "social",
+      "i": 4,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "fresh",
+      "i": 0,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "fresh",
+      "i": 1,
+      "held": 4,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "fresh",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "ordinary-shadow",
+      "dir": "fresh",
+      "i": 3,
+      "held": 7,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "causal-active",
+      "dir": "social",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "causal-shadow",
+      "dir": "social",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 10484,
+          "at": 174.73333333336453,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 5,
+          "gap": 0.5250208312645555,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "score": 9.22908267006278,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 43,
+            "event": 110,
+            "at": 138.81666666666928,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:724",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.5000000000019895,
+            "heldTarget": "object:724"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.754103501327336,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ]
+    },
+    {
+      "kind": "causal-withheld",
+      "dir": "social",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 10484,
+          "at": 174.73333333336453,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 5,
+          "gap": 0.5250208312645555,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "score": 9.22908267006278,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 43,
+            "event": 110,
+            "at": 138.81666666666928,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:724",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.5000000000019895,
+            "heldTarget": "object:724"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.754103501327336,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ]
+    },
+    {
+      "kind": "causal-active",
+      "dir": "fresh",
+      "i": 0,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 6107,
+          "at": 101.78333333332884,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 6,
+          "gap": 1.350237940903753,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "score": 8.43945709289983,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 34,
+            "event": 74,
+            "at": 96.61666666666247,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:725",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.4451331025633034,
+            "wallSeconds": 2.4499999999998607,
+            "heldTarget": "object:725"
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "score": 9.789695033803582,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ]
+    },
+    {
+      "kind": "causal-shadow",
+      "dir": "fresh",
+      "i": 0,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "causal-withheld",
+      "dir": "fresh",
+      "i": 0,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "causal-active",
+      "dir": "fresh",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "causal-shadow",
+      "dir": "fresh",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    },
+    {
+      "kind": "causal-withheld",
+      "dir": "fresh",
+      "i": 2,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": []
+    }
+  ]
+}

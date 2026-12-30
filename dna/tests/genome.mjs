@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {EXPERIENCE_RULES} from '../index.mjs';
+import {DEPENDENCY_RULES} from '../experimental.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url)));
+const g=read('genome.json'),p=read('package.json'),caps=read('capabilities.json');
+assert.equal(g.schema,1);assert.equal(g.genomeVersion,p.version);assert.equal(g.genomeVersion,caps.dnaVersion);
+assert.equal(g.assembly,'descriptive-research-manifest');
+assert.deepEqual(g.initialIndividualState,{experiencedOutcomes:'empty',learnedDependencies:'empty',contextNoveltyLedger:'empty',acquiredKnowledge:'empty',sharedAcquiredMemory:false,pretrainedWeights:false});
+const paths=p=>typeof p==='string'&&!p.includes('..')&&existsSync(new URL('../../'+p,import.meta.url));
+const capIds=new Set(caps.capabilities.map(c=>c.id)),ports=new Set(g.ports.map(p=>p.id)),modules=new Set();
+assert.equal(ports.size,g.ports.length);
+for(const m of g.modules){
+ assert(!modules.has(m.id));modules.add(m.id);assert(m.requires.every(p=>ports.has(p)));assert(m.capabilities.every(x=>capIds.has(x)));
+ assert(m.implementation.every(paths));
+ assert(['stable-research','experimental-opt-in','native-host','research-only','planned'].includes(m.status));
+ if(m.status==='planned')assert.equal(m.implementation.length,0);
+ else assert(m.implementation.length);
+ if(m.entry){assert(paths(m.entry));const e=await import(new URL('../../'+m.entry,import.meta.url));assert.equal(typeof e[m.factory],'function');}
+}
+const byId=id=>g.modules.find(m=>m.id===id);
+assert.deepEqual(byId('firsthand-experience').parameters,EXPERIENCE_RULES);
+assert.deepEqual(byId('dependency-memory').parameters,DEPENDENCY_RULES);
+// Native research source has host-relative imports; keep exact configured values
+// checked against its immutable source without executing the native lab.
+const reg=readFileSync(new URL('../../docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs',import.meta.url),'utf8');
+const r=reg.match(/RULES=Object\.freeze\(\{([^}]+)\}\)/);assert(r);
+const parsed=Object.fromEntries(r[1].split(',').map(k=>{const [key,v]=k.split(':');return [key,Number(v)];}));
+assert.deepEqual(byId('persistence-regulation').parameters,parsed);
+console.log(g.modules.length+' genome modules and '+g.ports.length+' ports validated');

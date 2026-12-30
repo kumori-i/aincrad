@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "genomeVersion": "0.3.0",
+  "kind": "inherited-development-definition",
+  "assembly": "descriptive-research-manifest",
+  "initialIndividualState": {
+    "experiencedOutcomes": "empty",
+    "learnedDependencies": "empty",
+    "contextNoveltyLedger": "empty",
+    "acquiredKnowledge": "empty",
+    "sharedAcquiredMemory": false,
+    "pretrainedWeights": false
+  },
+  "ports": [
+    {
+      "id": "body",
+      "owner": "host",
+      "provides": [
+        "qualitative internal needs",
+        "physical motor capabilities",
+        "urgent care priority"
+      ]
+    },
+    {
+      "id": "senses",
+      "owner": "host",
+      "provides": [
+        "local observations",
+        "own bodily state",
+        "perceivable peer behavior"
+      ]
+    },
+    {
+      "id": "action",
+      "owner": "host",
+      "provides": [
+        "feasible optional choice menu",
+        "canonical paid action receipt",
+        "settled observation",
+        "scope and identity"
+      ]
+    },
+    {
+      "id": "experience",
+      "owner": "DNA",
+      "provides": [
+        "actor-owned outcome associations",
+        "evidence of change or uncertainty"
+      ]
+    },
+    {
+      "id": "development",
+      "owner": "DNA",
+      "provides": [
+        "optional choice preferences",
+        "individually acquired dependencies",
+        "experience-sensitive regulation"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "firsthand-experience",
+      "status": "stable-research",
+      "entry": "dna/index.mjs",
+      "implementation": [
+        "dna/experience-learner.mjs"
+      ],
+      "factory": "createExperienceLearner",
+      "requires": [
+        "senses",
+        "action"
+      ],
+      "parameters": {
+        "maxRecords": 64,
+        "nearTie": 1.5
+      },
+      "capabilities": [
+        "personal-experience",
+        "firsthand-outcome-association",
+        "context-and-revision",
+        "cross-world-learning"
+      ]
+    },
+    {
+      "id": "context-curiosity",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/adapters/context-novelty.mjs",
+        "dna/experimental/selective-curiosity.mjs"
+      ],
+      "factory": "createContextNovelty",
+      "requires": [
+        "senses",
+        "action"
+      ],
+      "capabilities": [
+        "context-aware-novelty",
+        "selective-curiosity"
+      ]
+    },
+    {
+      "id": "dependency-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/dependency-learner.mjs",
+        "dna/experimental/continuation-gate.mjs"
+      ],
+      "factory": "createDependencyLearner",
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "parameters": {
+        "maxHistory": 64,
+        "maxChains": 16,
+        "nearTie": 1.5
+      },
+      "capabilities": [
+        "relational-prerequisite",
+        "retained-learning-across-travel"
+      ]
+    },
+    {
+      "id": "native-body-perception",
+      "status": "native-host",
+      "implementation": [
+        "src/biology-config.js",
+        "src/interoception.js",
+        "src/perception.js",
+        "src/discovery-config.js"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action"
+      ],
+      "capabilities": [
+        "body-needs",
+        "local-perception-action"
+      ]
+    },
+    {
+      "id": "native-typed-experience",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-30-native-custody/typed-outcome.mjs",
+        "docs/research/bottom-up-2026-12-30-native-custody/custody-opportunity.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "typed-native-outcomes"
+      ]
+    },
+    {
+      "id": "persistence-regulation",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "parameters": {
+        "window": 90,
+        "minDistinct": 2,
+        "nearTie": 1.5,
+        "maxPressure": 4
+      },
+      "capabilities": [
+        "adaptive-persistence-regulation"
+      ]
+    },
+    {
+      "id": "peer-observation",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-28/social-observer.mjs",
+        "docs/research/bottom-up-2026-12-28/direct-rank.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "peer-motion-learning",
+        "retained-social-transfer"
+      ]
+    },
+    {
+      "id": "affective-regulation",
+      "status": "planned",
+      "implementation": [],
+      "requires": [
+        "body",
+        "senses",
+        "experience"
+      ],
+      "capabilities": [],
+      "scope": "Functional internal states affecting decisions; no subjective emotion claim."
+    },
+    {
+      "id": "developmental-neural-system",
+      "status": "planned",
+      "implementation": [],
+      "requires": [
+        "senses",
+        "experience"
+      ],
+      "capabilities": [],
+      "scope": "Blank adaptive neural components, not pretrained skills or guaranteed human intelligence."
+    }
+  ]
+}
