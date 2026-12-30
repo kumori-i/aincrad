@@ -1,0 +1,231 @@
+{
+  "audit": {
+    "not-physical-contact": 480,
+    "insufficient-pressure": 240,
+    "no-visible-feasible-source": 124,
+    "eligible": 3,
+    "native-unchanged": 3,
+    "non-match": 2,
+    "no-untested-near-tie": 2
+  },
+  "panels": 9,
+  "gateRuns": 3,
+  "strict": 2,
+  "results": [
+    {
+      "dir": "social",
+      "i": 2,
+      "t": 10232,
+      "actor": "aster",
+      "target": "object:599",
+      "base": {
+        "type": "strike",
+        "targetId": "object:599"
+      },
+      "choice": {
+        "type": "pull",
+        "targetId": "object:599"
+      },
+      "value": 0.5,
+      "proof": [
+        {
+          "event": 104,
+          "target": "object:602",
+          "at": 133.16666666666478
+        },
+        {
+          "event": 124,
+          "target": "object:600",
+          "at": 156.60000000001676
+        }
+      ],
+      "gap": 0.23292455216869712,
+      "active": "change",
+      "shadow": "unchanged",
+      "delay": null,
+      "secondary": {
+        "activeCode": "piece_detached",
+        "controlCode": "object_struck",
+        "activeInventoryBefore": [
+          "object:725",
+          "object:724",
+          "object:728"
+        ],
+        "activeInventoryAfter": [
+          "object:725",
+          "object:724",
+          "object:728",
+          "object:729"
+        ],
+        "controlInventoryBefore": [
+          "object:725",
+          "object:724",
+          "object:728"
+        ],
+        "controlInventoryAfter": [
+          "object:725",
+          "object:724",
+          "object:728"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 9,
+          "unchanged": 44,
+          "paidSeconds": 159.84207978399917,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 8,
+          "unchanged": 45,
+          "paidSeconds": 160.83898986911805,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 8,
+          "unchanged": 45,
+          "paidSeconds": 160.83898986911805,
+          "diagnostics": 0
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "t": 4768,
+      "actor": "mira",
+      "target": "object:572",
+      "base": {
+        "type": "grasp",
+        "targetId": "object:572"
+      },
+      "choice": {
+        "type": "pull",
+        "targetId": "object:572"
+      },
+      "value": 0.5,
+      "proof": [
+        {
+          "event": 21,
+          "target": "object:574",
+          "at": 29.56666666666627
+        },
+        {
+          "event": 47,
+          "target": "object:575",
+          "at": 60.29999999999786
+        }
+      ],
+      "gap": 0.6119956248439848,
+      "active": "change",
+      "shadow": "unchanged",
+      "delay": 3.1166666666664895,
+      "secondary": {
+        "activeCode": "piece_detached",
+        "controlCode": "object_still_attached",
+        "activeInventoryBefore": [
+          "object:721"
+        ],
+        "activeInventoryAfter": [
+          "object:721",
+          "object:726"
+        ],
+        "controlInventoryBefore": [
+          "object:721"
+        ],
+        "controlInventoryAfter": [
+          "object:721"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 8,
+          "unchanged": 47,
+          "paidSeconds": 163.34284399632503,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 9,
+          "unchanged": 49,
+          "paidSeconds": 179.77138951368923,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 9,
+          "unchanged": 49,
+          "paidSeconds": 179.77138951368923,
+          "diagnostics": 0
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "t": 4510,
+      "actor": "mira",
+      "target": "object:721",
+      "base": {
+        "type": "strike",
+        "targetId": "object:721"
+      },
+      "choice": {
+        "type": "grasp",
+        "targetId": "object:721"
+      },
+      "value": 0.5,
+      "proof": [
+        {
+          "event": 21,
+          "target": "object:723",
+          "at": 29.383333333332946
+        },
+        {
+          "event": 49,
+          "target": "object:725",
+          "at": 64.08333333333098
+        }
+      ],
+      "gap": 0.5845713401213288,
+      "active": "no-proven-completed-contact",
+      "shadow": "unchanged",
+      "delay": null,
+      "secondary": {
+        "activeCode": "object_held",
+        "controlCode": "object_struck",
+        "activeInventoryBefore": [
+          "object:723"
+        ],
+        "activeInventoryAfter": [
+          "object:723",
+          "object:721"
+        ],
+        "controlInventoryBefore": [
+          "object:723"
+        ],
+        "controlInventoryAfter": [
+          "object:723"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 9,
+          "unchanged": 49,
+          "paidSeconds": 180.1916932682691,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 10,
+          "unchanged": 49,
+          "paidSeconds": 180.4462549509643,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 10,
+          "unchanged": 49,
+          "paidSeconds": 180.4462549509643,
+          "diagnostics": 0
+        }
+      }
+    }
+  ]
+}

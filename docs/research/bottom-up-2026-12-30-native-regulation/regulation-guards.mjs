@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {pressure,candidate} from './decision-regulation.mjs';
+const key='["blade","green","fibrous"]';
+const obj={id:'object:3',position:{x:10,y:10},scene:'valley',motion:'still',count:2,appearance:{shape:'blade',color:'green',texture:'fibrous'}};
+function fixture(){
+ const entry={t:6000,at:100,view:{actor:'a',epoch:0,scene:'valley',position:{x:0,y:0},objects:[structuredClone(obj)],inventory:[]},body:{overall:'well',sleep:'awake'},lifecycle:'AWAKE',trace:{selected:0,sequence:-1,freeHand:-1,choices:[{action:{type:'strike',targetId:obj.id},score:10},{action:{type:'pull',targetId:obj.id},score:9}]}};
+ const rec=(target,at,event)=>({actor:'a',epoch:0,scene:'valley',session:'own',cue:key,verb:'strike',target,at,event,kind:'unchanged',paidSeconds:3});
+ return {entry,records:[rec('object:1',60,1),rec('object:2',80,2)],attempts:[]};
+}
+const go=f=>candidate(f.entry,f.records,f.attempts);
+let n=0;const check=f=>{f();n++;};
+check(()=>{const f=fixture(),x=go(f);assert.equal(x.reason,'eligible');assert.equal(x.value,.5);assert.equal(x.index,1);});
+check(()=>{const f=fixture();f.records[1].target=f.records[0].target;assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[1].actor='peer';assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[1].scene='other';assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[1].epoch=1;assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[1].paidSeconds=0;assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[1].kind='unknown';assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[0].at=9;assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records[1].at=100;assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records.push({...f.records[1],event:3,at:90,kind:'change'});assert.equal(pressure(f.records,'a',0,'valley',100,key,'strike').value,0);assert.equal(go(f).reason,'insufficient-pressure');});
+check(()=>{const f=fixture();f.records.unshift({...f.records[0],at:1,event:0,kind:'change'});assert.equal(go(f).reason,'preserve-observed-success');});
+check(()=>{const f=fixture();f.entry.lifecycle='RECOVERING';assert.equal(go(f).reason,'priority-or-no-alternative');});
+check(()=>{const f=fixture();f.entry.body.thirst='desperate thirst';assert.equal(go(f).reason,'priority-or-no-alternative');});
+check(()=>{const f=fixture();f.entry.trace.sequence=0;assert.equal(go(f).reason,'priority-or-no-alternative');});
+check(()=>{const f=fixture();f.entry.trace.freeHand=1;assert.equal(go(f).reason,'no-untested-near-tie');});
+check(()=>{const f=fixture();f.entry.trace.choices[1].score=8.5;assert.equal(go(f).reason,'no-untested-near-tie');});
+check(()=>{const f=fixture();f.entry.trace.choices[1].action.targetId='object:4';assert.equal(go(f).reason,'no-untested-near-tie');});
+check(()=>{const f=fixture();f.attempts.push({actor:'a',epoch:0,t:5990,action:{type:'pull',targetId:obj.id}});assert.equal(go(f).reason,'no-untested-near-tie');});
+check(()=>{const f=fixture();f.entry.view.objects[0].position.x=90;assert.equal(go(f).reason,'no-visible-feasible-source');});
+check(()=>{const f=fixture();f.entry.trace.choices[0].action.type='inspect_object';assert.equal(go(f).reason,'not-physical-contact');});
+check(()=>{const f=fixture();f.entry.trace.choices[1].action.type='move';assert.equal(go(f).reason,'no-untested-near-tie');});
+check(()=>{const f=fixture();f.records.push(...Array.from({length:8},(_,i)=>({...f.records[1],target:'object:'+String(10+i),at:81+i,event:10+i})));assert.equal(go(f).value,1);});
+console.log(n+' native regulation guards passed');
