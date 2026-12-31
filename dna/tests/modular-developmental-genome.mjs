@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';import {createModularDevelopmentalGenome as make} from '../experimental.mjs';
+const events=[];
+const config=()=>({categories:['detached','blocked'],attestOutcome:(_,r)=>r.record,createProofPort:s=>({scope:s,close(){events.push(s.actor+':proof')}}),createLifetimePort:(s,model)=>({scope:s,model,close(){events.push(s.actor+':base')}}),createBodyPort:(s,make)=>{const memory=make((_,r)=>r);return {memory,close(){memory.close();events.push(s.actor+':body')}}}});
+const module=(id,requires=[],extra={})=>({id,requires,create:context=>{a(Object.isFrozen(context.scope));events.push(context.scope.actor+':new:'+id);return {context,close(){events.push(context.scope.actor+':close:'+id)},...extra};}});
+const g=make(config(),{modules:[module('social',['radial']),module('radial'),module('agency')]});
+const x=g.open({actor:'aster',session:'a',epoch:0}),y=g.open({actor:'mira',session:'m',epoch:0});
+a.deepEqual(x.lifetime.extensions.ids(),['radial','social','agency']);a.equal(x.lifetime.social.context.dependencies.radial,x.lifetime.radial);a.deepEqual(Object.keys(x.lifetime.social.context.dependencies),['radial']);a.notEqual(x.lifetime.radial,y.lifetime.radial);
+a.equal(x.lifetime.radial.context.outcome.receive,undefined);a.equal(x.lifetime.radial.context.outcome.inspect().length,0);a.equal(x.lifetime.radial.context.outcome.predict({actor:'mira'}),null);
+a.equal(g.open({actor:'aster',session:'a',epoch:0}),x);
+g.retire('aster');a.deepEqual(x.lifetime.extensions.ids(),[]);a.equal(x.lifetime.extensions.get('radial'),null);
+const order=events.filter(e=>e.startsWith('aster:close:'));a.deepEqual(order,['aster:close:agency','aster:close:social','aster:close:radial']);a.equal(y.lifetime.extensions.get('social'),y.lifetime.social);g.dispose();
+a.throws(()=>make(config(),{modules:[module('a',['b'])]}),/unknown/);a.throws(()=>make(config(),{modules:[module('a',['b']),module('b',['a'])]}),/cyclic/);a.throws(()=>make(config(),{modules:[module('a'),module('a')]}),/duplicate/);a.throws(()=>make(config(),{modules:[module('close')]}),/invalid/);
+const bad=make(config(),{modules:[module('first'),{id:'second',requires:['first'],create(){throw Error('failure')}}]});a.throws(()=>bad.open({actor:'z',session:'z',epoch:0}),/failure/);a(events.includes('z:close:first'));a(events.includes('z:base'));a.equal(bad.get('z'),null);bad.dispose();
+const collision=make(config(),{modules:[module('model')]});a.throws(()=>collision.open({actor:'z',session:'zz',epoch:0}),/collision/);collision.dispose();
+const badClose=make(config(),{modules:[module('a'),module('b',[],{close(){throw Error('close fail')}})]});const z=badClose.open({actor:'q',session:'q',epoch:0});a.throws(()=>badClose.retire('q'),/close fail/);a(events.includes('q:close:a'));a(events.includes('q:base'));a.deepEqual(z.lifetime.extensions.ids(),[]);badClose.dispose();
+let closeShared=0;const shared={close(){closeShared++}};const reuse=make(config(),{modules:[{id:'one',requires:[],create:()=>shared}]});const first=reuse.open({actor:'first',session:'a',epoch:0});a.throws(()=>reuse.open({actor:'other',session:'b',epoch:0}),/reused/);a.equal(closeShared,0);a.equal(first.lifetime.one,shared);reuse.dispose();a.equal(closeShared,1);
+console.log('Declarative dependencies, private scope/read-only outcome, stable order, duplicate/cycle/collision and reverse cleanup/failure guards passed');

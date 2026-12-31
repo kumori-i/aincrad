@@ -44,3 +44,5 @@ export {createConsolidatingPredictor,CONSOLIDATION_RULES} from "./experimental/c
 
 export {anticipatePeerEffect} from "./experimental/peer-anticipation.mjs";
 export {createDelayedSocialMemory,DELAYED_SOCIAL_RULES} from "./experimental/delayed-social-memory.mjs";
+
+export {createModularDevelopmentalGenome} from "./experimental/modular-developmental-genome.mjs";

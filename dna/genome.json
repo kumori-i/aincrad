@@ -869,6 +869,26 @@
       "scope": "Private bounded tentative peer prediction memory, later locally witnessed exact target grip, own causal interference guard, no peer receipt imported or firsthand state overwritten. Live contradictory expectation in calibration but individual current own forecast already revised independently."
     },
     {
+      "id": "declarative-developmental-module-assembly",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/modular-developmental-genome.mjs",
+        "docs/research/bottom-up-2026-12-31-modular-genome/native-modular-port.patch"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "capabilities": [
+        "declarative-private-lifecycle"
+      ],
+      "entry": "dna/experimental/modular-developmental-genome.mjs",
+      "factory": "createModularDevelopmentalGenome",
+      "scope": "Generic named dependency order, per-actor private factory instances and read-only own outcome facade, scoped retirement and failure cleanup. Actual opt-in native live social replay parity; original developmental factory and default activation unchanged."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],
@@ -895,6 +915,12 @@
       "createProofPort",
       "createLifetimePort",
       "createBodyPort"
-    ]
+    ],
+    "modularAssembly": {
+      "entry": "dna/experimental/modular-developmental-genome.mjs",
+      "factory": "createModularDevelopmentalGenome",
+      "defaultEnabled": false,
+      "hostContract": "trusted named factories, explicit dependencies, per-individual scope, read-only own outcome predictor, closable private modules"
+    }
   }
 }

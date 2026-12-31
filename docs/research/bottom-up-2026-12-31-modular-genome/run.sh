@@ -283,3 +283,5 @@ patch --batch native/native-genome-port.mjs < native-modular-port.patch
 sha256sum -c native-freeze.sha256
 (cd native;node live-social-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-native-modular.mjs
+cmp native-modular-results.json "$assembly/native-modular-results.json"
+cmp "$assembly/modular-developmental-genome.mjs" "$repo/dna/experimental/modular-developmental-genome.mjs"
