@@ -1,0 +1,335 @@
+{
+  "checks": 58,
+  "withheldPrefixExact": true,
+  "first": {
+    "t": 7951,
+    "actor": "aster",
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "cool",
+      "energy": "waning",
+      "stamina": "easy breathing",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "none"
+    },
+    "baseline": {
+      "reason": "estimated",
+      "gain": 0.03547374639941689,
+      "mass": 4,
+      "probabilities": [
+        0.375,
+        0.125,
+        0.5
+      ],
+      "specificCount": 1,
+      "otherCount": 3,
+      "specific": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 23,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 72.31666666666385,
+          "event": 64,
+          "startedAt": 67.51666666666412,
+          "paid": 4.785884190580909,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "other": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 7,
+          "scene": "valley",
+          "target": "object:271",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 27.633333333333045,
+          "event": 16,
+          "startedAt": 22.733333333333324,
+          "paid": 4.890266205126607,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 26,
+          "scene": "valley",
+          "target": "object:723",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "pull",
+          "at": 86.36666666666305,
+          "event": 71,
+          "startedAt": 81.56666666666332,
+          "paid": 4.785884190580909,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 37,
+          "scene": "valley",
+          "target": "object:270",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 118.8666666666612,
+          "event": 97,
+          "startedAt": 114.06666666666148,
+          "paid": 4.785884190580909,
+          "effect": "material-detached"
+        }
+      ]
+    },
+    "progress": {
+      "reason": "estimated",
+      "gain": 0.05613873311017224,
+      "mass": 3,
+      "probabilities": [
+        0.16666666666666666,
+        0.5,
+        0.3333333333333333
+      ],
+      "specificCount": 0,
+      "otherCount": 3,
+      "specific": [],
+      "other": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 12,
+          "scene": "valley",
+          "target": "object:723",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "at": 41.933333333332236,
+          "event": 27,
+          "startedAt": 39.43333333333238,
+          "paid": 2.499999999999996,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 36,
+          "scene": "valley",
+          "target": "object:270",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 113.39999999999485,
+          "event": 95,
+          "startedAt": 110.94999999999499,
+          "paid": 2.4451331025633034,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 44,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 128.76666666666128,
+          "event": 112,
+          "startedAt": 126.31666666666078,
+          "paid": 2.4451331025633034,
+          "effect": "custody-acquired"
+        }
+      ]
+    },
+    "base": {
+      "type": "pull",
+      "targetId": "object:727"
+    },
+    "choice": {
+      "type": "grasp",
+      "targetId": "object:271"
+    },
+    "scoreGap": 0.16493026399984956,
+    "active": {
+      "t": 7951,
+      "endTick": 8095,
+      "request": {
+        "type": "grasp",
+        "targetId": "object:271"
+      },
+      "effect": "observed-nondetachment",
+      "code": "object_still_attached",
+      "paid": 2.3929420952904543,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 48,
+        "scene": "valley",
+        "target": "object:271",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "grasp",
+        "at": 134.91666666666617,
+        "event": 120,
+        "startedAt": 132.51666666666426,
+        "paid": 2.3929420952904543,
+        "effect": "observed-nondetachment"
+      }
+    },
+    "withheld": {
+      "t": 7951,
+      "endTick": 8233,
+      "request": {
+        "type": "pull",
+        "targetId": "object:727"
+      },
+      "effect": "observed-nondetachment",
+      "code": "nothing_detached",
+      "paid": 4.686592946956381,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 48,
+        "scene": "valley",
+        "target": "object:727",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 137.216666666668,
+        "event": 122,
+        "startedAt": 132.51666666666426,
+        "paid": 4.686592946956381,
+        "effect": "observed-nondetachment"
+      }
+    }
+  },
+  "laterComparisons": [],
+  "withheldLaterSameCandidate": [
+    {
+      "t": 9203,
+      "code": "object_still_attached",
+      "effect": "observed-nondetachment"
+    }
+  ],
+  "active": {
+    "choices": [
+      {
+        "t": 7951,
+        "actor": "aster",
+        "base": {
+          "type": "pull",
+          "targetId": "object:727"
+        },
+        "proposal": {
+          "type": "grasp",
+          "targetId": "object:271"
+        },
+        "scoreGap": 0.16493026399984956,
+        "estimatedChange": 0.05613873311017224,
+        "baseChange": 0.03547374639941689,
+        "actual": {
+          "type": "grasp",
+          "targetId": "object:271"
+        },
+        "selected": 1,
+        "paid": {
+          "t": 7951,
+          "endTick": 8095,
+          "request": {
+            "type": "grasp",
+            "targetId": "object:271"
+          },
+          "effect": "observed-nondetachment",
+          "code": "object_still_attached",
+          "paid": 2.3929420952904543,
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 48,
+            "scene": "valley",
+            "target": "object:271",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "grasp",
+            "at": 134.91666666666617,
+            "event": 120,
+            "startedAt": 132.51666666666426,
+            "paid": 2.3929420952904543,
+            "effect": "observed-nondetachment"
+          }
+        }
+      }
+    ],
+    "contacts": 86,
+    "menus": 156,
+    "hash": "f1fb9aadb36e8c4913c195f2906e5b6c5f888e9cce10cbd8ee953a796fae7fb0"
+  },
+  "withheld": {
+    "choices": [
+      {
+        "t": 7951,
+        "actor": "aster",
+        "base": {
+          "type": "pull",
+          "targetId": "object:727"
+        },
+        "proposal": {
+          "type": "grasp",
+          "targetId": "object:271"
+        },
+        "scoreGap": 0.16493026399984956,
+        "estimatedChange": 0.05613873311017224,
+        "baseChange": 0.03547374639941689,
+        "actual": {
+          "type": "pull",
+          "targetId": "object:727"
+        },
+        "selected": 0,
+        "paid": {
+          "t": 7951,
+          "endTick": 8233,
+          "request": {
+            "type": "pull",
+            "targetId": "object:727"
+          },
+          "effect": "observed-nondetachment",
+          "code": "nothing_detached",
+          "paid": 4.686592946956381,
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 48,
+            "scene": "valley",
+            "target": "object:727",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 137.216666666668,
+            "event": 122,
+            "startedAt": 132.51666666666426,
+            "paid": 4.686592946956381,
+            "effect": "observed-nondetachment"
+          }
+        }
+      }
+    ],
+    "contacts": 87,
+    "menus": 153,
+    "hash": "da9cb2ff8bea83bd0f35c41689a10dbf9abdfba99d60e76b747615c55a16ec2a"
+  }
+}
