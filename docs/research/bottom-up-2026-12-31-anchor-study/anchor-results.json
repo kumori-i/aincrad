@@ -1,0 +1,2225 @@
+{
+  "checks": 25,
+  "firstDivergence": {
+    "i": 405,
+    "original": {
+      "t": 43703,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 728.3833333329995,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 0,
+          "y": -2160
+        }
+      },
+      "need": "understanding"
+    },
+    "consistent": {
+      "t": 43703,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 728.3833333329995,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -160,
+          "y": -2240
+        }
+      },
+      "need": "understanding"
+    },
+    "originalAnchor": {
+      "t": 43703,
+      "actor": "mira",
+      "at": 728.3833333329995,
+      "position": {
+        "x": 583.7214200292624,
+        "y": -2025.173189623844
+      },
+      "anchor": "1,-19",
+      "qualified": null,
+      "anchorDistance": 713.3969585798814,
+      "anchorWalkable": true
+    },
+    "originalLastDiagnostic": {
+      "t": 43200,
+      "actor": "mira",
+      "at": 719.9999999996738,
+      "epoch": 0,
+      "position": {
+        "x": 453.36677375475324,
+        "y": -1894.8185433493354
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "ground": "shallow-water",
+      "actual": "1,-19",
+      "qualified": null,
+      "anchorDistance": 529.0479072660157,
+      "anchorStillObserved": true,
+      "observedCellCount": 203,
+      "visibleCellCount": 81,
+      "visibleWater": [
+        {
+          "id": "ozark-water:5:-24",
+          "x": 400,
+          "y": -1920,
+          "distance": 59.00947635795728
+        },
+        {
+          "id": "ozark-water:6:-25",
+          "x": 480,
+          "y": -2000,
+          "distance": 108.50100259161725
+        },
+        {
+          "id": "ozark-water:4:-23",
+          "x": 320,
+          "y": -1840,
+          "distance": 144.1935124639611
+        },
+        {
+          "id": "ozark-water:7:-26",
+          "x": 560,
+          "y": -2080,
+          "distance": 213.68859779298458
+        },
+        {
+          "id": "ozark-water:3:-22",
+          "x": 240,
+          "y": -1760,
+          "distance": 252.39140194021803
+        },
+        {
+          "id": "ozark-water:8:-27",
+          "x": 640,
+          "y": -2160,
+          "distance": 324.2732892022989
+        },
+        {
+          "id": "ozark-water:2:-21",
+          "x": 160,
+          "y": -1680,
+          "distance": 363.6084026944411
+        },
+        {
+          "id": "ozark-water:9:-20",
+          "x": 720,
+          "y": -1600,
+          "distance": 397.50629031572936
+        }
+      ],
+      "knownWater": [
+        {
+          "id": "ozark-water:5:-24",
+          "distance": 59.00947635795728
+        },
+        {
+          "id": "ozark-water:6:-25",
+          "distance": 108.50100259161725
+        },
+        {
+          "id": "ozark-water:4:-23",
+          "distance": 144.1935124639611
+        },
+        {
+          "id": "ozark-water:7:-26",
+          "distance": 213.68859779298458
+        },
+        {
+          "id": "ozark-water:3:-22",
+          "distance": 252.39140194021803
+        },
+        {
+          "id": "ozark-water:8:-27",
+          "distance": 324.2732892022989
+        },
+        {
+          "id": "ozark-water:2:-21",
+          "distance": 363.6084026944411
+        },
+        {
+          "id": "ozark-water:9:-20",
+          "distance": 397.50629031572936
+        }
+      ],
+      "raw": {
+        "count": 138,
+        "first": [
+          {
+            "key": "2,-29",
+            "returnedLength": 1409.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "1,-28",
+            "returnedLength": 1409.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "2,-28",
+            "returnedLength": 1329.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "3,-28",
+            "returnedLength": 1409.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "2,-27",
+            "returnedLength": 1249.0479072660157,
+            "terrain": "dry-ground"
+          }
+        ]
+      },
+      "consistent": {
+        "count": 202,
+        "first": [
+          {
+            "key": "5,-30",
+            "returnedLength": 596.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "2,-29",
+            "returnedLength": 756.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "3,-29",
+            "returnedLength": 676.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "4,-29",
+            "returnedLength": 596.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "5,-29",
+            "returnedLength": 516.652892099803,
+            "terrain": "dry-ground"
+          }
+        ]
+      }
+    },
+    "originalCompletion": {
+      "session": "capture-2",
+      "actor": "mira",
+      "epoch": 0,
+      "sequence": 221
+    },
+    "originalPaidResult": {
+      "kind": "completion",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 221
+      },
+      "link": "exact-active-or-synchronous-request",
+      "request": {
+        "type": "move",
+        "target": {
+          "x": 0,
+          "y": -2160
+        }
+      },
+      "result": {
+        "ok": true,
+        "code": "ARRIVED",
+        "durationSeconds": 5.666666666661513,
+        "distance": 749.4970116775016
+      },
+      "eventId": 544,
+      "end": {
+        "scene": "valley",
+        "position": {
+          "x": 0.002478948837201295,
+          "y": -2157.460956043531
+        },
+        "at": 734.049999999661,
+        "epoch": 0
+      },
+      "route": {
+        "length": 11,
+        "index": 11,
+        "endpoint": {
+          "x": 0,
+          "y": -2160
+        }
+      },
+      "arrival": {
+        "reported": true,
+        "position": {
+          "x": 0.002478948837201295,
+          "y": -2157.460956043531
+        },
+        "scene": "valley"
+      },
+      "recordSequence": 663
+    },
+    "consistentAnchor": {
+      "t": 43703,
+      "actor": "mira",
+      "at": 728.3833333329995,
+      "position": {
+        "x": 583.7214200292624,
+        "y": -2025.173189623844
+      },
+      "anchor": "1,-19",
+      "qualified": null,
+      "anchorDistance": 713.3969585798814,
+      "anchorWalkable": true
+    },
+    "consistentLastDiagnostic": {
+      "t": 43200,
+      "actor": "mira",
+      "at": 719.9999999996738,
+      "epoch": 0,
+      "position": {
+        "x": 453.36677375475324,
+        "y": -1894.8185433493354
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "ground": "shallow-water",
+      "actual": "1,-19",
+      "qualified": null,
+      "anchorDistance": 529.0479072660157,
+      "anchorStillObserved": true,
+      "observedCellCount": 203,
+      "visibleCellCount": 81,
+      "visibleWater": [
+        {
+          "id": "ozark-water:5:-24",
+          "x": 400,
+          "y": -1920,
+          "distance": 59.00947635795728
+        },
+        {
+          "id": "ozark-water:6:-25",
+          "x": 480,
+          "y": -2000,
+          "distance": 108.50100259161725
+        },
+        {
+          "id": "ozark-water:4:-23",
+          "x": 320,
+          "y": -1840,
+          "distance": 144.1935124639611
+        },
+        {
+          "id": "ozark-water:7:-26",
+          "x": 560,
+          "y": -2080,
+          "distance": 213.68859779298458
+        },
+        {
+          "id": "ozark-water:3:-22",
+          "x": 240,
+          "y": -1760,
+          "distance": 252.39140194021803
+        },
+        {
+          "id": "ozark-water:8:-27",
+          "x": 640,
+          "y": -2160,
+          "distance": 324.2732892022989
+        },
+        {
+          "id": "ozark-water:2:-21",
+          "x": 160,
+          "y": -1680,
+          "distance": 363.6084026944411
+        },
+        {
+          "id": "ozark-water:9:-20",
+          "x": 720,
+          "y": -1600,
+          "distance": 397.50629031572936
+        }
+      ],
+      "knownWater": [
+        {
+          "id": "ozark-water:5:-24",
+          "distance": 59.00947635795728
+        },
+        {
+          "id": "ozark-water:6:-25",
+          "distance": 108.50100259161725
+        },
+        {
+          "id": "ozark-water:4:-23",
+          "distance": 144.1935124639611
+        },
+        {
+          "id": "ozark-water:7:-26",
+          "distance": 213.68859779298458
+        },
+        {
+          "id": "ozark-water:3:-22",
+          "distance": 252.39140194021803
+        },
+        {
+          "id": "ozark-water:8:-27",
+          "distance": 324.2732892022989
+        },
+        {
+          "id": "ozark-water:2:-21",
+          "distance": 363.6084026944411
+        },
+        {
+          "id": "ozark-water:9:-20",
+          "distance": 397.50629031572936
+        }
+      ],
+      "raw": {
+        "count": 138,
+        "first": [
+          {
+            "key": "2,-29",
+            "returnedLength": 1409.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "1,-28",
+            "returnedLength": 1409.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "2,-28",
+            "returnedLength": 1329.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "3,-28",
+            "returnedLength": 1409.0479072660157,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "2,-27",
+            "returnedLength": 1249.0479072660157,
+            "terrain": "dry-ground"
+          }
+        ]
+      },
+      "consistent": {
+        "count": 202,
+        "first": [
+          {
+            "key": "5,-30",
+            "returnedLength": 596.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "2,-29",
+            "returnedLength": 756.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "3,-29",
+            "returnedLength": 676.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "4,-29",
+            "returnedLength": 596.652892099803,
+            "terrain": "dry-ground"
+          },
+          {
+            "key": "5,-29",
+            "returnedLength": 516.652892099803,
+            "terrain": "dry-ground"
+          }
+        ]
+      }
+    },
+    "consistentCompletion": {
+      "session": "capture-2",
+      "actor": "mira",
+      "epoch": 0,
+      "sequence": 221
+    },
+    "consistentPaidResult": {
+      "kind": "completion",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 221
+      },
+      "link": "exact-active-or-synchronous-request",
+      "request": {
+        "type": "move",
+        "target": {
+          "x": -160,
+          "y": -2240
+        }
+      },
+      "result": {
+        "ok": true,
+        "code": "ARRIVED",
+        "durationSeconds": 7.283333333326709,
+        "distance": 984.4970116775124
+      },
+      "eventId": 545,
+      "end": {
+        "scene": "valley",
+        "position": {
+          "x": -159.91686118762314,
+          "y": -2237.3803411183853
+        },
+        "at": 735.6666666663263,
+        "epoch": 0
+      },
+      "route": {
+        "length": 14,
+        "index": 14,
+        "endpoint": {
+          "x": -160,
+          "y": -2240
+        }
+      },
+      "arrival": {
+        "reported": true,
+        "position": {
+          "x": -159.91686118762314,
+          "y": -2237.3803411183853
+        },
+        "scene": "valley"
+      },
+      "recordSequence": 663
+    }
+  },
+  "variants": [
+    {
+      "variant": "original",
+      "stats": {
+        "qualified-or-missing": 152,
+        "stale": 64,
+        "no-raw-some-consistent": 50,
+        "late-snapshots": 24,
+        "late-no-raw-some-consistent": 24
+      },
+      "firstDiagnostics": [
+        {
+          "t": 48000,
+          "actor": "mira",
+          "at": 799.9999999996011,
+          "epoch": 0,
+          "position": {
+            "x": 1624.8861832243508,
+            "y": -3051.7467153520593
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "8,-26",
+          "qualified": null,
+          "anchorDistance": 1383.5795866894484,
+          "anchorStillObserved": true,
+          "observedCellCount": 401,
+          "visibleCellCount": 78,
+          "visibleWater": [
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 72.64869565731227
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 105.54191941088808
+            },
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 158.16627076745274
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "x": 1440,
+              "y": -2960,
+              "distance": 206.39854777870895
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "x": 1360,
+              "y": -2880,
+              "distance": 315.69229369337734
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 330.25929398094877
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 381.2727191935296
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 72.64869565731227
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 105.54191941088808
+            },
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 158.16627076745274
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 206.39854777870895
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 315.69229369337734
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 330.25929398094877
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 381.2727191935296
+            },
+            {
+              "id": "ozark-water:16:-35",
+              "distance": 426.9928431128691
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 147,
+            "first": [
+              {
+                "key": "12,-31",
+                "returnedLength": 1227.519219411863,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "13,-30",
+                "returnedLength": 1227.519219411863,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "11,-32",
+                "returnedLength": 1227.519219411863,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "13,-31",
+                "returnedLength": 1147.519219411863,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-29",
+                "returnedLength": 1227.519219411863,
+                "terrain": "surface-water"
+              }
+            ]
+          }
+        },
+        {
+          "t": 48600,
+          "actor": "mira",
+          "at": 809.999999999592,
+          "epoch": 0,
+          "position": {
+            "x": 1770.0995888123796,
+            "y": -3196.9601209400803
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "8,-26",
+          "qualified": null,
+          "anchorDistance": 1588.93832240411,
+          "anchorStillObserved": true,
+          "observedCellCount": 422,
+          "visibleCellCount": 75,
+          "visibleWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 90.15085561911664
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 149.93123136597197
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 186.69957238636727
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 242.43980547622277
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 295.2732359860033
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "x": 2080,
+              "y": -3040,
+              "distance": 347.3827059883391
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 90.15085561911664
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 149.93123136597197
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 186.69957238636727
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 242.43980547622277
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 295.2732359860033
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "distance": 347.3827059883391
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 406.3444812594845
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 518.3101301445237
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 141,
+            "first": [
+              {
+                "key": "14,-33",
+                "returnedLength": 1210.5471588059572,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 1210.5471588059572,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-34",
+                "returnedLength": 1210.5471588059572,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "16,-31",
+                "returnedLength": 1210.5471588059572,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-34",
+                "returnedLength": 1130.5471588059572,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        },
+        {
+          "t": 49200,
+          "actor": "mira",
+          "at": 819.9999999995829,
+          "epoch": 0,
+          "position": {
+            "x": 1782.0581933478247,
+            "y": -3208.9187254755166
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "8,-26",
+          "qualified": null,
+          "anchorDistance": 1605.8500570483418,
+          "anchorStillObserved": true,
+          "observedCellCount": 428,
+          "visibleCellCount": 76,
+          "visibleWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 102.44714975795864
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 138.2298292213867
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 202.61225408465359
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 235.38303003191294
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 311.7820272514098
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "x": 2080,
+              "y": -3040,
+              "distance": 342.4950451720946
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 102.44714975795864
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 138.2298292213867
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 202.61225408465359
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 235.38303003191294
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 311.7820272514098
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "distance": 342.4950451720946
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 423.04177043021815
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 535.0893818236988
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 146,
+            "first": [
+              {
+                "key": "14,-33",
+                "returnedLength": 1223.7930148967644,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 1223.7930148967644,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-34",
+                "returnedLength": 1223.7930148967644,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "16,-31",
+                "returnedLength": 1223.7930148967644,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-34",
+                "returnedLength": 1143.7930148967644,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        }
+      ],
+      "lastDiagnosticByActor": [
+        {
+          "t": 64800,
+          "actor": "mira",
+          "at": 1079.9999999993465,
+          "epoch": 0,
+          "position": {
+            "x": 1782.400703565204,
+            "y": -3209.2612356947966
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "ground": "shallow-water",
+          "actual": "8,-26",
+          "qualified": null,
+          "anchorDistance": 1606.3344315394636,
+          "anchorStillObserved": true,
+          "observedCellCount": 428,
+          "visibleCellCount": 76,
+          "visibleWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 102.81864897596807
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 137.9106118685051
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 203.07039385110627
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 235.1957100090907
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 312.2554965736288
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "x": 2080,
+              "y": -3040,
+              "distance": 342.36633471679886
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 102.81864897596807
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 137.9106118685051
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 203.07039385110627
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 235.1957100090907
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 312.2554965736288
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "distance": 342.36633471679886
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 423.52025385103315
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 535.5700847728929
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 146,
+            "first": [
+              {
+                "key": "14,-33",
+                "returnedLength": 1224.2396783561728,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 1224.2396783561728,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-34",
+                "returnedLength": 1224.2396783561728,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "16,-31",
+                "returnedLength": 1224.2396783561728,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-34",
+                "returnedLength": 1144.2396783561728,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        },
+        {
+          "t": 64800,
+          "actor": "aster",
+          "at": 1079.9999999993465,
+          "epoch": 0,
+          "position": {
+            "x": 1782.619640016718,
+            "y": -3209.279533367134
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "3,-21",
+          "qualified": null,
+          "anchorDistance": 2172.1812182552603,
+          "anchorStillObserved": true,
+          "observedCellCount": 432,
+          "visibleCellCount": 76,
+          "visibleWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 103.03834362349068
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 137.69340234247935
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 203.27510422599426
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 235.0001191163835
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 312.4494130887512
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "x": 2080,
+              "y": -3040,
+              "distance": 342.1850945333256
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 103.03834362349068
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 137.69340234247935
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 203.27510422599426
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 235.0001191163835
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 312.4494130887512
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "distance": 342.1850945333256
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 423.70804037794863
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 535.7540211910105
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 147,
+            "first": [
+              {
+                "key": "14,-33",
+                "returnedLength": 1224.4490869767699,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 1224.4490869767699,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-34",
+                "returnedLength": 1224.4490869767699,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "16,-31",
+                "returnedLength": 1224.4490869767699,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-34",
+                "returnedLength": 1144.4490869767699,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": {
+        "aster:swim": 1,
+        "mira:inspect_object": 69,
+        "aster:move": 38,
+        "mira:pull": 31,
+        "aster:inspect_object": 45,
+        "mira:strike": 53,
+        "aster:strike": 41,
+        "aster:pull": 27,
+        "mira:catch": 19,
+        "mira:release": 13,
+        "mira:grasp": 31,
+        "aster:sample": 35,
+        "mira:sample": 46,
+        "aster:fill_flask": 2,
+        "aster:drink": 3,
+        "aster:grasp": 29,
+        "mira:fill_flask": 1,
+        "mira:drink": 2,
+        "mira:move": 32,
+        "aster:release": 16,
+        "aster:catch": 16,
+        "aster:rest": 4,
+        "mira:rest": 3
+      },
+      "outcomes": {
+        "swim:ARRIVED": 1,
+        "move:ARRIVED": 45,
+        "fill_flask:COLLECTED": 3,
+        "drink:DRANK": 5,
+        "move:ACTION_TIMEOUT": 12,
+        "move:ROUTE_BLOCKED": 13
+      },
+      "actors": [
+        {
+          "actor": "aster",
+          "position": {
+            "x": 1782.619640016718,
+            "y": -3209.279533367134
+          },
+          "health": 100,
+          "waterDeficit": 364.99175779172805,
+          "bodyHours": 7.199999999992858,
+          "finalBody": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "mira",
+          "position": {
+            "x": 1782.400703565204,
+            "y": -3209.2612356947966
+          },
+          "health": 99.99974039290207,
+          "waterDeficit": 522.5944229355915,
+          "bodyHours": 7.199999999992858,
+          "finalBody": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ],
+      "waterFeedback": 5,
+      "bodyFeedback": 101,
+      "menuMoves": 323,
+      "lateMovement": 0,
+      "hash": "478b53d5730bad11011046f82bb233951d6c543df308778b026935afdefd41b3"
+    },
+    {
+      "variant": "consistent",
+      "stats": {
+        "qualified-or-missing": 175,
+        "stale": 41,
+        "no-raw-some-consistent": 17,
+        "late-snapshots": 24,
+        "late-no-raw-some-consistent": 4
+      },
+      "firstDiagnostics": [
+        {
+          "t": 48600,
+          "actor": "mira",
+          "at": 809.999999999592,
+          "epoch": 0,
+          "position": {
+            "x": 1387.4609439245007,
+            "y": -2814.4857564784606
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "7,-25",
+          "qualified": null,
+          "anchorDistance": 1161.0678969064281,
+          "anchorStillObserved": true,
+          "observedCellCount": 405,
+          "visibleCellCount": 79,
+          "visibleWater": [
+            {
+              "id": "ozark-water:17:-36",
+              "x": 1360,
+              "y": -2880,
+              "distance": 71.03674785224993
+            },
+            {
+              "id": "ozark-water:16:-35",
+              "x": 1280,
+              "y": -2800,
+              "distance": 108.43288989000501
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "x": 1440,
+              "y": -2960,
+              "distance": 154.70858890491604
+            },
+            {
+              "id": "ozark-water:15:-34",
+              "x": 1200,
+              "y": -2720,
+              "distance": 209.9265673381332
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 261.5784307172067
+            },
+            {
+              "id": "ozark-water:14:-33",
+              "x": 1120,
+              "y": -2640,
+              "distance": 319.34407108766806
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 372.17173905604744
+            },
+            {
+              "id": "ozark-water:21:-32",
+              "x": 1680,
+              "y": -2560,
+              "distance": 387.7397317530904
+            },
+            {
+              "id": "ozark-water:20:-31",
+              "x": 1600,
+              "y": -2480,
+              "distance": 396.29985067424934
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 71.03674785224993
+            },
+            {
+              "id": "ozark-water:16:-35",
+              "distance": 108.43288989000501
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 154.70858890491604
+            },
+            {
+              "id": "ozark-water:15:-34",
+              "distance": 209.9265673381332
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 261.5784307172067
+            },
+            {
+              "id": "ozark-water:14:-33",
+              "distance": 319.34407108766806
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 372.17173905604744
+            },
+            {
+              "id": "ozark-water:21:-32",
+              "distance": 387.7397317530904
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 144,
+            "first": [
+              {
+                "key": "8,-29",
+                "returnedLength": 1231.0473925149574,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "9,-28",
+                "returnedLength": 1231.0473925149574,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "10,-27",
+                "returnedLength": 1231.0473925149574,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "11,-26",
+                "returnedLength": 1231.0473925149574,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "9,-29",
+                "returnedLength": 1151.0473925149574,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        },
+        {
+          "t": 49200,
+          "actor": "mira",
+          "at": 819.9999999995829,
+          "epoch": 0,
+          "position": {
+            "x": 1583.3490434487915,
+            "y": -3010.3738560027514
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "7,-25",
+          "qualified": null,
+          "anchorDistance": 1438.0885207877243,
+          "anchorStillObserved": true,
+          "observedCellCount": 440,
+          "visibleCellCount": 80,
+          "visibleWater": [
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 69.93432429088436
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 110.88347848879798
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "x": 1440,
+              "y": -2960,
+              "distance": 151.94233651707953
+            },
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 212.836749386775
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "x": 1360,
+              "y": -2880,
+              "distance": 258.6158106893627
+            },
+            {
+              "id": "ozark-water:16:-35",
+              "x": 1280,
+              "y": -2800,
+              "distance": 369.1582336217942
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 386.38315314478837
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 69.93432429088436
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 110.88347848879798
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 151.94233651707953
+            },
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 212.836749386775
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 258.6158106893627
+            },
+            {
+              "id": "ozark-water:16:-35",
+              "distance": 369.1582336217942
+            },
+            {
+              "id": "ozark-water:22:-33",
+              "distance": 410.3441892616536
+            },
+            {
+              "id": "ozark-water:21:-32",
+              "distance": 460.6278514951638
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 143,
+            "first": [
+              {
+                "key": "12,-30",
+                "returnedLength": 1313.9847430800344,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "11,-31",
+                "returnedLength": 1313.9847430800344,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "13,-29",
+                "returnedLength": 1313.9847430800344,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "12,-31",
+                "returnedLength": 1233.9847430800344,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "13,-30",
+                "returnedLength": 1233.9847430800344,
+                "terrain": "surface-water"
+              }
+            ]
+          }
+        },
+        {
+          "t": 49800,
+          "actor": "mira",
+          "at": 829.9999999995738,
+          "epoch": 0,
+          "position": {
+            "x": 1756.8625959926876,
+            "y": -3183.8874085466423
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "7,-25",
+          "qualified": null,
+          "anchorDistance": 1683.4694739738052,
+          "anchorStillObserved": true,
+          "observedCellCount": 470,
+          "visibleCellCount": 75,
+          "visibleWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 78.53326853046377
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 163.93116906063923
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 169.37377303576466
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 251.39092704037796
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 277.1416167208806
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "x": 2080,
+              "y": -3040,
+              "distance": 353.7249895142459
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "x": 1440,
+              "y": -2960,
+              "distance": 387.9787061746511
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 78.53326853046377
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 163.93116906063923
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 169.37377303576466
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 251.39092704037796
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 277.1416167208806
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "distance": 353.7249895142459
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 387.9787061746511
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 499.8474539009367
+            }
+          ],
+          "raw": {
+            "count": 0,
+            "first": []
+          },
+          "consistent": {
+            "count": 144,
+            "first": [
+              {
+                "key": "14,-32",
+                "returnedLength": 1296.4152035396432,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-33",
+                "returnedLength": 1296.4152035396432,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-31",
+                "returnedLength": 1296.4152035396432,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-33",
+                "returnedLength": 1216.4152035396432,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 1216.4152035396432,
+                "terrain": "surface-water"
+              }
+            ]
+          }
+        }
+      ],
+      "lastDiagnosticByActor": [
+        {
+          "t": 64800,
+          "actor": "mira",
+          "at": 1079.9999999993465,
+          "epoch": 0,
+          "position": {
+            "x": 80.00007625444209,
+            "y": -1762.5390439677744
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "ground": "dry-land",
+          "actual": "1,-22",
+          "qualified": "1,-22",
+          "anchorDistance": 2.539043968919497,
+          "anchorStillObserved": true,
+          "observedCellCount": 582,
+          "visibleCellCount": 69,
+          "visibleWater": [
+            {
+              "id": "ozark-water:2:-21",
+              "x": 160,
+              "y": -1680,
+              "distance": 114.9464291677183
+            },
+            {
+              "id": "ozark-water:3:-22",
+              "x": 240,
+              "y": -1760,
+              "distance": 160.0200685628357
+            },
+            {
+              "id": "ozark-water:1:-20",
+              "x": 80,
+              "y": -1600,
+              "distance": 162.5390439677923
+            },
+            {
+              "id": "ozark-water:4:-23",
+              "x": 320,
+              "y": -1840,
+              "distance": 252.19072763941972
+            },
+            {
+              "id": "ozark-water:0:-19",
+              "x": 0,
+              "y": -1520,
+              "distance": 255.39224743425274
+            },
+            {
+              "id": "ozark-water:5:-24",
+              "x": 400,
+              "y": -1920,
+              "distance": 356.64254355270816
+            },
+            {
+              "id": "ozark-water:-1:-18",
+              "x": -80,
+              "y": -1440,
+              "distance": 360.04369080026
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:2:-21",
+              "distance": 114.9464291677183
+            },
+            {
+              "id": "ozark-water:3:-22",
+              "distance": 160.0200685628357
+            },
+            {
+              "id": "ozark-water:1:-20",
+              "distance": 162.5390439677923
+            },
+            {
+              "id": "ozark-water:4:-23",
+              "distance": 252.19072763941972
+            },
+            {
+              "id": "ozark-water:0:-19",
+              "distance": 255.39224743425274
+            },
+            {
+              "id": "ozark-water:5:-24",
+              "distance": 356.64254355270816
+            },
+            {
+              "id": "ozark-water:-1:-18",
+              "distance": 360.04369080026
+            },
+            {
+              "id": "ozark-water:6:-25",
+              "distance": 465.17485383046096
+            }
+          ],
+          "raw": {
+            "count": 279,
+            "first": [
+              {
+                "key": "5,-30",
+                "returnedLength": 960.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "2,-29",
+                "returnedLength": 640.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "3,-29",
+                "returnedLength": 720.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "4,-29",
+                "returnedLength": 800.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "5,-29",
+                "returnedLength": 880.0402057941218,
+                "terrain": "dry-ground"
+              }
+            ]
+          },
+          "consistent": {
+            "count": 279,
+            "first": [
+              {
+                "key": "5,-30",
+                "returnedLength": 960.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "2,-29",
+                "returnedLength": 640.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "3,-29",
+                "returnedLength": 720.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "4,-29",
+                "returnedLength": 800.0402057941218,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "5,-29",
+                "returnedLength": 880.0402057941218,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        },
+        {
+          "t": 64800,
+          "actor": "aster",
+          "at": 1079.9999999993465,
+          "epoch": 0,
+          "position": {
+            "x": 1767.5531895859353,
+            "y": -3207.4781790488423
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "ground": "shallow-water",
+          "actual": "16,-34",
+          "qualified": null,
+          "anchorDistance": 689.4512946714904,
+          "anchorStillObserved": true,
+          "observedCellCount": 490,
+          "visibleCellCount": 75,
+          "visibleWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "x": 1680,
+              "y": -3200,
+              "distance": 87.87197601372853
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "x": 1920,
+              "y": -3200,
+              "distance": 152.63011880788247
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "x": 1600,
+              "y": -3120,
+              "distance": 189.0145580375271
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "x": 2000,
+              "y": -3120,
+              "distance": 248.3625404149616
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "x": 1520,
+              "y": -3040,
+              "distance": 298.88379369193996
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "x": 2080,
+              "y": -3040,
+              "distance": 354.5023974466725
+            }
+          ],
+          "knownWater": [
+            {
+              "id": "ozark-water:21:-40",
+              "distance": 87.87197601372853
+            },
+            {
+              "id": "ozark-water:24:-40",
+              "distance": 152.63011880788247
+            },
+            {
+              "id": "ozark-water:20:-39",
+              "distance": 189.0145580375271
+            },
+            {
+              "id": "ozark-water:25:-39",
+              "distance": 248.3625404149616
+            },
+            {
+              "id": "ozark-water:19:-38",
+              "distance": 298.88379369193996
+            },
+            {
+              "id": "ozark-water:26:-38",
+              "distance": 354.5023974466725
+            },
+            {
+              "id": "ozark-water:18:-37",
+              "distance": 410.5320220314739
+            },
+            {
+              "id": "ozark-water:17:-36",
+              "distance": 522.8207724400543
+            }
+          ],
+          "raw": {
+            "count": 104,
+            "first": [
+              {
+                "key": "14,-33",
+                "returnedLength": 929.4512946714904,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 929.4512946714904,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-34",
+                "returnedLength": 929.4512946714904,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "16,-31",
+                "returnedLength": 929.4512946714904,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-34",
+                "returnedLength": 849.4512946714904,
+                "terrain": "dry-ground"
+              }
+            ]
+          },
+          "consistent": {
+            "count": 183,
+            "first": [
+              {
+                "key": "14,-33",
+                "returnedLength": 1210.6289150343591,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "15,-32",
+                "returnedLength": 1210.6289150343591,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "13,-34",
+                "returnedLength": 1210.6289150343591,
+                "terrain": "dry-ground"
+              },
+              {
+                "key": "16,-31",
+                "returnedLength": 1210.6289150343591,
+                "terrain": "surface-water"
+              },
+              {
+                "key": "14,-34",
+                "returnedLength": 1130.6289150343591,
+                "terrain": "dry-ground"
+              }
+            ]
+          }
+        }
+      ],
+      "decisions": {
+        "aster:swim": 3,
+        "mira:inspect_object": 45,
+        "aster:move": 43,
+        "mira:pull": 29,
+        "aster:inspect_object": 39,
+        "mira:strike": 29,
+        "aster:strike": 34,
+        "aster:pull": 27,
+        "mira:catch": 16,
+        "mira:release": 12,
+        "mira:grasp": 26,
+        "aster:sample": 35,
+        "mira:sample": 47,
+        "aster:fill_flask": 2,
+        "aster:drink": 3,
+        "aster:grasp": 28,
+        "mira:fill_flask": 2,
+        "mira:drink": 4,
+        "mira:move": 59,
+        "aster:release": 16,
+        "aster:catch": 16,
+        "aster:rest": 4,
+        "mira:rest": 3,
+        "mira:swim": 2
+      },
+      "outcomes": {
+        "swim:ARRIVED": 5,
+        "move:ARRIVED": 63,
+        "fill_flask:COLLECTED": 4,
+        "drink:DRANK": 7,
+        "move:ACTION_TIMEOUT": 16,
+        "move:ROUTE_BLOCKED": 23
+      },
+      "actors": [
+        {
+          "actor": "aster",
+          "position": {
+            "x": 1767.5531895859353,
+            "y": -3207.4781790488423
+          },
+          "health": 100,
+          "waterDeficit": 363.9348301806245,
+          "bodyHours": 7.199999999992858,
+          "finalBody": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "mira",
+          "position": {
+            "x": 80.00007625444209,
+            "y": -1762.5390439677744
+          },
+          "health": 100,
+          "waterDeficit": 59.248918305458616,
+          "bodyHours": 7.199999999992858,
+          "finalBody": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ],
+      "waterFeedback": 7,
+      "bodyFeedback": 101,
+      "menuMoves": 382,
+      "lateMovement": 13,
+      "hash": "0bd6ccc93e2bb1fd5e2fd965da41a22d673fa52ec4464bfe3e092887a1d7ac2b"
+    }
+  ]
+}

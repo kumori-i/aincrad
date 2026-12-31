@@ -127,3 +127,4 @@ sha256sum -c audit-freeze.sha256
 node guards-anchor.mjs
 for m in original consistent;do (cd "$m";node anchor-run.mjs 0 unified-shadow unified 1080);done
 node audit-anchor.mjs
+cmp anchor-results.json "$here/anchor-results.json"

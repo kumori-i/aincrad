@@ -11,7 +11,7 @@ or change body/geometry/physical admission rules.
 
 19 stale, missing, near, unwalkable, existing failure-edge,
 unchanged route and observed-only fixture guards passed; the actual
-native response is not yet known. The matched 1080-second study
+native response is documented in RESULT.md. The matched 1080-second study
 captures real private actor-local observations and the current
 anchor in read-only diagnostics. First divergence and actual paid
 result, controls, late body and locomotion, and no-opportunity results
