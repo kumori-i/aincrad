@@ -1,0 +1,28 @@
+--- ../native-local-contact/live-radial/native-genome-port.mjs	2026-12-31 17:09:07.352816812 -0600
++++ live-social/native-genome-port.mjs	2026-12-31 17:26:32.809116298 -0600
+@@ -1,3 +1,4 @@
++import {createNativeSocialAnticipationPort} from './native-social-anticipation-port.mjs';
+ import {createNativeRadialPort} from './native-radial-port.mjs';
+ import {createNativeAgencyPort} from './native-agency-port.mjs';
+ import {createDevelopmentalGenome} from './developmental-genome.mjs';
+@@ -7,15 +8,16 @@
+ import {outcomes,attest} from './native-prediction-port.mjs';
+ // Aincrad supplies attestation and sensor/peer behavior; the inherited
+ // genome factory owns the individual construction and retirement boundary.
+-export function createNativeGenome({peerEnabled=true,agencyEnabled=false,radialEnabled=false}={}){
++export function createNativeGenome({peerEnabled=true,agencyEnabled=false,radialEnabled=false,socialEnabled=false}={}){
+  return createDevelopmentalGenome({
+   categories:outcomes,attestOutcome:attest,
+   createProofPort:s=>createShadowMemory(s.actor,s.session,s.epoch),
+   createLifetimePort:(s,outcomeModel)=>{
+     const learner=createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel});
+-    if(!agencyEnabled&&!radialEnabled)return learner;
+-    const agency=agencyEnabled?createNativeAgencyPort(s):null,radial=radialEnabled?createNativeRadialPort(s):null;
+-    return Object.freeze({...learner,...(agency?{agency}:{}),...(radial?{radial}:{}),close(){try{radial?.close();}finally{try{agency?.close();}finally{learner.close();}}}});
++    if(!agencyEnabled&&!radialEnabled&&!socialEnabled)return learner;
++    if(socialEnabled&&!radialEnabled)throw Error("Social anticipation requires experimental radial port");
++    const agency=agencyEnabled?createNativeAgencyPort(s):null,radial=radialEnabled?createNativeRadialPort(s):null,social=socialEnabled?createNativeSocialAnticipationPort(s,outcomeModel):null;
++    return Object.freeze({...learner,...(agency?{agency}:{}),...(radial?{radial}:{}),...(social?{social}:{}),close(){try{social?.close();}finally{try{radial?.close();}finally{try{agency?.close();}finally{learner.close();}}}}});
+   },
+   createBodyPort:(s,makeBodyMemory)=>createLiveBodyChainCollector(s.actor,s.session,s.epoch,{makeBodyMemory})
+  });

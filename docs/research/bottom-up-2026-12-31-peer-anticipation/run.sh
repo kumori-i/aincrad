@@ -254,3 +254,16 @@ cp "$social/delayed/"{INQUIRY-PROTOCOL.md,audit-delayed-inquiry.mjs,peer-inquiry
 sha256sum -c inquiry-freeze.sha256
 node audit-delayed-inquiry.mjs
 cmp delayed-inquiry-results.json "$social/delayed/delayed-inquiry-results.json"
+cd "$lab/native-peer-anticipation"
+mkdir live-social
+cp ../native-local-contact/live-radial/*.mjs ../native-local-contact/live-radial/unified-panel.json live-social/
+cp -aL ../native-local-contact/live-radial/source live-social/source
+cp "$social/peer-anticipation.mjs" "$social/delayed/delayed-refusal-memory.mjs" "$social/delayed/refusal-proof.mjs" live-social/
+cp "$social/live-social/"{live-social-run.mjs,native-social-anticipation-port.mjs} live-social/
+cp "$social/live-social/"{LIVE-SOCIAL-PROTOCOL.md,live-social-port.patch,audit-social-port-replay.mjs,audit-live-social.mjs,live-social-freeze.sha256} .
+patch --batch live-social/native-genome-port.mjs < live-social-port.patch
+sha256sum -c live-social-freeze.sha256
+node audit-social-port-replay.mjs
+cmp social-port-replay-results.json "$social/live-social/social-port-replay-results.json"
+(cd live-social;node live-social-run.mjs 0 unified-shadow unified 240 shadow)
+node audit-live-social.mjs
