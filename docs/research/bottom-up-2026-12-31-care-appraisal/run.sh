@@ -123,7 +123,7 @@ cmp variation-results.json "$variation/variation-results.json"
 
 mkdir "$lab/native-care-appraisal"
 cd "$lab/native-care-appraisal"
-cp "$here/"{PROTOCOL.md,care-appraisal.mjs,guards-care.mjs,output-cue-expectation.mjs,body-relevance.mjs,freeze.sha256,discovery.patch,controller.patch,care-observe-run.mjs,observer-freeze.sha256,audit-care.mjs,audit-freeze.sha256} .
+cp "$here/"{PROTOCOL.md,care-appraisal.mjs,guards-care.mjs,output-cue-expectation.mjs,body-relevance.mjs,freeze.sha256,discovery.patch,controller.patch,care-observe-run.mjs,observer-freeze.sha256,audit-care.mjs,audit-freeze.sha256,audit-care-identity.mjs,IDENTITY-AUDIT-ADDENDUM.md,identity-audit-freeze.sha256} .
 for f in freeze observer-freeze audit-freeze;do sha256sum -c "$f.sha256";done
 node guards-care.mjs
 for law in apple berry;do
@@ -135,4 +135,6 @@ for law in apple berry;do
  cp care-observe-run.mjs care-appraisal.mjs output-cue-expectation.mjs "$law-law/"
  (cd "$law-law";node care-observe-run.mjs 0 unified-shadow unified 480)
 done
-node audit-care.mjs
+sha256sum -c identity-audit-freeze.sha256
+node audit-care-identity.mjs
+cmp care-results.json "$here/care-results.json"

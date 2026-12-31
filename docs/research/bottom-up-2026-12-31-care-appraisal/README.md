@@ -17,4 +17,4 @@ host callback is disabled by default; only research runner calls
 it. The callback returns no action and logs native feasible choices
 and exact current private body records. Native data must reproduce
 the original 480-second counterbalanced trajectories exactly; no
-causal decision claim, no actual choice change, results pending.
+causal decision claim, no actual choice change, see RESULT.md for completed results.

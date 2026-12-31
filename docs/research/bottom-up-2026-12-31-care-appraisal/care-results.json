@@ -1,0 +1,695 @@
+{
+  "checks": 320,
+  "runs": [
+    {
+      "law": "apple",
+      "status": "exact-parity",
+      "stats": {
+        "ordinary-known-held-choices": 11,
+        "menu-size:1": 11,
+        "result:no-existing-alternative": 8,
+        "result:priority-or-scope": 3,
+        "incumbent:tentative-observed-concern": 1,
+        "concern-without-alternative": 1
+      },
+      "cases": [
+        {
+          "t": 24664,
+          "actor": "aster",
+          "trace": {
+            "selected": "object:723",
+            "feasible": [
+              "object:723"
+            ],
+            "held": [
+              "object:721",
+              "object:723",
+              "object:738"
+            ],
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "wet",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "sequenceActive": false
+          },
+          "candidates": [
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:723"
+              },
+              "sourceTarget": "object:723",
+              "outputTarget": "object:723",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            }
+          ],
+          "hypothesis": {
+            "harmSources": 1,
+            "reliefSources": 1,
+            "reliefOnlySources": 0,
+            "status": "tentative-observed-concern",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:19"
+                ],
+                "harm": true,
+                "relief": true,
+                "events": [
+                  280,
+                  284,
+                  295
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "result": {
+            "reason": "no-existing-alternative"
+          }
+        }
+      ],
+      "inputHash": "004a7d5277e693620ef9df7a8599f5c17256080ab57a807aa6f0810b868fee58"
+    },
+    {
+      "law": "berry",
+      "status": "exact-parity",
+      "stats": {
+        "ordinary-known-held-choices": 32,
+        "menu-size:1": 28,
+        "result:no-existing-alternative": 22,
+        "menu-size:2": 4,
+        "result:insufficient-repeated-concern": 4,
+        "incumbent:repeated-observed-concern": 1,
+        "concern-without-alternative": 1,
+        "result:priority-or-scope": 6
+      },
+      "cases": [
+        {
+          "t": 11027,
+          "actor": "mira",
+          "trace": {
+            "selected": "object:721",
+            "feasible": [
+              "object:721",
+              "object:723"
+            ],
+            "held": [
+              "object:721",
+              "object:723",
+              "object:729"
+            ],
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "easy breathing",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "sequenceActive": false
+          },
+          "candidates": [
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:721"
+              },
+              "sourceTarget": "object:721",
+              "outputTarget": "object:721",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            },
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:723"
+              },
+              "sourceTarget": "object:723",
+              "outputTarget": "object:723",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            }
+          ],
+          "hypothesis": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:568",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  61,
+                  65
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "result": {
+            "reason": "insufficient-repeated-concern",
+            "evaluated": [
+              {
+                "index": 0,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:721"
+                  },
+                  "sourceTarget": "object:721",
+                  "outputTarget": "object:721",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 1,
+                  "reliefOnlySources": 1,
+                  "status": "observed-relief-only",
+                  "sources": [
+                    {
+                      "source": "object:568",
+                      "ingestions": [
+                        "ingestion:1"
+                      ],
+                      "harm": false,
+                      "relief": true,
+                      "events": [
+                        61,
+                        65
+                      ]
+                    }
+                  ],
+                  "guaranteed": false
+                }
+              },
+              {
+                "index": 1,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:723"
+                  },
+                  "sourceTarget": "object:723",
+                  "outputTarget": "object:723",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 1,
+                  "reliefOnlySources": 1,
+                  "status": "observed-relief-only",
+                  "sources": [
+                    {
+                      "source": "object:721",
+                      "ingestions": [
+                        "ingestion:3",
+                        "ingestion:11"
+                      ],
+                      "harm": false,
+                      "relief": true,
+                      "events": [
+                        69,
+                        78,
+                        125,
+                        129
+                      ]
+                    }
+                  ],
+                  "guaranteed": false
+                }
+              }
+            ]
+          }
+        },
+        {
+          "t": 12037,
+          "actor": "mira",
+          "trace": {
+            "selected": "object:729",
+            "feasible": [
+              "object:729"
+            ],
+            "held": [
+              "object:729"
+            ],
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "easy breathing",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "sequenceActive": false
+          },
+          "candidates": [
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:729"
+              },
+              "sourceTarget": "object:567",
+              "outputTarget": "object:729",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "feasible": true
+            }
+          ],
+          "hypothesis": {
+            "harmSources": 2,
+            "reliefSources": 2,
+            "reliefOnlySources": 0,
+            "status": "repeated-observed-concern",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": true,
+                "relief": true,
+                "events": [
+                  108,
+                  113,
+                  122
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": true,
+                "relief": true,
+                "events": [
+                  114,
+                  117,
+                  128
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "result": {
+            "reason": "no-existing-alternative"
+          }
+        },
+        {
+          "t": 18682,
+          "actor": "aster",
+          "trace": {
+            "selected": "object:730",
+            "feasible": [
+              "object:730",
+              "object:733"
+            ],
+            "held": [
+              "object:730",
+              "object:733"
+            ],
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "sequenceActive": false
+          },
+          "candidates": [
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:730"
+              },
+              "sourceTarget": "object:568",
+              "outputTarget": "object:730",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            },
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:733"
+              },
+              "sourceTarget": "object:568",
+              "outputTarget": "object:733",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            }
+          ],
+          "hypothesis": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "result": {
+            "reason": "insufficient-repeated-concern",
+            "evaluated": [
+              {
+                "index": 0,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:730"
+                  },
+                  "sourceTarget": "object:568",
+                  "outputTarget": "object:730",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 0,
+                  "reliefOnlySources": 0,
+                  "status": "insufficient-experience",
+                  "sources": [],
+                  "guaranteed": false
+                }
+              },
+              {
+                "index": 1,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:733"
+                  },
+                  "sourceTarget": "object:568",
+                  "outputTarget": "object:733",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 0,
+                  "reliefOnlySources": 0,
+                  "status": "insufficient-experience",
+                  "sources": [],
+                  "guaranteed": false
+                }
+              }
+            ]
+          }
+        },
+        {
+          "t": 18890,
+          "actor": "aster",
+          "trace": {
+            "selected": "object:730",
+            "feasible": [
+              "object:730",
+              "object:733"
+            ],
+            "held": [
+              "object:730",
+              "object:733"
+            ],
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "sequenceActive": false
+          },
+          "candidates": [
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:730"
+              },
+              "sourceTarget": "object:568",
+              "outputTarget": "object:730",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            },
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:733"
+              },
+              "sourceTarget": "object:568",
+              "outputTarget": "object:733",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            }
+          ],
+          "hypothesis": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "result": {
+            "reason": "insufficient-repeated-concern",
+            "evaluated": [
+              {
+                "index": 0,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:730"
+                  },
+                  "sourceTarget": "object:568",
+                  "outputTarget": "object:730",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 0,
+                  "reliefOnlySources": 0,
+                  "status": "insufficient-experience",
+                  "sources": [],
+                  "guaranteed": false
+                }
+              },
+              {
+                "index": 1,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:733"
+                  },
+                  "sourceTarget": "object:568",
+                  "outputTarget": "object:733",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 0,
+                  "reliefOnlySources": 0,
+                  "status": "insufficient-experience",
+                  "sources": [],
+                  "guaranteed": false
+                }
+              }
+            ]
+          }
+        },
+        {
+          "t": 19095,
+          "actor": "aster",
+          "trace": {
+            "selected": "object:730",
+            "feasible": [
+              "object:730",
+              "object:733"
+            ],
+            "held": [
+              "object:730",
+              "object:733"
+            ],
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "sequenceActive": false
+          },
+          "candidates": [
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:730"
+              },
+              "sourceTarget": "object:568",
+              "outputTarget": "object:730",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            },
+            {
+              "action": {
+                "type": "sample",
+                "targetId": "object:733"
+              },
+              "sourceTarget": "object:568",
+              "outputTarget": "object:733",
+              "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+              "feasible": true
+            }
+          ],
+          "hypothesis": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "result": {
+            "reason": "insufficient-repeated-concern",
+            "evaluated": [
+              {
+                "index": 0,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:730"
+                  },
+                  "sourceTarget": "object:568",
+                  "outputTarget": "object:730",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 0,
+                  "reliefOnlySources": 0,
+                  "status": "insufficient-experience",
+                  "sources": [],
+                  "guaranteed": false
+                }
+              },
+              {
+                "index": 1,
+                "choice": {
+                  "action": {
+                    "type": "sample",
+                    "targetId": "object:733"
+                  },
+                  "sourceTarget": "object:568",
+                  "outputTarget": "object:733",
+                  "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "feasible": true
+                },
+                "support": [
+                  "energy"
+                ],
+                "exactConcern": false,
+                "experience": {
+                  "harmSources": 0,
+                  "reliefSources": 0,
+                  "reliefOnlySources": 0,
+                  "status": "insufficient-experience",
+                  "sources": [],
+                  "guaranteed": false
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "inputHash": "60a6de81ec22bcf6c566f262e462f87d747dcb1e1850e45c1d12539c02dce07c"
+    }
+  ]
+}
