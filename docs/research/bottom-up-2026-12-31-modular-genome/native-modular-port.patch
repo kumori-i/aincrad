@@ -1,0 +1,35 @@
+--- ../native-peer-anticipation/live-social/native-genome-port.mjs	2026-12-31 17:26:32.809116298 -0600
++++ native/native-genome-port.mjs	2026-12-31 17:30:43.600023465 -0600
+@@ -1,7 +1,7 @@
+ import {createNativeSocialAnticipationPort} from './native-social-anticipation-port.mjs';
+ import {createNativeRadialPort} from './native-radial-port.mjs';
+ import {createNativeAgencyPort} from './native-agency-port.mjs';
+-import {createDevelopmentalGenome} from './developmental-genome.mjs';
++import {createModularDevelopmentalGenome} from './modular-developmental-genome.mjs';
+ import {createLifetimeLearner} from './lifetime-learner.mjs';
+ import {createLiveBodyChainCollector} from './live-body-chain.mjs';
+ import {createShadowMemory} from './shadow-memory.mjs';
+@@ -9,16 +9,14 @@
+ // Aincrad supplies attestation and sensor/peer behavior; the inherited
+ // genome factory owns the individual construction and retirement boundary.
+ export function createNativeGenome({peerEnabled=true,agencyEnabled=false,radialEnabled=false,socialEnabled=false}={}){
+- return createDevelopmentalGenome({
++ const modules=[];
++ if(agencyEnabled)modules.push({id:'agency',requires:[],create:({scope})=>createNativeAgencyPort(scope)});
++ if(radialEnabled)modules.push({id:'radial',requires:[],create:({scope})=>createNativeRadialPort(scope)});
++ if(socialEnabled)modules.push({id:'social',requires:['radial'],create:({scope,outcome})=>createNativeSocialAnticipationPort(scope,outcome)});
++ return createModularDevelopmentalGenome({
+   categories:outcomes,attestOutcome:attest,
+   createProofPort:s=>createShadowMemory(s.actor,s.session,s.epoch),
+-  createLifetimePort:(s,outcomeModel)=>{
+-    const learner=createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel});
+-    if(!agencyEnabled&&!radialEnabled&&!socialEnabled)return learner;
+-    if(socialEnabled&&!radialEnabled)throw Error("Social anticipation requires experimental radial port");
+-    const agency=agencyEnabled?createNativeAgencyPort(s):null,radial=radialEnabled?createNativeRadialPort(s):null,social=socialEnabled?createNativeSocialAnticipationPort(s,outcomeModel):null;
+-    return Object.freeze({...learner,...(agency?{agency}:{}),...(radial?{radial}:{}),...(social?{social}:{}),close(){try{social?.close();}finally{try{radial?.close();}finally{try{agency?.close();}finally{learner.close();}}}}});
+-  },
++  createLifetimePort:(s,outcomeModel)=>createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel}),
+   createBodyPort:(s,makeBodyMemory)=>createLiveBodyChainCollector(s.actor,s.session,s.epoch,{makeBodyMemory})
+- });
++ },{modules});
+ }
