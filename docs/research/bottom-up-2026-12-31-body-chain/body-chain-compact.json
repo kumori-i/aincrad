@@ -1,0 +1,386 @@
+{
+  "checks": 621,
+  "streams": 6,
+  "groups": {
+    "calibration-active": {
+      "retained-acquisition-only": 35,
+      "retained-direct-chain": 41,
+      "direct-samples": 69,
+      "paid-direct-sample": 69,
+      "certified-feedback": 82,
+      "unresolved-sample": 20,
+      "exact-item-only": 29,
+      "acquisition-queries": 136,
+      "no-conditional-expectation": 136
+    },
+    "calibration-shadow": {
+      "retained-acquisition-only": 42,
+      "retained-direct-chain": 38,
+      "direct-samples": 58,
+      "paid-direct-sample": 58,
+      "certified-feedback": 58,
+      "unresolved-sample": 24,
+      "exact-item-only": 32,
+      "acquisition-queries": 141,
+      "no-conditional-expectation": 135,
+      "conditional-acquisition-query": 6,
+      "path:no-retained-matching-feedback": 10,
+      "unjustified-acquisition": 1
+    },
+    "fresh-mixed": {
+      "retained-acquisition-only": 30,
+      "retained-direct-chain": 33,
+      "direct-samples": 51,
+      "paid-direct-sample": 51,
+      "certified-feedback": 65,
+      "unjustified-acquisition": 2,
+      "unresolved-sample": 14,
+      "exact-item-only": 13,
+      "acquisition-queries": 126,
+      "no-conditional-expectation": 125,
+      "conditional-acquisition-query": 1,
+      "path:no-retained-matching-feedback": 3
+    }
+  },
+  "runs": [
+    {
+      "dir": "native-lifetime",
+      "file": "long-active-0.json",
+      "group": "calibration-active",
+      "i": 0,
+      "inputHash": "4c80c66983af37ba5d348e2595b388185b8aaf7b594c0e141a58cde40e436b08",
+      "stats": {
+        "retained-acquisition-only": 13,
+        "retained-direct-chain": 24,
+        "direct-samples": 37,
+        "paid-direct-sample": 37,
+        "certified-feedback": 42,
+        "unresolved-sample": 11,
+        "exact-item-only": 10,
+        "acquisition-queries": 65,
+        "no-conditional-expectation": 65
+      },
+      "firstConditional": null,
+      "firstSuccessful": null,
+      "feedbackCount": 42,
+      "queryCount": 0
+    },
+    {
+      "dir": "native-lifetime",
+      "file": "long-active-1.json",
+      "group": "calibration-active",
+      "i": 1,
+      "inputHash": "15aac55600f5c7690ddd04efc1fe08111c5d59ba1d5f32a011e9f8e10fe020e2",
+      "stats": {
+        "retained-direct-chain": 17,
+        "direct-samples": 32,
+        "paid-direct-sample": 32,
+        "certified-feedback": 40,
+        "retained-acquisition-only": 22,
+        "unresolved-sample": 9,
+        "exact-item-only": 19,
+        "acquisition-queries": 71,
+        "no-conditional-expectation": 71
+      },
+      "firstConditional": null,
+      "firstSuccessful": null,
+      "feedbackCount": 40,
+      "queryCount": 0
+    },
+    {
+      "dir": "native-lifetime",
+      "file": "long-shadow-0.json",
+      "group": "calibration-shadow",
+      "i": 0,
+      "inputHash": "a768150f4319afcace549958f9ce1adec63769fcd1b90386d49ac9fd4e95e5c6",
+      "stats": {
+        "retained-acquisition-only": 19,
+        "retained-direct-chain": 21,
+        "direct-samples": 31,
+        "paid-direct-sample": 31,
+        "certified-feedback": 30,
+        "unresolved-sample": 12,
+        "exact-item-only": 15,
+        "acquisition-queries": 72,
+        "no-conditional-expectation": 68,
+        "conditional-acquisition-query": 4,
+        "path:no-retained-matching-feedback": 4
+      },
+      "firstConditional": {
+        "t": 21899,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:721",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "at": 364.98333333333005
+        },
+        "physical": "custody-acquired",
+        "actualFirstEvent": 293,
+        "outcomes": [
+          {
+            "need": "thirst",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:722",
+                "recognitionEvent": 231,
+                "recognizedAt": 307.7500000000488
+              },
+              {
+                "sourceTarget": "object:724",
+                "recognitionEvent": 288,
+                "recognizedAt": 360.2333333333344
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          }
+        ]
+      },
+      "firstSuccessful": null,
+      "feedbackCount": 30,
+      "queryCount": 4
+    },
+    {
+      "dir": "native-lifetime",
+      "file": "long-shadow-1.json",
+      "group": "calibration-shadow",
+      "i": 1,
+      "inputHash": "aae3bea13aa397105fa4a8eb71b6bfec04affd5f059aff2dd6f010e24ae30343",
+      "stats": {
+        "retained-acquisition-only": 23,
+        "retained-direct-chain": 17,
+        "direct-samples": 27,
+        "paid-direct-sample": 27,
+        "certified-feedback": 28,
+        "unresolved-sample": 12,
+        "unjustified-acquisition": 1,
+        "exact-item-only": 17,
+        "acquisition-queries": 69,
+        "no-conditional-expectation": 67,
+        "conditional-acquisition-query": 2,
+        "path:no-retained-matching-feedback": 6
+      },
+      "firstConditional": {
+        "t": 27090,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:738",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "at": 451.49999999991803
+        },
+        "physical": "custody-acquired",
+        "actualFirstEvent": 390,
+        "outcomes": [
+          {
+            "need": "hunger",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:724",
+                "recognitionEvent": 242,
+                "recognizedAt": 300.2833333333889
+              },
+              {
+                "sourceTarget": "object:730",
+                "recognitionEvent": 310,
+                "recognizedAt": 365.88333333332923
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          },
+          {
+            "need": "thirst",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:724",
+                "recognitionEvent": 249,
+                "recognizedAt": 304.41666666671847
+              },
+              {
+                "sourceTarget": "object:730",
+                "recognitionEvent": 319,
+                "recognizedAt": 369.816666666659
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          },
+          {
+            "need": "energy",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:724",
+                "recognitionEvent": 242,
+                "recognizedAt": 300.2833333333889
+              },
+              {
+                "sourceTarget": "object:730",
+                "recognitionEvent": 310,
+                "recognizedAt": 365.88333333332923
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          }
+        ]
+      },
+      "firstSuccessful": null,
+      "feedbackCount": 28,
+      "queryCount": 2
+    },
+    {
+      "dir": "native-selective-feature",
+      "file": "mixed-shadow-0.json",
+      "group": "fresh-mixed",
+      "i": 0,
+      "inputHash": "f1ec81f4ed7c12f0bafa95075e34ed292b5389a289395881c48ddf6b45253399",
+      "stats": {
+        "retained-acquisition-only": 17,
+        "retained-direct-chain": 20,
+        "direct-samples": 37,
+        "paid-direct-sample": 37,
+        "certified-feedback": 54,
+        "unjustified-acquisition": 2,
+        "unresolved-sample": 8,
+        "exact-item-only": 9,
+        "acquisition-queries": 77,
+        "no-conditional-expectation": 76,
+        "conditional-acquisition-query": 1,
+        "path:no-retained-matching-feedback": 3
+      },
+      "firstConditional": {
+        "t": 26608,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:738",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "at": 443.466666666592
+        },
+        "physical": "custody-acquired",
+        "actualFirstEvent": 387,
+        "outcomes": [
+          {
+            "need": "hunger",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 183,
+                "recognizedAt": 231.93333333341005
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 202,
+                "recognizedAt": 245.81666666675443
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          },
+          {
+            "need": "thirst",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 188,
+                "recognizedAt": 235.8666666667465
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 206,
+                "recognizedAt": 249.7500000000909
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          },
+          {
+            "need": "energy",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 183,
+                "recognizedAt": 231.93333333341005
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 202,
+                "recognizedAt": 245.81666666675443
+              }
+            ],
+            "harms": [],
+            "status": "no-retained-matching-feedback",
+            "feedback": []
+          }
+        ]
+      },
+      "firstSuccessful": null,
+      "feedbackCount": 54,
+      "queryCount": 1
+    },
+    {
+      "dir": "native-selective-feature",
+      "file": "mixed-shadow-1.json",
+      "group": "fresh-mixed",
+      "i": 1,
+      "inputHash": "3efbea245792262fdde6121f66d805234c2c31e5f1d33cfa4b44713c93c5676f",
+      "stats": {
+        "retained-acquisition-only": 13,
+        "retained-direct-chain": 13,
+        "direct-samples": 14,
+        "paid-direct-sample": 14,
+        "certified-feedback": 11,
+        "unresolved-sample": 6,
+        "exact-item-only": 4,
+        "acquisition-queries": 49,
+        "no-conditional-expectation": 49
+      },
+      "firstConditional": null,
+      "firstSuccessful": null,
+      "feedbackCount": 11,
+      "queryCount": 0
+    }
+  ],
+  "rawHash": "8b5108a96fea323673529639cc9bdad4f05b62edebe658eb364f979a332ae33b"
+}

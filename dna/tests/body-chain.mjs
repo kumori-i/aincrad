@@ -1,0 +1,20 @@
+import a from 'node:assert/strict';import {createBodyChainMemory} from '../experimental/body-chain-memory.mjs';
+const actor='a',session='s',epoch=0,proof=(_,r)=>r,make=()=>createBodyChainMemory(actor,session,epoch,proof);
+const r=(i,target,over={})=>({actor,session,epoch,scene:'world',sourceTarget:target,sourceCue:'source',firstMotor:'operation',firstEvent:i*3-2,acquiredAt:i*4-3,outputTarget:'out'+i,outputCue:'piece',secondMotor:'sample',secondEvent:i*3-1,sampledAt:i*4-2,ingestionId:'ing'+i,feedbackId:'fb'+i,recognitionEvent:i*3,recognizedAt:i*4-1,effect:'sustained',hunger:'easing',energy:'easing',thirst:'unchanged',pain:'none',...over});
+const q=(target='new',at=999)=>({actor,session,epoch,scene:'world',sourceTarget:target,sourceCue:'source',firstMotor:'operation',at});
+let n=0;const check=f=>{f();n++};
+const m=make(),expect=(q0=q())=>m.expect(q0).paths[0]?.effects;
+check(()=>a.deepEqual(m.expect(q()),{paths:[],guaranteed:false}));
+m.receive(r(1,'x'));check(()=>a.equal(expect().hunger.reason,'insufficient-evidence'));
+m.receive(r(2,'x'));check(()=>a.equal(expect().hunger.reason,'insufficient-evidence')); // repeat same source isn't independent
+m.receive(r(3,'y'));check(()=>a.equal(expect().hunger.reason,'conditional-relief'));check(()=>a.equal(expect().energy.reason,'conditional-relief'));check(()=>a.equal(expect().thirst.reason,'insufficient-evidence'));check(()=>a.equal(expect('x'&&q('x')).hunger.reason,'insufficient-evidence'));
+check(()=>a.equal(expect(q('new',r(3,'y').recognizedAt)).hunger.reason,'insufficient-evidence'));
+for(const [k,v] of [['actor','foreign'],['session','foreign'],['epoch',1],['at',Infinity]])check(()=>a.equal(m.expect({...q(),[k]:v}),null));
+for(const [k,v] of [['scene','elsewhere'],['sourceCue','other'],['firstMotor','other']])check(()=>a.deepEqual(m.expect({...q(),[k]:v}).paths,[]));
+check(()=>a.equal(m.receive(r(3,'y')),null));
+check(()=>a.equal(m.receive(r(4,'z',{actor:'foreign'})),null));check(()=>a.equal(m.receive(r(4,'z',{session:'foreign'})),null));check(()=>a.equal(m.receive(r(4,'z',{epoch:1})),null));check(()=>a.equal(m.receive(r(4,'z',{recognizedAt:13})),null));check(()=>a.equal(m.receive(r(4,'z',{effect:'reward'})),null));
+m.receive(r(4,'z',{effect:'discomfort',pain:'aching'}));check(()=>a.equal(expect().hunger.reason,'observed-adverse'));
+check(()=>{const x=m.expect(q());x.paths[0].effects.hunger.supports.length=0;a(m.expect(q()).paths[0].effects.hunger.supports.length);});
+for(let i=5;i<=80;i++)m.receive(r(i,'u'+i,{sourceCue:'other',hunger:'unchanged',energy:'unchanged'}));
+check(()=>a.equal(m.inspect().length,64));check(()=>a.deepEqual(m.expect(q()).paths,[]));check(()=>{m.close();a.equal(m.expect(q()),null);a.equal(m.inspect().length,0);a.equal(m.receive(r(81,'new')),null);});
+console.log(n+' portable body-chain guards passed');

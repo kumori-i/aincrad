@@ -1,0 +1,152 @@
+[
+  {
+    "group": "calibration-shadow",
+    "i": 0,
+    "actor": "mira",
+    "t": 21899,
+    "source": "object:721",
+    "material": "object:721",
+    "qPhysical": "custody-acquired",
+    "needs": null,
+    "followThrough": "physical-interruption-before-sample",
+    "sample": null,
+    "firstBreak": {
+      "t": 22368,
+      "req": "strike",
+      "code": "object_struck",
+      "ingestionId": null
+    }
+  },
+  {
+    "group": "calibration-shadow",
+    "i": 0,
+    "actor": "mira",
+    "t": 23394,
+    "source": "object:737",
+    "material": "object:737",
+    "qPhysical": "custody-acquired",
+    "needs": {
+      "hunger": "content",
+      "energy": "waning",
+      "thirst": "quenched"
+    },
+    "followThrough": "physical-interruption-before-sample",
+    "sample": null,
+    "firstBreak": {
+      "t": 23624,
+      "req": "release",
+      "code": "object_released",
+      "ingestionId": null
+    }
+  },
+  {
+    "group": "calibration-shadow",
+    "i": 0,
+    "actor": "mira",
+    "t": 24271,
+    "source": "object:737",
+    "material": "object:737",
+    "qPhysical": "custody-acquired",
+    "needs": {
+      "hunger": "content",
+      "energy": "waning",
+      "thirst": "quenched"
+    },
+    "followThrough": "swallowed-before-interruption-no-retained-feedback",
+    "sample": {
+      "t": 26319,
+      "req": "sample",
+      "code": "SWALLOWED",
+      "ingestionId": "ingestion:63"
+    },
+    "firstBreak": null
+  },
+  {
+    "group": "calibration-shadow",
+    "i": 0,
+    "actor": "mira",
+    "t": 26500,
+    "source": "object:731",
+    "material": "object:731",
+    "qPhysical": "custody-acquired",
+    "needs": {
+      "hunger": "content",
+      "energy": "waning",
+      "thirst": "quenched"
+    },
+    "followThrough": "swallowed-before-interruption-no-retained-feedback",
+    "sample": {
+      "t": 26806,
+      "req": "sample",
+      "code": "SWALLOWED",
+      "ingestionId": "ingestion:64"
+    },
+    "firstBreak": {
+      "t": 26846,
+      "req": "grasp",
+      "code": "OBJECT_GONE",
+      "ingestionId": null
+    }
+  },
+  {
+    "group": "calibration-shadow",
+    "i": 1,
+    "actor": "mira",
+    "t": 27090,
+    "source": "object:738",
+    "material": "object:738",
+    "qPhysical": "custody-acquired",
+    "needs": {
+      "hunger": "content",
+      "energy": "waning",
+      "thirst": "quenched"
+    },
+    "followThrough": "physical-interruption-before-sample",
+    "sample": null,
+    "firstBreak": {
+      "t": 27484,
+      "req": "release",
+      "code": "object_released",
+      "ingestionId": null
+    }
+  },
+  {
+    "group": "calibration-shadow",
+    "i": 1,
+    "actor": "mira",
+    "t": 27636,
+    "source": "object:738",
+    "material": "object:738",
+    "qPhysical": "custody-acquired",
+    "needs": {
+      "hunger": "content",
+      "energy": "waning",
+      "thirst": "quenched"
+    },
+    "followThrough": "no-sample-before-horizon",
+    "sample": null,
+    "firstBreak": null
+  },
+  {
+    "group": "fresh-mixed",
+    "i": 0,
+    "actor": "mira",
+    "t": 26608,
+    "source": "object:738",
+    "material": "object:738",
+    "qPhysical": "custody-acquired",
+    "needs": {
+      "hunger": "content",
+      "energy": "waning",
+      "thirst": "quenched"
+    },
+    "followThrough": "physical-interruption-before-sample",
+    "sample": null,
+    "firstBreak": {
+      "t": 27784,
+      "req": "strike",
+      "code": "object_struck",
+      "ingestionId": null
+    }
+  }
+]

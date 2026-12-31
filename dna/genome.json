@@ -385,6 +385,30 @@
       "scope": "Selective learned predictive relevance, abstains without distinct same-value calibration evidence. Limited fresh diagnostic, not integrated."
     },
     {
+      "id": "body-effect-chain",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/body-chain-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-body-chain/native-body-chain-port.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "body-effect-chain"
+      ],
+      "entry": "dna/experimental/body-chain-memory.mjs",
+      "factory": "createBodyChainMemory",
+      "parameters": {
+        "limit": 64,
+        "minimumDistinctSources": 2
+      },
+      "scope": "Individual conditional physical procedure-to-recognized body feedback. Retrospective diagnostic, no live decision activation or assigned food reward."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],

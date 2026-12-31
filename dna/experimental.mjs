@@ -13,3 +13,5 @@ export {createGeneralSpecificPredictor,GENERAL_SPECIFIC_RULES} from './experimen
 export {createFeaturePredictor,FEATURE_RULES} from "./experimental/feature-predictor.mjs";
 
 export {createSelectiveFeaturePredictor,SELECTIVE_FEATURE_RULES} from "./experimental/selective-feature.mjs";
+
+export {createBodyChainMemory,BODY_CHAIN_RULES} from "./experimental/body-chain-memory.mjs";
