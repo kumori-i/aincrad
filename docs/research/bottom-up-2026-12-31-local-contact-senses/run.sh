@@ -170,3 +170,12 @@ sha256sum -c holdout-freeze.sha256
 node audit-local-holdout.mjs
 cd radial
 node audit-radial.mjs ../holdout/unified-unified-shadow-1.json radial-holdout-results.json
+cd "$lab/native-local-contact"
+mkdir access-forecast
+cp "$local/access-forecast/"{PROTOCOL.md,access-context-memory.mjs,guards-access-context.mjs,access-code-blind.mjs,peer-cue.mjs,freeze.sha256,audit-access-context.mjs,audit-freeze.sha256} access-forecast/
+cd access-forecast
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+node guards-access-context.mjs
+node audit-access-context.mjs
+cmp access-context-results.json "$local/access-forecast/access-context-results.json"
+node audit-access-context.mjs ../holdout/unified-unified-shadow-1.json access-context-holdout-results.json

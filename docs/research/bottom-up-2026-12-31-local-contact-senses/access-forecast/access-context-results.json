@@ -1,0 +1,1317 @@
+{
+  "checks": 202,
+  "counts": {
+    "no-admission-query": 26,
+    "unknown-outcome": 3,
+    "no-current-sensory-context": 15,
+    "query:within-reach|still": 9,
+    "actual:access-confirmed": 32,
+    "actual:within-reach|still:access-confirmed": 9,
+    "query:within-reach|active": 12,
+    "actual:within-reach|active:access-confirmed": 9,
+    "prior-specific-available": 24,
+    "query:within-reach|unknown": 2,
+    "actual:within-reach|unknown:access-confirmed": 2,
+    "query:coincident|active": 3,
+    "actual:coincident|active:access-confirmed": 2,
+    "query:coincident|still": 4,
+    "actual:coincident|still:access-confirmed": 3,
+    "actual:contended-confirmed": 2,
+    "actual:within-reach|active:contended-confirmed": 1,
+    "actual:coincident|still:contended-confirmed": 1,
+    "query:peer-unobserved|activity-unknown": 7,
+    "actual:peer-unobserved|activity-unknown:access-confirmed": 7
+  },
+  "metrics": {
+    "uniform": {
+      "n": 34,
+      "brier": 0.25,
+      "meanPrediction": 0.5
+    },
+    "uniform:access-confirmed": {
+      "n": 32,
+      "brier": 0.25,
+      "meanPrediction": 0.5
+    },
+    "general": {
+      "n": 34,
+      "brier": 0.12389251533946911,
+      "meanPrediction": 0.2891106442577031
+    },
+    "general:access-confirmed": {
+      "n": 32,
+      "brier": 0.09774690865929705,
+      "meanPrediction": 0.29051339285714295
+    },
+    "context": {
+      "n": 34,
+      "brier": 0.14895424836601306,
+      "meanPrediction": 0.35098039215686283
+    },
+    "context:access-confirmed": {
+      "n": 32,
+      "brier": 0.1328732638888889,
+      "meanPrediction": 0.3494791666666667
+    },
+    "hierarchical": {
+      "n": 34,
+      "brier": 0.12243489062291583,
+      "meanPrediction": 0.28599439775910374
+    },
+    "hierarchical:access-confirmed": {
+      "n": 32,
+      "brier": 0.09619818239795916,
+      "meanPrediction": 0.28720238095238104
+    },
+    "uniform:contended-confirmed": {
+      "n": 2,
+      "brier": 0.25,
+      "meanPrediction": 0.5
+    },
+    "general:contended-confirmed": {
+      "n": 2,
+      "brier": 0.5422222222222224,
+      "meanPrediction": 0.26666666666666666
+    },
+    "context:contended-confirmed": {
+      "n": 2,
+      "brier": 0.40625,
+      "meanPrediction": 0.375
+    },
+    "hierarchical:contended-confirmed": {
+      "n": 2,
+      "brier": 0.5422222222222224,
+      "meanPrediction": 0.26666666666666666
+    }
+  },
+  "screen": [
+    {
+      "index": 1,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:725"
+        },
+        "score": 9.833771608769894,
+        "origin": null
+      },
+      "context": "coincident|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 4,
+        "generalCount": 5,
+        "specificEvents": [
+          50
+        ],
+        "otherEvents": [
+          35,
+          53,
+          78,
+          81
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:725"
+        },
+        "score": 9.380328989587724,
+        "origin": null
+      },
+      "context": "coincident|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 4,
+        "generalCount": 5,
+        "specificEvents": [
+          50
+        ],
+        "otherEvents": [
+          35,
+          53,
+          78,
+          81
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:727"
+        },
+        "score": 8.910725709982216,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.4,
+        "hierarchical": 0.4166666666666667,
+        "specificCount": 3,
+        "otherCount": 2,
+        "generalCount": 5,
+        "specificEvents": [
+          33,
+          53,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "choice": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:725"
+        },
+        "score": 8.583529452327639,
+        "origin": null
+      },
+      "context": "coincident|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 4,
+        "generalCount": 5,
+        "specificEvents": [
+          50
+        ],
+        "otherEvents": [
+          35,
+          53,
+          78,
+          81
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "choice": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:727"
+        },
+        "score": 8.18454409437254,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.4,
+        "hierarchical": 0.4166666666666667,
+        "specificCount": 3,
+        "otherCount": 2,
+        "generalCount": 5,
+        "specificEvents": [
+          33,
+          53,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "choice": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:66"
+        },
+        "score": 4.182717760605738,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          33,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:66"
+        },
+        "score": 4.127685859892518,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          33,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:727"
+        },
+        "score": 4.073082139901817,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.4,
+        "hierarchical": 0.4166666666666667,
+        "specificCount": 3,
+        "otherCount": 2,
+        "generalCount": 5,
+        "specificEvents": [
+          33,
+          53,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 25,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:67"
+        },
+        "score": 4.048808276513592,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          53,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 31,
+      "choice": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:67"
+        },
+        "score": 2.6919466724308827,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          53,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:67"
+        },
+        "score": 1.1858545699622483,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          53,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    },
+    {
+      "index": 37,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:66"
+        },
+        "score": 1.0368606872856616,
+        "origin": null
+      },
+      "context": "within-reach|active",
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          33,
+          78
+        ],
+        "otherEvents": [
+          50,
+          81
+        ]
+      }
+    }
+  ],
+  "examples": [
+    {
+      "actor": "mira",
+      "t": 335,
+      "target": "object:66",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 10,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 0,
+        "otherCount": 0,
+        "generalCount": 0,
+        "specificEvents": [],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 383,
+      "target": "object:67",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 12,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 0,
+        "otherCount": 0,
+        "generalCount": 0,
+        "specificEvents": [],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 614,
+      "target": "object:66",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 12,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 0,
+        "otherCount": 0,
+        "generalCount": 0,
+        "specificEvents": [],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 885,
+      "target": "object:66",
+      "context": "within-reach|active",
+      "effect": null,
+      "event": 20,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          12
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 953,
+      "target": "object:67",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 14,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          12
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 1160,
+      "target": "object:67",
+      "context": "within-reach|active",
+      "effect": null,
+      "event": 22,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.5,
+        "context": 0.5,
+        "hierarchical": 0.5,
+        "specificCount": 0,
+        "otherCount": 0,
+        "generalCount": 0,
+        "specificEvents": [],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 1573,
+      "target": "object:67",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 20,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          10
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 1763,
+      "target": "object:67",
+      "context": "within-reach|unknown",
+      "effect": "access-confirmed",
+      "event": 22,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.5,
+        "hierarchical": 0.3333333333333333,
+        "specificCount": 0,
+        "otherCount": 1,
+        "generalCount": 1,
+        "specificEvents": [],
+        "otherEvents": [
+          12
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 2091,
+      "target": "object:66",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 25,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          20
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 2228,
+      "target": "object:66",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 31,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          12
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 2281,
+      "target": "object:66",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 27,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          14
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 2418,
+      "target": "object:67",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 33,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 0,
+        "generalCount": 1,
+        "specificEvents": [
+          31
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 2608,
+      "target": "object:67",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 35,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.5,
+        "hierarchical": 0.3333333333333333,
+        "specificCount": 0,
+        "otherCount": 1,
+        "generalCount": 1,
+        "specificEvents": [],
+        "otherEvents": [
+          31
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 3184,
+      "target": "object:721",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 43,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.25,
+        "context": 0.25,
+        "hierarchical": 0.3,
+        "specificCount": 2,
+        "otherCount": 0,
+        "generalCount": 2,
+        "specificEvents": [
+          25,
+          20
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 3540,
+      "target": "object:724",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 47,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.2,
+        "context": 0.2,
+        "hierarchical": 0.25,
+        "specificCount": 3,
+        "otherCount": 0,
+        "generalCount": 3,
+        "specificEvents": [
+          25,
+          20,
+          43
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 3688,
+      "target": "object:721",
+      "context": "coincident|active",
+      "effect": "access-confirmed",
+      "event": 50,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.25,
+        "context": 0.5,
+        "hierarchical": 0.25,
+        "specificCount": 0,
+        "otherCount": 2,
+        "generalCount": 2,
+        "specificEvents": [],
+        "otherEvents": [
+          35,
+          31
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 3856,
+      "target": "object:67",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 51,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.2,
+        "context": 0.2,
+        "hierarchical": 0.25,
+        "specificCount": 3,
+        "otherCount": 0,
+        "generalCount": 3,
+        "specificEvents": [
+          25,
+          43,
+          47
+        ],
+        "otherEvents": []
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 3878,
+      "target": "object:66",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 53,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.25,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.25,
+        "specificCount": 1,
+        "otherCount": 1,
+        "generalCount": 2,
+        "specificEvents": [
+          33
+        ],
+        "otherEvents": [
+          50
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 4131,
+      "target": "object:724",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 53,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.2,
+        "context": 0.25,
+        "hierarchical": 0.2,
+        "specificCount": 2,
+        "otherCount": 1,
+        "generalCount": 3,
+        "specificEvents": [
+          27,
+          14
+        ],
+        "otherEvents": [
+          43
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 5557,
+      "target": "object:726",
+      "context": "coincident|still",
+      "effect": "access-confirmed",
+      "event": 69,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.16666666666666666,
+        "context": 0.5,
+        "hierarchical": 0.16666666666666666,
+        "specificCount": 0,
+        "otherCount": 4,
+        "generalCount": 4,
+        "specificEvents": [],
+        "otherEvents": [
+          27,
+          51,
+          43,
+          53
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 5676,
+      "target": "object:726",
+      "context": "within-reach|active",
+      "effect": "contended-confirmed",
+      "event": 78,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.2,
+        "context": 0.25,
+        "hierarchical": 0.2,
+        "specificCount": 2,
+        "otherCount": 1,
+        "generalCount": 3,
+        "specificEvents": [
+          33,
+          53
+        ],
+        "otherEvents": [
+          50
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 5937,
+      "target": "object:724",
+      "context": "coincident|still",
+      "effect": "contended-confirmed",
+      "event": 81,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.3333333333333333,
+        "context": 0.5,
+        "hierarchical": 0.3333333333333333,
+        "specificCount": 0,
+        "otherCount": 4,
+        "generalCount": 4,
+        "specificEvents": [],
+        "otherEvents": [
+          35,
+          53,
+          50,
+          78
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 5993,
+      "target": "object:724",
+      "context": "within-reach|active",
+      "effect": "access-confirmed",
+      "event": 73,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.16666666666666666,
+        "context": 0.25,
+        "hierarchical": 0.15,
+        "specificCount": 2,
+        "otherCount": 2,
+        "generalCount": 4,
+        "specificEvents": [
+          27,
+          14
+        ],
+        "otherEvents": [
+          43,
+          69
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 6180,
+      "target": "object:725",
+      "context": "within-reach|unknown",
+      "effect": "access-confirmed",
+      "event": 75,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.14285714285714285,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.125,
+        "specificCount": 1,
+        "otherCount": 4,
+        "generalCount": 5,
+        "specificEvents": [
+          22
+        ],
+        "otherEvents": [
+          27,
+          43,
+          73,
+          69
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 6339,
+      "target": "object:727",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 87,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.42857142857142855,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.375,
+        "specificCount": 1,
+        "otherCount": 4,
+        "generalCount": 5,
+        "specificEvents": [
+          35
+        ],
+        "otherEvents": [
+          53,
+          50,
+          78,
+          81
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 6364,
+      "target": "object:727",
+      "context": "coincident|active",
+      "effect": null,
+      "event": 77,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.125,
+        "context": 0.5,
+        "hierarchical": 0.125,
+        "specificCount": 0,
+        "otherCount": 6,
+        "generalCount": 6,
+        "specificEvents": [],
+        "otherEvents": [
+          27,
+          51,
+          43,
+          73,
+          69,
+          75
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 7015,
+      "target": "object:723",
+      "context": "coincident|still",
+      "effect": "access-confirmed",
+      "event": 92,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.125,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.10714285714285714,
+        "specificCount": 1,
+        "otherCount": 5,
+        "generalCount": 6,
+        "specificEvents": [
+          69
+        ],
+        "otherEvents": [
+          27,
+          51,
+          43,
+          73,
+          75
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 7025,
+      "target": "object:722",
+      "context": "coincident|active",
+      "effect": "access-confirmed",
+      "event": 97,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.375,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.3214285714285714,
+        "specificCount": 1,
+        "otherCount": 5,
+        "generalCount": 6,
+        "specificEvents": [
+          50
+        ],
+        "otherEvents": [
+          35,
+          53,
+          78,
+          81,
+          87
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 7433,
+      "target": "object:721",
+      "context": "coincident|still",
+      "effect": "access-confirmed",
+      "event": 97,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.125,
+        "context": 0.25,
+        "hierarchical": 0.1,
+        "specificCount": 2,
+        "otherCount": 4,
+        "generalCount": 6,
+        "specificEvents": [
+          69,
+          92
+        ],
+        "otherEvents": [
+          27,
+          51,
+          73,
+          75
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 7611,
+      "target": "object:67",
+      "context": "within-reach|still",
+      "effect": "access-confirmed",
+      "event": 100,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.125,
+        "context": 0.2,
+        "hierarchical": 0.10000000000000002,
+        "specificCount": 3,
+        "otherCount": 3,
+        "generalCount": 6,
+        "specificEvents": [
+          25,
+          43,
+          47
+        ],
+        "otherEvents": [
+          69,
+          75,
+          92
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 10911,
+      "target": "object:67",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 124,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.375,
+        "context": 0.5,
+        "hierarchical": 0.375,
+        "specificCount": 0,
+        "otherCount": 6,
+        "generalCount": 6,
+        "specificEvents": [],
+        "otherEvents": [
+          53,
+          50,
+          78,
+          81,
+          87,
+          97
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 11595,
+      "target": "object:727",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 130,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.375,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.3214285714285714,
+        "specificCount": 1,
+        "otherCount": 5,
+        "generalCount": 6,
+        "specificEvents": [
+          124
+        ],
+        "otherEvents": [
+          53,
+          50,
+          78,
+          81,
+          97
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 12040,
+      "target": "object:66",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 134,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.375,
+        "context": 0.25,
+        "hierarchical": 0.3,
+        "specificCount": 2,
+        "otherCount": 4,
+        "generalCount": 6,
+        "specificEvents": [
+          124,
+          130
+        ],
+        "otherEvents": [
+          50,
+          78,
+          81,
+          97
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 12712,
+      "target": "object:67",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 140,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.375,
+        "context": 0.25,
+        "hierarchical": 0.3,
+        "specificCount": 2,
+        "otherCount": 4,
+        "generalCount": 6,
+        "specificEvents": [
+          130,
+          134
+        ],
+        "otherEvents": [
+          50,
+          78,
+          81,
+          97
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 13294,
+      "target": "object:721",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 179,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.125,
+        "context": 0.5,
+        "hierarchical": 0.125,
+        "specificCount": 0,
+        "otherCount": 6,
+        "generalCount": 6,
+        "specificEvents": [],
+        "otherEvents": [
+          27,
+          100,
+          73,
+          69,
+          75,
+          92
+        ]
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 13324,
+      "target": "object:66",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 149,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.375,
+        "context": 0.25,
+        "hierarchical": 0.3,
+        "specificCount": 2,
+        "otherCount": 4,
+        "generalCount": 6,
+        "specificEvents": [
+          140,
+          130
+        ],
+        "otherEvents": [
+          50,
+          78,
+          81,
+          97
+        ]
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 13542,
+      "target": "object:725",
+      "context": "peer-unobserved|activity-unknown",
+      "effect": "access-confirmed",
+      "event": 182,
+      "prediction": {
+        "uniform": 0.5,
+        "general": 0.125,
+        "context": 0.3333333333333333,
+        "hierarchical": 0.10714285714285714,
+        "specificCount": 1,
+        "otherCount": 5,
+        "generalCount": 6,
+        "specificEvents": [
+          179
+        ],
+        "otherEvents": [
+          27,
+          100,
+          73,
+          69,
+          92
+        ]
+      }
+    }
+  ]
+}

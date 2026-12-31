@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';import {createAccessContextMemory as make} from './access-context-memory.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},m=make(s,(_,r)=>r),q=(target,context,t)=>({...s,target,context,t,at:t/60}),r=(event,target,context,t,effect)=>({...q(target,context,t),event,effect,paid:1});
+a.deepEqual(m.predict(q('q','x',1)),{uniform:.5,general:.5,context:.5,hierarchical:.5,specificCount:0,otherCount:0,generalCount:0,specificEvents:[],otherEvents:[]});
+a(m.record(r(1,'first','x',10,'contended-confirmed')));a(m.record(r(2,'second','y',20,'access-confirmed')));
+a.equal(m.predict(q('new','x',30)).context,2/3);a.equal(m.predict(q('first','x',30)).specificCount,0);
+a.equal(m.predict(q('new','x',10)).generalCount,0);a.equal(m.record({...r(3,'z','x',30,'contended-confirmed'),actor:'b'}),null);
+a.equal(m.record(r(2,'third','x',40,'access-confirmed')),null);
+for(let i=3;i<70;i++)a(m.record(r(i,'z'+i,'x',i+50,'access-confirmed')));
+a.equal(m.inspect().length,64);a(m.predict(q('new','x',200)).hierarchical<.5);m.close();a.equal(m.predict(q('new','x',200)),null);
+console.log('Blank prior, context, actual distinct targets, scope, future exclusion, capacity and private retirement guards passed');
