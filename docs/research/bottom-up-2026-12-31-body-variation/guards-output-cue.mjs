@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {expectOutputCue as ex} from './output-cue-expectation.mjs';
+const q={actor:'a',session:'s',epoch:0,scene:'v',sourceTarget:'new',outputTarget:'new-out',outputCue:'round',at:20};
+const r={...q,sourceTarget:'old',outputTarget:'old-out',ingestionId:'i1',feedbackId:'f1',sampledAt:1,recognizedAt:3,secondEvent:1,recognitionEvent:2,effect:'discomfort',pain:'aching'};
+a.equal(ex(q,[]).status,'insufficient-experience');a.equal(ex(q,[r]).status,'tentative-observed-concern');a.equal(ex(q,[r,r]).harmSources,1);
+let relief={...r,feedbackId:'f2',effect:'sustained',pain:'none',recognitionEvent:3};
+a.equal(ex(q,[r,relief]).harmSources,1);a.equal(ex(q,[r,relief]).reliefOnlySources,0);a.equal(ex(q,[relief]).status,'observed-relief-only');
+let h2={...r,sourceTarget:'old2',outputTarget:'old2-out',feedbackId:'f3',ingestionId:'i2',recognitionEvent:4};
+a.equal(ex(q,[r,h2]).status,'repeated-observed-concern');
+let relief2={...relief,sourceTarget:'old3',outputTarget:'old3-out',feedbackId:'f4',ingestionId:'i3',recognitionEvent:5};
+a.equal(ex(q,[r,h2,relief2]).status,'mixed-observed-consequences');
+for(const bad of [{actor:'b'},{session:'ss'},{epoch:1},{scene:'x'},{outputCue:'different'},{sourceTarget:'new'},{outputTarget:'new-out'},{recognizedAt:20},{recognizedAt:0},{pain:'unknown'},{effect:'bad'},{recognitionEvent:0}])a.equal(ex(q,[{...r,...bad}]).harmSources,0);
+a.equal(ex(q,[r,h2]).guaranteed,false);a.equal(ex({...q,at:NaN},[r]),null);
+console.log('22 own-output cue scope, timing, duplicate, distinct-source, mixed outcome and abstention guards passed');
