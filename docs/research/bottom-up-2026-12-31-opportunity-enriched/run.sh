@@ -76,7 +76,7 @@ cp ../native-boundary-repair/*.mjs .
 cp -a ../native-boundary-repair/source source
 cp "$attention/"{predictive-change.mjs,learning-progress-opportunity.mjs,curiosity-attention.mjs} .
 cp "$unified/"{unified-arbitration.mjs,lifetime-predict.patch,unified-run.mjs,guards-unified.mjs,audit-unified.mjs} .
-cp "$here/"{PROTOCOL.md,select.mjs,prior-starts.json,freeze.sha256} .
+cp "$here/"{PROTOCOL.md,select.mjs,prior-starts.json,freeze.sha256,WATER-AUDIT.md,enriched-run.mjs,audit-water.mjs,water-freeze.sha256} .
 patch --batch -p1 < lifetime-predict.patch
 printf '%s  %s\n' 8b913275a097879b3e404ec7ec278c678f536a0bc315fe7d966b738852125dfc lifetime-learner.mjs | sha256sum -c
 
@@ -84,6 +84,8 @@ node select.mjs
 sha256sum -c freeze.sha256
 cp panel.json unified-panel.json
 node guards-unified.mjs
+sha256sum -c water-freeze.sha256
 indices=("$@");if [ "${#indices[@]}" = 0 ];then indices=(0 1);fi
-for i in "${indices[@]}";do for mode in unified-active unified-shadow;do node unified-run.mjs "$i" "$mode" unified 960;done;done
+for i in "${indices[@]}";do for mode in unified-active unified-shadow;do node enriched-run.mjs "$i" "$mode" unified 960;done;done
 node audit-unified.mjs
+node audit-water.mjs
