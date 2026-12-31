@@ -134,3 +134,4 @@ sha256sum -c audit-freeze.sha256
 node guards-appraisal-port.mjs
 node appraisal-live-run.mjs 0 unified-shadow unified 480
 node audit-appraisal-live.mjs
+cmp appraisal-live-results.json "$here/appraisal-live-results.json"

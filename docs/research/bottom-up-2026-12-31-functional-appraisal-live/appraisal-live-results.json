@@ -1,0 +1,143 @@
+{
+  "checks": 169,
+  "behaviorHash": "3eb4ec4b8026f49b59cae573db6adab2eede4f051f0ab7564ebd5b7df2c77796",
+  "eventHash": "8fd1eae17cbe1e995f0caa772df6a02b67e445583d69cbbdf0acf6a4604db51d",
+  "counts": {
+    "predictionSurprise": 105,
+    "bodilyRelief": 22,
+    "bodilyConcern": 5
+  },
+  "stats": {
+    "aster": {
+      "forecasts": 55,
+      "unknown": 5,
+      "body": 21,
+      "accepted": 64,
+      "duplicates": 10,
+      "scopeRejected": 0,
+      "pendingPeak": 1,
+      "pending": 0,
+      "scenes": 1
+    },
+    "mira": {
+      "forecasts": 62,
+      "unknown": 7,
+      "body": 21,
+      "accepted": 68,
+      "duplicates": 10,
+      "scopeRejected": 0,
+      "pendingPeak": 1,
+      "pending": 0,
+      "scenes": 1
+    }
+  },
+  "coexisting": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "event": "ingestion:ingestion:1",
+      "at": 113.18333333332819,
+      "channel": "bodilyConcern",
+      "proof": {
+        "ingestion": "ingestion:1",
+        "recognitionEvent": 85,
+        "effect": "discomfort",
+        "pain": "aching"
+      },
+      "after": {
+        "predictionSurprise": 0.49966505937702876,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.6043563280356841,
+        "bodilyConcern": 0.5
+      }
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "event": "ingestion:ingestion:3",
+      "at": 121.7833333333277,
+      "channel": "bodilyConcern",
+      "proof": {
+        "ingestion": "ingestion:3",
+        "recognitionEvent": 92,
+        "effect": "discomfort",
+        "pain": "aching"
+      },
+      "after": {
+        "predictionSurprise": 0.5014015870394626,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.5471991840568996,
+        "bodilyConcern": 0.7263561903270872
+      }
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "event": "ingestion:ingestion:19",
+      "at": 388.516666666642,
+      "channel": "bodilyConcern",
+      "proof": {
+        "ingestion": "ingestion:19",
+        "recognitionEvent": 295,
+        "effect": "discomfort",
+        "pain": "aching"
+      },
+      "after": {
+        "predictionSurprise": 0.14247240603034605,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.6273776963122553,
+        "bodilyConcern": 0.5
+      }
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "event": "ingestion:ingestion:25",
+      "at": 434.2999999999337,
+      "channel": "bodilyConcern",
+      "proof": {
+        "ingestion": "ingestion:25",
+        "recognitionEvent": 337,
+        "effect": "discomfort",
+        "pain": "aching"
+      },
+      "after": {
+        "predictionSurprise": 0.39881094450168547,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.8210669394426814,
+        "bodilyConcern": 0.6473117531602866
+      }
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "event": "ingestion:ingestion:26",
+      "at": 437.68333333326393,
+      "channel": "bodilyConcern",
+      "proof": {
+        "ingestion": "ingestion:26",
+        "recognitionEvent": 342,
+        "effect": "discomfort",
+        "pain": "aching"
+      },
+      "after": {
+        "predictionSurprise": 0.3546850041230834,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.7895939617119815,
+        "bodilyConcern": 0.8112495626650668
+      }
+    }
+  ],
+  "agencyInput": "not-audited-omitted",
+  "decisionInfluence": false
+}

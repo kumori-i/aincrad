@@ -17,5 +17,5 @@ The same previously completed native apple variant 480s is a
 matched parity replay; require exact earlier behavior and exact
 state event hash from the independent retrospective diagnostic.
 Scope, body receipt, duplicate ingestion, pending/censor, mixed
-state and cleanup guards pass. Live result pending; no causal
+state and cleanup guards pass. See RESULT.md for completed live parity; no causal
 choice effect or subjective claim.
