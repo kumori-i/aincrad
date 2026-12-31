@@ -1,0 +1,37 @@
+--- original/source/src/discovery.js	2026-12-31 12:33:07.651191748 -0600
++++ consistent/source/src/discovery.js	2026-12-31 15:01:00.910967715 -0600
+@@ -32,7 +32,7 @@
+ import { createDiscoveryMemory,cleanSensoryObject,objectId } from './discovery-state.js';
+ import { bodySignals,sensedEnvironment } from './interoception.js';
+ import { distance } from './world.js';
+-import { rememberedCells,rememberedEdges,actorLineOfSight } from './perception.js';
++import { tilePoint, rememberedCells,rememberedEdges,actorLineOfSight } from './perception.js';
+ import { createKnownRouteIndex } from './navigation.js';
+ import { BIOLOGY_RULES } from './biology-config.js';
+ import { recordEvent, withProofTransaction } from './npc-events.js';
+@@ -216,11 +216,15 @@
+ export function discoveryObservation(npc){
+   const d=memory(npc);return {handlingInquiries:handlingInquiries(npc),inquiries:observationalInquiries(npc),observations:Object.values(d.observations).slice(-40),experiments:d.experiments.slice(-24),effects:d.effects.slice(-24),techniques:d.techniques.slice(-16).map(t=>({...t,proficiency:(d.practice[t.steps[0].type]?.successes||0)>=25?'efficient':(d.practice[t.steps[0].type]?.successes||0)>=7?'practiced':'novice'})),reports:legacyCommunication(npc)?d.reports.slice(-16):[]};
+ }
++// Research-only correction: qualify route-planning anchor just as native movement admission does.
++function discoveryRouteAnchor(npc,cells=rememberedCells(npc)){
++  return npc.navigationAnchor&&cells[npc.navigationAnchor]?.walkable&&distance(npc.position,tilePoint(npc.navigationAnchor))<160?npc.navigationAnchor:null;
++}
+ function routeTarget(npc,point){
+   const cells=rememberedCells(npc),edges=rememberedEdges(npc);
+   const b=bodySignals(npc),slowed=['winded','exhausted'].includes(b.stamina)||b.fatigue==='exhausted'||b.energy==='depleted'||b.sleepiness==='groggy';
+   const speed=Math.min(CONFIG.walkSpeed*(slowed?BIOLOGY_RULES.exhaustionWalkMultiplier:1),1/(npc.cognition?.travel?.secondsPerUnit||1/CONFIG.walkSpeed));
+-  const routes=createKnownRouteIndex(cells,npc.position,edges,npc.elapsed,npc.navigationAnchor,timeoutRouteBlocks(npc));
++  const routes=createKnownRouteIndex(cells,npc.position,edges,npc.elapsed,discoveryRouteAnchor(npc),timeoutRouteBlocks(npc));
+   // Invalid endpoints cannot consume the nearest-24 budget ahead of a usable
+   // care route. Admission uses the same observed search and exact path costs.
+   const choices=Object.values(cells).filter(c=>c.walkable&&distance(c,npc.position)>45&&distance(c,npc.position)<900).sort((a,b)=>distance(a,point)-distance(b,point));
+@@ -615,7 +619,7 @@
+     candidates=orderProcedureCandidates(npc,candidates,t=>{
+       const point=d.observations[t.sourceId].position;
+       if(distance(npc.position,point)<=DISCOVERY_RULES.reach)return 0;
+-      procedureRoutes ||= createKnownRouteIndex(rememberedCells(npc),npc.position,rememberedEdges(npc),npc.elapsed,npc.navigationAnchor,timeoutRouteBlocks(npc));
++      procedureRoutes ||= createKnownRouteIndex(rememberedCells(npc),npc.position,rememberedEdges(npc),npc.elapsed,discoveryRouteAnchor(npc),timeoutRouteBlocks(npc));
+       // Full remembered path, NOT the capped next waypoint emitted by
+       // routeTarget. Its greedy execution/rerouting may cost more or less.
+       return procedureRoutes.route(point,30)?procedureRoutes.metrics(point,30)?.returnedLength:null;
