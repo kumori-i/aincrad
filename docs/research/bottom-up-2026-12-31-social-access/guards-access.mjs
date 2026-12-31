@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import fs from 'node:fs';import {attestAccess,accessOpportunity as offer} from './social-access.mjs';
+const j=JSON.parse(fs.readFileSync('../native-agency-fresh/shadow/unified-unified-shadow-0.json')),m=j.menus.find(m=>m.t===6259&&m.view.actor==='aster'),b=j.menuBodies.find(m=>m.t===6259&&m.actor==='aster'),f=j.frames.findLast(f=>f.actor==='aster'&&f.t<m.t),c=j.contacts.find(c=>c.actorId==='aster'&&c.completion.result.code==='HELD_BY_ANOTHER'),e=j.frames.find(f=>f.actor==='aster'&&f.t>=c.endTick),r=attestAccess(c,e),scope=c.begin.token;
+a(r);a.equal(offer(m,b.body,b.lifecycle,scope,[r],f).reason,'eligible');a.equal(offer(m,b.body,b.lifecycle,scope,[{...r,target:m.actual.targetId}],f).reason,'no-own-distinct-access-experience');
+a.equal(offer(m,b.body,b.lifecycle,scope,[{...r,actor:'other'}],f).reason,'no-own-distinct-access-experience');
+a.equal(offer(m,b.body,b.lifecycle,scope,[{...r,observedAt:m.t}],f).reason,'no-own-distinct-access-experience');
+a.equal(offer(m,b.body,b.lifecycle,scope,[r],{...f,t:m.t-16}).reason,'not-currently-visible-held');
+a.equal(offer(m,{...b.body,thirst:'desperate thirst'},b.lifecycle,scope,[r],f).reason,'priority-or-scope');
+a.equal(offer({...m,trace:{...m.trace,sequence:0}},b.body,b.lifecycle,scope,[r],f).reason,'priority-or-scope');
+a.equal(offer({...m,view:{...m.view,objects:[]}},b.body,b.lifecycle,scope,[r],f).reason,'no-existing-near-tie-available-same-motor');
+a.equal(attestAccess(c,{...e,grips:[]}),null);a.equal(attestAccess({...c,completion:{...c.completion,result:{...c.completion.result,durationSeconds:0}}},e),null);a.equal(attestAccess({...c,completion:{...c.completion,token:{...c.completion.token,actor:'other'}}},e),null);
+console.log('Scoped prior distinct target, stale/hidden custody, body and sequence priority, unavailable alternative, exact paid and identity guards passed');

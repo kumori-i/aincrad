@@ -1,0 +1,17 @@
+--- ../native-agency-fresh/shadow/source/src/discovery.js	2026-12-31 16:06:08.194425732 -0600
++++ active/source/src/discovery.js	2026-12-31 16:45:05.824750958 -0600
+@@ -746,12 +746,12 @@
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+       if(candidate&&candidate!==sequence&&candidate!==freeHand&&candidate.action.type==='move'&&routeOrigins.has(candidate))selected=candidate;
+     }
+-    // Lab-only agency inquiry, strictly after all ordinary selection and protected mechanisms.
++    // Lab-only temporary access inquiry, strictly after all ordinary selection and protected mechanisms.
+     if(typeof chooseAgencyOptional==='function'&&routeOrigins&&selected===choices[0]&&selected!==sequence&&selected!==freeHand&&contact(selected)){
+       const menu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})));
+       const index=chooseAgencyOptional(menu,choices.indexOf(sequence),choices.indexOf(freeHand));
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+-      if(candidate&&candidate!==sequence&&candidate!==freeHand&&candidate.action.type==='move'&&routeOrigins.has(candidate))selected=candidate;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&['strike','pull','grasp'].includes(candidate.action.type)&&candidate.action.type===selected.action.type&&candidate.action.targetId!==selected.action.targetId)selected=candidate;
+     }
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,
+     // save, scores or random draw stream. Observer sees only detached copies.
