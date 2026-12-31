@@ -1,0 +1,92 @@
+{
+  "checks": 1644,
+  "sites": [
+    {
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "certified-locomotor-trials": 162,
+        "original:no-unused-discrepancy": 124,
+        "deferred:no-unused-discrepancy": 120,
+        "original:not-contact": 93,
+        "deferred:not-contact": 93,
+        "original:no-feasible-near-tie-observed-move": 7,
+        "deferred:no-feasible-near-tie-observed-move": 11,
+        "original:priority-or-scope": 6,
+        "deferred:priority-or-scope": 6
+      },
+      "original": 0,
+      "deferred": [],
+      "memories": [
+        {
+          "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "noticed": 11,
+            "duplicate": 0,
+            "tested": 8,
+            "expired": 3,
+            "consumed": 0,
+            "evicted": 0,
+            "pending": 0
+          }
+        },
+        {
+          "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "noticed": 12,
+            "duplicate": 0,
+            "tested": 5,
+            "expired": 7,
+            "consumed": 0,
+            "evicted": 0,
+            "pending": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "certified-locomotor-trials": 76,
+        "original:no-unused-discrepancy": 289,
+        "deferred:no-unused-discrepancy": 281,
+        "original:not-contact": 177,
+        "deferred:not-contact": 177,
+        "original:priority-or-scope": 1,
+        "deferred:priority-or-scope": 1,
+        "original:no-feasible-near-tie-observed-move": 4,
+        "deferred:no-feasible-near-tie-observed-move": 11,
+        "deferred:preserve-known-success": 1
+      },
+      "original": 0,
+      "deferred": [],
+      "memories": [
+        {
+          "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "noticed": 2,
+            "duplicate": 0,
+            "tested": 2,
+            "expired": 0,
+            "consumed": 0,
+            "evicted": 0,
+            "pending": 0
+          }
+        },
+        {
+          "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "noticed": 4,
+            "duplicate": 0,
+            "tested": 2,
+            "expired": 2,
+            "consumed": 0,
+            "evicted": 0,
+            "pending": 0
+          }
+        }
+      ]
+    }
+  ]
+}

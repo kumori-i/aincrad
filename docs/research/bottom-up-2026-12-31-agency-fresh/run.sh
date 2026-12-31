@@ -105,11 +105,13 @@ node guards-lifecycle.mjs
 
 
 
+route="$repo/docs/research/bottom-up-2026-12-31-route-frontier"
+(cd "$route";sha256sum -c MANIFEST.sha256)
 causal="$repo/docs/research/bottom-up-2026-12-31-agency-causal"
 (cd "$causal";sha256sum -c MANIFEST.sha256)
 mkdir "$lab/native-agency-fresh"
 cd "$lab/native-agency-fresh"
-cp "$here/"{PROTOCOL.md,select.mjs,prior-starts.json,freeze.sha256,audit-fresh.mjs,audit-freeze.sha256} .
+cp "$here/"{PROTOCOL.md,select.mjs,prior-starts.json,freeze.sha256,audit-fresh.mjs,audit-freeze.sha256,route-port-freeze.sha256,audit-fresh-opportunities.mjs,opportunity-audit-freeze.sha256} .
 for m in shadow active;do
  mkdir "$m"
  cp ../native-genome-lifecycle/*.mjs "$m/"
@@ -120,12 +122,13 @@ for m in shadow active;do
  patch --batch "$m/source/src/discovery.js" < "$causal/discovery-agency.patch"
  patch --batch "$m/source/src/controller.js" < "$causal/controller-agency.patch"
  cp "$causal/"{agency-inquiry.mjs,agency-causal-run.mjs} "$m/"
+ cp "$route/route-memory/native-route-port.mjs" "$m/"
 done
 ln -s shadow/source source
 cp ../native-genome-lifecycle/peer-cue.mjs .
 node select.mjs
 for m in shadow active;do cp panel.json "$m/unified-panel.json";done
-sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c route-port-freeze.sha256;sha256sum -c opportunity-audit-freeze.sha256
 cmp panel.json "$here/panel.json"
 cmp geometry-summary.json "$here/geometry-summary.json"
 for i in 0 1;do
@@ -136,3 +139,14 @@ for i in 0 1;do
   node audit-fresh.mjs
  fi
 done
+
+cmp fresh-results.json "$here/fresh-results.json"
+node audit-fresh-opportunities.mjs
+cmp fresh-opportunity-results.json "$here/fresh-opportunity-results.json"
+mkdir "$lab/native-deferred-inquiry"
+cd "$lab/native-deferred-inquiry"
+cp "$here/deferred/"{PROTOCOL.md,audit-deferred.mjs,audit-freeze.sha256,deferred-agency-inquiry.mjs,freeze.sha256,guards-retention.mjs,inquiry-retention.mjs} .
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+node guards-retention.mjs
+node audit-deferred.mjs
+cmp deferred-results.json "$here/deferred/deferred-results.json"

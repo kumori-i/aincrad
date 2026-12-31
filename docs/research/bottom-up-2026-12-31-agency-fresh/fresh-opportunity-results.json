@@ -1,0 +1,27 @@
+{
+  "checks": 1406,
+  "sites": [
+    {
+      "i": 0,
+      "status": "audited",
+      "counts": {
+        "no-unused-discrepancy": 124,
+        "not-contact": 93,
+        "no-feasible-near-tie-observed-move": 7,
+        "priority-or-scope": 6
+      },
+      "offers": 0
+    },
+    {
+      "i": 1,
+      "status": "audited",
+      "counts": {
+        "no-unused-discrepancy": 289,
+        "not-contact": 177,
+        "priority-or-scope": 1,
+        "no-feasible-near-tie-observed-move": 4
+      },
+      "offers": 0
+    }
+  ]
+}

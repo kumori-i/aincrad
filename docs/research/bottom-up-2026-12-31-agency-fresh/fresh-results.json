@@ -1,0 +1,216 @@
+{
+  "checks": 8,
+  "sites": [
+    {
+      "i": 0,
+      "site": {
+        "mira": {
+          "x": -11080,
+          "y": -6760
+        },
+        "aster": {
+          "x": -11000,
+          "y": -6680
+        },
+        "tier": "A",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-138:-85",
+            "x": -11040,
+            "y": -6800,
+            "distance": 56.568542494923804
+          },
+          "aster": {
+            "id": "ozark-water:-137:-84",
+            "x": -10960,
+            "y": -6720,
+            "distance": 56.568542494923804
+          }
+        },
+        "visualCues": [
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "commonCues": [
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "diversity": 2,
+        "nearby": 2,
+        "hash": "00c434f888219be105ca5a4781aa2b21f247fc728d572192bd5dbefaa60bacb4",
+        "seed": 75800,
+        "communication": 1050
+      },
+      "status": "no-opportunity",
+      "shadow": {
+        "decisions": 403,
+        "menus": 230,
+        "agencyOnsets": 23,
+        "offers": 0,
+        "locomotion": 163,
+        "waterFeedback": 10,
+        "bodyFeedback": 34,
+        "proofDiagnostics": 0,
+        "final": [
+          {
+            "actor": "aster",
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "position": {
+              "x": -8318.028048218901,
+              "y": -4339.903021478288
+            },
+            "health": 99.99485241799344,
+            "waterDeficit": 35.72233651142082
+          },
+          {
+            "actor": "mira",
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "position": {
+              "x": -10816.332095438733,
+              "y": -5917.953679095368
+            },
+            "health": 99.99618862546352,
+            "waterDeficit": 303.02795728632617
+          }
+        ],
+        "hash": "3bce07f1736a4813fed078f8620f1d0411eb5a76ab6beed5bdb22968a1d21885"
+      },
+      "shadowOffers": []
+    },
+    {
+      "i": 1,
+      "site": {
+        "mira": {
+          "x": -6640,
+          "y": 7760
+        },
+        "aster": {
+          "x": -6560,
+          "y": 7680
+        },
+        "tier": "A",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-83:96",
+            "x": -6640,
+            "y": 7680,
+            "distance": 80
+          },
+          "aster": {
+            "id": "ozark-water:-82:95",
+            "x": -6560,
+            "y": 7600,
+            "distance": 80
+          }
+        },
+        "visualCues": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "commonCues": [
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "diversity": 2,
+        "nearby": 7,
+        "hash": "04f95d01f6c88dbfacb78277c0984664093a5f3cdaffeaa0da7fdc52a6e4044e",
+        "seed": 75801,
+        "communication": 1051
+      },
+      "status": "no-opportunity",
+      "shadow": {
+        "decisions": 563,
+        "menus": 471,
+        "agencyOnsets": 6,
+        "offers": 0,
+        "locomotion": 76,
+        "waterFeedback": 8,
+        "bodyFeedback": 60,
+        "proofDiagnostics": 0,
+        "final": [
+          {
+            "actor": "aster",
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "uncomfortable",
+              "activity": "resting",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "position": {
+              "x": -5999.997491128734,
+              "y": 6882.227046050378
+            },
+            "health": 99.97548556669872,
+            "waterDeficit": 291.4197657789997
+          },
+          {
+            "actor": "mira",
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "uncomfortable",
+              "activity": "resting",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "position": {
+              "x": -5999.997738297757,
+              "y": 6881.318145847481
+            },
+            "health": 99.98481095381877,
+            "waterDeficit": 194.01003043145997
+          }
+        ],
+        "hash": "5df4123283ed37f7a649a96a1a4aa97ef6456d058a87217d6f58d23bd8dd8eae"
+      },
+      "shadowOffers": []
+    }
+  ]
+}
