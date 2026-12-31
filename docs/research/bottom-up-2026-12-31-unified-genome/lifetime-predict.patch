@@ -1,0 +1,9 @@
+--- a/lifetime-learner.mjs
++++ b/lifetime-learner.mjs
+@@ -89,5 +89,5 @@
+   const [mechanism,p]=reuse[0]??valid[0];
+   return {reason:'eligible',mechanism,index:p.index,gap:p.gap,choice:structuredClone(p.choice),proposal:structuredClone(p),coeligible:valid.map(([name,z])=>({mechanism:name,index:z.index,gap:z.gap}))};
+  }
+- return Object.freeze({receive,noteDecision,step,forecast,propose,inspect:()=>model.inspect(),stats:()=>structuredClone({peaks,own:model.inspect().length,attempts:attempts.length,contacts:contacts.length,peer:peer.inspect().length,motion:motion?.own().length??0}),close(){closed=true;model.close();peer.close();motion=null;attempts=[];contacts=[];previous=null;}});
++ return Object.freeze({receive,noteDecision,step,forecast,propose,predict:model.predict,inspect:()=>model.inspect(),stats:()=>structuredClone({peaks,own:model.inspect().length,attempts:attempts.length,contacts:contacts.length,peer:peer.inspect().length,motion:motion?.own().length??0}),close(){closed=true;model.close();peer.close();motion=null;attempts=[];contacts=[];previous=null;}});
+ }

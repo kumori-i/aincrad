@@ -19,3 +19,5 @@ export {createBodyChainMemory,BODY_CHAIN_RULES} from "./experimental/body-chain-
 export {appraiseBodyPaths,relevantNeeds} from './experimental/body-relevance.mjs';
 
 export {expectedPredictiveChange,LEARNING_PROGRESS_RULES} from './experimental/predictive-change.mjs';
+
+export {arbitrateGenome} from './experimental/unified-arbitration.mjs';
