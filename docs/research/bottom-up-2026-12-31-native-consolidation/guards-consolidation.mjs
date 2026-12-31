@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {createConsolidatingPredictor as make} from './consolidating-predictor.mjs';
+const m=make('a','s',0,['yes','no'],(_,c)=>c.record),rec=(i,target='t'+i,cue='x',effect='yes')=>({actor:'a',session:'s',epoch:0,scene:'v',target,cue,motor:'pull',sequence:i,event:i,startedAt:i*2,at:i*2+1,paid:1,effect});
+const wrap=r=>({completion:{token:{actor:r.actor,session:r.session,epoch:r.epoch,sequence:r.sequence},eventId:r.event},request:{targetId:r.target,type:r.motor},record:r});
+const q=(target='new',seq=300)=>({actor:'a',session:'s',epoch:0,scene:'v',target,cue:'x',motor:'pull',sequence:seq,at:seq*2});
+a.deepEqual(m.predict(q()).baseline.hierarchical.probabilities,m.predict(q()).consolidated.probabilities);
+for(let i=1;i<=70;i++)a(m.receive(wrap(rec(i))));
+a.equal(m.stats().recent,64);a.equal(m.stats().archived,6);a(m.predict(q()).consolidated.probabilities[0]>m.predict(q()).baseline.hierarchical.probabilities[0]);a(!m.predict(q('t1')).consolidated.specificEvents.includes(1));
+a(m.receive(wrap(rec(71,'t1','x','no'))));a(!m.inspectArchive().some(r=>r[1]==='t1'));a(m.predict(q()).consolidated.specificEvents.includes(71));a(!m.predict(q()).consolidated.specificEvents.includes(1));
+a.equal(m.receive(wrap({...rec(72),actor:'b'})),null);a.equal(m.predict({...q(),actor:'b'}),null);
+for(let i=72;i<=220;i++)a(m.receive(wrap(rec(i))));a.equal(m.stats().archived,128);a(m.stats().dropped>0);m.close();a.equal(m.inspectArchive().length,0);a.equal(m.predict(q()),null);
+console.log('Exact bounded recent, compact archived capacity, distinct targets, latest contradictory evidence, scope and close guards passed');

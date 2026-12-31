@@ -1,0 +1,241 @@
+#!/usr/bin/env bash
+set -euo pipefail
+consolidation="$(cd "$(dirname "$0")" && pwd)"
+repo="$(git -C "$consolidation" rev-parse --show-toplevel)"
+local="$repo/docs/research/bottom-up-2026-12-31-local-contact-senses"
+(cd "$consolidation";sha256sum -c MANIFEST.sha256)
+here="$repo/docs/research/bottom-up-2026-12-31-agency-fresh"
+(cd "$local";sha256sum -c MANIFEST.sha256)
+base="$repo/docs/research/bottom-up-2026-12-28"
+ret="$repo/docs/research/bottom-up-2026-12-28-retention"
+typed="$repo/docs/research/bottom-up-2026-12-30-native-custody"
+reg="$repo/docs/research/bottom-up-2026-12-30-native-regulation"
+pred="$repo/docs/research/bottom-up-2026-12-31-outcome-prediction"
+cur="$repo/docs/research/bottom-up-2026-12-31-predictive-curiosity"
+peer="$repo/docs/research/bottom-up-2026-12-31-peer-custody"
+inq="$repo/docs/research/bottom-up-2026-12-31-peer-inquiry"
+life="$repo/docs/research/bottom-up-2026-12-31-native-lifetime"
+sel="$repo/docs/research/bottom-up-2026-12-31-selective-feature"
+body="$repo/docs/research/bottom-up-2026-12-31-body-chain"
+live="$repo/docs/research/bottom-up-2026-12-31-live-body-chain"
+relevance="$repo/docs/research/bottom-up-2026-12-31-body-relevance"
+intention="$repo/docs/research/bottom-up-2026-12-31-body-intention"
+holdout="$repo/docs/research/bottom-up-2026-12-31-intent-holdout"
+boundary="$repo/docs/research/bottom-up-2026-12-31-boundary-observation"
+attention="$repo/docs/research/bottom-up-2026-12-31-curiosity-attention"
+unified="$repo/docs/research/bottom-up-2026-12-31-unified-genome"
+enriched="$repo/docs/research/bottom-up-2026-12-31-opportunity-enriched"
+factory="$repo/docs/research/bottom-up-2026-12-31-developmental-genome-runtime"
+long="$repo/docs/research/bottom-up-2026-12-31-long-life"
+anchor="$repo/docs/research/bottom-up-2026-12-31-anchor-study"
+liveAgency="$repo/docs/research/bottom-up-2026-12-31-agency-live"
+for pkg in "$here" "$anchor" "$liveAgency" "$long" "$factory" "$enriched" "$unified" "$attention" "$boundary" "$holdout" "$intention" "$relevance" "$live" "$base" "$ret" "$typed" "$reg" "$pred" "$cur" "$peer" "$inq" "$life" "$sel" "$body";do (cd "$pkg";sha256sum -c MANIFEST.sha256);done
+lab="$(mktemp -d)";trap 'rm -rf "$lab"' EXIT
+mkdir "$lab"/{social,native-lifetime,native-selective-feature,native-body-live}
+cd "$lab/social";cp "$base/"* .;cp "$ret/"*.mjs .
+mkdir source
+git -C "$repo" archive 9826cc3cc9786440d9a3d703f1e37f31b7c4f0c4 src package.json | tar -x -C source
+(cd source;patch --batch -p1 < ../source.patch)
+sha256sum -c source.sha256;sha256sum -c package.sha256
+(cd source;patch --batch -p1 < "$inq/attention-source.patch")
+sha256sum -c "$inq/attention-source.sha256"
+for dest in native-lifetime native-selective-feature native-body-live;do
+ cd "$lab/$dest";cp ../social/*.mjs .;ln -s ../social/source source
+ cp "$typed/"{typed-outcome,paid-receipt,custody-opportunity}.mjs .
+ cp "$reg/decision-regulation.mjs" .;cp "$cur/predictive-curiosity.mjs" .
+ cp "$peer/"{peer-custody-memory,visible-custody-transition}.mjs .
+ cp "$inq/"{peer-inquiry,peer-attention}.mjs .
+ cp "$pred/native-prediction-port.mjs" .
+ cp "$repo/dna/experimental/"{outcome-predictor,general-specific,body-chain-memory}.mjs .
+ cp "$life/"{lifetime-run,lifetime-learner}.mjs .
+ cp "$body/native-body-chain-port.mjs" .
+ sha256sum -c "$life/dependencies.sha256"
+done
+
+
+
+cd "$lab/native-body-live"
+cp "$live/"*.mjs "$live/PROTOCOL.md" "$live/panel.json" "$live/live-compact.json" "$live/freeze.sha256" .
+sha256sum -c freeze.sha256
+cp "$relevance/"{PROTOCOL.md,body-relevance-opportunity.mjs,guards-relevance.mjs,freeze.sha256,CAUSAL-PROTOCOL.md,body-source.patch,relevance-run.mjs,causal-freeze.sha256} .
+cp "$repo/dna/experimental/body-relevance.mjs" .
+sha256sum -c freeze.sha256
+sha256sum -c causal-freeze.sha256
+(cd source;patch --batch -p1 < "$relevance/body-source.patch")
+printf '%s  %s\n' d61ae13c9f1fc76e255c6fea50636cd8bfd77b126dbf410f0d09ee5001ec8bbb source/src/discovery.js | sha256sum -c
+cp "$intention/"{PROTOCOL.md,body-intention.mjs,intent-opportunity.mjs,intent-source.patch,intent-run.mjs,guards-intent.mjs,freeze-all.sha256} .
+sha256sum -c freeze-all.sha256
+(cd source;patch --batch -p1 < "$intention/intent-source.patch")
+printf '%s  %s\n' 99e808dca0232dee8ca8337719c06fea8f3281e9d364dd694d4f94446cb2101c source/src/discovery.js | sha256sum -c
+node guards-intent.mjs
+
+cp "$holdout/panel.json" fresh-panel.json
+mkdir "$lab/native-boundary-repair"
+cd "$lab/native-boundary-repair"
+cp ../native-body-live/*.mjs ../native-body-live/fresh-panel.json .
+cp -aL ../native-body-live/source source
+cp "$boundary/"{PROTOCOL.md,edge-source.patch,freeze.sha256,guards-edge.mjs} .
+sha256sum -c freeze.sha256
+(cd source;patch --batch -p1 < "$boundary/edge-source.patch")
+printf '%s  %s\n' da883455d1f22d3186c0dcef25334ec28830efc907f0116dbdacace2aa129097 source/src/ozark-world-geometry.js | sha256sum -c
+
+mkdir "$lab/native-unified"
+cd "$lab/native-unified"
+cp ../native-boundary-repair/*.mjs .
+cp -a ../native-boundary-repair/source source
+cp "$attention/"{predictive-change.mjs,learning-progress-opportunity.mjs,curiosity-attention.mjs} .
+cp "$unified/"{unified-arbitration.mjs,lifetime-predict.patch,unified-run.mjs,guards-unified.mjs,audit-unified.mjs} .
+cp "$enriched/"{PROTOCOL.md,select.mjs,prior-starts.json,freeze.sha256,WATER-AUDIT.md,enriched-run.mjs,audit-water.mjs,water-freeze.sha256} .
+patch --batch -p1 < lifetime-predict.patch
+printf '%s  %s\n' 8b913275a097879b3e404ec7ec278c678f536a0bc315fe7d966b738852125dfc lifetime-learner.mjs | sha256sum -c
+
+node select.mjs
+sha256sum -c freeze.sha256
+cp panel.json unified-panel.json
+node guards-unified.mjs
+sha256sum -c water-freeze.sha256
+
+true # only frozen source/panel needed for fresh selection
+ln -s native-unified "$lab/native-opportunity-enriched"
+mkdir "$lab/native-genome-lifecycle"
+cd "$lab/native-genome-lifecycle"
+cp ../native-unified/*.mjs ../native-unified/unified-panel.json .
+cp -a ../native-unified/source source
+cp "$factory/"{PROTOCOL.md,developmental-genome.mjs,native-genome-port.mjs,lifetime-injection.patch,body-injection.patch,lifecycle-run.mjs,freeze.sha256,guards-lifecycle.mjs,audit-lifecycle.mjs} .
+sha256sum -c freeze.sha256
+patch --batch -p1 < lifetime-injection.patch
+patch --batch -p1 < body-injection.patch
+node guards-lifecycle.mjs
+
+
+
+route="$repo/docs/research/bottom-up-2026-12-31-route-frontier"
+(cd "$route";sha256sum -c MANIFEST.sha256)
+causal="$repo/docs/research/bottom-up-2026-12-31-agency-causal"
+(cd "$causal";sha256sum -c MANIFEST.sha256)
+mkdir "$lab/native-agency-fresh"
+cd "$lab/native-agency-fresh"
+cp "$here/"{PROTOCOL.md,select.mjs,prior-starts.json,freeze.sha256,audit-fresh.mjs,audit-freeze.sha256,route-port-freeze.sha256,audit-fresh-opportunities.mjs,opportunity-audit-freeze.sha256} .
+for m in shadow active;do
+ mkdir "$m"
+ cp ../native-genome-lifecycle/*.mjs "$m/"
+ cp -aL ../native-genome-lifecycle/source "$m/source"
+ cp "$liveAgency/"{agency-displacement.mjs,native-agency-port.mjs,agency-port.patch} "$m/"
+ (cd "$m";patch --batch native-genome-port.mjs < agency-port.patch)
+ patch --batch "$m/source/src/discovery.js" < "$anchor/discovery-anchor.patch"
+ patch --batch "$m/source/src/discovery.js" < "$causal/discovery-agency.patch"
+ patch --batch "$m/source/src/controller.js" < "$causal/controller-agency.patch"
+ cp "$causal/"{agency-inquiry.mjs,agency-causal-run.mjs} "$m/"
+ cp "$route/route-memory/native-route-port.mjs" "$m/"
+done
+ln -s shadow/source source
+cp ../native-genome-lifecycle/peer-cue.mjs .
+node select.mjs
+for m in shadow active;do cp panel.json "$m/unified-panel.json";done
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c route-port-freeze.sha256;sha256sum -c opportunity-audit-freeze.sha256
+cmp panel.json "$here/panel.json"
+cmp geometry-summary.json "$here/geometry-summary.json"
+
+(cd shadow;node agency-causal-run.mjs 0 unified-shadow unified 1080 shadow)
+mkdir "$lab/native-local-contact"
+cd "$lab/native-local-contact"
+cp "$local/"{PROTOCOL.md,local-contact-pose.mjs,guards-local-contact.mjs,freeze.sha256,NATIVE-PROTOCOL.md,native-motor.patch,native-freeze.sha256,audit-local-native.mjs} .
+sha256sum -c freeze.sha256
+node guards-local-contact.mjs
+mkdir native
+cp ../native-agency-fresh/shadow/*.mjs ../native-agency-fresh/shadow/unified-panel.json native/
+cp -aL ../native-agency-fresh/shadow/source native/source
+cp "$local/"{local-contact-pose.mjs,local-contact-run.mjs} native/
+patch --batch native/motor-presentation.mjs < native-motor.patch
+sha256sum -c native-freeze.sha256
+(cd native;node local-contact-run.mjs 0 unified-shadow unified 240 shadow)
+node audit-local-native.mjs
+mkdir radial
+cp "$local/radial/"{PROTOCOL.md,radial-memory.mjs,guards-radial.mjs,audit-radial.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,freeze.sha256,audit-freeze.sha256} radial/
+cd radial
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+cmp own-motion-calibration.mjs "$repo/dna/experimental/own-motion-calibration.mjs"
+node guards-radial.mjs
+node audit-radial.mjs
+cmp ../native-local-contact-results.json "$local/native-local-contact-results.json"
+cmp radial-results.json "$local/radial/radial-results.json"
+cd "$lab/native-agency-fresh/shadow"
+node agency-causal-run.mjs 1 unified-shadow unified 1080 shadow
+cd "$lab/native-local-contact"
+mkdir holdout
+cp native/*.mjs native/unified-panel.json holdout/
+cp -aL native/source holdout/source
+cp "$local/local-contact-holdout-run.mjs" holdout/
+cp "$local/"{HOLDOUT-PROTOCOL.md,holdout-freeze.sha256,audit-local-holdout.mjs} .
+sha256sum -c holdout-freeze.sha256
+(cd holdout;node local-contact-holdout-run.mjs 1 unified-shadow unified 1080 shadow)
+node audit-local-holdout.mjs
+cd radial
+node audit-radial.mjs ../holdout/unified-unified-shadow-1.json radial-holdout-results.json
+cd "$lab/native-local-contact"
+mkdir access-forecast
+cp "$local/access-forecast/"{PROTOCOL.md,access-context-memory.mjs,guards-access-context.mjs,access-code-blind.mjs,peer-cue.mjs,freeze.sha256,audit-access-context.mjs,audit-freeze.sha256} access-forecast/
+cd access-forecast
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+node guards-access-context.mjs
+node audit-access-context.mjs
+cmp access-context-results.json "$local/access-forecast/access-context-results.json"
+node audit-access-context.mjs ../holdout/unified-unified-shadow-1.json access-context-holdout-results.json
+cd "$lab/native-local-contact"
+mkdir prefix
+cp "$local/prefix/"{PROTOCOL.md,prefix-memory.mjs,guards-prefix.mjs,audit-prefix.mjs,radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,freeze.sha256,audit-freeze.sha256} prefix/
+cd prefix
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+node guards-prefix.mjs
+node audit-prefix.mjs
+sha256sum -c "$local/prefix/expected.sha256"
+node audit-prefix.mjs ../holdout/unified-unified-shadow-1.json prefix-holdout-results.json
+cd "$lab/native-local-contact"
+mkdir live-radial
+cp native/*.mjs native/unified-panel.json live-radial/
+cp -aL native/source live-radial/source
+cp radial/{radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs} live-radial/
+cp prefix/prefix-memory.mjs live-radial/
+cp "$local/live-radial/"{native-radial-port.mjs,live-radial-run.mjs} live-radial/
+cp "$local/live-radial/"{LIVE-RADIAL-PROTOCOL.md,native-radial-port.patch,audit-live-radial.mjs,live-radial-freeze.sha256,audit-radial-port-replay.mjs,radial-port-replay-freeze.sha256} .
+patch --batch live-radial/native-genome-port.mjs < native-radial-port.patch
+sha256sum -c live-radial-freeze.sha256;sha256sum -c radial-port-replay-freeze.sha256
+node audit-radial-port-replay.mjs
+cmp radial-port-replay-results.json "$local/live-radial/radial-port-replay-results.json"
+(cd live-radial;node live-radial-run.mjs 0 unified-shadow unified 240 shadow)
+node audit-live-radial.mjs
+cd "$lab/native-local-contact"
+mkdir prefix-general
+cp "$local/prefix-general/"{PROTOCOL.md,CONTEXT-PROTOCOL.md,FEATURE-PROTOCOL.md,prefix-general.mjs,prefix-memory.mjs,radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,guards-prefix-general.mjs,audit-prefix-general.mjs,freeze.sha256,native-general-prefix-port.mjs,replay-general-port.mjs,audit-access-motion-context.mjs,context-freeze.sha256,audit-access-feature.mjs,feature-freeze.sha256,outcome-predictor.mjs,general-specific.mjs,feature-predictor.mjs,selective-feature.mjs} prefix-general/
+cd prefix-general
+sha256sum -c freeze.sha256;sha256sum -c context-freeze.sha256;sha256sum -c feature-freeze.sha256
+node guards-prefix-general.mjs
+node audit-prefix-general.mjs
+node replay-general-port.mjs
+node audit-access-motion-context.mjs
+node audit-access-feature.mjs
+sha256sum -c "$local/prefix-general/expected.sha256"
+node audit-prefix-general.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json
+node replay-general-port.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json general-port-holdout-results.json
+node audit-access-motion-context.mjs ../holdout/unified-unified-shadow-1.json access-motion-context-holdout-results.json general-port-holdout-results.json
+node audit-access-feature.mjs ../holdout/unified-unified-shadow-1.json access-feature-holdout-results.json general-port-holdout-results.json
+cd "$lab/native-local-contact"
+cmp native-local-holdout-results.json "$local/native-local-holdout-results.json"
+(cd radial;sha256sum -c "$local/radial/holdout-expected.sha256")
+(cd prefix;sha256sum -c "$local/prefix/holdout-expected.sha256")
+(cd access-forecast;sha256sum -c "$local/access-forecast/holdout-expected.sha256")
+(cd prefix-general;sha256sum -c "$local/prefix-general/holdout-expected.sha256")
+cmp "$local/radial/radial-memory.mjs" "$repo/dna/experimental/radial-memory.mjs"
+cmp "$local/prefix/prefix-memory.mjs" "$repo/dna/experimental/prefix-memory.mjs"
+cmp "$lab/native-local-contact/live-radial-results.json" "$local/live-radial/live-radial-results.json"
+
+mkdir "$lab/native-memory-consolidation"
+cd "$lab/native-memory-consolidation"
+cp "$consolidation/"{PROTOCOL.md,consolidating-predictor.mjs,guards-consolidation.mjs,outcome-predictor.mjs,general-specific.mjs,freeze.sha256,audit-consolidation.mjs,audit-freeze.sha256} .
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+cmp outcome-predictor.mjs "$repo/dna/experimental/outcome-predictor.mjs"
+cmp general-specific.mjs "$repo/dna/experimental/general-specific.mjs"
+cmp consolidating-predictor.mjs "$repo/dna/experimental/consolidating-predictor.mjs"
+node guards-consolidation.mjs
+node audit-consolidation.mjs
+cmp consolidation-results.json "$consolidation/consolidation-results.json"

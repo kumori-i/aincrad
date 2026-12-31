@@ -39,3 +39,5 @@ export {createAvailabilityMemory,ACCESS_MEMORY_RULES} from "./experimental/avail
 
 export {radialVector,radiusAt,radialSegments,createRadialMemory} from "./experimental/radial-memory.mjs";
 export {prefixWindows,createPrefixMemory} from "./experimental/prefix-memory.mjs";
+
+export {createConsolidatingPredictor,CONSOLIDATION_RULES} from "./experimental/consolidating-predictor.mjs";

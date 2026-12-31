@@ -1,0 +1,1519 @@
+{
+  "sites": [
+    {
+      "site": 0,
+      "counts": {
+        "exact-native-forecast": 52,
+        "equal": 40,
+        "accepted": 40,
+        "unscored": 12
+      },
+      "metrics": {
+        "all:recent": {
+          "n": 40,
+          "brier": 0.1659573191255669
+        },
+        "all:consolidated": {
+          "n": 40,
+          "brier": 0.1659573191255669
+        },
+        "before-archive:recent": {
+          "n": 40,
+          "brier": 0.1659573191255669
+        },
+        "before-archive:consolidated": {
+          "n": 40,
+          "brier": 0.1659573191255669
+        }
+      },
+      "mem": [
+        {
+          "actor": "aster",
+          "stats": {
+            "recent": 17,
+            "archived": 0,
+            "evictions": 0,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "archiveBytes": 2,
+          "rawEquivalentBytes": 2,
+          "rawRecentBytes": 5116,
+          "totalCompactBytes": 5118,
+          "totalRawEquivalentBytes": 5116
+        },
+        {
+          "actor": "mira",
+          "stats": {
+            "recent": 23,
+            "archived": 0,
+            "evictions": 0,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "archiveBytes": 2,
+          "rawEquivalentBytes": 2,
+          "rawRecentBytes": 6870,
+          "totalCompactBytes": 6872,
+          "totalRawEquivalentBytes": 6870
+        }
+      ],
+      "cases": []
+    },
+    {
+      "site": 1,
+      "counts": {
+        "exact-native-forecast": 192,
+        "equal": 132,
+        "accepted": 174,
+        "unscored": 18,
+        "worsened": 3,
+        "improved": 39
+      },
+      "metrics": {
+        "all:recent": {
+          "n": 174,
+          "brier": 0.07918745476090984
+        },
+        "all:consolidated": {
+          "n": 174,
+          "brier": 0.07596579582821034
+        },
+        "before-archive:recent": {
+          "n": 130,
+          "brier": 0.08603025821607467
+        },
+        "before-archive:consolidated": {
+          "n": 130,
+          "brier": 0.08603025821607467
+        },
+        "after-archive:recent": {
+          "n": 44,
+          "brier": 0.05897008091610474
+        },
+        "after-archive:consolidated": {
+          "n": 44,
+          "brier": 0.04622988422770209
+        },
+        "archive-influences:recent": {
+          "n": 42,
+          "brier": 0.06045871590234337
+        },
+        "archive-influences:consolidated": {
+          "n": 42,
+          "brier": 0.04711184318115963
+        }
+      },
+      "mem": [
+        {
+          "actor": "aster",
+          "stats": {
+            "recent": 64,
+            "archived": 18,
+            "evictions": 18,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "archiveBytes": 2419,
+          "rawEquivalentBytes": 5442,
+          "rawRecentBytes": 19328,
+          "totalCompactBytes": 21747,
+          "totalRawEquivalentBytes": 24769
+        },
+        {
+          "actor": "mira",
+          "stats": {
+            "recent": 64,
+            "archived": 20,
+            "evictions": 20,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "archiveBytes": 2624,
+          "rawEquivalentBytes": 5962,
+          "rawRecentBytes": 19268,
+          "totalCompactBytes": 21892,
+          "totalRawEquivalentBytes": 25229
+        }
+      ],
+      "cases": [
+        {
+          "actor": "mira",
+          "t": 45498,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 223,
+            "scene": "valley",
+            "target": "object:741",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "motor": "grasp",
+            "at": 758.299999999639
+          },
+          "effect": "custody-acquired",
+          "base": [
+            0.06666666666666667,
+            0.6666666666666666,
+            0.26666666666666666
+          ],
+          "next": [
+            0.0625,
+            0.625,
+            0.3125
+          ],
+          "archiveEvents": [
+            8
+          ],
+          "brierDelta": 0.018506944444444434
+        },
+        {
+          "actor": "mira",
+          "t": 45844,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 225,
+            "scene": "valley",
+            "target": "object:529",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "motor": "grasp",
+            "at": 764.0666666663004
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.0625,
+            0.6875,
+            0.25
+          ],
+          "next": [
+            0.058823529411764705,
+            0.6470588235294118,
+            0.29411764705882354
+          ],
+          "archiveEvents": [
+            8
+          ],
+          "brierDelta": -0.03954909169550177
+        },
+        {
+          "actor": "mira",
+          "t": 46599,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 230,
+            "scene": "valley",
+            "target": "object:530",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "grasp",
+            "at": 776.6499999996223
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.058823529411764705,
+            0.6470588235294118,
+            0.29411764705882354
+          ],
+          "next": [
+            0.05555555555555555,
+            0.6111111111111112,
+            0.3333333333333333
+          ],
+          "archiveEvents": [
+            8
+          ],
+          "brierDelta": -0.03314252353083565
+        },
+        {
+          "actor": "mira",
+          "t": 46754,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 231,
+            "scene": "valley",
+            "target": "object:530",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "pull",
+            "at": 779.2333333329533
+          },
+          "effect": "material-detached",
+          "base": [
+            0.5,
+            0.041666666666666664,
+            0.45833333333333337
+          ],
+          "next": [
+            0.5263157894736842,
+            0.039473684210526314,
+            0.4342105263157895
+          ],
+          "archiveEvents": [
+            15
+          ],
+          "brierDelta": -0.015777290448343084
+        },
+        {
+          "actor": "mira",
+          "t": 47566,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 236,
+            "scene": "valley",
+            "target": "object:528",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 792.7666666662743
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.04,
+            0.43999999999999995,
+            0.52
+          ],
+          "next": [
+            0.028571428571428574,
+            0.3142857142857142,
+            0.6571428571428571
+          ],
+          "archiveEvents": [
+            8,
+            23
+          ],
+          "brierDelta": -0.06948571428571429
+        },
+        {
+          "actor": "mira",
+          "t": 48013,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 239,
+            "scene": "valley",
+            "target": "object:528",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 800.2166666662675
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.023809523809523808,
+            0.023809523809523808,
+            0.9523809523809523
+          ],
+          "next": [
+            0.018518518518518517,
+            0.018518518518518517,
+            0.9629629629629629
+          ],
+          "archiveEvents": [
+            19,
+            27
+          ],
+          "brierDelta": -0.00044791579183113594
+        },
+        {
+          "actor": "mira",
+          "t": 48210,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 240,
+            "scene": "valley",
+            "target": "object:528",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 803.4999999995979
+          },
+          "effect": "material-detached",
+          "base": [
+            0.625,
+            0.03125,
+            0.34375
+          ],
+          "next": [
+            0.71875,
+            0.0234375,
+            0.2578125
+          ],
+          "archiveEvents": [
+            15,
+            25
+          ],
+          "brierDelta": -0.037882486979166664
+        },
+        {
+          "actor": "mira",
+          "t": 49020,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 245,
+            "scene": "valley",
+            "target": "object:526",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 816.9999999995856
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.023809523809523808,
+            0.023809523809523808,
+            0.9523809523809523
+          ],
+          "next": [
+            0.016666666666666666,
+            0.016666666666666666,
+            0.9666666666666666
+          ],
+          "archiveEvents": [
+            19,
+            27,
+            58
+          ],
+          "brierDelta": -0.0005782312925170061
+        },
+        {
+          "actor": "mira",
+          "t": 49215,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 246,
+            "scene": "valley",
+            "target": "object:526",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 820.2499999995827
+          },
+          "effect": "material-detached",
+          "base": [
+            0.6,
+            0.03333333333333333,
+            0.36666666666666664
+          ],
+          "next": [
+            0.75,
+            0.020833333333333332,
+            0.22916666666666666
+          ],
+          "archiveEvents": [
+            15,
+            25,
+            60,
+            68
+          ],
+          "brierDelta": -0.060034722222222225
+        },
+        {
+          "actor": "mira",
+          "t": 49600,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 248,
+            "scene": "valley",
+            "target": "object:749",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 826.6666666662435
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.017857142857142856,
+            0.017857142857142856,
+            0.9642857142857143
+          ],
+          "next": [
+            0.014705882352941175,
+            0.014705882352941175,
+            0.9705882352941176
+          ],
+          "archiveEvents": [
+            19,
+            27,
+            58
+          ],
+          "brierDelta": -0.00020522915048372232
+        },
+        {
+          "actor": "mira",
+          "t": 49888,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 250,
+            "scene": "valley",
+            "target": "object:749",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 831.4666666662391
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.21212121212121213,
+            0.0303030303030303,
+            0.7575757575757576
+          ],
+          "next": [
+            0.19999999999999998,
+            0.018181818181818184,
+            0.7818181818181817
+          ],
+          "archiveEvents": [
+            74,
+            77,
+            15,
+            25,
+            60,
+            68
+          ],
+          "brierDelta": -0.005583103764921937
+        },
+        {
+          "actor": "mira",
+          "t": 50387,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 253,
+            "scene": "valley",
+            "target": "object:526",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 839.7833333328982
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.03571428571428571,
+            0.35714285714285715,
+            0.6071428571428571
+          ],
+          "next": [
+            0.025,
+            0.27499999999999997,
+            0.7
+          ],
+          "archiveEvents": [
+            8,
+            23,
+            85
+          ],
+          "brierDelta": -0.03897108843537415
+        },
+        {
+          "actor": "mira",
+          "t": 50542,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 254,
+            "scene": "valley",
+            "target": "object:526",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 842.3666666662292
+          },
+          "effect": "material-detached",
+          "base": [
+            0.6071428571428571,
+            0.03571428571428571,
+            0.35714285714285715
+          ],
+          "next": [
+            0.7450980392156863,
+            0.0196078431372549,
+            0.23529411764705882
+          ],
+          "archiveEvents": [
+            15,
+            25,
+            60,
+            68,
+            74,
+            77
+          ],
+          "brierDelta": -0.05414682212754383
+        },
+        {
+          "actor": "mira",
+          "t": 51206,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 259,
+            "scene": "valley",
+            "target": "object:750",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 853.4333333328858
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.20999999999999996,
+            0.030000000000000006,
+            0.76
+          ],
+          "next": [
+            0.18333333333333332,
+            0.016666666666666666,
+            0.7999999999999999
+          ],
+          "archiveEvents": [
+            74,
+            77,
+            15,
+            25,
+            60,
+            68,
+            94
+          ],
+          "brierDelta": -0.009570370370370354
+        },
+        {
+          "actor": "mira",
+          "t": 51754,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 262,
+            "scene": "valley",
+            "target": "object:748",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 862.5666666662108
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.01775147928994083,
+            0.01775147928994083,
+            0.9644970414201184
+          ],
+          "next": [
+            0.013574660633484162,
+            0.013574660633484162,
+            0.9728506787330317
+          ],
+          "archiveEvents": [
+            19,
+            27,
+            58,
+            98
+          ],
+          "brierDelta": -0.00026168721133386575
+        },
+        {
+          "actor": "mira",
+          "t": 51987,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 264,
+            "scene": "valley",
+            "target": "object:748",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 866.4499999995406
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.21212121212121213,
+            0.0303030303030303,
+            0.7575757575757577
+          ],
+          "next": [
+            0.1692307692307692,
+            0.015384615384615385,
+            0.8153846153846154
+          ],
+          "archiveEvents": [
+            74,
+            77,
+            15,
+            25,
+            60,
+            68,
+            94,
+            100
+          ],
+          "brierDelta": -0.013908205236876548
+        },
+        {
+          "actor": "mira",
+          "t": 52260,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 265,
+            "scene": "valley",
+            "target": "object:748",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 870.9999999995365
+          },
+          "effect": "custody-acquired",
+          "base": [
+            0.03333333333333334,
+            0.7333333333333333,
+            0.23333333333333328
+          ],
+          "next": [
+            0.02097902097902098,
+            0.7902097902097901,
+            0.18881118881118877
+          ],
+          "archiveEvents": [
+            85,
+            102,
+            8,
+            23,
+            89
+          ],
+          "brierDelta": -0.015521650067104606
+        },
+        {
+          "actor": "mira",
+          "t": 52627,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 268,
+            "scene": "valley",
+            "target": "object:525",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 877.1166666661976
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.020833333333333332,
+            0.020833333333333332,
+            0.9583333333333333
+          ],
+          "next": [
+            0.01363636363636364,
+            0.01363636363636364,
+            0.9727272727272727
+          ],
+          "archiveEvents": [
+            19,
+            27,
+            58,
+            98,
+            104
+          ],
+          "brierDelta": -0.0004961547291092754
+        },
+        {
+          "actor": "mira",
+          "t": 52859,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 270,
+            "scene": "valley",
+            "target": "object:525",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 880.9833333328608
+          },
+          "effect": "material-detached",
+          "base": [
+            0.6632653061224489,
+            0.030612244897959183,
+            0.30612244897959184
+          ],
+          "next": [
+            0.7631578947368421,
+            0.015789473684210527,
+            0.22105263157894733
+          ],
+          "archiveEvents": [
+            15,
+            25,
+            60,
+            68,
+            74,
+            77,
+            94,
+            100
+          ],
+          "brierDelta": -0.03427685371169217
+        },
+        {
+          "actor": "aster",
+          "t": 53838,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 220,
+            "scene": "valley",
+            "target": "object:530",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "pull",
+            "at": 897.2999999995126
+          },
+          "effect": "material-detached",
+          "base": [
+            0.5263157894736842,
+            0.05263157894736842,
+            0.42105263157894735
+          ],
+          "next": [
+            0.5,
+            0.05,
+            0.45
+          ],
+          "archiveEvents": [
+            20
+          ],
+          "brierDelta": 0.01685595567867036
+        },
+        {
+          "actor": "aster",
+          "t": 54500,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 224,
+            "scene": "valley",
+            "target": "object:747",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 908.3333333328359
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.2619047619047619,
+            0.023809523809523808,
+            0.7142857142857143
+          ],
+          "next": [
+            0.2444444444444444,
+            0.022222222222222223,
+            0.7333333333333333
+          ],
+          "archiveEvents": [
+            20
+          ],
+          "brierDelta": -0.00647854203409758
+        },
+        {
+          "actor": "aster",
+          "t": 55142,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 228,
+            "scene": "valley",
+            "target": "object:526",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 919.0333333328261
+          },
+          "effect": "material-detached",
+          "base": [
+            0.775,
+            0.025,
+            0.2
+          ],
+          "next": [
+            0.7642857142857142,
+            0.02142857142857143,
+            0.21428571428571427
+          ],
+          "archiveEvents": [
+            20,
+            44
+          ],
+          "brierDelta": 0.0035629251700680328
+        },
+        {
+          "actor": "aster",
+          "t": 55876,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 234,
+            "scene": "valley",
+            "target": "object:745",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 931.2666666661484
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.02142857142857143,
+            0.02142857142857143,
+            0.9571428571428571
+          ],
+          "next": [
+            0.018181818181818184,
+            0.018181818181818184,
+            0.9636363636363636
+          ],
+          "archiveEvents": [
+            47,
+            36
+          ],
+          "brierDelta": -0.00025721032214538866
+        },
+        {
+          "actor": "aster",
+          "t": 56075,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 235,
+            "scene": "valley",
+            "target": "object:744",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 934.583333332812
+          },
+          "effect": "custody-acquired",
+          "base": [
+            0.025,
+            0.75,
+            0.225
+          ],
+          "next": [
+            0.022727272727272728,
+            0.7727272727272727,
+            0.20454545454545456
+          ],
+          "archiveEvents": [
+            53
+          ],
+          "brierDelta": -0.006580578512396689
+        },
+        {
+          "actor": "aster",
+          "t": 56325,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 237,
+            "scene": "valley",
+            "target": "object:747",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 938.7499999994749
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.01948051948051948,
+            0.01948051948051948,
+            0.961038961038961
+          ],
+          "next": [
+            0.016666666666666666,
+            0.016666666666666666,
+            0.9666666666666667
+          ],
+          "archiveEvents": [
+            47,
+            36
+          ],
+          "brierDelta": -0.00020342572290624295
+        },
+        {
+          "actor": "aster",
+          "t": 56523,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 238,
+            "scene": "valley",
+            "target": "object:745",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 942.0499999994719
+          },
+          "effect": "custody-acquired",
+          "base": [
+            0.024793388429752063,
+            0.7768595041322314,
+            0.1983471074380165
+          ],
+          "next": [
+            0.020833333333333332,
+            0.7916666666666666,
+            0.1875
+          ],
+          "archiveEvents": [
+            53,
+            55
+          ],
+          "brierDelta": -0.0035849708264715737
+        },
+        {
+          "actor": "aster",
+          "t": 56676,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 239,
+            "scene": "valley",
+            "target": "object:749",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 944.5999999994696
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.017857142857142856,
+            0.017857142857142856,
+            0.9642857142857143
+          ],
+          "next": [
+            0.015384615384615385,
+            0.015384615384615385,
+            0.9692307692307692
+          ],
+          "archiveEvents": [
+            47,
+            36
+          ],
+          "brierDelta": -0.00016438232097572706
+        },
+        {
+          "actor": "aster",
+          "t": 57297,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 243,
+            "scene": "valley",
+            "target": "object:527",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 954.9499999994601
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.01764705882352941,
+            0.01764705882352941,
+            0.9647058823529411
+          ],
+          "next": [
+            0.01515151515151515,
+            0.01515151515151515,
+            0.9696969696969696
+          ],
+          "archiveEvents": [
+            36,
+            47
+          ],
+          "brierDelta": -0.0001637005474690287
+        },
+        {
+          "actor": "aster",
+          "t": 57598,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 245,
+            "scene": "valley",
+            "target": "object:527",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 959.9666666661223
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.01764705882352941,
+            0.01764705882352941,
+            0.9647058823529411
+          ],
+          "next": [
+            0.01515151515151515,
+            0.01515151515151515,
+            0.9696969696969696
+          ],
+          "archiveEvents": [
+            36,
+            47
+          ],
+          "brierDelta": -0.0001637005474690287
+        },
+        {
+          "actor": "aster",
+          "t": 58097,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 249,
+            "scene": "valley",
+            "target": "object:527",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 968.2833333327814
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.025,
+            0.27499999999999997,
+            0.7
+          ],
+          "next": [
+            0.020833333333333332,
+            0.25,
+            0.7291666666666666
+          ],
+          "archiveEvents": [
+            55,
+            53
+          ],
+          "brierDelta": -0.009988425925925923
+        },
+        {
+          "actor": "aster",
+          "t": 58249,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 250,
+            "scene": "valley",
+            "target": "object:527",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 970.8166666661124
+          },
+          "effect": "material-detached",
+          "base": [
+            0.75,
+            0.027777777777777776,
+            0.2222222222222222
+          ],
+          "next": [
+            0.7857142857142857,
+            0.01948051948051948,
+            0.1948051948051948
+          ],
+          "archiveEvents": [
+            57,
+            84,
+            20,
+            44
+          ],
+          "brierDelta": -0.009469133026131582
+        },
+        {
+          "actor": "aster",
+          "t": 58611,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 252,
+            "scene": "valley",
+            "target": "object:753",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 976.8499999994402
+          },
+          "effect": "custody-acquired",
+          "base": [
+            0.022727272727272724,
+            0.7954545454545454,
+            0.1818181818181818
+          ],
+          "next": [
+            0.01775147928994083,
+            0.8047337278106509,
+            0.1775147928994083
+          ],
+          "archiveEvents": [
+            53,
+            55,
+            109
+          ],
+          "brierDelta": -0.0018192297902232906
+        },
+        {
+          "actor": "aster",
+          "t": 58961,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 255,
+            "scene": "valley",
+            "target": "object:754",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 982.6833333327683
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.25,
+            0.027777777777777776,
+            0.7222222222222222
+          ],
+          "next": [
+            0.225,
+            0.01875,
+            0.75625
+          ],
+          "archiveEvents": [
+            44,
+            20,
+            57,
+            84,
+            111
+          ],
+          "brierDelta": -0.010013824588477363
+        },
+        {
+          "actor": "aster",
+          "t": 59227,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 256,
+            "scene": "valley",
+            "target": "object:753",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 987.1166666660976
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.225,
+            0.025,
+            0.75
+          ],
+          "next": [
+            0.20454545454545456,
+            0.017045454545454544,
+            0.7784090909090909
+          ],
+          "archiveEvents": [
+            44,
+            20,
+            57,
+            84,
+            111
+          ],
+          "brierDelta": -0.007506026170798902
+        },
+        {
+          "actor": "aster",
+          "t": 59493,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 257,
+            "scene": "valley",
+            "target": "object:754",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 991.5499999994269
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.016666666666666666,
+            0.016666666666666666,
+            0.9666666666666667
+          ],
+          "next": [
+            0.013392857142857142,
+            0.013392857142857142,
+            0.9732142857142857
+          ],
+          "archiveEvents": [
+            47,
+            119,
+            36
+          ],
+          "brierDelta": -0.00019681831065759595
+        },
+        {
+          "actor": "aster",
+          "t": 59766,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 260,
+            "scene": "valley",
+            "target": "object:754",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 996.0999999994227
+          },
+          "effect": "custody-acquired",
+          "base": [
+            0.020979020979020976,
+            0.8111888111888111,
+            0.1678321678321678
+          ],
+          "next": [
+            0.016483516483516484,
+            0.8186813186813187,
+            0.16483516483516486
+          ],
+          "archiveEvents": [
+            53,
+            55,
+            109
+          ],
+          "brierDelta": -0.0013128729412445704
+        },
+        {
+          "actor": "aster",
+          "t": 60845,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 266,
+            "scene": "valley",
+            "target": "object:530",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "pull",
+            "at": 1014.0833333327397
+          },
+          "effect": "material-detached",
+          "base": [
+            0.42105263157894735,
+            0.05263157894736842,
+            0.5263157894736842
+          ],
+          "next": [
+            0.4583333333333333,
+            0.041666666666666664,
+            0.5
+          ],
+          "archiveEvents": [
+            20,
+            44,
+            57,
+            84,
+            111
+          ],
+          "brierDelta": -0.023273186621524517
+        },
+        {
+          "actor": "aster",
+          "t": 61390,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 269,
+            "scene": "valley",
+            "target": "object:753",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 1023.1666666660648
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.019230769230769232,
+            0.019230769230769232,
+            0.9615384615384616
+          ],
+          "next": [
+            0.0125,
+            0.0125,
+            0.975
+          ],
+          "archiveEvents": [
+            47,
+            119,
+            133,
+            36,
+            135,
+            137
+          ],
+          "brierDelta": -0.0004271449704142002
+        },
+        {
+          "actor": "mira",
+          "t": 61671,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 282,
+            "scene": "valley",
+            "target": "object:530",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "pull",
+            "at": 1027.849999999394
+          },
+          "effect": "material-detached",
+          "base": [
+            0.4117647058823529,
+            0.058823529411764705,
+            0.5294117647058824
+          ],
+          "next": [
+            0.55,
+            0.03,
+            0.42000000000000004
+          ],
+          "archiveEvents": [
+            68,
+            15,
+            25,
+            60,
+            74,
+            77,
+            94,
+            100,
+            112
+          ],
+          "brierDelta": -0.08331926182237603
+        },
+        {
+          "actor": "aster",
+          "t": 61755,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 271,
+            "scene": "valley",
+            "target": "object:753",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 1029.2499999993927
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.020833333333333332,
+            0.020833333333333332,
+            0.9583333333333334
+          ],
+          "next": [
+            0.0125,
+            0.0125,
+            0.975
+          ],
+          "archiveEvents": [
+            47,
+            119,
+            133,
+            36,
+            135,
+            137,
+            139
+          ],
+          "brierDelta": -0.000555555555555554
+        },
+        {
+          "actor": "aster",
+          "t": 62250,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 275,
+            "scene": "valley",
+            "target": "object:530",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "motor": "strike",
+            "at": 1037.4999999993852
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.05,
+            0.05,
+            0.9
+          ],
+          "next": [
+            0.027777777777777776,
+            0.027777777777777776,
+            0.9444444444444444
+          ],
+          "archiveEvents": [
+            137,
+            36,
+            47,
+            119,
+            133,
+            135,
+            139,
+            145
+          ],
+          "brierDelta": -0.0034567901234567877
+        },
+        {
+          "actor": "aster",
+          "t": 62753,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 279,
+            "scene": "valley",
+            "target": "object:745",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 1045.883333332711
+          },
+          "effect": "observed-nondetachment",
+          "base": [
+            0.022727272727272724,
+            0.022727272727272724,
+            0.9545454545454546
+          ],
+          "next": [
+            0.0125,
+            0.0125,
+            0.975
+          ],
+          "archiveEvents": [
+            47,
+            119,
+            133,
+            36,
+            135,
+            137,
+            139,
+            145
+          ],
+          "brierDelta": -0.0007205578512396675
+        }
+      ]
+    }
+  ],
+  "checks": 1074
+}

@@ -801,6 +801,30 @@
       "scope": "Use earlier own full paid motion prefixes with uncertainty about observed onset to tentatively recognize another ongoing visible movement, before its completion. No private target, social intention, causal action or default activation. Live opt-in initial replay demonstrated scoped own examples and exact recognition parity."
     },
     {
+      "id": "association-consolidation",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/consolidating-predictor.mjs",
+        "docs/research/bottom-up-2026-12-31-native-consolidation/audit-consolidation.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "compact-association-memory"
+      ],
+      "entry": "dna/experimental/consolidating-predictor.mjs",
+      "factory": "createConsolidatingPredictor",
+      "parameters": {
+        "archiveLimit": 128,
+        "recentLimit": 64,
+        "priorMass": 3
+      },
+      "scope": "Reuse trusted recent individual outcome predictor and consolidate evicted experience into bounded compact actor-owned association tuples. Read-only native prediction improved after capacity, changing-world and choice influence not tested."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],
