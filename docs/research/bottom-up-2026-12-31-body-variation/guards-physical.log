@@ -1,0 +1,81 @@
+[
+  {
+    "law": "apple",
+    "type": "apple",
+    "feedback": [
+      {
+        "effect": "sustained",
+        "pain": "none",
+        "at": 46
+      },
+      {
+        "effect": "water relief",
+        "pain": "none",
+        "at": 50
+      },
+      {
+        "effect": "discomfort",
+        "pain": "aching",
+        "at": 71
+      }
+    ],
+    "health": 100
+  },
+  {
+    "law": "apple",
+    "type": "berry",
+    "feedback": [
+      {
+        "effect": "sustained",
+        "pain": "none",
+        "at": 34
+      },
+      {
+        "effect": "water relief",
+        "pain": "none",
+        "at": 40
+      }
+    ],
+    "health": 100
+  },
+  {
+    "law": "berry",
+    "type": "apple",
+    "feedback": [
+      {
+        "effect": "sustained",
+        "pain": "none",
+        "at": 46
+      },
+      {
+        "effect": "water relief",
+        "pain": "none",
+        "at": 50
+      }
+    ],
+    "health": 100
+  },
+  {
+    "law": "berry",
+    "type": "berry",
+    "feedback": [
+      {
+        "effect": "sustained",
+        "pain": "none",
+        "at": 34
+      },
+      {
+        "effect": "water relief",
+        "pain": "none",
+        "at": 40
+      },
+      {
+        "effect": "discomfort",
+        "pain": "aching",
+        "at": 53
+      }
+    ],
+    "health": 100
+  }
+]
+Counterbalanced simulator-only material parameters, delayed actual physiological feedback, and mild consequence guards passed
