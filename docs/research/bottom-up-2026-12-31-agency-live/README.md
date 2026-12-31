@@ -9,4 +9,4 @@ and no inferred external cause. Adapter validates own actor,
 capture session and epoch, actual locally known own locomotor
 intent, frame order, and scope retirement. Guards passed.
 The predeclared 480-second site1 shadow replay and comparison to the
-same trajectory's prior offline onset evidence are pending.
+same trajectory's prior offline onset evidence are reported in RESULT.md.

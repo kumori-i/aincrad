@@ -333,14 +333,16 @@
       "name": "First-person proprioceptive movement discrepancy",
       "status": "research-diagnostic",
       "implementation": [
-            "dna/experimental/agency-displacement.mjs",
-            "docs/research/bottom-up-2026-12-31-agency-displacement/audit-agency.mjs"
+        "dna/experimental/agency-displacement.mjs",
+        "docs/research/bottom-up-2026-12-31-agency-displacement/audit-agency.mjs",
+        "docs/research/bottom-up-2026-12-31-agency-live/native-agency-port.mjs"
       ],
       "evidence": [
-            "docs/research/bottom-up-2026-12-31-agency-displacement/README.md"
+        "docs/research/bottom-up-2026-12-31-agency-displacement/README.md",
+        "docs/research/bottom-up-2026-12-31-agency-live/RESULT.md"
       ],
-      "finding": "Across six native trajectories (12 individual actor histories, paired/nonindependent), 60 own non-locomotor motion-discrepancy episodes with contiguous awake positions and own-command timeline; 123072 checks. Own intent masked yields 1007 onsets, 991 overlapping actual locomotor commands; constant-position and all-intent controls zero. All 60 actual onsets in shallow water by separate offline geometry, not given to the individual.",
-      "limit": "Authored detection rule, uncertain external cause, not a learned skill, subjective awareness, causal choice improvement, or independent cross-world portability. Native sensor cadence/units must be normalized; explicitly opt-in, not wired into runtime or defaults."
+      "finding": "Across six native trajectories (12 individual actor histories, paired/nonindependent), 60 own non-locomotor motion-discrepancy episodes with contiguous awake positions and own-command timeline; 123072 checks. Own intent masked yields 1007 onsets, 991 overlapping actual locomotor commands; constant-position and all-intent controls zero. All 60 actual onsets in shallow water by separate offline geometry, not given to the individual. Opt-in live native site1 480s replay has exact prior behavioral parity and four Aster / zero Mira onsets in 1920 individual frames each (28 checks).",
+      "limit": "Authored detection rule, uncertain external cause, not a learned movement skill, subjective awareness, causal choice improvement, or independent cross-world portability. Native sensor cadence/units must be normalized; explicitly opt-in native lifetime port, not installed in stable factory or defaults."
     }
   ]
 }

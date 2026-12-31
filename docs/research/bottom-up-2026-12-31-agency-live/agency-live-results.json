@@ -1,0 +1,64 @@
+{
+  "checks": 28,
+  "prefixHash": "f252dc6b3d36e114750b097939893d73bd263761fc1f50dbc1d91ab3d702efea",
+  "actors": [
+    {
+      "actor": "mira",
+      "onsets": 0,
+      "expected": 0,
+      "first": null,
+      "stats": {
+        "commands": 13,
+        "frames": 1920,
+        "scopeRejected": 0,
+        "onsets": 0,
+        "active": 0
+      },
+      "boundedRecords": 0,
+      "onsetHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "actor": "aster",
+      "onsets": 4,
+      "expected": 4,
+      "first": {
+        "session": "capture-1",
+        "id": 1,
+        "actor": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "begin": 2310,
+        "observedAt": 2370,
+        "end": 2370,
+        "firstPosition": {
+          "x": -5965.571178585802,
+          "y": 7023.8307392279
+        },
+        "detectedPosition": {
+          "x": -5945.861531986396,
+          "y": 7004.121092628494
+        },
+        "initialNet": 27.873649530461243,
+        "initialPath": 27.873649530461243,
+        "initialIntervals": 4,
+        "provenance": "own-observed-discrepancy",
+        "cause": "unknown"
+      },
+      "stats": {
+        "commands": 36,
+        "frames": 1920,
+        "scopeRejected": 0,
+        "onsets": 4,
+        "active": 0
+      },
+      "boundedRecords": 4,
+      "onsetHash": "ae594e1d74f264fd804309431313b79c7c7d50a751b2f88baffdc06f2eb2cb8f"
+    }
+  ],
+  "decisions": 246,
+  "menus": 191,
+  "contacts": 129,
+  "bodyFeedback": 20,
+  "waterFeedback": 5,
+  "agencyEnded": 0
+}

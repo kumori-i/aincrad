@@ -115,3 +115,4 @@ sha256sum -c audit-freeze.sha256
 node guards-live-agency.mjs
 node agency-live-run.mjs 1 unified-shadow unified 480
 node audit-agency-live.mjs
+cmp agency-live-results.json "$here/agency-live-results.json"
