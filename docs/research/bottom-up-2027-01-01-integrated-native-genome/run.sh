@@ -309,3 +309,4 @@ sha256sum -c freeze.sha256
 node guards-integrated-appraisal.mjs
 (cd native;node integrated-genome-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-integrated.mjs
+cmp integrated-results.json "$integrated/integrated-results.json"
