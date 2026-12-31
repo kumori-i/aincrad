@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';import {createNativeAppraisalPort} from './native-appraisal-port.mjs';
+const s={actor:'a',session:'s',epoch:0},m=createNativeAppraisalPort(s);
+const r={...s,scene:'v',ingestionId:'i',secondEvent:1,recognitionEvent:3,sampledAt:1,recognizedAt:10,effect:'sustained',pain:'none',hunger:'easing',energy:'easing',thirst:'unchanged'};
+a(m.body(r));a.equal(m.flush()[0].after.bodilyRelief,.5);a(m.body(r));a.equal(m.flush().length,0);
+a(m.body({...r,recognitionEvent:4,recognizedAt:20,effect:'discomfort',pain:'aching',hunger:'unchanged',energy:'unchanged'}));const x=m.flush();a.equal(x.length,1);a(x[0].after.bodilyRelief>0&&x[0].after.bodilyConcern===.5);
+for(const bad of [{actor:'b'},{epoch:1},{session:'x'},{recognizedAt:0},{recognitionEvent:1}])a.equal(m.body({...r,...bad}),false);
+a.equal(m.forecast({},{}),false);const f={query:{...s,scene:'v',sequence:2},prediction:{hierarchical:{probabilities:[.3,.4,.3]}}};
+const token={...s,sequence:2};a(m.forecast(f,token));a.equal(m.forecast(f,token),false);a(m.censored(token));a.equal(m.stats().pending,0);
+const other=createNativeAppraisalPort({...s,actor:'b'});a.equal(other.flush().length,0);m.close();a.equal(m.body(r),false);a.equal(m.flush().length,0);
+console.log('Live appraisal own-scope, body receipt signals, duplicate ingestion, forecast pending/censor, mixed states and cleanup guards passed');
