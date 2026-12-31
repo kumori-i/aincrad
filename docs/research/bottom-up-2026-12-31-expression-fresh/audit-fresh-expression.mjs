@@ -12,9 +12,9 @@ for(const o of j.expressionObservations){
  const c=byActor[o.actor]??={},prev=frames.get(o.peer+':'+(o.t-15)),frame=frames.get(o.peer+':'+o.t),visible=frames.get(o.actor+':'+o.t),visibleBefore=frames.get(o.actor+':'+(o.t-15));
  a(prev&&frame&&visible?.peer?.id===o.peer&&visibleBefore?.peer?.id===o.peer);checks++;
  const ev=j.appraisalEvents.filter(e=>e.actor===o.peer&&e.at>prev.at&&e.at<=frame.at),label=ev.length===1&&categories.has(ev[0].channel)?ev[0].channel:'mixed-or-unknown';
- const prior=j.expressionCalibrations.filter(r=>r.actor===o.actor&&r.at<frame.at);inc(c,'visible-change');inc(c,'actual:'+label);inc(c,'prediction:'+o.result.reason);
- if(o.result.reason==='tentative-own-pose-match'){a(prior.some(r=>r.category===o.result.category));checks++;inc(c,o.result.category===label?'verified-match':'wrong-or-unqualified-match');}
- reports.push({t:o.t,actor:o.actor,peer:o.peer,actual:label,result:o.result,prior:prior.map(r=>({category:r.category,at:r.at,identity:r.identity})),validation:ev.map(e=>({channel:e.channel,event:e.event,at:e.at}))});
+ const prior=j.expressionCalibrations.filter(r=>r.actor===o.actor&&r.t<o.t);inc(c,'visible-change');inc(c,'actual:'+label);inc(c,'prediction:'+o.result.reason);
+ if(o.result.reason==='tentative-own-pose-match'){a(prior.some(r=>r.category===o.result.category&&r.identity===o.result.ownIdentity&&frames.get(r.actor+':'+r.t)?.at===o.result.ownAt));checks++;inc(c,o.result.category===label?'verified-match':'wrong-or-unqualified-match');}
+ reports.push({t:o.t,actor:o.actor,peer:o.peer,actual:label,result:o.result,prior:prior.map(r=>({category:r.category,t:r.t,identity:r.identity})),validation:ev.map(e=>({channel:e.channel,event:e.event,at:e.at}))});
  if(o.hypothesis&&o.result.reason==='tentative-own-pose-match'&&o.result.category==='bodilyConcern'){
   const actual=label==='bodilyConcern'?j.chainReceipts.find(x=>x.record.actor===o.peer&&x.record.recognitionEvent===ev[0].proof.recognitionEvent)?.record:null;
   concernHypotheses.push({t:o.t,actor:o.actor,peer:o.peer,hypothesis:o.hypothesis,validation:actual?{source:actual.outputTarget,sampledAt:actual.sampledAt,recognizedAt:actual.recognizedAt}:null});
