@@ -157,3 +157,16 @@ node guards-radial.mjs
 node audit-radial.mjs
 cmp ../native-local-contact-results.json "$local/native-local-contact-results.json"
 cmp radial-results.json "$local/radial/radial-results.json"
+cd "$lab/native-agency-fresh/shadow"
+node agency-causal-run.mjs 1 unified-shadow unified 1080 shadow
+cd "$lab/native-local-contact"
+mkdir holdout
+cp native/*.mjs native/unified-panel.json holdout/
+cp -aL native/source holdout/source
+cp "$local/local-contact-holdout-run.mjs" holdout/
+cp "$local/"{HOLDOUT-PROTOCOL.md,holdout-freeze.sha256,audit-local-holdout.mjs} .
+sha256sum -c holdout-freeze.sha256
+(cd holdout;node local-contact-holdout-run.mjs 1 unified-shadow unified 1080 shadow)
+node audit-local-holdout.mjs
+cd radial
+node audit-radial.mjs ../holdout/unified-unified-shadow-1.json radial-holdout-results.json
