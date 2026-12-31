@@ -25,3 +25,19 @@ evaluation. This is not independent validation of the correction.
 Synthetic calibration guards passed. The tradeoff should be tested
 on future held-out trajectories before enabling the mechanism.
 No change to the genome's default/native decisions or learned memory.
+
+## Secondary preexisting trajectory
+
+The unchanged rule was then tested on a separate earlier native
+apple-body trajectory (not used to fit this rule). Of 58 exact
+paid peer motions, the original recognizer produced 52 correct,
+one incorrect and five abstentions. Calibration produced 39
+correct, zero incorrect and 19 abstentions, so it rejected the
+incorrect match along with 13 correct ones. Across all 161 paired
+motions in these research trajectories: original 144 correct, two
+wrong, 15 abstentions; calibrated 120 correct, zero wrong, 41
+abstentions. The secondary run was not selected by result; still,
+it is a previously generated trajectory and not a new prospective
+holdout. The rule may be worth testing as an optional inherited
+uncertainty mechanism rather than assuming nearest-known behavior
+is always the explanation. No native behavior changes.

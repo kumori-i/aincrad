@@ -1,0 +1,85 @@
+{
+  "totals": {
+    "paidChanges": 20,
+    "ownMotor:unseen-boundary": 7,
+    "ownMotor:paid-paired": 60,
+    "peerMotor:unseen-boundary": 7,
+    "peerMotor:paid-paired": 58,
+    "visibleCountDrop": 17,
+    "visibleCarried": 9,
+    "carriedBeforeOwnSuccess": 5,
+    "calibrated:abstained": 19,
+    "calibration:insufficient-own-classes": 5,
+    "abstained": 5,
+    "noPriorTrueClass": 4,
+    "priorTrueClass": 54,
+    "calibration:insufficient-own-variation": 4,
+    "wrong": 1,
+    "calibrated:correct": 39,
+    "calibration:tentative-own-motion-match": 39,
+    "correct": 52,
+    "calibration:outside-own-variation": 10,
+    "carriedFullMotion": 9,
+    "fullBeforeOwnSuccess": 5,
+    "preOwn:abstained": 1,
+    "preOwn:correct": 4
+  },
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "paidChanges": 20,
+        "ownMotor:unseen-boundary": 7,
+        "ownMotor:paid-paired": 60,
+        "peerMotor:unseen-boundary": 7,
+        "peerMotor:paid-paired": 58,
+        "visibleCountDrop": 17,
+        "visibleCarried": 9,
+        "carriedBeforeOwnSuccess": 5,
+        "calibrated:abstained": 19,
+        "calibration:insufficient-own-classes": 5,
+        "abstained": 5,
+        "noPriorTrueClass": 4,
+        "priorTrueClass": 54,
+        "calibration:insufficient-own-variation": 4,
+        "wrong": 1,
+        "calibrated:correct": 39,
+        "calibration:tentative-own-motion-match": 39,
+        "correct": 52,
+        "calibration:outside-own-variation": 10,
+        "carriedFullMotion": 9,
+        "fullBeforeOwnSuccess": 5,
+        "preOwn:abstained": 1,
+        "preOwn:correct": 4
+      },
+      "wrong": [
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "end": 1875,
+          "event": 21,
+          "truth": "grasp",
+          "known": false,
+          "prediction": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.18115750877653722,
+            "margin": 0.19404140974025966,
+            "ownEvent": 21,
+            "ownEnd": 1530
+          },
+          "status": "wrong",
+          "calibrated": {
+            "label": null,
+            "reason": "insufficient-own-variation",
+            "events": [
+              21
+            ]
+          },
+          "calibratedStatus": "abstained"
+        }
+      ],
+      "uncertified": []
+    }
+  ]
+}

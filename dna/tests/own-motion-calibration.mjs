@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {calibrateOwnMotion as c} from '../experimental.mjs';
+const pred={label:'a',reason:'tentative-own-motion-match',distance:.05},r=(event,end,label,vector)=>({event,end,label,vector});
+const set=[r(1,1,'a',[0,0]),r(2,2,'a',[.1,.1]),r(3,6,'a',[1,1]),r(4,3,'b',[1,1])];
+assert.equal(c(pred,set,4).label,'a');
+assert.equal(c({...pred,distance:.15},set,4).reason,'outside-own-variation');
+assert.equal(c(pred,set,2).reason,'insufficient-own-variation');
+assert.equal(c(pred,[set[0],set[0]],4).reason,'insufficient-own-variation');
+assert.equal(c({label:null,reason:'ambiguous'},set,4).reason,'ambiguous');
+assert.equal(c(pred,set,7).label,'a');
+assert.equal(c(pred,set.slice(0,1),8).label,null);
+console.log('Own prior only, self-excluded distances, duplicate, future, existing abstention, novel and familiar guards passed');

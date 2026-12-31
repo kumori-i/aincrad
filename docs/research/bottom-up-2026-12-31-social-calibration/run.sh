@@ -163,3 +163,8 @@ node guards-calibration.mjs
 node audit-social-fresh.mjs
 node audit-calibration.mjs
 sha256sum -c "$social/expected.sha256"
+cp "$repo/dna/experimental/own-motion-calibration.mjs" genome-calibration.mjs
+cp "$social/"{audit-genome-calibration.mjs,genome-calibration-freeze.sha256} .
+sha256sum -c genome-calibration-freeze.sha256
+node audit-genome-calibration.mjs
+sha256sum -c "$social/expected.sha256"

@@ -693,6 +693,24 @@
       "scope": "Authored body-relative numerical pose projection plus individual own proprioceptive calibration and uncertain visible peer match. One controlled read-only native trajectory, no supplied private peer label, no live expression rendering, choice effect, subjective feeling or independent generalization."
     },
     {
+      "id": "open-set-motion-calibration",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/own-motion-calibration.mjs",
+        "docs/research/bottom-up-2026-12-31-social-calibration/audit-genome-calibration.mjs"
+      ],
+      "requires": [
+        "senses",
+        "experience"
+      ],
+      "capabilities": [
+        "own-variation-calibration"
+      ],
+      "entry": "dna/experimental/own-motion-calibration.mjs",
+      "factory": "calibrateOwnMotion",
+      "scope": "Optional uncertainty filter for a tentative motion recognition, requiring prior distinct own witnessed variation. Caller provides scoped personally acquired memory. Read-only exploratory and secondary native evidence; no native decision effect or default activation."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],

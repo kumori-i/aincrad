@@ -30,3 +30,5 @@ export {createFunctionalAppraisal,APPRAISAL_RULES} from './experimental/function
 
 export {projectAppraisalPose,poseDelta,EXPRESSION_RULES} from './experimental/expression-pose.mjs';
 export {createExpressionAssociation} from './experimental/expression-association.mjs';
+
+export {calibrateOwnMotion} from "./experimental/own-motion-calibration.mjs";
