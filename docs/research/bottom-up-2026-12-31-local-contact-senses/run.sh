@@ -148,3 +148,10 @@ patch --batch native/motor-presentation.mjs < native-motor.patch
 sha256sum -c native-freeze.sha256
 (cd native;node local-contact-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-local-native.mjs
+mkdir radial
+cp "$local/radial/"{PROTOCOL.md,radial-memory.mjs,guards-radial.mjs,audit-radial.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,freeze.sha256,audit-freeze.sha256} radial/
+cd radial
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+cmp own-motion-calibration.mjs "$repo/dna/experimental/own-motion-calibration.mjs"
+node guards-radial.mjs
+node audit-radial.mjs
