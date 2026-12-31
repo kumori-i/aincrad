@@ -1,0 +1,16 @@
+import a from 'node:assert/strict';import {projectAppraisalPose as pose,poseDelta} from './expression-pose.mjs';import {createExpressionAssociation as create} from './expression-association.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},m=create(s,(_,x)=>x),blank={predictionSurprise:0,controlDiscrepancy:0,bodilyRelief:0,bodilyConcern:0},rel=pose({...blank,bodilyRelief:.5}),harm=pose({...blank,bodilyConcern:.5}),surprise=pose({...blank,predictionSurprise:.5});
+const q=(delta,at=10,patch={})=>({...s,peer:'b',delta,at,...patch}),row=(category,identity,at,delta,patch={})=>({...s,category,identity,at,delta,...patch});
+a.deepEqual(pose(blank),[0,0,0,0,0,0]);a.equal(pose({...blank,bodilyRelief:-1}),null);
+a.equal(m.interpret(q(harm)).reason,'insufficient-own-calibration');
+a(m.remember(row('bodilyRelief','r1',1,rel)));a(m.remember(row('bodilyRelief','r2',2,rel)));a(m.remember(row('bodilyConcern','h1',3,harm)));
+a.equal(m.interpret(q(harm)).reason,'insufficient-own-calibration');
+a(m.remember(row('bodilyConcern','h2',4,harm)));a.equal(m.interpret(q(harm,4)).reason,'insufficient-own-calibration');a.equal(m.interpret(q(harm)).category,'bodilyConcern');a.equal(m.interpret(q(rel)).category,'bodilyRelief');
+a(m.remember(row('predictionSurprise','s1',5,surprise)));a.equal(m.interpret(q(surprise)).category,'predictionSurprise');
+a.equal(m.interpret(q([0,0,0,0,0,0])).reason,'no-visible-change');
+for(const patch of [{actor:'b'},{session:'t'},{epoch:1},{scene:'w'},{peer:'a'}])a.equal(m.interpret(q(harm,10,patch)).reason,'scope-or-peer');
+a.equal(m.remember(row('bodilyConcern','h3',6,harm,{actor:'b'})),null);
+a.equal(m.remember(row('bodilyConcern','h2',6,harm)),null);
+const n=create({...s,actor:'b'},(_,r)=>r);a.equal(n.inspect().length,0);a.equal(n.interpret({...q(harm),actor:'b',peer:'a'}).reason,'insufficient-own-calibration');
+m.close();a.equal(m.inspect().length,0);
+console.log('Private temporal calibration, distinct own experiences, no visible change, scope, explicit abstention and uncertain match guards passed');

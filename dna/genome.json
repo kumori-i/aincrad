@@ -665,6 +665,34 @@
       }
     },
     {
+      "id": "expression-association",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/expression-pose.mjs",
+        "dna/experimental/expression-association.mjs",
+        "docs/research/bottom-up-2026-12-31-expression-observation/audit-expression.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "experience"
+      ],
+      "capabilities": [
+        "expression-association"
+      ],
+      "entry": "dna/experimental/expression-association.mjs",
+      "factory": "createExpressionAssociation",
+      "parameters": {
+        "minDelta": 0.08,
+        "minCosine": 0.95,
+        "minMargin": 0.1,
+        "limit": 32,
+        "minOwnRelief": 2,
+        "minOwnConcern": 2
+      },
+      "scope": "Authored body-relative numerical pose projection plus individual own proprioceptive calibration and uncertain visible peer match. One controlled read-only native trajectory, no supplied private peer label, no live expression rendering, choice effect, subjective feeling or independent generalization."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],

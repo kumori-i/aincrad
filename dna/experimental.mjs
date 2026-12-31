@@ -27,3 +27,6 @@ export {createDevelopmentalGenome} from './experimental/developmental-genome.mjs
 export {createAgencyDisplacement,DISPLACEMENT_RULES} from './experimental/agency-displacement.mjs';
 
 export {createFunctionalAppraisal,APPRAISAL_RULES} from './experimental/functional-appraisal.mjs';
+
+export {projectAppraisalPose,poseDelta,EXPRESSION_RULES} from './experimental/expression-pose.mjs';
+export {createExpressionAssociation} from './experimental/expression-association.mjs';
