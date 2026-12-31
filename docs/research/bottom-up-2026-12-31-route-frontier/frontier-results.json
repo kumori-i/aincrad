@@ -1,0 +1,2714 @@
+{
+  "checks": 100,
+  "withheldPrefixExact": true,
+  "first": {
+    "t": 4337,
+    "actor": "mira",
+    "body": {
+      "hunger": "content",
+      "thirst": "dry mouth",
+      "thermal": "cool",
+      "energy": "steady",
+      "stamina": "easy breathing",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "empty",
+      "sleep": "awake",
+      "relief": "none"
+    },
+    "incumbent": {
+      "target": {
+        "x": 11760,
+        "y": 3920
+      },
+      "unknown": 20,
+      "travelSeconds": 10,
+      "returnRoute": [
+        {
+          "x": 11760,
+          "y": 4000
+        },
+        {
+          "x": 11680,
+          "y": 4000
+        },
+        {
+          "x": 11600,
+          "y": 4000
+        },
+        {
+          "x": 11520,
+          "y": 4000
+        },
+        {
+          "x": 11520,
+          "y": 4080
+        },
+        {
+          "x": 11520,
+          "y": 4160
+        },
+        {
+          "x": 11440,
+          "y": 4160
+        },
+        {
+          "x": 11360,
+          "y": 4160
+        },
+        {
+          "x": 11360,
+          "y": 4080
+        },
+        {
+          "x": 11362.537042249118,
+          "y": 4074.9015062198555
+        }
+      ],
+      "score": 20
+    },
+    "alternative": {
+      "target": {
+        "x": 11360,
+        "y": 3680
+      },
+      "unknown": 20,
+      "travelSeconds": 12,
+      "returnRoute": [
+        {
+          "x": 11440,
+          "y": 3680
+        },
+        {
+          "x": 11440,
+          "y": 3760
+        },
+        {
+          "x": 11440,
+          "y": 3840
+        },
+        {
+          "x": 11360,
+          "y": 3840
+        },
+        {
+          "x": 11280,
+          "y": 3840
+        },
+        {
+          "x": 11280,
+          "y": 3920
+        },
+        {
+          "x": 11280,
+          "y": 4000
+        },
+        {
+          "x": 11200,
+          "y": 4000
+        },
+        {
+          "x": 11200,
+          "y": 4080
+        },
+        {
+          "x": 11280,
+          "y": 4080
+        },
+        {
+          "x": 11360,
+          "y": 4080
+        },
+        {
+          "x": 11362.537042249118,
+          "y": 4074.9015062198555
+        }
+      ],
+      "score": 20
+    },
+    "warning": {
+      "warning": true,
+      "reason": "repeated-contextual-blockage",
+      "supports": [
+        {
+          "event": 56,
+          "at": 66.81666666666416,
+          "sequence": 26,
+          "origin": {
+            "x": 11501.280594843669,
+            "y": 4080.0002621426706
+          }
+        },
+        {
+          "event": 60,
+          "at": 70.84999999999727,
+          "sequence": 28,
+          "origin": {
+            "x": 11440.926302256932,
+            "y": 4069.960330253389
+          }
+        }
+      ],
+      "latestArrival": null,
+      "matched": 2
+    },
+    "active": {
+      "effect": "blocked",
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.5166666666665236,
+      "completionTick": 4488,
+      "request": {
+        "type": "move",
+        "target": {
+          "x": 11360,
+          "y": 3680
+        }
+      },
+      "origin": {
+        "x": 11362.537042249118,
+        "y": 4074.9015062198555
+      },
+      "end": {
+        "x": 11439.991376084541,
+        "y": 4107.31250689577
+      },
+      "blockedWaypoint": {
+        "x": 11440,
+        "y": 4160
+      }
+    },
+    "withheld": {
+      "effect": "blocked",
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.5166666666665236,
+      "completionTick": 4488,
+      "request": {
+        "type": "move",
+        "target": {
+          "x": 11760,
+          "y": 3920
+        }
+      },
+      "origin": {
+        "x": 11362.537042249118,
+        "y": 4074.9015062198555
+      },
+      "end": {
+        "x": 11439.991376084541,
+        "y": 4107.31250689577
+      },
+      "blockedWaypoint": {
+        "x": 11440,
+        "y": 4160
+      }
+    }
+  },
+  "active": {
+    "counts": {
+      "menus": 102,
+      "reason:incumbent-not-warned": 91,
+      "recoveryOrOtherOverride": 46,
+      "reason:eligible": 9,
+      "incumbentWarned": 11,
+      "selectedAlternative": 9,
+      "actualAlternative": 5,
+      "reason:no-unwarned-near-tie": 2
+    },
+    "byActor": {
+      "aster": {
+        "menus": 51,
+        "reason:incumbent-not-warned": 49,
+        "recoveryOrOtherOverride": 22,
+        "reason:no-unwarned-near-tie": 2,
+        "incumbentWarned": 2
+      },
+      "mira": {
+        "menus": 51,
+        "reason:incumbent-not-warned": 42,
+        "recoveryOrOtherOverride": 24,
+        "reason:eligible": 9,
+        "incumbentWarned": 9,
+        "selectedAlternative": 9,
+        "actualAlternative": 5
+      }
+    },
+    "outcomes": {
+      "inspect_object:OBJECT_OBSERVED": 9,
+      "move:ARRIVED": 53,
+      "strike:object_struck": 4,
+      "catch:fish_unavailable": 2,
+      "grasp:object_still_attached": 4,
+      "pull:piece_detached": 5,
+      "release:object_released": 2,
+      "grasp:object_held": 2,
+      "pull:HELD_BY_ANOTHER": 1,
+      "strike:HELD_BY_ANOTHER": 2,
+      "grasp:HELD_BY_ANOTHER": 1,
+      "pull:nothing_detached": 1,
+      "move:ROUTE_BLOCKED": 50
+    },
+    "needs": {
+      "aster:understanding": 15,
+      "mira:understanding": 19,
+      "aster:water": 51,
+      "mira:water": 51
+    },
+    "proposals": [
+      {
+        "t": 4291,
+        "actor": "mira",
+        "position": {
+          "x": 11361.928274674756,
+          "y": 4064.9200533175785
+        },
+        "selected": 1,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 11760,
+            "y": 3920
+          },
+          "unknown": 20,
+          "travelSeconds": 10,
+          "returnRoute": [
+            {
+              "x": 11760,
+              "y": 4000
+            },
+            {
+              "x": 11680,
+              "y": 4000
+            },
+            {
+              "x": 11600,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11361.928274674756,
+              "y": 4064.9200533175785
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11280,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11361.928274674756,
+              "y": 4064.9200533175785
+            }
+          ],
+          "score": 20
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11362.69018819855,
+            "y": 4077.412512301294
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 56,
+              "at": 66.81666666666416,
+              "sequence": 26,
+              "origin": {
+                "x": 11501.280594843669,
+                "y": 4080.0002621426706
+              }
+            },
+            {
+              "event": 60,
+              "at": 70.84999999999727,
+              "sequence": 28,
+              "origin": {
+                "x": 11440.926302256932,
+                "y": 4069.960330253389
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 4337,
+        "actor": "mira",
+        "position": {
+          "x": 11362.537042249118,
+          "y": 4074.9015062198555
+        },
+        "selected": 1,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11760,
+            "y": 3920
+          },
+          "unknown": 20,
+          "travelSeconds": 10,
+          "returnRoute": [
+            {
+              "x": 11760,
+              "y": 4000
+            },
+            {
+              "x": 11680,
+              "y": 4000
+            },
+            {
+              "x": 11600,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11362.537042249118,
+              "y": 4074.9015062198555
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11280,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11362.537042249118,
+              "y": 4074.9015062198555
+            }
+          ],
+          "score": 20
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11360,
+            "y": 3680
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 56,
+              "at": 66.81666666666416,
+              "sequence": 26,
+              "origin": {
+                "x": 11501.280594843669,
+                "y": 4080.0002621426706
+              }
+            },
+            {
+              "event": 60,
+              "at": 70.84999999999727,
+              "sequence": 28,
+              "origin": {
+                "x": 11440.926302256932,
+                "y": 4069.960330253389
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 4853,
+        "actor": "mira",
+        "position": {
+          "x": 11291.045055431183,
+          "y": 4080.0098668870064
+        },
+        "selected": 1,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 13,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11291.045055431183,
+              "y": 4080.0098668870064
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11291.045055431183,
+              "y": 4080.0098668870064
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11440,
+            "y": 3680
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 64,
+              "at": 74.79999999999704,
+              "sequence": 30,
+              "origin": {
+                "x": 11362.537042249118,
+                "y": 4074.9015062198555
+              }
+            },
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5050,
+        "actor": "mira",
+        "position": {
+          "x": 11359.99929011863,
+          "y": 4121.243197005832
+        },
+        "selected": 1,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 13,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11359.99929011863,
+              "y": 4121.243197005832
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11359.99929011863,
+              "y": 4121.243197005832
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11359.045112657735,
+            "y": 4107.495470405084
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 64,
+              "at": 74.79999999999704,
+              "sequence": 30,
+              "origin": {
+                "x": 11362.537042249118,
+                "y": 4074.9015062198555
+              }
+            },
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5097,
+        "actor": "mira",
+        "position": {
+          "x": 11359.133794756155,
+          "y": 4108.773196293022
+        },
+        "selected": 1,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 15,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11359.133794756155,
+              "y": 4108.773196293022
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 14,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11359.133794756155,
+              "y": 4108.773196293022
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11440,
+            "y": 3680
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 64,
+              "at": 74.79999999999704,
+              "sequence": 30,
+              "origin": {
+                "x": 11362.537042249118,
+                "y": 4074.9015062198555
+              }
+            },
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5333,
+        "actor": "mira",
+        "position": {
+          "x": 11332.551995573218,
+          "y": 4159.999930714773
+        },
+        "selected": 2,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11332.551995573218,
+              "y": 4159.999930714773
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 10880,
+            "y": 4080
+          },
+          "unknown": 19,
+          "travelSeconds": 9,
+          "returnRoute": [
+            {
+              "x": 10960,
+              "y": 4080
+            },
+            {
+              "x": 11040,
+              "y": 4080
+            },
+            {
+              "x": 11120,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4240
+            },
+            {
+              "x": 11360,
+              "y": 4240
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11332.551995573218,
+              "y": 4159.999930714773
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11320.05767025119,
+            "y": 4158.751969235337
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 64,
+              "at": 74.79999999999704,
+              "sequence": 30,
+              "origin": {
+                "x": 11362.537042249118,
+                "y": 4074.9015062198555
+              }
+            },
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5379,
+        "actor": "mira",
+        "position": {
+          "x": 11322.601507743953,
+          "y": 4159.006053479111
+        },
+        "selected": 2,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11322.601507743953,
+              "y": 4159.006053479111
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 10880,
+            "y": 4080
+          },
+          "unknown": 19,
+          "travelSeconds": 9,
+          "returnRoute": [
+            {
+              "x": 10960,
+              "y": 4080
+            },
+            {
+              "x": 11040,
+              "y": 4080
+            },
+            {
+              "x": 11120,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4240
+            },
+            {
+              "x": 11360,
+              "y": 4240
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11322.601507743953,
+              "y": 4159.006053479111
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 10880,
+            "y": 4080
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 64,
+              "at": 74.79999999999704,
+              "sequence": 30,
+              "origin": {
+                "x": 11362.537042249118,
+                "y": 4074.9015062198555
+              }
+            },
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 8325,
+        "actor": "mira",
+        "position": {
+          "x": 11542.562871019622,
+          "y": 3439.1068461160703
+        },
+        "selected": 1,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 12000,
+            "y": 3920
+          },
+          "unknown": 19,
+          "travelSeconds": 14,
+          "returnRoute": [
+            {
+              "x": 11920,
+              "y": 3920
+            },
+            {
+              "x": 11920,
+              "y": 3840
+            },
+            {
+              "x": 11840,
+              "y": 3840
+            },
+            {
+              "x": 11840,
+              "y": 3760
+            },
+            {
+              "x": 11760,
+              "y": 3760
+            },
+            {
+              "x": 11680,
+              "y": 3760
+            },
+            {
+              "x": 11680,
+              "y": 3680
+            },
+            {
+              "x": 11680,
+              "y": 3600
+            },
+            {
+              "x": 11600,
+              "y": 3600
+            },
+            {
+              "x": 11520,
+              "y": 3600
+            },
+            {
+              "x": 11520,
+              "y": 3520
+            },
+            {
+              "x": 11520,
+              "y": 3440
+            },
+            {
+              "x": 11542.562871019622,
+              "y": 3439.1068461160703
+            }
+          ],
+          "score": 19
+        },
+        "alternative": {
+          "target": {
+            "x": 11840,
+            "y": 4240
+          },
+          "unknown": 18,
+          "travelSeconds": 16,
+          "returnRoute": [
+            {
+              "x": 11840,
+              "y": 4160
+            },
+            {
+              "x": 11760,
+              "y": 4160
+            },
+            {
+              "x": 11680,
+              "y": 4160
+            },
+            {
+              "x": 11600,
+              "y": 4160
+            },
+            {
+              "x": 11600,
+              "y": 4080
+            },
+            {
+              "x": 11600,
+              "y": 4000
+            },
+            {
+              "x": 11600,
+              "y": 3920
+            },
+            {
+              "x": 11600,
+              "y": 3840
+            },
+            {
+              "x": 11600,
+              "y": 3760
+            },
+            {
+              "x": 11600,
+              "y": 3680
+            },
+            {
+              "x": 11520,
+              "y": 3680
+            },
+            {
+              "x": 11520,
+              "y": 3600
+            },
+            {
+              "x": 11520,
+              "y": 3520
+            },
+            {
+              "x": 11520,
+              "y": 3440
+            },
+            {
+              "x": 11542.562871019622,
+              "y": 3439.1068461160703
+            }
+          ],
+          "score": 18
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11530.069141486114,
+            "y": 3437.7841405061527
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 138,
+              "at": 134.84999999999945,
+              "sequence": 54,
+              "origin": {
+                "x": 11499.894492976488,
+                "y": 3361.5524315112007
+              }
+            },
+            {
+              "event": 140,
+              "at": 138.10000000000204,
+              "sequence": 55,
+              "origin": {
+                "x": 11529.842518733501,
+                "y": 3360.002683893764
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 8370,
+        "actor": "mira",
+        "position": {
+          "x": 11532.618446089782,
+          "y": 3438.054034254982
+        },
+        "selected": 1,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 12000,
+            "y": 3920
+          },
+          "unknown": 19,
+          "travelSeconds": 14,
+          "returnRoute": [
+            {
+              "x": 11920,
+              "y": 3920
+            },
+            {
+              "x": 11920,
+              "y": 3840
+            },
+            {
+              "x": 11840,
+              "y": 3840
+            },
+            {
+              "x": 11840,
+              "y": 3760
+            },
+            {
+              "x": 11760,
+              "y": 3760
+            },
+            {
+              "x": 11680,
+              "y": 3760
+            },
+            {
+              "x": 11680,
+              "y": 3680
+            },
+            {
+              "x": 11680,
+              "y": 3600
+            },
+            {
+              "x": 11600,
+              "y": 3600
+            },
+            {
+              "x": 11520,
+              "y": 3600
+            },
+            {
+              "x": 11520,
+              "y": 3520
+            },
+            {
+              "x": 11520,
+              "y": 3440
+            },
+            {
+              "x": 11532.618446089782,
+              "y": 3438.054034254982
+            }
+          ],
+          "score": 19
+        },
+        "alternative": {
+          "target": {
+            "x": 11840,
+            "y": 4240
+          },
+          "unknown": 18,
+          "travelSeconds": 16,
+          "returnRoute": [
+            {
+              "x": 11840,
+              "y": 4160
+            },
+            {
+              "x": 11760,
+              "y": 4160
+            },
+            {
+              "x": 11680,
+              "y": 4160
+            },
+            {
+              "x": 11600,
+              "y": 4160
+            },
+            {
+              "x": 11600,
+              "y": 4080
+            },
+            {
+              "x": 11600,
+              "y": 4000
+            },
+            {
+              "x": 11600,
+              "y": 3920
+            },
+            {
+              "x": 11600,
+              "y": 3840
+            },
+            {
+              "x": 11600,
+              "y": 3760
+            },
+            {
+              "x": 11600,
+              "y": 3680
+            },
+            {
+              "x": 11520,
+              "y": 3680
+            },
+            {
+              "x": 11520,
+              "y": 3600
+            },
+            {
+              "x": 11520,
+              "y": 3520
+            },
+            {
+              "x": 11520,
+              "y": 3440
+            },
+            {
+              "x": 11532.618446089782,
+              "y": 3438.054034254982
+            }
+          ],
+          "score": 18
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11840,
+            "y": 4240
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 138,
+              "at": 134.84999999999945,
+              "sequence": 54,
+              "origin": {
+                "x": 11499.894492976488,
+                "y": 3361.5524315112007
+              }
+            },
+            {
+              "event": 140,
+              "at": 138.10000000000204,
+              "sequence": 55,
+              "origin": {
+                "x": 11529.842518733501,
+                "y": 3360.002683893764
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      }
+    ],
+    "routeRecordCount": 57,
+    "optionalMenus": 33,
+    "hash": "e5918c2dd7f92b1f7a215e9e7d94919b0bf31dc9c96f0ad40d8592dccb4f5a82"
+  },
+  "withheld": {
+    "counts": {
+      "menus": 100,
+      "reason:incumbent-not-warned": 92,
+      "recoveryOrOtherOverride": 45,
+      "reason:eligible": 6,
+      "incumbentWarned": 8,
+      "reason:no-unwarned-near-tie": 2
+    },
+    "byActor": {
+      "aster": {
+        "menus": 51,
+        "reason:incumbent-not-warned": 49,
+        "recoveryOrOtherOverride": 22,
+        "reason:no-unwarned-near-tie": 2,
+        "incumbentWarned": 2
+      },
+      "mira": {
+        "menus": 49,
+        "reason:incumbent-not-warned": 43,
+        "recoveryOrOtherOverride": 23,
+        "reason:eligible": 6,
+        "incumbentWarned": 6
+      }
+    },
+    "outcomes": {
+      "inspect_object:OBJECT_OBSERVED": 9,
+      "move:ARRIVED": 53,
+      "strike:object_struck": 4,
+      "catch:fish_unavailable": 2,
+      "grasp:object_still_attached": 4,
+      "pull:piece_detached": 5,
+      "release:object_released": 2,
+      "grasp:object_held": 2,
+      "pull:HELD_BY_ANOTHER": 1,
+      "strike:HELD_BY_ANOTHER": 2,
+      "grasp:HELD_BY_ANOTHER": 1,
+      "pull:nothing_detached": 1,
+      "move:ROUTE_BLOCKED": 47
+    },
+    "needs": {
+      "aster:understanding": 15,
+      "mira:understanding": 19,
+      "aster:water": 51,
+      "mira:water": 49
+    },
+    "proposals": [
+      {
+        "t": 4291,
+        "actor": "mira",
+        "position": {
+          "x": 11361.928274674756,
+          "y": 4064.9200533175785
+        },
+        "selected": 0,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 11760,
+            "y": 3920
+          },
+          "unknown": 20,
+          "travelSeconds": 10,
+          "returnRoute": [
+            {
+              "x": 11760,
+              "y": 4000
+            },
+            {
+              "x": 11680,
+              "y": 4000
+            },
+            {
+              "x": 11600,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11361.928274674756,
+              "y": 4064.9200533175785
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11280,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11361.928274674756,
+              "y": 4064.9200533175785
+            }
+          ],
+          "score": 20
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11362.69018819855,
+            "y": 4077.412512301294
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 56,
+              "at": 66.81666666666416,
+              "sequence": 26,
+              "origin": {
+                "x": 11501.280594843669,
+                "y": 4080.0002621426706
+              }
+            },
+            {
+              "event": 60,
+              "at": 70.84999999999727,
+              "sequence": 28,
+              "origin": {
+                "x": 11440.926302256932,
+                "y": 4069.960330253389
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 4337,
+        "actor": "mira",
+        "position": {
+          "x": 11362.537042249118,
+          "y": 4074.9015062198555
+        },
+        "selected": 0,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11760,
+            "y": 3920
+          },
+          "unknown": 20,
+          "travelSeconds": 10,
+          "returnRoute": [
+            {
+              "x": 11760,
+              "y": 4000
+            },
+            {
+              "x": 11680,
+              "y": 4000
+            },
+            {
+              "x": 11600,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11362.537042249118,
+              "y": 4074.9015062198555
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11280,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11362.537042249118,
+              "y": 4074.9015062198555
+            }
+          ],
+          "score": 20
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11760,
+            "y": 3920
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 56,
+              "at": 66.81666666666416,
+              "sequence": 26,
+              "origin": {
+                "x": 11501.280594843669,
+                "y": 4080.0002621426706
+              }
+            },
+            {
+              "event": 60,
+              "at": 70.84999999999727,
+              "sequence": 28,
+              "origin": {
+                "x": 11440.926302256932,
+                "y": 4069.960330253389
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5050,
+        "actor": "mira",
+        "position": {
+          "x": 11359.99929011863,
+          "y": 4121.243197005832
+        },
+        "selected": 0,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 13,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11359.99929011863,
+              "y": 4121.243197005832
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11359.99929011863,
+              "y": 4121.243197005832
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11359.045112657735,
+            "y": 4107.495470405084
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            },
+            {
+              "event": 73,
+              "at": 83.49999999999655,
+              "sequence": 34,
+              "origin": {
+                "x": 11291.045055431183,
+                "y": 4080.0098668870064
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5097,
+        "actor": "mira",
+        "position": {
+          "x": 11359.133794756155,
+          "y": 4108.773196293022
+        },
+        "selected": 0,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 15,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11359.133794756155,
+              "y": 4108.773196293022
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 14,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11360,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3840
+            },
+            {
+              "x": 11280,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 3920
+            },
+            {
+              "x": 11200,
+              "y": 4000
+            },
+            {
+              "x": 11200,
+              "y": 4080
+            },
+            {
+              "x": 11200,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4160
+            },
+            {
+              "x": 11280,
+              "y": 4080
+            },
+            {
+              "x": 11360,
+              "y": 4080
+            },
+            {
+              "x": 11359.133794756155,
+              "y": 4108.773196293022
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11360,
+            "y": 3680
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            },
+            {
+              "event": 73,
+              "at": 83.49999999999655,
+              "sequence": 34,
+              "origin": {
+                "x": 11291.045055431183,
+                "y": 4080.0098668870064
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        }
+      },
+      {
+        "t": 5333,
+        "actor": "mira",
+        "position": {
+          "x": 11332.551995573218,
+          "y": 4159.999930714773
+        },
+        "selected": 0,
+        "actualMatch": false,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11332.551995573218,
+              "y": 4159.999930714773
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 11,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11332.551995573218,
+              "y": 4159.999930714773
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11320.05767025119,
+            "y": 4158.751969235337
+          },
+          "duration": 0.75
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            },
+            {
+              "event": 73,
+              "at": 83.49999999999655,
+              "sequence": 34,
+              "origin": {
+                "x": 11291.045055431183,
+                "y": 4080.0098668870064
+              }
+            },
+            {
+              "event": 79,
+              "at": 88.21666666666295,
+              "sequence": 36,
+              "origin": {
+                "x": 11359.133794756155,
+                "y": 4108.773196293022
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 3
+        }
+      },
+      {
+        "t": 5379,
+        "actor": "mira",
+        "position": {
+          "x": 11322.601507743953,
+          "y": 4159.006053479111
+        },
+        "selected": 0,
+        "actualMatch": true,
+        "incumbent": {
+          "target": {
+            "x": 11360,
+            "y": 3680
+          },
+          "unknown": 20,
+          "travelSeconds": 12,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3680
+            },
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11322.601507743953,
+              "y": 4159.006053479111
+            }
+          ],
+          "score": 20
+        },
+        "alternative": {
+          "target": {
+            "x": 11440,
+            "y": 3680
+          },
+          "unknown": 19,
+          "travelSeconds": 11,
+          "returnRoute": [
+            {
+              "x": 11440,
+              "y": 3760
+            },
+            {
+              "x": 11440,
+              "y": 3840
+            },
+            {
+              "x": 11440,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 3920
+            },
+            {
+              "x": 11520,
+              "y": 4000
+            },
+            {
+              "x": 11520,
+              "y": 4080
+            },
+            {
+              "x": 11520,
+              "y": 4160
+            },
+            {
+              "x": 11440,
+              "y": 4160
+            },
+            {
+              "x": 11360,
+              "y": 4160
+            },
+            {
+              "x": 11322.601507743953,
+              "y": 4159.006053479111
+            }
+          ],
+          "score": 19
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 11360,
+            "y": 3680
+          }
+        },
+        "warning": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 68,
+              "at": 79.43333333333011,
+              "sequence": 32,
+              "origin": {
+                "x": 11438.314227550149,
+                "y": 4097.454151414578
+              }
+            },
+            {
+              "event": 73,
+              "at": 83.49999999999655,
+              "sequence": 34,
+              "origin": {
+                "x": 11291.045055431183,
+                "y": 4080.0098668870064
+              }
+            },
+            {
+              "event": 79,
+              "at": 88.21666666666295,
+              "sequence": 36,
+              "origin": {
+                "x": 11359.133794756155,
+                "y": 4108.773196293022
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 3
+        }
+      }
+    ],
+    "routeRecordCount": 55,
+    "optionalMenus": 33,
+    "hash": "8f71e425219bcefd2e07ef4c7ad7b7c8af1cbf26b0b9d0d8f9f836056eaeb95b"
+  }
+}

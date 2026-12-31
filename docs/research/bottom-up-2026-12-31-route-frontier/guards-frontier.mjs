@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';import {frontierPreference} from './frontier-preference.mjs';
+const scope={actor:'mira',session:'s',epoch:1},view={actor:'mira',epoch:1,scene:'valley',position:{x:0,y:0},elapsed:10};
+const c=(x,score)=>({target:{x,y:0},score,unknown:4,travelSeconds:10,returnRoute:[{x:0,y:0}]});
+const memory={expect:q=>({warning:q.target.x===10})};
+a.equal(frontierPreference([c(10,7),c(20,6)],scope,view,memory).reason,'eligible');
+a.equal(frontierPreference([c(10,7),c(20,7)],scope,view,memory).index,1);
+a.equal(frontierPreference([c(10,7),c(20,5.5)],scope,view,memory).index,1);
+a.equal(frontierPreference([c(10,7),c(20,5.49)],scope,view,memory).reason,'no-unwarned-near-tie');
+a.equal(frontierPreference([c(10,7)],scope,view,memory).reason,'no-unwarned-near-tie');
+a.equal(frontierPreference([c(10,7),c(10,6)],scope,view,memory).reason,'no-unwarned-near-tie');
+a.equal(frontierPreference([c(20,7),c(10,6)],scope,view,memory).reason,'incumbent-not-warned');
+a.equal(frontierPreference([c(10,7),c(20,6)],scope,{...view,actor:'aster'},memory).reason,'invalid-or-no-scope');
+a.equal(frontierPreference([c(10,7),c(20,6)],scope,{...view,epoch:2},memory).reason,'invalid-or-no-scope');
+a.equal(frontierPreference([c(10,7),c(20,NaN)],scope,view,memory).reason,'invalid-or-no-scope');
+a.equal(frontierPreference([c(10,7),c(20,6),c(30,6.5)],scope,view,memory).index,2);
+a.equal(frontierPreference([c(10,7),c(20,6)],scope,view,{expect:()=>null}).reason,'incumbent-not-warned');
+console.log('12 frontier preference guards passed');

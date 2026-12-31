@@ -1,0 +1,59 @@
+--- a/src/cognition.js
++++ b/src/cognition.js
+@@ -159,11 +159,15 @@
+   const nodes=Object.values(cells).filter(cell=>cell.walkable&&distance(cell,npc.position)>80&&distance(cell,npc.position)<600&&distance(cell,bounds.home)<d-60).sort((a,b)=>distance(a,bounds.home)-distance(b,bounds.home));
+   const next=nodes.find(cell=>{const route=knownRoute(cells,npc.position,cell,30,edges,npc.elapsed,npc.navigationAnchor);return route&&routeSeconds(npc,route)<=NPC_RULES.maxActionSeconds-.75;});return next?{type:'move',target:{x:next.x,y:next.y}}:null;
+ }
+-export function explorationFrontier(npc,{reportedHints=true}={}){
++export function explorationFrontier(npc,{reportedHints=true,chooseFrontier=null}={}){
+   const cells=rememberedCells(npc),edges=rememberedEdges(npc),c=cognition(npc),bounds=searchBounds(npc);
+   const reports=reportedHints?c.beliefs.filter(b=>legacyCommunication(npc)&&b.source==='reported'&&b.status==='unverified'&&b.position&&b.available!==false):[];
+   const candidates=Object.values(cells).filter(cell=>cell.walkable&&distance(cell,npc.position)>140&&distance(cell,npc.position)<900&&(npc.scene!=='valley'||distance(cell,bounds.home)<bounds.radius)).map(cell=>{let unknown=0;const [x,y]=cell.key.split(',').map(Number);for(let dy=-3;dy<=3;dy++)for(let dx=-3;dx<=3;dx++)if(dx*dx+dy*dy<=9&&!cells[`${x+dx},${y+dy}`])unknown++;const reportProgress=reports.reduce((value,report)=>Math.max(value,(distance(npc.position,report.position)-distance(cell,report.position))*.02),0);return {cell,unknown,score:unknown+reportProgress+(cell.terrain==='trail'?3:0)-(cell.visits||0)*4-(npc.memory.exploration.recentTargets.includes(`${npc.scene}:${cell.key}`)?15:0)};}).sort((a,b)=>b.score-a.score);
+-  for(const candidate of candidates.slice(0,24)){if(!candidate.unknown)continue;const out=knownRoute(cells,npc.position,candidate.cell,30,edges,npc.elapsed,npc.navigationAnchor),back=knownRoute(cells,candidate.cell,npc.position,30,edges,npc.elapsed);if(!out||!back)continue;const seconds=routeSeconds(npc,out)+routeSeconds({...npc,position:candidate.cell},back);if(seconds>18)continue;return {target:{x:candidate.cell.x,y:candidate.cell.y},unknown:candidate.unknown,travelSeconds:Math.ceil(seconds),returnRoute:back};}return null;
++  const eligible=[];
++  for(const candidate of candidates.slice(0,24)){if(!candidate.unknown)continue;const out=knownRoute(cells,npc.position,candidate.cell,30,edges,npc.elapsed,npc.navigationAnchor),back=knownRoute(cells,candidate.cell,npc.position,30,edges,npc.elapsed);if(!out||!back)continue;const seconds=routeSeconds(npc,out)+routeSeconds({...npc,position:candidate.cell},back);if(seconds>18)continue;const result={target:{x:candidate.cell.x,y:candidate.cell.y},unknown:candidate.unknown,travelSeconds:Math.ceil(seconds),returnRoute:back};if(typeof chooseFrontier!=='function')return result;eligible.push({...result,score:candidate.score});}
++  if(!eligible.length)return null;
++  const index=chooseFrontier(structuredClone(eligible)),selected=Number.isInteger(index)&&index>=0&&index<eligible.length?eligible[index]:eligible[0];
++  const {score,...result}=selected;return result;
+ }
+ export function localPlan(npc){
+   if(npc.mode==='discovery')return null;
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -509,7 +509,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseCareFrontier=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -559,7 +559,7 @@
+   const urgentWaterSurvey=()=>{
+     if(body.energy!=='depleted'&&!depletedAfterRefusal&&ozarkPersistentWorldAgent(npc)&&npc.scene==='valley'&&
+        npc.flask.water<=0&&['parched','desperate thirst'].includes(body.thirst)){
+-      const frontier=explorationFrontier(npc,{reportedHints:false});
++      const frontier=explorationFrontier(npc,{reportedHints:false,chooseFrontier:chooseCareFrontier});
+       if(frontier)return wrap({type:'move',target:frontier.target},
+         'My thirst is severe; I can search another edge of ground I have actually seen.','water');
+     }
+@@ -640,7 +640,7 @@
+   if(ozarkPersistentWorldAgent(npc)&&npc.scene==='valley'&&npc.flask.water<=0&&
+      body.thirst!=='quenched'&&(!['ravenous','faint with hunger'].includes(body.hunger)||
+        ['parched','desperate thirst'].includes(body.thirst))){
+-    const frontier=explorationFrontier(npc,{reportedHints:false});
++    const frontier=explorationFrontier(npc,{reportedHints:false,chooseFrontier:chooseCareFrontier});
+     if(frontier)return wrap({type:'move',target:frontier.target},
+       'My mouth is dry; I can search another edge of ground I have actually seen.','water');
+   }
+--- a/src/controller.js
++++ b/src/controller.js
+@@ -291,6 +291,6 @@
+       }
+     }
+     captureDiscoveryCandidates(this,n);
+-    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
++    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null,chooseCareFrontier:this.experimentalDiscovery?.chooseCareFrontier?(choices=>this.experimentalDiscovery.chooseCareFrontier(n,choices)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
+   }
+ }

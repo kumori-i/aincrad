@@ -1,0 +1,162 @@
+{
+  "checks": 1356,
+  "results": [
+    {
+      "i": 0,
+      "status": "diagnostic",
+      "counters": {
+        "movementDispatch": 566,
+        "queries": 339,
+        "arrived": 66,
+        "blocked": 271,
+        "blockedPaid": 1018.7666666660891,
+        "recoveryExcluded": 227,
+        "warning:blocked": 49,
+        "warningPaid:blocked": 214.29999999982527,
+        "warning:arrived": 6,
+        "warningPaid:arrived": 23.066666666653276,
+        "unknown": 2,
+        "warnUnknown": 1
+      },
+      "byActor": {
+        "aster": {
+          "movementDispatch": 285,
+          "queries": 169,
+          "arrived": 32,
+          "blocked": 136,
+          "blockedPaid": 508.8166666663618,
+          "recoveryExcluded": 116,
+          "warning:blocked": 31,
+          "warning:arrived": 3
+        },
+        "mira": {
+          "movementDispatch": 281,
+          "queries": 170,
+          "blocked": 135,
+          "blockedPaid": 509.94999999972737,
+          "recoveryExcluded": 111,
+          "warning:blocked": 18,
+          "arrived": 34,
+          "warning:arrived": 3
+        }
+      },
+      "warningCount": 56,
+      "firstWarning": {
+        "t": 4337,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 30,
+          "scene": "valley",
+          "motor": "move",
+          "origin": {
+            "x": 11362.537042249118,
+            "y": 4074.9015062198555
+          },
+          "target": {
+            "x": 11760,
+            "y": 3920
+          },
+          "at": 72.28333333333052
+        },
+        "expectation": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 56,
+              "at": 66.81666666666416,
+              "sequence": 26,
+              "origin": {
+                "x": 11501.280594843669,
+                "y": 4080.0002621426706
+              }
+            },
+            {
+              "event": 60,
+              "at": 70.84999999999727,
+              "sequence": 28,
+              "origin": {
+                "x": 11440.926302256932,
+                "y": 4069.960330253389
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        },
+        "effect": "blocked",
+        "paid": 2.5166666666665236,
+        "event": 64,
+        "completedAt": 74.79999999999704
+      },
+      "firstFalseWarning": {
+        "t": 11801,
+        "actor": "aster",
+        "q": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 74,
+          "scene": "valley",
+          "motor": "move",
+          "origin": {
+            "x": 11369.16174516316,
+            "y": 3520.940632099833
+          },
+          "target": {
+            "x": 11680,
+            "y": 3680
+          },
+          "at": 196.683333333382
+        },
+        "expectation": {
+          "warning": true,
+          "reason": "repeated-contextual-blockage",
+          "supports": [
+            {
+              "event": 186,
+              "at": 191.50000000004454,
+              "sequence": 70,
+              "origin": {
+                "x": 11307.523869833456,
+                "y": 3438.5911431837744
+              }
+            },
+            {
+              "event": 190,
+              "at": 195.28333333338088,
+              "sequence": 72,
+              "origin": {
+                "x": 11413.791957072912,
+                "y": 3519.975136615301
+              }
+            }
+          ],
+          "latestArrival": null,
+          "matched": 2
+        },
+        "effect": "arrived",
+        "paid": 4.450000000003541,
+        "event": 194,
+        "completedAt": 201.13333333338554
+      },
+      "forecastHash": "5dbeb748109563113345ff22c3093cb65e11aedc8786ff579fa8469d261e3dd7",
+      "inputHash": "1939130452ac19192396d2af2d224b0a5a4b1e0adfdb9b1e7d6c50989fb1bf0a"
+    },
+    {
+      "i": 1,
+      "status": "not-yet-run"
+    },
+    {
+      "i": 2,
+      "status": "not-yet-run"
+    },
+    {
+      "i": 3,
+      "status": "not-yet-run"
+    }
+  ]
+}
