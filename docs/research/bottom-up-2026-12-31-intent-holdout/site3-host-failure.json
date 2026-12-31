@@ -1,0 +1,31 @@
+{
+  "i": 3,
+  "status": "host-error",
+  "seed": 75503,
+  "communication": 1003,
+  "lastProgressSeconds": 120,
+  "modes": [
+    {
+      "mode": "intent-active",
+      "exitCode": 1,
+      "lastProgressSeconds": 120
+    },
+    {
+      "mode": "intent-withheld",
+      "exitCode": 1,
+      "lastProgressSeconds": 120
+    }
+  ],
+  "error": "RangeError: Outside approved Ozark sample-center bounds",
+  "stack": [
+    "raw",
+    "localGrade",
+    "groundName",
+    "Object.observe",
+    "FoodSharing.safeAttention",
+    "FoodSharing.choose",
+    "NpcController.tickDiscovery",
+    "PopulationRuntime.tick"
+  ],
+  "note": "Original frozen scene host failed both modes; no qualifying opportunity classification possible. Do not substitute another site. Secondary boundary-safe host test separate."
+}

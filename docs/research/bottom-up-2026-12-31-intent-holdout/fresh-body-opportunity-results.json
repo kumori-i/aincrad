@@ -1,0 +1,89 @@
+{
+  "checks": 1547,
+  "sites": [
+    {
+      "i": 0,
+      "menuCount": 33,
+      "liveFeedback": 0,
+      "counters": {
+        "acquisition": {
+          "no-existing-scope": 2,
+          "no-current-need": 31
+        },
+        "continuation": {
+          "no-existing-scope": 2,
+          "no-current-need": 31
+        }
+      },
+      "eligible": [],
+      "actualProposals": 0,
+      "scopeCount": 2
+    },
+    {
+      "i": 1,
+      "menuCount": 385,
+      "liveFeedback": 55,
+      "counters": {
+        "acquisition": {
+          "no-existing-scope": 2,
+          "no-current-need": 46,
+          "source-not-visible-feasible": 54,
+          "not-compatible-incumbent": 206,
+          "already-tried-source": 30,
+          "preserve-known-success": 28,
+          "no-relevant-conditional-path": 7,
+          "no-near-tie": 3,
+          "priority-or-scope": 9
+        },
+        "continuation": {
+          "no-existing-scope": 2,
+          "no-current-need": 46,
+          "no-relevant-conditional-path": 19,
+          "not-compatible-incumbent": 183,
+          "not-held": 66,
+          "continuity-interrupted": 53,
+          "no-near-tie": 7,
+          "priority-or-scope": 9
+        }
+      },
+      "eligible": [],
+      "actualProposals": 0,
+      "scopeCount": 2
+    },
+    {
+      "i": 2,
+      "menuCount": 313,
+      "liveFeedback": 44,
+      "counters": {
+        "acquisition": {
+          "no-existing-scope": 2,
+          "no-current-need": 36,
+          "priority-or-scope": 57,
+          "not-compatible-incumbent": 160,
+          "source-not-visible-feasible": 16,
+          "already-tried-source": 18,
+          "no-relevant-conditional-path": 9,
+          "preserve-known-success": 13,
+          "no-near-tie": 2
+        },
+        "continuation": {
+          "no-existing-scope": 2,
+          "no-current-need": 36,
+          "priority-or-scope": 57,
+          "not-compatible-incumbent": 153,
+          "not-held": 36,
+          "no-near-tie": 1,
+          "continuity-interrupted": 24,
+          "no-relevant-conditional-path": 4
+        }
+      },
+      "eligible": [],
+      "actualProposals": 0,
+      "scopeCount": 2
+    },
+    {
+      "i": 3,
+      "status": "not-yet-run"
+    }
+  ]
+}

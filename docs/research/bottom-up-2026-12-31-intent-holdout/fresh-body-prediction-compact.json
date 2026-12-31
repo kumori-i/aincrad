@@ -1,0 +1,287 @@
+{
+  "checks": 301,
+  "total": {
+    "liveFeedback": 99,
+    "finalRetainedMemory": 99,
+    "recognized": 167,
+    "accepted": 99,
+    "unqualified": 68,
+    "projectionFailures": 0,
+    "admittedQueries": 159,
+    "firstHalfLiveFeedback": 43,
+    "secondHalfLiveFeedback": 56,
+    "finalSharedVerified": 39,
+    "memoryBeyondFinalLedger": 60,
+    "supportedQueries": 9,
+    "secondHalfSupported": 9,
+    "path:no-matching-live-feedback": 9,
+    "follow:interruption-before-sample": 4,
+    "follow:swallowed-before-interruption": 5
+  },
+  "sites": [
+    {
+      "i": 0,
+      "stats": {
+        "liveFeedback": 0,
+        "finalRetainedMemory": 0,
+        "recognized": 0,
+        "accepted": 0,
+        "unqualified": 0,
+        "projectionFailures": 0,
+        "admittedQueries": 12
+      },
+      "queryCount": 0,
+      "inputHash": "83102d069cb23d63834b364c38a28bdd9b206d0667c9816f0b675352c7a3853e",
+      "scopedStats": {
+        "aster": {
+          "capturePeak": 899,
+          "contactPeak": 13,
+          "memoryPeak": 0,
+          "recognitions": 0,
+          "accepted": 0,
+          "unqualified": 0,
+          "projectionFailures": 0,
+          "records": 0,
+          "lastRecognition": 0
+        },
+        "mira": {
+          "capturePeak": 902,
+          "contactPeak": 12,
+          "memoryPeak": 0,
+          "recognitions": 0,
+          "accepted": 0,
+          "unqualified": 0,
+          "projectionFailures": 0,
+          "records": 0,
+          "lastRecognition": 0
+        }
+      },
+      "firstSupported": null,
+      "firstRelief": null
+    },
+    {
+      "i": 1,
+      "stats": {
+        "liveFeedback": 55,
+        "firstHalfLiveFeedback": 20,
+        "secondHalfLiveFeedback": 35,
+        "finalSharedVerified": 25,
+        "finalRetainedMemory": 55,
+        "recognized": 73,
+        "accepted": 55,
+        "unqualified": 18,
+        "projectionFailures": 0,
+        "memoryBeyondFinalLedger": 30,
+        "admittedQueries": 91,
+        "supportedQueries": 8,
+        "secondHalfSupported": 8,
+        "path:no-matching-live-feedback": 8,
+        "follow:interruption-before-sample": 4,
+        "follow:swallowed-before-interruption": 4
+      },
+      "queryCount": 8,
+      "inputHash": "83b7aff3b07ee9315be3659f01dc1d43e3f5c2b9839798bb864d177d12a7a092",
+      "scopedStats": {
+        "aster": {
+          "capturePeak": 821,
+          "contactPeak": 106,
+          "memoryPeak": 26,
+          "recognitions": 32,
+          "accepted": 26,
+          "unqualified": 6,
+          "projectionFailures": 0,
+          "records": 26,
+          "lastRecognition": 719
+        },
+        "mira": {
+          "capturePeak": 825,
+          "contactPeak": 128,
+          "memoryPeak": 29,
+          "recognitions": 41,
+          "accepted": 29,
+          "unqualified": 12,
+          "projectionFailures": 0,
+          "records": 29,
+          "lastRecognition": 680
+        }
+      },
+      "firstSupported": {
+        "t": 36069,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:743",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "at": 601.1499999997819
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "firstEvent": 429,
+        "physical": "custody-acquired",
+        "followThrough": "interruption-before-sample",
+        "sample": null,
+        "outcomes": [
+          {
+            "need": "thirst",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:722",
+                "recognitionEvent": 324,
+                "recognizedAt": 412.7833333332866
+              },
+              {
+                "sourceTarget": "object:727",
+                "recognitionEvent": 335,
+                "recognizedAt": 423.96666666660974
+              }
+            ],
+            "harms": [],
+            "status": "no-matching-live-feedback",
+            "evidence": []
+          }
+        ]
+      },
+      "firstRelief": null
+    },
+    {
+      "i": 2,
+      "stats": {
+        "liveFeedback": 44,
+        "firstHalfLiveFeedback": 23,
+        "secondHalfLiveFeedback": 21,
+        "finalRetainedMemory": 44,
+        "recognized": 94,
+        "accepted": 44,
+        "unqualified": 50,
+        "projectionFailures": 0,
+        "memoryBeyondFinalLedger": 30,
+        "finalSharedVerified": 14,
+        "admittedQueries": 56,
+        "supportedQueries": 1,
+        "secondHalfSupported": 1,
+        "path:no-matching-live-feedback": 1,
+        "follow:swallowed-before-interruption": 1
+      },
+      "queryCount": 1,
+      "inputHash": "16d31b33d06dcf5d87709a507946867a0c3687341e3e681c473712ff22f38611",
+      "scopedStats": {
+        "aster": {
+          "capturePeak": 806,
+          "contactPeak": 71,
+          "memoryPeak": 15,
+          "recognitions": 51,
+          "accepted": 15,
+          "unqualified": 36,
+          "projectionFailures": 0,
+          "records": 15,
+          "lastRecognition": 603
+        },
+        "mira": {
+          "capturePeak": 563,
+          "contactPeak": 72,
+          "memoryPeak": 29,
+          "recognitions": 43,
+          "accepted": 29,
+          "unqualified": 14,
+          "projectionFailures": 0,
+          "records": 29,
+          "lastRecognition": 520
+        }
+      },
+      "firstSupported": {
+        "t": 51209,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:737",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "at": 853.4833333328858
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "low",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "damp",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "empty",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "firstEvent": 463,
+        "physical": "custody-acquired",
+        "followThrough": "swallowed-before-interruption",
+        "sample": {
+          "t": 51528,
+          "type": "sample",
+          "code": "SWALLOWED"
+        },
+        "outcomes": [
+          {
+            "need": "thirst",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:727",
+                "recognitionEvent": 313,
+                "recognizedAt": 415.5499999999507
+              },
+              {
+                "sourceTarget": "object:732",
+                "recognitionEvent": 405,
+                "recognizedAt": 630.1999999997555
+              },
+              {
+                "sourceTarget": "object:722",
+                "recognitionEvent": 406,
+                "recognizedAt": 636.9166666664161
+              },
+              {
+                "sourceTarget": "object:724",
+                "recognitionEvent": 407,
+                "recognizedAt": 650.6499999997369
+              }
+            ],
+            "harms": [],
+            "status": "no-matching-live-feedback",
+            "evidence": []
+          }
+        ]
+      },
+      "firstRelief": null
+    }
+  ],
+  "rawHash": "911517a2b2813d9b6c6783c6f0b80153a84b915fab418b8d3d0ab07dd1f52487"
+}
