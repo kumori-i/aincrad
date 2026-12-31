@@ -1,0 +1,18 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';import {attest} from './active/native-prediction-port.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p)),hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const s=read('../native-local-contact/holdout/unified-unified-shadow-1.json'),j=read('active/unified-unified-shadow-1.json'),w=read('withheld/unified-unified-shadow-1.json');let checks=0;
+a.equal(j.seconds,900);a.equal(w.seconds,900);a.deepEqual(j.site,s.site);a.deepEqual(w.site,s.site);a.equal(j.proofDiagnostics.length,0);a.equal(w.proofDiagnostics.length,0);checks+=6;
+const p=s.proposals.find(x=>x.proposal.kind==='peer-inquiry'),q=j.proposals.find(x=>x.selected===x.proposal.index&&x.proposal.kind==='peer-inquiry');
+a(p&&q);a.equal(p.t,q.t);a.equal(p.actor,q.actor);a.deepEqual(p.proposal,q.proposal);a.deepEqual(p.base,q.base);a.deepEqual(q.actual,q.proposal.choice.action);a.equal(p.selected,0);a.equal(q.selected,q.proposal.index);a.equal(w.proposals.some(x=>x.selected===x.proposal.index&&x.proposal.kind==='peer-inquiry'),false);checks+=9;
+const actor=q.actor,t=q.t,filter=x=>(x.endTick??x.t??x.observedAt)<t;
+for(const f of ['decisions','rows','frames','menus','forecasts','chainReceipts','agencyOnsets','contacts','bodySamples','hypotheses','stateHypotheses','accepted']){a.deepEqual(s[f].filter(filter),j[f].filter(filter),f+' active prior');a.deepEqual(s[f].filter(filter),w[f].filter(filter),f+' withheld prior');checks+=2;}
+const allowed=w.decisions.find(d=>d.actor===actor&&d.t===t);a.deepEqual(allowed.action,p.actual);checks++;
+const o=q.proposal.proposal.hypothesis;a.equal(o.motor,null);a.equal(o.effect,'custody-observed');a.equal(o.provenance,'tentative-observation');a(o.t<t&&o.source!==q.actual.targetId&&o.peer!==actor);a.equal(o.cue,q.proposal.proposal.query.cue);checks+=5;
+a(q.priorOutcomes.every(r=>r.actor===actor&&r.at<q.at));a(!q.priorOutcomes.some(r=>r.cue===o.cue&&r.effect==='custody-acquired'));checks+=2;
+function paid(run,action){const c=run.contacts.find(c=>c.actorId===actor&&c.t===t);if(!c)return {effect:'unknown',reason:'no-exact-paid-contact'};
+ a.deepEqual(c.request,action);checks++;const r=attest(actor,c);return {effect:r?.effect??'unknown',proof:r??null,code:c.completion.result.code,paid:c.completion.result.durationSeconds,receipt:c.completion};}
+const control=paid(s,p.actual),active=paid(j,q.actual),withheld=paid(w,allowed.action),later=[];
+if(active.proof){const learned=active.proof;for(const f of j.forecasts){const x=f.query;if(f.t<=t||x.actor!==actor||x.session!==learned.session||x.scene!==learned.scene||x.epoch!==learned.epoch||x.target===learned.target||x.cue!==learned.cue||x.motor!==learned.motor||x.at<=learned.at)continue;
+ const c=j.contacts.find(c=>JSON.stringify(c.completion.token)===JSON.stringify(f.token)),effect=c?attest(actor,c)?.effect??'unknown':'unknown';later.push({t:f.t,target:x.target,forecast:f.prediction.hierarchical,actual:effect});}}
+const report={checks,first:{shadow:p,active:q,withheldAction:allowed.action,control,activePhysical:active,withheldPhysical:withheld},later,activeOffers:j.proposals.filter(x=>x.selected===x.proposal.index).length,trajectoryHash:hash({rows:j.rows,decisions:j.decisions,forecasts:j.forecasts})};
+fs.writeFileSync('peer-inquiry-holdout-results.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({checks,actor,t,old:p.actual,new:q.actual,control:control.effect,active:active.effect,withheld:withheld.effect,codes:[control.code,active.code,withheld.code],later,activeOffers:report.activeOffers},null,2));

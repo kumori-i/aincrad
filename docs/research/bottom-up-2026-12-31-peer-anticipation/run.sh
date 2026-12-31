@@ -239,3 +239,18 @@ node guards-peer-anticipation.mjs
 node audit-peer-anticipation.mjs 0
 node audit-peer-anticipation.mjs 1
 sha256sum -c "$social/expected.sha256"
+mkdir delayed
+cp "$social/delayed/"{PROTOCOL.md,delayed-social-memory.mjs,guards-delayed-social.mjs,peer-cue.mjs,freeze.sha256,audit-delayed-social.mjs,audit-freeze.sha256,REFUSAL-PROTOCOL.md,refusal-proof.mjs,delayed-refusal-memory.mjs,audit-delayed-refusal.mjs,guards-refusal.mjs,refusal-freeze.sha256} delayed/
+cd delayed
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c refusal-freeze.sha256
+node guards-delayed-social.mjs;node guards-refusal.mjs
+for i in 0 1;do
+ node audit-delayed-social.mjs "$i"
+ node audit-delayed-refusal.mjs "$i"
+ cmp "delayed-social-$i-results.json" "$social/delayed/delayed-social-$i-results.json"
+ cmp "delayed-refusal-$i-results.json" "$social/delayed/delayed-refusal-$i-results.json"
+done
+cp "$social/delayed/"{INQUIRY-PROTOCOL.md,audit-delayed-inquiry.mjs,peer-inquiry.mjs,outcome-predictor.mjs,general-specific.mjs,inquiry-freeze.sha256} .
+sha256sum -c inquiry-freeze.sha256
+node audit-delayed-inquiry.mjs
+cmp delayed-inquiry-results.json "$social/delayed/delayed-inquiry-results.json"

@@ -1,0 +1,53 @@
+{
+  "site": 0,
+  "checks": 0,
+  "counts": {
+    "rejected": 3,
+    "registered": 1
+  },
+  "stats": [
+    {
+      "scope": "[\"aster\",\"capture-1\",0,\"valley\"]",
+      "stats": {
+        "registered": 1,
+        "observed": 0,
+        "contradictions": 0,
+        "rejected:scope-or-ambiguous": 2,
+        "retired:own-intervention": 1,
+        "pending": 0
+      }
+    },
+    {
+      "scope": "[\"mira\",\"capture-2\",0,\"valley\"]",
+      "stats": {
+        "registered": 0,
+        "observed": 0,
+        "contradictions": 0,
+        "rejected:unavailable-own-or-duplicate": 1,
+        "pending": 0
+      }
+    }
+  ],
+  "registered": [
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 1,
+        "peer": "mira",
+        "source": "object:725",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "observed-nondetachment",
+        "queryT": 6255,
+        "queryAt": 104.24999999999537,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    }
+  ],
+  "results": [],
+  "hypotheses": []
+}

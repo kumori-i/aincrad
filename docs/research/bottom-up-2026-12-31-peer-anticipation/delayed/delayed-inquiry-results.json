@@ -1,0 +1,139 @@
+{
+  "sites": [
+    {
+      "site": 0,
+      "counts": {
+        "before:not-motor": 66,
+        "after:not-motor": 66,
+        "before:no-matching-peer-state": 26,
+        "after:no-matching-peer-state": 26,
+        "before:not-feasible": 26,
+        "after:not-feasible": 26,
+        "own-current-already-favors-custody": 1,
+        "menus-with-new-delayed-observation": 4
+      },
+      "updates": [
+        {
+          "actor": "aster",
+          "t": 6975,
+          "source": "object:725",
+          "original": "observed-nondetachment",
+          "observed": "custody-observed",
+          "current": "custody-acquired",
+          "probabilities": [
+            0.12000000000000002,
+            0.52,
+            0.36
+          ],
+          "specificEvents": [
+            50,
+            87
+          ]
+        }
+      ],
+      "offers": []
+    },
+    {
+      "site": 1,
+      "counts": {
+        "before:not-motor": 273,
+        "after:not-motor": 273,
+        "before:no-matching-peer-state": 117,
+        "after:no-matching-peer-state": 117,
+        "before:not-feasible": 60,
+        "after:not-feasible": 60,
+        "own-current-not-custody-top": 2,
+        "before:already-tried-target": 1,
+        "after:already-tried-target": 1,
+        "before:already-own-custody": 13,
+        "after:already-own-custody": 13,
+        "own-current-already-favors-custody": 3,
+        "menus-with-new-delayed-observation": 26,
+        "before:priority-or-scope": 6,
+        "after:priority-or-scope": 6,
+        "before:eligible": 1,
+        "after:eligible": 1
+      },
+      "updates": [
+        {
+          "actor": "mira",
+          "t": 4725,
+          "source": "object:724",
+          "original": null,
+          "observed": "custody-observed",
+          "current": "observed-nondetachment",
+          "probabilities": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "specificEvents": []
+        },
+        {
+          "actor": "mira",
+          "t": 6015,
+          "source": "object:726",
+          "original": null,
+          "observed": "custody-observed",
+          "current": "observed-nondetachment",
+          "probabilities": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "specificEvents": []
+        },
+        {
+          "actor": "mira",
+          "t": 17505,
+          "source": "object:728",
+          "original": "custody-acquired",
+          "observed": "custody-observed",
+          "current": "custody-acquired",
+          "probabilities": [
+            0.08333333333333333,
+            0.6666666666666666,
+            0.25
+          ],
+          "specificEvents": [
+            85,
+            102,
+            114
+          ]
+        },
+        {
+          "actor": "mira",
+          "t": 41805,
+          "source": "object:742",
+          "original": null,
+          "observed": "custody-observed",
+          "current": "custody-acquired",
+          "probabilities": [
+            0.0625,
+            0.625,
+            0.3125
+          ],
+          "specificEvents": []
+        },
+        {
+          "actor": "aster",
+          "t": 45615,
+          "source": "object:741",
+          "original": "custody-acquired",
+          "observed": "custody-observed",
+          "current": "custody-acquired",
+          "probabilities": [
+            0.044117647058823525,
+            0.6470588235294118,
+            0.3088235294117647
+          ],
+          "specificEvents": [
+            412
+          ]
+        }
+      ],
+      "offers": []
+    }
+  ],
+  "checks": 1184
+}

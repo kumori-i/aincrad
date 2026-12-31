@@ -1,0 +1,553 @@
+{
+  "site": 1,
+  "checks": 4,
+  "counts": {
+    "registered": 15,
+    "rejected": 14,
+    "original-receipt-corroborates": 4
+  },
+  "stats": [
+    {
+      "scope": "[\"aster\",\"capture-1\",0,\"valley\"]",
+      "stats": {
+        "registered": 8,
+        "observed": 1,
+        "contradictions": 0,
+        "rejected:scope-or-ambiguous": 4,
+        "retired:own-intervention": 2,
+        "retired:unqualified-disappearance": 3,
+        "retired:target-remained-visible": 2,
+        "pending": 0
+      }
+    },
+    {
+      "scope": "[\"mira\",\"capture-2\",0,\"valley\"]",
+      "stats": {
+        "registered": 7,
+        "observed": 3,
+        "contradictions": 0,
+        "retired:expired": 1,
+        "rejected:scope-or-ambiguous": 9,
+        "retired:own-intervention": 1,
+        "rejected:unavailable-own-or-duplicate": 1,
+        "retired:visibility-gap": 1,
+        "retired:target-remained-visible": 1,
+        "pending": 0
+      }
+    }
+  ],
+  "registered": [
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 1,
+        "peer": "aster",
+        "source": "object:724",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": null,
+        "queryT": 4635,
+        "queryAt": 77.2499999999969,
+        "disappearance": null
+      },
+      "ownActiveTargets": [
+        "object:613"
+      ]
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 2,
+        "peer": "aster",
+        "source": "object:726",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": null,
+        "queryT": 5940,
+        "queryAt": 98.99999999999567,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 3,
+        "peer": "aster",
+        "source": "object:728",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 7890,
+        "queryAt": 131.4999999999968,
+        "disappearance": null
+      },
+      "ownActiveTargets": [
+        "object:619"
+      ]
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 4,
+        "peer": "aster",
+        "source": "object:728",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 17340,
+        "queryAt": 289.0000000000658,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 6,
+        "peer": "aster",
+        "source": "object:731",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 19200,
+        "queryAt": 320.00000000003763,
+        "disappearance": null
+      },
+      "ownActiveTargets": [
+        "object:721"
+      ]
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 1,
+        "peer": "mira",
+        "source": "object:734",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "expected": "observed-nondetachment",
+        "queryT": 20025,
+        "queryAt": 333.7500000000251,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 2,
+        "peer": "mira",
+        "source": "object:733",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 23055,
+        "queryAt": 384.2499999999792,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 3,
+        "peer": "mira",
+        "source": "object:733",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 23490,
+        "queryAt": 391.4999999999726,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 4,
+        "peer": "mira",
+        "source": "object:729",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "expected": "observed-nondetachment",
+        "queryT": 26070,
+        "queryAt": 434.4999999999335,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 5,
+        "peer": "mira",
+        "source": "object:738",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 35595,
+        "queryAt": 593.2499999997891,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 7,
+        "peer": "aster",
+        "source": "object:742",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "expected": null,
+        "queryT": 41745,
+        "queryAt": 695.7499999996959,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 6,
+        "peer": "mira",
+        "source": "object:741",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "expected": null,
+        "queryT": 45360,
+        "queryAt": 755.9999999996411,
+        "disappearance": null
+      },
+      "ownActiveTargets": [
+        "object:744"
+      ]
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 7,
+        "peer": "mira",
+        "source": "object:741",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 45555,
+        "queryAt": 759.2499999996381,
+        "disappearance": null
+      },
+      "ownActiveTargets": [
+        "object:744"
+      ]
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 8,
+        "peer": "mira",
+        "source": "object:748",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "expected": "observed-nondetachment",
+        "queryT": 51825,
+        "queryAt": 863.7499999995431,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 8,
+        "peer": "aster",
+        "source": "object:745",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "expected": "observed-nondetachment",
+        "queryT": 62805,
+        "queryAt": 1046.7499999993768,
+        "disappearance": null
+      },
+      "ownActiveTargets": []
+    }
+  ],
+  "results": [
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 1,
+        "peer": "aster",
+        "source": "object:724",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": null,
+        "queryT": 4635,
+        "queryAt": 77.2499999999969,
+        "disappearance": {
+          "t": 4725,
+          "at": 78.74999999999682,
+          "lastVisible": 4710,
+          "position": {
+            "x": -6639.999996845135,
+            "y": 7917.929268508663
+          }
+        },
+        "t": 4725,
+        "at": 78.74999999999682,
+        "delayTicks": 0,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "uncertain": true,
+        "contradiction": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:724",
+        "event": 53,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 4712
+      },
+      "originalCorroborated": true
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 2,
+        "peer": "aster",
+        "source": "object:726",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "expected": null,
+        "queryT": 5940,
+        "queryAt": 98.99999999999567,
+        "disappearance": {
+          "t": 6015,
+          "at": 100.2499999999956,
+          "lastVisible": 6000,
+          "position": {
+            "x": -6639.999996845135,
+            "y": 7917.929268508663
+          }
+        },
+        "t": 6015,
+        "at": 100.2499999999956,
+        "delayTicks": 0,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "uncertain": true,
+        "contradiction": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:726",
+        "event": 65,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 6001
+      },
+      "originalCorroborated": true
+    },
+    {
+      "r": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 7,
+        "peer": "aster",
+        "source": "object:742",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "expected": null,
+        "queryT": 41745,
+        "queryAt": 695.7499999996959,
+        "disappearance": {
+          "t": 41805,
+          "at": 696.749999999695,
+          "lastVisible": 41790,
+          "position": {
+            "x": -6319.998886111798,
+            "y": 7121.171555666241
+          }
+        },
+        "t": 41805,
+        "at": 696.749999999695,
+        "delayTicks": 0,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "uncertain": true,
+        "contradiction": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:742",
+        "event": 412,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 41799
+      },
+      "originalCorroborated": true
+    },
+    {
+      "r": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": 7,
+        "peer": "mira",
+        "source": "object:741",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "expected": "custody-acquired",
+        "queryT": 45555,
+        "queryAt": 759.2499999996381,
+        "disappearance": {
+          "t": 45615,
+          "at": 760.2499999996372,
+          "lastVisible": 45600,
+          "position": {
+            "x": -6320.0648976873,
+            "y": 7122.525574419506
+          }
+        },
+        "t": 45615,
+        "at": 760.2499999996372,
+        "delayTicks": 0,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "uncertain": true,
+        "contradiction": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:741",
+        "event": 506,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 45615
+      },
+      "originalCorroborated": true
+    }
+  ],
+  "hypotheses": [
+    {
+      "reason": "visible-custody-transition",
+      "observer": "mira",
+      "peer": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "t": 4725,
+      "at": 78.74999999999682,
+      "source": "object:724",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "effect": "custody-observed",
+      "provenance": "tentative-observation",
+      "motor": null,
+      "delayed": true
+    },
+    {
+      "reason": "visible-custody-transition",
+      "observer": "mira",
+      "peer": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "t": 6015,
+      "at": 100.2499999999956,
+      "source": "object:726",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "effect": "custody-observed",
+      "provenance": "tentative-observation",
+      "motor": null,
+      "delayed": true
+    },
+    {
+      "reason": "visible-custody-transition",
+      "observer": "mira",
+      "peer": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "t": 41805,
+      "at": 696.749999999695,
+      "source": "object:742",
+      "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "effect": "custody-observed",
+      "provenance": "tentative-observation",
+      "motor": null,
+      "delayed": true
+    },
+    {
+      "reason": "visible-custody-transition",
+      "observer": "aster",
+      "peer": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "t": 45615,
+      "at": 760.2499999996372,
+      "source": "object:741",
+      "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "effect": "custody-observed",
+      "provenance": "tentative-observation",
+      "motor": null,
+      "delayed": true
+    }
+  ]
+}
