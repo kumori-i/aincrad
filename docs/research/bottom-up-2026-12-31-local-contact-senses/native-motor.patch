@@ -1,0 +1,26 @@
+--- ../native-agency-fresh/shadow/motor-presentation.mjs	2026-12-31 16:06:08.133683743 -0600
++++ native/motor-presentation.mjs	2026-12-31 16:58:47.194413531 -0600
+@@ -1,3 +1,4 @@
++import {localContactPose,observeLocalContact} from './local-contact-pose.mjs';
+ import {discoveryActionPaidSeconds} from './source/src/discovery-actions.js';
+ import {lookupEcologyObject} from './source/src/ecology.js';
+ import {DISCOVERY_RULES} from './source/src/discovery-config.js';
+@@ -36,3 +37,18 @@
+  if(!self&&g.hands.some(h=>dist(h,g.body)>23))return {visibility:'unknown'};
+  return {visibility:'pose',geometry:structuredClone(g)};
+ }
++
++// Direction-free physical presentation; no direction or action label leaves
++// this host projection. A separate numeric channel, never replacing sceneMotor.
++export function sceneLocalContact(n,ecology){
++ if(!awake(n)||!point(n.position))return null;
++ const a=n.active;if(a?.kind!=='interaction'||!Object.hasOwn(curves,a.request?.type))return null;
++ const paid=discoveryActionPaidSeconds(n,a);
++ if(!Number.isFinite(paid)||paid<=0||paid!==a.worked||!Number.isFinite(a.seconds)||paid>=a.seconds||a.startScene!==n.scene||!point(a.startPosition)||dist(a.startPosition,n.position)>1e-8)return null;
++ const physical=lookupEcologyObject(ecology,a.request.targetId);
++ if(!physical||physical.heldBy||physical.scene!==n.scene||!point(physical.position)||!actorLineOfSight(n,n.position,physical.position))return null;
++ return localContactPose(n.position,physical.position,interpolate(paid/a.seconds,curves[a.request.type]));
++}
++export function projectLocalContact(viewer,actor,pose,range,canSee,{mask=false,self=false}={}){
++ return observeLocalContact({id:viewer.id,scene:viewer.scene,awake:awake(viewer),position:viewer.position},{id:actor.id,scene:actor.scene,awake:awake(actor),position:actor.position},pose,range,canSee,{mask,self});
++}
