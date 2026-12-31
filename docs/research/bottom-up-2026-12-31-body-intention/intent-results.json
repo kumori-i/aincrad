@@ -1,0 +1,881 @@
+{
+  "checks": 91,
+  "withheldExact": true,
+  "intention": {
+    "t": 51268,
+    "actor": "mira",
+    "intention": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sourceTarget": "object:748",
+      "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "firstMotor": "grasp",
+      "firstEvent": 599,
+      "outputTarget": "object:748",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "acquiredAt": 854.4666666662182,
+      "completedTick": 51268,
+      "formedAt": 854.4666666662182,
+      "paths": [
+        {
+          "need": "energy",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "supports": [
+            {
+              "sourceTarget": "object:746",
+              "recognitionEvent": 546,
+              "recognizedAt": 724.3333333330032
+            },
+            {
+              "sourceTarget": "object:747",
+              "recognitionEvent": 558,
+              "recognizedAt": 746.6333333329829
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "divergence": {
+    "t": 51308,
+    "actor": "mira",
+    "base": {
+      "type": "strike",
+      "targetId": "object:267"
+    },
+    "choice": {
+      "type": "sample",
+      "targetId": "object:748"
+    },
+    "gap": 0.2580695995129645,
+    "assessment": {
+      "needs": [
+        "energy"
+      ],
+      "adverse": false,
+      "support": [
+        {
+          "need": "energy",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "supports": [
+            {
+              "sourceTarget": "object:746",
+              "recognitionEvent": 546,
+              "recognizedAt": 724.3333333330032
+            },
+            {
+              "sourceTarget": "object:747",
+              "recognitionEvent": 558,
+              "recognizedAt": 746.6333333329829
+            }
+          ]
+        }
+      ],
+      "eligible": true
+    }
+  },
+  "prior": {
+    "custody": {
+      "t": 51156,
+      "endTick": 51268,
+      "event": 599
+    },
+    "samples": [
+      {
+        "t": 55657,
+        "at": 927.6166666661517,
+        "event": 664,
+        "ingestionId": "ingestion:112",
+        "paid": 2.1084625484932578
+      }
+    ],
+    "endpoints": [],
+    "energy": null,
+    "feedback": [],
+    "actions": [
+      {
+        "t": 51308,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 51505,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 51700,
+        "need": "understanding",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 51850,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 52130,
+        "need": "understanding",
+        "action": {
+          "type": "catch",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 52170,
+        "need": "understanding",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 52277,
+        "need": "understanding",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 52427,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 52621,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 52790,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:748"
+        }
+      },
+      {
+        "t": 53066,
+        "need": "understanding",
+        "action": {
+          "type": "catch",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 53106,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:748"
+        }
+      },
+      {
+        "t": 53299,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 53575,
+        "need": "water",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -13520,
+            "y": 3200
+          }
+        }
+      },
+      {
+        "t": 53735,
+        "need": "water",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -13975.01179856682,
+            "y": 3758.3092895784753
+          },
+          "duration": 0.75
+        }
+      },
+      {
+        "t": 53782,
+        "need": "water",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -13520,
+            "y": 3200
+          }
+        }
+      },
+      {
+        "t": 54259,
+        "need": "water",
+        "action": {
+          "type": "fill_flask",
+          "sourceId": "ozark-water:-169:40"
+        }
+      },
+      {
+        "t": 54299,
+        "need": "water",
+        "action": {
+          "type": "drink"
+        }
+      },
+      {
+        "t": 54339,
+        "need": "understanding",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54445,
+        "need": "understanding",
+        "action": {
+          "type": "release",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54539,
+        "need": "understanding",
+        "action": {
+          "type": "catch",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54579,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54852,
+        "need": "food",
+        "action": {
+          "type": "sample",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 55020,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 55212,
+        "need": "understanding",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 55362,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 55530,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:748"
+        }
+      }
+    ],
+    "proposals": [
+      {
+        "t": 51156,
+        "actor": "mira",
+        "kind": "acquisition",
+        "base": {
+          "type": "pull",
+          "targetId": "object:748"
+        },
+        "choice": {
+          "type": "grasp",
+          "targetId": "object:748"
+        },
+        "support": [
+          {
+            "need": "energy",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "supports": [
+              {
+                "sourceTarget": "object:746",
+                "recognitionEvent": 546,
+                "recognizedAt": 724.3333333330032
+              },
+              {
+                "sourceTarget": "object:747",
+                "recognitionEvent": 558,
+                "recognizedAt": 746.6333333329829
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "withheld": {
+    "custody": {
+      "t": 51156,
+      "endTick": 51268,
+      "event": 599
+    },
+    "samples": [
+      {
+        "t": 55657,
+        "at": 927.6166666661517,
+        "event": 664,
+        "ingestionId": "ingestion:112",
+        "paid": 2.1084625484932578
+      }
+    ],
+    "endpoints": [],
+    "energy": null,
+    "feedback": [],
+    "actions": [
+      {
+        "t": 51308,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 51505,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 51700,
+        "need": "understanding",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 51850,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 52130,
+        "need": "understanding",
+        "action": {
+          "type": "catch",
+          "targetId": "object:267"
+        }
+      },
+      {
+        "t": 52170,
+        "need": "understanding",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 52277,
+        "need": "understanding",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 52427,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 52621,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 52790,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:748"
+        }
+      },
+      {
+        "t": 53066,
+        "need": "understanding",
+        "action": {
+          "type": "catch",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 53106,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:748"
+        }
+      },
+      {
+        "t": 53299,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:266"
+        }
+      },
+      {
+        "t": 53575,
+        "need": "water",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -13520,
+            "y": 3200
+          }
+        }
+      },
+      {
+        "t": 53735,
+        "need": "water",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -13975.01179856682,
+            "y": 3758.3092895784753
+          },
+          "duration": 0.75
+        }
+      },
+      {
+        "t": 53782,
+        "need": "water",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -13520,
+            "y": 3200
+          }
+        }
+      },
+      {
+        "t": 54259,
+        "need": "water",
+        "action": {
+          "type": "fill_flask",
+          "sourceId": "ozark-water:-169:40"
+        }
+      },
+      {
+        "t": 54299,
+        "need": "water",
+        "action": {
+          "type": "drink"
+        }
+      },
+      {
+        "t": 54339,
+        "need": "understanding",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54445,
+        "need": "understanding",
+        "action": {
+          "type": "release",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54539,
+        "need": "understanding",
+        "action": {
+          "type": "catch",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54579,
+        "need": "understanding",
+        "action": {
+          "type": "pull",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 54852,
+        "need": "food",
+        "action": {
+          "type": "sample",
+          "targetId": "object:749"
+        }
+      },
+      {
+        "t": 55020,
+        "need": "understanding",
+        "action": {
+          "type": "strike",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 55212,
+        "need": "understanding",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 55362,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:750"
+        }
+      },
+      {
+        "t": 55530,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:748"
+        }
+      }
+    ],
+    "proposals": [
+      {
+        "t": 51156,
+        "actor": "mira",
+        "kind": "acquisition",
+        "base": {
+          "type": "pull",
+          "targetId": "object:748"
+        },
+        "choice": {
+          "type": "grasp",
+          "targetId": "object:748"
+        },
+        "support": [
+          {
+            "need": "energy",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "supports": [
+              {
+                "sourceTarget": "object:746",
+                "recognitionEvent": 546,
+                "recognizedAt": 724.3333333330032
+              },
+              {
+                "sourceTarget": "object:747",
+                "recognitionEvent": 558,
+                "recognizedAt": 746.6333333329829
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "active": {
+    "custody": {
+      "t": 51156,
+      "endTick": 51268,
+      "event": 599
+    },
+    "samples": [
+      {
+        "t": 51437,
+        "at": 857.2833333328823,
+        "event": 601,
+        "ingestionId": "ingestion:105",
+        "paid": 2.138153071097665
+      },
+      {
+        "t": 53610,
+        "at": 893.499999999516,
+        "event": 630,
+        "ingestionId": "ingestion:107",
+        "paid": 2.127757473150792
+      }
+    ],
+    "endpoints": [
+      {
+        "id": "feedback:106",
+        "at": 890.4499999995188,
+        "objectId": "object:748",
+        "actionId": 601,
+        "ingestionId": "ingestion:105",
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 627
+      },
+      {
+        "id": "feedback:108",
+        "at": 896.6666666661798,
+        "objectId": "object:748",
+        "actionId": 601,
+        "ingestionId": "ingestion:105",
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 632
+      }
+    ],
+    "energy": {
+      "id": "feedback:106",
+      "at": 890.4499999995188,
+      "objectId": "object:748",
+      "actionId": 601,
+      "ingestionId": "ingestion:105",
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none",
+      "source": "experienced",
+      "proofEventId": 627
+    },
+    "feedback": [
+      {
+        "t": 53427,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:748",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 599,
+        "acquiredAt": 854.4666666662182,
+        "outputTarget": "object:748",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 601,
+        "sampledAt": 857.2833333328823,
+        "ingestionId": "ingestion:105",
+        "feedbackId": "feedback:106",
+        "recognitionEvent": 627,
+        "recognizedAt": 890.4499999995188,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "t": 53800,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:748",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 599,
+        "acquiredAt": 854.4666666662182,
+        "outputTarget": "object:748",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 601,
+        "sampledAt": 857.2833333328823,
+        "ingestionId": "ingestion:105",
+        "feedbackId": "feedback:108",
+        "recognitionEvent": 632,
+        "recognizedAt": 896.6666666661798,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "actions": [
+      {
+        "t": 51308,
+        "need": "understanding",
+        "action": {
+          "type": "sample",
+          "targetId": "object:748"
+        }
+      }
+    ],
+    "proposals": [
+      {
+        "t": 51156,
+        "actor": "mira",
+        "kind": "acquisition",
+        "base": {
+          "type": "pull",
+          "targetId": "object:748"
+        },
+        "choice": {
+          "type": "grasp",
+          "targetId": "object:748"
+        },
+        "support": [
+          {
+            "need": "energy",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "supports": [
+              {
+                "sourceTarget": "object:746",
+                "recognitionEvent": 546,
+                "recognizedAt": 724.3333333330032
+              },
+              {
+                "sourceTarget": "object:747",
+                "recognitionEvent": 558,
+                "recognizedAt": 746.6333333329829
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": 51308,
+        "actor": "mira",
+        "kind": "intention",
+        "base": {
+          "type": "strike",
+          "targetId": "object:267"
+        },
+        "choice": {
+          "type": "sample",
+          "targetId": "object:748"
+        },
+        "support": [
+          {
+            "need": "energy",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "supports": [
+              {
+                "sourceTarget": "object:746",
+                "recognitionEvent": 546,
+                "recognizedAt": 724.3333333330032
+              },
+              {
+                "sourceTarget": "object:747",
+                "recognitionEvent": 558,
+                "recognizedAt": 746.6333333329829
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "shadow": {
+    "samples": [
+      {
+        "t": 54581,
+        "at": 909.6833333328346,
+        "event": 647,
+        "ingestionId": "ingestion:107",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 56721,
+        "at": 945.3499999994689,
+        "event": 680,
+        "ingestionId": "ingestion:116",
+        "paid": 2.0995149744206762
+      }
+    ],
+    "energy": {
+      "id": "feedback:115",
+      "at": 942.8499999994712,
+      "objectId": "object:748",
+      "actionId": 647,
+      "ingestionId": "ingestion:107",
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none",
+      "source": "experienced",
+      "proofEventId": 678
+    }
+  },
+  "hashes": {
+    "active": "6667834ab758a01ac734afa090b7d623554492a794dd166b48ae2cc4b974c9d5",
+    "withheld": "44b12782f98f08115e0c0e092021b232af566fc72dd3807b0fd233e7ee335eaa",
+    "prior": "44b12782f98f08115e0c0e092021b232af566fc72dd3807b0fd233e7ee335eaa"
+  },
+  "delta": {
+    "sampleSecondsEarlierVsPrior": 70.33333333333333,
+    "sampleSecondsEarlierVsShadow": 52.4,
+    "energySecondsEarlierVsShadow": 52.39999999995234,
+    "priorEnergyRecognized": false
+  }
+}

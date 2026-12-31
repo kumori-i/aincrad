@@ -447,6 +447,29 @@
       "scope": "Authored appraisal of individually learned conditional relief for current needs; demonstrated earlier sampling and recognized relief in one matched native continuation, not globally beneficial acquisition or learned appraisal itself."
     },
     {
+      "id": "conditional-body-intention",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-body-intention/body-intention.mjs",
+        "docs/research/bottom-up-2026-12-31-body-intention/intent-opportunity.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "capabilities": [
+        "conditional-body-intention"
+      ],
+      "parameters": {
+        "maxSeconds": 60,
+        "nearTie": 1.5
+      },
+      "scope": "Native research-only temporary intention retains personally learned conditional relief path following certified anticipated acquisition. Existing optional follow-through, scope, need and continuity guards; host interruption semantics are not yet portable. One matched calibration, no generalization."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],
