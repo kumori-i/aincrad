@@ -1,0 +1,252 @@
+{
+  "native": {
+    "checks": 1074,
+    "sites": [
+      {
+        "site": 0,
+        "counts": {
+          "exact-native-forecast": 52,
+          "equal": 40,
+          "accepted": 40,
+          "unscored": 12
+        },
+        "metrics": {
+          "all:recent": {
+            "n": 40,
+            "brier": 0.1659573191255669
+          },
+          "all:consolidated": {
+            "n": 40,
+            "brier": 0.1659573191255669
+          },
+          "all:reliable": {
+            "n": 40,
+            "brier": 0.1659573191255669
+          },
+          "before-archive:recent": {
+            "n": 40,
+            "brier": 0.1659573191255669
+          },
+          "before-archive:consolidated": {
+            "n": 40,
+            "brier": 0.1659573191255669
+          },
+          "before-archive:reliable": {
+            "n": 40,
+            "brier": 0.1659573191255669
+          }
+        },
+        "mem": [
+          {
+            "actor": "aster",
+            "stats": {
+              "recent": 17,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0
+            },
+            "archiveBytes": 2,
+            "rawEquivalentBytes": 2,
+            "rawRecentBytes": 5116,
+            "totalCompactBytes": 5118,
+            "totalRawEquivalentBytes": 5116
+          },
+          {
+            "actor": "mira",
+            "stats": {
+              "recent": 23,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0
+            },
+            "archiveBytes": 2,
+            "rawEquivalentBytes": 2,
+            "rawRecentBytes": 6870,
+            "totalCompactBytes": 6872,
+            "totalRawEquivalentBytes": 6870
+          }
+        ],
+        "archiveInfluenced": 0
+      },
+      {
+        "site": 1,
+        "counts": {
+          "exact-native-forecast": 192,
+          "equal": 132,
+          "accepted": 174,
+          "unscored": 18,
+          "worsened": 3,
+          "improved": 39
+        },
+        "metrics": {
+          "all:recent": {
+            "n": 174,
+            "brier": 0.07918745476090984
+          },
+          "all:consolidated": {
+            "n": 174,
+            "brier": 0.07596579582821034
+          },
+          "all:reliable": {
+            "n": 174,
+            "brier": 0.0791114353672991
+          },
+          "before-archive:recent": {
+            "n": 130,
+            "brier": 0.08603025821607467
+          },
+          "before-archive:consolidated": {
+            "n": 130,
+            "brier": 0.08603025821607467
+          },
+          "before-archive:reliable": {
+            "n": 130,
+            "brier": 0.08603025821607467
+          },
+          "after-archive:recent": {
+            "n": 44,
+            "brier": 0.05897008091610474
+          },
+          "after-archive:consolidated": {
+            "n": 44,
+            "brier": 0.04622988422770209
+          },
+          "after-archive:reliable": {
+            "n": 44,
+            "brier": 0.058669458768644094
+          },
+          "archive-influences:recent": {
+            "n": 42,
+            "brier": 0.06045871590234337
+          },
+          "archive-influences:consolidated": {
+            "n": 42,
+            "brier": 0.04711184318115963
+          },
+          "archive-influences:reliable": {
+            "n": 42,
+            "brier": 0.060143778414527456
+          }
+        },
+        "mem": [
+          {
+            "actor": "aster",
+            "stats": {
+              "recent": 64,
+              "archived": 18,
+              "evictions": 18,
+              "overwrites": 0,
+              "dropped": 0
+            },
+            "archiveBytes": 2419,
+            "rawEquivalentBytes": 5442,
+            "rawRecentBytes": 19328,
+            "totalCompactBytes": 21747,
+            "totalRawEquivalentBytes": 24769
+          },
+          {
+            "actor": "mira",
+            "stats": {
+              "recent": 64,
+              "archived": 20,
+              "evictions": 20,
+              "overwrites": 0,
+              "dropped": 0
+            },
+            "archiveBytes": 2624,
+            "rawEquivalentBytes": 5962,
+            "rawRecentBytes": 19268,
+            "totalCompactBytes": 21892,
+            "totalRawEquivalentBytes": 25229
+          }
+        ],
+        "archiveInfluenced": 42
+      }
+    ]
+  },
+  "stress": {
+    "checks": 192,
+    "metrics": {
+      "initial:recent": {
+        "n": 96,
+        "brier": 0.009070905296089995
+      },
+      "initial:archive": {
+        "n": 96,
+        "brier": 0.009018325072964817
+      },
+      "initial:reliable": {
+        "n": 96,
+        "brier": 0.009068957119117631
+      },
+      "first16-after-reversal:recent": {
+        "n": 16,
+        "brier": 0.7541211851191802
+      },
+      "first16-after-reversal:archive": {
+        "n": 16,
+        "brier": 0.8428646018608077
+      },
+      "first16-after-reversal:reliable": {
+        "n": 16,
+        "brier": 0.754166893035386
+      },
+      "later-after-reversal:recent": {
+        "n": 80,
+        "brier": 0.11620628202272229
+      },
+      "later-after-reversal:archive": {
+        "n": 80,
+        "brier": 0.42685345096950444
+      },
+      "later-after-reversal:reliable": {
+        "n": 80,
+        "brier": 0.11620628202272229
+      }
+    },
+    "weights": [
+      {
+        "i": 65,
+        "w": 0
+      },
+      {
+        "i": 80,
+        "w": 0.024342279196224448
+      },
+      {
+        "i": 96,
+        "w": 0.050365291962115366
+      },
+      {
+        "i": 97,
+        "w": 0.051677395185656616
+      },
+      {
+        "i": 100,
+        "w": 0
+      },
+      {
+        "i": 104,
+        "w": 0
+      },
+      {
+        "i": 112,
+        "w": 0
+      },
+      {
+        "i": 120,
+        "w": 0
+      },
+      {
+        "i": 160,
+        "w": 0
+      },
+      {
+        "i": 192,
+        "w": 0
+      }
+    ]
+  }
+}

@@ -250,3 +250,10 @@ patch --batch live/native-genome-port.mjs < native-consolidation-port.patch
 sha256sum -c live-freeze.sha256
 (cd live;node consolidation-run.mjs 1 unified-shadow unified 900 shadow)
 node audit-live-consolidation.mjs
+cd "$lab/native-memory-consolidation"
+mkdir adaptive
+cp "$consolidation/adaptive/"{PROTOCOL.md,reliable-consolidation.mjs,stress-reversal.mjs,audit-reliable-native.mjs,consolidating-predictor.mjs,general-specific.mjs,outcome-predictor.mjs,freeze.sha256} adaptive/
+cd adaptive;sha256sum -c freeze.sha256
+node stress-reversal.mjs
+node audit-reliable-native.mjs
+sha256sum -c "$consolidation/adaptive/expected.sha256"
