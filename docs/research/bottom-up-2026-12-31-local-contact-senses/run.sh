@@ -179,3 +179,12 @@ node guards-access-context.mjs
 node audit-access-context.mjs
 cmp access-context-results.json "$local/access-forecast/access-context-results.json"
 node audit-access-context.mjs ../holdout/unified-unified-shadow-1.json access-context-holdout-results.json
+cd "$lab/native-local-contact"
+mkdir prefix
+cp "$local/prefix/"{PROTOCOL.md,prefix-memory.mjs,guards-prefix.mjs,audit-prefix.mjs,radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,freeze.sha256,audit-freeze.sha256} prefix/
+cd prefix
+sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
+node guards-prefix.mjs
+node audit-prefix.mjs
+sha256sum -c "$local/prefix/expected.sha256"
+node audit-prefix.mjs ../holdout/unified-unified-shadow-1.json prefix-holdout-results.json
