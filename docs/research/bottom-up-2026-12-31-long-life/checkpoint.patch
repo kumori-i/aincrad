@@ -1,0 +1,11 @@
+--- long-run.mjs	2026-12-31 14:13:41.866649496 -0600
++++ checkpoint-run.mjs	2026-12-31 14:31:08.441339784 -0600
+@@ -150,6 +150,8 @@
+   }
+   if(t%3600===0)console.error(mode,Math.round(t/60),'sim seconds');
+   if(t%600===0)for(const n of s.agents)bodySamples.push({t,actor:n.id,epoch:n.epoch,lifecycle:n.lifecycle,body:bodySignals(n),physiology:structuredClone(n.physiology),position:{...n.position}});
++  // Read-only audit snapshots: never used for resuming a world or supplying acquired knowledge.
++  if([57600,86400].includes(t))w(panel+'-'+mode+'-'+i+'-prefix-'+(t/60)+'.json',JSON.stringify({site,seconds:t/60,contacts,rows,accepted,menus,decisions,proofDiagnostics,frames,menuBodies,hypotheses,stateHypotheses,proposals,forecasts,bodySamples,chainReceipts,chainQueries,chainEnded,intentionEvents,scopeTransitions,waterEndpoints,waterFeedback,learnerStats:Object.fromEntries([...learners].map(([actor,l])=>[actor,l.stats()])),chainStats:Object.fromEntries([...chain].map(([actor,l])=>[actor,{stats:l.stats(),records:l.inspect()}]))}));
+  }
+  for(const m of inFlight.values())moves.push({...m,outcome:{reason:'horizon-censored'}});
+  w(panel+'-'+mode+'-'+i+'.json',JSON.stringify({site,seconds,contacts,rows,final:s.agents.map(n=>({id:n.id,epoch:n.epoch,elapsed:n.elapsed,position:n.position,physiology:n.physiology,inventory:n.inventory,discovery:n.discovery,experience:n.memory.experience})),accepted,menus,decisions,moves,proofDiagnostics,frames,menuBodies,hypotheses,stateHypotheses,proposals,forecasts,bodySamples,chainReceipts,chainQueries,chainEnded,intentionEvents,scopeTransitions,waterEndpoints,waterFeedback,chainStats:Object.fromEntries([...chain].map(([actor,l])=>[actor,{stats:l.stats(),records:l.inspect()}])),learnerStats:Object.fromEntries([...learners].map(([actor,l])=>[actor,l.stats()]))},null,2)+'\n');
