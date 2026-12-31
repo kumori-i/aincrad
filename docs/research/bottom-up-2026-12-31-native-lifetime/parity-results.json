@@ -1,0 +1,52 @@
+{
+  "physicalParity": true,
+  "fields": [
+    "site",
+    "seconds",
+    "contacts",
+    "rows",
+    "final",
+    "accepted",
+    "menus",
+    "moves",
+    "proofDiagnostics",
+    "frames",
+    "menuBodies",
+    "decisions"
+  ],
+  "optionalMenus": 101,
+  "shadowProposals": 5,
+  "contacts": 68,
+  "oldMotionHypotheses": 6,
+  "newMotionHypotheses": 6,
+  "learnerStats": {
+    "aster": {
+      "peaks": {
+        "own": 22,
+        "attempts": 53,
+        "contacts": 33,
+        "peer": 1,
+        "motion": 14
+      },
+      "own": 22,
+      "attempts": 53,
+      "contacts": 33,
+      "peer": 0,
+      "motion": 14
+    },
+    "mira": {
+      "peaks": {
+        "own": 22,
+        "attempts": 61,
+        "contacts": 35,
+        "peer": 2,
+        "motion": 13
+      },
+      "own": 22,
+      "attempts": 61,
+      "contacts": 35,
+      "peer": 2,
+      "motion": 13
+    }
+  }
+}

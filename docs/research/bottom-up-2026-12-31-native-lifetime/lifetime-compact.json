@@ -1,0 +1,1127 @@
+{
+  "sha256": "2ce13380b02ccb0cbb934c26b6f5233e1adaa8e4cca145ce8b525d6088b1a368",
+  "sites": 2,
+  "seconds": 480,
+  "summary": [
+    {
+      "i": 0,
+      "firstDivergence": {
+        "k": 30,
+        "t": 2713,
+        "a": {
+          "t": 2713,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 45.21666666666538,
+          "action": {
+            "type": "pull",
+            "targetId": "object:509"
+          },
+          "need": "understanding"
+        },
+        "b": {
+          "t": 2713,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 45.21666666666538,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:509"
+          },
+          "need": "understanding"
+        }
+      },
+      "peerDivergence": null,
+      "arms": {
+        "active": {
+          "forecasts": {
+            "count": 102,
+            "scored": 96,
+            "unknown": 6,
+            "logLoss": {
+              "hierarchical": 0.6075744638739554,
+              "motor": 0.6982732478199473,
+              "cueMotor": 0.790045818691146,
+              "uniform": 1.0986122886681082
+            },
+            "firstHalf": {
+              "scored": 62,
+              "hierarchical": 0.6592513937720739,
+              "motor": 0.7259239492578987
+            },
+            "secondHalf": {
+              "scored": 34,
+              "hierarchical": 0.5133400622950344,
+              "motor": 0.647851380491919
+            }
+          },
+          "mechanisms": {
+            "detach-reuse": {
+              "proposals": 2,
+              "applied": 2,
+              "results": {
+                "material-detached": 2
+              },
+              "competing": 0
+            },
+            "predictive-curiosity": {
+              "proposals": 3,
+              "applied": 3,
+              "results": {
+                "observed-nondetachment": 2,
+                "custody-acquired": 1
+              },
+              "competing": 0
+            },
+            "custody-reuse": {
+              "proposals": 1,
+              "applied": 1,
+              "results": {
+                "custody-acquired": 1
+              },
+              "competing": 0
+            }
+          },
+          "contactCounts": {
+            "mira": {
+              "observation-without-detachment": 27,
+              "observed-nondetachment": 28,
+              "material-detached": 11,
+              "custody-acquired": 5,
+              "unknown": 5
+            },
+            "aster": {
+              "material-detached": 11,
+              "observation-without-detachment": 31,
+              "observed-nondetachment": 32,
+              "unknown": 4,
+              "custody-acquired": 9
+            }
+          },
+          "distinct": {
+            "aster": 17,
+            "mira": 16
+          },
+          "beforeOwnPeer": {
+            "certified": 1,
+            "unverified": 0,
+            "all": 1
+          },
+          "stateHypotheses": 3,
+          "motionHypotheses": 8,
+          "body": {
+            "aster": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 48
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            },
+            "mira": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            }
+          },
+          "learnerStats": {
+            "aster": {
+              "peaks": {
+                "own": 52,
+                "attempts": 164,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 28
+              },
+              "own": 52,
+              "attempts": 164,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 28
+            },
+            "mira": {
+              "peaks": {
+                "own": 44,
+                "attempts": 160,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 29
+              },
+              "own": 44,
+              "attempts": 160,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 29
+            }
+          },
+          "proofErrors": 0,
+          "firstInterventions": {
+            "detach-reuse": {
+              "t": 2713,
+              "actor": "mira",
+              "mechanism": "detach-reuse",
+              "base": {
+                "type": "grasp",
+                "targetId": "object:509"
+              },
+              "action": {
+                "type": "pull",
+                "targetId": "object:509"
+              },
+              "effect": "material-detached",
+              "events": 6,
+              "competing": [
+                {
+                  "mechanism": "detach-reuse",
+                  "index": 1,
+                  "gap": 0.07480658637359738
+                }
+              ]
+            },
+            "predictive-curiosity": {
+              "t": 3267,
+              "actor": "mira",
+              "mechanism": "predictive-curiosity",
+              "base": {
+                "type": "strike",
+                "targetId": "object:509"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:509"
+              },
+              "effect": "observed-nondetachment",
+              "events": 7,
+              "competing": [
+                {
+                  "mechanism": "predictive-curiosity",
+                  "index": 2,
+                  "gap": 0.7467590617015958
+                }
+              ]
+            },
+            "custody-reuse": {
+              "t": 23570,
+              "actor": "aster",
+              "mechanism": "custody-reuse",
+              "base": {
+                "type": "pull",
+                "targetId": "object:736"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:736"
+              },
+              "effect": "custody-acquired",
+              "events": 47,
+              "competing": [
+                {
+                  "mechanism": "custody-reuse",
+                  "index": 2,
+                  "gap": 0.11085422663018107
+                },
+                {
+                  "mechanism": "predictive-curiosity",
+                  "index": 2,
+                  "gap": 0.11085422663018107
+                }
+              ]
+            }
+          }
+        },
+        "shadow": {
+          "forecasts": {
+            "count": 117,
+            "scored": 104,
+            "unknown": 13,
+            "logLoss": {
+              "hierarchical": 0.5544041124454954,
+              "motor": 0.6741236352854645,
+              "cueMotor": 0.7448272430191184,
+              "uniform": 1.0986122886681082
+            },
+            "firstHalf": {
+              "scored": 57,
+              "hierarchical": 0.6853528061988545,
+              "motor": 0.7489509331867187
+            },
+            "secondHalf": {
+              "scored": 47,
+              "hierarchical": 0.395593994489294,
+              "motor": 0.5833756357030929
+            }
+          },
+          "mechanisms": {
+            "detach-reuse": {
+              "proposals": 2,
+              "applied": 0,
+              "results": {},
+              "competing": 0
+            },
+            "predictive-curiosity": {
+              "proposals": 3,
+              "applied": 0,
+              "results": {},
+              "competing": 0
+            },
+            "custody-reuse": {
+              "proposals": 3,
+              "applied": 0,
+              "results": {},
+              "competing": 1
+            }
+          },
+          "contactCounts": {
+            "mira": {
+              "observation-without-detachment": 23,
+              "observed-nondetachment": 32,
+              "material-detached": 10,
+              "custody-acquired": 12,
+              "unknown": 7
+            },
+            "aster": {
+              "material-detached": 10,
+              "observation-without-detachment": 27,
+              "observed-nondetachment": 32,
+              "unknown": 9,
+              "custody-acquired": 8
+            }
+          },
+          "distinct": {
+            "aster": 16,
+            "mira": 19
+          },
+          "beforeOwnPeer": {
+            "certified": 1,
+            "unverified": 0,
+            "all": 1
+          },
+          "stateHypotheses": 3,
+          "motionHypotheses": 5,
+          "body": {
+            "aster": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 48
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            },
+            "mira": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            }
+          },
+          "learnerStats": {
+            "aster": {
+              "peaks": {
+                "own": 50,
+                "attempts": 151,
+                "contacts": 64,
+                "peer": 2,
+                "motion": 33
+              },
+              "own": 50,
+              "attempts": 151,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 33
+            },
+            "mira": {
+              "peaks": {
+                "own": 54,
+                "attempts": 175,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 29
+              },
+              "own": 54,
+              "attempts": 175,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 29
+            }
+          },
+          "proofErrors": 0,
+          "firstInterventions": {}
+        },
+        "peer-withheld": {
+          "forecasts": {
+            "count": 102,
+            "scored": 96,
+            "unknown": 6,
+            "logLoss": {
+              "hierarchical": 0.6075744638739554,
+              "motor": 0.6982732478199473,
+              "cueMotor": 0.790045818691146,
+              "uniform": 1.0986122886681082
+            },
+            "firstHalf": {
+              "scored": 62,
+              "hierarchical": 0.6592513937720739,
+              "motor": 0.7259239492578987
+            },
+            "secondHalf": {
+              "scored": 34,
+              "hierarchical": 0.5133400622950344,
+              "motor": 0.647851380491919
+            }
+          },
+          "mechanisms": {
+            "detach-reuse": {
+              "proposals": 2,
+              "applied": 2,
+              "results": {
+                "material-detached": 2
+              },
+              "competing": 0
+            },
+            "predictive-curiosity": {
+              "proposals": 3,
+              "applied": 3,
+              "results": {
+                "observed-nondetachment": 2,
+                "custody-acquired": 1
+              },
+              "competing": 0
+            },
+            "custody-reuse": {
+              "proposals": 1,
+              "applied": 1,
+              "results": {
+                "custody-acquired": 1
+              },
+              "competing": 0
+            }
+          },
+          "contactCounts": {
+            "mira": {
+              "observation-without-detachment": 27,
+              "observed-nondetachment": 28,
+              "material-detached": 11,
+              "custody-acquired": 5,
+              "unknown": 5
+            },
+            "aster": {
+              "material-detached": 11,
+              "observation-without-detachment": 31,
+              "observed-nondetachment": 32,
+              "unknown": 4,
+              "custody-acquired": 9
+            }
+          },
+          "distinct": {
+            "aster": 17,
+            "mira": 16
+          },
+          "beforeOwnPeer": {
+            "certified": 1,
+            "unverified": 0,
+            "all": 1
+          },
+          "stateHypotheses": 3,
+          "motionHypotheses": 8,
+          "body": {
+            "aster": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 48
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            },
+            "mira": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            }
+          },
+          "learnerStats": {
+            "aster": {
+              "peaks": {
+                "own": 52,
+                "attempts": 164,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 28
+              },
+              "own": 52,
+              "attempts": 164,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 28
+            },
+            "mira": {
+              "peaks": {
+                "own": 44,
+                "attempts": 160,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 29
+              },
+              "own": 44,
+              "attempts": 160,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 29
+            }
+          },
+          "proofErrors": 0,
+          "firstInterventions": {
+            "detach-reuse": {
+              "t": 2713,
+              "actor": "mira",
+              "mechanism": "detach-reuse",
+              "base": {
+                "type": "grasp",
+                "targetId": "object:509"
+              },
+              "action": {
+                "type": "pull",
+                "targetId": "object:509"
+              },
+              "effect": "material-detached",
+              "events": 6,
+              "competing": [
+                {
+                  "mechanism": "detach-reuse",
+                  "index": 1,
+                  "gap": 0.07480658637359738
+                }
+              ]
+            },
+            "predictive-curiosity": {
+              "t": 3267,
+              "actor": "mira",
+              "mechanism": "predictive-curiosity",
+              "base": {
+                "type": "strike",
+                "targetId": "object:509"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:509"
+              },
+              "effect": "observed-nondetachment",
+              "events": 7,
+              "competing": [
+                {
+                  "mechanism": "predictive-curiosity",
+                  "index": 2,
+                  "gap": 0.7467590617015958
+                }
+              ]
+            },
+            "custody-reuse": {
+              "t": 23570,
+              "actor": "aster",
+              "mechanism": "custody-reuse",
+              "base": {
+                "type": "pull",
+                "targetId": "object:736"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:736"
+              },
+              "effect": "custody-acquired",
+              "events": 47,
+              "competing": [
+                {
+                  "mechanism": "custody-reuse",
+                  "index": 2,
+                  "gap": 0.11085422663018107
+                },
+                {
+                  "mechanism": "predictive-curiosity",
+                  "index": 2,
+                  "gap": 0.11085422663018107
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "i": 1,
+      "firstDivergence": {
+        "k": 91,
+        "t": 8354,
+        "a": {
+          "t": 8354,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 139.23333333333628,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:728"
+          },
+          "need": "understanding"
+        },
+        "b": {
+          "t": 8354,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 139.23333333333628,
+          "action": {
+            "type": "pull",
+            "targetId": "object:728"
+          },
+          "need": "understanding"
+        }
+      },
+      "peerDivergence": null,
+      "arms": {
+        "active": {
+          "forecasts": {
+            "count": 122,
+            "scored": 112,
+            "unknown": 10,
+            "logLoss": {
+              "hierarchical": 0.5186240115718813,
+              "motor": 0.6350090366496033,
+              "cueMotor": 0.6546661284480252,
+              "uniform": 1.098612288668108
+            },
+            "firstHalf": {
+              "scored": 57,
+              "hierarchical": 0.6557396474909469,
+              "motor": 0.6990127539991984
+            },
+            "secondHalf": {
+              "scored": 55,
+              "hierarchical": 0.376522352528486,
+              "motor": 0.5686779113963863
+            }
+          },
+          "mechanisms": {
+            "predictive-curiosity": {
+              "proposals": 2,
+              "applied": 2,
+              "results": {
+                "custody-acquired": 2
+              },
+              "competing": 0
+            },
+            "custody-reuse": {
+              "proposals": 3,
+              "applied": 3,
+              "results": {
+                "custody-acquired": 3
+              },
+              "competing": 1
+            }
+          },
+          "contactCounts": {
+            "aster": {
+              "observation-without-detachment": 23,
+              "observed-nondetachment": 36,
+              "unknown": 7,
+              "material-detached": 9,
+              "custody-acquired": 12
+            },
+            "mira": {
+              "unknown": 9,
+              "observation-without-detachment": 22,
+              "material-detached": 8,
+              "observed-nondetachment": 37,
+              "custody-acquired": 10
+            }
+          },
+          "distinct": {
+            "aster": 20,
+            "mira": 18
+          },
+          "beforeOwnPeer": {
+            "certified": 0,
+            "unverified": 0,
+            "all": 0
+          },
+          "stateHypotheses": 1,
+          "motionHypotheses": 4,
+          "body": {
+            "aster": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            },
+            "mira": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            }
+          },
+          "learnerStats": {
+            "aster": {
+              "peaks": {
+                "own": 57,
+                "attempts": 171,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 28
+              },
+              "own": 57,
+              "attempts": 171,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 28
+            },
+            "mira": {
+              "peaks": {
+                "own": 55,
+                "attempts": 168,
+                "contacts": 64,
+                "peer": 0,
+                "motion": 35
+              },
+              "own": 55,
+              "attempts": 168,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 35
+            }
+          },
+          "proofErrors": 0,
+          "firstInterventions": {
+            "predictive-curiosity": {
+              "t": 8354,
+              "actor": "aster",
+              "mechanism": "predictive-curiosity",
+              "base": {
+                "type": "pull",
+                "targetId": "object:728"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:728"
+              },
+              "effect": "custody-acquired",
+              "events": 16,
+              "competing": [
+                {
+                  "mechanism": "predictive-curiosity",
+                  "index": 4,
+                  "gap": 1.2559584244154394
+                }
+              ]
+            },
+            "custody-reuse": {
+              "t": 16899,
+              "actor": "mira",
+              "mechanism": "custody-reuse",
+              "base": {
+                "type": "pull",
+                "targetId": "object:733"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:733"
+              },
+              "effect": "custody-acquired",
+              "events": 32,
+              "competing": [
+                {
+                  "mechanism": "custody-reuse",
+                  "index": 4,
+                  "gap": 1.149472979363054
+                }
+              ]
+            }
+          }
+        },
+        "shadow": {
+          "forecasts": {
+            "count": 111,
+            "scored": 94,
+            "unknown": 17,
+            "logLoss": {
+              "hierarchical": 0.5686595719222091,
+              "motor": 0.6874304341282846,
+              "cueMotor": 0.6862250553005825,
+              "uniform": 1.0986122886681082
+            },
+            "firstHalf": {
+              "scored": 49,
+              "hierarchical": 0.6994380359967466,
+              "motor": 0.7508832228890049
+            },
+            "secondHalf": {
+              "scored": 45,
+              "hierarchical": 0.4262563554854906,
+              "motor": 0.6183373974777229
+            }
+          },
+          "mechanisms": {
+            "predictive-curiosity": {
+              "proposals": 1,
+              "applied": 0,
+              "results": {},
+              "competing": 0
+            },
+            "custody-reuse": {
+              "proposals": 2,
+              "applied": 0,
+              "results": {},
+              "competing": 1
+            },
+            "detach-reuse": {
+              "proposals": 2,
+              "applied": 0,
+              "results": {},
+              "competing": 1
+            }
+          },
+          "contactCounts": {
+            "aster": {
+              "observation-without-detachment": 26,
+              "observed-nondetachment": 27,
+              "unknown": 10,
+              "material-detached": 9,
+              "custody-acquired": 8
+            },
+            "mira": {
+              "unknown": 10,
+              "observation-without-detachment": 27,
+              "material-detached": 10,
+              "observed-nondetachment": 28,
+              "custody-acquired": 12
+            }
+          },
+          "distinct": {
+            "aster": 17,
+            "mira": 18
+          },
+          "beforeOwnPeer": {
+            "certified": 0,
+            "unverified": 0,
+            "all": 0
+          },
+          "stateHypotheses": 0,
+          "motionHypotheses": 4,
+          "body": {
+            "aster": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            },
+            "mira": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 48
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            }
+          },
+          "learnerStats": {
+            "aster": {
+              "peaks": {
+                "own": 44,
+                "attempts": 167,
+                "contacts": 64,
+                "peer": 0,
+                "motion": 25
+              },
+              "own": 44,
+              "attempts": 167,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 25
+            },
+            "mira": {
+              "peaks": {
+                "own": 50,
+                "attempts": 172,
+                "contacts": 64,
+                "peer": 0,
+                "motion": 27
+              },
+              "own": 50,
+              "attempts": 172,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 27
+            }
+          },
+          "proofErrors": 0,
+          "firstInterventions": {}
+        },
+        "peer-withheld": {
+          "forecasts": {
+            "count": 122,
+            "scored": 112,
+            "unknown": 10,
+            "logLoss": {
+              "hierarchical": 0.5186240115718813,
+              "motor": 0.6350090366496033,
+              "cueMotor": 0.6546661284480252,
+              "uniform": 1.098612288668108
+            },
+            "firstHalf": {
+              "scored": 57,
+              "hierarchical": 0.6557396474909469,
+              "motor": 0.6990127539991984
+            },
+            "secondHalf": {
+              "scored": 55,
+              "hierarchical": 0.376522352528486,
+              "motor": 0.5686779113963863
+            }
+          },
+          "mechanisms": {
+            "predictive-curiosity": {
+              "proposals": 2,
+              "applied": 2,
+              "results": {
+                "custody-acquired": 2
+              },
+              "competing": 0
+            },
+            "custody-reuse": {
+              "proposals": 3,
+              "applied": 3,
+              "results": {
+                "custody-acquired": 3
+              },
+              "competing": 1
+            }
+          },
+          "contactCounts": {
+            "aster": {
+              "observation-without-detachment": 23,
+              "observed-nondetachment": 36,
+              "unknown": 7,
+              "material-detached": 9,
+              "custody-acquired": 12
+            },
+            "mira": {
+              "unknown": 9,
+              "observation-without-detachment": 22,
+              "material-detached": 8,
+              "observed-nondetachment": 37,
+              "custody-acquired": 10
+            }
+          },
+          "distinct": {
+            "aster": 20,
+            "mira": 18
+          },
+          "beforeOwnPeer": {
+            "certified": 0,
+            "unverified": 0,
+            "all": 0
+          },
+          "stateHypotheses": 1,
+          "motionHypotheses": 4,
+          "body": {
+            "aster": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            },
+            "mira": {
+              "lifecycle": {
+                "AWAKE": 48
+              },
+              "overall": {
+                "settled": 48
+              },
+              "thirst": {
+                "quenched": 47,
+                "dry mouth": 1
+              },
+              "hunger": {
+                "content": 48
+              },
+              "epochMax": 0
+            }
+          },
+          "learnerStats": {
+            "aster": {
+              "peaks": {
+                "own": 57,
+                "attempts": 171,
+                "contacts": 64,
+                "peer": 1,
+                "motion": 28
+              },
+              "own": 57,
+              "attempts": 171,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 28
+            },
+            "mira": {
+              "peaks": {
+                "own": 55,
+                "attempts": 168,
+                "contacts": 64,
+                "peer": 0,
+                "motion": 35
+              },
+              "own": 55,
+              "attempts": 168,
+              "contacts": 64,
+              "peer": 0,
+              "motion": 35
+            }
+          },
+          "proofErrors": 0,
+          "firstInterventions": {
+            "predictive-curiosity": {
+              "t": 8354,
+              "actor": "aster",
+              "mechanism": "predictive-curiosity",
+              "base": {
+                "type": "pull",
+                "targetId": "object:728"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:728"
+              },
+              "effect": "custody-acquired",
+              "events": 16,
+              "competing": [
+                {
+                  "mechanism": "predictive-curiosity",
+                  "index": 4,
+                  "gap": 1.2559584244154394
+                }
+              ]
+            },
+            "custody-reuse": {
+              "t": 16899,
+              "actor": "mira",
+              "mechanism": "custody-reuse",
+              "base": {
+                "type": "pull",
+                "targetId": "object:733"
+              },
+              "action": {
+                "type": "grasp",
+                "targetId": "object:733"
+              },
+              "effect": "custody-acquired",
+              "events": 32,
+              "competing": [
+                {
+                  "mechanism": "custody-reuse",
+                  "index": 4,
+                  "gap": 1.149472979363054
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

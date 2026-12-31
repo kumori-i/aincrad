@@ -1,0 +1,108 @@
+[
+  {
+    "i": 0,
+    "actor": "mira",
+    "t": 2713,
+    "peerPhysicalFullParity": true,
+    "active": {
+      "t": 2713,
+      "endTick": 3007,
+      "action": {
+        "type": "pull",
+        "targetId": "object:509"
+      },
+      "certified": true,
+      "effect": "material-detached",
+      "result": {
+        "ok": true,
+        "code": "piece_detached",
+        "durationSeconds": 4.890266205126607,
+        "materialId": "object:724"
+      }
+    },
+    "shadow": {
+      "t": 2713,
+      "endTick": 2860,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:509"
+      },
+      "certified": true,
+      "effect": "observed-nondetachment",
+      "result": {
+        "ok": false,
+        "code": "object_still_attached",
+        "durationSeconds": 2.4451331025633034
+      }
+    },
+    "withheld": {
+      "t": 2713,
+      "endTick": 3007,
+      "action": {
+        "type": "pull",
+        "targetId": "object:509"
+      },
+      "certified": true,
+      "effect": "material-detached",
+      "result": {
+        "ok": true,
+        "code": "piece_detached",
+        "durationSeconds": 4.890266205126607,
+        "materialId": "object:724"
+      }
+    }
+  },
+  {
+    "i": 1,
+    "actor": "aster",
+    "t": 8354,
+    "peerPhysicalFullParity": true,
+    "active": {
+      "t": 8354,
+      "endTick": 8501,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:728"
+      },
+      "certified": true,
+      "effect": "custody-acquired",
+      "result": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 2.4451331025633034,
+        "materialId": "object:728"
+      }
+    },
+    "shadow": {
+      "t": 8354,
+      "endTick": 8625,
+      "action": {
+        "type": "pull",
+        "targetId": "object:728"
+      },
+      "certified": false,
+      "effect": "ambiguous-observed-change",
+      "result": {
+        "ok": false,
+        "code": "nothing_detached",
+        "durationSeconds": 4.502301761910661
+      }
+    },
+    "withheld": {
+      "t": 8354,
+      "endTick": 8501,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:728"
+      },
+      "certified": true,
+      "effect": "custody-acquired",
+      "result": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 2.4451331025633034,
+        "materialId": "object:728"
+      }
+    }
+  }
+]
