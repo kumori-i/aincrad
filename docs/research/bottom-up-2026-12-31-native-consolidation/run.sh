@@ -239,3 +239,14 @@ cmp consolidating-predictor.mjs "$repo/dna/experimental/consolidating-predictor.
 node guards-consolidation.mjs
 node audit-consolidation.mjs
 cmp consolidation-results.json "$consolidation/consolidation-results.json"
+cd "$lab/native-memory-consolidation"
+mkdir live
+cp ../native-local-contact/holdout/*.mjs ../native-local-contact/holdout/unified-panel.json live/
+cp -aL ../native-local-contact/holdout/source live/source
+cp "$consolidation/"{consolidating-predictor.mjs,consolidation-run.mjs,native-consolidation-port.mjs} live/
+cp "$repo/docs/research/bottom-up-2026-12-31-modular-genome/modular-developmental-genome.mjs" live/
+cp "$consolidation/"{LIVE-PROTOCOL.md,native-consolidation-port.patch,audit-live-consolidation.mjs,live-freeze.sha256} .
+patch --batch live/native-genome-port.mjs < native-consolidation-port.patch
+sha256sum -c live-freeze.sha256
+(cd live;node consolidation-run.mjs 1 unified-shadow unified 900 shadow)
+node audit-live-consolidation.mjs

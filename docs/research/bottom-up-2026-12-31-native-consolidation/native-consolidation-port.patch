@@ -1,0 +1,33 @@
+--- ../native-local-contact/holdout/native-genome-port.mjs	2026-12-31 16:58:47.097410916 -0600
++++ live/native-genome-port.mjs	2026-12-31 17:35:47.075420086 -0600
+@@ -1,21 +1,20 @@
++import {createNativeConsolidationPort} from './native-consolidation-port.mjs';
+ import {createNativeAgencyPort} from './native-agency-port.mjs';
+-import {createDevelopmentalGenome} from './developmental-genome.mjs';
++import {createModularDevelopmentalGenome} from './modular-developmental-genome.mjs';
+ import {createLifetimeLearner} from './lifetime-learner.mjs';
+ import {createLiveBodyChainCollector} from './live-body-chain.mjs';
+ import {createShadowMemory} from './shadow-memory.mjs';
+ import {outcomes,attest} from './native-prediction-port.mjs';
+ // Aincrad supplies attestation and sensor/peer behavior; the inherited
+ // genome factory owns the individual construction and retirement boundary.
+-export function createNativeGenome({peerEnabled=true,agencyEnabled=false}={}){
+- return createDevelopmentalGenome({
++export function createNativeGenome({peerEnabled=true,agencyEnabled=false,consolidationEnabled=false}={}){
++ const modules=[];
++ if(agencyEnabled)modules.push({id:'agency',requires:[],create:({scope})=>createNativeAgencyPort(scope)});
++ if(consolidationEnabled)modules.push({id:'consolidation',requires:[],create:({scope})=>createNativeConsolidationPort(scope)});
++ return createModularDevelopmentalGenome({
+   categories:outcomes,attestOutcome:attest,
+   createProofPort:s=>createShadowMemory(s.actor,s.session,s.epoch),
+-  createLifetimePort:(s,outcomeModel)=>{
+-    const learner=createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel});
+-    if(!agencyEnabled)return learner;
+-    const agency=createNativeAgencyPort(s);
+-    return Object.freeze({...learner,agency,close(){try{agency.close();}finally{learner.close();}}});
+-  },
++  createLifetimePort:(s,outcomeModel)=>createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel}),
+   createBodyPort:(s,makeBodyMemory)=>createLiveBodyChainCollector(s.actor,s.session,s.epoch,{makeBodyMemory})
+- });
++ },{modules});
+ }

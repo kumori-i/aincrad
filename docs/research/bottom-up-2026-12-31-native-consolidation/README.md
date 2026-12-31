@@ -25,3 +25,11 @@ The archive is capped at 128 distinct keys and never accepts
 unverified or peer evidence. Later matching own observation
 supersedes old history and current target excluded from forecasts.
 Changed-world robustness and actual live choice remain untested.
+
+Native live opt-in archive diagnostic frozen for common first
+900s of the same actual site1 geometry, with the original
+recent learner still the only authority for choices. The
+declarative private module receives exact own receipts and
+reports parallel archive forecasts and stored associations.
+Test will check all original behavior and every live forecast
+against the offline replay. Actual live results pending.
