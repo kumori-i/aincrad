@@ -1,0 +1,5139 @@
+{
+  "checks": 399,
+  "baseline": {
+    "samples": 54,
+    "harm": 0,
+    "relief": 37
+  },
+  "results": [
+    {
+      "law": "apple",
+      "status": "complete",
+      "site": {
+        "mira": {
+          "x": 400,
+          "y": -2000
+        },
+        "aster": {
+          "x": 480,
+          "y": -2000
+        },
+        "tier": "A",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:5:-24",
+            "x": 400,
+            "y": -1920,
+            "distance": 80
+          },
+          "aster": {
+            "id": "ozark-water:6:-25",
+            "x": 480,
+            "y": -2000,
+            "distance": 0
+          }
+        },
+        "visualCues": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "commonCues": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "diversity": 3,
+        "nearby": 6,
+        "hash": "73113f07311f5fc0ce4c48d3b15f574a4c37196ce6cb9be18c753777619d395f",
+        "seed": 75700,
+        "communication": 1040
+      },
+      "samples": 39,
+      "referenceSamples": 54,
+      "firstSampleMatches": true,
+      "firstSample": {
+        "actor": "aster",
+        "target": "object:722",
+        "t": 2242
+      },
+      "stats": {
+        "samples": 39,
+        "observed-relief-no-harm-recorded": 17,
+        "hypothesis:insufficient-experience": 24,
+        "observed-harm": 5,
+        "both-relief-and-harm": 5,
+        "no-certified-feedback": 17,
+        "hypothesis:observed-relief-only": 14,
+        "hypothesis:tentative-observed-concern": 1,
+        "later-matching-after-other-source-harm": 1
+      },
+      "firstHarm": {
+        "t": 6791,
+        "record": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:568",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 23,
+          "acquiredAt": 36.61666666666587,
+          "outputTarget": "object:723",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 27,
+          "sampledAt": 43.183333333332165,
+          "ingestionId": "ingestion:1",
+          "feedbackId": "feedback:9",
+          "recognitionEvent": 85,
+          "recognizedAt": 113.18333333332819,
+          "effect": "discomfort",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "aching"
+        }
+      },
+      "harmByCue": {
+        "[\"round\",\"red-green\",\"smooth\"]": 5
+      },
+      "sampleEvents": [
+        {
+          "actor": "aster",
+          "target": "object:722",
+          "t": 2242,
+          "end": 2452,
+          "at": 37.36666666666583,
+          "sampledAt": 40.86666666666563,
+          "event": 28,
+          "ingestionId": "ingestion:1",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:563",
+            "outputTarget": "object:722",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 37.36666666666583
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 310.88333333337926,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:18"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 2381,
+          "end": 2591,
+          "at": 39.683333333332364,
+          "sampledAt": 43.183333333332165,
+          "event": 27,
+          "ingestionId": "ingestion:1",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 39.683333333332364
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 88.66666666666292,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:5"
+            },
+            {
+              "at": 92.59999999999603,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:6"
+            },
+            {
+              "at": 113.18333333332819,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:9"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 2901,
+          "end": 3107,
+          "at": 48.34999999999854,
+          "sampledAt": 51.783333333331676,
+          "event": 37,
+          "ingestionId": "ingestion:3",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 48.34999999999854
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 97.26666666666243,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:7"
+            },
+            {
+              "at": 105.38333333332864,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:8"
+            },
+            {
+              "at": 121.7833333333277,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:11"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:724",
+          "t": 4592,
+          "end": 4798,
+          "at": 76.53333333333028,
+          "sampledAt": 79.96666666666341,
+          "event": 60,
+          "ingestionId": "ingestion:4",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:724",
+            "outputTarget": "object:724",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 76.53333333333028
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 349.9833333333437,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:23"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:727",
+          "t": 6685,
+          "end": 6887,
+          "at": 111.41666666666163,
+          "sampledAt": 114.7833333333281,
+          "event": 86,
+          "ingestionId": "ingestion:10",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:727",
+            "outputTarget": "object:727",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 111.41666666666163
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 147.95000000000988,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:13"
+            },
+            {
+              "at": 154.1666666666815,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:14"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:725",
+          "t": 7151,
+          "end": 7348,
+          "at": 119.18333333332785,
+          "sampledAt": 122.466666666661,
+          "event": 93,
+          "ingestionId": "ingestion:12",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:725",
+            "outputTarget": "object:725",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 119.18333333332785
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 155.63333333334933,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:16"
+            },
+            {
+              "at": 161.85000000002094,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:18"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:726",
+          "t": 7804,
+          "end": 8006,
+          "at": 130.06666666666231,
+          "sampledAt": 133.43333333333166,
+          "event": 94,
+          "ingestionId": "ingestion:5",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:726",
+            "outputTarget": "object:726",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 130.06666666666231
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 403.44999999996173,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:30"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:728",
+          "t": 8045,
+          "end": 8242,
+          "at": 134.08333333333218,
+          "sampledAt": 137.36666666666812,
+          "event": 96,
+          "ingestionId": "ingestion:6",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:565",
+            "outputTarget": "object:728",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 134.08333333333218
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:727",
+          "t": 9091,
+          "end": 9284,
+          "at": 151.51666666667938,
+          "sampledAt": 154.7333333333486,
+          "event": 117,
+          "ingestionId": "ingestion:15",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:727",
+            "outputTarget": "object:727",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 151.51666666667938
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 353.68333333334033,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:33"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:725",
+          "t": 9500,
+          "end": 9690,
+          "at": 158.33333333335148,
+          "sampledAt": 161.50000000002066,
+          "event": 122,
+          "ingestionId": "ingestion:17",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:725",
+            "outputTarget": "object:725",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 158.33333333335148
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 360.45000000000084,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:34"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:729",
+          "t": 10214,
+          "end": 10400,
+          "at": 170.23333333336095,
+          "sampledAt": 173.3333333333634,
+          "event": 131,
+          "ingestionId": "ingestion:19",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:565",
+            "outputTarget": "object:729",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 170.23333333336095
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:730",
+          "t": 10856,
+          "end": 11039,
+          "at": 180.93333333336946,
+          "sampledAt": 183.9833333333719,
+          "event": 137,
+          "ingestionId": "ingestion:20",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:730",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 180.93333333336946
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 217.15000000006495,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:21"
+            },
+            {
+              "at": 223.36666666673656,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:23"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:730",
+          "t": 13127,
+          "end": 13306,
+          "at": 218.78333333339958,
+          "sampledAt": 221.7666666667353,
+          "event": 166,
+          "ingestionId": "ingestion:22",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:730",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 218.78333333339958
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 420.7166666666127,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:44"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:728",
+          "t": 13600,
+          "end": 13776,
+          "at": 226.6666666667392,
+          "sampledAt": 229.60000000007486,
+          "event": 175,
+          "ingestionId": "ingestion:24",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:728",
+            "outputTarget": "object:728",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 226.6666666667392
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:732",
+          "t": 14236,
+          "end": 14429,
+          "at": 237.26666666674762,
+          "sampledAt": 240.48333333341685,
+          "event": 174,
+          "ingestionId": "ingestion:9",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:732",
+            "outputTarget": "object:732",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 237.26666666674762
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 273.6500000000798,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:13"
+            },
+            {
+              "at": 279.8666666667408,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:15"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:722",
+          "t": 14468,
+          "end": 14658,
+          "at": 241.13333333341737,
+          "sampledAt": 244.30000000008656,
+          "event": 176,
+          "ingestionId": "ingestion:10",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:722",
+            "outputTarget": "object:722",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 241.13333333341737
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:724",
+          "t": 15138,
+          "end": 15324,
+          "at": 252.30000000009292,
+          "sampledAt": 255.4000000000954,
+          "event": 184,
+          "ingestionId": "ingestion:11",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:724",
+            "outputTarget": "object:724",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 252.30000000009292
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:729",
+          "t": 15788,
+          "end": 15971,
+          "at": 263.1333333334227,
+          "sampledAt": 266.1833333334199,
+          "event": 192,
+          "ingestionId": "ingestion:12",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:729",
+            "outputTarget": "object:729",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 263.1333333334227
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:732",
+          "t": 16518,
+          "end": 16697,
+          "at": 275.3000000000783,
+          "sampledAt": 278.2833333334089,
+          "event": 203,
+          "ingestionId": "ingestion:14",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:732",
+            "outputTarget": "object:732",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 275.3000000000783
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 477.23333333322796,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:44"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:735",
+          "t": 16815,
+          "end": 16988,
+          "at": 280.2500000000738,
+          "sampledAt": 283.1333333334045,
+          "event": 215,
+          "ingestionId": "ingestion:26",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:735",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 280.2500000000738
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 316.300000000041,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:29"
+            },
+            {
+              "at": 327.4666666666975,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:31"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:736",
+          "t": 17043,
+          "end": 17219,
+          "at": 284.0500000000703,
+          "sampledAt": 286.983333333401,
+          "event": 208,
+          "ingestionId": "ingestion:16",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:736",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 284.0500000000703
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:732",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  200,
+                  205
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 320.1500000000375,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:20"
+            },
+            {
+              "at": 326.3666666666985,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:22"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:734",
+          "t": 17706,
+          "end": 17877,
+          "at": 295.1000000000603,
+          "sampledAt": 297.9500000000577,
+          "event": 235,
+          "ingestionId": "ingestion:28",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:734",
+            "outputTarget": "object:734",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 295.1000000000603
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:726",
+          "t": 18098,
+          "end": 18271,
+          "at": 301.63333333338767,
+          "sampledAt": 304.5166666667184,
+          "event": 226,
+          "ingestionId": "ingestion:17",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:726",
+            "outputTarget": "object:726",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 301.63333333338767
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:721",
+          "t": 18940,
+          "end": 19111,
+          "at": 315.66666666670824,
+          "sampledAt": 318.51666666670565,
+          "event": 237,
+          "ingestionId": "ingestion:19",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 315.66666666670824
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 363.9999999999976,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:24"
+            },
+            {
+              "at": 367.93333333332737,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:27"
+            },
+            {
+              "at": 388.516666666642,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:28"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:735",
+          "t": 19093,
+          "end": 19261,
+          "at": 318.2166666667059,
+          "sampledAt": 321.0166666667034,
+          "event": 254,
+          "ingestionId": "ingestion:30",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:735",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 318.2166666667059
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:736",
+          "t": 19268,
+          "end": 19436,
+          "at": 321.13333333336993,
+          "sampledAt": 323.9333333333674,
+          "event": 242,
+          "ingestionId": "ingestion:21",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:736",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 321.13333333336993
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:732",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  200,
+                  205
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 19952,
+          "end": 20117,
+          "at": 332.53333333335956,
+          "sampledAt": 335.28333333335706,
+          "event": 265,
+          "ingestionId": "ingestion:32",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:731",
+            "outputTarget": "object:731",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 332.53333333335956
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 3,
+            "reliefOnlySources": 3,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123
+                ]
+              },
+              {
+                "source": "object:567",
+                "ingestions": [
+                  "ingestion:20",
+                  "ingestion:26"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  163,
+                  171,
+                  251,
+                  260
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 368.44999999999357,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:36"
+            },
+            {
+              "at": 374.6666666666546,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:38"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:723",
+          "t": 21693,
+          "end": 21858,
+          "at": 361.54999999999984,
+          "sampledAt": 364.29999999999734,
+          "event": 281,
+          "ingestionId": "ingestion:25",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 361.54999999999984
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 409.7833333332893,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:32"
+            },
+            {
+              "at": 413.71666666661906,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:35"
+            },
+            {
+              "at": 434.2999999999337,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:40"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:734",
+          "t": 21693,
+          "end": 21856,
+          "at": 361.54999999999984,
+          "sampledAt": 364.26666666666404,
+          "event": 290,
+          "ingestionId": "ingestion:35",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:734",
+            "outputTarget": "object:734",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 361.54999999999984
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:721",
+          "t": 21898,
+          "end": 22061,
+          "at": 364.9666666666634,
+          "sampledAt": 367.6833333333276,
+          "event": 283,
+          "ingestionId": "ingestion:26",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 364.9666666666634
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 413.16666666661956,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:33"
+            },
+            {
+              "at": 417.0999999999493,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:36"
+            },
+            {
+              "at": 437.68333333326393,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:41"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 22307,
+          "end": 22468,
+          "at": 371.78333333332387,
+          "sampledAt": 374.46666666665476,
+          "event": 297,
+          "ingestionId": "ingestion:37",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:737",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 371.78333333332387
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 3,
+            "reliefOnlySources": 3,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10",
+                  "ingestion:15"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116,
+                  279
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:17"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123,
+                  287
+                ]
+              },
+              {
+                "source": "object:731",
+                "ingestions": [
+                  "ingestion:32"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  294
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 407.63333333329126,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:41"
+            },
+            {
+              "at": 413.8499999999523,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:43"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 22508,
+          "end": 22666,
+          "at": 375.1333333333208,
+          "sampledAt": 377.76666666665176,
+          "event": 300,
+          "ingestionId": "ingestion:39",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:731",
+            "outputTarget": "object:731",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 375.1333333333208
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 3,
+            "reliefOnlySources": 3,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10",
+                  "ingestion:15"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116,
+                  279
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:17"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123,
+                  287
+                ]
+              },
+              {
+                "source": "object:567",
+                "ingestions": [
+                  "ingestion:20",
+                  "ingestion:26"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  163,
+                  171,
+                  251,
+                  260
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:738",
+          "t": 23521,
+          "end": 23682,
+          "at": 392.0166666666388,
+          "sampledAt": 394.6999999999697,
+          "event": 298,
+          "ingestionId": "ingestion:29",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:738",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 392.0166666666388
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:732",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  200,
+                  205
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 427.8666666666062,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:37"
+            },
+            {
+              "at": 434.0833333332672,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:39"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:739",
+          "t": 24214,
+          "end": 24370,
+          "at": 403.5666666666283,
+          "sampledAt": 406.16666666662593,
+          "event": 320,
+          "ingestionId": "ingestion:40",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:566",
+            "outputTarget": "object:739",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 403.5666666666283
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 24660,
+          "end": 24814,
+          "at": 410.99999999995487,
+          "sampledAt": 413.5666666666192,
+          "event": 327,
+          "ingestionId": "ingestion:42",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:737",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 410.99999999995487
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 3,
+            "reliefOnlySources": 3,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10",
+                  "ingestion:15"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116,
+                  279
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:17"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123,
+                  287
+                ]
+              },
+              {
+                "source": "object:731",
+                "ingestions": [
+                  "ingestion:32"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  294,
+                  298
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:723",
+          "t": 24664,
+          "end": 24822,
+          "at": 411.0666666666215,
+          "sampledAt": 413.6999999999524,
+          "event": 318,
+          "ingestionId": "ingestion:34",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 411.0666666666215
+          },
+          "expectation": {
+            "harmSources": 1,
+            "reliefSources": 1,
+            "reliefOnlySources": 0,
+            "status": "tentative-observed-concern",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:19"
+                ],
+                "harm": true,
+                "relief": true,
+                "events": [
+                  280,
+                  284,
+                  295
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 459.1833333332444,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:42"
+            },
+            {
+              "at": 463.11666666657413,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:43"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:738",
+          "t": 25723,
+          "end": 25879,
+          "at": 428.7166666666054,
+          "sampledAt": 431.31666666660306,
+          "event": 333,
+          "ingestionId": "ingestion:38",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:738",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 428.7166666666054
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:732",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  200,
+                  205
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:740",
+          "t": 26262,
+          "end": 26415,
+          "at": 437.6999999999306,
+          "sampledAt": 440.24999999992826,
+          "event": 349,
+          "ingestionId": "ingestion:45",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:740",
+            "outputTarget": "object:740",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 437.6999999999306
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:742",
+          "t": 28583,
+          "end": 28734,
+          "at": 476.38333333322873,
+          "sampledAt": 478.8999999998931,
+          "event": 376,
+          "ingestionId": "ingestion:47",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:742",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 476.38333333322873
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 3,
+            "reliefOnlySources": 3,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:10",
+                  "ingestion:15"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  113,
+                  116,
+                  279
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:17"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  119,
+                  123,
+                  287
+                ]
+              },
+              {
+                "source": "object:731",
+                "ingestions": [
+                  "ingestion:32"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  294,
+                  298
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        }
+      ],
+      "inputHash": "9f3520c887ffc818f002a2c4f9dc476dedbce11d86254254084ad65e42c3a28c",
+      "learnerStats": {
+        "aster": {
+          "peaks": {
+            "own": 50,
+            "attempts": 159,
+            "contacts": 64,
+            "peer": 1,
+            "motion": 27
+          },
+          "own": 50,
+          "attempts": 159,
+          "contacts": 64,
+          "peer": 0,
+          "motion": 27
+        },
+        "mira": {
+          "peaks": {
+            "own": 55,
+            "attempts": 169,
+            "contacts": 64,
+            "peer": 1,
+            "motion": 33
+          },
+          "own": 55,
+          "attempts": 169,
+          "contacts": 64,
+          "peer": 0,
+          "motion": 33
+        }
+      }
+    },
+    {
+      "law": "berry",
+      "status": "complete",
+      "site": {
+        "mira": {
+          "x": 400,
+          "y": -2000
+        },
+        "aster": {
+          "x": 480,
+          "y": -2000
+        },
+        "tier": "A",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:5:-24",
+            "x": 400,
+            "y": -1920,
+            "distance": 80
+          },
+          "aster": {
+            "id": "ozark-water:6:-25",
+            "x": 480,
+            "y": -2000,
+            "distance": 0
+          }
+        },
+        "visualCues": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "commonCues": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+        ],
+        "diversity": 3,
+        "nearby": 6,
+        "hash": "73113f07311f5fc0ce4c48d3b15f574a4c37196ce6cb9be18c753777619d395f",
+        "seed": 75700,
+        "communication": 1040
+      },
+      "samples": 58,
+      "referenceSamples": 54,
+      "firstSampleMatches": true,
+      "firstSample": {
+        "actor": "aster",
+        "target": "object:722",
+        "t": 2242
+      },
+      "stats": {
+        "samples": 58,
+        "observed-relief-no-harm-recorded": 29,
+        "hypothesis:insufficient-experience": 33,
+        "observed-harm": 3,
+        "both-relief-and-harm": 3,
+        "hypothesis:observed-relief-only": 24,
+        "no-certified-feedback": 26,
+        "hypothesis:repeated-observed-concern": 1,
+        "later-matching-after-other-source-harm": 1
+      },
+      "firstHarm": {
+        "t": 10037,
+        "record": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 81,
+          "acquiredAt": 108.9499999999951,
+          "outputTarget": "object:727",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 85,
+          "sampledAt": 114.7833333333281,
+          "ingestionId": "ingestion:9",
+          "feedbackId": "feedback:20",
+          "recognitionEvent": 122,
+          "recognizedAt": 167.2833333333586,
+          "effect": "discomfort",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "aching"
+        }
+      },
+      "harmByCue": {
+        "[\"small round clusters\",\"purple\",\"soft\"]": 3
+      },
+      "sampleEvents": [
+        {
+          "actor": "aster",
+          "target": "object:722",
+          "t": 2242,
+          "end": 2452,
+          "at": 37.36666666666583,
+          "sampledAt": 40.86666666666563,
+          "event": 28,
+          "ingestionId": "ingestion:1",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:563",
+            "outputTarget": "object:722",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 37.36666666666583
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 310.88333333337926,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:22"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 2381,
+          "end": 2591,
+          "at": 39.683333333332364,
+          "sampledAt": 43.183333333332165,
+          "event": 27,
+          "ingestionId": "ingestion:1",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 39.683333333332364
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 88.66666666666292,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:5"
+            },
+            {
+              "at": 92.59999999999603,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:6"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 2901,
+          "end": 3107,
+          "at": 48.34999999999854,
+          "sampledAt": 51.783333333331676,
+          "event": 37,
+          "ingestionId": "ingestion:3",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 48.34999999999854
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 97.26666666666243,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:7"
+            },
+            {
+              "at": 105.38333333332864,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:8"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:724",
+          "t": 4592,
+          "end": 4798,
+          "at": 76.53333333333028,
+          "sampledAt": 79.96666666666341,
+          "event": 60,
+          "ingestionId": "ingestion:4",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:724",
+            "outputTarget": "object:724",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 76.53333333333028
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 349.9833333333437,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:28"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:727",
+          "t": 6685,
+          "end": 6887,
+          "at": 111.41666666666163,
+          "sampledAt": 114.7833333333281,
+          "event": 85,
+          "ingestionId": "ingestion:9",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:727",
+            "outputTarget": "object:727",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 111.41666666666163
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 147.95000000000988,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:13"
+            },
+            {
+              "at": 154.1666666666815,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:15"
+            },
+            {
+              "at": 167.2833333333586,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:20"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:725",
+          "t": 7111,
+          "end": 7308,
+          "at": 118.51666666666122,
+          "sampledAt": 121.79999999999437,
+          "event": 90,
+          "ingestionId": "ingestion:10",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:725",
+            "outputTarget": "object:725",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 118.51666666666122
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 154.96666666668213,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:16"
+            },
+            {
+              "at": 161.18333333335374,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:17"
+            },
+            {
+              "at": 174.30000000003085,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:22"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 7348,
+          "end": 7541,
+          "at": 122.466666666661,
+          "sampledAt": 125.68333333332748,
+          "event": 92,
+          "ingestionId": "ingestion:11",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 122.466666666661
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:568",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  61,
+                  65
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 171.16666666669502,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:21"
+            },
+            {
+              "at": 175.10000000003149,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:23"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:726",
+          "t": 7804,
+          "end": 8006,
+          "at": 130.06666666666231,
+          "sampledAt": 133.43333333333166,
+          "event": 94,
+          "ingestionId": "ingestion:5",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:726",
+            "outputTarget": "object:726",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 130.06666666666231
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 403.44999999996173,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:43"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 8115,
+          "end": 8305,
+          "at": 135.24999999999977,
+          "sampledAt": 138.41666666666896,
+          "event": 100,
+          "ingestionId": "ingestion:12",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 135.24999999999977
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 183.9000000000385,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:27"
+            },
+            {
+              "at": 187.83333333337495,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:29"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:728",
+          "t": 8228,
+          "end": 8425,
+          "at": 137.1333333333346,
+          "sampledAt": 140.41666666667055,
+          "event": 98,
+          "ingestionId": "ingestion:6",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:565",
+            "outputTarget": "object:728",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 137.1333333333346
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:727",
+          "t": 8969,
+          "end": 9155,
+          "at": 149.48333333334443,
+          "sampledAt": 152.5833333333469,
+          "event": 111,
+          "ingestionId": "ingestion:14",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:727",
+            "outputTarget": "object:727",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 149.48333333334443
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 351.5333333333423,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:61"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:725",
+          "t": 9509,
+          "end": 9692,
+          "at": 158.4833333333516,
+          "sampledAt": 161.53333333335402,
+          "event": 118,
+          "ingestionId": "ingestion:18",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:725",
+            "outputTarget": "object:725",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 158.4833333333516
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  108,
+                  113
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 360.48333333333414,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:66"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:729",
+          "t": 9731,
+          "end": 9910,
+          "at": 162.18333333335454,
+          "sampledAt": 165.16666666669025,
+          "event": 120,
+          "ingestionId": "ingestion:19",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:729",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 162.18333333335454
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  108,
+                  113
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  114,
+                  117
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 198.3333333333833,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:33"
+            },
+            {
+              "at": 204.55000000005492,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:36"
+            },
+            {
+              "at": 217.66666666673203,
+              "effect": "discomfort",
+              "pain": "aching",
+              "feedback": "feedback:37"
+            }
+          ],
+          "harm": true,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 10390,
+          "end": 10566,
+          "at": 173.1666666666966,
+          "sampledAt": 176.10000000003228,
+          "event": 130,
+          "ingestionId": "ingestion:24",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 173.1666666666966
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:568",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  61,
+                  65
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 221.5833333334018,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:38"
+            },
+            {
+              "at": 225.51666666673827,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:40"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 10605,
+          "end": 10778,
+          "at": 176.7500000000328,
+          "sampledAt": 179.63333333336843,
+          "event": 132,
+          "ingestionId": "ingestion:25",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 176.7500000000328
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:568",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  61,
+                  65
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 225.11666666673796,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:39"
+            },
+            {
+              "at": 229.05000000007442,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:42"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 10817,
+          "end": 10988,
+          "at": 180.28333333336894,
+          "sampledAt": 183.1333333333712,
+          "event": 134,
+          "ingestionId": "ingestion:26",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 180.28333333336894
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:568",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  61,
+                  65
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 228.61666666674074,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:41"
+            },
+            {
+              "at": 232.5500000000772,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:44"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "t": 11027,
+          "end": 11195,
+          "at": 183.78333333337173,
+          "sampledAt": 186.58333333337396,
+          "event": 137,
+          "ingestionId": "ingestion:28",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:721",
+            "outputTarget": "object:721",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 183.78333333337173
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:568",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  61,
+                  65
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 232.0666666667435,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:43"
+            },
+            {
+              "at": 236.00000000007995,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:46"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 11234,
+          "end": 11399,
+          "at": 187.23333333337447,
+          "sampledAt": 189.98333333337666,
+          "event": 140,
+          "ingestionId": "ingestion:30",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 187.23333333337447
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 235.4666666667462,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:45"
+            },
+            {
+              "at": 239.40000000008266,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:48"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 11438,
+          "end": 11601,
+          "at": 190.63333333337718,
+          "sampledAt": 193.350000000046,
+          "event": 142,
+          "ingestionId": "ingestion:31",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 190.63333333337718
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 238.83333333341554,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:47"
+            },
+            {
+              "at": 242.766666666752,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:50"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 11640,
+          "end": 11801,
+          "at": 194.00000000004653,
+          "sampledAt": 196.683333333382,
+          "event": 144,
+          "ingestionId": "ingestion:32",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 194.00000000004653
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 242.16666666675152,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:49"
+            },
+            {
+              "at": 246.100000000088,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:52"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "t": 11840,
+          "end": 11998,
+          "at": 197.3333333333825,
+          "sampledAt": 199.96666666671794,
+          "event": 147,
+          "ingestionId": "ingestion:34",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:723",
+            "outputTarget": "object:723",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 197.3333333333825
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 1,
+            "reliefOnlySources": 1,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 245.45000000008747,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:51"
+            },
+            {
+              "at": 249.38333333342393,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:53"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:729",
+          "t": 12037,
+          "end": 12193,
+          "at": 200.61666666671846,
+          "sampledAt": 203.21666666672053,
+          "event": 149,
+          "ingestionId": "ingestion:35",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:567",
+            "outputTarget": "object:729",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "at": 200.61666666671846
+          },
+          "expectation": {
+            "harmSources": 2,
+            "reliefSources": 2,
+            "reliefOnlySources": 0,
+            "status": "repeated-observed-concern",
+            "sources": [
+              {
+                "source": "object:727",
+                "ingestions": [
+                  "ingestion:9"
+                ],
+                "harm": true,
+                "relief": true,
+                "events": [
+                  108,
+                  113,
+                  122
+                ]
+              },
+              {
+                "source": "object:725",
+                "ingestions": [
+                  "ingestion:10"
+                ],
+                "harm": true,
+                "relief": true,
+                "events": [
+                  114,
+                  117,
+                  128
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 402.16666666662957,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:71"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "t": 12109,
+          "end": 12302,
+          "at": 201.8166666667194,
+          "sampledAt": 205.03333333338864,
+          "event": 143,
+          "ingestionId": "ingestion:7",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:730",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 201.8166666667194
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 250.51666666675817,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:12"
+            },
+            {
+              "at": 254.45000000009463,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:14"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:728",
+          "t": 13537,
+          "end": 13727,
+          "at": 225.61666666673835,
+          "sampledAt": 228.78333333340754,
+          "event": 164,
+          "ingestionId": "ingestion:9",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:728",
+            "outputTarget": "object:728",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 225.61666666673835
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:722",
+          "t": 14818,
+          "end": 15004,
+          "at": 246.96666666675534,
+          "sampledAt": 250.0666666667578,
+          "event": 185,
+          "ingestionId": "ingestion:11",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:722",
+            "outputTarget": "object:722",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 246.96666666675534
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "t": 15043,
+          "end": 15226,
+          "at": 250.71666666675833,
+          "sampledAt": 253.76666666676076,
+          "event": 188,
+          "ingestionId": "ingestion:13",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:730",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 250.71666666675833
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 299.2500000000565,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:18"
+            },
+            {
+              "at": 303.18333333338626,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:19"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 15400,
+          "end": 15554,
+          "at": 256.6666666667619,
+          "sampledAt": 259.23333333342623,
+          "event": 198,
+          "ingestionId": "ingestion:54",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:731",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 256.6666666667619
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 304.7166666667182,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:57"
+            },
+            {
+              "at": 308.65000000004795,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:59"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "t": 15736,
+          "end": 15915,
+          "at": 262.2666666667568,
+          "sampledAt": 265.2500000000874,
+          "event": 197,
+          "ingestionId": "ingestion:15",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:733",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 262.2666666667568
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 310.7333333333794,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:21"
+            },
+            {
+              "at": 314.66666666670915,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:24"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:726",
+          "t": 16420,
+          "end": 16596,
+          "at": 273.66666666674644,
+          "sampledAt": 276.6000000000771,
+          "event": 205,
+          "ingestionId": "ingestion:16",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:726",
+            "outputTarget": "object:726",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 273.66666666674644
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:724",
+          "t": 16636,
+          "end": 16809,
+          "at": 277.26666666674316,
+          "sampledAt": 280.1500000000739,
+          "event": 207,
+          "ingestionId": "ingestion:17",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:724",
+            "outputTarget": "object:724",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 277.26666666674316
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:734",
+          "t": 16817,
+          "end": 16970,
+          "at": 280.2833333334071,
+          "sampledAt": 282.83333333340477,
+          "event": 214,
+          "ingestionId": "ingestion:55",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:564",
+            "outputTarget": "object:734",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 280.2833333334071
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:735",
+          "t": 17848,
+          "end": 17999,
+          "at": 297.4666666667248,
+          "sampledAt": 299.98333333338917,
+          "event": 228,
+          "ingestionId": "ingestion:56",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:566",
+            "outputTarget": "object:735",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 297.4666666667248
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 18288,
+          "end": 18437,
+          "at": 304.80000000005145,
+          "sampledAt": 307.28333333338253,
+          "event": 244,
+          "ingestionId": "ingestion:58",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:731",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 304.80000000005145
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 352.7666666666745,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:62"
+            },
+            {
+              "at": 356.70000000000425,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:64"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "t": 18471,
+          "end": 18642,
+          "at": 307.8500000000487,
+          "sampledAt": 310.7000000000461,
+          "event": 221,
+          "ingestionId": "ingestion:20",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:730",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 307.8500000000487
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "t": 18682,
+          "end": 18850,
+          "at": 311.36666666671215,
+          "sampledAt": 314.1666666667096,
+          "event": 227,
+          "ingestionId": "ingestion:23",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:730",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 311.36666666671215
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "t": 18890,
+          "end": 19055,
+          "at": 314.83333333337566,
+          "sampledAt": 317.58333333337316,
+          "event": 232,
+          "ingestionId": "ingestion:25",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:730",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 314.83333333337566
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "t": 19095,
+          "end": 19258,
+          "at": 318.2500000000392,
+          "sampledAt": 320.9666666667034,
+          "event": 235,
+          "ingestionId": "ingestion:26",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:730",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 318.2500000000392
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "t": 19298,
+          "end": 19459,
+          "at": 321.6333333333695,
+          "sampledAt": 324.31666666670037,
+          "event": 239,
+          "ingestionId": "ingestion:27",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:733",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 321.6333333333695
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:736",
+          "t": 20636,
+          "end": 20783,
+          "at": 343.9333333333492,
+          "sampledAt": 346.38333333334697,
+          "event": 275,
+          "ingestionId": "ingestion:60",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:564",
+            "outputTarget": "object:736",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 343.9333333333492
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 21175,
+          "end": 21321,
+          "at": 352.91666666667436,
+          "sampledAt": 355.3500000000055,
+          "event": 283,
+          "ingestionId": "ingestion:63",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:731",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 352.91666666667436
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 400.83333333329745,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:70"
+            },
+            {
+              "at": 404.7666666666272,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:73"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 21361,
+          "end": 21505,
+          "at": 356.01666666667154,
+          "sampledAt": 358.41666666666936,
+          "event": 287,
+          "ingestionId": "ingestion:65",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:731",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 356.01666666667154
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 403.8999999999613,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:72"
+            },
+            {
+              "at": 407.8333333332911,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:75"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 21545,
+          "end": 21688,
+          "at": 359.0833333333354,
+          "sampledAt": 361.4666666666666,
+          "event": 290,
+          "ingestionId": "ingestion:67",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:731",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 359.0833333333354
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 406.94999999995855,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:74"
+            },
+            {
+              "at": 410.8833333332883,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:77"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "t": 21728,
+          "end": 21870,
+          "at": 362.13333333333264,
+          "sampledAt": 364.49999999999716,
+          "event": 292,
+          "ingestionId": "ingestion:68",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:731",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 362.13333333333264
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 409.9833333332891,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:76"
+            },
+            {
+              "at": 413.9166666666189,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:78"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "t": 22249,
+          "end": 22407,
+          "at": 370.8166666666581,
+          "sampledAt": 373.449999999989,
+          "event": 278,
+          "ingestionId": "ingestion:38",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:733",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 370.8166666666581
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 22340,
+          "end": 22480,
+          "at": 372.33333333332337,
+          "sampledAt": 374.6666666666546,
+          "event": 298,
+          "ingestionId": "ingestion:69",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:737",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 372.33333333332337
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 420.14999999994654,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:80"
+            },
+            {
+              "at": 424.0833333332763,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:81"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "t": 22447,
+          "end": 22603,
+          "at": 374.1166666666551,
+          "sampledAt": 376.7166666666527,
+          "event": 283,
+          "ingestionId": "ingestion:40",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:733",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 374.1166666666551
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "t": 22643,
+          "end": 22797,
+          "at": 377.3833333333188,
+          "sampledAt": 379.9499999999831,
+          "event": 286,
+          "ingestionId": "ingestion:41",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:733",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 377.3833333333188
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "t": 22837,
+          "end": 22990,
+          "at": 380.61666666664917,
+          "sampledAt": 383.16666666664685,
+          "event": 290,
+          "ingestionId": "ingestion:42",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:733",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 380.61666666664917
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "aster",
+          "target": "object:738",
+          "t": 24231,
+          "end": 24382,
+          "at": 403.84999999996137,
+          "sampledAt": 406.36666666662575,
+          "event": 299,
+          "ingestionId": "ingestion:44",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:738",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 403.84999999996137
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [
+            {
+              "at": 451.8499999999177,
+              "effect": "sustained",
+              "pain": "none",
+              "feedback": "feedback:55"
+            },
+            {
+              "at": 455.78333333324747,
+              "effect": "water relief",
+              "pain": "none",
+              "feedback": "feedback:56"
+            }
+          ],
+          "harm": false,
+          "relief": true
+        },
+        {
+          "actor": "aster",
+          "target": "object:734",
+          "t": 24593,
+          "end": 24742,
+          "at": 409.8833333332892,
+          "sampledAt": 412.3666666666203,
+          "event": 304,
+          "ingestionId": "ingestion:46",
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:734",
+            "outputTarget": "object:734",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 409.8833333332892
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 3,
+            "reliefOnlySources": 3,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:563",
+                "ingestions": [
+                  "ingestion:1"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  224
+                ]
+              },
+              {
+                "source": "object:724",
+                "ingestions": [
+                  "ingestion:4"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  257
+                ]
+              },
+              {
+                "source": "object:726",
+                "ingestions": [
+                  "ingestion:5"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  297
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:735",
+          "t": 24842,
+          "end": 24981,
+          "at": 414.03333333328544,
+          "sampledAt": 416.34999999995,
+          "event": 347,
+          "ingestionId": "ingestion:79",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:735",
+            "outputTarget": "object:735",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 414.03333333328544
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 25401,
+          "end": 25539,
+          "at": 423.34999999994363,
+          "sampledAt": 425.64999999994154,
+          "event": 357,
+          "ingestionId": "ingestion:82",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:737",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 423.34999999994363
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:736",
+          "t": 25852,
+          "end": 25989,
+          "at": 430.86666666660346,
+          "sampledAt": 433.1499999999347,
+          "event": 363,
+          "ingestionId": "ingestion:83",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:736",
+            "outputTarget": "object:736",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 430.86666666660346
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:739",
+          "t": 27026,
+          "end": 27162,
+          "at": 450.43333333325234,
+          "sampledAt": 452.69999999991694,
+          "event": 375,
+          "ingestionId": "ingestion:84",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:565",
+            "outputTarget": "object:739",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 450.43333333325234
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:741",
+          "t": 28138,
+          "end": 28273,
+          "at": 468.9666666665688,
+          "sampledAt": 471.21666666656677,
+          "event": 390,
+          "ingestionId": "ingestion:86",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:565",
+            "outputTarget": "object:741",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "at": 468.9666666665688
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 0,
+            "reliefOnlySources": 0,
+            "status": "insufficient-experience",
+            "sources": [],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 28313,
+          "end": 28447,
+          "at": 471.8833333332328,
+          "sampledAt": 474.11666666656413,
+          "event": 392,
+          "ingestionId": "ingestion:87",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:737",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 471.8833333332328
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 28487,
+          "end": 28620,
+          "at": 474.7833333332302,
+          "sampledAt": 476.99999999989484,
+          "event": 395,
+          "ingestionId": "ingestion:89",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:737",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 474.7833333332302
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        },
+        {
+          "actor": "mira",
+          "target": "object:737",
+          "t": 28660,
+          "end": 28792,
+          "at": 477.6666666665609,
+          "sampledAt": 479.8666666665589,
+          "event": 397,
+          "ingestionId": "ingestion:90",
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:568",
+            "outputTarget": "object:737",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "at": 477.6666666665609
+          },
+          "expectation": {
+            "harmSources": 0,
+            "reliefSources": 2,
+            "reliefOnlySources": 2,
+            "status": "observed-relief-only",
+            "sources": [
+              {
+                "source": "object:721",
+                "ingestions": [
+                  "ingestion:3",
+                  "ingestion:11",
+                  "ingestion:24",
+                  "ingestion:25",
+                  "ingestion:26",
+                  "ingestion:28"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  69,
+                  78,
+                  125,
+                  129,
+                  159,
+                  160,
+                  161,
+                  162,
+                  163,
+                  168,
+                  170,
+                  176
+                ]
+              },
+              {
+                "source": "object:723",
+                "ingestions": [
+                  "ingestion:12",
+                  "ingestion:30",
+                  "ingestion:31",
+                  "ingestion:32",
+                  "ingestion:34"
+                ],
+                "harm": false,
+                "relief": true,
+                "events": [
+                  136,
+                  139,
+                  174,
+                  177,
+                  178,
+                  184,
+                  186,
+                  189,
+                  190,
+                  193
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "observed": [],
+          "harm": false,
+          "relief": false
+        }
+      ],
+      "inputHash": "3e864da4d3a721bac2595c482203f98847517ce0209b8cc46932a921355840a3",
+      "learnerStats": {
+        "aster": {
+          "peaks": {
+            "own": 36,
+            "attempts": 137,
+            "contacts": 63,
+            "peer": 1,
+            "motion": 21
+          },
+          "own": 36,
+          "attempts": 137,
+          "contacts": 63,
+          "peer": 1,
+          "motion": 21
+        },
+        "mira": {
+          "peaks": {
+            "own": 48,
+            "attempts": 160,
+            "contacts": 64,
+            "peer": 1,
+            "motion": 24
+          },
+          "own": 48,
+          "attempts": 160,
+          "contacts": 64,
+          "peer": 0,
+          "motion": 24
+        }
+      }
+    }
+  ]
+}

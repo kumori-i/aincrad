@@ -118,3 +118,4 @@ node guards-physical.mjs > guards-physical.log
 cmp guards-physical.log "$here/guards-physical.log"
 for law in apple berry;do (cd "$law-law";node lifecycle-run.mjs 0 unified-shadow unified 480);done
 node audit-variation.mjs
+cmp variation-results.json "$here/variation-results.json"

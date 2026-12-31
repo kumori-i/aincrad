@@ -23,4 +23,4 @@ records of different sources. It maintains observed relief and pain
 separately, never treats relief as proof of no later harm, and uses
 no private physical parameters or peer receipts. 22 scope,
 time, duplicate, distinct-source and mixed effect guards passed.
-No decision influence and no native results yet.
+No decision influence. Autonomous results are in RESULT.md.
