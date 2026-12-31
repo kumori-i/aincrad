@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';import {createNativeAgencyPort} from './native-agency-port.mjs';
+const s={actor:'a',session:'cap',epoch:0},m=createNativeAgencyPort(s),f=(i,patch={})=>({actor:'a',epoch:0,scene:'v',t:i*15,position:{x:i*3,y:0},awake:true,...patch});
+a.equal(m.decision({actor:'b',epoch:0,action:{type:'move'}}),false);
+a.equal(m.capture({actorId:'b',row:{token:{...s,actor:'b'}}}),false);
+const d={actor:'a',epoch:0,action:{type:'move'}},row={actorId:'a',row:{kind:'dispatch-return',token:{...s,sequence:1},normalizedRequest:{type:'move'},admitted:true,threw:false}};
+m.decision(d);m.capture(row);for(let i=0;i<8;i++)a.notEqual(m.frame(f(i)).reason,'unexpected-displacement');
+m.capture({actorId:'a',row:{kind:'completion',token:row.row.token}});for(let i=8;i<13;i++)a.notEqual(m.frame(f(i)).reason,'unexpected-displacement');
+let z=m.frame(f(13));a.equal(z.reason,'unexpected-displacement');a.equal(z.session,s.session);a.equal(m.inspect().length,1);a.equal(m.frame(f(13)).reason,'scope-or-frame-rejected');
+const n=createNativeAgencyPort({...s,actor:'b'});a.equal(n.inspect().length,0);m.close();a.equal(m.inspect().length,0);a.equal(m.frame(f(14)).reason,'scope-or-frame-rejected');
+console.log('Native agency scope/own dispatch, rejected commands, overlapping intent, gaps, bounded private state and retirement guards passed');
