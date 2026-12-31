@@ -1,0 +1,104 @@
+{
+  "checks": 1441,
+  "runs": [
+    {
+      "i": 0,
+      "cohort": "calibration",
+      "status": "audited",
+      "inputHash": "179610e29b7adf000f74793665c6fa2f16e30712d9103afecfcbc1a2aa126ab5",
+      "stats": {
+        "menus": 420,
+        "priority-or-scope": 19,
+        "not-motor": 233,
+        "unsupported-incumbent": 46,
+        "accepted": 159,
+        "not-feasible": 57,
+        "preserve-known-success": 30,
+        "no-higher-learning-progress": 11,
+        "no-near-tie": 24,
+        "unmatched-or-prior-choice": 1
+      },
+      "offers": []
+    },
+    {
+      "i": 1,
+      "cohort": "calibration",
+      "status": "audited",
+      "inputHash": "bbfd4ba6032f2844cda0997a360fc8b5be53911766641ba5adfe20b0ea2a66ac",
+      "stats": {
+        "menus": 301,
+        "priority-or-scope": 6,
+        "unsupported-incumbent": 38,
+        "not-motor": 186,
+        "accepted": 117,
+        "not-feasible": 35,
+        "no-higher-learning-progress": 9,
+        "preserve-known-success": 19,
+        "unmatched-or-prior-choice": 5,
+        "no-near-tie": 8
+      },
+      "offers": []
+    },
+    {
+      "i": 0,
+      "cohort": "fresh",
+      "status": "audited",
+      "inputHash": "bb0fa8af4a469f54ce8a887876cb77164c2fb4cf401b7cf57b9939eed954e3dd",
+      "stats": {
+        "menus": 33,
+        "priority-or-scope": 3,
+        "not-motor": 11,
+        "unsupported-incumbent": 12,
+        "accepted": 12,
+        "not-feasible": 6,
+        "no-near-tie": 1
+      },
+      "offers": []
+    },
+    {
+      "i": 1,
+      "cohort": "fresh",
+      "status": "audited",
+      "inputHash": "5d06a5bffebdf49271ad1430b3f62c5bf195954e05c87809b8edafb4dd46d79e",
+      "stats": {
+        "menus": 376,
+        "priority-or-scope": 3,
+        "unsupported-incumbent": 42,
+        "not-motor": 229,
+        "accepted": 141,
+        "not-feasible": 59,
+        "no-higher-learning-progress": 6,
+        "no-near-tie": 9,
+        "preserve-known-success": 28,
+        "unmatched-or-prior-choice": 9
+      },
+      "offers": []
+    },
+    {
+      "i": 2,
+      "cohort": "fresh",
+      "status": "audited",
+      "inputHash": "89161265c9dee277ff34508f3a55b245e61b14ce45ac1472bb39f3f870e64f7e",
+      "stats": {
+        "menus": 296,
+        "priority-or-scope": 52,
+        "unsupported-incumbent": 26,
+        "accepted": 85,
+        "not-motor": 169,
+        "not-feasible": 22,
+        "unmatched-or-prior-choice": 17,
+        "no-near-tie": 8,
+        "no-higher-learning-progress": 6,
+        "preserve-known-success": 13
+      },
+      "offers": []
+    },
+    {
+      "i": 3,
+      "cohort": "fresh",
+      "status": "not-yet-run"
+    }
+  ],
+  "gateSites": 0,
+  "gates": 0
+}

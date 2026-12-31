@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {expectedPredictiveChange,LEARNING_PROGRESS_RULES} from '../experimental.mjs';
+a.deepEqual(readFileSync(new URL('../experimental/predictive-change.mjs',import.meta.url)),readFileSync(new URL('../../docs/research/bottom-up-2026-12-31-curiosity-attention/predictive-change.mjs',import.meta.url)));
+const g=expectedPredictiveChange([.5,.5],3);
+a(Math.abs(g-(.625*Math.log(1.25)+.375*Math.log(.75)))<1e-12);
+a(g>expectedPredictiveChange([.5,.5],9));
+a(expectedPredictiveChange([1/3,1/3,1/3],3)>expectedPredictiveChange([1/3,1/3,1/3],20));
+a.equal(expectedPredictiveChange([0,1],3),null);a.equal(expectedPredictiveChange([.2,.2],3),null);a.equal(expectedPredictiveChange([.5,.5],0),null);
+a.deepEqual(LEARNING_PROGRESS_RULES,{minimumGain:.003,ratio:1.25,priorMass:3});
+console.log('Portable expected predictive change guards passed');

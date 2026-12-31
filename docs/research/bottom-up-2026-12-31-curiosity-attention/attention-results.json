@@ -1,0 +1,581 @@
+{
+  "checks": 61,
+  "withheldPrefixExact": true,
+  "first": {
+    "t": 16512,
+    "actor": "mira",
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "easy breathing",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "wet",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "baseline": {
+      "reason": "estimated",
+      "gain": 0.022228047623892144,
+      "mass": 5,
+      "probabilities": [
+        0.05454545454545454,
+        0.32727272727272727,
+        0.6181818181818182
+      ],
+      "specificCount": 2,
+      "otherCount": 8,
+      "specific": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 26,
+          "scene": "valley",
+          "target": "object:636",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 81.9666666666633,
+          "event": 57,
+          "startedAt": 79.51666666666344,
+          "paid": 2.4451331025633034,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 76,
+          "scene": "valley",
+          "target": "object:637",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 222.30000000006905,
+          "event": 171,
+          "startedAt": 220.03333333340058,
+          "paid": 2.2511508809553304,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "other": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 8,
+          "scene": "valley",
+          "target": "object:639",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "grasp",
+          "at": 29.71666666666626,
+          "event": 18,
+          "startedAt": 27.216666666666402,
+          "paid": 2.499999999999996,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 11,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "at": 40.849999999998964,
+          "event": 25,
+          "startedAt": 38.349999999999106,
+          "paid": 2.499999999999996,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 37,
+          "scene": "valley",
+          "target": "object:723",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "at": 114.58333333332811,
+          "event": 83,
+          "startedAt": 112.13333333332825,
+          "paid": 2.4451331025633034,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 48,
+          "scene": "valley",
+          "target": "object:638",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "grasp",
+          "at": 142.75000000000574,
+          "event": 108,
+          "startedAt": 140.35000000000383,
+          "paid": 2.3929420952904543,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 49,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 145.80000000000817,
+          "event": 110,
+          "startedAt": 143.40000000000626,
+          "paid": 2.3929420952904543,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 51,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 150.5833333333453,
+          "event": 114,
+          "startedAt": 148.23333333334344,
+          "paid": 2.3432964734781905,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 71,
+          "scene": "valley",
+          "target": "object:729",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 211.48333333339377,
+          "event": 160,
+          "startedAt": 209.18333333339194,
+          "paid": 2.2960720972127295,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 85,
+          "scene": "valley",
+          "target": "object:641",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "grasp",
+          "at": 245.8500000000878,
+          "event": 203,
+          "startedAt": 243.58333333341932,
+          "paid": 2.2511508809553304,
+          "effect": "observed-nondetachment"
+        }
+      ]
+    },
+    "progress": {
+      "reason": "estimated",
+      "gain": 0.034185388158626026,
+      "mass": 4,
+      "probabilities": [
+        0.375,
+        0.09375,
+        0.53125
+      ],
+      "specificCount": 1,
+      "otherCount": 5,
+      "specific": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 24,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 74.8166666666637,
+          "event": 53,
+          "startedAt": 70.11666666666397,
+          "paid": 4.686592946956381,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "other": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 5,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "pull",
+          "at": 20.10000000000014,
+          "event": 12,
+          "startedAt": 15.200000000000335,
+          "paid": 4.890266205126607,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 27,
+          "scene": "valley",
+          "target": "object:636",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 87.33333333332966,
+          "event": 59,
+          "startedAt": 82.63333333332993,
+          "paid": 4.686592946956381,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 34,
+          "scene": "valley",
+          "target": "object:723",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "pull",
+          "at": 110.13333333332837,
+          "event": 77,
+          "startedAt": 105.53333333332863,
+          "paid": 4.592144194425459,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 77,
+          "scene": "valley",
+          "target": "object:637",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 227.55000000007323,
+          "event": 175,
+          "startedAt": 222.95000000006956,
+          "paid": 4.592144194425459,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 86,
+          "scene": "valley",
+          "target": "object:639",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 251.01666666675857,
+          "event": 207,
+          "startedAt": 246.5000000000883,
+          "paid": 4.502301761910661,
+          "effect": "material-detached"
+        }
+      ]
+    },
+    "base": {
+      "type": "grasp",
+      "targetId": "object:635"
+    },
+    "choice": {
+      "type": "pull",
+      "targetId": "object:722"
+    },
+    "scoreGap": 1.4845838258042932,
+    "active": {
+      "t": 16512,
+      "endTick": 16778,
+      "request": {
+        "type": "pull",
+        "targetId": "object:722"
+      },
+      "effect": "observed-nondetachment",
+      "code": "nothing_detached",
+      "paid": 4.416840996533865,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 96,
+        "scene": "valley",
+        "target": "object:722",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 279.6333333334077,
+        "event": 227,
+        "startedAt": 275.2000000000784,
+        "paid": 4.416840996533865,
+        "effect": "observed-nondetachment"
+      }
+    },
+    "withheld": {
+      "t": 16512,
+      "endTick": 16648,
+      "request": {
+        "type": "grasp",
+        "targetId": "object:635"
+      },
+      "effect": "observed-nondetachment",
+      "code": "object_still_attached",
+      "paid": 2.2511508809553304,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 96,
+        "scene": "valley",
+        "target": "object:635",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 277.466666666743,
+        "event": 227,
+        "startedAt": 275.2000000000784,
+        "paid": 2.2511508809553304,
+        "effect": "observed-nondetachment"
+      }
+    }
+  },
+  "laterComparisons": [
+    {
+      "t": 22556,
+      "target": "object:736",
+      "motor": "pull",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "actual": "observed-nondetachment",
+      "retained": true,
+      "full": [
+        0.33333333333333337,
+        0.06666666666666667,
+        0.6
+      ],
+      "omitted": [
+        0.4166666666666667,
+        0.08333333333333333,
+        0.5
+      ],
+      "actualProbability": 0.6,
+      "omittedProbability": 0.5,
+      "logLossImprovement": 0.1823215567939546
+    },
+    {
+      "t": 22932,
+      "target": "object:724",
+      "motor": "pull",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "actual": "observed-nondetachment",
+      "retained": true,
+      "full": [
+        0.2777777777777778,
+        0.05555555555555555,
+        0.6666666666666666
+      ],
+      "omitted": [
+        0.33333333333333337,
+        0.06666666666666667,
+        0.6
+      ],
+      "actualProbability": 0.6666666666666666,
+      "omittedProbability": 0.6,
+      "logLossImprovement": 0.10536051565782635
+    },
+    {
+      "t": 26223,
+      "target": "object:737",
+      "motor": "pull",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "actual": "observed-nondetachment",
+      "retained": true,
+      "full": [
+        0.21428571428571427,
+        0.042857142857142864,
+        0.7428571428571429
+      ],
+      "omitted": [
+        0.25,
+        0.05000000000000001,
+        0.7000000000000001
+      ],
+      "actualProbability": 0.7428571428571429,
+      "omittedProbability": 0.7000000000000001,
+      "logLossImprovement": 0.0594234204708006
+    }
+  ],
+  "withheldLaterSameCandidate": [
+    {
+      "t": 17757,
+      "code": "nothing_detached",
+      "effect": "observed-nondetachment"
+    }
+  ],
+  "active": {
+    "choices": [
+      {
+        "t": 16512,
+        "actor": "mira",
+        "base": {
+          "type": "grasp",
+          "targetId": "object:635"
+        },
+        "proposal": {
+          "type": "pull",
+          "targetId": "object:722"
+        },
+        "scoreGap": 1.4845838258042932,
+        "estimatedChange": 0.034185388158626026,
+        "baseChange": 0.022228047623892144,
+        "actual": {
+          "type": "pull",
+          "targetId": "object:722"
+        },
+        "selected": 3,
+        "paid": {
+          "t": 16512,
+          "endTick": 16778,
+          "request": {
+            "type": "pull",
+            "targetId": "object:722"
+          },
+          "effect": "observed-nondetachment",
+          "code": "nothing_detached",
+          "paid": 4.416840996533865,
+          "record": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 96,
+            "scene": "valley",
+            "target": "object:722",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 279.6333333334077,
+            "event": 227,
+            "startedAt": 275.2000000000784,
+            "paid": 4.416840996533865,
+            "effect": "observed-nondetachment"
+          }
+        }
+      },
+      {
+        "t": 27405,
+        "actor": "aster",
+        "base": {
+          "type": "pull",
+          "targetId": "object:740"
+        },
+        "proposal": {
+          "type": "grasp",
+          "targetId": "object:276"
+        },
+        "scoreGap": 0.24982913117855787,
+        "estimatedChange": 0.015599125253198336,
+        "baseChange": 0.007632677067332475,
+        "actual": {
+          "type": "grasp",
+          "targetId": "object:276"
+        },
+        "selected": 1,
+        "paid": {
+          "t": 27405,
+          "endTick": 27531,
+          "request": {
+            "type": "grasp",
+            "targetId": "object:276"
+          },
+          "effect": "observed-nondetachment",
+          "code": "object_still_attached",
+          "paid": 2.0923316705744948,
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 161,
+            "scene": "valley",
+            "target": "object:276",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 458.84999999991135,
+            "event": 369,
+            "startedAt": 456.74999999991326,
+            "paid": 2.0923316705744948,
+            "effect": "observed-nondetachment"
+          }
+        }
+      }
+    ],
+    "contacts": 178,
+    "menus": 273,
+    "hash": "f4138be5b45e755e59cf2f98f06e770bf92ef5fe63ed108ca16a3ac443a3005f"
+  },
+  "withheld": {
+    "choices": [
+      {
+        "t": 16512,
+        "actor": "mira",
+        "base": {
+          "type": "grasp",
+          "targetId": "object:635"
+        },
+        "proposal": {
+          "type": "pull",
+          "targetId": "object:722"
+        },
+        "scoreGap": 1.4845838258042932,
+        "estimatedChange": 0.034185388158626026,
+        "baseChange": 0.022228047623892144,
+        "actual": {
+          "type": "grasp",
+          "targetId": "object:635"
+        },
+        "selected": 0,
+        "paid": {
+          "t": 16512,
+          "endTick": 16648,
+          "request": {
+            "type": "grasp",
+            "targetId": "object:635"
+          },
+          "effect": "observed-nondetachment",
+          "code": "object_still_attached",
+          "paid": 2.2511508809553304,
+          "record": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 96,
+            "scene": "valley",
+            "target": "object:635",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 277.466666666743,
+            "event": 227,
+            "startedAt": 275.2000000000784,
+            "paid": 2.2511508809553304,
+            "effect": "observed-nondetachment"
+          }
+        }
+      }
+    ],
+    "contacts": 172,
+    "menus": 267,
+    "hash": "61efb9d42f4d0d7d9bafbe16129949b2b89512c30fe3ff751dafd70318b6130e"
+  }
+}
