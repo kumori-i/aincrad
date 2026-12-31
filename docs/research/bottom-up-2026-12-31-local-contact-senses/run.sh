@@ -225,3 +225,4 @@ cmp native-local-holdout-results.json "$local/native-local-holdout-results.json"
 (cd prefix-general;sha256sum -c "$local/prefix-general/holdout-expected.sha256")
 cmp "$local/radial/radial-memory.mjs" "$repo/dna/experimental/radial-memory.mjs"
 cmp "$local/prefix/prefix-memory.mjs" "$repo/dna/experimental/prefix-memory.mjs"
+cmp "$lab/native-local-contact/live-radial-results.json" "$local/live-radial/live-radial-results.json"

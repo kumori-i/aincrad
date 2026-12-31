@@ -765,7 +765,8 @@
       "implementation": [
         "dna/experimental/radial-memory.mjs",
         "docs/research/bottom-up-2026-12-31-local-contact-senses/native-motor.patch",
-        "docs/research/bottom-up-2026-12-31-local-contact-senses/radial/audit-radial.mjs"
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/radial/audit-radial.mjs",
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/live-radial/native-radial-port.mjs"
       ],
       "requires": [
         "senses",
@@ -777,14 +778,15 @@
       ],
       "entry": "dna/experimental/radial-memory.mjs",
       "factory": "createRadialMemory",
-      "scope": "Actor-private own paid motion trajectories projected to body-relative hand radius. Unchanged fresh native holdout supports cross-representation recognition; no target/intent inference, action effect or default activation."
+      "scope": "Actor-private own paid motion trajectories projected to body-relative hand radius. Unchanged fresh native holdout supports cross-representation recognition; no target/intent inference, action effect or default activation. Live opt-in initial replay demonstrated scoped own examples and exact recognition parity."
     },
     {
       "id": "ongoing-motion-prefix-memory",
       "status": "experimental-opt-in",
       "implementation": [
         "dna/experimental/prefix-memory.mjs",
-        "docs/research/bottom-up-2026-12-31-local-contact-senses/prefix/audit-prefix.mjs"
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/prefix/audit-prefix.mjs",
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/live-radial/native-radial-port.mjs"
       ],
       "requires": [
         "senses",
@@ -796,7 +798,7 @@
       ],
       "entry": "dna/experimental/prefix-memory.mjs",
       "factory": "createPrefixMemory",
-      "scope": "Use earlier own full paid motion prefixes with uncertainty about observed onset to tentatively recognize another ongoing visible movement, before its completion. No private target, social intention, causal action or default activation."
+      "scope": "Use earlier own full paid motion prefixes with uncertainty about observed onset to tentatively recognize another ongoing visible movement, before its completion. No private target, social intention, causal action or default activation. Live opt-in initial replay demonstrated scoped own examples and exact recognition parity."
     },
     {
       "id": "developmental-neural-system",
