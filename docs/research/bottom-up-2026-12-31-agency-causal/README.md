@@ -17,4 +17,4 @@ guards pass. Other research ranks withheld, no new action score,
 knowledge, body state or route. Run choice-withheld first; require
 exact shared behavior against qualified-anchor reference. Run
 activation only if a genuine gate occurs and prior independent
-live observer proof exists. Native outcome is pending.
+live observer proof exists. See RESULT.md for the completed causal replay.

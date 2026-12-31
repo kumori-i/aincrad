@@ -154,3 +154,4 @@ if node --input-type=module -e 'import fs from "node:fs";process.exit(JSON.parse
  (cd active;node agency-causal-run.mjs 0 unified-shadow unified 1080 active)
  node audit-agency-causal.mjs
 fi
+cmp agency-causal-results.json "$here/agency-causal-results.json"
