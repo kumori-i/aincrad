@@ -1,0 +1,684 @@
+{
+  "checks": 54,
+  "behaviorHash": "3d6b2ade5c6b02252d8528869c918b45037e57d3f93819aa4b21f128a7a4abd2",
+  "byActor": {
+    "aster": {
+      "visible-change": 8,
+      "actual:predictionSurprise": 4,
+      "prediction:insufficient-own-calibration": 8,
+      "actual:bodilyRelief": 2,
+      "actual:bodilyConcern": 2,
+      "own:predictionSurprise": 5,
+      "own:bodilyRelief": 4,
+      "own:bodilyConcern": 2
+    },
+    "mira": {
+      "visible-change": 8,
+      "actual:predictionSurprise": 5,
+      "prediction:insufficient-own-calibration": 5,
+      "actual:bodilyRelief": 3,
+      "prediction:tentative-own-pose-match": 3,
+      "verified-match": 3,
+      "own:predictionSurprise": 4,
+      "own:bodilyRelief": 2,
+      "own:bodilyConcern": 2
+    }
+  },
+  "witnessCount": 41,
+  "concernHypotheses": [],
+  "reports": [
+    {
+      "t": 450,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:8",
+          "at": 7.416666666666646
+        }
+      ]
+    },
+    {
+      "t": 825,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:12",
+          "at": 13.716666666666928
+        }
+      ]
+    },
+    {
+      "t": 2340,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:20",
+          "at": 38.899999999999075
+        }
+      ]
+    },
+    {
+      "t": 3285,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:36",
+          "at": 54.61666666666485
+        }
+      ]
+    },
+    {
+      "t": 3630,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:40",
+          "at": 60.28333333333119
+        }
+      ]
+    },
+    {
+      "t": 6375,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 2340,
+          "identity": "contact:20"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3285,
+          "identity": "contact:36"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3630,
+          "identity": "contact:40"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:74",
+          "at": 106.16666666666192
+        }
+      ]
+    },
+    {
+      "t": 7545,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 6375,
+          "identity": "contact:74"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:84",
+          "at": 125.53333333332749
+        }
+      ]
+    },
+    {
+      "t": 9720,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 6375,
+          "identity": "contact:74"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:109",
+          "at": 161.78333333335422
+        }
+      ]
+    },
+    {
+      "t": 13320,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "bodilyRelief",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 2340,
+          "identity": "contact:20"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3285,
+          "identity": "contact:36"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3630,
+          "identity": "contact:40"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 7545,
+          "identity": "contact:84"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 9720,
+          "identity": "contact:109"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyRelief",
+          "event": "ingestion:ingestion:7",
+          "at": 221.8500000000687
+        }
+      ]
+    },
+    {
+      "t": 14790,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "bodilyConcern",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 2340,
+          "identity": "contact:20"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3285,
+          "identity": "contact:36"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3630,
+          "identity": "contact:40"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 7545,
+          "identity": "contact:84"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 9720,
+          "identity": "contact:109"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyConcern",
+          "event": "ingestion:ingestion:7",
+          "at": 246.36666666675487
+        }
+      ]
+    },
+    {
+      "t": 16440,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "bodilyRelief",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 2340,
+          "identity": "contact:20"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3285,
+          "identity": "contact:36"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3630,
+          "identity": "contact:40"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 7545,
+          "identity": "contact:84"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 9720,
+          "identity": "contact:109"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyRelief",
+          "event": "ingestion:ingestion:11",
+          "at": 273.9500000000795
+        }
+      ]
+    },
+    {
+      "t": 17910,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "bodilyConcern",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 2340,
+          "identity": "contact:20"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3285,
+          "identity": "contact:36"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3630,
+          "identity": "contact:40"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 7545,
+          "identity": "contact:84"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 9720,
+          "identity": "contact:109"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyConcern",
+          "event": "ingestion:ingestion:11",
+          "at": 298.4666666667239
+        }
+      ]
+    },
+    {
+      "t": 18750,
+      "actor": "aster",
+      "peer": "mira",
+      "actual": "predictionSurprise",
+      "result": {
+        "reason": "insufficient-own-calibration",
+        "ownRelief": 0,
+        "ownConcern": 0
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 2340,
+          "identity": "contact:20"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3285,
+          "identity": "contact:36"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 3630,
+          "identity": "contact:40"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 7545,
+          "identity": "contact:84"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 9720,
+          "identity": "contact:109"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "predictionSurprise",
+          "event": "contact:214",
+          "at": 312.4166666667112
+        }
+      ]
+    },
+    {
+      "t": 22455,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "bodilyRelief",
+      "result": {
+        "reason": "tentative-own-pose-match",
+        "category": "bodilyRelief",
+        "similarity": 0.9999979069222196,
+        "margin": 0.7816610925143511,
+        "ownIdentity": "ingestion:ingestion:7",
+        "ownAt": 222.0000000000688,
+        "guaranteed": false
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 6375,
+          "identity": "contact:74"
+        },
+        {
+          "category": "bodilyRelief",
+          "t": 13320,
+          "identity": "ingestion:ingestion:7"
+        },
+        {
+          "category": "bodilyConcern",
+          "t": 14790,
+          "identity": "ingestion:ingestion:7"
+        },
+        {
+          "category": "bodilyRelief",
+          "t": 16440,
+          "identity": "ingestion:ingestion:11"
+        },
+        {
+          "category": "bodilyConcern",
+          "t": 17910,
+          "identity": "ingestion:ingestion:11"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 18750,
+          "identity": "contact:214"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyRelief",
+          "event": "ingestion:ingestion:3",
+          "at": 374.19999999998834
+        }
+      ]
+    },
+    {
+      "t": 22710,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "bodilyRelief",
+      "result": {
+        "reason": "tentative-own-pose-match",
+        "category": "bodilyRelief",
+        "similarity": 0.9999858273559312,
+        "margin": 0.7848491048688211,
+        "ownIdentity": "ingestion:ingestion:7",
+        "ownAt": 222.0000000000688,
+        "guaranteed": false
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 6375,
+          "identity": "contact:74"
+        },
+        {
+          "category": "bodilyRelief",
+          "t": 13320,
+          "identity": "ingestion:ingestion:7"
+        },
+        {
+          "category": "bodilyConcern",
+          "t": 14790,
+          "identity": "ingestion:ingestion:7"
+        },
+        {
+          "category": "bodilyRelief",
+          "t": 16440,
+          "identity": "ingestion:ingestion:11"
+        },
+        {
+          "category": "bodilyConcern",
+          "t": 17910,
+          "identity": "ingestion:ingestion:11"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 18750,
+          "identity": "contact:214"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyRelief",
+          "event": "ingestion:ingestion:4",
+          "at": 378.2999999999846
+        }
+      ]
+    },
+    {
+      "t": 24345,
+      "actor": "mira",
+      "peer": "aster",
+      "actual": "bodilyRelief",
+      "result": {
+        "reason": "tentative-own-pose-match",
+        "category": "bodilyRelief",
+        "similarity": 0.9999984105060039,
+        "margin": 0.7814049128293088,
+        "ownIdentity": "ingestion:ingestion:7",
+        "ownAt": 222.0000000000688,
+        "guaranteed": false
+      },
+      "prior": [
+        {
+          "category": "predictionSurprise",
+          "t": 450,
+          "identity": "contact:8"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 825,
+          "identity": "contact:12"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 6375,
+          "identity": "contact:74"
+        },
+        {
+          "category": "bodilyRelief",
+          "t": 13320,
+          "identity": "ingestion:ingestion:7"
+        },
+        {
+          "category": "bodilyConcern",
+          "t": 14790,
+          "identity": "ingestion:ingestion:7"
+        },
+        {
+          "category": "bodilyRelief",
+          "t": 16440,
+          "identity": "ingestion:ingestion:11"
+        },
+        {
+          "category": "bodilyConcern",
+          "t": 17910,
+          "identity": "ingestion:ingestion:11"
+        },
+        {
+          "category": "predictionSurprise",
+          "t": 18750,
+          "identity": "contact:214"
+        }
+      ],
+      "validation": [
+        {
+          "channel": "bodilyRelief",
+          "event": "ingestion:ingestion:14",
+          "at": 405.6666666666264
+        }
+      ]
+    }
+  ],
+  "appraisalEvents": 102,
+  "bodyFeedback": 14,
+  "reportHash": "292bfc67169ff5cd6b17bd197f5fb93ff29d5fba8d73f4e3924909c43aac4be4"
+}

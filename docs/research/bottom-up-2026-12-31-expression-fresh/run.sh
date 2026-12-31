@@ -162,3 +162,4 @@ sha256sum -c freeze.sha256
 (cd control;node appraisal-live-run.mjs 1 unified-shadow fresh 480)
 (cd live;node expression-live-run.mjs 1 unified-shadow fresh 480)
 node audit-fresh-expression.mjs
+cmp fresh-expression-results.json "$fresh/fresh-expression-results.json"
