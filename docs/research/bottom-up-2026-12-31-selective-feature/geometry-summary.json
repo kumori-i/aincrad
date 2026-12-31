@@ -1,0 +1,63 @@
+{
+  "plants": 641,
+  "priorStarts": 52,
+  "candidateSites": 856,
+  "possibleCuePairs": [
+    [
+      "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+    ],
+    [
+      "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+    ]
+  ],
+  "selected": [
+    {
+      "mira": {
+        "x": -13840,
+        "y": 3040
+      },
+      "aster": {
+        "x": -14000,
+        "y": 2960
+      },
+      "visualCues": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      ],
+      "sourcePair": [
+        "object:639",
+        "object:637"
+      ],
+      "diversity": 3,
+      "nearby": 6,
+      "hash": "025f823273351e466c14ead2ae9d7238abc1fffc0bfe9f9fbe016f36f68b4ccf",
+      "seed": 75400,
+      "communication": 980
+    },
+    {
+      "mira": {
+        "x": 480,
+        "y": 920
+      },
+      "aster": {
+        "x": 520,
+        "y": 1000
+      },
+      "visualCues": [
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      ],
+      "sourcePair": [
+        "object:669",
+        "object:678"
+      ],
+      "diversity": 2,
+      "nearby": 4,
+      "hash": "0300b59e4c791d96120fd36ffb70b1bec8c67323f4d651d27522721188efa413",
+      "seed": 75401,
+      "communication": 981
+    }
+  ]
+}

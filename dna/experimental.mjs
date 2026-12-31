@@ -11,3 +11,5 @@ export {createOutcomePredictor,PREDICTION_RULES} from './experimental/outcome-pr
 export {createGeneralSpecificPredictor,GENERAL_SPECIFIC_RULES} from './experimental/general-specific.mjs';
 
 export {createFeaturePredictor,FEATURE_RULES} from "./experimental/feature-predictor.mjs";
+
+export {createSelectiveFeaturePredictor,SELECTIVE_FEATURE_RULES} from "./experimental/selective-feature.mjs";

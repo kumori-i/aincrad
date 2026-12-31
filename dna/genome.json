@@ -363,6 +363,28 @@
       "scope": "Negative diagnostic of learned reliability for partial feature resemblance; existing predictor stays preferred. Not used by recurrent lifetime or native defaults."
     },
     {
+      "id": "selective-feature-relevance",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/selective-feature.mjs"
+      ],
+      "requires": [
+        "senses",
+        "experience"
+      ],
+      "capabilities": [
+        "selective-feature-relevance"
+      ],
+      "entry": "dna/experimental/selective-feature.mjs",
+      "factory": "createSelectiveFeaturePredictor",
+      "parameters": {
+        "minimumTargets": 2,
+        "maxWeight": 1,
+        "logWeightCap": 4
+      },
+      "scope": "Selective learned predictive relevance, abstains without distinct same-value calibration evidence. Limited fresh diagnostic, not integrated."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],

@@ -1,0 +1,454 @@
+{
+  "checks": 5288,
+  "streams": 2,
+  "groups": {
+    "fresh-mixed": {
+      "all": {
+        "n": 186,
+        "hierarchical": {
+          "loss": 0.5708589565847596,
+          "brier": 0.3235884665549833
+        },
+        "motor": {
+          "loss": 0.6960074352597446,
+          "brier": 0.4211456402758805
+        },
+        "cueMotor": {
+          "loss": 0.6952213021613479,
+          "brier": 0.37779983526186917
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666684
+        },
+        "featureFixed": {
+          "loss": 0.6096619124458835,
+          "brier": 0.35673059412355784
+        },
+        "featureAdaptive": {
+          "loss": 0.5915177665487689,
+          "brier": 0.3410672396499816
+        },
+        "featureSelective": {
+          "loss": 0.5707282809292705,
+          "brier": 0.3235404681010659
+        }
+      },
+      "partial": {
+        "n": 118,
+        "hierarchical": {
+          "loss": 0.4804819758551295,
+          "brier": 0.2623903602238125
+        },
+        "motor": {
+          "loss": 0.666624685422064,
+          "brier": 0.40827504079425164
+        },
+        "cueMotor": {
+          "loss": 0.527007607144691,
+          "brier": 0.2577466329833984
+        },
+        "uniform": {
+          "loss": 1.098612288668108,
+          "brier": 0.6666666666666667
+        },
+        "featureFixed": {
+          "loss": 0.5416459571277481,
+          "brier": 0.31463134096749745
+        },
+        "featureAdaptive": {
+          "loss": 0.5130458627475512,
+          "brier": 0.28994164662779265
+        },
+        "featureSelective": {
+          "loss": 0.4802759955846127,
+          "brier": 0.26231470164390885
+        }
+      },
+      "unseen": {
+        "n": 65,
+        "hierarchical": {
+          "loss": 0.8814985081258576,
+          "brier": 0.537082426521262
+        },
+        "motor": {
+          "loss": 0.8814985081258576,
+          "brier": 0.537082426521262
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681087,
+          "brier": 0.6666666666666664
+        },
+        "uniform": {
+          "loss": 1.0986122886681087,
+          "brier": 0.6666666666666664
+        },
+        "featureFixed": {
+          "loss": 0.8853240931414905,
+          "brier": 0.5403618259282044
+        },
+        "featureAdaptive": {
+          "loss": 0.8852840811153359,
+          "brier": 0.540326478705982
+        },
+        "featureSelective": {
+          "loss": 0.8814985081258576,
+          "brier": 0.537082426521262
+        }
+      },
+      "unseenPartial": {
+        "n": 13,
+        "hierarchical": {
+          "loss": 1.055239862458125,
+          "brier": 0.6575983342054771
+        },
+        "motor": {
+          "loss": 1.055239862458125,
+          "brier": 0.6575983342054771
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666667
+        },
+        "uniform": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666667
+        },
+        "featureFixed": {
+          "loss": 1.0743677875362896,
+          "brier": 0.6739953312401883
+        },
+        "featureAdaptive": {
+          "loss": 1.074167727405516,
+          "brier": 0.6738185951290773
+        },
+        "featureSelective": {
+          "loss": 1.055239862458125,
+          "brier": 0.6575983342054771
+        }
+      },
+      "learnedReliability": {
+        "n": 106,
+        "hierarchical": {
+          "loss": 0.4158242191284693,
+          "brier": 0.21825949418831034
+        },
+        "motor": {
+          "loss": 0.6230396882690191,
+          "brier": 0.3806594216157803
+        },
+        "cueMotor": {
+          "loss": 0.4622976431986435,
+          "brier": 0.21145379898151898
+        },
+        "uniform": {
+          "loss": 1.0986122886681082,
+          "brier": 0.6666666666666662
+        },
+        "featureFixed": {
+          "loss": 0.4819516602480272,
+          "brier": 0.2747448955475686
+        },
+        "featureAdaptive": {
+          "loss": 0.4501138193342231,
+          "brier": 0.24726014147129338
+        },
+        "featureSelective": {
+          "loss": 0.4155949203367619,
+          "brier": 0.21817527048615343
+        }
+      },
+      "activated": {
+        "n": 12,
+        "hierarchical": {
+          "loss": 0.13411377814736328,
+          "brier": 0.02594241001441729
+        },
+        "motor": {
+          "loss": 0.19397156087884682,
+          "brier": 0.0484158459301025
+        },
+        "cueMotor": {
+          "loss": 0.4415264472123364,
+          "brier": 0.19616858780549254
+        },
+        "uniform": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666669
+        },
+        "featureFixed": {
+          "loss": 0.1321787094247235,
+          "brier": 0.025228945863505284
+        },
+        "featureAdaptive": {
+          "loss": 0.13208830548728198,
+          "brier": 0.025198433978697615
+        },
+        "featureSelective": {
+          "loss": 0.13208830548728198,
+          "brier": 0.025198433978697626
+        }
+      },
+      "activatedUnseen": {
+        "n": 0,
+        "hierarchical": {
+          "loss": null,
+          "brier": null
+        },
+        "motor": {
+          "loss": null,
+          "brier": null
+        },
+        "cueMotor": {
+          "loss": null,
+          "brier": null
+        },
+        "uniform": {
+          "loss": null,
+          "brier": null
+        },
+        "featureFixed": {
+          "loss": null,
+          "brier": null
+        },
+        "featureAdaptive": {
+          "loss": null,
+          "brier": null
+        },
+        "featureSelective": {
+          "loss": null,
+          "brier": null
+        }
+      }
+    }
+  },
+  "sites": [
+    {
+      "dir": "native-selective-feature",
+      "i": 0,
+      "file": "mixed-shadow-0.json",
+      "group": "fresh-mixed",
+      "inputHash": "5884ad089eae4f2daf7816e6c4e26280c86a357ec85adce4bacdc84728ea682e",
+      "stats": {
+        "contacts": 172,
+        "inspection": 52,
+        "forecasts": 120,
+        "abstainedForecast": 109,
+        "certified:material-detached": 17,
+        "certified:observed-nondetachment": 71,
+        "certified:custody-acquired": 18,
+        "unknown": 14,
+        "activatedForecast": 11
+      },
+      "sets": {
+        "all": {
+          "n": 106,
+          "hierarchical": {
+            "loss": 0.5535004003453344,
+            "brier": 0.31270380549512017
+          },
+          "motor": {
+            "loss": 0.6928219715127153,
+            "brier": 0.42233671799976386
+          },
+          "cueMotor": {
+            "loss": 0.6798852494809123,
+            "brier": 0.36735768519078404
+          },
+          "uniform": {
+            "loss": 1.0986122886681082,
+            "brier": 0.6666666666666662
+          },
+          "featureFixed": {
+            "loss": 0.5953618191135401,
+            "brier": 0.34863218114560973
+          },
+          "featureAdaptive": {
+            "loss": 0.5732158891736241,
+            "brier": 0.3295932702332625
+          },
+          "featureSelective": {
+            "loss": 0.5532763761313019,
+            "brier": 0.31263071667907677
+          }
+        },
+        "partial": {
+          "n": 67,
+          "hierarchical": {
+            "loss": 0.45213624404447794,
+            "brier": 0.24328688554930775
+          },
+          "motor": {
+            "loss": 0.6555117767622424,
+            "brier": 0.403540425632937
+          },
+          "cueMotor": {
+            "loss": 0.5048294468415505,
+            "brier": 0.24271016861029474
+          },
+          "uniform": {
+            "loss": 1.0986122886681087,
+            "brier": 0.6666666666666663
+          },
+          "featureFixed": {
+            "loss": 0.5183647573195498,
+            "brier": 0.3001287932948585
+          },
+          "featureAdaptive": {
+            "loss": 0.4833279129369961,
+            "brier": 0.2700075312544285
+          },
+          "featureSelective": {
+            "loss": 0.4517818176760084,
+            "brier": 0.24317125249706018
+          }
+        },
+        "unseenPartial": {
+          "n": 7,
+          "hierarchical": {
+            "loss": 1.0609355817710437,
+            "brier": 0.6639524619371558
+          },
+          "motor": {
+            "loss": 1.0609355817710437,
+            "brier": 0.6639524619371558
+          },
+          "cueMotor": {
+            "loss": 1.0986122886681098,
+            "brier": 0.6666666666666669
+          },
+          "uniform": {
+            "loss": 1.0986122886681098,
+            "brier": 0.6666666666666669
+          },
+          "featureFixed": {
+            "loss": 1.0876243909527308,
+            "brier": 0.6859341865889214
+          },
+          "featureAdaptive": {
+            "loss": 1.087252850709865,
+            "brier": 0.685605962382572
+          },
+          "featureSelective": {
+            "loss": 1.0609355817710437,
+            "brier": 0.6639524619371558
+          }
+        }
+      }
+    },
+    {
+      "dir": "native-selective-feature",
+      "i": 1,
+      "file": "mixed-shadow-1.json",
+      "group": "fresh-mixed",
+      "inputHash": "58575a13f198f0bc24872e4d9b452a87ff142e1513c393823d7adfd1ea7bc833",
+      "stats": {
+        "contacts": 129,
+        "inspection": 45,
+        "forecasts": 84,
+        "abstainedForecast": 80,
+        "certified:observed-nondetachment": 54,
+        "certified:material-detached": 15,
+        "unknown": 4,
+        "certified:custody-acquired": 11,
+        "activatedForecast": 4
+      },
+      "sets": {
+        "all": {
+          "n": 80,
+          "hierarchical": {
+            "loss": 0.5938590436019971,
+            "brier": 0.33801064245930207
+          },
+          "motor": {
+            "loss": 0.7002281747245582,
+            "brier": 0.4195674622917352
+          },
+          "cueMotor": {
+            "loss": 0.7155415719629247,
+            "brier": 0.3916356841060574
+          },
+          "uniform": {
+            "loss": 1.0986122886681084,
+            "brier": 0.666666666666666
+          },
+          "featureFixed": {
+            "loss": 0.6286095361112374,
+            "brier": 0.3674609913193389
+          },
+          "featureAdaptive": {
+            "loss": 0.6157677540708354,
+            "brier": 0.35627024912713423
+          },
+          "featureSelective": {
+            "loss": 0.5938520547865782,
+            "brier": 0.3379958887352016
+          }
+        },
+        "partial": {
+          "n": 51,
+          "hierarchical": {
+            "loss": 0.5177204862730443,
+            "brier": 0.2874870818550243
+          },
+          "motor": {
+            "loss": 0.6812239967986922,
+            "brier": 0.4144950254179398
+          },
+          "cueMotor": {
+            "loss": 0.556143621660581,
+            "brier": 0.27750041951277
+          },
+          "uniform": {
+            "loss": 1.0986122886681091,
+            "brier": 0.666666666666667
+          },
+          "featureFixed": {
+            "loss": 0.5722310627581269,
+            "brier": 0.3336837075178273
+          },
+          "featureAdaptive": {
+            "loss": 0.552087090930045,
+            "brier": 0.31612960211829044
+          },
+          "featureSelective": {
+            "loss": 0.5177095234253284,
+            "brier": 0.287463938758396
+          }
+        },
+        "unseenPartial": {
+          "n": 6,
+          "hierarchical": {
+            "loss": 1.0485948565930534,
+            "brier": 0.6501851851851852
+          },
+          "motor": {
+            "loss": 1.0485948565930534,
+            "brier": 0.6501851851851852
+          },
+          "cueMotor": {
+            "loss": 1.0986122886681098,
+            "brier": 0.6666666666666669
+          },
+          "uniform": {
+            "loss": 1.0986122886681098,
+            "brier": 0.6666666666666669
+          },
+          "featureFixed": {
+            "loss": 1.0589017502171083,
+            "brier": 0.6600666666666667
+          },
+          "featureAdaptive": {
+            "loss": 1.0589017502171083,
+            "brier": 0.6600666666666667
+          },
+          "featureSelective": {
+            "loss": 1.0485948565930534,
+            "brier": 0.6501851851851852
+          }
+        }
+      }
+    }
+  ],
+  "predictionHash": "88d2e991c098dea3c2cb7da82d7edfe50a23df5508916d5468393b63ce3d34ce"
+}
