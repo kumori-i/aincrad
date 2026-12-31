@@ -1,0 +1,23 @@
+--- ../native-genome-lifecycle/source/src/discovery.js	2026-12-31 12:33:07.651191748 -0600
++++ discovery.js	2026-12-31 14:47:39.041789672 -0600
+@@ -509,7 +509,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,observeOrdinaryFood=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -607,6 +607,11 @@
+   const knownHeld=npc.inventory.items.find(id=>d.effects.some(e=>e.objectId===id&&e.effect==='sustained')&&sampleEligible(npc,id,body,foodLearning));
+   survivalObserve(noteSurvivalDecision,survivalScope,'food:held-supported-found',knownHeld?1:0);
+   if(hungry)survivalObserve(noteSurvivalDecision,survivalScope,'enter:ordinary-food');
++  if(hungry&&knownHeld&&typeof observeOrdinaryFood==='function'){
++    // Research-only read-only presentation; existing priority and native eligibility are unchanged.
++    const feasible=npc.inventory.items.filter(id=>d.effects.some(e=>e.objectId===id&&e.effect==='sustained')&&sampleEligible(npc,id,body,foodLearning));
++    observeOrdinaryFood(structuredClone({selected:knownHeld,feasible,held:[...npc.inventory.items],body,sequenceActive:!!d.run}));
++  }
+   if(hungry&&knownHeld)return wrap({type:'sample',targetId:knownHeld},energyFoodNeed?'My energy feels diminished; an earlier portion of this held object brought relief, so I can test another portion.':'An earlier portion of this held object brought bodily relief; I can test another portion.','food');
+   if(hungry&&(trialHunger||energyFoodNeed)&&!d.run){const unfinished=unfinishedHeldTrial(npc,body);if(unfinished)return wrap(unfinished,'I already hold the result of a learned operation sequence; I can cautiously test its first portion before acquiring more.','food');}
+   if(hungry&&!d.run&&npc.inventory.items.length<=DISCOVERY_RULES.capacity){
