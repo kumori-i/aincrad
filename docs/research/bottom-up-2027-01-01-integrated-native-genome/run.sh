@@ -310,3 +310,14 @@ node guards-integrated-appraisal.mjs
 (cd native;node integrated-genome-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-integrated.mjs
 cmp integrated-results.json "$integrated/integrated-results.json"
+mkdir fresh
+cp native/*.mjs native/unified-panel.json fresh/
+cp -aL native/source fresh/source
+cp "$integrated/"{integrated-fresh-run.mjs,fresh-panel.json} fresh/
+cp "$integrated/"{FRESH-PROTOCOL.md,audit-integrated-fresh.mjs,fresh-freeze.sha256} .
+sha256sum -c fresh-freeze.sha256
+for i in 0 1 2 3;do
+ seconds=480; if [ "$i" -lt 2 ];then seconds=900;fi
+ (cd fresh;node integrated-fresh-run.mjs "$i" unified-shadow fresh "$seconds" shadow)
+ node audit-integrated-fresh.mjs
+done

@@ -18,3 +18,12 @@ Restored the exact prior peer-awake observer guard; no
 choice, region, appraisal, body, sensory geometry or learning
 threshold changed. Restart from blank scope under this
 amended freeze; no results inspected or reused.
+
+Following the successful matched integrated calibration,
+preregister the four geometry-only independent ordinary sites
+already frozen. 900s each tier-A and 480s each tier-B,
+unchanged physical world and blank acquired knowledge, all
+research ranks withheld. Evaluate each actual run as it
+completes, with opportunity counts and exact observed outcome
+checks. No predefined behavioral success or active comparison
+yet.
