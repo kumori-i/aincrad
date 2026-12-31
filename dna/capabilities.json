@@ -135,9 +135,9 @@
       "name": "Distinguishing custody acquisition from material detachment",
       "status": "research-verified",
       "implementation": ["docs/research/bottom-up-2026-12-30-native-custody/typed-outcome.mjs", "docs/research/bottom-up-2026-12-30-native-custody/custody-opportunity.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-30-native-custody/README.md"],
-      "finding": "49 ordinary native custody receipts newly admitted without altering any earlier proofs; 16 active and 32 duplicate control receipts also validated. Two of nine ordinary sites offered reuse of own custody outcome; Aster acquired both distinct targets while both matched controls struck them. One control held target 9.05 simulated seconds later, other censored.",
-      "limit": "Research-only typed custody adapter and bounded preference on prior calibration sites; not arbitrary physical outcomes, broad utility, new task rewards, or native integration. Seven sites no gate."
+      "evidence": ["docs/research/bottom-up-2026-12-30-native-custody/README.md", "docs/research/bottom-up-2026-12-31-native-custody-holdout/README.md"],
+      "finding": "49 ordinary calibration and 32 fresh native custody receipts newly admitted without altering earlier proofs. Calibration 2/9 and fresh 2/6 sites offered qualifying first custody choices; all four actual paid acquisitions while controls did not hold the target on that choice. Fresh Mira control censored, Aster later held target 7.20 simulated seconds later.",
+      "limit": "Research-only typed custody adapter and bounded preference; limited native fresh panel, 11/15 sites no gate. Not arbitrary physical outcomes, task reward, broad utility or stable native integration. Fresh active detachments 18 vs19 controls; no general efficiency claim."
     },
     {
       "id": "adaptive-persistence-regulation",
