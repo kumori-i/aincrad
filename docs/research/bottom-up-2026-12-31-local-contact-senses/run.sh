@@ -155,3 +155,5 @@ sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 cmp own-motion-calibration.mjs "$repo/dna/experimental/own-motion-calibration.mjs"
 node guards-radial.mjs
 node audit-radial.mjs
+cmp ../native-local-contact-results.json "$local/native-local-contact-results.json"
+cmp radial-results.json "$local/radial/radial-results.json"

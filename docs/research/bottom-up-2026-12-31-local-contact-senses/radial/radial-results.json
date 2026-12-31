@@ -1,0 +1,435 @@
+{
+  "checks": 86,
+  "counts": {
+    "own:unseen-boundary": 6,
+    "own:complete:directed": 24,
+    "own:complete:local": 4,
+    "peer:unseen-boundary": 6,
+    "peer:complete:directed": 20,
+    "peer:complete:local": 4,
+    "all:baseline:correct": 4,
+    "all:calibrated:correct": 3,
+    "directed:baseline:correct": 4,
+    "directed:calibrated:correct": 3,
+    "all:calibrated:abstained": 1,
+    "directed:calibrated:abstained": 1
+  },
+  "unqualified": [],
+  "rows": [
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "begin": 3180,
+      "end": 3465,
+      "event": 43,
+      "truth": "pull",
+      "prior": [
+        {
+          "label": "strike",
+          "event": 12,
+          "end": 630,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 22,
+          "end": 1470,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 31,
+          "end": 2385,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 33,
+          "end": 2580,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 35,
+          "end": 2910,
+          "source": "directed"
+        }
+      ],
+      "all": {
+        "baseline": {
+          "label": "pull",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.008666719234737143,
+          "margin": 0.24263125241525393,
+          "ownEvent": 22,
+          "ownEnd": 1470
+        },
+        "calibrated": {
+          "label": "pull",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.008666719234737143,
+          "margin": 0.24263125241525393,
+          "ownEvent": 22,
+          "ownEnd": 1470,
+          "calibration": {
+            "bound": 0.037411339739177325,
+            "events": [
+              22,
+              35
+            ],
+            "distance": 0.008666719234737143
+          }
+        }
+      },
+      "directed": {
+        "baseline": {
+          "label": "pull",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.008666719234737143,
+          "margin": 0.24263125241525393,
+          "ownEvent": 22,
+          "ownEnd": 1470
+        },
+        "calibrated": {
+          "label": "pull",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.008666719234737143,
+          "margin": 0.24263125241525393,
+          "ownEvent": 22,
+          "ownEnd": 1470,
+          "calibration": {
+            "bound": 0.037411339739177325,
+            "events": [
+              22,
+              35
+            ],
+            "distance": 0.008666719234737143
+          }
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "begin": 4125,
+      "end": 4365,
+      "event": 53,
+      "truth": "strike",
+      "prior": [
+        {
+          "label": "strike",
+          "event": 12,
+          "end": 630,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 22,
+          "end": 1470,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 31,
+          "end": 2385,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 33,
+          "end": 2580,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 35,
+          "end": 2910,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 50,
+          "end": 3840,
+          "source": "directed"
+        }
+      ],
+      "all": {
+        "baseline": {
+          "label": "strike",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.027243210285725857,
+          "margin": 0.19458218298240232,
+          "ownEvent": 12,
+          "ownEnd": 630
+        },
+        "calibrated": {
+          "label": null,
+          "reason": "insufficient-own-variation",
+          "events": [
+            12
+          ]
+        }
+      },
+      "directed": {
+        "baseline": {
+          "label": "strike",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.027243210285725857,
+          "margin": 0.19458218298240232,
+          "ownEvent": 12,
+          "ownEnd": 630
+        },
+        "calibrated": {
+          "label": null,
+          "reason": "insufficient-own-variation",
+          "events": [
+            12
+          ]
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "begin": 5985,
+      "end": 6150,
+      "event": 73,
+      "truth": "grasp",
+      "prior": [
+        {
+          "label": "strike",
+          "event": 12,
+          "end": 630,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 22,
+          "end": 1470,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 31,
+          "end": 2385,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 33,
+          "end": 2580,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 35,
+          "end": 2910,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 50,
+          "end": 3840,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 53,
+          "end": 4170,
+          "source": "directed"
+        }
+      ],
+      "all": {
+        "baseline": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.03035932342634512,
+          "margin": 0.1993665011680299,
+          "ownEvent": 31,
+          "ownEnd": 2385
+        },
+        "calibrated": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.03035932342634512,
+          "margin": 0.1993665011680299,
+          "ownEvent": 31,
+          "ownEnd": 2385,
+          "calibration": {
+            "bound": 0.057901624532503526,
+            "events": [
+              31,
+              33,
+              50
+            ],
+            "distance": 0.03035932342634512
+          }
+        }
+      },
+      "directed": {
+        "baseline": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.03035932342634512,
+          "margin": 0.1993665011680299,
+          "ownEvent": 31,
+          "ownEnd": 2385
+        },
+        "calibrated": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.03035932342634512,
+          "margin": 0.1993665011680299,
+          "ownEvent": 31,
+          "ownEnd": 2385,
+          "calibration": {
+            "bound": 0.057901624532503526,
+            "events": [
+              31,
+              33,
+              50
+            ],
+            "distance": 0.03035932342634512
+          }
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "begin": 6330,
+      "end": 6495,
+      "event": 87,
+      "truth": "grasp",
+      "prior": [
+        {
+          "label": "strike",
+          "event": 10,
+          "end": 585,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 12,
+          "end": 915,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 14,
+          "end": 1260,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 20,
+          "end": 1725,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 22,
+          "end": 2055,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 25,
+          "end": 2250,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 27,
+          "end": 2565,
+          "source": "directed"
+        },
+        {
+          "label": "pull",
+          "event": 43,
+          "end": 3465,
+          "source": "local"
+        },
+        {
+          "label": "strike",
+          "event": 51,
+          "end": 4095,
+          "source": "directed"
+        },
+        {
+          "label": "strike",
+          "event": 53,
+          "end": 4365,
+          "source": "local"
+        },
+        {
+          "label": "grasp",
+          "event": 69,
+          "end": 5715,
+          "source": "directed"
+        },
+        {
+          "label": "grasp",
+          "event": 73,
+          "end": 6150,
+          "source": "local"
+        }
+      ],
+      "all": {
+        "baseline": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.01236158789131651,
+          "margin": 0.20795551500913234,
+          "ownEvent": 73,
+          "ownEnd": 6150
+        },
+        "calibrated": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.01236158789131651,
+          "margin": 0.20795551500913234,
+          "ownEvent": 73,
+          "ownEnd": 6150,
+          "calibration": {
+            "bound": 0.05977242172597127,
+            "events": [
+              20,
+              25,
+              69,
+              73
+            ],
+            "distance": 0.01236158789131651
+          }
+        }
+      },
+      "directed": {
+        "baseline": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.013899748029015616,
+          "margin": 0.20693356641655963,
+          "ownEvent": 69,
+          "ownEnd": 5715
+        },
+        "calibrated": {
+          "label": "grasp",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.013899748029015616,
+          "margin": 0.20693356641655963,
+          "ownEvent": 69,
+          "ownEnd": 5715,
+          "calibration": {
+            "bound": 0.05977242172597127,
+            "events": [
+              20,
+              25,
+              69
+            ],
+            "distance": 0.013899748029015616
+          }
+        }
+      }
+    }
+  ]
+}
