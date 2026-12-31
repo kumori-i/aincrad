@@ -226,6 +226,28 @@
       "scope": "Combine individual general motor priors with independent matching cue observations. No action preference or supplied knowledge."
     },
     {
+      "id": "predictive-curiosity",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-predictive-curiosity/predictive-curiosity.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "parameters": {
+        "nearTie": 1.5,
+        "epsilon": 1e-12,
+        "reach": 80
+      },
+      "capabilities": [
+        "predictive-curiosity"
+      ],
+      "scope": "Use disagreement between separate firsthand predictive evidence pools to select an optional experiment; no outcome reward."
+    },
+    {
       "id": "decision-arbitration",
       "status": "research-only",
       "implementation": [

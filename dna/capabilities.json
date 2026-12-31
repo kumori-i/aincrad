@@ -176,6 +176,15 @@
       "limit": "Prequential prediction only, no causal choice effect. All sites start near grassy cues; 54 unknown outcomes excluded. Top-label accuracy favors simple fallback. No reward, learned value, neural system or native integration."
     },
     {
+      "id": "predictive-curiosity",
+      "name": "Curiosity guided by competing learned expectations",
+      "status": "research-verified",
+      "implementation": ["docs/research/bottom-up-2026-12-31-predictive-curiosity/predictive-curiosity.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-31-predictive-curiosity/README.md"],
+      "finding": "61 qualifying disagreements across 18/21 ordinary native sites; latest cohort 5/6 first gates tested in 15 matched runs. All five yielded certified observations, including two non-detachments. Two later comparable new-target contacts improved actual-outcome probability 0.40 to 0.52 when the intervention observation was retained; three lacked later comparable outcome.",
+      "limit": "Authored optional near-tie decision rule, individual learned predictions; selected diagnostic cohort. Same-active-path memory omission tests evidence effect, not counterfactual later choice. No subjective curiosity, global utility, or native integration."
+    },
+    {
       "id": "communication",
       "name": "Emergent communication and teaching",
       "status": "native-scaffold",

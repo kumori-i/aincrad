@@ -1,0 +1,392 @@
+{
+  "auditedSites": 21,
+  "gateSites": 18,
+  "gateCount": 61,
+  "causalCohortSites": 6,
+  "causalGateSites": 5,
+  "firstCertified": 5,
+  "endpointScored": 2,
+  "improved": 2,
+  "worsened": 0,
+  "tied": 0,
+  "out": [
+    {
+      "i": 1,
+      "t": 2454,
+      "actor": "aster",
+      "target": "object:660",
+      "base": {
+        "type": "strike",
+        "targetId": "object:660"
+      },
+      "selected": {
+        "type": "grasp",
+        "targetId": "object:660"
+      },
+      "divergence": 0.04247475919884932,
+      "choiceGap": 0.8639900432899594,
+      "active": "observed-nondetachment",
+      "shadow": "observed-nondetachment",
+      "withheld": "observed-nondetachment",
+      "activeReceipt": {
+        "ok": false,
+        "code": "object_still_attached",
+        "durationSeconds": 2.4451331025633034
+      },
+      "shadowReceipt": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 3.9122129641012853
+      },
+      "endpoint": {
+        "reason": "no-later-untouched-same-cue-certified-contact"
+      },
+      "totals": {
+        "active": {
+          "observation-without-detachment": 21,
+          "observed-nondetachment": 33,
+          "material-detached": 9,
+          "custody-acquired": 5
+        },
+        "shadow": {
+          "observation-without-detachment": 20,
+          "observed-nondetachment": 29,
+          "material-detached": 9,
+          "custody-acquired": 6
+        },
+        "withheld": {
+          "observation-without-detachment": 20,
+          "observed-nondetachment": 29,
+          "material-detached": 9,
+          "custody-acquired": 6
+        }
+      },
+      "proofErrors": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "i": 2,
+      "t": 2059,
+      "actor": "mira",
+      "target": "object:621",
+      "base": {
+        "type": "strike",
+        "targetId": "object:621"
+      },
+      "selected": {
+        "type": "pull",
+        "targetId": "object:621"
+      },
+      "divergence": 0.04247475919884931,
+      "choiceGap": 0.5371609865687788,
+      "active": "material-detached",
+      "shadow": "observed-nondetachment",
+      "withheld": "observed-nondetachment",
+      "activeReceipt": {
+        "ok": true,
+        "code": "piece_detached",
+        "durationSeconds": 4.890266205126607,
+        "materialId": "object:723"
+      },
+      "shadowReceipt": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 3.9122129641012853
+      },
+      "endpoint": {
+        "reason": "no-later-untouched-same-cue-certified-contact"
+      },
+      "totals": {
+        "active": {
+          "observation-without-detachment": 20,
+          "observed-nondetachment": 31,
+          "material-detached": 8,
+          "custody-acquired": 5
+        },
+        "shadow": {
+          "observation-without-detachment": 14,
+          "observed-nondetachment": 20,
+          "material-detached": 5,
+          "custody-acquired": 3
+        },
+        "withheld": {
+          "observation-without-detachment": 14,
+          "observed-nondetachment": 20,
+          "material-detached": 5,
+          "custody-acquired": 3
+        }
+      },
+      "proofErrors": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "i": 3,
+      "t": 5720,
+      "actor": "aster",
+      "target": "object:725",
+      "base": {
+        "type": "pull",
+        "targetId": "object:725"
+      },
+      "selected": {
+        "type": "grasp",
+        "targetId": "object:725"
+      },
+      "divergence": 0.04247475919884931,
+      "choiceGap": 1.351367765571922,
+      "active": "custody-acquired",
+      "shadow": "ambiguous-observed-change",
+      "withheld": "ambiguous-observed-change",
+      "activeReceipt": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 2.4451331025633034,
+        "materialId": "object:725"
+      },
+      "shadowReceipt": {
+        "ok": false,
+        "code": "nothing_detached",
+        "durationSeconds": 4.686592946956381
+      },
+      "endpoint": {
+        "reason": "scored",
+        "t": 8764,
+        "target": "object:723",
+        "at": 146.06666666667505,
+        "effect": "custody-acquired",
+        "full": {
+          "probabilities": [
+            0.12000000000000002,
+            0.52,
+            0.36
+          ],
+          "count": 4,
+          "specificCount": 2,
+          "otherCount": 2,
+          "specificEvents": [
+            31,
+            72
+          ],
+          "otherEvents": [
+            60,
+            79
+          ]
+        },
+        "masked": {
+          "probabilities": [
+            0.15000000000000002,
+            0.4,
+            0.44999999999999996
+          ],
+          "count": 3,
+          "specificCount": 1,
+          "otherCount": 2,
+          "specificEvents": [
+            31
+          ],
+          "otherEvents": [
+            60,
+            79
+          ]
+        },
+        "lossFull": 0.6539264674066639,
+        "lossMasked": 0.916290731874155,
+        "improvement": 0.26236426446749106,
+        "interventionEvent": 72,
+        "retained": true,
+        "samePath": true
+      },
+      "totals": {
+        "active": {
+          "observation-without-detachment": 21,
+          "observed-nondetachment": 25,
+          "material-detached": 10,
+          "custody-acquired": 7
+        },
+        "shadow": {
+          "observation-without-detachment": 23,
+          "observed-nondetachment": 23,
+          "material-detached": 10,
+          "custody-acquired": 7
+        },
+        "withheld": {
+          "observation-without-detachment": 23,
+          "observed-nondetachment": 23,
+          "material-detached": 10,
+          "custody-acquired": 7
+        }
+      },
+      "proofErrors": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "i": 4,
+      "t": 6119,
+      "actor": "aster",
+      "target": "object:598",
+      "base": {
+        "type": "grasp",
+        "targetId": "object:598"
+      },
+      "selected": {
+        "type": "pull",
+        "targetId": "object:598"
+      },
+      "divergence": 0.07172253258747838,
+      "choiceGap": 1.3190943305380642,
+      "active": "material-detached",
+      "shadow": "observed-nondetachment",
+      "withheld": "observed-nondetachment",
+      "activeReceipt": {
+        "ok": true,
+        "code": "piece_detached",
+        "durationSeconds": 4.785884190580909,
+        "materialId": "object:726"
+      },
+      "shadowReceipt": {
+        "ok": false,
+        "code": "object_still_attached",
+        "durationSeconds": 2.4451331025633034
+      },
+      "endpoint": {
+        "reason": "no-later-untouched-same-cue-certified-contact"
+      },
+      "totals": {
+        "active": {
+          "observation-without-detachment": 19,
+          "material-detached": 9,
+          "observed-nondetachment": 32,
+          "custody-acquired": 6
+        },
+        "shadow": {
+          "observation-without-detachment": 21,
+          "material-detached": 8,
+          "observed-nondetachment": 32,
+          "custody-acquired": 6
+        },
+        "withheld": {
+          "observation-without-detachment": 21,
+          "material-detached": 8,
+          "observed-nondetachment": 32,
+          "custody-acquired": 6
+        }
+      },
+      "proofErrors": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "i": 5,
+      "t": 3308,
+      "actor": "aster",
+      "target": "object:547",
+      "base": {
+        "type": "strike",
+        "targetId": "object:547"
+      },
+      "selected": {
+        "type": "grasp",
+        "targetId": "object:547"
+      },
+      "divergence": 0.04247475919884932,
+      "choiceGap": 0.12439833674579859,
+      "active": "observed-nondetachment",
+      "shadow": "observed-nondetachment",
+      "withheld": "observed-nondetachment",
+      "activeReceipt": {
+        "ok": false,
+        "code": "object_still_attached",
+        "durationSeconds": 2.4451331025633034
+      },
+      "shadowReceipt": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 3.8287073524647273
+      },
+      "endpoint": {
+        "reason": "scored",
+        "t": 6688,
+        "target": "object:548",
+        "at": 111.46666666666162,
+        "effect": "observed-nondetachment",
+        "full": {
+          "probabilities": [
+            0.12000000000000002,
+            0.36,
+            0.52
+          ],
+          "count": 4,
+          "specificCount": 2,
+          "otherCount": 2,
+          "specificEvents": [
+            11,
+            42
+          ],
+          "otherEvents": [
+            25,
+            75
+          ]
+        },
+        "masked": {
+          "probabilities": [
+            0.15000000000000002,
+            0.44999999999999996,
+            0.4
+          ],
+          "count": 3,
+          "specificCount": 1,
+          "otherCount": 2,
+          "specificEvents": [
+            11
+          ],
+          "otherEvents": [
+            25,
+            75
+          ]
+        },
+        "lossFull": 0.6539264674066639,
+        "lossMasked": 0.916290731874155,
+        "improvement": 0.26236426446749106,
+        "interventionEvent": 42,
+        "retained": true,
+        "samePath": true
+      },
+      "totals": {
+        "active": {
+          "observation-without-detachment": 21,
+          "observed-nondetachment": 24,
+          "material-detached": 10,
+          "custody-acquired": 5
+        },
+        "shadow": {
+          "observation-without-detachment": 19,
+          "observed-nondetachment": 29,
+          "material-detached": 8,
+          "custody-acquired": 6
+        },
+        "withheld": {
+          "observation-without-detachment": 19,
+          "observed-nondetachment": 29,
+          "material-detached": 8,
+          "custody-acquired": 6
+        }
+      },
+      "proofErrors": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

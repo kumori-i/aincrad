@@ -1,0 +1,661 @@
+{
+  "sites": 21,
+  "gateSites": 18,
+  "gates": 61,
+  "total": {
+    "menus": 1992,
+    "priority-or-scope": 52,
+    "no-stronger-conflict": 245,
+    "option:unsupported": 299,
+    "accepted": 769,
+    "not-feasible": 302,
+    "not-motor": 1057,
+    "no-near-tie": 189,
+    "option:no-modal-conflict": 30,
+    "preserve-known-success": 86,
+    "eligible": 61,
+    "unmatched": 6,
+    "option:conflict": 12
+  },
+  "runs": [
+    {
+      "dir": "social",
+      "i": 0,
+      "input": "1ea54b07965d1d3fa04d098ad0bf3981ea8f88c74e63e56570939c0de2e86314",
+      "stats": {
+        "menus": 97,
+        "priority-or-scope": 3,
+        "no-stronger-conflict": 16,
+        "option:unsupported": 20,
+        "accepted": 42,
+        "not-feasible": 10,
+        "not-motor": 50,
+        "no-near-tie": 11,
+        "option:no-modal-conflict": 2,
+        "preserve-known-success": 4,
+        "eligible": 3
+      },
+      "diagnostics": 0,
+      "gates": 3,
+      "firstGate": {
+        "t": 6680,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:565"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:565"
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 1,
+      "input": "ebb664555d076d703f5a45b8667c6d898e87b8514ebf8ec2337784c5a4441c43",
+      "stats": {
+        "menus": 89,
+        "priority-or-scope": 3,
+        "not-motor": 51,
+        "accepted": 37,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 16,
+        "not-feasible": 7,
+        "no-near-tie": 8,
+        "option:no-modal-conflict": 2,
+        "eligible": 5,
+        "preserve-known-success": 2
+      },
+      "diagnostics": 0,
+      "gates": 5,
+      "firstGate": {
+        "t": 6889,
+        "actor": "aster",
+        "base": {
+          "type": "strike",
+          "targetId": "object:723"
+        },
+        "action": {
+          "type": "grasp",
+          "targetId": "object:723"
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 2,
+      "input": "af51a638b2aa6e32c9af55abab6a7d3edea10efd40ab0d948286ba68c85319dc",
+      "stats": {
+        "menus": 102,
+        "priority-or-scope": 3,
+        "not-motor": 54,
+        "no-stronger-conflict": 9,
+        "option:unsupported": 13,
+        "not-feasible": 19,
+        "accepted": 38,
+        "no-near-tie": 10,
+        "preserve-known-success": 4,
+        "eligible": 3
+      },
+      "diagnostics": 0,
+      "gates": 3,
+      "firstGate": {
+        "t": 8672,
+        "actor": "aster",
+        "base": {
+          "type": "grasp",
+          "targetId": "object:600"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:600"
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 3,
+      "input": "21257625dad04480c2514dde0561a71e46e44ada899555c1a1625d38ea94a22c",
+      "stats": {
+        "menus": 100,
+        "priority-or-scope": 3,
+        "accepted": 36,
+        "not-motor": 58,
+        "no-stronger-conflict": 8,
+        "option:unsupported": 12,
+        "no-near-tie": 9,
+        "not-feasible": 16,
+        "unmatched": 1,
+        "eligible": 1,
+        "preserve-known-success": 5
+      },
+      "diagnostics": 0,
+      "gates": 1,
+      "firstGate": {
+        "t": 5262,
+        "actor": "aster",
+        "base": {
+          "type": "pull",
+          "targetId": "object:725"
+        },
+        "action": {
+          "type": "grasp",
+          "targetId": "object:725"
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 4,
+      "input": "c7dda65c9ee953409de29fc675db625c8958d805a5f461395d457dd8efadc648",
+      "stats": {
+        "menus": 89,
+        "priority-or-scope": 3,
+        "not-motor": 48,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 17,
+        "accepted": 26,
+        "no-near-tie": 6,
+        "not-feasible": 16,
+        "option:no-modal-conflict": 1,
+        "preserve-known-success": 3
+      },
+      "diagnostics": 0,
+      "gates": 0,
+      "firstGate": null
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "input": "9c18c746de1c2cb30543226f9ac88c81caf2ac6f4a46024572a682a1452a748d",
+      "stats": {
+        "menus": 101,
+        "priority-or-scope": 2,
+        "not-motor": 55,
+        "accepted": 43,
+        "no-stronger-conflict": 12,
+        "option:unsupported": 12,
+        "not-feasible": 17,
+        "no-near-tie": 10,
+        "option:no-modal-conflict": 2,
+        "option:conflict": 2,
+        "preserve-known-success": 4,
+        "eligible": 1
+      },
+      "diagnostics": 2,
+      "gates": 1,
+      "firstGate": {
+        "t": 7038,
+        "actor": "aster",
+        "base": {
+          "type": "grasp",
+          "targetId": "object:723"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:723"
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 1,
+      "input": "54483c8a015f2606efceea4aa3bea5fd7403527e77ddcb9bb46ffd62848fe2ac",
+      "stats": {
+        "menus": 74,
+        "priority-or-scope": 2,
+        "not-motor": 36,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 17,
+        "accepted": 22,
+        "not-feasible": 19,
+        "option:no-modal-conflict": 2,
+        "no-near-tie": 4,
+        "unmatched": 1,
+        "option:conflict": 1
+      },
+      "diagnostics": 1,
+      "gates": 0,
+      "firstGate": null
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "input": "118771fb1a6f88d8b71e289e659557d65d429c726230c5df97607b96f3404af8",
+      "stats": {
+        "menus": 95,
+        "priority-or-scope": 3,
+        "no-stronger-conflict": 11,
+        "option:unsupported": 14,
+        "accepted": 41,
+        "not-motor": 53,
+        "no-near-tie": 12,
+        "not-feasible": 8,
+        "preserve-known-success": 6,
+        "eligible": 2,
+        "option:conflict": 1,
+        "option:no-modal-conflict": 1
+      },
+      "diagnostics": 1,
+      "gates": 2,
+      "firstGate": {
+        "t": 4510,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:721"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:721"
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 3,
+      "input": "f9eca787955b2ca69e549a102c63a57cb581c0b7666add1a61693128644f8843",
+      "stats": {
+        "menus": 102,
+        "priority-or-scope": 2,
+        "accepted": 44,
+        "not-motor": 56,
+        "not-feasible": 12,
+        "no-stronger-conflict": 12,
+        "option:unsupported": 16,
+        "no-near-tie": 14,
+        "eligible": 2,
+        "preserve-known-success": 4
+      },
+      "diagnostics": 0,
+      "gates": 2,
+      "firstGate": {
+        "t": 3498,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:499"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:499"
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 0,
+      "input": "f091a5fdc521f6ca2d983ccac7aec015c9963ac74cf95332b6e711a9a4e2eae7",
+      "stats": {
+        "menus": 112,
+        "priority-or-scope": 2,
+        "not-motor": 64,
+        "no-stronger-conflict": 12,
+        "option:unsupported": 12,
+        "accepted": 41,
+        "no-near-tie": 14,
+        "not-feasible": 9,
+        "option:conflict": 3,
+        "option:no-modal-conflict": 3,
+        "eligible": 3,
+        "preserve-known-success": 8
+      },
+      "diagnostics": 3,
+      "gates": 3,
+      "firstGate": {
+        "t": 3316,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:647"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:647"
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 1,
+      "input": "1a5709c2b9aadb80cacaa43dbb9024e956c8e9a51c371d8210a3ef707bea1c7a",
+      "stats": {
+        "menus": 79,
+        "priority-or-scope": 2,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 15,
+        "accepted": 36,
+        "not-motor": 40,
+        "no-near-tie": 7,
+        "not-feasible": 12,
+        "unmatched": 1,
+        "preserve-known-success": 4,
+        "option:no-modal-conflict": 1,
+        "option:conflict": 1,
+        "eligible": 1
+      },
+      "diagnostics": 1,
+      "gates": 1,
+      "firstGate": {
+        "t": 10330,
+        "actor": "aster",
+        "base": {
+          "type": "strike",
+          "targetId": "object:519"
+        },
+        "action": {
+          "type": "grasp",
+          "targetId": "object:519"
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 2,
+      "input": "598c61d8634f37b3aa38a95a5ccfb45325d63e6716ae3b74cf632abafd1adc9b",
+      "stats": {
+        "menus": 98,
+        "priority-or-scope": 2,
+        "no-stronger-conflict": 11,
+        "option:unsupported": 12,
+        "not-motor": 52,
+        "accepted": 42,
+        "no-near-tie": 11,
+        "not-feasible": 13,
+        "preserve-known-success": 6,
+        "eligible": 3,
+        "option:no-modal-conflict": 1
+      },
+      "diagnostics": 0,
+      "gates": 3,
+      "firstGate": {
+        "t": 4359,
+        "actor": "aster",
+        "base": {
+          "type": "strike",
+          "targetId": "object:652"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:652"
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 3,
+      "input": "ee2300541e1439651f48a0e918942914571715b474c7947c9618dae5757bdda8",
+      "stats": {
+        "menus": 101,
+        "priority-or-scope": 3,
+        "not-motor": 55,
+        "no-stronger-conflict": 12,
+        "option:unsupported": 11,
+        "accepted": 40,
+        "not-feasible": 12,
+        "no-near-tie": 13,
+        "eligible": 2,
+        "preserve-known-success": 4,
+        "option:no-modal-conflict": 3
+      },
+      "diagnostics": 0,
+      "gates": 2,
+      "firstGate": {
+        "t": 3307,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:581"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:581"
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 4,
+      "input": "ac4c27a93568e6e8ee97d99b7e23495ce547eede348bc2be6dfa6345362395f6",
+      "stats": {
+        "menus": 42,
+        "priority-or-scope": 2,
+        "not-motor": 21,
+        "no-stronger-conflict": 7,
+        "option:unsupported": 10,
+        "not-feasible": 9,
+        "accepted": 13,
+        "eligible": 1,
+        "preserve-known-success": 2
+      },
+      "diagnostics": 0,
+      "gates": 1,
+      "firstGate": {
+        "t": 6899,
+        "actor": "mira",
+        "base": {
+          "type": "grasp",
+          "targetId": "object:724"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:724"
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 5,
+      "input": "9735d537c99016726392c36eea7b39b20957efc3591396c7d9cb0e43508f31ad",
+      "stats": {
+        "menus": 113,
+        "priority-or-scope": 2,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 16,
+        "not-motor": 60,
+        "accepted": 45,
+        "no-near-tie": 8,
+        "not-feasible": 14,
+        "eligible": 7,
+        "preserve-known-success": 9,
+        "option:no-modal-conflict": 1,
+        "option:conflict": 1
+      },
+      "diagnostics": 1,
+      "gates": 7,
+      "firstGate": {
+        "t": 2923,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:516"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:516"
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 0,
+      "input": "e8c574bd3059f0636f9196fa108a37d4b400949ca618f0352e997a3d2ab48234",
+      "stats": {
+        "menus": 58,
+        "priority-or-scope": 2,
+        "no-stronger-conflict": 6,
+        "option:unsupported": 8,
+        "accepted": 23,
+        "no-near-tie": 6,
+        "not-motor": 34,
+        "not-feasible": 9,
+        "preserve-known-success": 1,
+        "unmatched": 3
+      },
+      "diagnostics": 0,
+      "gates": 0,
+      "firstGate": null
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 1,
+      "input": "2e491fb88efee063f3ad392ce76ae79d9b2954b876d50cef922ed7ff5987c82c",
+      "stats": {
+        "menus": 105,
+        "priority-or-scope": 2,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 20,
+        "not-motor": 54,
+        "accepted": 43,
+        "no-near-tie": 9,
+        "not-feasible": 13,
+        "eligible": 9,
+        "preserve-known-success": 5
+      },
+      "diagnostics": 0,
+      "gates": 9,
+      "firstGate": {
+        "t": 2454,
+        "actor": "aster",
+        "base": {
+          "type": "strike",
+          "targetId": "object:660"
+        },
+        "action": {
+          "type": "grasp",
+          "targetId": "object:660"
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 2,
+      "input": "f44a5f0a17f119a1ec756801a3db9d724ab788cad23676a8ef28e6fd4409cf24",
+      "stats": {
+        "menus": 112,
+        "priority-or-scope": 3,
+        "not-motor": 53,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 16,
+        "accepted": 28,
+        "no-near-tie": 9,
+        "not-feasible": 32,
+        "eligible": 2,
+        "option:no-modal-conflict": 3
+      },
+      "diagnostics": 0,
+      "gates": 2,
+      "firstGate": {
+        "t": 2059,
+        "actor": "mira",
+        "base": {
+          "type": "strike",
+          "targetId": "object:621"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:621"
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 3,
+      "input": "60a49fe47bde52ea80bc3e2daf178930e28fc34f3c56e39edad6f4224810b3f0",
+      "stats": {
+        "menus": 114,
+        "priority-or-scope": 2,
+        "not-motor": 60,
+        "no-stronger-conflict": 14,
+        "option:unsupported": 15,
+        "accepted": 40,
+        "not-feasible": 22,
+        "option:no-modal-conflict": 3,
+        "no-near-tie": 6,
+        "eligible": 5,
+        "preserve-known-success": 5,
+        "option:conflict": 1
+      },
+      "diagnostics": 1,
+      "gates": 5,
+      "firstGate": {
+        "t": 5720,
+        "actor": "aster",
+        "base": {
+          "type": "pull",
+          "targetId": "object:725"
+        },
+        "action": {
+          "type": "grasp",
+          "targetId": "object:725"
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 4,
+      "input": "4cf08c2b9d0c2fbb93365894dcd937d6922af17b9e96edb893a538d8e6241f0b",
+      "stats": {
+        "menus": 105,
+        "priority-or-scope": 2,
+        "no-stronger-conflict": 13,
+        "option:unsupported": 17,
+        "not-motor": 54,
+        "accepted": 46,
+        "not-feasible": 11,
+        "no-near-tie": 14,
+        "preserve-known-success": 7,
+        "option:no-modal-conflict": 3,
+        "eligible": 4
+      },
+      "diagnostics": 0,
+      "gates": 4,
+      "firstGate": {
+        "t": 6119,
+        "actor": "aster",
+        "base": {
+          "type": "grasp",
+          "targetId": "object:598"
+        },
+        "action": {
+          "type": "pull",
+          "targetId": "object:598"
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 5,
+      "input": "538411915a8522ddbb6f0341eaca4e631073c9be2681fbae7811788d4222dda5",
+      "stats": {
+        "menus": 104,
+        "priority-or-scope": 4,
+        "no-stronger-conflict": 11,
+        "option:unsupported": 10,
+        "accepted": 43,
+        "not-motor": 49,
+        "no-near-tie": 8,
+        "not-feasible": 22,
+        "eligible": 7,
+        "preserve-known-success": 3,
+        "option:no-modal-conflict": 2,
+        "option:conflict": 2
+      },
+      "diagnostics": 2,
+      "gates": 7,
+      "firstGate": {
+        "t": 3308,
+        "actor": "aster",
+        "base": {
+          "type": "strike",
+          "targetId": "object:547"
+        },
+        "action": {
+          "type": "grasp",
+          "targetId": "object:547"
+        }
+      }
+    }
+  ]
+}
