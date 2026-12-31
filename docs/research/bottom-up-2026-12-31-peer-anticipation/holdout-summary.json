@@ -1,0 +1,688 @@
+{
+  "site": 1,
+  "checks": 115,
+  "counts": {
+    "first-tentative-local-episode": 29,
+    "ambiguous-or-insufficient-own-context": 6,
+    "target-covered": 29,
+    "visible:visible-peer-custody": 6,
+    "effect-abstained": 6,
+    "visible:no-visible-grip-transition": 13,
+    "tentative-shared-effect": 23,
+    "effect-correct": 22,
+    "visible:overlapping-own-contact": 3,
+    "peer-outcome-uncertified": 1,
+    "visible:unique-candidate-visible-no-change": 3,
+    "visible:no-unambiguous-observed-nondetachment": 3
+  },
+  "metrics": {
+    "uniform": {
+      "n": 28,
+      "brier": 0.2222222222222223
+    },
+    "general": {
+      "n": 28,
+      "brier": 0.1099902439799715
+    },
+    "hierarchical": {
+      "n": 28,
+      "brier": 0.06976759908447747
+    }
+  },
+  "reports": [
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 4635,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "grasp",
+        "candidates": [
+          "object:724"
+        ],
+        "tentative": null
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:724",
+        "event": 53,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 4712
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 5940,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "grasp",
+        "candidates": [
+          "object:726"
+        ],
+        "tentative": null
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:726",
+        "event": 65,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 6001
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 7005,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "grasp",
+        "candidates": [
+          "object:721",
+          "object:725",
+          "object:727"
+        ],
+        "tentative": null
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:721",
+        "event": 85,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 7060
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 7350,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "grasp",
+        "candidates": [
+          "object:722",
+          "object:725",
+          "object:727"
+        ],
+        "tentative": null
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:727",
+        "event": 89,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 7355
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 7890,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:728"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:728",
+        "event": 90,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 7961
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 8430,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:722",
+          "object:725"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:725",
+        "event": 102,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 8502
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 9795,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:722",
+          "object:723"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:722",
+        "event": 114,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 9866
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 15660,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:726",
+          "object:730"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:730",
+        "event": 180,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 15728
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 16035,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "pull",
+        "candidates": [
+          "object:726",
+          "object:728"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "pull",
+        "target": "object:728",
+        "event": 184,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "overlapping-own-contact",
+        "completed": 16138
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 17340,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:728"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:728",
+        "event": 203,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 17402
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 17625,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:731"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:731",
+        "event": 207,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "overlapping-own-contact",
+        "completed": 17676
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 19200,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:731"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:731",
+        "event": 234,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 19260
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 20025,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "pull",
+        "candidates": [
+          "object:734"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "pull",
+        "target": "object:734",
+        "event": 250,
+        "coverage": true,
+        "actualOutcome": null
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 23055,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:733"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:733",
+        "event": 290,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 23117
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 23490,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:733"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:733",
+        "event": 298,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 23544
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 26070,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "strike",
+        "candidates": [
+          "object:729"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "strike",
+        "target": "object:729",
+        "event": 344,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "overlapping-own-contact",
+        "completed": 26186
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 35595,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:738"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:738",
+        "event": 423,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 35647
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 41745,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "grasp",
+        "candidates": [
+          "object:742"
+        ],
+        "tentative": null
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:742",
+        "event": 412,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 41799
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 45360,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "strike",
+        "candidates": [
+          "object:741"
+        ],
+        "tentative": null
+      },
+      "validation": {
+        "actualMotor": "strike",
+        "target": "object:741",
+        "event": 504,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "unique-candidate-visible-no-change",
+        "completed": 45458
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 45555,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:741"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:741",
+        "event": 506,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "visible-peer-custody",
+        "completed": 45615
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 51825,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "strike",
+        "candidates": [
+          "object:748"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "strike",
+        "target": "object:748",
+        "event": 598,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "unique-candidate-visible-no-change",
+        "completed": 51907
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 56145,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:749",
+          "object:744",
+          "object:747"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:744",
+        "event": 569,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 56190
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 56415,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "strike",
+        "candidates": [
+          "object:749",
+          "object:745",
+          "object:747"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "strike",
+        "target": "object:747",
+        "event": 576,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "no-unambiguous-observed-nondetachment",
+        "completed": 56483
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 56580,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:749",
+          "object:745",
+          "object:747"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:745",
+        "event": 581,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 56636
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 58680,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:744",
+          "object:753"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:753",
+        "event": 615,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 58723
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 59100,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "pull",
+        "candidates": [
+          "object:744",
+          "object:754"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "pull",
+        "target": "object:754",
+        "event": 622,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "no-unambiguous-observed-nondetachment",
+        "completed": 59187
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 59550,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "strike",
+        "candidates": [
+          "object:744",
+          "object:754"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "strike",
+        "target": "object:754",
+        "event": 628,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "no-unambiguous-observed-nondetachment",
+        "completed": 59646
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 59835,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "candidates": [
+          "object:744",
+          "object:754"
+        ],
+        "tentative": "custody-acquired"
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:754",
+        "event": 634,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 59876
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 62805,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "strike",
+        "candidates": [
+          "object:745"
+        ],
+        "tentative": "observed-nondetachment"
+      },
+      "validation": {
+        "actualMotor": "strike",
+        "target": "object:745",
+        "event": 680,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "unique-candidate-visible-no-change",
+        "completed": 62902
+      }
+    }
+  ]
+}

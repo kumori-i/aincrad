@@ -1,0 +1,316 @@
+{
+  "site": 0,
+  "checks": 16,
+  "counts": {
+    "first-tentative-local-episode": 4,
+    "ambiguous-or-insufficient-own-context": 2,
+    "target-covered": 4,
+    "visible:no-unambiguous-observed-nondetachment": 1,
+    "effect-abstained": 2,
+    "visible:overlapping-own-contact": 2,
+    "tentative-shared-effect": 2,
+    "visible:no-visible-grip-transition": 1,
+    "effect-wrong": 1,
+    "effect-correct": 1
+  },
+  "metrics": {
+    "uniform": {
+      "n": 4,
+      "brier": 0.22222222222222224
+    },
+    "general": {
+      "n": 4,
+      "brier": 0.20089120370370372
+    },
+    "hierarchical": {
+      "n": 4,
+      "brier": 0.17173515152588814
+    }
+  },
+  "reports": [
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 3345,
+      "begin": 3180,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "pull",
+        "radius": 11.569122608007042,
+        "candidates": [
+          {
+            "target": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "distance": 0,
+            "prediction": {
+              "specificCount": 0,
+              "specificEvents": [],
+              "otherCount": 2,
+              "hierarchical": [
+                0.4,
+                0.2,
+                0.4
+              ],
+              "general": [
+                0.4,
+                0.2,
+                0.4
+              ]
+            }
+          },
+          {
+            "target": "object:724",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "distance": 0,
+            "prediction": {
+              "specificCount": 1,
+              "specificEvents": [
+                26
+              ],
+              "otherCount": 1,
+              "hierarchical": [
+                0.375,
+                0.1875,
+                0.4375
+              ],
+              "general": [
+                0.4,
+                0.2,
+                0.4
+              ]
+            }
+          }
+        ],
+        "hierarchical": [
+          0.3875,
+          0.19375,
+          0.41875
+        ],
+        "general": [
+          0.4,
+          0.2,
+          0.4
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "tentative": null,
+        "targetGuaranteed": false
+      },
+      "validation": {
+        "actualMotor": "pull",
+        "target": "object:721",
+        "event": 43,
+        "coverage": true,
+        "actualOutcome": "observed-nondetachment",
+        "visibility": "no-unambiguous-observed-nondetachment",
+        "completed": 3460
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 6075,
+      "begin": 5985,
+      "prediction": {
+        "reason": "ambiguous-or-insufficient-own-context",
+        "motor": "grasp",
+        "radius": 18.439088914585778,
+        "candidates": [
+          {
+            "target": "object:724",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "distance": 0,
+            "prediction": {
+              "specificCount": 0,
+              "specificEvents": [],
+              "otherCount": 3,
+              "hierarchical": [
+                0.16666666666666666,
+                0.3333333333333333,
+                0.5
+              ],
+              "general": [
+                0.16666666666666666,
+                0.3333333333333333,
+                0.5
+              ]
+            }
+          },
+          {
+            "target": "object:725",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "distance": 0,
+            "prediction": {
+              "specificCount": 1,
+              "specificEvents": [
+                50
+              ],
+              "otherCount": 2,
+              "hierarchical": [
+                0.15000000000000002,
+                0.4,
+                0.44999999999999996
+              ],
+              "general": [
+                0.16666666666666666,
+                0.3333333333333333,
+                0.5
+              ]
+            }
+          }
+        ],
+        "hierarchical": [
+          0.15833333333333333,
+          0.3666666666666667,
+          0.475
+        ],
+        "general": [
+          0.16666666666666666,
+          0.3333333333333333,
+          0.5
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "tentative": null,
+        "targetGuaranteed": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:724",
+        "event": 73,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "overlapping-own-contact",
+        "completed": 6140
+      }
+    },
+    {
+      "actor": "aster",
+      "peer": "mira",
+      "t": 6255,
+      "begin": 6165,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "radius": 18.439088914585778,
+        "candidates": [
+          {
+            "target": "object:725",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "distance": 0,
+            "prediction": {
+              "specificCount": 1,
+              "specificEvents": [
+                50
+              ],
+              "otherCount": 2,
+              "hierarchical": [
+                0.15000000000000002,
+                0.4,
+                0.44999999999999996
+              ],
+              "general": [
+                0.16666666666666666,
+                0.3333333333333333,
+                0.5
+              ]
+            }
+          }
+        ],
+        "hierarchical": [
+          0.15000000000000002,
+          0.4,
+          0.44999999999999996
+        ],
+        "general": [
+          0.16666666666666666,
+          0.3333333333333333,
+          0.5
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "tentative": "observed-nondetachment",
+        "targetGuaranteed": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:725",
+        "event": 75,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "no-visible-grip-transition",
+        "completed": 6324
+      }
+    },
+    {
+      "actor": "mira",
+      "peer": "aster",
+      "t": 6420,
+      "begin": 6330,
+      "prediction": {
+        "reason": "tentative-shared-effect",
+        "motor": "grasp",
+        "radius": 18.439088914585778,
+        "candidates": [
+          {
+            "target": "object:727",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "distance": 0,
+            "prediction": {
+              "specificCount": 1,
+              "specificEvents": [
+                75
+              ],
+              "otherCount": 4,
+              "hierarchical": [
+                0.10714285714285714,
+                0.5714285714285714,
+                0.3214285714285714
+              ],
+              "general": [
+                0.125,
+                0.5,
+                0.375
+              ]
+            }
+          }
+        ],
+        "hierarchical": [
+          0.10714285714285714,
+          0.5714285714285714,
+          0.3214285714285714
+        ],
+        "general": [
+          0.125,
+          0.5,
+          0.375
+        ],
+        "uniform": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "tentative": "custody-acquired",
+        "targetGuaranteed": false
+      },
+      "validation": {
+        "actualMotor": "grasp",
+        "target": "object:727",
+        "event": 87,
+        "coverage": true,
+        "actualOutcome": "custody-acquired",
+        "visibility": "overlapping-own-contact",
+        "completed": 6486
+      }
+    }
+  ]
+}
