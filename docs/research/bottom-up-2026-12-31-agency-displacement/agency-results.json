@@ -1,0 +1,6405 @@
+{
+  "checks": 123072,
+  "runs": [
+    {
+      "cohort": "long-site0",
+      "mode": "unified-active",
+      "seconds": 1920,
+      "actors": [
+        {
+          "actor": "mira",
+          "counters": {
+            "sample-gap": 1,
+            "stable": 5522,
+            "locomotor-intent": 762,
+            "intent-masked-signal": 44,
+            "intent-masked-overlap-real-command": 44,
+            "insufficient-persistent-displacement": 21,
+            "unexpected-displacement": 5,
+            "ongoing-discrepancy": 575,
+            "not-awake": 794
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 30915,
+              "observedAt": 30975,
+              "end": 31320,
+              "firstPosition": {
+                "x": 351.73257976016237,
+                "y": -1778.3158738672553
+              },
+              "detectedPosition": {
+                "x": 371.44501487771583,
+                "y": -1798.0283089848087
+              },
+              "initialNet": 27.877593090643792,
+              "initialPath": 27.877593090643792,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "dd1a5b99d715b6d75d0f4059c4efcade499e744bbfae17eedf5f176cc1e18200",
+              "positions": 27,
+              "net": 188.1737533618456,
+              "path": 188.17375336184568,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 484.7915168036483,
+                "y": -1911.3748109107412
+              },
+              "actions": {
+                "drink": 1,
+                "sample": 2
+              }
+            },
+            {
+              "id": 2,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 32070,
+              "observedAt": 32130,
+              "end": 36210,
+              "firstPosition": {
+                "x": 513.9486723164977,
+                "y": -1940.6080846604882
+              },
+              "detectedPosition": {
+                "x": 533.6397943277155,
+                "y": -1960.299206671706
+              },
+              "initialNet": 27.84745180660771,
+              "initialPath": 27.84745180660771,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "71675d7d5a5a8987ff59c8102ee3e2bdfd35fc3fc72a460bfeb2689547bb1920",
+              "positions": 276,
+              "net": 1787.207706546976,
+              "path": 1787.2077065469773,
+              "reason": "stable",
+              "finalPosition": {
+                "x": 1777.6953610047115,
+                "y": -3204.354773348722
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 49185,
+              "observedAt": 49245,
+              "end": 49530,
+              "firstPosition": {
+                "x": 352.70156488688013,
+                "y": -1779.300253518886
+              },
+              "detectedPosition": {
+                "x": 372.4096895374542,
+                "y": -1799.0083781694684
+              },
+              "initialNet": 27.871497169787304,
+              "initialPath": 27.871497169787304,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "036f495a022503961e05a2951b2f64b63bd3ec965931ea36a20c8216052efa86",
+              "positions": 23,
+              "net": 160.26110872624892,
+              "path": 160.2611087262489,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 466.023281627681,
+                "y": -1892.6219702596954
+              },
+              "actions": {
+                "sample": 2
+              }
+            },
+            {
+              "id": 4,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 50280,
+              "observedAt": 50340,
+              "end": 50655,
+              "firstPosition": {
+                "x": 513.0275758090653,
+                "y": -1939.6285288910597
+              },
+              "detectedPosition": {
+                "x": 532.7350664136435,
+                "y": -1959.3360194956379
+              },
+              "initialNet": 27.870600493334834,
+              "initialPath": 27.870600493334834,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "3b092c99dfb32ac3b2aeb51428de003cca58f062d51ca17ff9db95d6b77deff3",
+              "positions": 25,
+              "net": 174.19125308334287,
+              "path": 174.19125308334287,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 636.199392087679,
+                "y": -2062.8003451696736
+              },
+              "actions": {
+                "grasp": 1,
+                "inspect_object": 1,
+                "release": 1
+              }
+            },
+            {
+              "id": 5,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 51405,
+              "observedAt": 51465,
+              "end": 55065,
+              "firstPosition": {
+                "x": 672.3407400281537,
+                "y": -2098.9694958996356
+              },
+              "detectedPosition": {
+                "x": 692.0404458516766,
+                "y": -2118.669201723158
+              },
+              "initialNet": 27.85959115038599,
+              "initialPath": 27.859591150385995,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "9b327ac5501cfc6ad82504012a69f03f903a7ccfe574da613c4662a407568cad",
+              "positions": 244,
+              "net": 1563.4193815731544,
+              "path": 1563.419381573154,
+              "reason": "stable",
+              "finalPosition": {
+                "x": 1777.8451865770066,
+                "y": -3204.4739424484947
+              },
+              "actions": {
+                "rest": 1
+              }
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 3195,
+              "realCommand": true
+            },
+            {
+              "t": 3345,
+              "realCommand": true
+            },
+            {
+              "t": 11820,
+              "realCommand": true
+            },
+            {
+              "t": 12000,
+              "realCommand": true
+            },
+            {
+              "t": 12690,
+              "realCommand": true
+            },
+            {
+              "t": 12765,
+              "realCommand": true
+            },
+            {
+              "t": 14310,
+              "realCommand": true
+            },
+            {
+              "t": 14370,
+              "realCommand": true
+            },
+            {
+              "t": 15030,
+              "realCommand": true
+            },
+            {
+              "t": 15885,
+              "realCommand": true
+            },
+            {
+              "t": 16065,
+              "realCommand": true
+            },
+            {
+              "t": 16875,
+              "realCommand": true
+            },
+            {
+              "t": 17025,
+              "realCommand": true
+            },
+            {
+              "t": 18315,
+              "realCommand": true
+            },
+            {
+              "t": 19740,
+              "realCommand": true
+            },
+            {
+              "t": 23340,
+              "realCommand": true
+            },
+            {
+              "t": 23430,
+              "realCommand": true
+            },
+            {
+              "t": 27150,
+              "realCommand": true
+            },
+            {
+              "t": 27750,
+              "realCommand": true
+            },
+            {
+              "t": 27900,
+              "realCommand": true
+            },
+            {
+              "t": 30225,
+              "realCommand": true
+            },
+            {
+              "t": 30945,
+              "realCommand": true
+            },
+            {
+              "t": 31395,
+              "realCommand": true
+            },
+            {
+              "t": 32100,
+              "realCommand": true
+            },
+            {
+              "t": 38370,
+              "realCommand": true
+            },
+            {
+              "t": 38520,
+              "realCommand": true
+            },
+            {
+              "t": 38835,
+              "realCommand": true
+            },
+            {
+              "t": 39165,
+              "realCommand": true
+            },
+            {
+              "t": 39480,
+              "realCommand": true
+            },
+            {
+              "t": 39795,
+              "realCommand": true
+            },
+            {
+              "t": 40110,
+              "realCommand": true
+            },
+            {
+              "t": 44775,
+              "realCommand": true
+            },
+            {
+              "t": 45165,
+              "realCommand": true
+            },
+            {
+              "t": 45270,
+              "realCommand": true
+            },
+            {
+              "t": 45465,
+              "realCommand": true
+            },
+            {
+              "t": 45525,
+              "realCommand": true
+            },
+            {
+              "t": 46215,
+              "realCommand": true
+            },
+            {
+              "t": 46350,
+              "realCommand": true
+            },
+            {
+              "t": 47730,
+              "realCommand": true
+            },
+            {
+              "t": 47865,
+              "realCommand": true
+            },
+            {
+              "t": 48540,
+              "realCommand": true
+            },
+            {
+              "t": 49215,
+              "realCommand": true
+            },
+            {
+              "t": 50310,
+              "realCommand": true
+            },
+            {
+              "t": 51435,
+              "realCommand": true
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "counters": {
+            "sample-gap": 1,
+            "locomotor-intent": 526,
+            "insufficient-persistent-displacement": 19,
+            "intent-masked-signal": 39,
+            "intent-masked-overlap-real-command": 39,
+            "stable": 6598,
+            "unexpected-displacement": 6,
+            "ongoing-discrepancy": 510,
+            "not-awake": 20
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 17670,
+              "observedAt": 17730,
+              "end": 19200,
+              "firstPosition": {
+                "x": 350.7502848700477,
+                "y": -1777.3304184879848
+              },
+              "detectedPosition": {
+                "x": 370.46360492456205,
+                "y": -1797.0437385425098
+              },
+              "initialNet": 27.8788445805032,
+              "initialPath": 27.8788445805032,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "fdcc41e226cece72ee0a470e96f4068e1c5bbc2789f1125d39eb338230af89be",
+              "positions": 102,
+              "net": 710.9105368023897,
+              "path": 710.91053680239,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 853.4399462599538,
+                "y": -2280.0200798779556
+              },
+              "actions": {
+                "sample": 1,
+                "pull": 1,
+                "release": 2,
+                "catch": 1,
+                "inspect_object": 3,
+                "strike": 1,
+                "grasp": 1
+              }
+            },
+            {
+              "id": 2,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 19290,
+              "observedAt": 19350,
+              "end": 19425,
+              "firstPosition": {
+                "x": 883.0066515833956,
+                "y": -2309.5917054148013
+              },
+              "detectedPosition": {
+                "x": 902.7185939781381,
+                "y": -2329.3036478095532
+              },
+              "initialNet": 27.876896275368694,
+              "initialPath": 27.87689627536869,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "ab896f6a2c1a93071a77822e77fda174254796e6608ccb3b1e94e457fe068e7a",
+              "positions": 9,
+              "net": 62.72301661957015,
+              "path": 62.723016619570146,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 927.3585219715661,
+                "y": -2353.94357580298
+              },
+              "actions": {
+                "inspect_object": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 23715,
+              "observedAt": 23775,
+              "end": 23850,
+              "firstPosition": {
+                "x": 343.47857432557896,
+                "y": -1770.5278574445674
+              },
+              "detectedPosition": {
+                "x": 363.0605325198004,
+                "y": -1790.1098156387889
+              },
+              "initialNet": 27.693070856090927,
+              "initialPath": 27.693070856090927,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "d0e0a0a1e590c8a9c135474a87f3c186bc9f1e72ffdf23965eb0975a972f25bd",
+              "positions": 9,
+              "net": 62.30940942620459,
+              "path": 62.30940942620457,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 387.5379802625772,
+                "y": -1814.5872633815657
+              },
+              "actions": {
+                "inspect_object": 1
+              }
+            },
+            {
+              "id": 4,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 24600,
+              "observedAt": 24660,
+              "end": 24810,
+              "firstPosition": {
+                "x": 354.00528721599164,
+                "y": -1780.6132104777625
+              },
+              "detectedPosition": {
+                "x": 373.7108261702341,
+                "y": -1800.3187494320118
+              },
+              "initialNet": 27.86784044296584,
+              "initialPath": 27.86784044296584,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "7ab4dd449e722881a72a1a58be8f5ca965cd12f3f6f150b632b4c432030782c5",
+              "positions": 14,
+              "net": 97.53744155036212,
+              "path": 97.53744155036212,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 422.97467355582705,
+                "y": -1849.5825968176223
+              },
+              "actions": {
+                "sample": 1
+              }
+            },
+            {
+              "id": 5,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 36270,
+              "observedAt": 36330,
+              "end": 37635,
+              "firstPosition": {
+                "x": 327.1695491492368,
+                "y": -1768.5673184892566
+              },
+              "detectedPosition": {
+                "x": 342.73393120156913,
+                "y": -1784.1317005415822
+              },
+              "initialNet": 22.011360188359973,
+              "initialPath": 22.011360188359973,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "08cae8f9f793bd660f1c831f9160a0167d7d92a40edfaf8163ab37ee4a32eb6e",
+              "positions": 91,
+              "net": 500.75844428550874,
+              "path": 500.75844428550874,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 681.2592408399825,
+                "y": -2122.6570101799293
+              },
+              "actions": {
+                "strike": 2,
+                "grasp": 1,
+                "inspect_object": 4,
+                "pull": 1,
+                "catch": 1
+              }
+            },
+            {
+              "id": 6,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 40185,
+              "observedAt": 40245,
+              "end": 44820,
+              "firstPosition": {
+                "x": 354.3608837539912,
+                "y": -1780.944196600957
+              },
+              "detectedPosition": {
+                "x": 374.073313624379,
+                "y": -1800.6566264713354
+              },
+              "initialNet": 27.877585670024317,
+              "initialPath": 27.87758567002432,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "be747a1bd9c693b37ae24f53524269545f6613eea9d58f3a8ffd6d1325292f62",
+              "positions": 309,
+              "net": 2013.543549477732,
+              "path": 2013.5435494777273,
+              "reason": "stable",
+              "finalPosition": {
+                "x": 1778.1511818041624,
+                "y": -3204.7344946510557
+              },
+              "actions": {
+                "rest": 1,
+                "sample": 1
+              }
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 150,
+              "realCommand": true
+            },
+            {
+              "t": 300,
+              "realCommand": true
+            },
+            {
+              "t": 8490,
+              "realCommand": true
+            },
+            {
+              "t": 9870,
+              "realCommand": true
+            },
+            {
+              "t": 10005,
+              "realCommand": true
+            },
+            {
+              "t": 10515,
+              "realCommand": true
+            },
+            {
+              "t": 10590,
+              "realCommand": true
+            },
+            {
+              "t": 13485,
+              "realCommand": true
+            },
+            {
+              "t": 13545,
+              "realCommand": true
+            },
+            {
+              "t": 16980,
+              "realCommand": true
+            },
+            {
+              "t": 17115,
+              "realCommand": true
+            },
+            {
+              "t": 17700,
+              "realCommand": true
+            },
+            {
+              "t": 19605,
+              "realCommand": true
+            },
+            {
+              "t": 20385,
+              "realCommand": true
+            },
+            {
+              "t": 20730,
+              "realCommand": true
+            },
+            {
+              "t": 21285,
+              "realCommand": true
+            },
+            {
+              "t": 21345,
+              "realCommand": true
+            },
+            {
+              "t": 22515,
+              "realCommand": true
+            },
+            {
+              "t": 22755,
+              "realCommand": true
+            },
+            {
+              "t": 22890,
+              "realCommand": true
+            },
+            {
+              "t": 23025,
+              "realCommand": true
+            },
+            {
+              "t": 23160,
+              "realCommand": true
+            },
+            {
+              "t": 23745,
+              "realCommand": true
+            },
+            {
+              "t": 23910,
+              "realCommand": true
+            },
+            {
+              "t": 23985,
+              "realCommand": true
+            },
+            {
+              "t": 24630,
+              "realCommand": true
+            },
+            {
+              "t": 24960,
+              "realCommand": true
+            },
+            {
+              "t": 27585,
+              "realCommand": true
+            },
+            {
+              "t": 27660,
+              "realCommand": true
+            },
+            {
+              "t": 33765,
+              "realCommand": true
+            },
+            {
+              "t": 33840,
+              "realCommand": true
+            },
+            {
+              "t": 36225,
+              "realCommand": true
+            },
+            {
+              "t": 36315,
+              "realCommand": true
+            },
+            {
+              "t": 37725,
+              "realCommand": true
+            },
+            {
+              "t": 38205,
+              "realCommand": true
+            },
+            {
+              "t": 38265,
+              "realCommand": true
+            },
+            {
+              "t": 39495,
+              "realCommand": true
+            },
+            {
+              "t": 39615,
+              "realCommand": true
+            },
+            {
+              "t": 40215,
+              "realCommand": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "long-site0",
+      "mode": "unified-shadow",
+      "seconds": 1920,
+      "actors": [
+        {
+          "actor": "mira",
+          "counters": {
+            "sample-gap": 1,
+            "stable": 5880,
+            "locomotor-intent": 507,
+            "intent-masked-signal": 41,
+            "intent-masked-overlap-real-command": 41,
+            "insufficient-persistent-displacement": 12,
+            "unexpected-displacement": 3,
+            "ongoing-discrepancy": 459,
+            "not-awake": 818
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 38370,
+              "observedAt": 38430,
+              "end": 39825,
+              "firstPosition": {
+                "x": 248.60762855474056,
+                "y": -1689.6618190023842
+              },
+              "detectedPosition": {
+                "x": 264.2682126969377,
+                "y": -1705.3224031445811
+              },
+              "initialNet": 22.147410488580114,
+              "initialPath": 22.147410488580118,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "5eaa8d340c35da5ced2c41791e16061d52e85bf669c99cf23c8c851dc3a51b9d",
+              "positions": 97,
+              "net": 537.0747043480665,
+              "path": 537.0747043480661,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 628.3767940030173,
+                "y": -2069.4309844506633
+              },
+              "actions": {
+                "inspect_object": 2,
+                "grasp": 2,
+                "pull": 1,
+                "strike": 2,
+                "catch": 1,
+                "sample": 1
+              }
+            },
+            {
+              "id": 2,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 41790,
+              "observedAt": 41850,
+              "end": 43695,
+              "firstPosition": {
+                "x": 87.95911719995506,
+                "y": -1529.4108867945126
+              },
+              "detectedPosition": {
+                "x": 103.50837918101604,
+                "y": -1544.960148775581
+              },
+              "initialNet": 21.989977178514035,
+              "initialPath": 21.98997717851403,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "9107459edf21218077579d9df958cfb40a3545836ed97ba3bdd3ff406d979c7f",
+              "positions": 127,
+              "net": 698.1817754174078,
+              "path": 698.1817754174073,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 581.6481850984551,
+                "y": -2023.099954693037
+              },
+              "actions": {
+                "inspect_object": 4,
+                "pull": 3,
+                "catch": 1,
+                "grasp": 1,
+                "strike": 2,
+                "release": 1,
+                "sample": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 45060,
+              "observedAt": 45120,
+              "end": 48765,
+              "firstPosition": {
+                "x": 662.7805681069893,
+                "y": -2089.6411002346977
+              },
+              "detectedPosition": {
+                "x": 682.4153765787722,
+                "y": -2109.2759087064805
+              },
+              "initialNet": 27.76781243539351,
+              "initialPath": 27.76781243539351,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "80cc87ebe0180a7c0d729d7855f97dfd7b4b6c9dc394b4397f68c412dcf6aa01",
+              "positions": 247,
+              "net": 1576.7903819349765,
+              "path": 1576.7903819349715,
+              "reason": "stable",
+              "finalPosition": {
+                "x": 1777.7397396829442,
+                "y": -3204.600271810639
+              },
+              "actions": {
+                "rest": 1
+              }
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 3195,
+              "realCommand": true
+            },
+            {
+              "t": 3345,
+              "realCommand": true
+            },
+            {
+              "t": 12435,
+              "realCommand": true
+            },
+            {
+              "t": 12555,
+              "realCommand": true
+            },
+            {
+              "t": 13155,
+              "realCommand": true
+            },
+            {
+              "t": 13485,
+              "realCommand": true
+            },
+            {
+              "t": 13620,
+              "realCommand": true
+            },
+            {
+              "t": 14355,
+              "realCommand": true
+            },
+            {
+              "t": 14475,
+              "realCommand": true
+            },
+            {
+              "t": 15075,
+              "realCommand": true
+            },
+            {
+              "t": 15870,
+              "realCommand": true
+            },
+            {
+              "t": 16005,
+              "realCommand": true
+            },
+            {
+              "t": 16890,
+              "realCommand": true
+            },
+            {
+              "t": 16965,
+              "realCommand": true
+            },
+            {
+              "t": 18540,
+              "realCommand": true
+            },
+            {
+              "t": 19530,
+              "realCommand": true
+            },
+            {
+              "t": 21240,
+              "realCommand": true
+            },
+            {
+              "t": 21315,
+              "realCommand": true
+            },
+            {
+              "t": 24285,
+              "realCommand": true
+            },
+            {
+              "t": 24540,
+              "realCommand": true
+            },
+            {
+              "t": 25635,
+              "realCommand": true
+            },
+            {
+              "t": 25770,
+              "realCommand": true
+            },
+            {
+              "t": 26775,
+              "realCommand": true
+            },
+            {
+              "t": 27495,
+              "realCommand": true
+            },
+            {
+              "t": 27675,
+              "realCommand": true
+            },
+            {
+              "t": 31800,
+              "realCommand": true
+            },
+            {
+              "t": 31935,
+              "realCommand": true
+            },
+            {
+              "t": 38280,
+              "realCommand": true
+            },
+            {
+              "t": 38400,
+              "realCommand": true
+            },
+            {
+              "t": 39900,
+              "realCommand": true
+            },
+            {
+              "t": 40080,
+              "realCommand": true
+            },
+            {
+              "t": 40980,
+              "realCommand": true
+            },
+            {
+              "t": 41055,
+              "realCommand": true
+            },
+            {
+              "t": 41700,
+              "realCommand": true
+            },
+            {
+              "t": 41835,
+              "realCommand": true
+            },
+            {
+              "t": 43785,
+              "realCommand": true
+            },
+            {
+              "t": 44040,
+              "realCommand": true
+            },
+            {
+              "t": 44385,
+              "realCommand": true
+            },
+            {
+              "t": 44460,
+              "realCommand": true
+            },
+            {
+              "t": 44745,
+              "realCommand": true
+            },
+            {
+              "t": 45090,
+              "realCommand": true
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "counters": {
+            "sample-gap": 1,
+            "locomotor-intent": 729,
+            "insufficient-persistent-displacement": 22,
+            "intent-masked-signal": 41,
+            "intent-masked-overlap-real-command": 41,
+            "stable": 5698,
+            "unexpected-displacement": 4,
+            "ongoing-discrepancy": 427,
+            "not-awake": 799
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 27120,
+              "observedAt": 27180,
+              "end": 27315,
+              "firstPosition": {
+                "x": 352.71820171238943,
+                "y": -1779.30149563779
+              },
+              "detectedPosition": {
+                "x": 372.4306368808155,
+                "y": -1799.013930806216
+              },
+              "initialNet": 27.877593162588493,
+              "initialPath": 27.877593162588493,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "e564d6333da84df6e56d81e37b9fab902c6b125ad7cbecdb47efd5e20040453b",
+              "positions": 13,
+              "net": 90.6021777784131,
+              "path": 90.60217777841308,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 416.7836160097741,
+                "y": -1843.3669099351753
+              },
+              "actions": {
+                "sample": 1
+              }
+            },
+            {
+              "id": 2,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 45435,
+              "observedAt": 45495,
+              "end": 46395,
+              "firstPosition": {
+                "x": 323.7408632044448,
+                "y": -1765.9616698796767
+              },
+              "detectedPosition": {
+                "x": 339.0747948029197,
+                "y": -1781.2956014781446
+              },
+              "initialNet": 21.6854540310596,
+              "initialPath": 21.6854540310596,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "66aea312da01195f618648cdf71899fcfcac77779d6069857c626fd8845387fd",
+              "positions": 64,
+              "net": 346.9672644970287,
+              "path": 346.9672644970288,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 569.0837687800436,
+                "y": -2011.3045754552688
+              },
+              "actions": {
+                "inspect_object": 2,
+                "strike": 2,
+                "release": 1,
+                "catch": 1,
+                "grasp": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 47655,
+              "observedAt": 47715,
+              "end": 48270,
+              "firstPosition": {
+                "x": 223.9052635877011,
+                "y": -1650.5044981288713
+              },
+              "detectedPosition": {
+                "x": 243.6132353837116,
+                "y": -1670.2124699248814
+              },
+              "initialNet": 27.87128100078417,
+              "initialPath": 27.87128100078417,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "d10b2f55cd5334fd78ce35210f9fe22bae0d54d835c0332d4e6c131c945dd7d7",
+              "positions": 41,
+              "net": 285.6806302580407,
+              "path": 285.68063025804065,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": 425.9119744968087,
+                "y": -1852.5112090379785
+              },
+              "actions": {
+                "strike": 1,
+                "inspect_object": 1,
+                "pull": 1
+              }
+            },
+            {
+              "id": 4,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 49875,
+              "observedAt": 49935,
+              "end": 54750,
+              "firstPosition": {
+                "x": 274.27632598867706,
+                "y": -1700.9362193371076
+              },
+              "detectedPosition": {
+                "x": 293.9673133186559,
+                "y": -1720.6272066670758
+              },
+              "initialNet": 27.847261338565378,
+              "initialPath": 27.847261338565378,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "3f141aebb177108c28da7845aa0b91f4bd9318434a53a763f7a085fd28e6afef",
+              "positions": 325,
+              "net": 2126.3458379040753,
+              "path": 2126.3458379040717,
+              "reason": "stable",
+              "finalPosition": {
+                "x": 1777.8298871184268,
+                "y": -3204.489780466884
+              },
+              "actions": {
+                "inspect_object": 1,
+                "catch": 1,
+                "grasp": 1,
+                "release": 1,
+                "strike": 1,
+                "rest": 1
+              }
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 150,
+              "realCommand": true
+            },
+            {
+              "t": 300,
+              "realCommand": true
+            },
+            {
+              "t": 9225,
+              "realCommand": true
+            },
+            {
+              "t": 9750,
+              "realCommand": true
+            },
+            {
+              "t": 9870,
+              "realCommand": true
+            },
+            {
+              "t": 11025,
+              "realCommand": true
+            },
+            {
+              "t": 16635,
+              "realCommand": true
+            },
+            {
+              "t": 16770,
+              "realCommand": true
+            },
+            {
+              "t": 21135,
+              "realCommand": true
+            },
+            {
+              "t": 21210,
+              "realCommand": true
+            },
+            {
+              "t": 22905,
+              "realCommand": true
+            },
+            {
+              "t": 24525,
+              "realCommand": true
+            },
+            {
+              "t": 24660,
+              "realCommand": true
+            },
+            {
+              "t": 26430,
+              "realCommand": true
+            },
+            {
+              "t": 27150,
+              "realCommand": true
+            },
+            {
+              "t": 28290,
+              "realCommand": true
+            },
+            {
+              "t": 28350,
+              "realCommand": true
+            },
+            {
+              "t": 29100,
+              "realCommand": true
+            },
+            {
+              "t": 35355,
+              "realCommand": true
+            },
+            {
+              "t": 35490,
+              "realCommand": true
+            },
+            {
+              "t": 35955,
+              "realCommand": true
+            },
+            {
+              "t": 36135,
+              "realCommand": true
+            },
+            {
+              "t": 36840,
+              "realCommand": true
+            },
+            {
+              "t": 37695,
+              "realCommand": true
+            },
+            {
+              "t": 37875,
+              "realCommand": true
+            },
+            {
+              "t": 38490,
+              "realCommand": true
+            },
+            {
+              "t": 39210,
+              "realCommand": true
+            },
+            {
+              "t": 39390,
+              "realCommand": true
+            },
+            {
+              "t": 45045,
+              "realCommand": true
+            },
+            {
+              "t": 45195,
+              "realCommand": true
+            },
+            {
+              "t": 45360,
+              "realCommand": true
+            },
+            {
+              "t": 45480,
+              "realCommand": true
+            },
+            {
+              "t": 46470,
+              "realCommand": true
+            },
+            {
+              "t": 46650,
+              "realCommand": true
+            },
+            {
+              "t": 46890,
+              "realCommand": true
+            },
+            {
+              "t": 47595,
+              "realCommand": true
+            },
+            {
+              "t": 48675,
+              "realCommand": true
+            },
+            {
+              "t": 48915,
+              "realCommand": true
+            },
+            {
+              "t": 48975,
+              "realCommand": true
+            },
+            {
+              "t": 49185,
+              "realCommand": true
+            },
+            {
+              "t": 49905,
+              "realCommand": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-active",
+      "seconds": 960,
+      "actors": [
+        {
+          "actor": "mira",
+          "counters": {
+            "sample-gap": 1,
+            "stable": 1672,
+            "locomotor-intent": 880,
+            "intent-masked-signal": 47,
+            "intent-masked-overlap-real-command": 43,
+            "insufficient-persistent-displacement": 55,
+            "unexpected-displacement": 11,
+            "ongoing-discrepancy": 1221
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 8640,
+              "observedAt": 8700,
+              "end": 9240,
+              "firstPosition": {
+                "x": -6046.231066417275,
+                "y": 7104.487807771308
+              },
+              "detectedPosition": {
+                "x": -6026.522209218527,
+                "y": 7084.7789505725605
+              },
+              "initialNet": 27.872533149343838,
+              "initialPath": 27.872533149343838,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "db301e882dac265d9edcc527549052a65f7d4a6165590418849765762072c782",
+              "positions": 40,
+              "net": 278.7253314934384,
+              "path": 278.7253314934381,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5849.142494429796,
+                "y": 6907.39923578383
+              },
+              "actions": {
+                "strike": 1,
+                "release": 1,
+                "catch": 1,
+                "grasp": 1
+              }
+            },
+            {
+              "id": 2,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 9990,
+              "observedAt": 10050,
+              "end": 10560,
+              "firstPosition": {
+                "x": -5803.364813345531,
+                "y": 6861.537426400414
+              },
+              "detectedPosition": {
+                "x": -5783.679512070546,
+                "y": 6841.852125125429
+              },
+              "initialNet": 27.83922004248452,
+              "initialPath": 27.83922004248452,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "a5fc6bb2ee78d90772d9b4f712803cd253b02b8d9d27dd1c92a3c5bb1cabe34c",
+              "positions": 38,
+              "net": 264.47259040360296,
+              "path": 264.47259040360285,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5616.354451233171,
+                "y": 6674.527064288054
+              },
+              "actions": {
+                "pull": 1,
+                "strike": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 28110,
+              "observedAt": 28170,
+              "end": 28305,
+              "firstPosition": {
+                "x": -5805.961519363358,
+                "y": 6864.1612258541245
+              },
+              "detectedPosition": {
+                "x": -5786.268631926308,
+                "y": 6844.468338417075
+              },
+              "initialNet": 27.849948495762355,
+              "initialPath": 27.849948495762355,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "bdcc2a7844c19382fe6765d1406ff14094562a0e25649fcc4b4d5a873280fb65",
+              "positions": 13,
+              "net": 90.51233261122765,
+              "path": 90.51233261122766,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5741.959635192947,
+                "y": 6800.159341683713
+              },
+              "actions": {
+                "sample": 1
+              }
+            },
+            {
+              "id": 4,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 29265,
+              "observedAt": 29325,
+              "end": 32670,
+              "firstPosition": {
+                "x": -5654.831931699827,
+                "y": 6712.62569993092
+              },
+              "detectedPosition": {
+                "x": -5635.252706975497,
+                "y": 6693.04647520659
+              },
+              "initialNet": 27.689205145897876,
+              "initialPath": 27.689205145897876,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "28f336efce9a780f50f7879c548994e42995c057a9bbf9527360aea6e6344798",
+              "positions": 227,
+              "net": 1491.815896927124,
+              "path": 1491.8170756804718,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4599.922447071872,
+                "y": 5657.788911813222
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 5,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 32670,
+              "observedAt": 32790,
+              "end": 37365,
+              "firstPosition": {
+                "x": -4599.922447071872,
+                "y": 5657.788911813222
+              },
+              "detectedPosition": {
+                "x": -4591.1988658410655,
+                "y": 5657.788911813222
+              },
+              "initialNet": 8.723581230806303,
+              "initialPath": 8.723581230806303,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "116b5875c4beb5ce5dceb9c242ad96886e53515304a9673c698910a4549499f0",
+              "positions": 313,
+              "net": 341.22505773066985,
+              "path": 341.2458173287557,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4258.697451321649,
+                "y": 5657.583245677269
+              },
+              "actions": {
+                "sample": 3,
+                "inspect_object": 23,
+                "release": 1,
+                "grasp": 1,
+                "strike": 1,
+                "pull": 1
+              }
+            },
+            {
+              "id": 6,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 37365,
+              "observedAt": 37485,
+              "end": 38520,
+              "firstPosition": {
+                "x": -4258.697451321649,
+                "y": 5657.583245677269
+              },
+              "detectedPosition": {
+                "x": -4252.527467243061,
+                "y": 5651.413261598681
+              },
+              "initialNet": 8.725675163564835,
+              "initialPath": 8.725675163564835,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "908050f8237d00612ea61207b5d429d48e488c31f8d57d59c8878a1eabfec182",
+              "positions": 77,
+              "net": 83.98462344931153,
+              "path": 83.98462344931153,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4199.311354565242,
+                "y": 5598.197148920862
+              },
+              "actions": {
+                "strike": 1,
+                "release": 1,
+                "catch": 1,
+                "grasp": 2,
+                "sample": 2
+              }
+            },
+            {
+              "id": 7,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 42150,
+              "observedAt": 42210,
+              "end": 42630,
+              "firstPosition": {
+                "x": -3898.108747587165,
+                "y": 5355.748550959952
+              },
+              "detectedPosition": {
+                "x": -3878.5726330231305,
+                "y": 5336.212436395917
+              },
+              "initialNet": 27.628238172532146,
+              "initialPath": 27.628238172532146,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "20b14e26c8c6f207182ba7fb526ee198d4a9b934e88d2fadde2261df874530fc",
+              "positions": 32,
+              "net": 138.99663163135196,
+              "path": 139.02172436103044,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -3799.663327666001,
+                "y": 5257.623310061356
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 8,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 42630,
+              "observedAt": 42750,
+              "end": 46710,
+              "firstPosition": {
+                "x": -3799.663327666001,
+                "y": 5257.623310061356
+              },
+              "detectedPosition": {
+                "x": -3791.125220397314,
+                "y": 5257.623310061356
+              },
+              "initialNet": 8.538107268686872,
+              "initialPath": 8.538107268686872,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "2e23bfb591d75b9bfcc04cb98298892f8d204d3181c66b0c78b95631cf0d8b5d",
+              "positions": 272,
+              "net": 290.29564713535365,
+              "path": 290.29564713535365,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -3509.3676805306472,
+                "y": 5257.623310061356
+              },
+              "actions": {}
+            },
+            {
+              "id": 9,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 48225,
+              "observedAt": 48285,
+              "end": 48345,
+              "firstPosition": {
+                "x": -4936.4662015276535,
+                "y": 5994.237232337965
+              },
+              "detectedPosition": {
+                "x": -4916.893343281043,
+                "y": 5974.664374091354
+              },
+              "initialNet": 27.680201586763143,
+              "initialPath": 27.680201586763143,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "d9ba0b5cea78ba45f04661fbc6d253c580ccb31e5efaef07bbae6b26210f4023",
+              "positions": 8,
+              "net": 55.36040317352629,
+              "path": 55.36040317352628,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4897.320485034432,
+                "y": 5955.091515844743
+              },
+              "actions": {
+                "fill_flask": 1,
+                "drink": 2
+              }
+            },
+            {
+              "id": 10,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 53700,
+              "observedAt": 53760,
+              "end": 57285,
+              "firstPosition": {
+                "x": -5724.564628391549,
+                "y": 6782.844230840643
+              },
+              "detectedPosition": {
+                "x": -5704.8493700861445,
+                "y": 6763.128972535238
+              },
+              "initialNet": 27.881585681192355,
+              "initialPath": 27.881585681192355,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "c64eaf989b99a39230daa41961f121c6a1a67bb19ede2657964b0a8ced25b28d",
+              "positions": 239,
+              "net": 1590.26184446758,
+              "path": 1590.261844467585,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4600.079694306297,
+                "y": 5658.3592967553905
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 11,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 57285,
+              "observedAt": 57390,
+              "end": 57600,
+              "firstPosition": {
+                "x": -4600.079694306297,
+                "y": 5658.3592967553905
+              },
+              "detectedPosition": {
+                "x": -4592.001809322829,
+                "y": 5658.276816821557
+              },
+              "initialNet": 8.07830605669406,
+              "initialPath": 8.080903499750143,
+              "initialIntervals": 7,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "a07ab71f1ab655f8a891dad2571a6e56c29402823ffe6c508392b1e69a52bc26",
+              "positions": 21,
+              "net": 24.300585928947296,
+              "path": 24.303464470022895,
+              "reason": "horizon",
+              "finalPosition": {
+                "x": -4575.779248352556,
+                "y": 5658.276816821557
+              },
+              "actions": {}
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 4755,
+              "realCommand": true
+            },
+            {
+              "t": 7965,
+              "realCommand": true
+            },
+            {
+              "t": 8685,
+              "realCommand": true
+            },
+            {
+              "t": 10020,
+              "realCommand": true
+            },
+            {
+              "t": 10680,
+              "realCommand": true
+            },
+            {
+              "t": 10890,
+              "realCommand": true
+            },
+            {
+              "t": 11175,
+              "realCommand": true
+            },
+            {
+              "t": 11865,
+              "realCommand": true
+            },
+            {
+              "t": 12075,
+              "realCommand": true
+            },
+            {
+              "t": 13725,
+              "realCommand": true
+            },
+            {
+              "t": 18375,
+              "realCommand": true
+            },
+            {
+              "t": 24075,
+              "realCommand": true
+            },
+            {
+              "t": 24195,
+              "realCommand": true
+            },
+            {
+              "t": 27420,
+              "realCommand": true
+            },
+            {
+              "t": 28155,
+              "realCommand": true
+            },
+            {
+              "t": 29295,
+              "realCommand": true
+            },
+            {
+              "t": 32790,
+              "realCommand": false
+            },
+            {
+              "t": 37485,
+              "realCommand": false
+            },
+            {
+              "t": 38670,
+              "realCommand": true
+            },
+            {
+              "t": 39375,
+              "realCommand": true
+            },
+            {
+              "t": 39510,
+              "realCommand": true
+            },
+            {
+              "t": 39690,
+              "realCommand": true
+            },
+            {
+              "t": 40350,
+              "realCommand": true
+            },
+            {
+              "t": 40485,
+              "realCommand": true
+            },
+            {
+              "t": 40665,
+              "realCommand": true
+            },
+            {
+              "t": 41325,
+              "realCommand": true
+            },
+            {
+              "t": 42180,
+              "realCommand": true
+            },
+            {
+              "t": 42750,
+              "realCommand": false
+            },
+            {
+              "t": 46785,
+              "realCommand": true
+            },
+            {
+              "t": 47205,
+              "realCommand": true
+            },
+            {
+              "t": 47400,
+              "realCommand": true
+            },
+            {
+              "t": 47535,
+              "realCommand": true
+            },
+            {
+              "t": 48000,
+              "realCommand": true
+            },
+            {
+              "t": 48165,
+              "realCommand": true
+            },
+            {
+              "t": 48255,
+              "realCommand": true
+            },
+            {
+              "t": 48420,
+              "realCommand": true
+            },
+            {
+              "t": 48480,
+              "realCommand": true
+            },
+            {
+              "t": 48825,
+              "realCommand": true
+            },
+            {
+              "t": 48990,
+              "realCommand": true
+            },
+            {
+              "t": 49320,
+              "realCommand": true
+            },
+            {
+              "t": 49425,
+              "realCommand": true
+            },
+            {
+              "t": 50250,
+              "realCommand": true
+            },
+            {
+              "t": 51780,
+              "realCommand": true
+            },
+            {
+              "t": 51945,
+              "realCommand": true
+            },
+            {
+              "t": 53085,
+              "realCommand": true
+            },
+            {
+              "t": 53730,
+              "realCommand": true
+            },
+            {
+              "t": 57390,
+              "realCommand": false
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "counters": {
+            "sample-gap": 1,
+            "locomotor-intent": 1552,
+            "insufficient-persistent-displacement": 87,
+            "intent-masked-signal": 82,
+            "intent-masked-overlap-real-command": 75,
+            "stable": 1004,
+            "unexpected-displacement": 15,
+            "ongoing-discrepancy": 1181
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 2310,
+              "observedAt": 2370,
+              "end": 2445,
+              "firstPosition": {
+                "x": -5965.571178585802,
+                "y": 7023.8307392279
+              },
+              "detectedPosition": {
+                "x": -5945.861531986396,
+                "y": 7004.121092628494
+              },
+              "initialNet": 27.873649530461243,
+              "initialPath": 27.873649530461243,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "da8f833dda0138d179534d451660543b6d676b711f2757dbb34c242edef64e2b",
+              "positions": 9,
+              "net": 62.715711443539405,
+              "path": 62.715711443539405,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5921.224473737137,
+                "y": 6979.484034379235
+              },
+              "actions": {
+                "fill_flask": 1,
+                "drink": 2
+              }
+            },
+            {
+              "id": 2,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 12345,
+              "observedAt": 12405,
+              "end": 12480,
+              "firstPosition": {
+                "x": -5514.307251350878,
+                "y": 6857.191485698068
+              },
+              "detectedPosition": {
+                "x": -5494.91786734838,
+                "y": 6837.802101695571
+              },
+              "initialNet": 27.42072982239194,
+              "initialPath": 27.42072982239194,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "2bd44f2fb6e62330756ad189b704393bb66b24f3428cebf9805fbef4bd5f7e13",
+              "positions": 9,
+              "net": 61.69664210038187,
+              "path": 61.69664210038186,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5470.681137345258,
+                "y": 6813.565371692449
+              },
+              "actions": {
+                "inspect_object": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 16335,
+              "observedAt": 16395,
+              "end": 16560,
+              "firstPosition": {
+                "x": -5434.3084802784015,
+                "y": 6776.831153483157
+              },
+              "detectedPosition": {
+                "x": -5414.817859156088,
+                "y": 6757.340532360844
+              },
+              "initialNet": 27.563900730251007,
+              "initialPath": 27.563900730251007,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "4ad7413b46bcdd0943cbfc6a1c46179f116753827ae172a5cf572442bb714d93",
+              "positions": 15,
+              "net": 103.36462773844127,
+              "path": 103.36462773844131,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5361.218651069727,
+                "y": 6703.741324274482
+              },
+              "actions": {
+                "sample": 1
+              }
+            },
+            {
+              "id": 4,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 20100,
+              "observedAt": 20160,
+              "end": 22065,
+              "firstPosition": {
+                "x": -5195.350254412963,
+                "y": 6537.796005868317
+              },
+              "detectedPosition": {
+                "x": -5175.838095200827,
+                "y": 6518.283846656181
+              },
+              "initialNet": 27.594360188985696,
+              "initialPath": 27.594360188985696,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "4ffc81828c8f75d4062b77279bdf1d16c59cc021f1113c271970d4af0a0e509f",
+              "positions": 131,
+              "net": 902.9091982723758,
+              "path": 903.2120225606727,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4555.518800561883,
+                "y": 5900.72400759208
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 5,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 22065,
+              "observedAt": 22125,
+              "end": 23235,
+              "firstPosition": {
+                "x": -4555.518800561883,
+                "y": 5900.72400759208
+              },
+              "detectedPosition": {
+                "x": -4527.9242448134455,
+                "y": 5900.72400759208
+              },
+              "initialNet": 27.594555748437415,
+              "initialPath": 27.594555748437415,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "e789ef0e44dc8978be63dd0168d395ae93ae06f62c14e8bbec3e952ce7537316",
+              "positions": 78,
+              "net": 456.3835775739888,
+              "path": 456.3909574130025,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4099.135239957708,
+                "y": 5900.599550817965
+              },
+              "actions": {}
+            },
+            {
+              "id": 6,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 23235,
+              "observedAt": 23355,
+              "end": 24660,
+              "firstPosition": {
+                "x": -4099.135239957708,
+                "y": 5900.599550817965
+              },
+              "detectedPosition": {
+                "x": -4093.16131480015,
+                "y": 5894.625625660442
+              },
+              "initialNet": 8.448405978395472,
+              "initialPath": 8.448405978395472,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "8ad2dcb523d2926d7e79839f5abb656b34523a238d97bd8f74b1e0cdb3bb0d83",
+              "positions": 95,
+              "net": 100.32482099317825,
+              "path": 100.32482099317828,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4028.194878712087,
+                "y": 5829.6591895723805
+              },
+              "actions": {}
+            },
+            {
+              "id": 7,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 35505,
+              "observedAt": 35565,
+              "end": 36000,
+              "firstPosition": {
+                "x": -4715.364849985422,
+                "y": 6057.795782811251
+              },
+              "detectedPosition": {
+                "x": -4695.848541557029,
+                "y": 6038.279474382859
+              },
+              "initialNet": 27.600228066888626,
+              "initialPath": 27.600228066888626,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "71a9a314ffa84187d47a916671998ca182232ce923fee47c5c9a167fa66c79a0",
+              "positions": 33,
+              "net": 226.12075290388228,
+              "path": 227.37327081835417,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4552.735791132683,
+                "y": 5900.689499962694
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 8,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 36000,
+              "observedAt": 36060,
+              "end": 37170,
+              "firstPosition": {
+                "x": -4552.735791132683,
+                "y": 5900.689499962694
+              },
+              "detectedPosition": {
+                "x": -4525.121911111774,
+                "y": 5900.689499962694
+              },
+              "initialNet": 27.613880020908255,
+              "initialPath": 27.613880020908255,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "b2f83de0b33791a34df45b19442247fb1ec1030307b7e3ceaefb3feadffd3609",
+              "positions": 78,
+              "net": 453.9505910555897,
+              "path": 454.0852753792847,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4098.785476178037,
+                "y": 5900.188828116546
+              },
+              "actions": {}
+            },
+            {
+              "id": 9,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 37170,
+              "observedAt": 37290,
+              "end": 40065,
+              "firstPosition": {
+                "x": -4098.785476178037,
+                "y": 5900.188828116546
+              },
+              "detectedPosition": {
+                "x": -4092.777414024259,
+                "y": 5894.1807659627675
+              },
+              "initialNet": 8.496682981453576,
+              "initialPath": 8.496682981453576,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "7ed232cef3ea9950b57843fc6f2e2aac5a48aca0c3c88841644e9f79c7ff9acd",
+              "positions": 193,
+              "net": 204.98247692756752,
+              "path": 204.98247692756814,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -3953.8409767181392,
+                "y": 5755.244328656648
+              },
+              "actions": {}
+            },
+            {
+              "id": 10,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 43095,
+              "observedAt": 43155,
+              "end": 43230,
+              "firstPosition": {
+                "x": -4073.7384909370785,
+                "y": 5816.169423778272
+              },
+              "detectedPosition": {
+                "x": -4054.2221825129427,
+                "y": 5796.653115354136
+              },
+              "initialNet": 27.600228060869117,
+              "initialPath": 27.600228060869117,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "21ba41750ec058834039abf2d617c77ef0eac2e3595773d76b5b16b4affe3c6e",
+              "positions": 9,
+              "net": 62.10051313695551,
+              "path": 62.10051313695551,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4029.826796982773,
+                "y": 5772.257729823967
+              },
+              "actions": {
+                "fill_flask": 1,
+                "drink": 2
+              }
+            },
+            {
+              "id": 11,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 43980,
+              "observedAt": 44040,
+              "end": 45150,
+              "firstPosition": {
+                "x": -4549.923866180312,
+                "y": 5900.965480922137
+              },
+              "detectedPosition": {
+                "x": -4522.464535496752,
+                "y": 5900.965480922137
+              },
+              "initialNet": 27.45933068355953,
+              "initialPath": 27.45933068355953,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "29d7ac8747a2fc52789576f9b0600db4a9ddab7f3d76b61a371960f9357deae0",
+              "positions": 78,
+              "net": 451.0753142514017,
+              "path": 451.0894289038324,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4098.8485825829985,
+                "y": 5900.799184187192
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 12,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 45150,
+              "observedAt": 45270,
+              "end": 48525,
+              "firstPosition": {
+                "x": -4098.8485825829985,
+                "y": 5900.799184187192
+              },
+              "detectedPosition": {
+                "x": -4093.1469802420024,
+                "y": 5895.097581846196
+              },
+              "initialNet": 8.063283357894779,
+              "initialPath": 8.063283357894777,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "d41ff5be91fb5843c991437250b3aeb94702d3bda0d335f48b6248c28a0cbb97",
+              "positions": 225,
+              "net": 226.77984444079064,
+              "path": 226.77984444079024,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -3938.491016742485,
+                "y": 5740.441618346678
+              },
+              "actions": {}
+            },
+            {
+              "id": 13,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 51555,
+              "observedAt": 51615,
+              "end": 52530,
+              "firstPosition": {
+                "x": -4075.6901218037046,
+                "y": 5818.121054616412
+              },
+              "detectedPosition": {
+                "x": -4056.1738133716017,
+                "y": 5798.604746184309
+              },
+              "initialNet": 27.600228072136403,
+              "initialPath": 27.600228072136403,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "3853733f7c39cffba915f36cc73c67261e7123e362bde3e5b84de705eb0ea031",
+              "positions": 65,
+              "net": 448.50370617221654,
+              "path": 448.50370617221614,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -3758.5501097820315,
+                "y": 5500.981042594739
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 14,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 52530,
+              "observedAt": 52590,
+              "end": 53700,
+              "firstPosition": {
+                "x": -3758.5501097820315,
+                "y": 5500.981042594739
+              },
+              "detectedPosition": {
+                "x": -3731.0526157551476,
+                "y": 5500.655770787537
+              },
+              "initialNet": 27.499417803056815,
+              "initialPath": 27.50530017604885,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "b670267adb14695ee3042453faa4f1d28297edb7ad61e864df50d49fbce44246",
+              "positions": 78,
+              "net": 459.13012188785166,
+              "path": 459.1378128172164,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -3299.42010311398,
+                "y": 5500.655770787537
+              },
+              "actions": {}
+            },
+            {
+              "id": 15,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 53700,
+              "observedAt": 53820,
+              "end": 56115,
+              "firstPosition": {
+                "x": -3299.42010311398,
+                "y": 5500.655770787537
+              },
+              "detectedPosition": {
+                "x": -3293.34635406768,
+                "y": 5494.689534651537
+              },
+              "initialNet": 8.513894591075948,
+              "initialPath": 8.516337385839167,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "837410f697505c180bd7e797e4d84a3cb995250c6a8716bbd5b7ff303e133846",
+              "positions": 161,
+              "net": 171.9240030087137,
+              "path": 171.9267684184253,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -3177.7977301679216,
+                "y": 5379.140910751778
+              },
+              "actions": {}
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 150,
+              "realCommand": true
+            },
+            {
+              "t": 450,
+              "realCommand": true
+            },
+            {
+              "t": 555,
+              "realCommand": true
+            },
+            {
+              "t": 675,
+              "realCommand": true
+            },
+            {
+              "t": 885,
+              "realCommand": true
+            },
+            {
+              "t": 1005,
+              "realCommand": true
+            },
+            {
+              "t": 1215,
+              "realCommand": true
+            },
+            {
+              "t": 1275,
+              "realCommand": true
+            },
+            {
+              "t": 1455,
+              "realCommand": true
+            },
+            {
+              "t": 1620,
+              "realCommand": true
+            },
+            {
+              "t": 2340,
+              "realCommand": true
+            },
+            {
+              "t": 2565,
+              "realCommand": true
+            },
+            {
+              "t": 2625,
+              "realCommand": true
+            },
+            {
+              "t": 2805,
+              "realCommand": true
+            },
+            {
+              "t": 2970,
+              "realCommand": true
+            },
+            {
+              "t": 11655,
+              "realCommand": true
+            },
+            {
+              "t": 11790,
+              "realCommand": true
+            },
+            {
+              "t": 12375,
+              "realCommand": true
+            },
+            {
+              "t": 12540,
+              "realCommand": true
+            },
+            {
+              "t": 12630,
+              "realCommand": true
+            },
+            {
+              "t": 13335,
+              "realCommand": true
+            },
+            {
+              "t": 15480,
+              "realCommand": true
+            },
+            {
+              "t": 15645,
+              "realCommand": true
+            },
+            {
+              "t": 15840,
+              "realCommand": true
+            },
+            {
+              "t": 16365,
+              "realCommand": true
+            },
+            {
+              "t": 16710,
+              "realCommand": true
+            },
+            {
+              "t": 17625,
+              "realCommand": true
+            },
+            {
+              "t": 17685,
+              "realCommand": true
+            },
+            {
+              "t": 17865,
+              "realCommand": true
+            },
+            {
+              "t": 18030,
+              "realCommand": true
+            },
+            {
+              "t": 18135,
+              "realCommand": true
+            },
+            {
+              "t": 18300,
+              "realCommand": true
+            },
+            {
+              "t": 18825,
+              "realCommand": true
+            },
+            {
+              "t": 18930,
+              "realCommand": true
+            },
+            {
+              "t": 19110,
+              "realCommand": true
+            },
+            {
+              "t": 19275,
+              "realCommand": true
+            },
+            {
+              "t": 19410,
+              "realCommand": true
+            },
+            {
+              "t": 19515,
+              "realCommand": true
+            },
+            {
+              "t": 20130,
+              "realCommand": true
+            },
+            {
+              "t": 22125,
+              "realCommand": false
+            },
+            {
+              "t": 23355,
+              "realCommand": false
+            },
+            {
+              "t": 24825,
+              "realCommand": true
+            },
+            {
+              "t": 25605,
+              "realCommand": true
+            },
+            {
+              "t": 26325,
+              "realCommand": true
+            },
+            {
+              "t": 26400,
+              "realCommand": true
+            },
+            {
+              "t": 26760,
+              "realCommand": true
+            },
+            {
+              "t": 27120,
+              "realCommand": true
+            },
+            {
+              "t": 27795,
+              "realCommand": true
+            },
+            {
+              "t": 32535,
+              "realCommand": true
+            },
+            {
+              "t": 32610,
+              "realCommand": true
+            },
+            {
+              "t": 33345,
+              "realCommand": true
+            },
+            {
+              "t": 34065,
+              "realCommand": true
+            },
+            {
+              "t": 34140,
+              "realCommand": true
+            },
+            {
+              "t": 34200,
+              "realCommand": true
+            },
+            {
+              "t": 34860,
+              "realCommand": true
+            },
+            {
+              "t": 35535,
+              "realCommand": true
+            },
+            {
+              "t": 36060,
+              "realCommand": false
+            },
+            {
+              "t": 37290,
+              "realCommand": false
+            },
+            {
+              "t": 40140,
+              "realCommand": true
+            },
+            {
+              "t": 40200,
+              "realCommand": true
+            },
+            {
+              "t": 40935,
+              "realCommand": true
+            },
+            {
+              "t": 41655,
+              "realCommand": true
+            },
+            {
+              "t": 41715,
+              "realCommand": true
+            },
+            {
+              "t": 41790,
+              "realCommand": true
+            },
+            {
+              "t": 42450,
+              "realCommand": true
+            },
+            {
+              "t": 43125,
+              "realCommand": true
+            },
+            {
+              "t": 43290,
+              "realCommand": true
+            },
+            {
+              "t": 43410,
+              "realCommand": true
+            },
+            {
+              "t": 43770,
+              "realCommand": true
+            },
+            {
+              "t": 44010,
+              "realCommand": true
+            },
+            {
+              "t": 45270,
+              "realCommand": false
+            },
+            {
+              "t": 48675,
+              "realCommand": true
+            },
+            {
+              "t": 49395,
+              "realCommand": true
+            },
+            {
+              "t": 50115,
+              "realCommand": true
+            },
+            {
+              "t": 50190,
+              "realCommand": true
+            },
+            {
+              "t": 50250,
+              "realCommand": true
+            },
+            {
+              "t": 50925,
+              "realCommand": true
+            },
+            {
+              "t": 51585,
+              "realCommand": true
+            },
+            {
+              "t": 52590,
+              "realCommand": false
+            },
+            {
+              "t": 53820,
+              "realCommand": false
+            },
+            {
+              "t": 56220,
+              "realCommand": true
+            },
+            {
+              "t": 56985,
+              "realCommand": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-shadow",
+      "seconds": 960,
+      "actors": [
+        {
+          "actor": "mira",
+          "counters": {
+            "sample-gap": 1,
+            "stable": 2818,
+            "locomotor-intent": 873,
+            "intent-masked-signal": 33,
+            "intent-masked-overlap-real-command": 33,
+            "insufficient-persistent-displacement": 20,
+            "unexpected-displacement": 4,
+            "ongoing-discrepancy": 124
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 34710,
+              "observedAt": 34770,
+              "end": 35040,
+              "firstPosition": {
+                "x": -6125.662117469407,
+                "y": 7183.83407012533
+              },
+              "detectedPosition": {
+                "x": -6105.977001106082,
+                "y": 7164.148953762005
+              },
+              "initialNet": 27.83895853790747,
+              "initialPath": 27.83895853790747,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "27e1a7f40783b4869866b9908922d3a64fb5037fb6ce1d3dcb0c958b4d3621aa",
+              "positions": 22,
+              "net": 153.1142719584911,
+              "path": 153.11427195849106,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -6017.393977471117,
+                "y": 7075.56593012704
+              },
+              "actions": {
+                "strike": 1,
+                "release": 1
+              }
+            },
+            {
+              "id": 2,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 35790,
+              "observedAt": 35850,
+              "end": 35985,
+              "firstPosition": {
+                "x": -5963.969297102132,
+                "y": 7022.190610894838
+              },
+              "detectedPosition": {
+                "x": -5944.27035962047,
+                "y": 7002.491673413176
+              },
+              "initialNet": 27.858504550906307,
+              "initialPath": 27.858504550906307,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "9df0f6e5a1f1a7f0e93e9edc229c88e8e03e317380eb02c450365b359834f109",
+              "positions": 13,
+              "net": 90.5401397904455,
+              "path": 90.54013979044552,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5899.94775028673,
+                "y": 6958.169064079436
+              },
+              "actions": {
+                "sample": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 36075,
+              "observedAt": 36135,
+              "end": 37530,
+              "firstPosition": {
+                "x": -5870.399344064237,
+                "y": 6928.620657856943
+              },
+              "detectedPosition": {
+                "x": -5850.700406582575,
+                "y": 6908.9217203752805
+              },
+              "initialNet": 27.858504550906307,
+              "initialPath": 27.858504550906307,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "504dec2ec896e247e18127ceb66fe0078bb89f72d07701c9d53e9bcdf714a749",
+              "positions": 97,
+              "net": 675.568735359478,
+              "path": 675.5687353594768,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5392.70011013393,
+                "y": 6450.921423926636
+              },
+              "actions": {
+                "sample": 8
+              }
+            },
+            {
+              "id": 4,
+              "actor": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 54750,
+              "observedAt": 54810,
+              "end": 54870,
+              "firstPosition": {
+                "x": -5803.59689986938,
+                "y": 6861.8595699627285
+              },
+              "detectedPosition": {
+                "x": -5783.8863826235765,
+                "y": 6842.149052716925
+              },
+              "initialNet": 27.874880810403674,
+              "initialPath": 27.874880810403674,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "89301246c2d1c9ea0b701d9811bc7e0acc96564f27838404d4b9da2c0f6def39",
+              "positions": 8,
+              "net": 55.74976162080735,
+              "path": 55.749761620807355,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5764.175865377773,
+                "y": 6822.438535471122
+              },
+              "actions": {
+                "inspect_object": 1
+              }
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 5055,
+              "realCommand": true
+            },
+            {
+              "t": 7605,
+              "realCommand": true
+            },
+            {
+              "t": 8325,
+              "realCommand": true
+            },
+            {
+              "t": 9225,
+              "realCommand": true
+            },
+            {
+              "t": 9990,
+              "realCommand": true
+            },
+            {
+              "t": 10740,
+              "realCommand": true
+            },
+            {
+              "t": 10905,
+              "realCommand": true
+            },
+            {
+              "t": 12105,
+              "realCommand": true
+            },
+            {
+              "t": 13515,
+              "realCommand": true
+            },
+            {
+              "t": 16650,
+              "realCommand": true
+            },
+            {
+              "t": 24645,
+              "realCommand": true
+            },
+            {
+              "t": 24765,
+              "realCommand": true
+            },
+            {
+              "t": 32385,
+              "realCommand": true
+            },
+            {
+              "t": 34020,
+              "realCommand": true
+            },
+            {
+              "t": 34740,
+              "realCommand": true
+            },
+            {
+              "t": 35820,
+              "realCommand": true
+            },
+            {
+              "t": 37710,
+              "realCommand": true
+            },
+            {
+              "t": 38160,
+              "realCommand": true
+            },
+            {
+              "t": 38235,
+              "realCommand": true
+            },
+            {
+              "t": 38835,
+              "realCommand": true
+            },
+            {
+              "t": 39000,
+              "realCommand": true
+            },
+            {
+              "t": 44190,
+              "realCommand": true
+            },
+            {
+              "t": 44325,
+              "realCommand": true
+            },
+            {
+              "t": 44925,
+              "realCommand": true
+            },
+            {
+              "t": 45825,
+              "realCommand": true
+            },
+            {
+              "t": 46590,
+              "realCommand": true
+            },
+            {
+              "t": 47370,
+              "realCommand": true
+            },
+            {
+              "t": 52860,
+              "realCommand": true
+            },
+            {
+              "t": 54060,
+              "realCommand": true
+            },
+            {
+              "t": 54780,
+              "realCommand": true
+            },
+            {
+              "t": 55200,
+              "realCommand": true
+            },
+            {
+              "t": 55620,
+              "realCommand": true
+            },
+            {
+              "t": 55935,
+              "realCommand": true
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "counters": {
+            "sample-gap": 1,
+            "locomotor-intent": 1351,
+            "insufficient-persistent-displacement": 79,
+            "intent-masked-signal": 74,
+            "intent-masked-overlap-real-command": 69,
+            "stable": 747,
+            "unexpected-displacement": 12,
+            "ongoing-discrepancy": 1650
+          },
+          "episodes": [
+            {
+              "id": 1,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 2310,
+              "observedAt": 2370,
+              "end": 2445,
+              "firstPosition": {
+                "x": -5965.571178585802,
+                "y": 7023.8307392279
+              },
+              "detectedPosition": {
+                "x": -5945.861531986396,
+                "y": 7004.121092628494
+              },
+              "initialNet": 27.873649530461243,
+              "initialPath": 27.873649530461243,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "da8f833dda0138d179534d451660543b6d676b711f2757dbb34c242edef64e2b",
+              "positions": 9,
+              "net": 62.715711443539405,
+              "path": 62.715711443539405,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5921.224473737137,
+                "y": 6979.484034379235
+              },
+              "actions": {
+                "fill_flask": 1,
+                "drink": 2
+              }
+            },
+            {
+              "id": 2,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 16410,
+              "observedAt": 16470,
+              "end": 16635,
+              "firstPosition": {
+                "x": -5434.435956838759,
+                "y": 6776.813336669881
+              },
+              "detectedPosition": {
+                "x": -5414.904653571837,
+                "y": 6757.282033402959
+              },
+              "initialNet": 27.621433970902885,
+              "initialPath": 27.621433970902885,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "8274adc17b72eda5363509a0f5bf9efcd74660b426320261dfa034f3625b49e5",
+              "positions": 15,
+              "net": 103.58037739088581,
+              "path": 103.58037739088586,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5361.193569587802,
+                "y": 6703.570949418924
+              },
+              "actions": {
+                "sample": 1
+              }
+            },
+            {
+              "id": 3,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 21150,
+              "observedAt": 21210,
+              "end": 24825,
+              "firstPosition": {
+                "x": -5738.4353906900515,
+                "y": 6796.057817714798
+              },
+              "detectedPosition": {
+                "x": -5718.904141503431,
+                "y": 6776.526568528177
+              },
+              "initialNet": 27.621357489807476,
+              "initialPath": 27.621357489807476,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "29f58685dcc3b262fa2d9808e6b790c2e3365f7f9ce8d077d7cd1923b18b4572",
+              "positions": 245,
+              "net": 1610.1729641892307,
+              "path": 1610.1879225564269,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4599.74674779641,
+                "y": 5657.61803048362
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 4,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 24825,
+              "observedAt": 24945,
+              "end": 29625,
+              "firstPosition": {
+                "x": -4599.74674779641,
+                "y": 5657.61803048362
+              },
+              "detectedPosition": {
+                "x": -4591.2145536548205,
+                "y": 5657.61803048362
+              },
+              "initialNet": 8.53219414158957,
+              "initialPath": 8.53219414158957,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "5205d76104c6c2e109d20996a12416f2d19ba2cab1bc035e538ecd7b48a9566a",
+              "positions": 320,
+              "net": 341.14282000773596,
+              "path": 341.207794202579,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4258.604109992616,
+                "y": 5657.2654470184825
+              },
+              "actions": {
+                "inspect_object": 25,
+                "release": 1,
+                "grasp": 1,
+                "pull": 1,
+                "strike": 1,
+                "sample": 1
+              }
+            },
+            {
+              "id": 5,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 29625,
+              "observedAt": 29745,
+              "end": 33405,
+              "firstPosition": {
+                "x": -4258.604109992616,
+                "y": 5657.2654470184825
+              },
+              "detectedPosition": {
+                "x": -4252.559822018834,
+                "y": 5651.2211590447005
+              },
+              "initialNet": 8.547914027411167,
+              "initialPath": 8.547914027411167,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "a105832fd14d750729b18686fd3ab9f79b55d1db3aadd1c61062ab316f88bfe5",
+              "positions": 252,
+              "net": 269.2592918634518,
+              "path": 269.2592918634525,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4068.2090388184815,
+                "y": 5466.870375844348
+              },
+              "actions": {
+                "sample": 5,
+                "inspect_object": 26,
+                "drink": 1
+              }
+            },
+            {
+              "id": 6,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 37650,
+              "observedAt": 37710,
+              "end": 39780,
+              "firstPosition": {
+                "x": -5243.632187578309,
+                "y": 6301.8617509954875
+              },
+              "detectedPosition": {
+                "x": -5223.930940201839,
+                "y": 6282.160503619018
+              },
+              "initialNet": 27.861771235471004,
+              "initialPath": 27.861771235471004,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "33dc064e8641ba80f8359d9aafebc19297f6299583b34761bbbf11e5158bdc45",
+              "positions": 142,
+              "net": 910.5094036151879,
+              "path": 910.5433687191388,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4599.61289429556,
+                "y": 5658.226354244132
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 7,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 39780,
+              "observedAt": 39885,
+              "end": 42195,
+              "firstPosition": {
+                "x": -4599.61289429556,
+                "y": 5658.226354244132
+              },
+              "detectedPosition": {
+                "x": -4591.551067136297,
+                "y": 5658.226354244132
+              },
+              "initialNet": 8.061827159262975,
+              "initialPath": 8.061827159262975,
+              "initialIntervals": 7,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "3ecbeab42fe4e1ec7210ed54ddd5888eea8276fd0d2bb5fd2c427073d5c1ac61",
+              "positions": 161,
+              "net": 185.42202466304843,
+              "path": 185.42202466304843,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4414.190869632512,
+                "y": 5658.226354244132
+              },
+              "actions": {}
+            },
+            {
+              "id": 8,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 45240,
+              "observedAt": 45300,
+              "end": 47415,
+              "firstPosition": {
+                "x": -5254.813745442637,
+                "y": 6312.740093421467
+              },
+              "detectedPosition": {
+                "x": -5235.19739838893,
+                "y": 6293.12374636776
+              },
+              "initialNet": 27.741704047569527,
+              "initialPath": 27.741704047569527,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "8b2cc9b02d22dfb9249afb6158ad95d68391a9bf8b3a543e41ebca7460ad7ba0",
+              "positions": 145,
+              "net": 926.19949760947,
+              "path": 926.207245332684,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4599.799517952945,
+                "y": 5657.9104429335575
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 9,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 47415,
+              "observedAt": 47535,
+              "end": 49785,
+              "firstPosition": {
+                "x": -4599.799517952945,
+                "y": 5657.9104429335575
+              },
+              "detectedPosition": {
+                "x": -4590.9398218673805,
+                "y": 5657.9104429335575
+              },
+              "initialNet": 8.859696085564792,
+              "initialPath": 8.859696085564792,
+              "initialIntervals": 8,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "91c0ce45076af73175584823b61e1ddbb28585c346f659728931c4f23bf24b77",
+              "positions": 158,
+              "net": 174.97899768990465,
+              "path": 174.97899768990465,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -4424.820520263041,
+                "y": 5657.9104429335575
+              },
+              "actions": {}
+            },
+            {
+              "id": 10,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 51300,
+              "observedAt": 51360,
+              "end": 51390,
+              "firstPosition": {
+                "x": -5255.8796340039125,
+                "y": 6313.267642026397
+              },
+              "detectedPosition": {
+                "x": -5236.414022137987,
+                "y": 6293.802030160471
+              },
+              "initialNet": 27.52853230068305,
+              "initialPath": 27.52853230068305,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "85420d3e7260e3af47b40017632815eba08bc7eaa5b21576101294caad075fc6",
+              "positions": 6,
+              "net": 41.292798451024574,
+              "path": 41.292798451024574,
+              "reason": "locomotor-intent",
+              "finalPosition": {
+                "x": -5226.681216205024,
+                "y": 6284.069224227508
+              },
+              "actions": {
+                "fill_flask": 1,
+                "drink": 1
+              }
+            },
+            {
+              "id": 11,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 53655,
+              "observedAt": 53715,
+              "end": 55785,
+              "firstPosition": {
+                "x": -5245.599025980021,
+                "y": 6303.831755579171
+              },
+              "detectedPosition": {
+                "x": -5225.896892072572,
+                "y": 6284.129621671722
+              },
+              "initialNet": 27.863024979605232,
+              "initialPath": 27.863024979605232,
+              "initialIntervals": 4,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "b48d8065a384b32f511a6282b5fac982079a4eafcad3517f98bb554743eccfde",
+              "positions": 142,
+              "net": 912.9534795127378,
+              "path": 912.9534795127364,
+              "reason": "changed-direction",
+              "finalPosition": {
+                "x": -4600.04342970871,
+                "y": 5658.27615930786
+              },
+              "actions": {
+                "rest": 1
+              }
+            },
+            {
+              "id": 12,
+              "actor": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 55785,
+              "observedAt": 55890,
+              "end": 57600,
+              "firstPosition": {
+                "x": -4600.04342970871,
+                "y": 5658.27615930786
+              },
+              "detectedPosition": {
+                "x": -4592.008438201964,
+                "y": 5658.2216295861745
+              },
+              "initialNet": 8.035176538448482,
+              "initialPath": 8.036307815321283,
+              "initialIntervals": 7,
+              "provenance": "own-observed-discrepancy",
+              "cause": "unknown",
+              "offlineGround": "shallow-water",
+              "windowHash": "7d5dfc71821b1c3f4b3cb6aec2f4f51b9e940577dcc8aaba14e294844deac52b",
+              "positions": 121,
+              "net": 139.2522103800509,
+              "path": 139.2535160119886,
+              "reason": "horizon",
+              "finalPosition": {
+                "x": -4460.791230005297,
+                "y": 5658.2216295861745
+              },
+              "actions": {}
+            }
+          ],
+          "maskedOnsets": [
+            {
+              "t": 150,
+              "realCommand": true
+            },
+            {
+              "t": 450,
+              "realCommand": true
+            },
+            {
+              "t": 555,
+              "realCommand": true
+            },
+            {
+              "t": 675,
+              "realCommand": true
+            },
+            {
+              "t": 885,
+              "realCommand": true
+            },
+            {
+              "t": 1005,
+              "realCommand": true
+            },
+            {
+              "t": 1215,
+              "realCommand": true
+            },
+            {
+              "t": 1275,
+              "realCommand": true
+            },
+            {
+              "t": 1455,
+              "realCommand": true
+            },
+            {
+              "t": 1620,
+              "realCommand": true
+            },
+            {
+              "t": 2340,
+              "realCommand": true
+            },
+            {
+              "t": 2565,
+              "realCommand": true
+            },
+            {
+              "t": 2625,
+              "realCommand": true
+            },
+            {
+              "t": 2805,
+              "realCommand": true
+            },
+            {
+              "t": 2970,
+              "realCommand": true
+            },
+            {
+              "t": 12015,
+              "realCommand": true
+            },
+            {
+              "t": 12150,
+              "realCommand": true
+            },
+            {
+              "t": 12825,
+              "realCommand": true
+            },
+            {
+              "t": 13560,
+              "realCommand": true
+            },
+            {
+              "t": 15720,
+              "realCommand": true
+            },
+            {
+              "t": 15795,
+              "realCommand": true
+            },
+            {
+              "t": 16440,
+              "realCommand": true
+            },
+            {
+              "t": 16785,
+              "realCommand": true
+            },
+            {
+              "t": 17475,
+              "realCommand": true
+            },
+            {
+              "t": 17625,
+              "realCommand": true
+            },
+            {
+              "t": 17685,
+              "realCommand": true
+            },
+            {
+              "t": 17880,
+              "realCommand": true
+            },
+            {
+              "t": 18030,
+              "realCommand": true
+            },
+            {
+              "t": 18240,
+              "realCommand": true
+            },
+            {
+              "t": 18375,
+              "realCommand": true
+            },
+            {
+              "t": 18735,
+              "realCommand": true
+            },
+            {
+              "t": 19065,
+              "realCommand": true
+            },
+            {
+              "t": 19125,
+              "realCommand": true
+            },
+            {
+              "t": 19605,
+              "realCommand": true
+            },
+            {
+              "t": 20325,
+              "realCommand": true
+            },
+            {
+              "t": 21180,
+              "realCommand": true
+            },
+            {
+              "t": 24945,
+              "realCommand": false
+            },
+            {
+              "t": 29745,
+              "realCommand": false
+            },
+            {
+              "t": 33555,
+              "realCommand": true
+            },
+            {
+              "t": 33765,
+              "realCommand": true
+            },
+            {
+              "t": 33840,
+              "realCommand": true
+            },
+            {
+              "t": 33915,
+              "realCommand": true
+            },
+            {
+              "t": 34170,
+              "realCommand": true
+            },
+            {
+              "t": 34365,
+              "realCommand": true
+            },
+            {
+              "t": 34680,
+              "realCommand": true
+            },
+            {
+              "t": 34815,
+              "realCommand": true
+            },
+            {
+              "t": 34950,
+              "realCommand": true
+            },
+            {
+              "t": 35490,
+              "realCommand": true
+            },
+            {
+              "t": 36240,
+              "realCommand": true
+            },
+            {
+              "t": 36990,
+              "realCommand": true
+            },
+            {
+              "t": 37680,
+              "realCommand": true
+            },
+            {
+              "t": 39885,
+              "realCommand": false
+            },
+            {
+              "t": 42285,
+              "realCommand": true
+            },
+            {
+              "t": 42600,
+              "realCommand": true
+            },
+            {
+              "t": 42765,
+              "realCommand": true
+            },
+            {
+              "t": 43035,
+              "realCommand": true
+            },
+            {
+              "t": 43200,
+              "realCommand": true
+            },
+            {
+              "t": 43365,
+              "realCommand": true
+            },
+            {
+              "t": 43830,
+              "realCommand": true
+            },
+            {
+              "t": 44595,
+              "realCommand": true
+            },
+            {
+              "t": 45270,
+              "realCommand": true
+            },
+            {
+              "t": 47535,
+              "realCommand": false
+            },
+            {
+              "t": 49875,
+              "realCommand": true
+            },
+            {
+              "t": 50190,
+              "realCommand": true
+            },
+            {
+              "t": 50355,
+              "realCommand": true
+            },
+            {
+              "t": 50610,
+              "realCommand": true
+            },
+            {
+              "t": 50790,
+              "realCommand": true
+            },
+            {
+              "t": 50940,
+              "realCommand": true
+            },
+            {
+              "t": 51330,
+              "realCommand": true
+            },
+            {
+              "t": 51450,
+              "realCommand": true
+            },
+            {
+              "t": 51525,
+              "realCommand": true
+            },
+            {
+              "t": 52260,
+              "realCommand": true
+            },
+            {
+              "t": 53685,
+              "realCommand": true
+            },
+            {
+              "t": 55890,
+              "realCommand": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "sparse-site0",
+      "mode": "unified-shadow",
+      "seconds": 960,
+      "actors": [
+        {
+          "actor": "mira",
+          "counters": {
+            "sample-gap": 1,
+            "stable": 1023,
+            "locomotor-intent": 2816,
+            "intent-masked-signal": 156,
+            "intent-masked-overlap-real-command": 156
+          },
+          "episodes": [],
+          "maskedOnsets": [
+            {
+              "t": 2805,
+              "realCommand": true
+            },
+            {
+              "t": 3045,
+              "realCommand": true
+            },
+            {
+              "t": 3315,
+              "realCommand": true
+            },
+            {
+              "t": 4005,
+              "realCommand": true
+            },
+            {
+              "t": 4110,
+              "realCommand": true
+            },
+            {
+              "t": 4380,
+              "realCommand": true
+            },
+            {
+              "t": 4485,
+              "realCommand": true
+            },
+            {
+              "t": 4995,
+              "realCommand": true
+            },
+            {
+              "t": 5070,
+              "realCommand": true
+            },
+            {
+              "t": 5325,
+              "realCommand": true
+            },
+            {
+              "t": 5385,
+              "realCommand": true
+            },
+            {
+              "t": 5445,
+              "realCommand": true
+            },
+            {
+              "t": 5880,
+              "realCommand": true
+            },
+            {
+              "t": 6120,
+              "realCommand": true
+            },
+            {
+              "t": 6210,
+              "realCommand": true
+            },
+            {
+              "t": 6300,
+              "realCommand": true
+            },
+            {
+              "t": 6705,
+              "realCommand": true
+            },
+            {
+              "t": 6840,
+              "realCommand": true
+            },
+            {
+              "t": 7350,
+              "realCommand": true
+            },
+            {
+              "t": 7965,
+              "realCommand": true
+            },
+            {
+              "t": 8040,
+              "realCommand": true
+            },
+            {
+              "t": 8415,
+              "realCommand": true
+            },
+            {
+              "t": 9795,
+              "realCommand": true
+            },
+            {
+              "t": 10020,
+              "realCommand": true
+            },
+            {
+              "t": 10275,
+              "realCommand": true
+            },
+            {
+              "t": 10440,
+              "realCommand": true
+            },
+            {
+              "t": 10530,
+              "realCommand": true
+            },
+            {
+              "t": 10635,
+              "realCommand": true
+            },
+            {
+              "t": 10830,
+              "realCommand": true
+            },
+            {
+              "t": 11175,
+              "realCommand": true
+            },
+            {
+              "t": 11340,
+              "realCommand": true
+            },
+            {
+              "t": 11475,
+              "realCommand": true
+            },
+            {
+              "t": 11775,
+              "realCommand": true
+            },
+            {
+              "t": 12075,
+              "realCommand": true
+            },
+            {
+              "t": 12255,
+              "realCommand": true
+            },
+            {
+              "t": 12390,
+              "realCommand": true
+            },
+            {
+              "t": 12555,
+              "realCommand": true
+            },
+            {
+              "t": 12720,
+              "realCommand": true
+            },
+            {
+              "t": 12870,
+              "realCommand": true
+            },
+            {
+              "t": 12960,
+              "realCommand": true
+            },
+            {
+              "t": 13095,
+              "realCommand": true
+            },
+            {
+              "t": 13230,
+              "realCommand": true
+            },
+            {
+              "t": 13425,
+              "realCommand": true
+            },
+            {
+              "t": 13725,
+              "realCommand": true
+            },
+            {
+              "t": 13905,
+              "realCommand": true
+            },
+            {
+              "t": 14355,
+              "realCommand": true
+            },
+            {
+              "t": 14460,
+              "realCommand": true
+            },
+            {
+              "t": 14550,
+              "realCommand": true
+            },
+            {
+              "t": 14895,
+              "realCommand": true
+            },
+            {
+              "t": 15195,
+              "realCommand": true
+            },
+            {
+              "t": 15270,
+              "realCommand": true
+            },
+            {
+              "t": 15360,
+              "realCommand": true
+            },
+            {
+              "t": 15660,
+              "realCommand": true
+            },
+            {
+              "t": 15765,
+              "realCommand": true
+            },
+            {
+              "t": 16020,
+              "realCommand": true
+            },
+            {
+              "t": 16170,
+              "realCommand": true
+            },
+            {
+              "t": 16485,
+              "realCommand": true
+            },
+            {
+              "t": 16605,
+              "realCommand": true
+            },
+            {
+              "t": 16920,
+              "realCommand": true
+            },
+            {
+              "t": 17340,
+              "realCommand": true
+            },
+            {
+              "t": 17700,
+              "realCommand": true
+            },
+            {
+              "t": 18570,
+              "realCommand": true
+            },
+            {
+              "t": 19200,
+              "realCommand": true
+            },
+            {
+              "t": 19260,
+              "realCommand": true
+            },
+            {
+              "t": 19950,
+              "realCommand": true
+            },
+            {
+              "t": 20760,
+              "realCommand": true
+            },
+            {
+              "t": 21360,
+              "realCommand": true
+            },
+            {
+              "t": 21870,
+              "realCommand": true
+            },
+            {
+              "t": 21975,
+              "realCommand": true
+            },
+            {
+              "t": 22245,
+              "realCommand": true
+            },
+            {
+              "t": 22320,
+              "realCommand": true
+            },
+            {
+              "t": 22620,
+              "realCommand": true
+            },
+            {
+              "t": 22890,
+              "realCommand": true
+            },
+            {
+              "t": 23205,
+              "realCommand": true
+            },
+            {
+              "t": 23295,
+              "realCommand": true
+            },
+            {
+              "t": 23640,
+              "realCommand": true
+            },
+            {
+              "t": 23775,
+              "realCommand": true
+            },
+            {
+              "t": 24120,
+              "realCommand": true
+            },
+            {
+              "t": 24255,
+              "realCommand": true
+            },
+            {
+              "t": 24420,
+              "realCommand": true
+            },
+            {
+              "t": 24540,
+              "realCommand": true
+            },
+            {
+              "t": 24645,
+              "realCommand": true
+            },
+            {
+              "t": 25950,
+              "realCommand": true
+            },
+            {
+              "t": 26010,
+              "realCommand": true
+            },
+            {
+              "t": 26100,
+              "realCommand": true
+            },
+            {
+              "t": 26760,
+              "realCommand": true
+            },
+            {
+              "t": 26940,
+              "realCommand": true
+            },
+            {
+              "t": 27105,
+              "realCommand": true
+            },
+            {
+              "t": 27375,
+              "realCommand": true
+            },
+            {
+              "t": 27435,
+              "realCommand": true
+            },
+            {
+              "t": 27795,
+              "realCommand": true
+            },
+            {
+              "t": 27915,
+              "realCommand": true
+            },
+            {
+              "t": 28230,
+              "realCommand": true
+            },
+            {
+              "t": 28335,
+              "realCommand": true
+            },
+            {
+              "t": 28845,
+              "realCommand": true
+            },
+            {
+              "t": 28980,
+              "realCommand": true
+            },
+            {
+              "t": 29475,
+              "realCommand": true
+            },
+            {
+              "t": 29655,
+              "realCommand": true
+            },
+            {
+              "t": 29745,
+              "realCommand": true
+            },
+            {
+              "t": 29910,
+              "realCommand": true
+            },
+            {
+              "t": 30390,
+              "realCommand": true
+            },
+            {
+              "t": 30870,
+              "realCommand": true
+            },
+            {
+              "t": 31200,
+              "realCommand": true
+            },
+            {
+              "t": 31395,
+              "realCommand": true
+            },
+            {
+              "t": 31545,
+              "realCommand": true
+            },
+            {
+              "t": 31770,
+              "realCommand": true
+            },
+            {
+              "t": 32220,
+              "realCommand": true
+            },
+            {
+              "t": 32550,
+              "realCommand": true
+            },
+            {
+              "t": 32850,
+              "realCommand": true
+            },
+            {
+              "t": 32985,
+              "realCommand": true
+            },
+            {
+              "t": 33300,
+              "realCommand": true
+            },
+            {
+              "t": 33465,
+              "realCommand": true
+            },
+            {
+              "t": 34305,
+              "realCommand": true
+            },
+            {
+              "t": 34560,
+              "realCommand": true
+            },
+            {
+              "t": 34635,
+              "realCommand": true
+            },
+            {
+              "t": 35235,
+              "realCommand": true
+            },
+            {
+              "t": 35400,
+              "realCommand": true
+            },
+            {
+              "t": 40110,
+              "realCommand": true
+            },
+            {
+              "t": 40245,
+              "realCommand": true
+            },
+            {
+              "t": 40380,
+              "realCommand": true
+            },
+            {
+              "t": 41490,
+              "realCommand": true
+            },
+            {
+              "t": 41550,
+              "realCommand": true
+            },
+            {
+              "t": 41730,
+              "realCommand": true
+            },
+            {
+              "t": 41985,
+              "realCommand": true
+            },
+            {
+              "t": 42045,
+              "realCommand": true
+            },
+            {
+              "t": 42105,
+              "realCommand": true
+            },
+            {
+              "t": 42540,
+              "realCommand": true
+            },
+            {
+              "t": 43020,
+              "realCommand": true
+            },
+            {
+              "t": 43185,
+              "realCommand": true
+            },
+            {
+              "t": 43470,
+              "realCommand": true
+            },
+            {
+              "t": 43635,
+              "realCommand": true
+            },
+            {
+              "t": 44610,
+              "realCommand": true
+            },
+            {
+              "t": 44670,
+              "realCommand": true
+            },
+            {
+              "t": 45345,
+              "realCommand": true
+            },
+            {
+              "t": 45855,
+              "realCommand": true
+            },
+            {
+              "t": 46095,
+              "realCommand": true
+            },
+            {
+              "t": 46260,
+              "realCommand": true
+            },
+            {
+              "t": 46695,
+              "realCommand": true
+            },
+            {
+              "t": 47175,
+              "realCommand": true
+            },
+            {
+              "t": 47235,
+              "realCommand": true
+            },
+            {
+              "t": 47565,
+              "realCommand": true
+            },
+            {
+              "t": 47625,
+              "realCommand": true
+            },
+            {
+              "t": 47715,
+              "realCommand": true
+            },
+            {
+              "t": 48765,
+              "realCommand": true
+            },
+            {
+              "t": 48825,
+              "realCommand": true
+            },
+            {
+              "t": 49080,
+              "realCommand": true
+            },
+            {
+              "t": 49845,
+              "realCommand": true
+            },
+            {
+              "t": 50040,
+              "realCommand": true
+            },
+            {
+              "t": 50325,
+              "realCommand": true
+            },
+            {
+              "t": 55200,
+              "realCommand": true
+            },
+            {
+              "t": 55650,
+              "realCommand": true
+            },
+            {
+              "t": 55995,
+              "realCommand": true
+            },
+            {
+              "t": 56595,
+              "realCommand": true
+            },
+            {
+              "t": 56895,
+              "realCommand": true
+            },
+            {
+              "t": 57195,
+              "realCommand": true
+            },
+            {
+              "t": 57495,
+              "realCommand": true
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "counters": {
+            "sample-gap": 1,
+            "locomotor-intent": 3157,
+            "intent-masked-signal": 161,
+            "intent-masked-overlap-real-command": 161,
+            "stable": 682
+          },
+          "episodes": [],
+          "maskedOnsets": [
+            {
+              "t": 105,
+              "realCommand": true
+            },
+            {
+              "t": 3195,
+              "realCommand": true
+            },
+            {
+              "t": 3345,
+              "realCommand": true
+            },
+            {
+              "t": 3720,
+              "realCommand": true
+            },
+            {
+              "t": 3780,
+              "realCommand": true
+            },
+            {
+              "t": 3945,
+              "realCommand": true
+            },
+            {
+              "t": 4140,
+              "realCommand": true
+            },
+            {
+              "t": 4245,
+              "realCommand": true
+            },
+            {
+              "t": 5070,
+              "realCommand": true
+            },
+            {
+              "t": 5160,
+              "realCommand": true
+            },
+            {
+              "t": 5295,
+              "realCommand": true
+            },
+            {
+              "t": 5370,
+              "realCommand": true
+            },
+            {
+              "t": 5535,
+              "realCommand": true
+            },
+            {
+              "t": 5745,
+              "realCommand": true
+            },
+            {
+              "t": 5910,
+              "realCommand": true
+            },
+            {
+              "t": 6015,
+              "realCommand": true
+            },
+            {
+              "t": 6375,
+              "realCommand": true
+            },
+            {
+              "t": 7080,
+              "realCommand": true
+            },
+            {
+              "t": 7380,
+              "realCommand": true
+            },
+            {
+              "t": 7455,
+              "realCommand": true
+            },
+            {
+              "t": 7725,
+              "realCommand": true
+            },
+            {
+              "t": 7800,
+              "realCommand": true
+            },
+            {
+              "t": 8310,
+              "realCommand": true
+            },
+            {
+              "t": 8580,
+              "realCommand": true
+            },
+            {
+              "t": 8685,
+              "realCommand": true
+            },
+            {
+              "t": 8745,
+              "realCommand": true
+            },
+            {
+              "t": 9015,
+              "realCommand": true
+            },
+            {
+              "t": 9495,
+              "realCommand": true
+            },
+            {
+              "t": 9615,
+              "realCommand": true
+            },
+            {
+              "t": 10830,
+              "realCommand": true
+            },
+            {
+              "t": 11100,
+              "realCommand": true
+            },
+            {
+              "t": 11235,
+              "realCommand": true
+            },
+            {
+              "t": 12150,
+              "realCommand": true
+            },
+            {
+              "t": 12255,
+              "realCommand": true
+            },
+            {
+              "t": 12855,
+              "realCommand": true
+            },
+            {
+              "t": 13755,
+              "realCommand": true
+            },
+            {
+              "t": 13950,
+              "realCommand": true
+            },
+            {
+              "t": 14400,
+              "realCommand": true
+            },
+            {
+              "t": 15105,
+              "realCommand": true
+            },
+            {
+              "t": 15240,
+              "realCommand": true
+            },
+            {
+              "t": 15600,
+              "realCommand": true
+            },
+            {
+              "t": 15735,
+              "realCommand": true
+            },
+            {
+              "t": 16080,
+              "realCommand": true
+            },
+            {
+              "t": 16335,
+              "realCommand": true
+            },
+            {
+              "t": 16530,
+              "realCommand": true
+            },
+            {
+              "t": 16680,
+              "realCommand": true
+            },
+            {
+              "t": 17085,
+              "realCommand": true
+            },
+            {
+              "t": 17355,
+              "realCommand": true
+            },
+            {
+              "t": 17415,
+              "realCommand": true
+            },
+            {
+              "t": 18060,
+              "realCommand": true
+            },
+            {
+              "t": 18360,
+              "realCommand": true
+            },
+            {
+              "t": 18885,
+              "realCommand": true
+            },
+            {
+              "t": 19080,
+              "realCommand": true
+            },
+            {
+              "t": 19215,
+              "realCommand": true
+            },
+            {
+              "t": 19320,
+              "realCommand": true
+            },
+            {
+              "t": 19560,
+              "realCommand": true
+            },
+            {
+              "t": 19665,
+              "realCommand": true
+            },
+            {
+              "t": 19815,
+              "realCommand": true
+            },
+            {
+              "t": 20085,
+              "realCommand": true
+            },
+            {
+              "t": 20430,
+              "realCommand": true
+            },
+            {
+              "t": 20760,
+              "realCommand": true
+            },
+            {
+              "t": 21315,
+              "realCommand": true
+            },
+            {
+              "t": 21405,
+              "realCommand": true
+            },
+            {
+              "t": 21600,
+              "realCommand": true
+            },
+            {
+              "t": 21750,
+              "realCommand": true
+            },
+            {
+              "t": 22065,
+              "realCommand": true
+            },
+            {
+              "t": 22425,
+              "realCommand": true
+            },
+            {
+              "t": 22530,
+              "realCommand": true
+            },
+            {
+              "t": 23340,
+              "realCommand": true
+            },
+            {
+              "t": 23640,
+              "realCommand": true
+            },
+            {
+              "t": 24210,
+              "realCommand": true
+            },
+            {
+              "t": 24570,
+              "realCommand": true
+            },
+            {
+              "t": 25065,
+              "realCommand": true
+            },
+            {
+              "t": 25320,
+              "realCommand": true
+            },
+            {
+              "t": 26160,
+              "realCommand": true
+            },
+            {
+              "t": 27645,
+              "realCommand": true
+            },
+            {
+              "t": 27705,
+              "realCommand": true
+            },
+            {
+              "t": 28005,
+              "realCommand": true
+            },
+            {
+              "t": 28230,
+              "realCommand": true
+            },
+            {
+              "t": 28500,
+              "realCommand": true
+            },
+            {
+              "t": 28605,
+              "realCommand": true
+            },
+            {
+              "t": 28950,
+              "realCommand": true
+            },
+            {
+              "t": 29025,
+              "realCommand": true
+            },
+            {
+              "t": 29715,
+              "realCommand": true
+            },
+            {
+              "t": 29835,
+              "realCommand": true
+            },
+            {
+              "t": 29910,
+              "realCommand": true
+            },
+            {
+              "t": 30045,
+              "realCommand": true
+            },
+            {
+              "t": 30120,
+              "realCommand": true
+            },
+            {
+              "t": 30210,
+              "realCommand": true
+            },
+            {
+              "t": 30615,
+              "realCommand": true
+            },
+            {
+              "t": 30765,
+              "realCommand": true
+            },
+            {
+              "t": 31065,
+              "realCommand": true
+            },
+            {
+              "t": 31365,
+              "realCommand": true
+            },
+            {
+              "t": 32745,
+              "realCommand": true
+            },
+            {
+              "t": 33315,
+              "realCommand": true
+            },
+            {
+              "t": 33450,
+              "realCommand": true
+            },
+            {
+              "t": 33615,
+              "realCommand": true
+            },
+            {
+              "t": 33690,
+              "realCommand": true
+            },
+            {
+              "t": 33945,
+              "realCommand": true
+            },
+            {
+              "t": 34020,
+              "realCommand": true
+            },
+            {
+              "t": 34155,
+              "realCommand": true
+            },
+            {
+              "t": 34260,
+              "realCommand": true
+            },
+            {
+              "t": 34485,
+              "realCommand": true
+            },
+            {
+              "t": 35505,
+              "realCommand": true
+            },
+            {
+              "t": 35790,
+              "realCommand": true
+            },
+            {
+              "t": 36015,
+              "realCommand": true
+            },
+            {
+              "t": 36405,
+              "realCommand": true
+            },
+            {
+              "t": 36600,
+              "realCommand": true
+            },
+            {
+              "t": 37020,
+              "realCommand": true
+            },
+            {
+              "t": 37830,
+              "realCommand": true
+            },
+            {
+              "t": 37890,
+              "realCommand": true
+            },
+            {
+              "t": 38130,
+              "realCommand": true
+            },
+            {
+              "t": 38190,
+              "realCommand": true
+            },
+            {
+              "t": 38835,
+              "realCommand": true
+            },
+            {
+              "t": 39600,
+              "realCommand": true
+            },
+            {
+              "t": 45135,
+              "realCommand": true
+            },
+            {
+              "t": 45195,
+              "realCommand": true
+            },
+            {
+              "t": 45345,
+              "realCommand": true
+            },
+            {
+              "t": 45435,
+              "realCommand": true
+            },
+            {
+              "t": 45660,
+              "realCommand": true
+            },
+            {
+              "t": 45825,
+              "realCommand": true
+            },
+            {
+              "t": 45930,
+              "realCommand": true
+            },
+            {
+              "t": 46005,
+              "realCommand": true
+            },
+            {
+              "t": 46065,
+              "realCommand": true
+            },
+            {
+              "t": 46230,
+              "realCommand": true
+            },
+            {
+              "t": 47100,
+              "realCommand": true
+            },
+            {
+              "t": 47205,
+              "realCommand": true
+            },
+            {
+              "t": 47475,
+              "realCommand": true
+            },
+            {
+              "t": 47835,
+              "realCommand": true
+            },
+            {
+              "t": 47895,
+              "realCommand": true
+            },
+            {
+              "t": 48060,
+              "realCommand": true
+            },
+            {
+              "t": 48390,
+              "realCommand": true
+            },
+            {
+              "t": 48510,
+              "realCommand": true
+            },
+            {
+              "t": 49470,
+              "realCommand": true
+            },
+            {
+              "t": 49695,
+              "realCommand": true
+            },
+            {
+              "t": 50055,
+              "realCommand": true
+            },
+            {
+              "t": 50175,
+              "realCommand": true
+            },
+            {
+              "t": 50445,
+              "realCommand": true
+            },
+            {
+              "t": 50520,
+              "realCommand": true
+            },
+            {
+              "t": 51135,
+              "realCommand": true
+            },
+            {
+              "t": 51300,
+              "realCommand": true
+            },
+            {
+              "t": 51780,
+              "realCommand": true
+            },
+            {
+              "t": 51855,
+              "realCommand": true
+            },
+            {
+              "t": 52215,
+              "realCommand": true
+            },
+            {
+              "t": 52350,
+              "realCommand": true
+            },
+            {
+              "t": 52440,
+              "realCommand": true
+            },
+            {
+              "t": 52680,
+              "realCommand": true
+            },
+            {
+              "t": 52800,
+              "realCommand": true
+            },
+            {
+              "t": 53025,
+              "realCommand": true
+            },
+            {
+              "t": 53520,
+              "realCommand": true
+            },
+            {
+              "t": 53625,
+              "realCommand": true
+            },
+            {
+              "t": 53715,
+              "realCommand": true
+            },
+            {
+              "t": 53910,
+              "realCommand": true
+            },
+            {
+              "t": 54705,
+              "realCommand": true
+            },
+            {
+              "t": 55470,
+              "realCommand": true
+            },
+            {
+              "t": 55755,
+              "realCommand": true
+            },
+            {
+              "t": 55980,
+              "realCommand": true
+            },
+            {
+              "t": 56250,
+              "realCommand": true
+            },
+            {
+              "t": 56595,
+              "realCommand": true
+            },
+            {
+              "t": 56670,
+              "realCommand": true
+            },
+            {
+              "t": 56895,
+              "realCommand": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "sparse-site1",
+      "mode": "unified-shadow",
+      "seconds": 960,
+      "actors": [
+        {
+          "actor": "mira",
+          "counters": {
+            "sample-gap": 1,
+            "stable": 680,
+            "locomotor-intent": 3159,
+            "intent-masked-signal": 152,
+            "intent-masked-overlap-real-command": 152
+          },
+          "episodes": [],
+          "maskedOnsets": [
+            {
+              "t": 2970,
+              "realCommand": true
+            },
+            {
+              "t": 3060,
+              "realCommand": true
+            },
+            {
+              "t": 3195,
+              "realCommand": true
+            },
+            {
+              "t": 3300,
+              "realCommand": true
+            },
+            {
+              "t": 3585,
+              "realCommand": true
+            },
+            {
+              "t": 3810,
+              "realCommand": true
+            },
+            {
+              "t": 4920,
+              "realCommand": true
+            },
+            {
+              "t": 5220,
+              "realCommand": true
+            },
+            {
+              "t": 6390,
+              "realCommand": true
+            },
+            {
+              "t": 6585,
+              "realCommand": true
+            },
+            {
+              "t": 7080,
+              "realCommand": true
+            },
+            {
+              "t": 7365,
+              "realCommand": true
+            },
+            {
+              "t": 7530,
+              "realCommand": true
+            },
+            {
+              "t": 8115,
+              "realCommand": true
+            },
+            {
+              "t": 8325,
+              "realCommand": true
+            },
+            {
+              "t": 8820,
+              "realCommand": true
+            },
+            {
+              "t": 8895,
+              "realCommand": true
+            },
+            {
+              "t": 8955,
+              "realCommand": true
+            },
+            {
+              "t": 10245,
+              "realCommand": true
+            },
+            {
+              "t": 13560,
+              "realCommand": true
+            },
+            {
+              "t": 13620,
+              "realCommand": true
+            },
+            {
+              "t": 13935,
+              "realCommand": true
+            },
+            {
+              "t": 14430,
+              "realCommand": true
+            },
+            {
+              "t": 14625,
+              "realCommand": true
+            },
+            {
+              "t": 15180,
+              "realCommand": true
+            },
+            {
+              "t": 15540,
+              "realCommand": true
+            },
+            {
+              "t": 15630,
+              "realCommand": true
+            },
+            {
+              "t": 15945,
+              "realCommand": true
+            },
+            {
+              "t": 16230,
+              "realCommand": true
+            },
+            {
+              "t": 16560,
+              "realCommand": true
+            },
+            {
+              "t": 16725,
+              "realCommand": true
+            },
+            {
+              "t": 17055,
+              "realCommand": true
+            },
+            {
+              "t": 17670,
+              "realCommand": true
+            },
+            {
+              "t": 17985,
+              "realCommand": true
+            },
+            {
+              "t": 18120,
+              "realCommand": true
+            },
+            {
+              "t": 18180,
+              "realCommand": true
+            },
+            {
+              "t": 18405,
+              "realCommand": true
+            },
+            {
+              "t": 18735,
+              "realCommand": true
+            },
+            {
+              "t": 19035,
+              "realCommand": true
+            },
+            {
+              "t": 20325,
+              "realCommand": true
+            },
+            {
+              "t": 20505,
+              "realCommand": true
+            },
+            {
+              "t": 20610,
+              "realCommand": true
+            },
+            {
+              "t": 21060,
+              "realCommand": true
+            },
+            {
+              "t": 21345,
+              "realCommand": true
+            },
+            {
+              "t": 21960,
+              "realCommand": true
+            },
+            {
+              "t": 22125,
+              "realCommand": true
+            },
+            {
+              "t": 22440,
+              "realCommand": true
+            },
+            {
+              "t": 23295,
+              "realCommand": true
+            },
+            {
+              "t": 23370,
+              "realCommand": true
+            },
+            {
+              "t": 23655,
+              "realCommand": true
+            },
+            {
+              "t": 23715,
+              "realCommand": true
+            },
+            {
+              "t": 23925,
+              "realCommand": true
+            },
+            {
+              "t": 24285,
+              "realCommand": true
+            },
+            {
+              "t": 24630,
+              "realCommand": true
+            },
+            {
+              "t": 25050,
+              "realCommand": true
+            },
+            {
+              "t": 25185,
+              "realCommand": true
+            },
+            {
+              "t": 25455,
+              "realCommand": true
+            },
+            {
+              "t": 25575,
+              "realCommand": true
+            },
+            {
+              "t": 25860,
+              "realCommand": true
+            },
+            {
+              "t": 25935,
+              "realCommand": true
+            },
+            {
+              "t": 26340,
+              "realCommand": true
+            },
+            {
+              "t": 26760,
+              "realCommand": true
+            },
+            {
+              "t": 27105,
+              "realCommand": true
+            },
+            {
+              "t": 27495,
+              "realCommand": true
+            },
+            {
+              "t": 27765,
+              "realCommand": true
+            },
+            {
+              "t": 28545,
+              "realCommand": true
+            },
+            {
+              "t": 28905,
+              "realCommand": true
+            },
+            {
+              "t": 29265,
+              "realCommand": true
+            },
+            {
+              "t": 29430,
+              "realCommand": true
+            },
+            {
+              "t": 29745,
+              "realCommand": true
+            },
+            {
+              "t": 30000,
+              "realCommand": true
+            },
+            {
+              "t": 30315,
+              "realCommand": true
+            },
+            {
+              "t": 30450,
+              "realCommand": true
+            },
+            {
+              "t": 30735,
+              "realCommand": true
+            },
+            {
+              "t": 30795,
+              "realCommand": true
+            },
+            {
+              "t": 31080,
+              "realCommand": true
+            },
+            {
+              "t": 31425,
+              "realCommand": true
+            },
+            {
+              "t": 31740,
+              "realCommand": true
+            },
+            {
+              "t": 32085,
+              "realCommand": true
+            },
+            {
+              "t": 32535,
+              "realCommand": true
+            },
+            {
+              "t": 32700,
+              "realCommand": true
+            },
+            {
+              "t": 32970,
+              "realCommand": true
+            },
+            {
+              "t": 33300,
+              "realCommand": true
+            },
+            {
+              "t": 33360,
+              "realCommand": true
+            },
+            {
+              "t": 33750,
+              "realCommand": true
+            },
+            {
+              "t": 33915,
+              "realCommand": true
+            },
+            {
+              "t": 34605,
+              "realCommand": true
+            },
+            {
+              "t": 34980,
+              "realCommand": true
+            },
+            {
+              "t": 35250,
+              "realCommand": true
+            },
+            {
+              "t": 35505,
+              "realCommand": true
+            },
+            {
+              "t": 36075,
+              "realCommand": true
+            },
+            {
+              "t": 36480,
+              "realCommand": true
+            },
+            {
+              "t": 36585,
+              "realCommand": true
+            },
+            {
+              "t": 36750,
+              "realCommand": true
+            },
+            {
+              "t": 37050,
+              "realCommand": true
+            },
+            {
+              "t": 37155,
+              "realCommand": true
+            },
+            {
+              "t": 37320,
+              "realCommand": true
+            },
+            {
+              "t": 42090,
+              "realCommand": true
+            },
+            {
+              "t": 42285,
+              "realCommand": true
+            },
+            {
+              "t": 42540,
+              "realCommand": true
+            },
+            {
+              "t": 43110,
+              "realCommand": true
+            },
+            {
+              "t": 43530,
+              "realCommand": true
+            },
+            {
+              "t": 43875,
+              "realCommand": true
+            },
+            {
+              "t": 44175,
+              "realCommand": true
+            },
+            {
+              "t": 44790,
+              "realCommand": true
+            },
+            {
+              "t": 44850,
+              "realCommand": true
+            },
+            {
+              "t": 45150,
+              "realCommand": true
+            },
+            {
+              "t": 45210,
+              "realCommand": true
+            },
+            {
+              "t": 45570,
+              "realCommand": true
+            },
+            {
+              "t": 45690,
+              "realCommand": true
+            },
+            {
+              "t": 46095,
+              "realCommand": true
+            },
+            {
+              "t": 46260,
+              "realCommand": true
+            },
+            {
+              "t": 46545,
+              "realCommand": true
+            },
+            {
+              "t": 46605,
+              "realCommand": true
+            },
+            {
+              "t": 47055,
+              "realCommand": true
+            },
+            {
+              "t": 47805,
+              "realCommand": true
+            },
+            {
+              "t": 48045,
+              "realCommand": true
+            },
+            {
+              "t": 48285,
+              "realCommand": true
+            },
+            {
+              "t": 48870,
+              "realCommand": true
+            },
+            {
+              "t": 49245,
+              "realCommand": true
+            },
+            {
+              "t": 49305,
+              "realCommand": true
+            },
+            {
+              "t": 49470,
+              "realCommand": true
+            },
+            {
+              "t": 49770,
+              "realCommand": true
+            },
+            {
+              "t": 49875,
+              "realCommand": true
+            },
+            {
+              "t": 50295,
+              "realCommand": true
+            },
+            {
+              "t": 50655,
+              "realCommand": true
+            },
+            {
+              "t": 51045,
+              "realCommand": true
+            },
+            {
+              "t": 51105,
+              "realCommand": true
+            },
+            {
+              "t": 51375,
+              "realCommand": true
+            },
+            {
+              "t": 51675,
+              "realCommand": true
+            },
+            {
+              "t": 51735,
+              "realCommand": true
+            },
+            {
+              "t": 52350,
+              "realCommand": true
+            },
+            {
+              "t": 52545,
+              "realCommand": true
+            },
+            {
+              "t": 52755,
+              "realCommand": true
+            },
+            {
+              "t": 52860,
+              "realCommand": true
+            },
+            {
+              "t": 53445,
+              "realCommand": true
+            },
+            {
+              "t": 53550,
+              "realCommand": true
+            },
+            {
+              "t": 54000,
+              "realCommand": true
+            },
+            {
+              "t": 54060,
+              "realCommand": true
+            },
+            {
+              "t": 54195,
+              "realCommand": true
+            },
+            {
+              "t": 54435,
+              "realCommand": true
+            },
+            {
+              "t": 54960,
+              "realCommand": true
+            },
+            {
+              "t": 55245,
+              "realCommand": true
+            },
+            {
+              "t": 55485,
+              "realCommand": true
+            },
+            {
+              "t": 55680,
+              "realCommand": true
+            },
+            {
+              "t": 56040,
+              "realCommand": true
+            },
+            {
+              "t": 56535,
+              "realCommand": true
+            },
+            {
+              "t": 56850,
+              "realCommand": true
+            },
+            {
+              "t": 56940,
+              "realCommand": true
+            },
+            {
+              "t": 57150,
+              "realCommand": true
+            },
+            {
+              "t": 57210,
+              "realCommand": true
+            },
+            {
+              "t": 57435,
+              "realCommand": true
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "counters": {
+            "sample-gap": 1,
+            "locomotor-intent": 3072,
+            "intent-masked-signal": 137,
+            "intent-masked-overlap-real-command": 137,
+            "stable": 767
+          },
+          "episodes": [],
+          "maskedOnsets": [
+            {
+              "t": 75,
+              "realCommand": true
+            },
+            {
+              "t": 135,
+              "realCommand": true
+            },
+            {
+              "t": 3015,
+              "realCommand": true
+            },
+            {
+              "t": 3660,
+              "realCommand": true
+            },
+            {
+              "t": 3750,
+              "realCommand": true
+            },
+            {
+              "t": 4125,
+              "realCommand": true
+            },
+            {
+              "t": 5115,
+              "realCommand": true
+            },
+            {
+              "t": 5385,
+              "realCommand": true
+            },
+            {
+              "t": 5475,
+              "realCommand": true
+            },
+            {
+              "t": 6045,
+              "realCommand": true
+            },
+            {
+              "t": 6240,
+              "realCommand": true
+            },
+            {
+              "t": 6915,
+              "realCommand": true
+            },
+            {
+              "t": 7350,
+              "realCommand": true
+            },
+            {
+              "t": 7875,
+              "realCommand": true
+            },
+            {
+              "t": 8550,
+              "realCommand": true
+            },
+            {
+              "t": 8655,
+              "realCommand": true
+            },
+            {
+              "t": 8985,
+              "realCommand": true
+            },
+            {
+              "t": 9165,
+              "realCommand": true
+            },
+            {
+              "t": 9615,
+              "realCommand": true
+            },
+            {
+              "t": 9915,
+              "realCommand": true
+            },
+            {
+              "t": 10155,
+              "realCommand": true
+            },
+            {
+              "t": 10485,
+              "realCommand": true
+            },
+            {
+              "t": 10800,
+              "realCommand": true
+            },
+            {
+              "t": 11085,
+              "realCommand": true
+            },
+            {
+              "t": 11670,
+              "realCommand": true
+            },
+            {
+              "t": 11865,
+              "realCommand": true
+            },
+            {
+              "t": 12570,
+              "realCommand": true
+            },
+            {
+              "t": 12870,
+              "realCommand": true
+            },
+            {
+              "t": 13245,
+              "realCommand": true
+            },
+            {
+              "t": 13545,
+              "realCommand": true
+            },
+            {
+              "t": 13935,
+              "realCommand": true
+            },
+            {
+              "t": 14430,
+              "realCommand": true
+            },
+            {
+              "t": 14985,
+              "realCommand": true
+            },
+            {
+              "t": 15150,
+              "realCommand": true
+            },
+            {
+              "t": 15375,
+              "realCommand": true
+            },
+            {
+              "t": 15675,
+              "realCommand": true
+            },
+            {
+              "t": 15930,
+              "realCommand": true
+            },
+            {
+              "t": 16230,
+              "realCommand": true
+            },
+            {
+              "t": 16875,
+              "realCommand": true
+            },
+            {
+              "t": 17280,
+              "realCommand": true
+            },
+            {
+              "t": 17565,
+              "realCommand": true
+            },
+            {
+              "t": 18360,
+              "realCommand": true
+            },
+            {
+              "t": 18765,
+              "realCommand": true
+            },
+            {
+              "t": 19005,
+              "realCommand": true
+            },
+            {
+              "t": 19425,
+              "realCommand": true
+            },
+            {
+              "t": 21090,
+              "realCommand": true
+            },
+            {
+              "t": 21345,
+              "realCommand": true
+            },
+            {
+              "t": 21585,
+              "realCommand": true
+            },
+            {
+              "t": 21750,
+              "realCommand": true
+            },
+            {
+              "t": 22035,
+              "realCommand": true
+            },
+            {
+              "t": 22830,
+              "realCommand": true
+            },
+            {
+              "t": 23235,
+              "realCommand": true
+            },
+            {
+              "t": 23430,
+              "realCommand": true
+            },
+            {
+              "t": 23535,
+              "realCommand": true
+            },
+            {
+              "t": 23850,
+              "realCommand": true
+            },
+            {
+              "t": 25515,
+              "realCommand": true
+            },
+            {
+              "t": 25710,
+              "realCommand": true
+            },
+            {
+              "t": 25815,
+              "realCommand": true
+            },
+            {
+              "t": 26355,
+              "realCommand": true
+            },
+            {
+              "t": 26580,
+              "realCommand": true
+            },
+            {
+              "t": 26820,
+              "realCommand": true
+            },
+            {
+              "t": 27675,
+              "realCommand": true
+            },
+            {
+              "t": 28005,
+              "realCommand": true
+            },
+            {
+              "t": 28335,
+              "realCommand": true
+            },
+            {
+              "t": 28425,
+              "realCommand": true
+            },
+            {
+              "t": 28875,
+              "realCommand": true
+            },
+            {
+              "t": 29310,
+              "realCommand": true
+            },
+            {
+              "t": 31155,
+              "realCommand": true
+            },
+            {
+              "t": 31260,
+              "realCommand": true
+            },
+            {
+              "t": 31785,
+              "realCommand": true
+            },
+            {
+              "t": 32070,
+              "realCommand": true
+            },
+            {
+              "t": 32160,
+              "realCommand": true
+            },
+            {
+              "t": 32730,
+              "realCommand": true
+            },
+            {
+              "t": 33120,
+              "realCommand": true
+            },
+            {
+              "t": 33210,
+              "realCommand": true
+            },
+            {
+              "t": 33315,
+              "realCommand": true
+            },
+            {
+              "t": 33645,
+              "realCommand": true
+            },
+            {
+              "t": 34500,
+              "realCommand": true
+            },
+            {
+              "t": 34575,
+              "realCommand": true
+            },
+            {
+              "t": 34845,
+              "realCommand": true
+            },
+            {
+              "t": 34905,
+              "realCommand": true
+            },
+            {
+              "t": 35115,
+              "realCommand": true
+            },
+            {
+              "t": 35475,
+              "realCommand": true
+            },
+            {
+              "t": 35835,
+              "realCommand": true
+            },
+            {
+              "t": 36255,
+              "realCommand": true
+            },
+            {
+              "t": 36450,
+              "realCommand": true
+            },
+            {
+              "t": 37275,
+              "realCommand": true
+            },
+            {
+              "t": 37680,
+              "realCommand": true
+            },
+            {
+              "t": 37965,
+              "realCommand": true
+            },
+            {
+              "t": 38190,
+              "realCommand": true
+            },
+            {
+              "t": 38565,
+              "realCommand": true
+            },
+            {
+              "t": 38760,
+              "realCommand": true
+            },
+            {
+              "t": 43620,
+              "realCommand": true
+            },
+            {
+              "t": 43950,
+              "realCommand": true
+            },
+            {
+              "t": 44265,
+              "realCommand": true
+            },
+            {
+              "t": 44535,
+              "realCommand": true
+            },
+            {
+              "t": 44670,
+              "realCommand": true
+            },
+            {
+              "t": 44940,
+              "realCommand": true
+            },
+            {
+              "t": 45180,
+              "realCommand": true
+            },
+            {
+              "t": 45465,
+              "realCommand": true
+            },
+            {
+              "t": 46005,
+              "realCommand": true
+            },
+            {
+              "t": 46665,
+              "realCommand": true
+            },
+            {
+              "t": 46860,
+              "realCommand": true
+            },
+            {
+              "t": 47220,
+              "realCommand": true
+            },
+            {
+              "t": 47880,
+              "realCommand": true
+            },
+            {
+              "t": 48210,
+              "realCommand": true
+            },
+            {
+              "t": 48540,
+              "realCommand": true
+            },
+            {
+              "t": 48675,
+              "realCommand": true
+            },
+            {
+              "t": 48960,
+              "realCommand": true
+            },
+            {
+              "t": 49185,
+              "realCommand": true
+            },
+            {
+              "t": 49455,
+              "realCommand": true
+            },
+            {
+              "t": 49740,
+              "realCommand": true
+            },
+            {
+              "t": 49950,
+              "realCommand": true
+            },
+            {
+              "t": 50340,
+              "realCommand": true
+            },
+            {
+              "t": 50490,
+              "realCommand": true
+            },
+            {
+              "t": 50640,
+              "realCommand": true
+            },
+            {
+              "t": 50895,
+              "realCommand": true
+            },
+            {
+              "t": 51270,
+              "realCommand": true
+            },
+            {
+              "t": 51585,
+              "realCommand": true
+            },
+            {
+              "t": 52200,
+              "realCommand": true
+            },
+            {
+              "t": 52470,
+              "realCommand": true
+            },
+            {
+              "t": 52530,
+              "realCommand": true
+            },
+            {
+              "t": 52815,
+              "realCommand": true
+            },
+            {
+              "t": 53145,
+              "realCommand": true
+            },
+            {
+              "t": 53235,
+              "realCommand": true
+            },
+            {
+              "t": 53475,
+              "realCommand": true
+            },
+            {
+              "t": 53550,
+              "realCommand": true
+            },
+            {
+              "t": 53955,
+              "realCommand": true
+            },
+            {
+              "t": 54195,
+              "realCommand": true
+            },
+            {
+              "t": 54450,
+              "realCommand": true
+            },
+            {
+              "t": 54720,
+              "realCommand": true
+            },
+            {
+              "t": 54855,
+              "realCommand": true
+            },
+            {
+              "t": 55050,
+              "realCommand": true
+            },
+            {
+              "t": 55200,
+              "realCommand": true
+            },
+            {
+              "t": 55335,
+              "realCommand": true
+            },
+            {
+              "t": 55560,
+              "realCommand": true
+            },
+            {
+              "t": 55830,
+              "realCommand": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

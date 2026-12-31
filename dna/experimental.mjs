@@ -23,3 +23,5 @@ export {expectedPredictiveChange,LEARNING_PROGRESS_RULES} from './experimental/p
 export {arbitrateGenome} from './experimental/unified-arbitration.mjs';
 
 export {createDevelopmentalGenome} from './experimental/developmental-genome.mjs';
+
+export {createAgencyDisplacement,DISPLACEMENT_RULES} from './experimental/agency-displacement.mjs';

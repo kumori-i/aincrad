@@ -327,6 +327,20 @@
       "evidence": ["dna/README.md", "docs/research/bottom-up-2026-12-30-actuator-host/README.md"],
       "finding": "Unchanged stable experience DNA from relational workbench learned actuator pulses in a distinct joint simulation. All 128 matched first divergences changed an untouched hinge with no change to that target in either control; same-target opposite-pulse alternatives in 12. All 876 ranks produced displacement. Controls later achieved same direction 3–66 simulated seconds later (mean 29.30).",
       "limit": "One-step learning from blank state in two internally designed workbenches; not third-party implementation, knowledge transfer, full generalization, arbitrary plans or native game. Both controls eventually moved every hinge; active spent more model energy."
+    },
+    {
+      "id": "agency-displacement",
+      "name": "First-person proprioceptive movement discrepancy",
+      "status": "research-diagnostic",
+      "implementation": [
+            "dna/experimental/agency-displacement.mjs",
+            "docs/research/bottom-up-2026-12-31-agency-displacement/audit-agency.mjs"
+      ],
+      "evidence": [
+            "docs/research/bottom-up-2026-12-31-agency-displacement/README.md"
+      ],
+      "finding": "Across six native trajectories (12 individual actor histories, paired/nonindependent), 60 own non-locomotor motion-discrepancy episodes with contiguous awake positions and own-command timeline; 123072 checks. Own intent masked yields 1007 onsets, 991 overlapping actual locomotor commands; constant-position and all-intent controls zero. All 60 actual onsets in shallow water by separate offline geometry, not given to the individual.",
+      "limit": "Authored detection rule, uncertain external cause, not a learned skill, subjective awareness, causal choice improvement, or independent cross-world portability. Native sensor cadence/units must be normalized; explicitly opt-in, not wired into runtime or defaults."
     }
   ]
 }
