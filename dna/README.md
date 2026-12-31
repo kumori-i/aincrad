@@ -6,7 +6,37 @@ A shared **learning mechanism**, not acquired knowledge or a collection of solut
 
 ## Genome and individual development
 
-[Genome manifest](genome.json) is the versioned, readable description of the shared inherited modules, their available ports, known initial state and fixed parameters. It is deliberately descriptive at this stage, not an automatic brain assembler. Existing stable and experimental entry points remain unchanged. Host body, sensory and action adapters provide actual local observations and physical receipts; the DNA modules determine how individual experience becomes knowledge and can influence optional decisions. The genome has no acquired memories or pretrained weights. A fresh individual starts with empty learned state. A future binary representation would only be packaging, not a different learning mechanism.
+[Genome manifest](genome.json) is the versioned, readable definition of shared inherited modules, available ports, initial state and fixed parameters. It remains a descriptive manifest, but the opt-in [declarative developmental assembly](experimental/modular-developmental-genome.mjs) now provisions explicitly named, dependent private modules for each individual. The stable entry point is unchanged. Host body, sensory and action adapters provide actual local observations and physical receipts; the DNA mechanisms determine how individual experience becomes knowledge and influences optional decisions. The genome has no acquired memories or pretrained weights. A fresh individual starts with empty learned state. A future binary representation would only be packaging, not a different learning mechanism.
+
+### The architecture at a glance
+
+```text
+Shared inherited genome (mechanisms, not learned knowledge)
+    World/body/senses -> own and observed experience
+         -> private memory and prediction -> regulation/curiosity
+         -> optional judgment among physically feasible actions
+         -> physical consequence -> experience
+```
+
+Start with these three files:
+
+* [Genome manifest](genome.json): the shared inherited definition and five ports.
+* [Experimental exports](experimental.mjs): usable research mechanisms, including the [developmental lifecycle](experimental/developmental-genome.mjs) and newer [module composer](experimental/modular-developmental-genome.mjs).
+* [Capability index](capabilities.json): evidence and limitations for each quality. An individual's remembered experience, associations and skills are **not** written into these inherited files.
+
+The current research package uses structured associations and individual private memories, not a developed neural network. Numerical internal regulation and social perception are functional mechanisms, not evidence of subjective human emotions.
+
+### Recently verified research
+
+| Learning quality | Evidence and boundary |
+| --- | --- |
+| Learning from observed peer outcomes | [Matched native causal test](../docs/research/bottom-up-2026-12-31-peer-inquiry-holdout/RESULT.md): Mira grasped an object of a cue she had never acquired before, using witnessed peer custody and her own earlier grasps on other cues; acquisition 3.32 simulated seconds sooner than both controls. No imported peer motor label or persistent later reuse yet. |
+| Social motion recognition | [Fresh holdout](../docs/research/bottom-up-2026-12-31-local-contact-senses/HOLDOUT-RESULT.md): 438 previously invisible peer-motion samples recovered across two areas, 35/36 correct complete local recognitions, one abstention. [Live initial test](../docs/research/bottom-up-2026-12-31-local-contact-senses/live-radial/RESULT.md) recognizes a tentative ongoing spatially anonymous grasp before its completion, no changed action. |
+| Anticipation and belief uncertainty | [Live delayed social observation](../docs/research/bottom-up-2026-12-31-peer-anticipation/live-social/RESULT.md) retained Aster's wrong tentative expectation until he saw the same object's later custody. Own learning had independently revised his current forecast; the observation is not proof of a causal belief change or empathy. |
+| Longer individual association memory | [Compact consolidation](../docs/research/bottom-up-2026-12-31-native-consolidation/README.md): 64 recent exact records plus a bounded 128-key archive of compact earlier associations. After memory filled in one stable native trace, 22% lower forecast error and 56% lower serialized archive size. [Reliability stress](../docs/research/bottom-up-2026-12-31-native-consolidation/adaptive/README.md) shows why obsolete knowledge must be treated cautiously. |
+| Genome assembly | [Declarative component parity](../docs/research/bottom-up-2026-12-31-modular-genome/RESULT.md): private per-individual instances, explicit dependencies and identical native live behavior/own learning, not new intelligence. |
+
+These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs
 
@@ -17,7 +47,7 @@ A shared **learning mechanism**, not acquired knowledge or a collection of solut
 | Shared DNA | [Experience learner](experience-learner.mjs) — individual firsthand outcomes, contextual associations, revision, and conservative reuse. |
 | Experimental curiosity | [Opt-in entry point](experimental.mjs): context-aware novelty and a selective retry heuristic using the actor-owned paid outcome ledger. Not active by default. |
 | Sensory/physical adapter | [Relation adapter](adapters/relation.mjs), [exact outcome validation](adapters/relation-evidence.mjs); supplies one demonstrably tested representation of physical observations, not world knowledge. |
-| Individual learned memory | Created empty per actor by the core; bounded 64 outcome records and separate session-local tried-target history. Native world currently persists different, validated individual memory via [discovery state](../src/discovery-state.js) and [save boundary](../src/ozark-save.js). No seed memories or shared acquired knowledge. |
+| Individual learned memory | Created empty per actor by the core; bounded 64 recent outcome records and separate session-local tried-target history; optional compact personal archive is a separate experimental layer, not shared knowledge. Native world currently persists different, validated individual memory via [discovery state](../src/discovery-state.js) and [save boundary](../src/ozark-save.js). No seed memories or shared acquired knowledge. |
 | Innate body, drives, sensory and action interfaces | Authored native scaffolds: [biology](../src/biology-config.js), [interoception](../src/interoception.js), [perception](../src/perception.js), [primitive config](../src/discovery-config.js), [cognition](../src/cognition.js). These are not yet extracted into the portable core. |
 | Curiosity, exploration, social observation, sequences | See the capability index for source and restricted evidence. Verified standalone/native-lab findings are distinct from null opportunity results. The experimental dependency module now preserves the specific tested continuation behavior; other abilities are not integrated into the portable core. |
 
