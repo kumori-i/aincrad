@@ -1,0 +1,229 @@
+{
+  "totals": {
+    "paidChanges": 50,
+    "ownMotor:unseen-boundary": 14,
+    "ownMotor:paid-paired": 126,
+    "peerMotor:unseen-boundary": 16,
+    "peerMotor:paid-paired": 103,
+    "visibleCountDrop": 37,
+    "uncertifiedCountDrop": 2,
+    "uncertifiedCarried": 2,
+    "visibleCarried": 12,
+    "calibrated:abstained": 22,
+    "calibration:insufficient-own-classes": 8,
+    "abstained": 10,
+    "noPriorTrueClass": 11,
+    "calibration:too-dissimilar": 2,
+    "calibration:insufficient-own-variation": 8,
+    "correct": 92,
+    "priorTrueClass": 92,
+    "calibrated:correct": 81,
+    "calibration:tentative-own-motion-match": 81,
+    "carriedFullMotion": 10,
+    "carriedBeforeOwnSuccess": 2,
+    "calibration:outside-own-variation": 4,
+    "wrong": 1,
+    "fullBeforeOwnSuccess": 2,
+    "preOwn:abstained": 2
+  },
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "paidChanges": 17,
+        "ownMotor:unseen-boundary": 4,
+        "ownMotor:paid-paired": 38,
+        "peerMotor:unseen-boundary": 5,
+        "peerMotor:paid-paired": 23,
+        "visibleCountDrop": 7,
+        "uncertifiedCountDrop": 2,
+        "uncertifiedCarried": 2,
+        "visibleCarried": 1,
+        "calibrated:abstained": 11,
+        "calibration:insufficient-own-classes": 4,
+        "abstained": 6,
+        "noPriorTrueClass": 6,
+        "calibration:too-dissimilar": 2,
+        "calibration:insufficient-own-variation": 5,
+        "correct": 17,
+        "priorTrueClass": 17,
+        "calibrated:correct": 12,
+        "calibration:tentative-own-motion-match": 12,
+        "carriedFullMotion": 1
+      },
+      "wrong": [],
+      "uncertified": [
+        {
+          "q": {
+            "reason": "visible-change-near-peer",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1470,
+            "at": 24.49999999999989,
+            "source": "object:67",
+            "appearance": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "anchor": {
+              "x": -11080.040686262571,
+              "y": -6786.962853174191
+            },
+            "newVisible": [],
+            "provenance": "observed-not-experienced",
+            "uncertain": true
+          },
+          "body": {
+            "reason": "observed-source-and-new-carried-body",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1470,
+            "at": 24.49999999999989,
+            "source": "object:67",
+            "sourceAppearance": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "body": {
+              "id": "object:723",
+              "appearance": {
+                "shape": "small round clusters",
+                "color": "purple",
+                "texture": "soft"
+              }
+            },
+            "position": {
+              "x": -11127.157548260975,
+              "y": -6799.992158666323
+            },
+            "provenance": "observed-not-experienced",
+            "uncertain": true
+          },
+          "candidates": 0,
+          "contactCandidates": [
+            {
+              "motor": "pull",
+              "code": "piece_detached",
+              "proof": {
+                "ok": false,
+                "reason": "no-witnessed-count-and-successor"
+              }
+            }
+          ]
+        },
+        {
+          "q": {
+            "reason": "visible-change-near-peer",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 24015,
+            "at": 400.24999999996464,
+            "source": "object:67",
+            "appearance": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "anchor": {
+              "x": -11080.040686262571,
+              "y": -6786.962853174191
+            },
+            "newVisible": [],
+            "provenance": "observed-not-experienced",
+            "uncertain": true
+          },
+          "body": {
+            "reason": "observed-source-and-new-carried-body",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 24015,
+            "at": 400.24999999996464,
+            "source": "object:67",
+            "sourceAppearance": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "body": {
+              "id": "object:735",
+              "appearance": {
+                "shape": "small round clusters",
+                "color": "purple",
+                "texture": "soft"
+              }
+            },
+            "position": {
+              "x": -11129.997415304892,
+              "y": -6802.184651367152
+            },
+            "provenance": "observed-not-experienced",
+            "uncertain": true
+          },
+          "candidates": 0,
+          "contactCandidates": [
+            {
+              "motor": "pull",
+              "code": "piece_detached",
+              "proof": {
+                "ok": false,
+                "reason": "no-witnessed-count-and-successor"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "counts": {
+        "paidChanges": 33,
+        "ownMotor:unseen-boundary": 10,
+        "ownMotor:paid-paired": 88,
+        "peerMotor:unseen-boundary": 11,
+        "peerMotor:paid-paired": 80,
+        "visibleCountDrop": 30,
+        "visibleCarried": 11,
+        "carriedBeforeOwnSuccess": 2,
+        "calibrated:abstained": 11,
+        "calibration:insufficient-own-classes": 4,
+        "abstained": 4,
+        "noPriorTrueClass": 5,
+        "calibration:outside-own-variation": 4,
+        "wrong": 1,
+        "calibration:insufficient-own-variation": 3,
+        "correct": 75,
+        "priorTrueClass": 75,
+        "calibrated:correct": 69,
+        "calibration:tentative-own-motion-match": 69,
+        "carriedFullMotion": 9,
+        "fullBeforeOwnSuccess": 2,
+        "preOwn:abstained": 2
+      },
+      "wrong": [
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "end": 4545,
+          "event": 56,
+          "truth": "grasp",
+          "known": false,
+          "prediction": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.17832519923085022,
+            "margin": 0.20208009575291686,
+            "ownEvent": 20,
+            "ownEnd": 2340
+          },
+          "status": "wrong",
+          "calibrated": {
+            "label": null,
+            "reason": "outside-own-variation",
+            "bound": 0.030554741620344546,
+            "events": [
+              20,
+              40
+            ],
+            "distance": 0.17832519923085022
+          },
+          "calibratedStatus": "abstained"
+        }
+      ],
+      "uncertified": []
+    }
+  ]
+}
