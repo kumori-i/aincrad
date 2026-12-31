@@ -264,3 +264,4 @@ node audit-archive-reuse.mjs
 cmp archive-reuse-results.json "$consolidation/archive-reuse-results.json"
 node audit-archive-curiosity.mjs
 sha256sum -c "$consolidation/curiosity-expected.sha256"
+cmp "$lab/native-memory-consolidation/live-consolidation-results.json" "$consolidation/live-consolidation-results.json"

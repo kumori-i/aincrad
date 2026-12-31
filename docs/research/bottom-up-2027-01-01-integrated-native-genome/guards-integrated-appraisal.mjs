@@ -1,0 +1,4 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createNativeAppraisalPort} from './native/native-appraisal-port.mjs';
+const j=JSON.parse(fs.readFileSync('../native-local-contact/native/unified-unified-shadow-0.json')),e=j.agencyOnsets[0],f=j.frames.find(f=>f.actor===e.actor&&f.t===e.observedAt),p=createNativeAppraisalPort({actor:e.actor,session:e.session,epoch:e.epoch});
+a(f);a.equal(p.agency({...e,actor:'other'},f.at),false);a.equal(p.agency({...e,provenance:'known-world-cause'},f.at),false);a(p.agency(e,f.at));const z=p.flush();a.equal(z.length,1);a.equal(z[0].channel,'controlDiscrepancy');a.equal(z[0].event,'episode:'+e.id);a(z[0].after.controlDiscrepancy>0);a(p.agency(e,f.at));a.equal(p.flush().length,0);p.close();
+console.log('Actual own agency event to private functional regulation, scope, unknown cause, event dedup and retirement guard passed');

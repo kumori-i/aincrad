@@ -1,0 +1,21 @@
+--- ../native-expression-live/native-appraisal-port.mjs	2026-12-31 16:18:02.281984715 -0600
++++ native/native-appraisal-port.mjs	2026-12-31 17:52:20.185849608 -0600
+@@ -31,6 +31,11 @@
+   if(['hunger','thirst','energy'].some(k=>r[k]==='easing'))queue.push({...sc(r),at:r.recognizedAt,channel:'bodilyRelief',identity,strength:1,proof});
+   if(r.effect==='discomfort'||['aching','hurting'].includes(r.pain))queue.push({...sc(r),at:r.recognizedAt,channel:'bodilyConcern',identity,strength:1,proof});return true;
+  }
++ function agency(r,at){
++  // Trusted native agency port's own observed discrepancy, not a cause or peer label.
++  if(closed||!own(r)||!Number.isSafeInteger(r.observedAt)||!Number.isFinite(at)||!Number.isSafeInteger(r.id)||r.id<=0||r.provenance!=='own-observed-discrepancy'||r.cause!=='unknown'||!Number.isSafeInteger(r.begin)||r.begin>=r.observedAt||r.end!==r.observedAt||!Number.isFinite(r.initialNet)||r.initialNet<=0||!Number.isFinite(r.initialPath)||!Number.isSafeInteger(r.initialIntervals)||r.initialIntervals<4){stats.scopeRejected++;return false;}
++  queue.push({...sc(r),at,channel:'controlDiscrepancy',identity:'episode:'+r.id,strength:1,proof:{observedAt:r.observedAt,initialNet:r.initialNet,initialPath:r.initialPath,initialIntervals:r.initialIntervals,provenance:r.provenance}});return true;
++ }
+  function flush(){
+   if(closed)return [];
+   queue.sort((a,b)=>a.at-b.at||a.channel.localeCompare(b.channel)||a.identity.localeCompare(b.identity));const out=[];
+@@ -42,5 +47,5 @@
+   }
+   return out;
+  }
+- return Object.freeze({forecast,contact,censored,body,flush,pose(scene,at){if(closed)return null;const m=scopes.get(scene);return projectAppraisalPose(m?m.model.inspect(at):{predictionSurprise:0,controlDiscrepancy:0,bodilyRelief:0,bodilyConcern:0});},stats:()=>({...stats,pending:pending.size,scenes:scopes.size}),close(){if(closed)return;closed=true;for(const m of scopes.values())m.model.close();scopes.clear();pending.clear();queue.length=0;}});
++ return Object.freeze({forecast,contact,censored,body,agency,flush,pose(scene,at){if(closed)return null;const m=scopes.get(scene);return projectAppraisalPose(m?m.model.inspect(at):{predictionSurprise:0,controlDiscrepancy:0,bodilyRelief:0,bodilyConcern:0});},stats:()=>({...stats,pending:pending.size,scenes:scopes.size}),close(){if(closed)return;closed=true;for(const m of scopes.values())m.model.close();scopes.clear();pending.clear();queue.length=0;}});
+ }

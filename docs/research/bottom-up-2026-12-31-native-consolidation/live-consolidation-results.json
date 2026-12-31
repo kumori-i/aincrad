@@ -1,0 +1,46 @@
+{
+  "checks": 695,
+  "behaviorHash": "8feb3dd4ed789753b8891e9fd822faadc4f799c18ebe2cb747918a2675674c78",
+  "counts": {
+    "forecasts": 169,
+    "archiveInfluenced": 19,
+    "improved": 18,
+    "worsened": 1,
+    "equal": 0,
+    "unknown": 19
+  },
+  "scores": {
+    "all:recent": {
+      "n": 150,
+      "brier": 0.08527523049211247
+    },
+    "all:consolidated": {
+      "n": 150,
+      "brier": 0.08253301584806914
+    },
+    "influenced:recent": {
+      "n": 19,
+      "brier": 0.08447508555588829
+    },
+    "influenced:consolidated": {
+      "n": 19,
+      "brier": 0.06282602257659892
+    }
+  },
+  "stats": {
+    "aster": {
+      "recent": 64,
+      "archived": 1,
+      "evictions": 1,
+      "overwrites": 0,
+      "dropped": 0
+    },
+    "mira": {
+      "recent": 64,
+      "archived": 19,
+      "evictions": 19,
+      "overwrites": 0,
+      "dropped": 0
+    }
+  }
+}
