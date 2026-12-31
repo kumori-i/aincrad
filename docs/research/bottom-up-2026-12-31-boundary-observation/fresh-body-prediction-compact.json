@@ -1,0 +1,61 @@
+{
+  "checks": 19,
+  "total": {
+    "liveFeedback": 7,
+    "firstHalfLiveFeedback": 3,
+    "secondHalfLiveFeedback": 4,
+    "finalRetainedMemory": 7,
+    "recognized": 7,
+    "accepted": 7,
+    "unqualified": 0,
+    "projectionFailures": 0,
+    "memoryBeyondFinalLedger": 7,
+    "admittedQueries": 16
+  },
+  "sites": [
+    {
+      "i": 3,
+      "stats": {
+        "liveFeedback": 7,
+        "firstHalfLiveFeedback": 3,
+        "secondHalfLiveFeedback": 4,
+        "finalRetainedMemory": 7,
+        "recognized": 7,
+        "accepted": 7,
+        "unqualified": 0,
+        "projectionFailures": 0,
+        "memoryBeyondFinalLedger": 7,
+        "admittedQueries": 16
+      },
+      "queryCount": 0,
+      "inputHash": "6f1e9d33113b4f3e4d02a908cbae07659d21b53247eb8bd32206fa578b95dddd",
+      "scopedStats": {
+        "aster": {
+          "capturePeak": 617,
+          "contactPeak": 15,
+          "memoryPeak": 2,
+          "recognitions": 2,
+          "accepted": 2,
+          "unqualified": 0,
+          "projectionFailures": 0,
+          "records": 2,
+          "lastRecognition": 286
+        },
+        "mira": {
+          "capturePeak": 668,
+          "contactPeak": 17,
+          "memoryPeak": 5,
+          "recognitions": 5,
+          "accepted": 5,
+          "unqualified": 0,
+          "projectionFailures": 0,
+          "records": 5,
+          "lastRecognition": 459
+        }
+      },
+      "firstSupported": null,
+      "firstRelief": null
+    }
+  ],
+  "rawHash": "da8a6644a98a3273785d17d1897f46e7f63f38adf2c21b3a94ab435587d734cf"
+}

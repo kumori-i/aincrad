@@ -1,0 +1,13 @@
+--- a/src/ozark-world-geometry.js
++++ b/src/ozark-world-geometry.js
+@@ -467,7 +467,9 @@
+     for (const range of [200, PROFILE.sightRange]) {
+       for (const [direction, dx, dy] of DIRECTIONS) {
+         const at = { x: point.x + dx * range, y: point.y + dy * range };
+-        if (!inside(at.x, at.y) || !lineOfSight(point, at)) continue;
++        // Remote ground classification also probes the actor-sized footprint.
++        // Never request grade samples beyond approved sample-center bounds.
++        if (!inside(at.x, at.y, CONFIG.playerRadius) || !lineOfSight(point, at)) continue;
+         const seen = raw(at.x, at.y);
+         nearby.push(Object.freeze({
+           direction, ground: groundName(at, seen), habitat: seen.habitat,
