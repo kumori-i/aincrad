@@ -1,0 +1,455 @@
+{
+  "sites": 21,
+  "gateSites": 1,
+  "gates": 1,
+  "total": {
+    "menus": 1992,
+    "priority-or-scope": 52,
+    "not-optional-object-route": 1801,
+    "accepted": 769,
+    "no-retained-peer-state": 96,
+    "with-retained-peer-state": 503,
+    "no-qualifying-route": 42,
+    "unmatched": 6,
+    "eligible": 1
+  },
+  "runs": [
+    {
+      "dir": "social",
+      "i": 0,
+      "input": "8bde82779e182fb8eaf365112c5e095134ae7635db6c59955328d40a5ad03a7d",
+      "stats": {
+        "menus": 97,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 88,
+        "accepted": 42,
+        "no-retained-peer-state": 5,
+        "with-retained-peer-state": 42,
+        "no-qualifying-route": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "social",
+      "i": 1,
+      "input": "a10b5c0d914c7e57edd33eb3e051cf05d99cf37632d24d3eb6330324ed8d6cef",
+      "stats": {
+        "menus": 89,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 78,
+        "accepted": 37,
+        "with-retained-peer-state": 23,
+        "no-retained-peer-state": 4,
+        "no-qualifying-route": 4
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "social",
+      "i": 2,
+      "input": "f589c9ca5d51b6a422d4f72bb10ab48873382bc9ed31aa9c2ce18cda9165481f",
+      "stats": {
+        "menus": 102,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 94,
+        "accepted": 38,
+        "no-retained-peer-state": 5
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "social",
+      "i": 3,
+      "input": "794ee9abfa80a510340b389cc35557fad097d827c1f14e11bf396fa08e98b7e8",
+      "stats": {
+        "menus": 100,
+        "priority-or-scope": 3,
+        "accepted": 36,
+        "not-optional-object-route": 92,
+        "no-retained-peer-state": 3,
+        "unmatched": 1,
+        "with-retained-peer-state": 36,
+        "no-qualifying-route": 2
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "social",
+      "i": 4,
+      "input": "b861dafd4de2e4dbb54c536a8ace82704342fd162ec8bf67086cbfcabbe5d8ed",
+      "stats": {
+        "menus": 89,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 69,
+        "accepted": 26,
+        "with-retained-peer-state": 40,
+        "no-qualifying-route": 12,
+        "no-retained-peer-state": 5
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "input": "3e0bb065f6848d2fcd8510ab7922165f7f51068c1d12b09ae1c6d16140e39fb6",
+      "stats": {
+        "menus": 101,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 92,
+        "accepted": 43,
+        "with-retained-peer-state": 33,
+        "no-retained-peer-state": 4,
+        "eligible": 1,
+        "no-qualifying-route": 2
+      },
+      "offers": [
+        {
+          "t": 4580,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 2,
+          "gap": 0.45147644893520766,
+          "choice": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 2080,
+                "y": -2240
+              }
+            },
+            "score": 5.36347599069152,
+            "origin": {
+              "objectId": "object:723",
+              "scene": "valley",
+              "position": {
+                "x": 2080,
+                "y": -2240
+              },
+              "observedAt": 76.09999999999697
+            }
+          },
+          "hypothesis": {
+            "reason": "visible-custody-transition",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "begin": 1575,
+            "t": 1590,
+            "at": 26.499999999999776,
+            "source": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "anchor": {
+              "x": 2080,
+              "y": -2240
+            },
+            "slot": 0,
+            "body": {
+              "id": "object:721",
+              "appearance": {
+                "shape": "long narrow blades",
+                "color": "green",
+                "texture": "fibrous"
+              }
+            },
+            "sourceStillVisible": false,
+            "effect": "custody-observed",
+            "provenance": "tentative-observation",
+            "motor": null
+          },
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 9,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "at": 30.21666666666623,
+              "event": 19,
+              "startedAt": 26.299999999999788,
+              "paid": 3.9122129641012853,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 23,
+              "scene": "valley",
+              "target": "object:724",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "at": 66.48333333333085,
+              "event": 48,
+              "startedAt": 62.649999999997725,
+              "paid": 3.8287073524647273,
+              "effect": "observed-nondetachment"
+            }
+          ],
+          "left": 251.65594360979307,
+          "progress": 251.65594360979307,
+          "base": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 2160,
+                "y": -2320
+              }
+            },
+            "score": 5.814952439626728,
+            "origin": {
+              "objectId": "object:572",
+              "scene": "valley",
+              "position": {
+                "x": 2179.802575535454,
+                "y": -2294.105968435205
+              },
+              "observedAt": 76.09999999999697
+            }
+          }
+        }
+      ],
+      "diagnostics": 1
+    },
+    {
+      "dir": "fresh",
+      "i": 1,
+      "input": "3c563f4dfb6e7703f0a30c29f9828399bdd3b8f1c35d876be532e964de2bf539",
+      "stats": {
+        "menus": 74,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 66,
+        "accepted": 22,
+        "with-retained-peer-state": 26,
+        "no-retained-peer-state": 3,
+        "no-qualifying-route": 3,
+        "unmatched": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "input": "4999f9ac630cf852713746d0a730bb86e2c8192fa48adcb9a5eaf2abb099b8cb",
+      "stats": {
+        "menus": 95,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 84,
+        "accepted": 41,
+        "no-retained-peer-state": 8
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "fresh",
+      "i": 3,
+      "input": "6b4223678a187d21270693b5189f5954d039cddeabbcd119040981f54250fde5",
+      "stats": {
+        "menus": 102,
+        "priority-or-scope": 2,
+        "accepted": 44,
+        "not-optional-object-route": 90,
+        "with-retained-peer-state": 53,
+        "no-qualifying-route": 4,
+        "no-retained-peer-state": 6
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 0,
+      "input": "494a070d6031996f321f36e2efe9877f2e6610626eefe05445309a8228402954",
+      "stats": {
+        "menus": 112,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 103,
+        "accepted": 41,
+        "with-retained-peer-state": 39,
+        "no-retained-peer-state": 4,
+        "no-qualifying-route": 3
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 1,
+      "input": "08ff89360817c2d2749b1c97fd83189ebc555fc503a5bc66a11ca8056fd56784",
+      "stats": {
+        "menus": 79,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 72,
+        "accepted": 36,
+        "no-retained-peer-state": 5,
+        "unmatched": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 2,
+      "input": "41bde26e9e27b68c40a804ac7773c1b2e9aa694942233d176152fc513a8b782c",
+      "stats": {
+        "menus": 98,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 88,
+        "accepted": 42,
+        "no-retained-peer-state": 7,
+        "with-retained-peer-state": 34,
+        "no-qualifying-route": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 3,
+      "input": "d0da7f63ebfe64531a51a2cf0f5c535c2386bdd52b58b165b5557da8102b5a68",
+      "stats": {
+        "menus": 101,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 93,
+        "accepted": 40,
+        "no-retained-peer-state": 5
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 4,
+      "input": "043c72e6f6a51cd7ab1dee4f17ef6a677da8664173a6122ced5993d452f99e06",
+      "stats": {
+        "menus": 42,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 37,
+        "accepted": 13,
+        "no-retained-peer-state": 3
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 5,
+      "input": "11c87c933a17b1a45a9eb5aff37bee2d982315922c2ec779cefe3c912e67fc18",
+      "stats": {
+        "menus": 113,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 107,
+        "accepted": 45,
+        "no-retained-peer-state": 3,
+        "with-retained-peer-state": 28,
+        "no-qualifying-route": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 0,
+      "input": "7a60914d2f5563eb9941f13f7b7ca34596a436b925801e9b4c50e45ae58cbbfe",
+      "stats": {
+        "menus": 58,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 55,
+        "accepted": 23,
+        "no-retained-peer-state": 1,
+        "unmatched": 3
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 1,
+      "input": "c70dd067312d919f8b6312d1710d894e90809a55a22ad8b85a7a402b82875ca4",
+      "stats": {
+        "menus": 105,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 95,
+        "accepted": 43,
+        "with-retained-peer-state": 28,
+        "no-retained-peer-state": 5,
+        "no-qualifying-route": 3
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 2,
+      "input": "0827172a098b1b96b512db442fda3919d4641417323ed95ed846234fa434b088",
+      "stats": {
+        "menus": 112,
+        "priority-or-scope": 3,
+        "not-optional-object-route": 102,
+        "accepted": 28,
+        "no-retained-peer-state": 4,
+        "with-retained-peer-state": 36,
+        "no-qualifying-route": 3
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 3,
+      "input": "60fe9fd17da5810d8d4ec9ba3d2b8ec8fa3b83730f23c12dd8ca633fe2caa46f",
+      "stats": {
+        "menus": 114,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 106,
+        "accepted": 40,
+        "with-retained-peer-state": 37,
+        "no-qualifying-route": 2,
+        "no-retained-peer-state": 4
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 4,
+      "input": "cd16b0d484e15df2fb5cba3e893c5b5cb0909b776a0ea7ea13c12da15ee92782",
+      "stats": {
+        "menus": 105,
+        "priority-or-scope": 2,
+        "not-optional-object-route": 98,
+        "accepted": 46,
+        "with-retained-peer-state": 31,
+        "no-qualifying-route": 1,
+        "no-retained-peer-state": 4
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 5,
+      "input": "701c3fd21efdbeac57fcd05ce967990f86696fbd5bccdf8d0abad728cc5d7fbb",
+      "stats": {
+        "menus": 104,
+        "priority-or-scope": 4,
+        "not-optional-object-route": 92,
+        "accepted": 43,
+        "no-retained-peer-state": 8,
+        "with-retained-peer-state": 17
+      },
+      "offers": [],
+      "diagnostics": 0
+    }
+  ]
+}

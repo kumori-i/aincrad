@@ -304,6 +304,24 @@
       "scope": "Observer-local tentative state change, no motor label or private peer receipt; separate from firsthand evidence."
     },
     {
+      "id": "peer-inquiry-attention",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-peer-inquiry/peer-inquiry.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-inquiry/peer-attention.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "peer-outcome-inquiry"
+      ],
+      "scope": "Separate tentative peer evidence motivates personal exploration; own outcomes determine technique evidence. Route attention single diagnostic; motor selection null."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],

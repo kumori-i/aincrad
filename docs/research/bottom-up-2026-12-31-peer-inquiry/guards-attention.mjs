@@ -1,0 +1,24 @@
+import fs from 'node:fs';import a from 'node:assert/strict';
+import {peerAttention} from './peer-attention.mjs';
+import {peerInquiry} from './peer-inquiry.mjs';
+import {createGeneralSpecificPredictor} from './general-specific.mjs';
+import {outcomes,attest} from './native-prediction-port.mjs';
+const read=p=>JSON.parse(fs.readFileSync(p)),audit=read('attention-compact.json'),z=audit.runs.find(r=>r.offers.length).offers[0],j=read('../fresh/shadow-0.json'),i=j.menus.findIndex(m=>m.t===z.t&&m.view.actor===z.actor),entry={...j.menus[i],body:j.menuBodies[i].body,lifecycle:j.menuBodies[i].lifecycle},scope={actor:z.actor,session:z.evidence[0].session,epoch:z.evidence[0].epoch},model=createGeneralSpecificPredictor(scope.actor,scope.session,scope.epoch,outcomes,attest);
+for(const c of j.contacts.filter(c=>c.actorId===z.actor&&c.endTick<z.t).sort((a,b)=>a.endTick-b.endTick))model.receive(c);
+const attempts=j.decisions.filter(d=>d.t<z.t).map(d=>({...d,epoch:0})),h=[z.hypothesis],call=(e=entry,m=model,s=scope,d=attempts,p=h)=>peerAttention(e,m,s,d,p);
+let n=0;const check=(x)=>{a(x);n++},blocked=(...x)=>check(call(...x).reason!=='eligible');
+const original=call();check(original.reason==='eligible');check(original.index===z.index);check(original.hypothesis.motor===null);
+blocked(entry,model,scope,attempts,[]);blocked(entry,null);blocked(entry,model,{...scope,actor:'other'});blocked(entry,model,{...scope,epoch:99});
+for(const [k,v] of [['observer','other'],['peer',scope.actor],['epoch',99],['scene','elsewhere'],['effect','wrong'],['provenance','own'],['motor','grasp'],['t',z.t],['t',z.t-3601],['at',entry.at],['source',z.choice.origin.objectId],['cue','wrong']])blocked(entry,model,scope,attempts,[{...h[0],[k]:v}]);
+blocked({...entry,body:{...entry.body,thirst:'parched'}});blocked({...entry,lifecycle:'ASLEEP'});
+for(const k of ['sequence','freeHand']){blocked({...entry,trace:{...entry.trace,[k]:0}});blocked({...entry,trace:{...entry.trace,[k]:z.index}});}
+blocked(entry,model,scope,[...attempts,{actor:scope.actor,t:z.t-1,epoch:scope.epoch,action:{type:'inspect_object',targetId:z.choice.origin.objectId}}]);
+const editChoice=f=>{const e=structuredClone(entry);f(e.trace.choices[z.index]);return e;};
+blocked(editChoice(c=>c.action=structuredClone(entry.trace.choices[0].action)));
+blocked(editChoice(c=>c.score=entry.trace.choices[0].score-1.5));
+blocked(editChoice(c=>c.origin.position.x+=1));blocked(editChoice(c=>c.origin.observedAt=entry.at+1));
+blocked({...entry,view:{...entry.view,objects:entry.view.objects.filter(o=>o.id!==z.choice.origin.objectId)}});
+const blank=createGeneralSpecificPredictor(scope.actor,scope.session,scope.epoch,outcomes,attest);blocked(entry,blank);
+check(peerInquiry(entry,model,scope,attempts,h).reason!=='eligible');
+check(JSON.stringify(model.inspect()).includes('observed-nondetachment'));check(!JSON.stringify(model.inspect()).includes('custody-observed'));
+console.log(n+' attention / provenance guards passed');

@@ -1,0 +1,17 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -733,6 +733,14 @@
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+       if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate))selected=candidate;
+     }
++    // Separate opt-in route attention experiment. Only already admitted
++    // optional observed-object routes can be exchanged; no new route supplied.
++    if(typeof chooseLateOptional==='function'&&selected!==sequence&&selected!==freeHand&&selected.action.type==='move'&&routeOrigins?.has(selected)){
++      const routeMenu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})));
++      const index=chooseLateOptional(routeMenu,choices.indexOf(sequence),choices.indexOf(freeHand));
++      const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&candidate.action.type==='move'&&routeOrigins.has(candidate))selected=candidate;
++    }
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,
+     // save, scores or random draw stream. Observer sees only detached copies.
+     if(routeOrigins)observeLateOptional(structuredClone({choices:choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})),selected:choices.indexOf(selected),sequence:choices.indexOf(sequence),freeHand:choices.indexOf(freeHand)}));

@@ -1,0 +1,370 @@
+{
+  "sites": 21,
+  "gateSites": 0,
+  "gates": 0,
+  "total": {
+    "menus": 1992,
+    "priority-or-scope": 52,
+    "no-matching-peer-state": 546,
+    "accepted": 769,
+    "not-feasible": 302,
+    "not-motor": 1057,
+    "with-retained-peer-state": 503,
+    "already-tried-target": 9,
+    "unmatched": 6,
+    "already-own-custody": 25,
+    "no-better-own-evidence": 1
+  },
+  "runs": [
+    {
+      "dir": "social",
+      "i": 0,
+      "input": "8bde82779e182fb8eaf365112c5e095134ae7635db6c59955328d40a5ad03a7d",
+      "stats": {
+        "menus": 97,
+        "priority-or-scope": 3,
+        "no-matching-peer-state": 34,
+        "accepted": 42,
+        "not-feasible": 10,
+        "not-motor": 50,
+        "with-retained-peer-state": 42
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "social",
+      "i": 1,
+      "input": "a10b5c0d914c7e57edd33eb3e051cf05d99cf37632d24d3eb6330324ed8d6cef",
+      "stats": {
+        "menus": 89,
+        "priority-or-scope": 3,
+        "not-motor": 51,
+        "accepted": 37,
+        "no-matching-peer-state": 26,
+        "with-retained-peer-state": 23,
+        "not-feasible": 7,
+        "already-tried-target": 2
+      },
+      "offers": [],
+      "diagnostics": 2
+    },
+    {
+      "dir": "social",
+      "i": 2,
+      "input": "f589c9ca5d51b6a422d4f72bb10ab48873382bc9ed31aa9c2ce18cda9165481f",
+      "stats": {
+        "menus": 102,
+        "priority-or-scope": 3,
+        "not-motor": 54,
+        "no-matching-peer-state": 26,
+        "not-feasible": 19,
+        "accepted": 38
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "social",
+      "i": 3,
+      "input": "794ee9abfa80a510340b389cc35557fad097d827c1f14e11bf396fa08e98b7e8",
+      "stats": {
+        "menus": 100,
+        "priority-or-scope": 3,
+        "accepted": 36,
+        "not-motor": 58,
+        "no-matching-peer-state": 19,
+        "not-feasible": 16,
+        "unmatched": 1,
+        "with-retained-peer-state": 36,
+        "already-tried-target": 1,
+        "already-own-custody": 3
+      },
+      "offers": [],
+      "diagnostics": 4
+    },
+    {
+      "dir": "social",
+      "i": 4,
+      "input": "b861dafd4de2e4dbb54c536a8ace82704342fd162ec8bf67086cbfcabbe5d8ed",
+      "stats": {
+        "menus": 89,
+        "priority-or-scope": 3,
+        "not-motor": 48,
+        "no-matching-peer-state": 20,
+        "accepted": 26,
+        "not-feasible": 16,
+        "with-retained-peer-state": 40,
+        "already-own-custody": 2
+      },
+      "offers": [],
+      "diagnostics": 2
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "input": "3e0bb065f6848d2fcd8510ab7922165f7f51068c1d12b09ae1c6d16140e39fb6",
+      "stats": {
+        "menus": 101,
+        "priority-or-scope": 2,
+        "not-motor": 55,
+        "accepted": 43,
+        "no-matching-peer-state": 26,
+        "not-feasible": 17,
+        "with-retained-peer-state": 33,
+        "already-own-custody": 1
+      },
+      "offers": [],
+      "diagnostics": 1
+    },
+    {
+      "dir": "fresh",
+      "i": 1,
+      "input": "3c563f4dfb6e7703f0a30c29f9828399bdd3b8f1c35d876be532e964de2bf539",
+      "stats": {
+        "menus": 74,
+        "priority-or-scope": 2,
+        "not-motor": 36,
+        "no-matching-peer-state": 17,
+        "accepted": 22,
+        "not-feasible": 19,
+        "with-retained-peer-state": 26,
+        "unmatched": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "input": "4999f9ac630cf852713746d0a730bb86e2c8192fa48adcb9a5eaf2abb099b8cb",
+      "stats": {
+        "menus": 95,
+        "priority-or-scope": 3,
+        "no-matching-peer-state": 31,
+        "accepted": 41,
+        "not-motor": 53,
+        "not-feasible": 8
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "fresh",
+      "i": 3,
+      "input": "6b4223678a187d21270693b5189f5954d039cddeabbcd119040981f54250fde5",
+      "stats": {
+        "menus": 102,
+        "priority-or-scope": 2,
+        "accepted": 44,
+        "not-motor": 56,
+        "not-feasible": 12,
+        "no-matching-peer-state": 28,
+        "with-retained-peer-state": 53,
+        "already-tried-target": 1,
+        "already-own-custody": 3
+      },
+      "offers": [],
+      "diagnostics": 4
+    },
+    {
+      "dir": "native-holdout",
+      "i": 0,
+      "input": "494a070d6031996f321f36e2efe9877f2e6610626eefe05445309a8228402954",
+      "stats": {
+        "menus": 112,
+        "priority-or-scope": 2,
+        "not-motor": 64,
+        "no-matching-peer-state": 30,
+        "accepted": 41,
+        "with-retained-peer-state": 39,
+        "not-feasible": 9,
+        "already-tried-target": 2,
+        "already-own-custody": 5
+      },
+      "offers": [],
+      "diagnostics": 7
+    },
+    {
+      "dir": "native-holdout",
+      "i": 1,
+      "input": "08ff89360817c2d2749b1c97fd83189ebc555fc503a5bc66a11ca8056fd56784",
+      "stats": {
+        "menus": 79,
+        "priority-or-scope": 2,
+        "no-matching-peer-state": 25,
+        "accepted": 36,
+        "not-motor": 40,
+        "not-feasible": 12,
+        "unmatched": 1
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 2,
+      "input": "41bde26e9e27b68c40a804ac7773c1b2e9aa694942233d176152fc513a8b782c",
+      "stats": {
+        "menus": 98,
+        "priority-or-scope": 2,
+        "no-matching-peer-state": 26,
+        "not-motor": 52,
+        "accepted": 42,
+        "not-feasible": 13,
+        "with-retained-peer-state": 34,
+        "already-tried-target": 1,
+        "already-own-custody": 4
+      },
+      "offers": [],
+      "diagnostics": 5
+    },
+    {
+      "dir": "native-holdout",
+      "i": 3,
+      "input": "d0da7f63ebfe64531a51a2cf0f5c535c2386bdd52b58b165b5557da8102b5a68",
+      "stats": {
+        "menus": 101,
+        "priority-or-scope": 3,
+        "not-motor": 55,
+        "no-matching-peer-state": 31,
+        "accepted": 40,
+        "not-feasible": 12
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 4,
+      "input": "043c72e6f6a51cd7ab1dee4f17ef6a677da8664173a6122ced5993d452f99e06",
+      "stats": {
+        "menus": 42,
+        "priority-or-scope": 2,
+        "not-motor": 21,
+        "no-matching-peer-state": 10,
+        "not-feasible": 9,
+        "accepted": 13
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-holdout",
+      "i": 5,
+      "input": "11c87c933a17b1a45a9eb5aff37bee2d982315922c2ec779cefe3c912e67fc18",
+      "stats": {
+        "menus": 113,
+        "priority-or-scope": 2,
+        "no-matching-peer-state": 31,
+        "not-motor": 60,
+        "accepted": 45,
+        "not-feasible": 14,
+        "with-retained-peer-state": 28,
+        "already-own-custody": 6
+      },
+      "offers": [],
+      "diagnostics": 6
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 0,
+      "input": "7a60914d2f5563eb9941f13f7b7ca34596a436b925801e9b4c50e45ae58cbbfe",
+      "stats": {
+        "menus": 58,
+        "priority-or-scope": 2,
+        "no-matching-peer-state": 13,
+        "accepted": 23,
+        "not-motor": 34,
+        "not-feasible": 9,
+        "unmatched": 3
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 1,
+      "input": "c70dd067312d919f8b6312d1710d894e90809a55a22ad8b85a7a402b82875ca4",
+      "stats": {
+        "menus": 105,
+        "priority-or-scope": 2,
+        "no-matching-peer-state": 36,
+        "not-motor": 54,
+        "accepted": 43,
+        "not-feasible": 13,
+        "with-retained-peer-state": 28
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 2,
+      "input": "0827172a098b1b96b512db442fda3919d4641417323ed95ed846234fa434b088",
+      "stats": {
+        "menus": 112,
+        "priority-or-scope": 3,
+        "not-motor": 53,
+        "no-matching-peer-state": 23,
+        "accepted": 28,
+        "not-feasible": 32,
+        "with-retained-peer-state": 36,
+        "already-tried-target": 1
+      },
+      "offers": [],
+      "diagnostics": 1
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 3,
+      "input": "60fe9fd17da5810d8d4ec9ba3d2b8ec8fa3b83730f23c12dd8ca633fe2caa46f",
+      "stats": {
+        "menus": 114,
+        "priority-or-scope": 2,
+        "not-motor": 60,
+        "no-matching-peer-state": 30,
+        "accepted": 40,
+        "not-feasible": 22,
+        "with-retained-peer-state": 37
+      },
+      "offers": [],
+      "diagnostics": 0
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 4,
+      "input": "cd16b0d484e15df2fb5cba3e893c5b5cb0909b776a0ea7ea13c12da15ee92782",
+      "stats": {
+        "menus": 105,
+        "priority-or-scope": 2,
+        "no-matching-peer-state": 36,
+        "not-motor": 54,
+        "accepted": 46,
+        "not-feasible": 11,
+        "with-retained-peer-state": 31,
+        "already-tried-target": 1,
+        "already-own-custody": 1
+      },
+      "offers": [],
+      "diagnostics": 2
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 5,
+      "input": "701c3fd21efdbeac57fcd05ce967990f86696fbd5bccdf8d0abad728cc5d7fbb",
+      "stats": {
+        "menus": 104,
+        "priority-or-scope": 4,
+        "no-matching-peer-state": 28,
+        "accepted": 43,
+        "not-motor": 49,
+        "not-feasible": 22,
+        "with-retained-peer-state": 17,
+        "no-better-own-evidence": 1
+      },
+      "offers": [],
+      "diagnostics": 1
+    }
+  ]
+}
