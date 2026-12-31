@@ -188,3 +188,17 @@ node guards-prefix.mjs
 node audit-prefix.mjs
 sha256sum -c "$local/prefix/expected.sha256"
 node audit-prefix.mjs ../holdout/unified-unified-shadow-1.json prefix-holdout-results.json
+cd "$lab/native-local-contact"
+mkdir live-radial
+cp native/*.mjs native/unified-panel.json live-radial/
+cp -aL native/source live-radial/source
+cp radial/{radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs} live-radial/
+cp prefix/prefix-memory.mjs live-radial/
+cp "$local/live-radial/"{native-radial-port.mjs,live-radial-run.mjs} live-radial/
+cp "$local/live-radial/"{LIVE-RADIAL-PROTOCOL.md,native-radial-port.patch,audit-live-radial.mjs,live-radial-freeze.sha256,audit-radial-port-replay.mjs,radial-port-replay-freeze.sha256} .
+patch --batch live-radial/native-genome-port.mjs < native-radial-port.patch
+sha256sum -c live-radial-freeze.sha256;sha256sum -c radial-port-replay-freeze.sha256
+node audit-radial-port-replay.mjs
+cmp radial-port-replay-results.json "$local/live-radial/radial-port-replay-results.json"
+(cd live-radial;node live-radial-run.mjs 0 unified-shadow unified 240 shadow)
+node audit-live-radial.mjs

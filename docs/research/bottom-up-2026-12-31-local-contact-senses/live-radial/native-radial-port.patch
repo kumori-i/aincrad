@@ -1,0 +1,27 @@
+--- native/native-genome-port.mjs	2026-12-31 16:58:47.097410916 -0600
++++ live-radial/native-genome-port.mjs	2026-12-31 17:09:07.352816812 -0600
+@@ -1,3 +1,4 @@
++import {createNativeRadialPort} from './native-radial-port.mjs';
+ import {createNativeAgencyPort} from './native-agency-port.mjs';
+ import {createDevelopmentalGenome} from './developmental-genome.mjs';
+ import {createLifetimeLearner} from './lifetime-learner.mjs';
+@@ -6,15 +7,15 @@
+ import {outcomes,attest} from './native-prediction-port.mjs';
+ // Aincrad supplies attestation and sensor/peer behavior; the inherited
+ // genome factory owns the individual construction and retirement boundary.
+-export function createNativeGenome({peerEnabled=true,agencyEnabled=false}={}){
++export function createNativeGenome({peerEnabled=true,agencyEnabled=false,radialEnabled=false}={}){
+  return createDevelopmentalGenome({
+   categories:outcomes,attestOutcome:attest,
+   createProofPort:s=>createShadowMemory(s.actor,s.session,s.epoch),
+   createLifetimePort:(s,outcomeModel)=>{
+     const learner=createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel});
+-    if(!agencyEnabled)return learner;
+-    const agency=createNativeAgencyPort(s);
+-    return Object.freeze({...learner,agency,close(){try{agency.close();}finally{learner.close();}}});
++    if(!agencyEnabled&&!radialEnabled)return learner;
++    const agency=agencyEnabled?createNativeAgencyPort(s):null,radial=radialEnabled?createNativeRadialPort(s):null;
++    return Object.freeze({...learner,...(agency?{agency}:{}),...(radial?{radial}:{}),close(){try{radial?.close();}finally{try{agency?.close();}finally{learner.close();}}}});
+   },
+   createBodyPort:(s,makeBodyMemory)=>createLiveBodyChainCollector(s.actor,s.session,s.epoch,{makeBodyMemory})
+  });
