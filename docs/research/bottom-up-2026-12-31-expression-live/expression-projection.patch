@@ -1,0 +1,14 @@
+--- ../native-appraisal-live/native-appraisal-port.mjs	2026-12-31 16:08:47.176926455 -0600
++++ native-appraisal-port.mjs	2026-12-31 16:18:02.281984715 -0600
+@@ -1,3 +1,4 @@
++import {projectAppraisalPose} from './expression-pose.mjs';
+ import {createFunctionalAppraisal} from './functional-appraisal.mjs';
+ import {attest,outcomes} from './native-prediction-port.mjs';
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),key=t=>JSON.stringify(t);
+@@ -41,5 +42,5 @@
+   }
+   return out;
+  }
+- return Object.freeze({forecast,contact,censored,body,flush,stats:()=>({...stats,pending:pending.size,scenes:scopes.size}),close(){if(closed)return;closed=true;for(const m of scopes.values())m.model.close();scopes.clear();pending.clear();queue.length=0;}});
++ return Object.freeze({forecast,contact,censored,body,flush,pose(scene,at){if(closed)return null;const m=scopes.get(scene);return projectAppraisalPose(m?m.model.inspect(at):{predictionSurprise:0,controlDiscrepancy:0,bodilyRelief:0,bodilyConcern:0});},stats:()=>({...stats,pending:pending.size,scenes:scopes.size}),close(){if(closed)return;closed=true;for(const m of scopes.values())m.model.close();scopes.clear();pending.clear();queue.length=0;}});
+ }

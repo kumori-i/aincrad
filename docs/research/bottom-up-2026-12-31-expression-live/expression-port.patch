@@ -1,0 +1,27 @@
+--- ../native-appraisal-live/native-genome-port.mjs	2026-12-31 16:08:47.182513775 -0600
++++ native-genome-port.mjs	2026-12-31 16:18:02.282189127 -0600
+@@ -1,3 +1,4 @@
++import {createNativeExpressionPort} from './native-expression-port.mjs';
+ import {createNativeAppraisalPort} from './native-appraisal-port.mjs';
+ import {createDevelopmentalGenome} from './developmental-genome.mjs';
+ import {createLifetimeLearner} from './lifetime-learner.mjs';
+@@ -6,7 +7,7 @@
+ import {outcomes,attest} from './native-prediction-port.mjs';
+ // Aincrad supplies attestation and sensor/peer behavior; the inherited
+ // genome factory owns the individual construction and retirement boundary.
+-export function createNativeGenome({peerEnabled=true,appraisalEnabled=false}={}){
++export function createNativeGenome({peerEnabled=true,appraisalEnabled=false,expressionEnabled=false}={}){
+  return createDevelopmentalGenome({
+   categories:outcomes,attestOutcome:attest,
+   createProofPort:s=>createShadowMemory(s.actor,s.session,s.epoch),
+@@ -14,7 +15,9 @@
+     const learner=createLifetimeLearner(s.actor,s.session,s.epoch,{peerEnabled,outcomeModel});
+     if(!appraisalEnabled)return learner;
+     const appraisal=createNativeAppraisalPort(s);
+-    return Object.freeze({...learner,appraisal,close(){try{appraisal.close();}finally{learner.close();}}});
++    if(!expressionEnabled)return Object.freeze({...learner,appraisal,close(){try{appraisal.close();}finally{learner.close();}}});
++    const expression=createNativeExpressionPort(s);
++    return Object.freeze({...learner,appraisal,expression,close(){try{expression.close();}finally{try{appraisal.close();}finally{learner.close();}}}});
+   },
+   createBodyPort:(s,makeBodyMemory)=>createLiveBodyChainCollector(s.actor,s.session,s.epoch,{makeBodyMemory})
+  });
