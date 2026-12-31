@@ -1,0 +1,995 @@
+{
+  "checks": 279,
+  "sites": [
+    {
+      "i": 0,
+      "status": "first-divergence-verified",
+      "first": {
+        "t": 5770,
+        "actor": "aster",
+        "kind": "attention",
+        "assemblyModule": "attention",
+        "coeligible": [
+          {
+            "module": "attention",
+            "kind": "attention",
+            "index": 5
+          }
+        ],
+        "base": {
+          "type": "pull",
+          "targetId": "object:726"
+        },
+        "choice": {
+          "type": "grasp",
+          "targetId": "object:565"
+        },
+        "active": {
+          "effect": "observed-nondetachment",
+          "code": "object_still_attached",
+          "paid": 2.4451331025633034,
+          "event": 74,
+          "endTick": 5917
+        },
+        "withheld": {
+          "effect": "unknown-contact",
+          "code": "nothing_detached",
+          "paid": 4.686592946956381,
+          "event": 74,
+          "endTick": 6052
+        }
+      },
+      "active": {
+        "menus": 360,
+        "contacts": 248,
+        "forecasts": 157,
+        "peerMotionHypotheses": 10,
+        "peerStateHypotheses": 5,
+        "liveBodyFeedback": 79,
+        "intentionsFormed": 1,
+        "counts": {
+          "contact:unknown": 131,
+          "contact:material-detached": 28,
+          "contact:observed-nondetachment": 68,
+          "contact:custody-acquired": 21,
+          "proposal:attention": 2,
+          "activated:attention": 2,
+          "activatedOutcome:observed-nondetachment": 4,
+          "proposal:predictive-curiosity": 6,
+          "activated:predictive-curiosity": 6,
+          "activatedOutcome:unknown-contact": 1,
+          "proposal:custody-reuse": 3,
+          "activated:custody-reuse": 3,
+          "activatedOutcome:custody-acquired": 5,
+          "activatedOutcome:material-detached": 3,
+          "proposal:acquisition": 1,
+          "activated:acquisition": 1,
+          "proposal:persistence": 1,
+          "activated:persistence": 1,
+          "unknownForecast": 40
+        },
+        "byActor": {
+          "aster": {
+            "attention": 1,
+            "custody-reuse": 2,
+            "predictive-curiosity": 4,
+            "persistence": 1
+          },
+          "mira": {
+            "predictive-curiosity": 2,
+            "acquisition": 1,
+            "custody-reuse": 1,
+            "attention": 1
+          }
+        },
+        "forecastGroups": {
+          "all": {
+            "n": 117,
+            "hLoss": 0.612194735062335,
+            "motorLoss": 0.7262577249800006
+          },
+          "firstHalf": {
+            "n": 96,
+            "hLoss": 0.658290348759379,
+            "motorLoss": 0.7611910278641507
+          },
+          "mira": {
+            "n": 54,
+            "hLoss": 0.6604541595276827,
+            "motorLoss": 0.7330916288010199
+          },
+          "aster": {
+            "n": 63,
+            "hLoss": 0.5708295140920369,
+            "motorLoss": 0.7204000931334126
+          },
+          "secondHalf": {
+            "n": 21,
+            "hLoss": 0.4014719295901335,
+            "motorLoss": 0.5665626260810284
+          }
+        },
+        "choices": [
+          {
+            "t": 5770,
+            "actor": "aster",
+            "kind": "attention",
+            "assemblyModule": "attention",
+            "coeligible": [
+              {
+                "module": "attention",
+                "kind": "attention",
+                "index": 5
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:565"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:565"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "observed-nondetachment",
+              "code": "object_still_attached",
+              "paid": 2.4451331025633034,
+              "event": 74,
+              "endTick": 5917
+            }
+          },
+          {
+            "t": 6133,
+            "actor": "mira",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 4
+              }
+            ],
+            "base": {
+              "type": "strike",
+              "targetId": "object:727"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:727"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:727"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "nothing_detached",
+              "paid": 4.592144194425459,
+              "event": 79,
+              "endTick": 6409
+            }
+          },
+          {
+            "t": 7263,
+            "actor": "aster",
+            "kind": "custody-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "custody-acquired",
+              "code": "object_held",
+              "paid": 2.3929420952904543,
+              "event": 91,
+              "endTick": 7407
+            }
+          },
+          {
+            "t": 11413,
+            "actor": "aster",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 6
+              }
+            ],
+            "base": {
+              "type": "grasp",
+              "targetId": "object:566"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:566"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:566"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "material-detached",
+              "code": "piece_detached",
+              "paid": 4.592144194425459,
+              "event": 138,
+              "endTick": 11689
+            }
+          },
+          {
+            "t": 16535,
+            "actor": "aster",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 3
+              },
+              {
+                "module": "attention",
+                "kind": "attention",
+                "index": 2
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:730"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "custody-acquired",
+              "code": "object_held",
+              "paid": 2.2960720972127295,
+              "event": 204,
+              "endTick": 16673
+            }
+          },
+          {
+            "t": 17388,
+            "actor": "mira",
+            "kind": "acquisition",
+            "assemblyModule": "body",
+            "coeligible": [
+              {
+                "module": "body",
+                "kind": "acquisition",
+                "index": 1
+              },
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "strike",
+              "targetId": "object:732"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:732"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:732"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "custody-acquired",
+              "code": "object_held",
+              "paid": 2.2511508809553304,
+              "event": 225,
+              "endTick": 17524
+            }
+          },
+          {
+            "t": 19025,
+            "actor": "mira",
+            "kind": "custody-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "strike",
+              "targetId": "object:736"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:736"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:736"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "custody-acquired",
+              "code": "object_held",
+              "paid": 2.2084204982669324,
+              "event": 250,
+              "endTick": 19158
+            }
+          },
+          {
+            "t": 24579,
+            "actor": "mira",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "grasp",
+              "targetId": "object:564"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:564"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:564"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "material-detached",
+              "code": "piece_detached",
+              "paid": 4.1846633411489895,
+              "event": 332,
+              "endTick": 24831
+            }
+          },
+          {
+            "t": 25355,
+            "actor": "mira",
+            "kind": "attention",
+            "assemblyModule": "attention",
+            "coeligible": [
+              {
+                "module": "attention",
+                "kind": "attention",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:739"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:564"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:564"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "observed-nondetachment",
+              "code": "object_still_attached",
+              "paid": 2.1291100517900943,
+              "event": 343,
+              "endTick": 25483
+            }
+          },
+          {
+            "t": 26028,
+            "actor": "aster",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 2
+              }
+            ],
+            "base": {
+              "type": "grasp",
+              "targetId": "object:564"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:564"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:564"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "material-detached",
+              "code": "piece_detached",
+              "paid": 4.114693984353425,
+              "event": 331,
+              "endTick": 26275
+            }
+          },
+          {
+            "t": 34411,
+            "actor": "aster",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 6
+              }
+            ],
+            "base": {
+              "type": "strike",
+              "targetId": "object:739"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:739"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:739"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "observed-nondetachment",
+              "code": "nothing_detached",
+              "paid": 3.98482618121156,
+              "event": 388,
+              "endTick": 34651
+            }
+          },
+          {
+            "t": 34927,
+            "actor": "aster",
+            "kind": "custody-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:740"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:740"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:740"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "custody-acquired",
+              "code": "object_held",
+              "paid": 2.1677741009335527,
+              "event": 397,
+              "endTick": 35058
+            }
+          },
+          {
+            "t": 35237,
+            "actor": "aster",
+            "kind": "persistence",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "persistence",
+                "index": 3
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:740"
+            },
+            "proposed": {
+              "type": "strike",
+              "targetId": "object:740"
+            },
+            "actual": {
+              "type": "strike",
+              "targetId": "object:740"
+            },
+            "activated": true,
+            "outcome": {
+              "effect": "observed-nondetachment",
+              "code": "object_struck",
+              "paid": 2.9318253875330784,
+              "event": 403,
+              "endTick": 35413
+            }
+          }
+        ],
+        "learnerStats": {
+          "aster": {
+            "peaks": {
+              "own": 63,
+              "attempts": 254,
+              "contacts": 64,
+              "peer": 2,
+              "motion": 48
+            },
+            "own": 63,
+            "attempts": 254,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 48
+          },
+          "mira": {
+            "peaks": {
+              "own": 54,
+              "attempts": 230,
+              "contacts": 64,
+              "peer": 1,
+              "motion": 30
+            },
+            "own": 54,
+            "attempts": 230,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 30
+          }
+        },
+        "chainStats": {
+          "aster": {
+            "capturePeak": 761,
+            "contactPeak": 128,
+            "memoryPeak": 19,
+            "recognitions": 26,
+            "accepted": 19,
+            "unqualified": 7,
+            "projectionFailures": 0,
+            "records": 19,
+            "lastRecognition": 609
+          },
+          "mira": {
+            "capturePeak": 689,
+            "contactPeak": 101,
+            "memoryPeak": 60,
+            "recognitions": 73,
+            "accepted": 60,
+            "unqualified": 13,
+            "projectionFailures": 0,
+            "records": 60,
+            "lastRecognition": 582
+          }
+        },
+        "hash": "74ab5738fd41aeed82f9bad7784ac9179abdeb0a2f41faea9f106919e4c731eb"
+      },
+      "shadow": {
+        "menus": 371,
+        "contacts": 250,
+        "forecasts": 164,
+        "peerMotionHypotheses": 7,
+        "peerStateHypotheses": 4,
+        "liveBodyFeedback": 99,
+        "intentionsFormed": 0,
+        "counts": {
+          "contact:unknown": 141,
+          "contact:material-detached": 25,
+          "contact:observed-nondetachment": 61,
+          "contact:custody-acquired": 23,
+          "proposal:attention": 1,
+          "proposal:predictive-curiosity": 3,
+          "proposal:custody-reuse": 3,
+          "proposal:detach-reuse": 1,
+          "unknownForecast": 55
+        },
+        "byActor": {
+          "aster": {
+            "attention": 1,
+            "custody-reuse": 2,
+            "predictive-curiosity": 1
+          },
+          "mira": {
+            "predictive-curiosity": 2,
+            "detach-reuse": 1,
+            "custody-reuse": 1
+          }
+        },
+        "forecastGroups": {
+          "all": {
+            "n": 109,
+            "hLoss": 0.6550922003501355,
+            "motorLoss": 0.723422696232561
+          },
+          "firstHalf": {
+            "n": 86,
+            "hLoss": 0.7301096305427432,
+            "motorLoss": 0.7960256408781065
+          },
+          "mira": {
+            "n": 53,
+            "hLoss": 0.7022691201231578,
+            "motorLoss": 0.7464537215692387
+          },
+          "aster": {
+            "n": 56,
+            "hLoss": 0.6104426155649544,
+            "motorLoss": 0.7016254758246339
+          },
+          "secondHalf": {
+            "n": 23,
+            "hLoss": 0.37459224397777613,
+            "motorLoss": 0.4519508162535651
+          }
+        },
+        "choices": [
+          {
+            "t": 5770,
+            "actor": "aster",
+            "kind": "attention",
+            "assemblyModule": "attention",
+            "coeligible": [
+              {
+                "module": "attention",
+                "kind": "attention",
+                "index": 5
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:565"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "nothing_detached",
+              "paid": 4.686592946956381,
+              "event": 74,
+              "endTick": 6052
+            }
+          },
+          {
+            "t": 6133,
+            "actor": "mira",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 4
+              }
+            ],
+            "base": {
+              "type": "strike",
+              "targetId": "object:727"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:727"
+            },
+            "actual": {
+              "type": "strike",
+              "targetId": "object:727"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "object_struck",
+              "paid": 3.6018414095285287,
+              "event": 79,
+              "endTick": 6350
+            }
+          },
+          {
+            "t": 6390,
+            "actor": "mira",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 1
+              }
+            ],
+            "base": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:727"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "custody-acquired",
+              "code": "object_held",
+              "paid": 2.4451331025633034,
+              "event": 81,
+              "endTick": 6537
+            }
+          },
+          {
+            "t": 25750,
+            "actor": "aster",
+            "kind": "custody-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 4
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:739"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:739"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:739"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "HELD_BY_ANOTHER",
+              "paid": 4.048137073356095,
+              "event": 341,
+              "endTick": 25993
+            }
+          },
+          {
+            "t": 38494,
+            "actor": "mira",
+            "kind": "detach-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "detach-reuse",
+                "index": 3
+              }
+            ],
+            "base": {
+              "type": "grasp",
+              "targetId": "object:563"
+            },
+            "proposed": {
+              "type": "pull",
+              "targetId": "object:563"
+            },
+            "actual": {
+              "type": "grasp",
+              "targetId": "object:563"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "OUT_OF_REACH",
+              "paid": 2.0240685366780475,
+              "event": 460,
+              "endTick": 38616
+            }
+          },
+          {
+            "t": 42845,
+            "actor": "mira",
+            "kind": "custody-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 2
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:750"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:750"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:750"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "OUT_OF_REACH",
+              "paid": 3.812824743667283,
+              "event": 531,
+              "endTick": 43074
+            }
+          },
+          {
+            "t": 45571,
+            "actor": "aster",
+            "kind": "custody-reuse",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "custody-reuse",
+                "index": 3
+              }
+            ],
+            "base": {
+              "type": "strike",
+              "targetId": "object:750"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:750"
+            },
+            "actual": {
+              "type": "strike",
+              "targetId": "object:750"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "observed-nondetachment",
+              "code": "object_struck",
+              "paid": 2.862182994108596,
+              "event": 472,
+              "endTick": 45743
+            }
+          },
+          {
+            "t": 47997,
+            "actor": "aster",
+            "kind": "predictive-curiosity",
+            "assemblyModule": "lifetime",
+            "coeligible": [
+              {
+                "module": "lifetime",
+                "kind": "predictive-curiosity",
+                "index": 2
+              }
+            ],
+            "base": {
+              "type": "pull",
+              "targetId": "object:750"
+            },
+            "proposed": {
+              "type": "grasp",
+              "targetId": "object:750"
+            },
+            "actual": {
+              "type": "pull",
+              "targetId": "object:750"
+            },
+            "activated": false,
+            "outcome": {
+              "effect": "unknown-contact",
+              "code": "OUT_OF_REACH",
+              "paid": 3.98482618121156,
+              "event": 507,
+              "endTick": 48237
+            }
+          }
+        ],
+        "learnerStats": {
+          "aster": {
+            "peaks": {
+              "own": 56,
+              "attempts": 236,
+              "contacts": 64,
+              "peer": 1,
+              "motion": 29
+            },
+            "own": 56,
+            "attempts": 236,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 29
+          },
+          "mira": {
+            "peaks": {
+              "own": 53,
+              "attempts": 257,
+              "contacts": 64,
+              "peer": 1,
+              "motion": 35
+            },
+            "own": 53,
+            "attempts": 257,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 35
+          }
+        },
+        "chainStats": {
+          "aster": {
+            "capturePeak": 708,
+            "contactPeak": 112,
+            "memoryPeak": 39,
+            "recognitions": 54,
+            "accepted": 39,
+            "unqualified": 15,
+            "projectionFailures": 0,
+            "records": 39,
+            "lastRecognition": 531
+          },
+          "mira": {
+            "capturePeak": 770,
+            "contactPeak": 128,
+            "memoryPeak": 60,
+            "recognitions": 71,
+            "accepted": 60,
+            "unqualified": 11,
+            "projectionFailures": 0,
+            "records": 60,
+            "lastRecognition": 656
+          }
+        },
+        "hash": "7229df42333e150bb958826c4b1a6ba852e008dafa9449c56af5d7a9c0184a76"
+      }
+    },
+    {
+      "i": 1,
+      "status": "not-yet-run"
+    }
+  ]
+}
