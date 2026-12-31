@@ -1,0 +1,782 @@
+{
+  "checks": 22,
+  "first": {
+    "control": {
+      "t": 5676,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 94.59999999999592,
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0
+      },
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:726"
+        },
+        "score": 9.911254175938666,
+        "origin": null
+      },
+      "proposal": {
+        "reason": "eligible",
+        "mechanism": "predictive-curiosity",
+        "index": 6,
+        "gap": 1.0227139382623136,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:726"
+          },
+          "score": 8.888540237676352,
+          "origin": null
+        },
+        "proposal": {
+          "reason": "eligible",
+          "index": 6,
+          "gap": 1.0227139382623136,
+          "choice": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "score": 8.888540237676352,
+            "origin": null
+          },
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:726",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "motor": "pull",
+            "sequence": 31,
+            "at": 94.59999999999592
+          },
+          "conflict": {
+            "reason": "conflict",
+            "divergence": 0.03382207556860528,
+            "specific": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 11,
+                "scene": "valley",
+                "target": "object:723",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "motor": "pull",
+                "at": 32.29999999999945,
+                "event": 26,
+                "startedAt": 27.399999999999725,
+                "paid": 4.890266205126607,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "other": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 15,
+                "scene": "valley",
+                "target": "object:67",
+                "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                "motor": "pull",
+                "at": 48.3666666666652,
+                "event": 35,
+                "startedAt": 43.46666666666548,
+                "paid": 4.890266205126607,
+                "effect": "material-detached"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 23,
+                "scene": "valley",
+                "target": "object:66",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 69.43333333333068,
+                "event": 53,
+                "startedAt": 64.63333333333095,
+                "paid": 4.785884190580909,
+                "effect": "material-detached"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 30,
+                "scene": "valley",
+                "target": "object:721",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 89.18333333332956,
+                "event": 69,
+                "startedAt": 84.48333333332982,
+                "paid": 4.686592946956381,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "specificForecast": [
+              0.25,
+              0.25,
+              0.5
+            ],
+            "generalForecast": [
+              0.5,
+              0.16666666666666666,
+              0.3333333333333333
+            ],
+            "combined": [
+              0.375,
+              0.125,
+              0.5
+            ]
+          },
+          "baseline": {
+            "reason": "unsupported",
+            "specific": 0,
+            "other": 3
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.911254175938666,
+            "origin": null
+          }
+        },
+        "coeligible": [
+          {
+            "module": "lifetime",
+            "kind": "predictive-curiosity",
+            "index": 6
+          }
+        ],
+        "kind": "predictive-curiosity",
+        "assemblyModule": "lifetime"
+      },
+      "prior": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:67",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 35,
+          "acquiredAt": 48.3666666666652,
+          "outputTarget": "object:726",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 44,
+          "sampledAt": 56.16666666666476,
+          "ingestionId": "ingestion:3",
+          "feedbackId": "feedback:7",
+          "recognitionEvent": 70,
+          "recognizedAt": 89.33333333332955,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      ],
+      "priorOutcomes": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 4,
+          "scene": "valley",
+          "target": "object:67",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "strike",
+          "at": 10.383333333333429,
+          "event": 12,
+          "startedAt": 6.383333333333316,
+          "paid": 3.9999999999999907,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 11,
+          "scene": "valley",
+          "target": "object:723",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "pull",
+          "at": 32.29999999999945,
+          "event": 26,
+          "startedAt": 27.399999999999725,
+          "paid": 4.890266205126607,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 13,
+          "scene": "valley",
+          "target": "object:66",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 39.63333333333237,
+          "event": 31,
+          "startedAt": 37.13333333333251,
+          "paid": 2.499999999999996,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 14,
+          "scene": "valley",
+          "target": "object:67",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "grasp",
+          "at": 42.79999999999885,
+          "event": 33,
+          "startedAt": 40.299999999998995,
+          "paid": 2.499999999999996,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 15,
+          "scene": "valley",
+          "target": "object:67",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "at": 48.3666666666652,
+          "event": 35,
+          "startedAt": 43.46666666666548,
+          "paid": 4.890266205126607,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 22,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 63.96666666666432,
+          "event": 50,
+          "startedAt": 61.46666666666446,
+          "paid": 2.499999999999996,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 23,
+          "scene": "valley",
+          "target": "object:66",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 69.43333333333068,
+          "event": 53,
+          "startedAt": 64.63333333333095,
+          "paid": 4.785884190580909,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 24,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 73.93333333333042,
+          "event": 56,
+          "startedAt": 70.09999999999731,
+          "paid": 3.8287073524647273,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 26,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 80.61666666666338,
+          "event": 61,
+          "startedAt": 76.86666666666359,
+          "paid": 3.7492743575651044,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 30,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 89.18333333332956,
+          "event": 69,
+          "startedAt": 84.48333333332982,
+          "paid": 4.686592946956381,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:726"
+      },
+      "need": "understanding",
+      "selected": 0,
+      "actualMatch": true
+    },
+    "active": {
+      "t": 5676,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 94.59999999999592,
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0
+      },
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:726"
+        },
+        "score": 9.911254175938666,
+        "origin": null
+      },
+      "proposal": {
+        "reason": "eligible",
+        "mechanism": "predictive-curiosity",
+        "index": 6,
+        "gap": 1.0227139382623136,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:726"
+          },
+          "score": 8.888540237676352,
+          "origin": null
+        },
+        "proposal": {
+          "reason": "eligible",
+          "index": 6,
+          "gap": 1.0227139382623136,
+          "choice": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "score": 8.888540237676352,
+            "origin": null
+          },
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:726",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "motor": "pull",
+            "sequence": 31,
+            "at": 94.59999999999592
+          },
+          "conflict": {
+            "reason": "conflict",
+            "divergence": 0.03382207556860528,
+            "specific": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 11,
+                "scene": "valley",
+                "target": "object:723",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "motor": "pull",
+                "at": 32.29999999999945,
+                "event": 26,
+                "startedAt": 27.399999999999725,
+                "paid": 4.890266205126607,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "other": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 15,
+                "scene": "valley",
+                "target": "object:67",
+                "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                "motor": "pull",
+                "at": 48.3666666666652,
+                "event": 35,
+                "startedAt": 43.46666666666548,
+                "paid": 4.890266205126607,
+                "effect": "material-detached"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 23,
+                "scene": "valley",
+                "target": "object:66",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 69.43333333333068,
+                "event": 53,
+                "startedAt": 64.63333333333095,
+                "paid": 4.785884190580909,
+                "effect": "material-detached"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 30,
+                "scene": "valley",
+                "target": "object:721",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 89.18333333332956,
+                "event": 69,
+                "startedAt": 84.48333333332982,
+                "paid": 4.686592946956381,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "specificForecast": [
+              0.25,
+              0.25,
+              0.5
+            ],
+            "generalForecast": [
+              0.5,
+              0.16666666666666666,
+              0.3333333333333333
+            ],
+            "combined": [
+              0.375,
+              0.125,
+              0.5
+            ]
+          },
+          "baseline": {
+            "reason": "unsupported",
+            "specific": 0,
+            "other": 3
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.911254175938666,
+            "origin": null
+          }
+        },
+        "coeligible": [
+          {
+            "module": "lifetime",
+            "kind": "predictive-curiosity",
+            "index": 6
+          }
+        ],
+        "kind": "predictive-curiosity",
+        "assemblyModule": "lifetime"
+      },
+      "prior": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:67",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 35,
+          "acquiredAt": 48.3666666666652,
+          "outputTarget": "object:726",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 44,
+          "sampledAt": 56.16666666666476,
+          "ingestionId": "ingestion:3",
+          "feedbackId": "feedback:7",
+          "recognitionEvent": 70,
+          "recognizedAt": 89.33333333332955,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      ],
+      "priorOutcomes": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 4,
+          "scene": "valley",
+          "target": "object:67",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "strike",
+          "at": 10.383333333333429,
+          "event": 12,
+          "startedAt": 6.383333333333316,
+          "paid": 3.9999999999999907,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 11,
+          "scene": "valley",
+          "target": "object:723",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "pull",
+          "at": 32.29999999999945,
+          "event": 26,
+          "startedAt": 27.399999999999725,
+          "paid": 4.890266205126607,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 13,
+          "scene": "valley",
+          "target": "object:66",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 39.63333333333237,
+          "event": 31,
+          "startedAt": 37.13333333333251,
+          "paid": 2.499999999999996,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 14,
+          "scene": "valley",
+          "target": "object:67",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "grasp",
+          "at": 42.79999999999885,
+          "event": 33,
+          "startedAt": 40.299999999998995,
+          "paid": 2.499999999999996,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 15,
+          "scene": "valley",
+          "target": "object:67",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "at": 48.3666666666652,
+          "event": 35,
+          "startedAt": 43.46666666666548,
+          "paid": 4.890266205126607,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 22,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 63.96666666666432,
+          "event": 50,
+          "startedAt": 61.46666666666446,
+          "paid": 2.499999999999996,
+          "effect": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 23,
+          "scene": "valley",
+          "target": "object:66",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 69.43333333333068,
+          "event": 53,
+          "startedAt": 64.63333333333095,
+          "paid": 4.785884190580909,
+          "effect": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 24,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 73.93333333333042,
+          "event": 56,
+          "startedAt": 70.09999999999731,
+          "paid": 3.8287073524647273,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 26,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 80.61666666666338,
+          "event": 61,
+          "startedAt": 76.86666666666359,
+          "paid": 3.7492743575651044,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 30,
+          "scene": "valley",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 89.18333333332956,
+          "event": 69,
+          "startedAt": 84.48333333332982,
+          "paid": 4.686592946956381,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:726"
+      },
+      "need": "understanding",
+      "selected": 6,
+      "actualMatch": true
+    },
+    "before": {
+      "effect": "unknown",
+      "certified": null,
+      "code": "HELD_BY_ANOTHER",
+      "duration": 3.6737153555403674,
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 34
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "strike",
+          "targetId": "object:726"
+        },
+        "result": {
+          "ok": false,
+          "code": "HELD_BY_ANOTHER",
+          "durationSeconds": 3.6737153555403674
+        },
+        "eventId": 78,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -11117.157548260975,
+            "y": -6799.992158666323
+          },
+          "at": 98.28333333332904,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 102
+      }
+    },
+    "after": {
+      "effect": "unknown",
+      "certified": null,
+      "code": "OBJECT_GONE",
+      "duration": 4.686592946956381,
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 34
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "pull",
+          "targetId": "object:726"
+        },
+        "result": {
+          "ok": false,
+          "code": "OBJECT_GONE",
+          "durationSeconds": 4.686592946956381
+        },
+        "eventId": 78,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -11117.157548260975,
+            "y": -6799.992158666323
+          },
+          "at": 99.29999999999565,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 102
+      }
+    }
+  },
+  "later": [],
+  "activeProposals": 2,
+  "trajectoryHash": "3070c1e799cf3419815f810da357a0126ae6d4e80c452833b61a1b3cf51276b5"
+}

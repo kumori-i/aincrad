@@ -139,3 +139,4 @@ cp "$here/"{PROTOCOL.md,predictive-run.mjs,unified-panel.json,freeze.sha256,audi
 sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 node predictive-run.mjs 0 unified-shadow unified 240 predictive-active
 node audit-predictive.mjs
+cmp predictive-fresh-results.json "$here/predictive-fresh-results.json"
