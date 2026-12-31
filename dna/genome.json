@@ -618,15 +618,32 @@
     },
     {
       "id": "affective-regulation",
-      "status": "planned",
-      "implementation": [],
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/functional-appraisal.mjs",
+        "docs/research/bottom-up-2026-12-31-functional-appraisal/audit-appraisal.mjs"
+      ],
       "requires": [
         "body",
         "senses",
         "experience"
       ],
-      "capabilities": [],
-      "scope": "Functional internal states affecting decisions; no subjective emotion claim."
+      "capabilities": [
+        "functional-appraisal"
+      ],
+      "scope": "Four separate authored leaky internal state channels updated by exact own evidence; eight mixed relief/concern cases replayed. Read-only diagnostic; no choice effects, emotional experience claim, neural weights, or default installation.",
+      "entry": "dna/experimental/functional-appraisal.mjs",
+      "factory": "createFunctionalAppraisal",
+      "parameters": {
+        "gain": 0.5,
+        "identityLimit": 128,
+        "halfLives": {
+          "predictionSurprise": 20,
+          "controlDiscrepancy": 15,
+          "bodilyRelief": 60,
+          "bodilyConcern": 60
+        }
+      }
     },
     {
       "id": "developmental-neural-system",

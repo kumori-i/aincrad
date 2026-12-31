@@ -1,0 +1,1019 @@
+{
+  "checks": 26310,
+  "runs": [
+    {
+      "cohort": "long-site0",
+      "mode": "unified-active",
+      "agencyInput": "verified-onsets",
+      "stats": {
+        "certified-forecast": 134,
+        "unknown-forecast": 190,
+        "received:predictionSurprise": 134,
+        "received:bodilyRelief": 53,
+        "deduplicated:bodilyRelief": 36,
+        "received:controlDiscrepancy": 11
+      },
+      "peaks": {
+        "predictionSurprise": 0.7335584065213375,
+        "controlDiscrepancy": 0.6288463099482957,
+        "bodilyRelief": 0.9483592167628287,
+        "bodilyConcern": 0
+      },
+      "coexisting": [],
+      "scopeCount": 2,
+      "eventHash": "eccd7b58d29a9f26d7010b9a5a5f0d351f36c65e57bbf7676a33ccaa6eef4c70",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:5",
+          "at": 7.483333333333312,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 5,
+            "predictionAt": 2.4833333333333294,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:9",
+          "at": 14.550000000000303,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 9,
+            "predictionAt": 10.550000000000104,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.5072829813997981,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:985",
+          "at": 1631.0833333321787,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 985,
+            "predictionAt": 1628.866666665514,
+            "effect": "observed-nondetachment",
+            "probability": 0.9166666666666666
+          },
+          "after": {
+            "predictionSurprise": 0.045449763141827436,
+            "controlDiscrepancy": 2.734520875657061e-20,
+            "bodilyRelief": 0.00023013916373160014,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:975",
+          "at": 1639.3666666655045,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 975,
+            "predictionAt": 1637.1333333321732,
+            "effect": "observed-nondetachment",
+            "probability": 0.9411764705882352
+          },
+          "after": {
+            "predictionSurprise": 0.045496181764066126,
+            "controlDiscrepancy": 1.2934980046706406e-16,
+            "bodilyRelief": 0.014306758469508666,
+            "bodilyConcern": 0
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "long-site0",
+      "mode": "unified-shadow",
+      "agencyInput": "verified-onsets",
+      "stats": {
+        "certified-forecast": 129,
+        "unknown-forecast": 209,
+        "received:predictionSurprise": 129,
+        "received:bodilyRelief": 64,
+        "deduplicated:bodilyRelief": 47,
+        "received:controlDiscrepancy": 7
+      },
+      "peaks": {
+        "predictionSurprise": 0.7335584065213375,
+        "controlDiscrepancy": 0.5493181578677974,
+        "bodilyRelief": 0.9675256731298383,
+        "bodilyConcern": 0
+      },
+      "coexisting": [],
+      "scopeCount": 2,
+      "eventHash": "82b1d6fb5d892aa2bfe5b7b0462a40cd3258e80024386f6db143b3f39b5e90d9",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:5",
+          "at": 7.483333333333312,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 5,
+            "predictionAt": 2.4833333333333294,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:9",
+          "at": 14.550000000000303,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 9,
+            "predictionAt": 10.550000000000104,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.5072829813997981,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:1045",
+          "at": 1675.6333333321381,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 1045,
+            "predictionAt": 1673.4166666654735,
+            "effect": "observed-nondetachment",
+            "probability": 0.9375
+          },
+          "after": {
+            "predictionSurprise": 0.031549762346876065,
+            "controlDiscrepancy": 1.515792632539965e-19,
+            "bodilyRelief": 0.004994005235756203,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:1064",
+          "at": 1695.4999999987867,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 1064,
+            "predictionAt": 1693.283333332122,
+            "effect": "observed-nondetachment",
+            "probability": 0.9375
+          },
+          "after": {
+            "predictionSurprise": 0.046602696996562706,
+            "controlDiscrepancy": 6.052604361920719e-20,
+            "bodilyRelief": 0.003969854750078668,
+            "bodilyConcern": 0
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-active",
+      "agencyInput": "verified-onsets",
+      "stats": {
+        "certified-forecast": 80,
+        "unknown-forecast": 5,
+        "received:predictionSurprise": 80,
+        "received:controlDiscrepancy": 26,
+        "received:bodilyRelief": 22,
+        "deduplicated:bodilyRelief": 14
+      },
+      "peaks": {
+        "predictionSurprise": 0.765357987897014,
+        "controlDiscrepancy": 0.6707635876021445,
+        "bodilyRelief": 0.9424323978795612,
+        "bodilyConcern": 0
+      },
+      "coexisting": [],
+      "scopeCount": 2,
+      "eventHash": "666aad02c34f9c09ffcbf142df7d7dc0efd3e28f52f18909f482e571e5735e10",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:8",
+          "at": 8.91666666666669,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 8,
+            "predictionAt": 4.9166666666666545,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:12",
+          "at": 15.216666666667003,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 12,
+            "predictionAt": 10.216666666666754,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.5119668868318096,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "ingestion:ingestion:92",
+          "at": 925.7666666661534,
+          "channel": "bodilyRelief",
+          "proof": {
+            "ingestion": "ingestion:92",
+            "recognitionEvent": 629,
+            "effect": "sustained",
+            "pain": "none"
+          },
+          "after": {
+            "predictionSurprise": 0.031285020609504895,
+            "controlDiscrepancy": 0.1272955765153854,
+            "bodilyRelief": 0.6500417306903705,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "episode:11",
+          "at": 956.5,
+          "channel": "controlDiscrepancy",
+          "proof": {
+            "observedAt": 57390,
+            "initialNet": 8.07830605669406,
+            "windowHash": "a07ab71f1ab655f8a891dad2571a6e56c29402823ffe6c508392b1e69a52bc26"
+          },
+          "after": {
+            "predictionSurprise": 0.010783349599566228,
+            "controlDiscrepancy": 0.5153817696504716,
+            "bodilyRelief": 0.4557713109912445,
+            "bodilyConcern": 0
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-shadow",
+      "agencyInput": "verified-onsets",
+      "stats": {
+        "certified-forecast": 90,
+        "unknown-forecast": 2,
+        "received:predictionSurprise": 90,
+        "received:controlDiscrepancy": 16,
+        "received:bodilyRelief": 30,
+        "deduplicated:bodilyRelief": 17
+      },
+      "peaks": {
+        "predictionSurprise": 0.765357987897014,
+        "controlDiscrepancy": 0.7444172809089384,
+        "bodilyRelief": 0.9434195237905607,
+        "bodilyConcern": 0
+      },
+      "coexisting": [],
+      "scopeCount": 2,
+      "eventHash": "7cf1cf35bc4d0615def5655b959199b21aa0d056465ab2621d058d39bcaccf31",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:8",
+          "at": 8.91666666666669,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 8,
+            "predictionAt": 4.9166666666666545,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:12",
+          "at": 15.216666666667003,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 12,
+            "predictionAt": 10.216666666666754,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.5119668868318096,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:540",
+          "at": 950.9333333327971,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 540,
+            "predictionAt": 948.7499999994658,
+            "effect": "custody-acquired",
+            "probability": 0.6428571428571429
+          },
+          "after": {
+            "predictionSurprise": 0.37148099055387185,
+            "controlDiscrepancy": 0.0886610988583009,
+            "bodilyRelief": 0.6769671837465976,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:544",
+          "at": 958.78333333279,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 544,
+            "predictionAt": 955.9833333327925,
+            "effect": "observed-nondetachment",
+            "probability": 0.9464285714285714
+          },
+          "after": {
+            "predictionSurprise": 0.3022027482145772,
+            "controlDiscrepancy": 0.06168706088676251,
+            "bodilyRelief": 0.6182766695091273,
+            "bodilyConcern": 0
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "sparse-site0",
+      "mode": "unified-shadow",
+      "agencyInput": "verified-onsets",
+      "stats": {
+        "certified-forecast": 17,
+        "received:predictionSurprise": 17,
+        "received:bodilyRelief": 1
+      },
+      "peaks": {
+        "predictionSurprise": 0.6942814834325101,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.5,
+        "bodilyConcern": 0
+      },
+      "coexisting": [],
+      "scopeCount": 2,
+      "eventHash": "7abf75b3edb5d66a746798f40acd5f02193f94506c3f52a3125a393b6166b3da",
+      "first": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:9",
+          "at": 6.16666666666665,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 9,
+            "predictionAt": 3.6666666666666585,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:5",
+          "at": 6.483333333333316,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 5,
+            "predictionAt": 2.4833333333333294,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:323",
+          "at": 424.9333333332755,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 323,
+            "predictionAt": 420.1333333332799,
+            "effect": "observed-nondetachment",
+            "probability": 0.4375
+          },
+          "after": {
+            "predictionSurprise": 0.5042622394697114,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:376",
+          "at": 489.7999999998832,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 376,
+            "predictionAt": 487.3499999998854,
+            "effect": "custody-acquired",
+            "probability": 0.4375
+          },
+          "after": {
+            "predictionSurprise": 0.3195231040999421,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "sparse-site1",
+      "mode": "unified-shadow",
+      "agencyInput": "verified-onsets",
+      "stats": {
+        "certified-forecast": 10,
+        "unknown-forecast": 3,
+        "received:predictionSurprise": 10,
+        "received:bodilyRelief": 1
+      },
+      "peaks": {
+        "predictionSurprise": 0.6974664391929845,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.5,
+        "bodilyConcern": 0
+      },
+      "coexisting": [],
+      "scopeCount": 2,
+      "eventHash": "0f8b17c5bd6c257a6133fd4e81aef3b297d460896c6f9cb087368de5de416c50",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:7",
+          "at": 7.14999999999998,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 7,
+            "predictionAt": 3.1499999999999937,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:11",
+          "at": 10.266666666666756,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 11,
+            "predictionAt": 6.26666666666665,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:33",
+          "at": 48.59999999999852,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 33,
+            "predictionAt": 44.68333333333208,
+            "effect": "observed-nondetachment",
+            "probability": 0.5
+          },
+          "after": {
+            "predictionSurprise": 0.5830040085149784,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "ingestion:ingestion:1",
+          "at": 307.65000000004886,
+          "channel": "bodilyRelief",
+          "proof": {
+            "ingestion": "ingestion:1",
+            "recognitionEvent": 268,
+            "effect": "water relief",
+            "pain": "none"
+          },
+          "after": {
+            "predictionSurprise": 0.0000830513054198335,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.5,
+            "bodilyConcern": 0
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "body-variant-apple",
+      "mode": "unified-shadow",
+      "agencyInput": "not-audited-omitted",
+      "stats": {
+        "certified-forecast": 105,
+        "unknown-forecast": 12,
+        "received:predictionSurprise": 105,
+        "received:bodilyRelief": 22,
+        "deduplicated:bodilyRelief": 20,
+        "received:bodilyConcern": 5,
+        "own-coexisting-relief-concern": 5
+      },
+      "peaks": {
+        "predictionSurprise": 0.7335584065213375,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.911132803381136,
+        "bodilyConcern": 0.8112495626650668
+      },
+      "coexisting": [
+        {
+          "actor": "mira",
+          "at": 113.18333333332819,
+          "ingestion": "ingestion:ingestion:1",
+          "after": {
+            "predictionSurprise": 0.49966505937702876,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.6043563280356841,
+            "bodilyConcern": 0.5
+          },
+          "proof": {
+            "ingestion": "ingestion:1",
+            "recognitionEvent": 85,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        },
+        {
+          "actor": "mira",
+          "at": 121.7833333333277,
+          "ingestion": "ingestion:ingestion:3",
+          "after": {
+            "predictionSurprise": 0.5014015870394626,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.5471991840568996,
+            "bodilyConcern": 0.7263561903270872
+          },
+          "proof": {
+            "ingestion": "ingestion:3",
+            "recognitionEvent": 92,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 388.516666666642,
+          "ingestion": "ingestion:ingestion:19",
+          "after": {
+            "predictionSurprise": 0.14247240603034605,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.6273776963122553,
+            "bodilyConcern": 0.5
+          },
+          "proof": {
+            "ingestion": "ingestion:19",
+            "recognitionEvent": 295,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 434.2999999999337,
+          "ingestion": "ingestion:ingestion:25",
+          "after": {
+            "predictionSurprise": 0.39881094450168547,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.8210669394426814,
+            "bodilyConcern": 0.6473117531602866
+          },
+          "proof": {
+            "ingestion": "ingestion:25",
+            "recognitionEvent": 337,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 437.68333333326393,
+          "ingestion": "ingestion:ingestion:26",
+          "after": {
+            "predictionSurprise": 0.3546850041230834,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.7895939617119815,
+            "bodilyConcern": 0.8112495626650668
+          },
+          "proof": {
+            "ingestion": "ingestion:26",
+            "recognitionEvent": 342,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        }
+      ],
+      "scopeCount": 2,
+      "eventHash": "8fd1eae17cbe1e995f0caa772df6a02b67e445583d69cbbdf0acf6a4604db51d",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:5",
+          "at": 7.483333333333312,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 5,
+            "predictionAt": 2.4833333333333294,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:9",
+          "at": 14.550000000000303,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 9,
+            "predictionAt": 10.550000000000104,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.5072829813997981,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:374",
+          "at": 475.7166666665627,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 374,
+            "predictionAt": 471.66666666656636,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.42073905148664315,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.44208839760088614,
+            "bodilyConcern": 0.012173266939765037
+          }
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "ingestion:ingestion:14",
+          "at": 477.23333333322796,
+          "channel": "bodilyRelief",
+          "proof": {
+            "ingestion": "ingestion:14",
+            "recognitionEvent": 368,
+            "effect": "sustained",
+            "pain": "none"
+          },
+          "after": {
+            "predictionSurprise": 0.09006499115740965,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.827947242355056,
+            "bodilyConcern": 0.5137188916332774
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "body-variant-berry",
+      "mode": "unified-shadow",
+      "agencyInput": "not-audited-omitted",
+      "stats": {
+        "certified-forecast": 84,
+        "unknown-forecast": 6,
+        "received:predictionSurprise": 84,
+        "received:bodilyRelief": 32,
+        "deduplicated:bodilyRelief": 29,
+        "received:bodilyConcern": 3,
+        "own-coexisting-relief-concern": 3
+      },
+      "peaks": {
+        "predictionSurprise": 0.7335584065213375,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0.9629283319649659,
+        "bodilyConcern": 0.7305346567765156
+      },
+      "coexisting": [
+        {
+          "actor": "mira",
+          "at": 167.2833333333586,
+          "ingestion": "ingestion:ingestion:9",
+          "after": {
+            "predictionSurprise": 0.40897182622280237,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.7145182147048634,
+            "bodilyConcern": 0.5
+          },
+          "proof": {
+            "ingestion": "ingestion:9",
+            "recognitionEvent": 122,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        },
+        {
+          "actor": "mira",
+          "at": 174.30000000003085,
+          "ingestion": "ingestion:ingestion:10",
+          "after": {
+            "predictionSurprise": 0.4755320250015903,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.8116672309537338,
+            "bodilyConcern": 0.7305346567765156
+          },
+          "proof": {
+            "ingestion": "ingestion:10",
+            "recognitionEvent": 128,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        },
+        {
+          "actor": "mira",
+          "at": 217.66666666673203,
+          "ingestion": "ingestion:ingestion:19",
+          "after": {
+            "predictionSurprise": 0.10579043335529549,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.6921211232208536,
+            "bodilyConcern": 0.7213263066427644
+          },
+          "proof": {
+            "ingestion": "ingestion:19",
+            "recognitionEvent": 156,
+            "effect": "discomfort",
+            "pain": "aching"
+          }
+        }
+      ],
+      "scopeCount": 2,
+      "eventHash": "407c011110e70cb70ab70a496b4ec06bd39e798a178615dee4190c3dfa6d5363",
+      "first": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:5",
+          "at": 7.483333333333312,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 5,
+            "predictionAt": 2.4833333333333294,
+            "effect": "material-detached",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.33333333333333337,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:9",
+          "at": 14.550000000000303,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 9,
+            "predictionAt": 10.550000000000104,
+            "effect": "observed-nondetachment",
+            "probability": 0.3333333333333333
+          },
+          "after": {
+            "predictionSurprise": 0.5072829813997981,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0,
+            "bodilyConcern": 0
+          }
+        }
+      ],
+      "last": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:383",
+          "at": 463.63333333324033,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 383,
+            "predictionAt": 460.6166666665764,
+            "effect": "observed-nondetachment",
+            "probability": 0.9
+          },
+          "after": {
+            "predictionSurprise": 0.435255300314523,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.5605095564080658,
+            "bodilyConcern": 0.042080028742387456
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": "contact:385",
+          "at": 468.29999999990275,
+          "channel": "predictionSurprise",
+          "proof": {
+            "event": 385,
+            "predictionAt": 464.2999999999064,
+            "effect": "observed-nondetachment",
+            "probability": 0.7083333333333334
+          },
+          "after": {
+            "predictionSurprise": 0.4620948544771728,
+            "controlDiscrepancy": 0,
+            "bodilyRelief": 0.5310917772298627,
+            "bodilyConcern": 0.03987150084272258
+          }
+        }
+      ]
+    }
+  ]
+}

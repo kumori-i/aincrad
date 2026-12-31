@@ -9,7 +9,7 @@
     "./experimental": "./experimental.mjs"
   },
   "scripts": {
-    "test": "node tests/core.mjs && node tests/index.mjs && node tests/genome.mjs && node tests/feature-predictor.mjs && node tests/selective-feature.mjs && node tests/body-chain.mjs && node tests/body-relevance.mjs && node tests/predictive-change.mjs && node tests/unified-arbitration.mjs && node tests/developmental-genome.mjs && node tests/agency-displacement.mjs && node tests/experimental.mjs && node tests/parity.mjs && node tests/dependency.mjs && node tests/dependency-parity.mjs",
+    "test": "node tests/core.mjs && node tests/index.mjs && node tests/genome.mjs && node tests/feature-predictor.mjs && node tests/selective-feature.mjs && node tests/body-chain.mjs && node tests/body-relevance.mjs && node tests/predictive-change.mjs && node tests/unified-arbitration.mjs && node tests/developmental-genome.mjs && node tests/agency-displacement.mjs && node tests/functional-appraisal.mjs && node tests/experimental.mjs && node tests/parity.mjs && node tests/dependency.mjs && node tests/dependency-parity.mjs",
     "test:experimental": "node tests/experimental.mjs",
     "test:dependency": "node tests/dependency.mjs && node tests/dependency-parity.mjs"
   },

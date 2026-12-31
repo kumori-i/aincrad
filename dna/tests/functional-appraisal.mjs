@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createFunctionalAppraisal as make,APPRAISAL_RULES as rules} from '../experimental.mjs';
+const manifest=JSON.parse(readFileSync(new URL('../genome.json',import.meta.url)));a.deepEqual(manifest.modules.find(m=>m.id==='affective-regulation').parameters,rules);a.deepEqual(readFileSync(new URL('../experimental/functional-appraisal.mjs',import.meta.url)),readFileSync(new URL('../../docs/research/bottom-up-2026-12-31-functional-appraisal/functional-appraisal.mjs',import.meta.url)));
+const s={actor:'a',session:'s',epoch:0,scene:'v'},m=make(s,(_,r)=>r),r=(channel,identity,at,strength=1,add={})=>({...s,channel,identity,at,strength,...add});
+a.deepEqual(m.inspect(0),{predictionSurprise:0,controlDiscrepancy:0,bodilyRelief:0,bodilyConcern:0});a.equal(m.receive(r('bodilyRelief','i',1)).after.bodilyRelief,.5);
+a.equal(m.receive(r('bodilyRelief','i',2)),null);let x=m.receive(r('bodilyConcern','i',31));a.equal(x.after.bodilyConcern,.5);a(x.after.bodilyRelief>0&&x.after.bodilyRelief<.5);a.equal(x.after.predictionSurprise,0);
+a.equal(m.receive(r('controlDiscrepancy','e',31)).after.controlDiscrepancy,.5);a.equal(m.inspect(46).controlDiscrepancy,.25);
+a.equal(m.receive(r('predictionSurprise','x',31,.2)).after.predictionSurprise,.1);
+for(const patch of [{actor:'b'},{session:'t'},{epoch:1},{scene:'w'},{at:30},{channel:'bad'},{strength:1.1},{strength:-1}])a.equal(m.receive(r('bodilyConcern','f',40,1,patch)),null);
+let copy=m.inspect(40);copy.bodilyConcern=0;a(m.inspect(40).bodilyConcern>0);
+for(let i=0;i<200;i++)a(m.receive(r('bodilyRelief','new'+i,40+i)));a.equal(m.stats().deduplicatedIdentities,rules.identityLimit);a(m.inspect(240).bodilyRelief<=1);
+m.close();a.equal(m.inspect(240),null);a.equal(m.receive(r('bodilyConcern','new',240)),null);
+console.log('Independent channels, coexisting relief/concern, bounded saturation/decay, scope, event identity and retirement guards passed');
