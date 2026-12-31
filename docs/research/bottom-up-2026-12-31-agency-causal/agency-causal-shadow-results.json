@@ -1,0 +1,179 @@
+{
+  "checks": 30,
+  "shadowParity": true,
+  "shadowHash": "12b050c9344dfd1cab3a3d8878180f59e322495584772b517f937b567a6e238d",
+  "shadowOnsets": 9,
+  "shadowOffers": [
+    {
+      "t": 45920,
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:741"
+        },
+        "score": 4.114085929701105,
+        "origin": null
+      },
+      "offer": {
+        "reason": "eligible",
+        "signal": {
+          "session": "capture-1",
+          "id": 2,
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 45435,
+          "observedAt": 45495,
+          "end": 45495,
+          "firstPosition": {
+            "x": 323.7408632044448,
+            "y": -1765.9616698796767
+          },
+          "detectedPosition": {
+            "x": 339.0747948029197,
+            "y": -1781.2956014781446
+          },
+          "initialNet": 21.6854540310596,
+          "initialPath": 21.6854540310596,
+          "initialIntervals": 4,
+          "provenance": "own-observed-discrepancy",
+          "cause": "unknown"
+        },
+        "index": 4,
+        "gap": 1.325783838096009,
+        "choice": {
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 400,
+              "y": -2000
+            }
+          },
+          "score": 2.788302091605096,
+          "origin": {
+            "objectId": "object:740",
+            "scene": "valley",
+            "position": {
+              "x": 400.008894033745,
+              "y": -1997.392844629853
+            },
+            "observedAt": 765.2999999996326
+          }
+        }
+      },
+      "activation": "shadow",
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 47885,
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:741"
+        },
+        "score": 2.7419602106480547,
+        "origin": null
+      },
+      "offer": {
+        "reason": "eligible",
+        "signal": {
+          "session": "capture-1",
+          "id": 3,
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 47655,
+          "observedAt": 47715,
+          "end": 47715,
+          "firstPosition": {
+            "x": 223.9052635877011,
+            "y": -1650.5044981288713
+          },
+          "detectedPosition": {
+            "x": 243.6132353837116,
+            "y": -1670.2124699248814
+          },
+          "initialNet": 27.87128100078417,
+          "initialPath": 27.87128100078417,
+          "initialIntervals": 4,
+          "provenance": "own-observed-discrepancy",
+          "cause": "unknown"
+        },
+        "index": 4,
+        "gap": 0.28357179787625064,
+        "choice": {
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 400,
+              "y": -2000
+            }
+          },
+          "score": 2.458388412771804,
+          "origin": {
+            "objectId": "object:740",
+            "scene": "valley",
+            "position": {
+              "x": 400.008894033745,
+              "y": -1997.392844629853
+            },
+            "observedAt": 797.8333333329364
+          }
+        }
+      },
+      "activation": "shadow",
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:741"
+      }
+    }
+  ],
+  "activeStatus": "not-run"
+}
