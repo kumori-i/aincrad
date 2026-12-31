@@ -1,0 +1,121 @@
+{
+  "checks": 37,
+  "withheldPrefixExact": true,
+  "first": null,
+  "active": {
+    "counts": {
+      "menus": 220,
+      "reason:incumbent-not-warned": 220,
+      "actualPlannedPath": 126,
+      "recoveryOrOtherOverride": 94
+    },
+    "byActor": {
+      "aster": {
+        "menus": 115,
+        "reason:incumbent-not-warned": 115,
+        "actualPlannedPath": 68,
+        "recoveryOrOtherOverride": 47
+      },
+      "mira": {
+        "menus": 105,
+        "reason:incumbent-not-warned": 105,
+        "actualPlannedPath": 58,
+        "recoveryOrOtherOverride": 47
+      }
+    },
+    "componentCounts": {
+      "passed": 546,
+      "blocked": 98
+    },
+    "distinct": {
+      "exactComponents": 626,
+      "uniqueBlocked": 97,
+      "repeatedBlocked": 1,
+      "repeatedBlockedWithPass": 0
+    },
+    "diagnostics": {},
+    "outcomes": {
+      "inspect_object:OBJECT_OBSERVED": 9,
+      "move:ARRIVED": 122,
+      "strike:object_struck": 4,
+      "catch:fish_unavailable": 2,
+      "grasp:object_still_attached": 4,
+      "pull:piece_detached": 5,
+      "release:object_released": 2,
+      "grasp:object_held": 2,
+      "pull:HELD_BY_ANOTHER": 1,
+      "strike:HELD_BY_ANOTHER": 2,
+      "grasp:HELD_BY_ANOTHER": 1,
+      "pull:nothing_detached": 1,
+      "move:ROUTE_BLOCKED": 98
+    },
+    "needs": {
+      "aster:understanding": 15,
+      "mira:understanding": 19,
+      "aster:water": 115,
+      "mira:water": 105
+    },
+    "proposals": [],
+    "routeRecordCount": 126,
+    "optionalMenus": 33,
+    "hash": "bf1ec0208bd91b2ef4ec2ab797384bcfa53ab26bfe2d451b29fb57c41f3103ae"
+  },
+  "withheld": {
+    "counts": {
+      "menus": 220,
+      "reason:incumbent-not-warned": 220,
+      "actualPlannedPath": 126,
+      "recoveryOrOtherOverride": 94
+    },
+    "byActor": {
+      "aster": {
+        "menus": 115,
+        "reason:incumbent-not-warned": 115,
+        "actualPlannedPath": 68,
+        "recoveryOrOtherOverride": 47
+      },
+      "mira": {
+        "menus": 105,
+        "reason:incumbent-not-warned": 105,
+        "actualPlannedPath": 58,
+        "recoveryOrOtherOverride": 47
+      }
+    },
+    "componentCounts": {
+      "passed": 546,
+      "blocked": 98
+    },
+    "distinct": {
+      "exactComponents": 626,
+      "uniqueBlocked": 97,
+      "repeatedBlocked": 1,
+      "repeatedBlockedWithPass": 0
+    },
+    "diagnostics": {},
+    "outcomes": {
+      "inspect_object:OBJECT_OBSERVED": 9,
+      "move:ARRIVED": 122,
+      "strike:object_struck": 4,
+      "catch:fish_unavailable": 2,
+      "grasp:object_still_attached": 4,
+      "pull:piece_detached": 5,
+      "release:object_released": 2,
+      "grasp:object_held": 2,
+      "pull:HELD_BY_ANOTHER": 1,
+      "strike:HELD_BY_ANOTHER": 2,
+      "grasp:HELD_BY_ANOTHER": 1,
+      "pull:nothing_detached": 1,
+      "move:ROUTE_BLOCKED": 98
+    },
+    "needs": {
+      "aster:understanding": 15,
+      "mira:understanding": 19,
+      "aster:water": 115,
+      "mira:water": 105
+    },
+    "proposals": [],
+    "routeRecordCount": 126,
+    "optionalMenus": 33,
+    "hash": "bf1ec0208bd91b2ef4ec2ab797384bcfa53ab26bfe2d451b29fb57c41f3103ae"
+  }
+}

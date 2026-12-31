@@ -495,6 +495,32 @@
       "scope": "Personally experienced contextual route-outcome warning; native alternative survey endpoint experiment negative because different endpoints shared physical blocked waypoint. No default activation; next component evidence."
     },
     {
+      "id": "route-component-evidence",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-route-components/route-component-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-route-components/native-component-port.mjs",
+        "docs/research/bottom-up-2026-12-31-route-components/component-preference.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "capabilities": [
+        "route-component-evidence"
+      ],
+      "parameters": {
+        "limit": 128,
+        "maxAgeSeconds": 180,
+        "minimumFailures": 2,
+        "entryRadius": 40,
+        "minimumLength": 6
+      },
+      "scope": "Verified personally experienced directed path component acquisition and revision; no qualifying path warning in 360s matched calibration. Native local obstacle memory already reduces exact repeats. No default activation or causal improvement."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],

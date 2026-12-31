@@ -1,0 +1,15 @@
+--- a/src/cognition.js
++++ b/src/cognition.js
+@@ -164,10 +164,10 @@
+   const reports=reportedHints?c.beliefs.filter(b=>legacyCommunication(npc)&&b.source==='reported'&&b.status==='unverified'&&b.position&&b.available!==false):[];
+   const candidates=Object.values(cells).filter(cell=>cell.walkable&&distance(cell,npc.position)>140&&distance(cell,npc.position)<900&&(npc.scene!=='valley'||distance(cell,bounds.home)<bounds.radius)).map(cell=>{let unknown=0;const [x,y]=cell.key.split(',').map(Number);for(let dy=-3;dy<=3;dy++)for(let dx=-3;dx<=3;dx++)if(dx*dx+dy*dy<=9&&!cells[`${x+dx},${y+dy}`])unknown++;const reportProgress=reports.reduce((value,report)=>Math.max(value,(distance(npc.position,report.position)-distance(cell,report.position))*.02),0);return {cell,unknown,score:unknown+reportProgress+(cell.terrain==='trail'?3:0)-(cell.visits||0)*4-(npc.memory.exploration.recentTargets.includes(`${npc.scene}:${cell.key}`)?15:0)};}).sort((a,b)=>b.score-a.score);
+   const eligible=[];
+-  for(const candidate of candidates.slice(0,24)){if(!candidate.unknown)continue;const out=knownRoute(cells,npc.position,candidate.cell,30,edges,npc.elapsed,npc.navigationAnchor),back=knownRoute(cells,candidate.cell,npc.position,30,edges,npc.elapsed);if(!out||!back)continue;const seconds=routeSeconds(npc,out)+routeSeconds({...npc,position:candidate.cell},back);if(seconds>18)continue;const result={target:{x:candidate.cell.x,y:candidate.cell.y},unknown:candidate.unknown,travelSeconds:Math.ceil(seconds),returnRoute:back};if(typeof chooseFrontier!=='function')return result;eligible.push({...result,score:candidate.score});}
++  for(const candidate of candidates.slice(0,24)){if(!candidate.unknown)continue;const out=knownRoute(cells,npc.position,candidate.cell,30,edges,npc.elapsed,npc.navigationAnchor),back=knownRoute(cells,candidate.cell,npc.position,30,edges,npc.elapsed);if(!out||!back)continue;const seconds=routeSeconds(npc,out)+routeSeconds({...npc,position:candidate.cell},back);if(seconds>18)continue;const result={target:{x:candidate.cell.x,y:candidate.cell.y},unknown:candidate.unknown,travelSeconds:Math.ceil(seconds),returnRoute:back};if(typeof chooseFrontier!=='function')return result;eligible.push({...result,score:candidate.score,outPath:out});}
+   if(!eligible.length)return null;
+   const index=chooseFrontier(structuredClone(eligible)),selected=Number.isInteger(index)&&index>=0&&index<eligible.length?eligible[index]:eligible[0];
+-  const {score,...result}=selected;return result;
++  const {score,outPath,...result}=selected;return result;
+ }
+ export function localPlan(npc){
+   if(npc.mode==='discovery')return null;
