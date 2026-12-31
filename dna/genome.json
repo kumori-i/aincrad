@@ -182,6 +182,23 @@
       ]
     },
     {
+      "id": "decision-arbitration",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-native-arbitration/arbitrate.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "native-decision-arbitration"
+      ],
+      "scope": "Coordinate conflicting evidence and motivational proposals in one bounded optional native choice; selected diagnostic only."
+    },
+    {
       "id": "peer-observation",
       "status": "research-only",
       "implementation": [

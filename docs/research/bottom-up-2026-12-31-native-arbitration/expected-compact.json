@@ -1,0 +1,117 @@
+{
+  "sitesAudited": 6,
+  "coeligibleDisagreementSites": 1,
+  "t": 5567,
+  "actor": "mira",
+  "target": "object:728",
+  "guardCount": 23,
+  "evidence": {
+    "actor": "mira",
+    "session": "capture-2",
+    "epoch": 0,
+    "scene": "valley",
+    "sequence": 9,
+    "event": 21,
+    "at": 32.899999999999416,
+    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+    "verb": "grasp",
+    "target": "object:721",
+    "kind": "change",
+    "effect": "custody-acquired",
+    "paidSeconds": 2.499999999999996,
+    "wallSeconds": 2.4999999999998614,
+    "heldTarget": "object:721"
+  },
+  "arms": {
+    "active": {
+      "action": {
+        "type": "grasp",
+        "targetId": "object:728"
+      },
+      "effect": "custody-acquired",
+      "receipt": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 2.4451331025633034,
+        "materialId": "object:728"
+      },
+      "endedAt": 95.23333333332921,
+      "paid": 2.4451331025633034,
+      "laterCustody": null,
+      "effects": {
+        "observation-without-detachment": 24,
+        "observed-nondetachment": 26,
+        "material-detached": 12,
+        "custody-acquired": 6
+      },
+      "proofDiagnostics": 0
+    },
+    "pressure": {
+      "action": {
+        "type": "strike",
+        "targetId": "object:728"
+      },
+      "effect": "observed-nondetachment",
+      "receipt": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 3.6737153555403674
+      },
+      "endedAt": 96.46666666666248,
+      "paid": 3.6737153555403674,
+      "laterCustody": 113.78333333332816,
+      "effects": {
+        "observation-without-detachment": 23,
+        "observed-nondetachment": 24,
+        "material-detached": 12,
+        "custody-acquired": 6
+      },
+      "proofDiagnostics": 0
+    },
+    "withheld": {
+      "action": {
+        "type": "strike",
+        "targetId": "object:728"
+      },
+      "effect": "observed-nondetachment",
+      "receipt": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 3.6737153555403674
+      },
+      "endedAt": 96.46666666666248,
+      "paid": 3.6737153555403674,
+      "laterCustody": 113.78333333332816,
+      "effects": {
+        "observation-without-detachment": 23,
+        "observed-nondetachment": 24,
+        "material-detached": 12,
+        "custody-acquired": 6
+      },
+      "proofDiagnostics": 0
+    },
+    "shadow": {
+      "action": {
+        "type": "pull",
+        "targetId": "object:728"
+      },
+      "effect": "observed-nondetachment",
+      "receipt": {
+        "ok": false,
+        "code": "nothing_detached",
+        "durationSeconds": 4.592144194425459
+      },
+      "endedAt": 97.38333333332909,
+      "paid": 4.592144194425459,
+      "laterCustody": 110.81666666666166,
+      "effects": {
+        "observation-without-detachment": 27,
+        "observed-nondetachment": 25,
+        "material-detached": 10,
+        "custody-acquired": 7
+      },
+      "proofDiagnostics": 0
+    }
+  },
+  "strict": true
+}
