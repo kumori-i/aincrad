@@ -267,3 +267,15 @@ node audit-social-port-replay.mjs
 cmp social-port-replay-results.json "$social/live-social/social-port-replay-results.json"
 (cd live-social;node live-social-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-live-social.mjs
+cmp live-social-results.json "$social/live-social/live-social-results.json"
+mkdir portable-social
+cp "$social/portable-social/"{visual-context.mjs,peer-anticipation.mjs,delayed-social-memory.mjs,refusal-proof.mjs,guards-peer-anticipation.mjs,guards-delayed-social.mjs,audit-portable-anticipation.mjs,audit-portable-delayed.mjs,general-specific.mjs,outcome-predictor.mjs,freeze.sha256} portable-social/
+cd portable-social;sha256sum -c freeze.sha256
+node guards-peer-anticipation.mjs;node guards-delayed-social.mjs
+for i in 0 1;do
+ node audit-portable-anticipation.mjs "$i"
+ node audit-portable-delayed.mjs "$i"
+ cmp "peer-anticipation-$i-results.json" "../peer-anticipation-$i-results.json"
+ cmp "delayed-refusal-$i-results.json" "../delayed/delayed-refusal-$i-results.json"
+done
+for f in visual-context.mjs peer-anticipation.mjs delayed-social-memory.mjs;do cmp "$social/portable-social/$f" "$repo/dna/experimental/$f";done

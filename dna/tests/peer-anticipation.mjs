@@ -1,0 +1,8 @@
+import a from 'node:assert/strict';import {anticipatePeerEffect as p} from '../experimental.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},labels=['held','unchanged'],object=(id,x)=>({id,scene:'v',position:{x,y:0},motion:'still',count:1,appearance:{shape:'round',color:'red',texture:'smooth'}}),f={actor:'a',epoch:0,scene:'v',t:10,at:10/60,awake:true,peer:{id:'b',position:{x:0,y:0}},peerLocalContact:{visibility:'radius',value:10},grips:[],objects:[object('one',0),object('two',8),object('far',15)]},q={actor:'a',peer:'b',t:10,all:{label:'grasp',reason:'tentative-consistent-prefix'}},model={predict:()=>({hierarchical:{probabilities:[.8,.2],specificCount:1,specificEvents:[1],otherCount:1},motor:{probabilities:[.6,.4]}})};
+let r=p(f,q,s,2,model,labels);a.equal(r.candidates.length,2);a.equal(r.tentative,'held');a.equal(r.targetGuaranteed,false);a.equal(p(f,{...q,t:9},s,2,model,labels).reason,'scope-or-no-current-motion');
+const contrary={predict:q=>({hierarchical:{probabilities:q.target==='one'?[.8,.2]:[.2,.8],specificCount:1,specificEvents:[1],otherCount:1},motor:{probabilities:[.6,.4]}})};a.equal(p(f,q,s,2,contrary,labels).tentative,null);
+const blank={predict:()=>({hierarchical:{probabilities:[.5,.5],specificCount:0,specificEvents:[],otherCount:0},motor:{probabilities:[.5,.5]}})};a.equal(p(f,q,s,2,blank,labels).tentative,null);
+a.equal(p({...f,grips:[{visibility:'occupied',body:{id:'one'}}]},q,s,2,model,labels).candidates.length,1);
+a.equal(p({...f,objects:[]},q,s,2,model,labels).reason,'no-visible-candidate');
+console.log('Visible candidate envelope, held exclusion, own evidence, conflicting candidates, blank memory and no known target guards passed');

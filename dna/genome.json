@@ -825,6 +825,50 @@
       "scope": "Reuse trusted recent individual outcome predictor and consolidate evicted experience into bounded compact actor-owned association tuples. Read-only native prediction improved after capacity, changing-world and choice influence not tested."
     },
     {
+      "id": "peer-consequence-anticipation",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/visual-context.mjs",
+        "dna/experimental/peer-anticipation.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-anticipation/live-social/native-social-anticipation-port.mjs"
+      ],
+      "requires": [
+        "senses",
+        "experience"
+      ],
+      "capabilities": [
+        "peer-consequence-anticipation"
+      ],
+      "entry": "dna/experimental/peer-anticipation.mjs",
+      "factory": "anticipatePeerEffect",
+      "scope": "Own prior physical outcome expectations plus current tentative recognized peer motion and visible geometric candidates. Preserves target uncertainty, no peer truth or actual changed action."
+    },
+    {
+      "id": "delayed-social-expectation",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/delayed-social-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-anticipation/delayed/refusal-proof.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-anticipation/live-social/native-social-anticipation-port.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "delayed-observed-correction"
+      ],
+      "entry": "dna/experimental/delayed-social-memory.mjs",
+      "factory": "createDelayedSocialMemory",
+      "parameters": {
+        "pendingLimit": 16,
+        "observedLimit": 64,
+        "maxAgeTicks": 3600
+      },
+      "scope": "Private bounded tentative peer prediction memory, later locally witnessed exact target grip, own causal interference guard, no peer receipt imported or firsthand state overwritten. Live contradictory expectation in calibration but individual current own forecast already revised independently."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],

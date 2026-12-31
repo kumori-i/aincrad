@@ -41,3 +41,6 @@ export {radialVector,radiusAt,radialSegments,createRadialMemory} from "./experim
 export {prefixWindows,createPrefixMemory} from "./experimental/prefix-memory.mjs";
 
 export {createConsolidatingPredictor,CONSOLIDATION_RULES} from "./experimental/consolidating-predictor.mjs";
+
+export {anticipatePeerEffect} from "./experimental/peer-anticipation.mjs";
+export {createDelayedSocialMemory,DELAYED_SOCIAL_RULES} from "./experimental/delayed-social-memory.mjs";

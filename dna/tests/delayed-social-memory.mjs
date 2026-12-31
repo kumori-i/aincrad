@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {createDelayedSocialMemory} from '../experimental.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},appearance={shape:'round',color:'red',texture:'smooth'},obj={id:'o',scene:'v',position:{x:0,y:0},appearance,motion:'still',count:1},cue=JSON.stringify(['round','red','smooth']);
+const f=(t,{present=true,local=true,held=false,peer='b'}={})=>({actor:'a',epoch:0,scene:'v',t,at:t/60,awake:true,position:{x:0,y:0},peer:{id:peer,position:{x:0,y:0}},objects:present?[obj]:[],grips:held?[{visibility:'occupied',body:{id:'o',appearance}}]:[],peerLocalContact:local?{visibility:'radius',value:10}:{visibility:'unknown'},peerMotor:{visibility:local?'unknown':'still'}});
+const r={actor:'a',peer:'b',t:15,prediction:{motor:'grasp',tentative:'observed-nondetachment',candidates:[{target:'o',cue}]}};
+const start=()=>{let m=createDelayedSocialMemory(s);m.frame(f(15));a(m.register(r,f(15)));return m;};
+let m=start();a.deepEqual(m.frame(f(30,{present:false,local:false})),[]);let z=m.frame(f(45,{present:false,local:false,held:true}));a.equal(z[0].contradiction,true);a.equal(z[0].delayTicks,15);a.equal(z[0].provenance,'tentative-observation');
+m=start();m.frame(f(30,{present:false,local:false}));m.frame(f(45,{present:false,local:false,peer:'other'}));a.equal(m.inspect().pending.length,0);
+m=start();m.frame(f(30,{present:false,local:false}));m.frame(f(45,{present:true,local:false}));a.equal(m.inspect().observed.length,0);a.equal(m.inspect().pending.length,0);
+m=start();m.ownAction({actor:'a',epoch:0,t:25,action:{type:'grasp',targetId:'o'}});a.equal(m.inspect().pending.length,0);
+m=start();m.frame(f(30,{present:false,local:true}));a.equal(m.inspect().pending.length,0);
+m=createDelayedSocialMemory(s);m.frame(f(15));a.equal(m.register(r,f(15),['o']),null);a.equal(m.register({...r,prediction:{...r.prediction,candidates:[{target:'o',cue},{target:'p',cue}]}},f(15)),null);
+m=start();m.close();a.deepEqual(m.inspect(),{pending:[],observed:[]});
+console.log('Delayed witnessed identity, explicit contradiction, unknown gap, reappearance, own contact, movement boundary, ambiguous target and retirement guards passed');
