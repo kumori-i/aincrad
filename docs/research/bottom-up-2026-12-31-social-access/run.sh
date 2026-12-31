@@ -184,3 +184,12 @@ sha256sum -c memory-freeze.sha256
 node guards-availability-memory.mjs
 node audit-availability-memory.mjs
 cmp availability-memory-results.json "$access/availability-memory-results.json"
+mkdir "$lab/native-contact-visibility"
+cd "$lab/native-contact-visibility"
+cp "$access/visibility/"{PROTOCOL.md,audit-contact-visibility.mjs,freeze.sha256} .
+sha256sum -c freeze.sha256
+node audit-contact-visibility.mjs
+cmp contact-visibility-results.json "$access/visibility/contact-visibility-results.json"
+cmp "$lab/native-social-access/access-live-results.json" "$access/access-live-results.json"
+cmp "$access/availability-memory.mjs" "$repo/dna/experimental/availability-memory.mjs"
+cmp "$lab/native-social-access/code-blind-live-results.json" "$access/code-blind-live-results.json"

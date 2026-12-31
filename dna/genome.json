@@ -738,6 +738,28 @@
       "scope": "Private prior own experienced bodily-consequence delays and locally witnessed peer actions can support one tentative timing hypothesis or explicit abstention. A native live calibration had two plausible sources and abstained. No private peer body labels, social action, causation, subjective empathy, or default installation."
     },
     {
+      "id": "temporary-availability-memory",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/availability-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-social-access/audit-availability-memory.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "temporary-availability-association"
+      ],
+      "entry": "dna/experimental/availability-memory.mjs",
+      "factory": "createAvailabilityMemory",
+      "parameters": {
+        "limit": 64
+      },
+      "scope": "Bounded private host-attested own paid observations of temporary access constraints, different-target relevance, exact read-only menu parity. Native choice prototype changed one target but both failed; no behavioral improvement, default installation or moral claim."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],

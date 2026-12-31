@@ -1,0 +1,337 @@
+{
+  "checks": 26,
+  "first": {
+    "shadow": {
+      "actor": "aster",
+      "t": 6259,
+      "offer": {
+        "reason": "eligible",
+        "index": 1,
+        "gap": 0.12521596997976303,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:725"
+          },
+          "score": 9.833771608769894,
+          "origin": null
+        },
+        "target": {
+          "id": "object:725",
+          "scene": "valley",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        "base": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:724"
+          },
+          "score": 9.958987578749657,
+          "origin": null
+        },
+        "grip": {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": -11090,
+            "y": -6760
+          },
+          "body": {
+            "id": "object:724",
+            "appearance": {
+              "shape": "small round clusters",
+              "color": "purple",
+              "texture": "soft"
+            }
+          }
+        },
+        "seenAt": 6255,
+        "peer": "mira",
+        "evidence": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 78,
+          "observedAt": 5910,
+          "at": 98.4999999999957,
+          "target": "object:726",
+          "motor": "strike",
+          "peer": "mira",
+          "paid": 3.6737153555403674
+        }
+      },
+      "control": {
+        "type": "strike",
+        "targetId": "object:724"
+      },
+      "rows": [
+        {
+          "kind": "request",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 36
+          },
+          "requestCapture": "raw request deliberately not inspected",
+          "start": {
+            "scene": "valley",
+            "position": {
+              "x": -11117.157548260975,
+              "y": -6799.992158666323
+            },
+            "at": 104.31666666666203,
+            "epoch": 0
+          },
+          "recordSequence": 106
+        },
+        {
+          "kind": "completion",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 36
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "strike",
+            "targetId": "object:724"
+          },
+          "result": {
+            "ok": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "eventId": 83,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": -11117.157548260975,
+              "y": -6799.992158666323
+            },
+            "at": 104.31666666666203,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 107
+        },
+        {
+          "kind": "dispatch-return",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 36
+          },
+          "result": {
+            "ok": false,
+            "code": "HELD_BY_ANOTHER",
+            "eventId": 83
+          },
+          "threw": false,
+          "admitted": false,
+          "synchronousCompletion": true,
+          "normalizedRequest": null,
+          "route": null,
+          "recordSequence": 108
+        }
+      ]
+    },
+    "live": {
+      "t": 6259,
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "steady",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:724"
+        },
+        "score": 9.958987578749657,
+        "origin": null
+      },
+      "offer": {
+        "reason": "eligible",
+        "index": 1,
+        "gap": 0.12521596997976303,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:725"
+          },
+          "score": 9.833771608769894,
+          "origin": null
+        },
+        "target": {
+          "id": "object:725",
+          "scene": "valley",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        "base": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:724"
+          },
+          "score": 9.958987578749657,
+          "origin": null
+        },
+        "grip": {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": -11090,
+            "y": -6760
+          },
+          "body": {
+            "id": "object:724",
+            "appearance": {
+              "shape": "small round clusters",
+              "color": "purple",
+              "texture": "soft"
+            }
+          }
+        },
+        "seenAt": 6255,
+        "peer": "mira",
+        "evidence": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 78,
+          "observedAt": 5910,
+          "at": 98.4999999999957,
+          "target": "object:726",
+          "motor": "strike",
+          "peer": "mira",
+          "paid": 3.6737153555403674
+        }
+      },
+      "activation": "active",
+      "actual": {
+        "type": "strike",
+        "targetId": "object:725"
+      }
+    },
+    "control": {
+      "admitted": false,
+      "code": "HELD_BY_ANOTHER",
+      "paid": null,
+      "proof": null,
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 36
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "strike",
+          "targetId": "object:724"
+        },
+        "result": {
+          "ok": false,
+          "code": "HELD_BY_ANOTHER"
+        },
+        "eventId": 83,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -11117.157548260975,
+            "y": -6799.992158666323
+          },
+          "at": 104.31666666666203,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 107
+      }
+    },
+    "active": {
+      "admitted": true,
+      "code": "HELD_BY_ANOTHER",
+      "paid": 3.6737153555403674,
+      "proof": null,
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 36
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "strike",
+          "targetId": "object:725"
+        },
+        "result": {
+          "ok": false,
+          "code": "HELD_BY_ANOTHER",
+          "durationSeconds": 3.6737153555403674
+        },
+        "eventId": 83,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -11117.157548260975,
+            "y": -6799.992158666323
+          },
+          "at": 107.99999999999515,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 108
+      }
+    }
+  },
+  "activeOffers": 1,
+  "trajectoryHash": "41c04b3ba68a75a6ec5973fe6db474d488db5190b6e4839504f1791fae0d03c1"
+}

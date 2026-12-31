@@ -34,3 +34,5 @@ export {createExpressionAssociation} from './experimental/expression-association
 export {calibrateOwnMotion} from "./experimental/own-motion-calibration.mjs";
 
 export {createExpressionTemporal,TEMPORAL_RULES} from "./experimental/expression-temporal.mjs";
+
+export {createAvailabilityMemory,ACCESS_MEMORY_RULES} from "./experimental/availability-memory.mjs";

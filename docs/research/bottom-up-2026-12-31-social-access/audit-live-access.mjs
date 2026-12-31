@@ -6,7 +6,10 @@ const z=j.accessOffers[0];a(z);a.equal(z.actor,o.actor);a.equal(z.t,o.t);a.deepE
 for(const f of ['decisions','rows','frames','menus','forecasts','chainReceipts','agencyOnsets','contacts','bodySamples']){const filter=x=>(x.endTick??x.t??x.observedAt)<o.t;a.deepEqual(s[f].filter(filter),j[f].filter(filter),f+' before first');checks++;}
 function paid(run,d){
  const rows=run.rows.filter(r=>r.actorId===z.actor),begin=rows.find(r=>r.t===z.t&&r.row.kind==='request');if(!begin)return {reason:'no-request'};
- const token=JSON.stringify(begin.row.token),rr=rows.filter(r=>JSON.stringify(r.row.token)===token),dispatch=rr.find(r=>r.row.kind==='dispatch-return'),completion=rr.find(r=>r.row.kind==='completion');if(dispatch){a.deepEqual(dispatch.row.normalizedRequest,d);checks++;}
+ const token=JSON.stringify(begin.row.token),rr=rows.filter(r=>JSON.stringify(r.row.token)===token),dispatch=rr.find(r=>r.row.kind==='dispatch-return'),completion=rr.find(r=>r.row.kind==='completion');if(dispatch){
+  if(dispatch.row.admitted){a.deepEqual(dispatch.row.normalizedRequest,d);checks++;}
+  else {a.equal(dispatch.row.synchronousCompletion,true);a.equal(dispatch.row.normalizedRequest,null);a(completion);a.equal(completion.row.link,'exact-active-or-synchronous-request');a.deepEqual(completion.row.request,d);a.equal(dispatch.row.result.eventId,completion.row.eventId);a.equal(dispatch.row.result.code,completion.row.result.code);checks+=7;}
+ }
  const c=run.contacts.find(c=>c.actorId===z.actor&&c.t===z.t),proof=c?attest(z.actor,c):null;
  return {admitted:dispatch?.row.admitted??null,code:completion?.row.result.code??dispatch?.row.result.code??null,paid:completion?.row.result.durationSeconds??null,proof,completion:completion?.row??null};
 }

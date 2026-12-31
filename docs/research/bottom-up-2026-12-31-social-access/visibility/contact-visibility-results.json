@@ -1,0 +1,813 @@
+{
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "within-reach:contacts": 58,
+        "within-reach:pose": 384,
+        "within-reach:unknown": 124,
+        "coincident:contacts": 14,
+        "coincident:unknown": 98,
+        "outside-reach:contacts": 6,
+        "outside-reach:unknown": 15
+      },
+      "examples": [
+        {
+          "actor": "mira",
+          "t": 3184,
+          "end": 3460,
+          "target": "object:721",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "count": 18,
+          "pose": 0,
+          "unknown": 18
+        },
+        {
+          "actor": "mira",
+          "t": 3540,
+          "end": 3816,
+          "target": "object:724",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "count": 18,
+          "pose": 0,
+          "unknown": 18
+        },
+        {
+          "actor": "mira",
+          "t": 4131,
+          "end": 4361,
+          "target": "object:724",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "aster",
+          "t": 5676,
+          "end": 5897,
+          "target": "object:726",
+          "position": {
+            "x": -11117.157548260975,
+            "y": -6799.992158666323
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "mira",
+          "t": 5993,
+          "end": 6140,
+          "target": "object:724",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "mira",
+          "t": 6180,
+          "end": 6324,
+          "target": "object:725",
+          "position": {
+            "x": -11080,
+            "y": -6760
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "aster",
+          "t": 6339,
+          "end": 6486,
+          "target": "object:727",
+          "position": {
+            "x": -11117.157548260975,
+            "y": -6799.992158666323
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "aster",
+          "t": 15917,
+          "end": 16188,
+          "target": "object:730",
+          "position": {
+            "x": -11360.000000000005,
+            "y": -6418.786611442829
+          },
+          "count": 3,
+          "pose": 0,
+          "unknown": 3
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "counts": {
+        "within-reach:contacts": 118,
+        "within-reach:pose": 1173,
+        "within-reach:unknown": 324,
+        "coincident:contacts": 61,
+        "coincident:unknown": 605,
+        "outside-reach:contacts": 13,
+        "outside-reach:unknown": 168
+      },
+      "examples": [
+        {
+          "actor": "aster",
+          "t": 4562,
+          "end": 4712,
+          "target": "object:724",
+          "position": {
+            "x": -6639.999996845135,
+            "y": 7917.929268508663
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "aster",
+          "t": 5854,
+          "end": 6001,
+          "target": "object:726",
+          "position": {
+            "x": -6639.999996845135,
+            "y": 7917.929268508663
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "mira",
+          "t": 6910,
+          "end": 7060,
+          "target": "object:721",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "mira",
+          "t": 7208,
+          "end": 7355,
+          "target": "object:727",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "mira",
+          "t": 7435,
+          "end": 7706,
+          "target": "object:727",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 18,
+          "pose": 0,
+          "unknown": 18
+        },
+        {
+          "actor": "aster",
+          "t": 7817,
+          "end": 7961,
+          "target": "object:728",
+          "position": {
+            "x": -6639.999999881412,
+            "y": 7842.929268508663
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "aster",
+          "t": 8000,
+          "end": 8225,
+          "target": "object:728",
+          "position": {
+            "x": -6639.999999881412,
+            "y": 7842.929268508663
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "mira",
+          "t": 8358,
+          "end": 8502,
+          "target": "object:725",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "mira",
+          "t": 8541,
+          "end": 8762,
+          "target": "object:725",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "mira",
+          "t": 8801,
+          "end": 9018,
+          "target": "object:721",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "mira",
+          "t": 9415,
+          "end": 9686,
+          "target": "object:725",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 18,
+          "pose": 0,
+          "unknown": 18
+        },
+        {
+          "actor": "mira",
+          "t": 9725,
+          "end": 9866,
+          "target": "object:722",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "mira",
+          "t": 10141,
+          "end": 10350,
+          "target": "object:722",
+          "position": {
+            "x": -6799.9998762207215,
+            "y": 7997.934091511499
+          },
+          "count": 13,
+          "pose": 0,
+          "unknown": 13
+        },
+        {
+          "actor": "aster",
+          "t": 10684,
+          "end": 10897,
+          "target": "object:729",
+          "position": {
+            "x": -6719.916116593183,
+            "y": 7762.632747489121
+          },
+          "count": 14,
+          "pose": 0,
+          "unknown": 14
+        },
+        {
+          "actor": "aster",
+          "t": 15031,
+          "end": 15220,
+          "target": "object:730",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 12,
+          "pose": 0,
+          "unknown": 12
+        },
+        {
+          "actor": "aster",
+          "t": 15590,
+          "end": 15728,
+          "target": "object:730",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "aster",
+          "t": 15872,
+          "end": 16138,
+          "target": "object:728",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 17,
+          "pose": 0,
+          "unknown": 17
+        },
+        {
+          "actor": "aster",
+          "t": 16258,
+          "end": 16524,
+          "target": "object:730",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 18,
+          "pose": 0,
+          "unknown": 18
+        },
+        {
+          "actor": "aster",
+          "t": 17053,
+          "end": 17189,
+          "target": "object:726",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "aster",
+          "t": 17269,
+          "end": 17402,
+          "target": "object:728",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "aster",
+          "t": 17545,
+          "end": 17676,
+          "target": "object:731",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "aster",
+          "t": 17716,
+          "end": 17900,
+          "target": "object:731",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 12,
+          "pose": 0,
+          "unknown": 12
+        },
+        {
+          "actor": "aster",
+          "t": 17940,
+          "end": 18206,
+          "target": "object:731",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 17,
+          "pose": 0,
+          "unknown": 17
+        },
+        {
+          "actor": "aster",
+          "t": 18368,
+          "end": 18549,
+          "target": "object:731",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 12,
+          "pose": 0,
+          "unknown": 12
+        },
+        {
+          "actor": "aster",
+          "t": 19132,
+          "end": 19260,
+          "target": "object:731",
+          "position": {
+            "x": -6879.995229928524,
+            "y": 7997.960357643763
+          },
+          "count": 8,
+          "pose": 0,
+          "unknown": 8
+        },
+        {
+          "actor": "mira",
+          "t": 19944,
+          "end": 20205,
+          "target": "object:734",
+          "position": {
+            "x": -6879.993908749007,
+            "y": 7997.5995747327925
+          },
+          "count": 17,
+          "pose": 0,
+          "unknown": 17
+        },
+        {
+          "actor": "mira",
+          "t": 22984,
+          "end": 23117,
+          "target": "object:733",
+          "position": {
+            "x": -6794.889862244572,
+            "y": 7736.397674590611
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "mira",
+          "t": 23413,
+          "end": 23544,
+          "target": "object:733",
+          "position": {
+            "x": -6794.889862244572,
+            "y": 7736.397674590611
+          },
+          "count": 9,
+          "pose": 0,
+          "unknown": 9
+        },
+        {
+          "actor": "mira",
+          "t": 26014,
+          "end": 26186,
+          "target": "object:729",
+          "position": {
+            "x": -6794.929889776773,
+            "y": 7736.397674590611
+          },
+          "count": 11,
+          "pose": 0,
+          "unknown": 11
+        },
+        {
+          "actor": "mira",
+          "t": 26226,
+          "end": 26354,
+          "target": "object:729",
+          "position": {
+            "x": -6794.929889776773,
+            "y": 7736.397674590611
+          },
+          "count": 8,
+          "pose": 0,
+          "unknown": 8
+        },
+        {
+          "actor": "mira",
+          "t": 35113,
+          "end": 35365,
+          "target": "object:739",
+          "position": {
+            "x": -6797.491949803925,
+            "y": 7839.966520192595
+          },
+          "count": 17,
+          "pose": 0,
+          "unknown": 17
+        },
+        {
+          "actor": "mira",
+          "t": 35525,
+          "end": 35647,
+          "target": "object:738",
+          "position": {
+            "x": -6797.491949803925,
+            "y": 7839.966520192595
+          },
+          "count": 8,
+          "pose": 0,
+          "unknown": 8
+        },
+        {
+          "actor": "mira",
+          "t": 35687,
+          "end": 35854,
+          "target": "object:738",
+          "position": {
+            "x": -6797.491949803925,
+            "y": 7839.966520192595
+          },
+          "count": 11,
+          "pose": 0,
+          "unknown": 11
+        },
+        {
+          "actor": "mira",
+          "t": 35894,
+          "end": 36059,
+          "target": "object:739",
+          "position": {
+            "x": -6797.491949803925,
+            "y": 7839.966520192595
+          },
+          "count": 11,
+          "pose": 0,
+          "unknown": 11
+        },
+        {
+          "actor": "mira",
+          "t": 36099,
+          "end": 36351,
+          "target": "object:738",
+          "position": {
+            "x": -6797.491949803925,
+            "y": 7839.966520192595
+          },
+          "count": 17,
+          "pose": 0,
+          "unknown": 17
+        },
+        {
+          "actor": "aster",
+          "t": 41682,
+          "end": 41799,
+          "target": "object:742",
+          "position": {
+            "x": -6319.998886111798,
+            "y": 7121.171555666241
+          },
+          "count": 8,
+          "pose": 0,
+          "unknown": 8
+        },
+        {
+          "actor": "aster",
+          "t": 41839,
+          "end": 42091,
+          "target": "object:742",
+          "position": {
+            "x": -6319.998886111798,
+            "y": 7121.171555666241
+          },
+          "count": 17,
+          "pose": 0,
+          "unknown": 17
+        },
+        {
+          "actor": "mira",
+          "t": 45299,
+          "end": 45458,
+          "target": "object:741",
+          "position": {
+            "x": -6320.0648976873,
+            "y": 7122.525574419506
+          },
+          "count": 11,
+          "pose": 0,
+          "unknown": 11
+        },
+        {
+          "actor": "mira",
+          "t": 45498,
+          "end": 45615,
+          "target": "object:741",
+          "position": {
+            "x": -6320.0648976873,
+            "y": 7122.525574419506
+          },
+          "count": 7,
+          "pose": 0,
+          "unknown": 7
+        },
+        {
+          "actor": "mira",
+          "t": 49888,
+          "end": 50124,
+          "target": "object:749",
+          "position": {
+            "x": -6080.038604148422,
+            "y": 6957.490829306964
+          },
+          "count": 16,
+          "pose": 0,
+          "unknown": 16
+        },
+        {
+          "actor": "mira",
+          "t": 51754,
+          "end": 51907,
+          "target": "object:748",
+          "position": {
+            "x": -6319.914193466759,
+            "y": 7117.375555401013
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "mira",
+          "t": 51987,
+          "end": 52220,
+          "target": "object:748",
+          "position": {
+            "x": -6319.914193466759,
+            "y": 7117.375555401013
+          },
+          "count": 16,
+          "pose": 0,
+          "unknown": 16
+        },
+        {
+          "actor": "mira",
+          "t": 52260,
+          "end": 52375,
+          "target": "object:748",
+          "position": {
+            "x": -6319.914193466759,
+            "y": 7117.375555401013
+          },
+          "count": 7,
+          "pose": 0,
+          "unknown": 7
+        },
+        {
+          "actor": "aster",
+          "t": 56075,
+          "end": 56190,
+          "target": "object:744",
+          "position": {
+            "x": -6079.9999975776145,
+            "y": 6957.2270189353385
+          },
+          "count": 7,
+          "pose": 0,
+          "unknown": 7
+        },
+        {
+          "actor": "aster",
+          "t": 56325,
+          "end": 56483,
+          "target": "object:747",
+          "position": {
+            "x": -6079.9999975776145,
+            "y": 6957.2270189353385
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "aster",
+          "t": 56523,
+          "end": 56636,
+          "target": "object:745",
+          "position": {
+            "x": -6079.9999975776145,
+            "y": 6957.2270189353385
+          },
+          "count": 7,
+          "pose": 0,
+          "unknown": 7
+        },
+        {
+          "actor": "aster",
+          "t": 58611,
+          "end": 58723,
+          "target": "object:753",
+          "position": {
+            "x": -6239.919087132927,
+            "y": 7037.458044854409
+          },
+          "count": 7,
+          "pose": 0,
+          "unknown": 7
+        },
+        {
+          "actor": "aster",
+          "t": 58961,
+          "end": 59187,
+          "target": "object:754",
+          "position": {
+            "x": -6239.919087132927,
+            "y": 7037.458044854409
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "aster",
+          "t": 59227,
+          "end": 59453,
+          "target": "object:753",
+          "position": {
+            "x": -6239.919087132927,
+            "y": 7037.458044854409
+          },
+          "count": 15,
+          "pose": 0,
+          "unknown": 15
+        },
+        {
+          "actor": "aster",
+          "t": 59493,
+          "end": 59646,
+          "target": "object:754",
+          "position": {
+            "x": -6239.919087132927,
+            "y": 7037.458044854409
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        },
+        {
+          "actor": "aster",
+          "t": 59766,
+          "end": 59876,
+          "target": "object:754",
+          "position": {
+            "x": -6239.919087132927,
+            "y": 7037.458044854409
+          },
+          "count": 7,
+          "pose": 0,
+          "unknown": 7
+        },
+        {
+          "actor": "aster",
+          "t": 62753,
+          "end": 62902,
+          "target": "object:745",
+          "position": {
+            "x": -5999.997491128734,
+            "y": 6882.227046050378
+          },
+          "count": 10,
+          "pose": 0,
+          "unknown": 10
+        }
+      ]
+    }
+  ],
+  "checks": 2891
+}
