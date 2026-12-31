@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';import {agencyInquiry as choose} from './agency-inquiry.mjs';
+const view={actor:'a',epoch:0,scene:'v',objects:[{id:'old',scene:'v',motion:'still',position:{x:0,y:0},appearance:{shape:'round',color:'red',texture:'smooth'}},{id:'new',scene:'v',motion:'still',position:{x:160,y:0}}]};
+const base={action:{type:'grasp',targetId:'old'},score:4,origin:null},alt={action:{type:'move',target:{x:160,y:0}},score:3,origin:{objectId:'new',position:{x:160,y:0},scene:'v',observedAt:10}};
+const entry={view,at:20,t:1200,trace:{choices:[base,alt],selected:0,sequence:-1,freeHand:-1},actualMatch:true,need:'understanding',records:[]};
+const body={overall:'settled',thirst:'quenched',hunger:'content',stamina:'easy breathing',fatigue:'fresh',sleepiness:'alert',sleep:'awake',energy:'waning',pain:'none',thermal:'comfortable'};
+const e={id:1,actor:'a',epoch:0,scene:'v',observedAt:900,begin:840,initialNet:10,provenance:'own-observed-discrepancy',cause:'unknown'};
+const run=(over={})=>choose(over.entry??entry,over.body??body,'AWAKE',over.onsets??[e],over.history??[],over.used??new Set(),over.intentions??[]);
+a.equal(run().reason,'eligible');a.equal(run().index,1);a.equal(run({onsets:[]}).reason,'no-unused-discrepancy');
+for(const patch of [{actor:'b'},{epoch:1},{scene:'w'},{observedAt:1200},{observedAt:500}])a.equal(run({onsets:[{...e,...patch}]}).reason,'no-unused-discrepancy');
+a.equal(run({used:new Set([1])}).reason,'no-unused-discrepancy');a.equal(run({body:{...body,thirst:'thirsty'}}).reason,'priority-or-scope');
+a.equal(run({entry:{...entry,trace:{...entry.trace,sequence:0}}}).reason,'priority-or-scope');
+a.equal(run({entry:{...entry,trace:{...entry.trace,freeHand:0}}}).reason,'priority-or-scope');
+a.equal(run({intentions:[{actor:'a',t:1100}]}).reason,'recent-body-intention');
+a.equal(run({history:[{actor:'a',epoch:0,t:1100,action:alt.action}]}).reason,'no-feasible-near-tie-observed-move');
+for(const patch of [{score:1},{origin:null},{origin:{...alt.origin,objectId:'old'}},{origin:{...alt.origin,observedAt:21}},{origin:{...alt.origin,position:{x:161,y:0}}}])a.equal(run({entry:{...entry,trace:{...entry.trace,choices:[base,{...alt,...patch}]}}}).reason,'no-feasible-near-tie-observed-move');
+a.equal(run({entry:{...entry,records:[{actor:'a',epoch:0,kind:'change',verb:'grasp',cue:'["round","red","smooth"]',at:19}]}}).reason,'preserve-known-success');
+console.log('19 own discrepancy timing/scope, bodily priority, sequence, existing alternative, repeated waypoint and own positive technique guards passed');

@@ -1,0 +1,25 @@
+--- shadow/source/src/discovery.js	2026-12-31 15:01:00.910967715 -0600
++++ discovery.js	2026-12-31 15:25:03.160354788 -0600
+@@ -513,7 +513,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -746,6 +746,13 @@
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+       if(candidate&&candidate!==sequence&&candidate!==freeHand&&candidate.action.type==='move'&&routeOrigins.has(candidate))selected=candidate;
+     }
++    // Lab-only agency inquiry, strictly after all ordinary selection and protected mechanisms.
++    if(typeof chooseAgencyOptional==='function'&&routeOrigins&&selected===choices[0]&&selected!==sequence&&selected!==freeHand&&contact(selected)){
++      const menu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})));
++      const index=chooseAgencyOptional(menu,choices.indexOf(sequence),choices.indexOf(freeHand));
++      const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&candidate.action.type==='move'&&routeOrigins.has(candidate))selected=candidate;
++    }
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,
+     // save, scores or random draw stream. Observer sees only detached copies.
+     if(routeOrigins)observeLateOptional(structuredClone({choices:choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})),selected:choices.indexOf(selected),sequence:choices.indexOf(sequence),freeHand:choices.indexOf(freeHand)}));
