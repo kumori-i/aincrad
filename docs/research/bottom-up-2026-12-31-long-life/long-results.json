@@ -1,0 +1,449 @@
+{
+  "checks": 81,
+  "modes": [
+    {
+      "mode": "unified-active",
+      "prefixVerified": true,
+      "prefixHash": "e97e9bae5a3a00622fd775e02cbdf08240b44175a637ceb21d5a3b5883320650",
+      "scopeTransitions": [
+        {
+          "t": 1,
+          "actor": "aster",
+          "newScope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0
+          },
+          "priorScope": null,
+          "priorOutcomeRecords": 0,
+          "priorLifetimeStats": null,
+          "priorBodyStats": null,
+          "retiredIntention": null
+        },
+        {
+          "t": 1,
+          "actor": "mira",
+          "newScope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0
+          },
+          "priorScope": null,
+          "priorOutcomeRecords": 0,
+          "priorLifetimeStats": null,
+          "priorBodyStats": null,
+          "retiredIntention": null
+        }
+      ],
+      "secondHalf": {
+        "menus": 325,
+        "decisions": 387,
+        "needs": {
+          "mira:understanding": 158,
+          "aster:understanding": 167,
+          "aster:rest": 56,
+          "mira:rest": 6
+        },
+        "contacts": 314,
+        "newBodyFeedback": 11,
+        "newIntentions": 0,
+        "newWaterFeedback": 0,
+        "peerMotion": 0,
+        "peerState": 0,
+        "counts": {
+          "unknownForecast": 150
+        },
+        "proposals": [],
+        "forecasts": {
+          "all": {
+            "n": 17,
+            "hLoss": 0.11148300056171362,
+            "motorLoss": 0.1566829251150649
+          },
+          "aster": {
+            "n": 6,
+            "hLoss": 0.18657902798488915,
+            "motorLoss": 0.2444256313288131
+          },
+          "mira": {
+            "n": 11,
+            "hLoss": 0.07052153105816329,
+            "motorLoss": 0.10882326718029313
+          }
+        }
+      },
+      "individuals": [
+        {
+          "actor": "aster",
+          "finalEpoch": 0,
+          "bodyHours": 12.80000000002315,
+          "health": 99.98441605022815,
+          "waterDeficit": 1452.788631785026,
+          "energy": 113.1709353128361,
+          "sleepStates": [
+            "awake",
+            "dozing"
+          ],
+          "lifecycleStates": [
+            "AWAKE"
+          ],
+          "oldBoundaryBody": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "finalBody": {
+            "hunger": "faint with hunger",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "depleted",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "sleepy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "dozing",
+            "digestion": "empty",
+            "sleep": "dozing",
+            "relief": "none"
+          },
+          "learner": {
+            "peaks": {
+              "own": 64,
+              "attempts": 477,
+              "contacts": 64,
+              "peer": 2,
+              "motion": 64
+            },
+            "own": 64,
+            "attempts": 477,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 64
+          },
+          "bodyMemory": {
+            "capturePeak": 1430,
+            "contactPeak": 128,
+            "memoryPeak": 19,
+            "recognitions": 28,
+            "accepted": 19,
+            "unqualified": 9,
+            "projectionFailures": 0,
+            "records": 19,
+            "lastRecognition": 817
+          }
+        },
+        {
+          "actor": "mira",
+          "finalEpoch": 0,
+          "bodyHours": 12.80000000002315,
+          "health": 99.99973597111135,
+          "waterDeficit": 1458.2510596439395,
+          "energy": 370.3429489839853,
+          "sleepStates": [
+            "awake",
+            "dozing",
+            "light sleep",
+            "deep sleep"
+          ],
+          "lifecycleStates": [
+            "AWAKE"
+          ],
+          "oldBoundaryBody": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "finalBody": {
+            "hunger": "hungry",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "sleeping",
+            "digestion": "empty",
+            "sleep": "deep sleep",
+            "relief": "none"
+          },
+          "learner": {
+            "peaks": {
+              "own": 64,
+              "attempts": 394,
+              "contacts": 64,
+              "peer": 1,
+              "motion": 64
+            },
+            "own": 64,
+            "attempts": 394,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 64
+          },
+          "bodyMemory": {
+            "capturePeak": 1181,
+            "contactPeak": 128,
+            "memoryPeak": 64,
+            "recognitions": 85,
+            "accepted": 71,
+            "unqualified": 14,
+            "projectionFailures": 0,
+            "records": 64,
+            "lastRecognition": 816
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unified-shadow",
+      "prefixVerified": true,
+      "prefixHash": "081a82bedff01a19b036fd5cfd2e6a7ac0fb2a2044662fdfbe4d1d27b3a7800f",
+      "scopeTransitions": [
+        {
+          "t": 1,
+          "actor": "aster",
+          "newScope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0
+          },
+          "priorScope": null,
+          "priorOutcomeRecords": 0,
+          "priorLifetimeStats": null,
+          "priorBodyStats": null,
+          "retiredIntention": null
+        },
+        {
+          "t": 1,
+          "actor": "mira",
+          "newScope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0
+          },
+          "priorScope": null,
+          "priorOutcomeRecords": 0,
+          "priorLifetimeStats": null,
+          "priorBodyStats": null,
+          "retiredIntention": null
+        }
+      ],
+      "secondHalf": {
+        "menus": 340,
+        "decisions": 357,
+        "needs": {
+          "aster:understanding": 160,
+          "mira:understanding": 180,
+          "aster:rest": 6,
+          "mira:food": 5,
+          "aster:water": 1,
+          "mira:rest": 5
+        },
+        "contacts": 324,
+        "newBodyFeedback": 12,
+        "newIntentions": 0,
+        "newWaterFeedback": 1,
+        "peerMotion": 0,
+        "peerState": 1,
+        "counts": {
+          "unknownForecast": 154
+        },
+        "proposals": [],
+        "forecasts": {
+          "all": {
+            "n": 20,
+            "hLoss": 0.16829562161099182,
+            "motorLoss": 0.22540132988025158
+          },
+          "aster": {
+            "n": 7,
+            "hLoss": 0.08080735084728927,
+            "motorLoss": 0.10402080287231501
+          },
+          "mira": {
+            "n": 13,
+            "hLoss": 0.2154046904837547,
+            "motorLoss": 0.2907600751922175
+          }
+        }
+      },
+      "individuals": [
+        {
+          "actor": "aster",
+          "finalEpoch": 0,
+          "bodyHours": 12.80000000002315,
+          "health": 100,
+          "waterDeficit": 1049.2638439606144,
+          "energy": 291.43689015961246,
+          "sleepStates": [
+            "awake",
+            "dozing",
+            "light sleep",
+            "deep sleep"
+          ],
+          "lifecycleStates": [
+            "AWAKE"
+          ],
+          "oldBoundaryBody": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "finalBody": {
+            "hunger": "hungry",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "sleeping",
+            "digestion": "empty",
+            "sleep": "deep sleep",
+            "relief": "none"
+          },
+          "learner": {
+            "peaks": {
+              "own": 63,
+              "attempts": 403,
+              "contacts": 64,
+              "peer": 1,
+              "motion": 64
+            },
+            "own": 63,
+            "attempts": 403,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 64
+          },
+          "bodyMemory": {
+            "capturePeak": 1208,
+            "contactPeak": 128,
+            "memoryPeak": 39,
+            "recognitions": 54,
+            "accepted": 39,
+            "unqualified": 15,
+            "projectionFailures": 0,
+            "records": 39,
+            "lastRecognition": 531
+          }
+        },
+        {
+          "actor": "mira",
+          "finalEpoch": 0,
+          "bodyHours": 12.80000000002315,
+          "health": 99.99919552047905,
+          "waterDeficit": 1461.9502967596968,
+          "energy": 340.8797396739884,
+          "sleepStates": [
+            "awake",
+            "dozing",
+            "light sleep",
+            "deep sleep"
+          ],
+          "lifecycleStates": [
+            "AWAKE"
+          ],
+          "oldBoundaryBody": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "finalBody": {
+            "hunger": "peckish",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "sleeping",
+            "digestion": "empty",
+            "sleep": "deep sleep",
+            "relief": "none"
+          },
+          "learner": {
+            "peaks": {
+              "own": 64,
+              "attempts": 447,
+              "contacts": 64,
+              "peer": 1,
+              "motion": 64
+            },
+            "own": 64,
+            "attempts": 447,
+            "contacts": 64,
+            "peer": 0,
+            "motion": 64
+          },
+          "bodyMemory": {
+            "capturePeak": 1340,
+            "contactPeak": 128,
+            "memoryPeak": 64,
+            "recognitions": 86,
+            "accepted": 72,
+            "unqualified": 14,
+            "projectionFailures": 0,
+            "records": 64,
+            "lastRecognition": 827
+          }
+        }
+      ]
+    }
+  ]
+}

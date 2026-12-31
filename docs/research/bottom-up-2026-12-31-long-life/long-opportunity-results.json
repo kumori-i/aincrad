@@ -1,0 +1,233 @@
+{
+  "checks": 2796,
+  "modes": [
+    {
+      "mode": "unified-active",
+      "status": "complete",
+      "stats": {
+        "allowed": 21,
+        "body:quenched/waning": 2,
+        "allowed:without-motion-alternative": 21,
+        "allowed:chosen:strike": 8,
+        "motion-candidates": 0,
+        "body:quenched/low": 19,
+        "allowed:chosen:pull": 2,
+        "blocked": 304,
+        "body:dry mouth/waning": 58,
+        "blocked:without-motion-alternative": 304,
+        "blocked:chosen:grasp": 9,
+        "allowed:chosen:grasp": 3,
+        "blocked:chosen:catch": 9,
+        "allowed:chosen:inspect_object": 6,
+        "allowed:chosen:catch": 2,
+        "blocked:chosen:strike": 138,
+        "blocked:chosen:inspect_object": 141,
+        "body:dry mouth/low": 98,
+        "blocked:chosen:pull": 7,
+        "body:dry mouth/depleted": 1,
+        "body:thirsty/depleted": 78,
+        "body:thirsty/low": 69
+      },
+      "individuals": [
+        {
+          "actor": "mira",
+          "sampleCount": 97,
+          "start": {
+            "x": 1782.653593511637,
+            "y": -3209.282349383141
+          },
+          "end": {
+            "x": 1782.6535945987362,
+            "y": -3209.2823504721905
+          },
+          "maxDisplacementAfter960": 0.0000015387700887571146,
+          "locomotion": 0,
+          "lastLocomotionBefore960": {
+            "t": 51383,
+            "code": "ACTION_TIMEOUT",
+            "position": {
+              "x": 665.1175145595287,
+              "y": -2091.746270431007
+            }
+          },
+          "environmentalDisplacementFromLastLocomotion": 1580.4346808341093,
+          "finalGround": "shallow-water",
+          "finalCurrent": "downstream",
+          "nearbyDryGeometryDirectionsAt30px": 8,
+          "finalBody": {
+            "hunger": "hungry",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "sleeping",
+            "digestion": "empty",
+            "sleep": "deep sleep",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "aster",
+          "sampleCount": 97,
+          "start": {
+            "x": 1782.7031381442962,
+            "y": -3209.286450993515
+          },
+          "end": {
+            "x": 1782.7031381442962,
+            "y": -3209.286450993515
+          },
+          "maxDisplacementAfter960": 0,
+          "locomotion": 0,
+          "lastLocomotionBefore960": {
+            "t": 40157,
+            "code": "ACTION_TIMEOUT",
+            "position": {
+              "x": 345.16174981447807,
+              "y": -1771.745062661447
+            }
+          },
+          "environmentalDisplacementFromLastLocomotion": 2032.9905278502677,
+          "finalGround": "shallow-water",
+          "finalCurrent": "downstream",
+          "nearbyDryGeometryDirectionsAt30px": 8,
+          "finalBody": {
+            "hunger": "faint with hunger",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "depleted",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "sleepy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "dozing",
+            "digestion": "empty",
+            "sleep": "dozing",
+            "relief": "none"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unified-shadow",
+      "status": "complete",
+      "stats": {
+        "allowed": 84,
+        "body:quenched/waning": 20,
+        "allowed:without-motion-alternative": 84,
+        "allowed:chosen:strike": 33,
+        "motion-candidates": 0,
+        "allowed:chosen:inspect_object": 30,
+        "allowed:chosen:release": 2,
+        "allowed:chosen:grasp": 7,
+        "allowed:chosen:catch": 6,
+        "body:quenched/low": 64,
+        "allowed:chosen:pull": 6,
+        "blocked": 256,
+        "body:dry mouth/waning": 21,
+        "blocked:without-motion-alternative": 256,
+        "blocked:chosen:inspect_object": 120,
+        "blocked:chosen:strike": 118,
+        "blocked:chosen:grasp": 7,
+        "blocked:chosen:sample": 1,
+        "blocked:chosen:catch": 5,
+        "body:dry mouth/low": 148,
+        "blocked:chosen:pull": 5,
+        "body:thirsty/low": 87
+      },
+      "individuals": [
+        {
+          "actor": "mira",
+          "sampleCount": 97,
+          "start": {
+            "x": 1782.400703565204,
+            "y": -3209.2612356947966
+          },
+          "end": {
+            "x": 1782.400703565204,
+            "y": -3209.2612356947966
+          },
+          "maxDisplacementAfter960": 0,
+          "locomotion": 0,
+          "lastLocomotionBefore960": {
+            "t": 45044,
+            "code": "ACTION_TIMEOUT",
+            "position": {
+              "x": 657.5446191811806,
+              "y": -2084.405151308889
+            }
+          },
+          "environmentalDisplacementFromLastLocomotion": 1590.7867302551126,
+          "finalGround": "shallow-water",
+          "finalCurrent": "downstream",
+          "nearbyDryGeometryDirectionsAt30px": 8,
+          "finalBody": {
+            "hunger": "peckish",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "sleeping",
+            "digestion": "empty",
+            "sleep": "deep sleep",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "aster",
+          "sampleCount": 97,
+          "start": {
+            "x": 1782.6196398575862,
+            "y": -3209.2795332060546
+          },
+          "end": {
+            "x": 1782.619640016718,
+            "y": -3209.279533367134
+          },
+          "maxDisplacementAfter960": 2.2642757764341848e-7,
+          "locomotion": 0,
+          "lastLocomotionBefore960": {
+            "t": 49847,
+            "code": "ACTION_TIMEOUT",
+            "position": {
+              "x": 265.087198568022,
+              "y": -1691.7470919164557
+            }
+          },
+          "environmentalDisplacementFromLastLocomotion": 2146.1149600393023,
+          "finalGround": "shallow-water",
+          "finalCurrent": "downstream",
+          "nearbyDryGeometryDirectionsAt30px": 8,
+          "finalBody": {
+            "hunger": "hungry",
+            "thirst": "thirsty",
+            "thermal": "cool",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "sleeping",
+            "digestion": "empty",
+            "sleep": "deep sleep",
+            "relief": "none"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -10,4 +10,4 @@ The runner reconstructs the original prefixes and executable genome
 factory, verifies all frozen inputs, then runs both longer lives and the
 read-only physical, water, scope, and later-memory diagnostics. The
 retention policies are unchanged from the separate ten-life audit.
-Results are pending; no promotion, defaults, or save changes.
+See RESULT.md for completed results. No promotion, defaults, or save changes.

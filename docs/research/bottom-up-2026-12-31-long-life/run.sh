@@ -104,7 +104,7 @@ mkdir "$lab/native-long-life"
 cd "$lab/native-long-life"
 cp ../native-genome-lifecycle/*.mjs .
 ln -s ../native-genome-lifecycle/source source
-cp "$here/"{PROTOCOL.md,long-run.mjs,unified-panel.json,freeze.sha256,audit-freeze.sha256,audit-long.mjs,audit-long-water.mjs,audit-long-memory.mjs,retained-predictor.mjs,CHECKPOINT-ADDENDUM.md,checkpoint.patch,checkpoint-freeze.sha256} .
+cp "$here/"{PROTOCOL.md,long-run.mjs,unified-panel.json,freeze.sha256,audit-freeze.sha256,audit-long.mjs,audit-long-water.mjs,audit-long-memory.mjs,retained-predictor.mjs,audit-long-prefix.mjs,prefix-audit-freeze.sha256,audit-long-opportunity.mjs,opportunity-audit-freeze.sha256,CHECKPOINT-ADDENDUM.md,checkpoint.patch,checkpoint-freeze.sha256} .
 sha256sum -c freeze.sha256
 sha256sum -c audit-freeze.sha256
 cp long-run.mjs checkpoint-run.mjs
@@ -114,3 +114,8 @@ for mode in unified-active unified-shadow;do node checkpoint-run.mjs 0 "$mode" u
 node audit-long.mjs
 node audit-long-water.mjs
 node audit-long-memory.mjs
+sha256sum -c prefix-audit-freeze.sha256
+sha256sum -c opportunity-audit-freeze.sha256
+node audit-long-prefix.mjs
+node audit-long-opportunity.mjs
+for f in long-results long-water-results long-retention-results long-opportunity-results long-prefix-results;do cmp "$f.json" "$here/$f.json";done

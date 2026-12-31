@@ -1,0 +1,225 @@
+{
+  "checks": 7507,
+  "total": {
+    "long-active": {
+      "scored": 17,
+      "logLoss": {
+        "recent64": 0.11148300056171362,
+        "consolidated64": 0.11272279769572133,
+        "recent256": 0.10954096373746938
+      },
+      "brier": {
+        "recent64": 0.032869421704979654,
+        "consolidated64": 0.03196527919126128,
+        "recent256": 0.03242483355115858
+      },
+      "returns": 0
+    },
+    "long-shadow": {
+      "scored": 20,
+      "logLoss": {
+        "recent64": 0.16829562161099182,
+        "consolidated64": 0.16946714478833627,
+        "recent256": 0.16829562161099182
+      },
+      "brier": {
+        "recent64": 0.07078234037703454,
+        "consolidated64": 0.07099973598771485,
+        "recent256": 0.07078234037703454
+      },
+      "returns": 0
+    }
+  },
+  "runs": [
+    {
+      "cohort": "long-active",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "unknownForecast": 150,
+        "scored": 17,
+        "consolidated:better": 1,
+        "expanded:tie": 13,
+        "consolidated:tie": 11,
+        "consolidated:worse": 5,
+        "expanded:better": 4
+      },
+      "sums": {
+        "recent64": {
+          "n": 17,
+          "logLoss": 0.11148300056171362,
+          "brier": 0.032869421704979654
+        },
+        "consolidated64": {
+          "n": 17,
+          "logLoss": 0.11272279769572133,
+          "brier": 0.03196527919126128
+        },
+        "recent256": {
+          "n": 17,
+          "logLoss": 0.10954096373746938,
+          "brier": 0.03242483355115858
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "345d4d12307da101a0ac78f1c62e3790f6d9948a3b58cecb8fa1fe8a39e3bb6c",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 64,
+              "anchors": 0,
+              "peak": 64,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 21,
+              "peak": 53,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 65,
+              "anchors": 0,
+              "peak": 65,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 64,
+              "anchors": 0,
+              "peak": 64,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 20,
+              "peak": 52,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 69,
+              "anchors": 0,
+              "peak": 69,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "long-shadow",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "unknownForecast": 154,
+        "scored": 20,
+        "consolidated:tie": 16,
+        "expanded:tie": 20,
+        "consolidated:worse": 4
+      },
+      "sums": {
+        "recent64": {
+          "n": 20,
+          "logLoss": 0.16829562161099182,
+          "brier": 0.07078234037703454
+        },
+        "consolidated64": {
+          "n": 20,
+          "logLoss": 0.16946714478833627,
+          "brier": 0.07099973598771485
+        },
+        "recent256": {
+          "n": 20,
+          "logLoss": 0.16829562161099182,
+          "brier": 0.07078234037703454
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "46a5cb93baa1e15c84aaf4cc62d478be7516f7922c297e24de2437fbb0de5178",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 64,
+              "anchors": 0,
+              "peak": 64,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 21,
+              "peak": 53,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 66,
+              "anchors": 0,
+              "peak": 66,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 63,
+              "anchors": 0,
+              "peak": 63,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 18,
+              "peak": 50,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 63,
+              "anchors": 0,
+              "peak": 63,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
