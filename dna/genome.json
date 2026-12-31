@@ -409,6 +409,23 @@
       "scope": "Individual conditional physical procedure-to-recognized body feedback. Retrospective diagnostic, no live decision activation or assigned food reward."
     },
     {
+      "id": "live-body-effect-memory",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-live-body-chain/live-body-chain.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "live-body-effect-memory"
+      ],
+      "scope": "Native research live feedback collector equips separate portable body-chain memory, retaining verified associations after raw continuity evidence is absent. No decision influence yet."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],

@@ -1,0 +1,474 @@
+{
+  "checks": 370,
+  "total": {
+    "liveFeedback": 107,
+    "firstHalfLiveFeedback": 65,
+    "secondHalfLiveFeedback": 42,
+    "finalSharedVerified": 28,
+    "oldPrefixSharedVerified": 65,
+    "finalRetainedMemory": 107,
+    "recognized": 142,
+    "accepted": 107,
+    "unqualified": 35,
+    "projectionFailures": 0,
+    "memoryBeyondFinalLedger": 79,
+    "admittedQueries": 183,
+    "supportedQueries": 15,
+    "firstHalfSupported": 1,
+    "path:no-matching-live-feedback": 17,
+    "follow:interruption-before-sample": 6,
+    "secondHalfSupported": 14,
+    "path:recognized-conditional-relief": 4,
+    "queriesWithRelief": 2,
+    "follow:swallowed-before-interruption": 7,
+    "follow:no-sample-before-horizon": 2
+  },
+  "sites": [
+    {
+      "i": 0,
+      "prefixVerified": true,
+      "stats": {
+        "liveFeedback": 88,
+        "firstHalfLiveFeedback": 54,
+        "secondHalfLiveFeedback": 34,
+        "finalSharedVerified": 20,
+        "oldPrefixSharedVerified": 54,
+        "finalRetainedMemory": 88,
+        "recognized": 114,
+        "accepted": 88,
+        "unqualified": 26,
+        "projectionFailures": 0,
+        "memoryBeyondFinalLedger": 68,
+        "admittedQueries": 109,
+        "supportedQueries": 7,
+        "firstHalfSupported": 1,
+        "path:no-matching-live-feedback": 9,
+        "follow:interruption-before-sample": 5,
+        "secondHalfSupported": 6,
+        "path:recognized-conditional-relief": 4,
+        "queriesWithRelief": 2,
+        "follow:swallowed-before-interruption": 2
+      },
+      "queryCount": 7,
+      "inputHash": "067a115111f431bdcab97f7a3d169a8d00369f5e6ba46912248a94300e31fd9b",
+      "scopedStats": {
+        "aster": {
+          "capturePeak": 803,
+          "contactPeak": 128,
+          "memoryPeak": 31,
+          "recognitions": 48,
+          "accepted": 31,
+          "unqualified": 17,
+          "projectionFailures": 0,
+          "records": 31,
+          "lastRecognition": 628
+        },
+        "mira": {
+          "capturePeak": 845,
+          "contactPeak": 128,
+          "memoryPeak": 57,
+          "recognitions": 66,
+          "accepted": 57,
+          "unqualified": 9,
+          "projectionFailures": 0,
+          "records": 57,
+          "lastRecognition": 689
+        }
+      },
+      "firstSupported": {
+        "t": 26608,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:738",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "at": 443.466666666592
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "firstEvent": 387,
+        "physical": "custody-acquired",
+        "followThrough": "interruption-before-sample",
+        "sample": null,
+        "outcomes": [
+          {
+            "need": "hunger",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 183,
+                "recognizedAt": 231.93333333341005
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 202,
+                "recognizedAt": 245.81666666675443
+              }
+            ],
+            "harms": [],
+            "status": "no-matching-live-feedback",
+            "evidence": []
+          },
+          {
+            "need": "thirst",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 188,
+                "recognizedAt": 235.8666666667465
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 206,
+                "recognizedAt": 249.7500000000909
+              }
+            ],
+            "harms": [],
+            "status": "no-matching-live-feedback",
+            "evidence": []
+          },
+          {
+            "need": "energy",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 183,
+                "recognizedAt": 231.93333333341005
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 202,
+                "recognizedAt": 245.81666666675443
+              }
+            ],
+            "harms": [],
+            "status": "no-matching-live-feedback",
+            "evidence": []
+          }
+        ]
+      },
+      "firstRelief": {
+        "t": 29390,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:738",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "at": 489.8333333332165
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "firstEvent": 420,
+        "physical": "custody-acquired",
+        "followThrough": "swallowed-before-interruption",
+        "sample": {
+          "t": 29692,
+          "type": "sample",
+          "code": "SWALLOWED"
+        },
+        "outcomes": [
+          {
+            "need": "hunger",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 183,
+                "recognizedAt": 231.93333333341005
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 202,
+                "recognizedAt": 245.81666666675443
+              }
+            ],
+            "harms": [],
+            "status": "recognized-conditional-relief",
+            "evidence": [
+              {
+                "recognitionEvent": 462,
+                "recognizedAt": 540.3499999998372,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 486,
+                "recognizedAt": 589.5999999997924,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 487,
+                "recognizedAt": 592.5333333331231,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 489,
+                "recognizedAt": 595.4499999997871,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 491,
+                "recognizedAt": 598.3499999997845,
+                "sourceTarget": "object:738"
+              }
+            ]
+          },
+          {
+            "need": "thirst",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 188,
+                "recognizedAt": 235.8666666667465
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 206,
+                "recognizedAt": 249.7500000000909
+              }
+            ],
+            "harms": [],
+            "status": "recognized-conditional-relief",
+            "evidence": [
+              {
+                "recognitionEvent": 466,
+                "recognizedAt": 544.283333333167,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 488,
+                "recognizedAt": 593.5333333331222,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 490,
+                "recognizedAt": 596.4666666664529,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 492,
+                "recognizedAt": 599.3833333331169,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 493,
+                "recognizedAt": 602.2833333331142,
+                "sourceTarget": "object:738"
+              }
+            ]
+          },
+          {
+            "need": "energy",
+            "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:721",
+                "recognitionEvent": 183,
+                "recognizedAt": 231.93333333341005
+              },
+              {
+                "sourceTarget": "object:723",
+                "recognitionEvent": 202,
+                "recognizedAt": 245.81666666675443
+              }
+            ],
+            "harms": [],
+            "status": "recognized-conditional-relief",
+            "evidence": [
+              {
+                "recognitionEvent": 462,
+                "recognizedAt": 540.3499999998372,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 486,
+                "recognizedAt": 589.5999999997924,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 487,
+                "recognizedAt": 592.5333333331231,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 489,
+                "recognizedAt": 595.4499999997871,
+                "sourceTarget": "object:738"
+              },
+              {
+                "recognitionEvent": 491,
+                "recognizedAt": 598.3499999997845,
+                "sourceTarget": "object:738"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "i": 1,
+      "prefixVerified": true,
+      "stats": {
+        "liveFeedback": 19,
+        "firstHalfLiveFeedback": 11,
+        "secondHalfLiveFeedback": 8,
+        "finalSharedVerified": 8,
+        "oldPrefixSharedVerified": 11,
+        "finalRetainedMemory": 19,
+        "recognized": 28,
+        "accepted": 19,
+        "unqualified": 9,
+        "projectionFailures": 0,
+        "memoryBeyondFinalLedger": 11,
+        "admittedQueries": 74,
+        "supportedQueries": 8,
+        "secondHalfSupported": 8,
+        "path:no-matching-live-feedback": 8,
+        "follow:interruption-before-sample": 1,
+        "follow:swallowed-before-interruption": 5,
+        "follow:no-sample-before-horizon": 2
+      },
+      "queryCount": 8,
+      "inputHash": "ca8110543c3e8395eb2fbff1b4bd51a95aa96e129585f7a2bd488b23dbc7b220",
+      "scopedStats": {
+        "aster": {
+          "capturePeak": 608,
+          "contactPeak": 85,
+          "memoryPeak": 8,
+          "recognitions": 11,
+          "accepted": 8,
+          "unqualified": 3,
+          "projectionFailures": 0,
+          "records": 8,
+          "lastRecognition": 522
+        },
+        "mira": {
+          "capturePeak": 656,
+          "contactPeak": 98,
+          "memoryPeak": 11,
+          "recognitions": 17,
+          "accepted": 11,
+          "unqualified": 6,
+          "projectionFailures": 0,
+          "records": 11,
+          "lastRecognition": 592
+        }
+      },
+      "firstSupported": {
+        "t": 32993,
+        "actor": "mira",
+        "q": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:728",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "at": 549.8833333331619
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "firstEvent": 403,
+        "physical": "custody-acquired",
+        "followThrough": "interruption-before-sample",
+        "sample": null,
+        "outcomes": [
+          {
+            "need": "thirst",
+            "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "secondMotor": "sample",
+            "reason": "conditional-relief",
+            "supports": [
+              {
+                "sourceTarget": "object:725",
+                "recognitionEvent": 377,
+                "recognizedAt": 459.9999999999103
+              },
+              {
+                "sourceTarget": "object:726",
+                "recognitionEvent": 384,
+                "recognizedAt": 467.8333333332365
+              },
+              {
+                "sourceTarget": "object:730",
+                "recognitionEvent": 392,
+                "recognizedAt": 533.2499999998437
+              }
+            ],
+            "harms": [],
+            "status": "no-matching-live-feedback",
+            "evidence": []
+          }
+        ]
+      },
+      "firstRelief": null
+    }
+  ],
+  "rawHash": "b79c2006f8b3133948175a1554473b4b45fc10b151c209fee269b62d781d09ae"
+}
