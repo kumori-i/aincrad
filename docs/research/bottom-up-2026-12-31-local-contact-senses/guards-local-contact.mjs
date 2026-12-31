@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {localContactPose as project,observeLocalContact as see} from './local-contact-pose.mjs';
+const p={x:3,y:4},q=project(p,p,12),viewer={id:'a',scene:'v',awake:true,position:{x:1,y:1}},peer={id:'b',scene:'v',awake:true,position:p};
+a.equal(q.radius,Math.hypot(12,4));a.deepEqual(project(p,p,-12),q);a.equal(project(p,{x:4,y:4},12),null);a.equal(project(p,p,30),null);a.equal(project(p,p,NaN),null);
+a.deepEqual(see(viewer,peer,q,100,()=>true),{visibility:'radius',value:q.radius});
+a.deepEqual(see(viewer,peer,q,100,()=>true,{mask:true}),{visibility:'unknown'});
+a.deepEqual(see(viewer,peer,q,100,v=>v.x<10),{visibility:'unknown'});
+a.deepEqual(see(viewer,{...peer,awake:false},q,100,()=>true),{visibility:'unknown'});
+a.deepEqual(see(viewer,{...peer,scene:'c'},q,100,()=>true),{visibility:'unknown'});
+a.deepEqual(see(viewer,peer,q,5,()=>true),{visibility:'unknown'});
+a.deepEqual(see(peer,peer,q,100,()=>true,{self:true}),{visibility:'radius',value:q.radius});
+console.log('Direction-free geometry, finite bounds, no noncoincident change, conservative envelope visibility, mask, sleep, scope and own view guards passed');
