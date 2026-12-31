@@ -1,0 +1,15 @@
+--- a/live-body-chain.mjs
++++ b/live-body-chain.mjs
+@@ -4,9 +4,10 @@
+ import {projectBodyChains} from './native-body-chain-port.mjs';
+ import {cue} from './peer-cue.mjs';
+ export const LIVE_BODY_RULES=Object.freeze({captureLimit:1600,contactLimit:128});
+-export function createLiveBodyChainCollector(actor,session,epoch){
++export function createLiveBodyChainCollector(actor,session,epoch,{makeBodyMemory=null}={}){
+  let rows=[],contacts=[],lastRecognition=0,permit=null,closed=false;
+- const memory=createBodyChainMemory(actor,session,epoch,(a,id)=>a===actor&&permit?.recognitionEvent===id?permit:null);
++ const attest=(a,id)=>a===actor&&permit?.recognitionEvent===id?permit:null;
++ const memory=makeBodyMemory?makeBodyMemory(attest):createBodyChainMemory(actor,session,epoch,attest);
+  const stats={capturePeak:0,contactPeak:0,memoryPeak:0,recognitions:0,accepted:0,unqualified:0,projectionFailures:0};
+  const tokenOk=t=>t?.actor===actor&&t.session===session&&t.epoch===epoch;
+  function capture(item){

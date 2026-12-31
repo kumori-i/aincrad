@@ -1,0 +1,80 @@
+{
+  "checks": 22,
+  "exact": true,
+  "site": {
+    "mira": {
+      "x": 400,
+      "y": -2000
+    },
+    "aster": {
+      "x": 480,
+      "y": -2000
+    },
+    "tier": "A",
+    "initialVisibleWater": {
+      "mira": {
+        "id": "ozark-water:5:-24",
+        "x": 400,
+        "y": -1920,
+        "distance": 80
+      },
+      "aster": {
+        "id": "ozark-water:6:-25",
+        "x": 480,
+        "y": -2000,
+        "distance": 0
+      }
+    },
+    "visualCues": [
+      "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+    ],
+    "commonCues": [
+      "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+    ],
+    "diversity": 3,
+    "nearby": 6,
+    "hash": "73113f07311f5fc0ce4c48d3b15f574a4c37196ce6cb9be18c753777619d395f",
+    "seed": 75700,
+    "communication": 1040
+  },
+  "seconds": 480,
+  "counts": {
+    "menus": 230,
+    "decisions": 308,
+    "contacts": 156,
+    "forecasts": 102,
+    "bodyFeedback": 44,
+    "peerMotion": 10,
+    "peerState": 5,
+    "proposals": 10,
+    "actualSelected": 10,
+    "intentions": 1,
+    "waterEndpoints": 7,
+    "waterFeedback": 4
+  },
+  "prefixHashes": {
+    "rows": "74af38b67ab7c2dca7a4e9d68006c2422eb5b12b1278e020992c3bebe416ef04",
+    "decisions": "fd53894494a4ef84717099e3cb08976858eab30c4278016650a5ba73d60309da",
+    "menus": "9836f14de9bcb748228500c0c4e0af0b1e806a34e217ef9f17677cc86b7718c0",
+    "frames": "1149a730d7e9f01f32e7dcb5ad45e04b0dbb17782b9c653592480e50484bf424",
+    "menuBodies": "deef7e7fcdf5be669301863241bd64b18a7b1ec99d9568bf68ffef2e4b2d74da",
+    "accepted": "94e4d2cca630e58d44f30520d7742ed321d1365c78be09412d014349dbff04b1",
+    "bodySamples": "9906c5a7b9c46cb70acb1218b9e06815f775d3cf6b6fa565f2db7288252563f9",
+    "forecasts": "963bc8cc1f8ff513fdb3082f462056358569be0537fbafd19c84aa8cb19daf11",
+    "stateHypotheses": "a6b25856d4718c7941237eda29353f2fe987352be2ef5fe8e72f28a8a50c9456",
+    "chainReceipts": "abdae750cf24aca9027b96715340647de5c75826ff5df53f90778a27f8c54b6c",
+    "chainQueries": "0ca43628321edf4424207ab3eaba3dfaebc7bbe6ab5a917fe5ae0275dba9e498",
+    "chainEnded": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "intentionEvents": "c6a4b19c0c0f47e24aa53583052281a3a6abec30fc14c5a731c161b033876936",
+    "proposals": "8189a9739137fe3d0493b3fcc4f50a66ee6b89bca72fba9b64a685ee62aacff5",
+    "waterEndpoints": "9f5560c24cc60b3eb714119e2b3313d22f83f15c65fa377ef17e764f4f265667",
+    "waterFeedback": "87b1c64eebef85e4081938cc6df5fb1288ee1516bf5b31e7d6e1adcf7f0bac2b",
+    "proofDiagnostics": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "contacts": "a93a4acafb9c2c7614825bcf9ae96e1fe45bc397ea08fd918c317fabf3b69f82",
+    "hypotheses": "b247c87709493adb1d22e6dd7a2a0b1286be1d78ac3fb27489c19f31facae330"
+  },
+  "overallHash": "8ace16d36e0511216fa16d4fb6a7022a3d2457ba72066945ad8df70f0ac712c5"
+}

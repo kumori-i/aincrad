@@ -1,0 +1,20 @@
+--- a/lifetime-learner.mjs
++++ b/lifetime-learner.mjs
+@@ -31,8 +31,8 @@
+  }
+  return options.sort((a,b)=>a.gap-b.gap||a.index-b.index)[0]??{reason:'no-detachment-supported-near-tie'};
+ }
+-export function createLifetimeLearner(actor,session,epoch,{peerEnabled=true}={}){
+- const scope={actor,session,epoch},model=createGeneralSpecificPredictor(actor,session,epoch,outcomes,attest);
++export function createLifetimeLearner(actor,session,epoch,{peerEnabled=true,outcomeModel=null}={}){
++ const scope={actor,session,epoch},model=outcomeModel??createGeneralSpecificPredictor(actor,session,epoch,outcomes,attest);
+  const peer=createPeerCustodyMemory(actor);let motion=createSocialObserver(actor);
+  let attempts=[],contacts=[],previous=null,closed=false;
+  let peaks={own:0,attempts:0,contacts:0,peer:0,motion:0};
+@@ -89,5 +89,5 @@
+   const [mechanism,p]=reuse[0]??valid[0];
+   return {reason:'eligible',mechanism,index:p.index,gap:p.gap,choice:structuredClone(p.choice),proposal:structuredClone(p),coeligible:valid.map(([name,z])=>({mechanism:name,index:z.index,gap:z.gap}))};
+  }
+- return Object.freeze({receive,noteDecision,step,forecast,propose,predict:model.predict,inspect:()=>model.inspect(),stats:()=>structuredClone({peaks,own:model.inspect().length,attempts:attempts.length,contacts:contacts.length,peer:peer.inspect().length,motion:motion?.own().length??0}),close(){closed=true;model.close();peer.close();motion=null;attempts=[];contacts=[];previous=null;}});
++ return Object.freeze({receive,noteDecision,step,forecast,propose,predict:model.predict,inspect:()=>model.inspect(),stats:()=>structuredClone({peaks,own:model.inspect().length,attempts:attempts.length,contacts:contacts.length,peer:peer.inspect().length,motion:motion?.own().length??0}),close(){closed=true;if(!outcomeModel)model.close();peer.close();motion=null;attempts=[];contacts=[];previous=null;}});
+ }

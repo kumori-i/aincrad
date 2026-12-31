@@ -568,6 +568,27 @@
       "scope": "Authored initial arbitration of private body purpose, lifetime learned outcomes/peer/curiosity and broader attention using the same individual predictor; separate prior module gates, existing feasible menu. Frozen new-site research, no learned reward or default activation."
     },
     {
+      "id": "developmental-runtime",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/developmental-genome.mjs",
+        "docs/research/bottom-up-2026-12-31-developmental-genome-runtime/native-genome-port.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "capabilities": [
+        "developmental-runtime"
+      ],
+      "entry": "dna/experimental/developmental-genome.mjs",
+      "factory": "createDevelopmentalGenome",
+      "scope": "Executable per-individual scope construction from trusted host ports, one shared private predictor and body memory, clone-isolated intention, retirement. Exact enriched native prefix with 10 enacted learned choices; no cross-epoch memory persistence or new world-port proof."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],
@@ -590,5 +611,22 @@
       "capabilities": [],
       "scope": "Blank adaptive neural components, not pretrained skills or guaranteed human intelligence."
     }
-  ]
+  ],
+  "experimentalRuntime": {
+    "entry": "dna/experimental/developmental-genome.mjs",
+    "factory": "createDevelopmentalGenome",
+    "defaultEnabled": false,
+    "scope": [
+      "actor",
+      "session",
+      "epoch"
+    ],
+    "hostPortContract": [
+      "observableOutcomeCategories",
+      "attestOutcome",
+      "createProofPort",
+      "createLifetimePort",
+      "createBodyPort"
+    ]
+  }
 }
