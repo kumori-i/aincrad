@@ -1,0 +1,1018 @@
+{
+  "checks": 9873,
+  "total": {
+    "mixed-calibration": {
+      "scored": 276,
+      "logLoss": {
+        "recent64": 0.4925913096210609,
+        "consolidated64": 0.49444461026661324,
+        "recent256": 0.4907823901546008
+      },
+      "brier": {
+        "recent64": 0.27534031456664476,
+        "consolidated64": 0.2757224275630658,
+        "recent256": 0.2742281303398408
+      },
+      "returns": 0
+    },
+    "original-fresh": {
+      "scored": 241,
+      "logLoss": {
+        "recent64": 0.5912904384648999,
+        "consolidated64": 0.5916940696251756,
+        "recent256": 0.5903274106227203
+      },
+      "brier": {
+        "recent64": 0.33807984742450065,
+        "consolidated64": 0.33785246247992395,
+        "recent256": 0.3375076104843021
+      },
+      "returns": 0
+    },
+    "repaired-host": {
+      "scored": 22,
+      "logLoss": {
+        "recent64": 0.970806288274201,
+        "consolidated64": 0.970806288274201,
+        "recent256": 0.970806288274201
+      },
+      "brier": {
+        "recent64": 0.5808380681818182,
+        "consolidated64": 0.5808380681818182,
+        "recent256": 0.5808380681818182
+      },
+      "returns": 0
+    },
+    "unified-sparse": {
+      "scored": 27,
+      "logLoss": {
+        "recent64": 1.026622924761979,
+        "consolidated64": 1.026622924761979,
+        "recent256": 1.026622924761979
+      },
+      "brier": {
+        "recent64": 0.6167399691358026,
+        "consolidated64": 0.6167399691358026,
+        "recent256": 0.6167399691358026
+      },
+      "returns": 0
+    },
+    "unified-enriched": {
+      "scored": 199,
+      "logLoss": {
+        "recent64": 0.6702900872950335,
+        "consolidated64": 0.6704123469212213,
+        "recent256": 0.6702900872950335
+      },
+      "brier": {
+        "recent64": 0.4035141499685756,
+        "consolidated64": 0.4035339803298593,
+        "recent256": 0.4035141499685756
+      },
+      "returns": 0
+    }
+  },
+  "runs": [
+    {
+      "cohort": "mixed-calibration",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "scored": 159,
+        "consolidated:tie": 116,
+        "expanded:tie": 134,
+        "unknownForecast": 14,
+        "consolidated:worse": 27,
+        "consolidated:better": 16,
+        "expanded:better": 20,
+        "expanded:worse": 5
+      },
+      "sums": {
+        "recent64": {
+          "n": 159,
+          "logLoss": 0.47528802130152636,
+          "brier": 0.26624627955714864
+        },
+        "consolidated64": {
+          "n": 159,
+          "logLoss": 0.4771665627617581,
+          "brier": 0.26652763148996594
+        },
+        "recent256": {
+          "n": 159,
+          "logLoss": 0.47214801015219954,
+          "brier": 0.2643156956162813
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "8695c561c6262136e507e57a9e107f9186bb73c27caf2d18c7a66f5fb741571d",
+      "memory": [
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 64,
+              "anchors": 0,
+              "peak": 64,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 22,
+              "peak": 54,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 73,
+              "anchors": 0,
+              "peak": 73,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 64,
+              "anchors": 0,
+              "peak": 64,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 23,
+              "peak": 55,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 85,
+              "anchors": 0,
+              "peak": 85,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "mixed-calibration",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "scored": 117,
+        "consolidated:tie": 101,
+        "expanded:tie": 117,
+        "unknownForecast": 4,
+        "consolidated:better": 8,
+        "consolidated:worse": 8
+      },
+      "sums": {
+        "recent64": {
+          "n": 117,
+          "logLoss": 0.5161060347732488,
+          "brier": 0.28769887496416513
+        },
+        "consolidated64": {
+          "n": 117,
+          "logLoss": 0.5179250337988524,
+          "brier": 0.2882179196624066
+        },
+        "recent256": {
+          "n": 117,
+          "logLoss": 0.5161060347732488,
+          "brier": 0.28769887496416513
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "7b20785acd39893b7866b6aad8324b25545de696f262ae9e65e6a9a7248e61ed",
+      "memory": [
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 57,
+              "anchors": 0,
+              "peak": 57,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 16,
+              "peak": 48,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 57,
+              "anchors": 0,
+              "peak": 57,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 59,
+              "anchors": 0,
+              "peak": 59,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 10,
+              "peak": 43,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 59,
+              "anchors": 0,
+              "peak": 59,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "scored": 15,
+        "consolidated:tie": 15,
+        "expanded:tie": 15,
+        "unknownForecast": 1
+      },
+      "sums": {
+        "recent64": {
+          "n": 15,
+          "logLoss": 1.038591370178042,
+          "brier": 0.626
+        },
+        "consolidated64": {
+          "n": 15,
+          "logLoss": 1.038591370178042,
+          "brier": 0.626
+        },
+        "recent256": {
+          "n": 15,
+          "logLoss": 1.038591370178042,
+          "brier": 0.626
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "b30b41cdaf5540a9561038d81f79705989b0a9bac8645c302d639d9fab090316",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 7,
+              "anchors": 0,
+              "peak": 7,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 7,
+              "anchors": 0,
+              "peak": 7,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 7,
+              "anchors": 0,
+              "peak": 7,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 6,
+              "anchors": 0,
+              "peak": 6,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 6,
+              "anchors": 0,
+              "peak": 6,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 6,
+              "anchors": 0,
+              "peak": 6,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "scored": 141,
+        "consolidated:tie": 111,
+        "expanded:tie": 132,
+        "unknownForecast": 7,
+        "consolidated:better": 16,
+        "consolidated:worse": 14,
+        "expanded:better": 8,
+        "expanded:worse": 1
+      },
+      "sums": {
+        "recent64": {
+          "n": 141,
+          "logLoss": 0.5022024273725664,
+          "brier": 0.28025252069163
+        },
+        "consolidated64": {
+          "n": 141,
+          "logLoss": 0.5028923217670801,
+          "brier": 0.27986386982891376
+        },
+        "recent256": {
+          "n": 141,
+          "logLoss": 0.5005564010607557,
+          "brier": 0.27927444194987217
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "4ebf4c401940dcbd37ad288b23c4eafea2d413cce9d699f2d80d8ed0cd9a700c",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 64,
+              "anchors": 0,
+              "peak": 64,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 22,
+              "peak": 54,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 82,
+              "anchors": 0,
+              "peak": 82,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 58,
+              "anchors": 0,
+              "peak": 58,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 15,
+              "peak": 47,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 58,
+              "anchors": 0,
+              "peak": 58,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 2,
+      "status": "audited",
+      "stats": {
+        "scored": 85,
+        "consolidated:tie": 85,
+        "expanded:tie": 85,
+        "unknownForecast": 4
+      },
+      "sums": {
+        "recent64": {
+          "n": 85,
+          "logLoss": 0.6601362689157457,
+          "brier": 0.3831957389621744
+        },
+        "consolidated64": {
+          "n": 85,
+          "logLoss": 0.6601362689157457,
+          "brier": 0.3831957389621744
+        },
+        "recent256": {
+          "n": 85,
+          "logLoss": 0.6601362689157457,
+          "brier": 0.3831957389621744
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "e33e5ff1bc4bf86d8c6c5c2a79d08b98f4971fc5d0bd5aa16d9b0d78cc23b63c",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 43,
+              "anchors": 0,
+              "peak": 43,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 7,
+              "peak": 39,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 43,
+              "anchors": 0,
+              "peak": 43,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 41,
+              "anchors": 0,
+              "peak": 41,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 5,
+              "peak": 37,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 41,
+              "anchors": 0,
+              "peak": 41,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "repaired-host",
+      "i": 3,
+      "status": "audited",
+      "stats": {
+        "scored": 22,
+        "consolidated:tie": 22,
+        "expanded:tie": 22,
+        "unknownForecast": 1
+      },
+      "sums": {
+        "recent64": {
+          "n": 22,
+          "logLoss": 0.970806288274201,
+          "brier": 0.5808380681818182
+        },
+        "consolidated64": {
+          "n": 22,
+          "logLoss": 0.970806288274201,
+          "brier": 0.5808380681818182
+        },
+        "recent256": {
+          "n": 22,
+          "logLoss": 0.970806288274201,
+          "brier": 0.5808380681818182
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "08efa3823fe97edaa78d1a85392e0380f311f97a10e36449b743d55b60077f15",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 13,
+              "anchors": 0,
+              "peak": 13,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 13,
+              "anchors": 0,
+              "peak": 13,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 13,
+              "anchors": 0,
+              "peak": 13,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 8,
+              "anchors": 0,
+              "peak": 8,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 8,
+              "anchors": 0,
+              "peak": 8,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 8,
+              "anchors": 0,
+              "peak": 8,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "unified-sparse",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "scored": 17,
+        "consolidated:tie": 17,
+        "expanded:tie": 17
+      },
+      "sums": {
+        "recent64": {
+          "n": 17,
+          "logLoss": 0.9981330678355941,
+          "brier": 0.5971752450980392
+        },
+        "consolidated64": {
+          "n": 17,
+          "logLoss": 0.9981330678355941,
+          "brier": 0.5971752450980392
+        },
+        "recent256": {
+          "n": 17,
+          "logLoss": 0.9981330678355941,
+          "brier": 0.5971752450980392
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "c35aed0489dfd13b7b7f13b1b7819902545b73a6b016f6b78fe88bd7d8474338",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 9,
+              "anchors": 0,
+              "peak": 9,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 9,
+              "anchors": 0,
+              "peak": 9,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 9,
+              "anchors": 0,
+              "peak": 9,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 7,
+              "anchors": 0,
+              "peak": 7,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 7,
+              "anchors": 0,
+              "peak": 7,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 7,
+              "anchors": 0,
+              "peak": 7,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "unified-sparse",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "scored": 10,
+        "consolidated:tie": 10,
+        "expanded:tie": 10,
+        "unknownForecast": 3
+      },
+      "sums": {
+        "recent64": {
+          "n": 10,
+          "logLoss": 1.075055681536833,
+          "brier": 0.6500000000000001
+        },
+        "consolidated64": {
+          "n": 10,
+          "logLoss": 1.075055681536833,
+          "brier": 0.6500000000000001
+        },
+        "recent256": {
+          "n": 10,
+          "logLoss": 1.075055681536833,
+          "brier": 0.6500000000000001
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "ad68f344567d2c318148e25c4b99064e6ad0bf092461bba2e60ca3b2913cd6de",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 5,
+              "anchors": 0,
+              "peak": 5,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 5,
+              "anchors": 0,
+              "peak": 5,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 5,
+              "anchors": 0,
+              "peak": 5,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 3,
+              "anchors": 0,
+              "peak": 3,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 3,
+              "anchors": 0,
+              "peak": 3,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 3,
+              "anchors": 0,
+              "peak": 3,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "unified-enriched",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "scored": 109,
+        "consolidated:tie": 106,
+        "expanded:tie": 109,
+        "unknownForecast": 55,
+        "consolidated:worse": 2,
+        "consolidated:better": 1
+      },
+      "sums": {
+        "recent64": {
+          "n": 109,
+          "logLoss": 0.6550922003501355,
+          "brier": 0.39270665509045477
+        },
+        "consolidated64": {
+          "n": 109,
+          "logLoss": 0.6553154082915245,
+          "brier": 0.39274285914454155
+        },
+        "recent256": {
+          "n": 109,
+          "logLoss": 0.6550922003501355,
+          "brier": 0.39270665509045477
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "30e151718c252d065a233088bd9724732f84b01f66ef6276a4711e1538d16dc8",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 53,
+              "anchors": 0,
+              "peak": 53,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 14,
+              "peak": 46,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 53,
+              "anchors": 0,
+              "peak": 53,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 56,
+              "anchors": 0,
+              "peak": 56,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 15,
+              "peak": 47,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 56,
+              "anchors": 0,
+              "peak": 56,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "unified-enriched",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "scored": 90,
+        "consolidated:tie": 90,
+        "expanded:tie": 90,
+        "unknownForecast": 2
+      },
+      "sums": {
+        "recent64": {
+          "n": 90,
+          "logLoss": 0.68869641703941,
+          "brier": 0.4166032270987442
+        },
+        "consolidated64": {
+          "n": 90,
+          "logLoss": 0.68869641703941,
+          "brier": 0.4166032270987442
+        },
+        "recent256": {
+          "n": 90,
+          "logLoss": 0.68869641703941,
+          "brier": 0.4166032270987442
+        }
+      },
+      "retainedReturn": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "tie": 0,
+        "baselineLoss": 0,
+        "consolidatedLoss": 0
+      },
+      "firstReturn": null,
+      "returnHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "inputHash": "ee66f761db20ec0f0ef43032a6338cf65e4ad2d98eff472842579326c01cb291",
+      "memory": [
+        {
+          "scope": "[\"mira\",\"capture-2\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 63,
+              "anchors": 0,
+              "peak": 63,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 32,
+              "anchors": 20,
+              "peak": 52,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 63,
+              "anchors": 0,
+              "peak": 63,
+              "cap": 256
+            }
+          }
+        },
+        {
+          "scope": "[\"aster\",\"capture-1\",0]",
+          "policies": {
+            "recent64": {
+              "policy": "recent64",
+              "recent": 26,
+              "anchors": 0,
+              "peak": 26,
+              "cap": 64
+            },
+            "consolidated64": {
+              "policy": "consolidated64",
+              "recent": 26,
+              "anchors": 0,
+              "peak": 26,
+              "cap": 64
+            },
+            "recent256": {
+              "policy": "recent256",
+              "recent": 26,
+              "anchors": 0,
+              "peak": 26,
+              "cap": 256
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

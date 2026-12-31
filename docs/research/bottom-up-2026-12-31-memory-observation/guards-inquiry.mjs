@@ -1,0 +1,22 @@
+import a from 'node:assert/strict';import {peerStableInquiry} from './peer-stable-inquiry.mjs';import {createGeneralSpecificPredictor} from './general-specific.mjs';import {outcomes} from './native-prediction-port.mjs';import {cue} from './peer-cue.mjs';
+const scope={actor:'mira',session:'s',epoch:0},model=createGeneralSpecificPredictor(scope.actor,scope.session,scope.epoch,outcomes,(_,r)=>r.record);
+const appearance={shape:'tree',color:'green',texture:'rough'},k=cue({appearance});
+const other=JSON.stringify(['other','green','fibrous']);
+let seq=0;function add(motor,c,effect){const i=++seq,r={...scope,scene:'valley',target:'old'+i,cue:c,motor,sequence:i,event:i,at:i*2,startedAt:i*2-1,paid:1,effect};a(model.receive({completion:{token:{...scope,sequence:i},eventId:i},request:{type:motor,targetId:r.target},record:r}));}
+add('grasp',other,'observed-nondetachment');add('pull',other,'material-detached');
+const body={overall:'settled',hunger:'content',thirst:'quenched',energy:'steady',stamina:'easy breathing',fatigue:'fresh',sleepiness:'alert',sleep:'awake',pain:'none',thermal:'comfortable'};
+const entry={view:{actor:'mira',epoch:0,scene:'valley',position:{x:0,y:0},inventory:[],objects:[{id:'new',scene:'valley',position:{x:20,y:0},appearance,motion:'still',count:1}]},trace:{selected:0,sequence:-1,freeHand:-1,choices:[{action:{type:'grasp',targetId:'new'},score:9},{action:{type:'pull',targetId:'new'},score:8}]},body,lifecycle:'AWAKE',t:600,at:10};
+const signal={observer:'mira',peer:'aster',epoch:0,scene:'valley',begin:300,t:400,at:6.667,source:'other',cue:k,motor:'grasp',effect:'no-visible-detachment-or-custody',provenance:'tentative-observation'};
+const run=(e=entry,s=[signal],h=[],sc=scope)=>peerStableInquiry(e,model,sc,h,s);
+a.equal(run().reason,'eligible');a.equal(run(entry,[]).reason,'no-matching-observed-attempt');
+a.equal(run(entry,[{...signal,source:'new'}]).reason,'no-matching-observed-attempt');
+a.equal(run(entry,[{...signal,motor:'pull'}]).reason,'no-matching-observed-attempt');
+a.equal(run(entry,[{...signal,observer:'aster'}]).reason,'no-matching-observed-attempt');
+a.equal(run({...entry,t:4001,at:67},[signal]).reason,'no-matching-observed-attempt');
+a.equal(run({...entry,body:{...body,thirst:'dry mouth'}}).reason,'priority-or-scope');
+a.equal(run({...entry,trace:{...entry.trace,freeHand:0}}).reason,'priority-or-scope');
+a.equal(run(entry,[signal],[{actor:'mira',epoch:0,t:500,action:{type:'grasp',targetId:'new'}}]).reason,'own-target-trial');
+a.equal(run(entry,[signal],[{actor:'mira',epoch:0,t:500,action:{type:'pull',targetId:'new'}}]).reason,'no-near-tie');
+a.equal(run({...entry,view:{...entry.view,inventory:['new']}}).reason,'not-feasible');
+add('grasp',k,'observed-nondetachment');a.equal(run().reason,'own-comparable-experience');
+console.log('Peer stable inquiry own-support, scope, tentative-signal and priority guards passed');

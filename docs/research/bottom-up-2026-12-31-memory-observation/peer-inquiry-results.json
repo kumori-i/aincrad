@@ -1,0 +1,155 @@
+{
+  "checks": 6645,
+  "runs": [
+    {
+      "cohort": "mixed-calibration",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "menus": 420,
+        "priority-or-scope": 19,
+        "not-motor": 233,
+        "no-matching-observed-attempt": 103,
+        "not-feasible": 57,
+        "own-comparable-experience": 8,
+        "unmatched-or-prior-choice": 1
+      },
+      "offers": [],
+      "inputHash": "949d021d5bc3c5c5ceec3e6737cea75bae46bf72c0e398eb42911d2daae2cc61"
+    },
+    {
+      "cohort": "mixed-calibration",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "menus": 301,
+        "priority-or-scope": 6,
+        "no-matching-observed-attempt": 74,
+        "not-motor": 186,
+        "not-feasible": 35,
+        "unmatched-or-prior-choice": 5
+      },
+      "offers": [],
+      "inputHash": "0be8bd54c46fcebd2cccf264307810881c3db064228cfd213b55c26fbbc3be62"
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "menus": 33,
+        "priority-or-scope": 3,
+        "not-motor": 11,
+        "no-matching-observed-attempt": 13,
+        "not-feasible": 6
+      },
+      "offers": [],
+      "inputHash": "f11efbb8a301843a2104b935b6bf8e64a1d881da3128b642adaaac9b9a55e70f"
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "menus": 376,
+        "priority-or-scope": 3,
+        "no-matching-observed-attempt": 85,
+        "not-motor": 229,
+        "not-feasible": 59,
+        "unmatched-or-prior-choice": 9
+      },
+      "offers": [],
+      "inputHash": "5cf532730edccac193964b09dd7c865206a02416332edb22869c8deeafbfe0e1"
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 2,
+      "status": "audited",
+      "stats": {
+        "menus": 296,
+        "priority-or-scope": 52,
+        "no-matching-observed-attempt": 53,
+        "not-motor": 169,
+        "not-feasible": 22,
+        "unmatched-or-prior-choice": 17
+      },
+      "offers": [],
+      "inputHash": "2619cdf0824cb246bcea1b2a858ab9884baefd6fe17597046da4153b6c178dcf"
+    },
+    {
+      "cohort": "repaired-host",
+      "i": 3,
+      "status": "audited",
+      "stats": {
+        "menus": 69,
+        "priority-or-scope": 41,
+        "not-motor": 14,
+        "no-matching-observed-attempt": 6,
+        "not-feasible": 7,
+        "own-comparable-experience": 1,
+        "unmatched-or-prior-choice": 4
+      },
+      "offers": [],
+      "inputHash": "80f3de48df695bbf53ab652aa7c37c639393a5af4a9ecd4ee28a46c0528890cf"
+    },
+    {
+      "cohort": "unified-sparse",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "menus": 36,
+        "priority-or-scope": 9,
+        "no-matching-observed-attempt": 10,
+        "not-motor": 15,
+        "not-feasible": 2
+      },
+      "offers": [],
+      "inputHash": "008c925a855009b778cf674201cf506aac0a8ad361d42e4be9b8bde188d86551"
+    },
+    {
+      "cohort": "unified-sparse",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "menus": 28,
+        "priority-or-scope": 4,
+        "not-motor": 13,
+        "no-matching-observed-attempt": 10,
+        "not-feasible": 1
+      },
+      "offers": [],
+      "inputHash": "ea2c6f38b3b7384535c578669d08379bfff063d56b68288bd6b41a1b37776e1c"
+    },
+    {
+      "cohort": "unified-enriched",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "menus": 370,
+        "priority-or-scope": 3,
+        "no-matching-observed-attempt": 84,
+        "not-motor": 213,
+        "not-feasible": 70,
+        "unmatched-or-prior-choice": 1
+      },
+      "offers": [],
+      "inputHash": "cb586f3d7fbdf109776d778e49e5724542e9068fe2f2653c46155f4a033843d8"
+    },
+    {
+      "cohort": "unified-enriched",
+      "i": 1,
+      "status": "audited",
+      "stats": {
+        "menus": 260,
+        "priority-or-scope": 56,
+        "not-motor": 124,
+        "no-matching-observed-attempt": 54,
+        "not-feasible": 26,
+        "unmatched-or-prior-choice": 2
+      },
+      "offers": [],
+      "inputHash": "9a7de2e761619b4d8eeff6b6b5543526dade516093e5bed92a05661fe076932c"
+    }
+  ],
+  "gates": 0
+}

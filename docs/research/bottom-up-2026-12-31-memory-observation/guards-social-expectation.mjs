@@ -1,0 +1,16 @@
+import a from 'node:assert/strict';import {tentativeSocialExpectation} from './social-expectation.mjs';
+const q={actor:'mira',session:'s',epoch:0,scene:'valley',cue:'c',motor:'pull',target:'new',at:10,sequence:5};
+const labels=['material-detached','custody-acquired','observed-nondetachment'];
+const own={hierarchical:{specificCount:0,probabilities:[.3,.2,.5]}};
+const s={observer:'mira',peer:'aster',epoch:0,scene:'valley',cue:'c',motor:'pull',source:'old',t:300,at:5,effect:'no-visible-detachment-or-custody',provenance:'tentative-observation'};
+const f=(signals=[s],query=q,t=600,p=own)=>tentativeSocialExpectation(query,t,p,labels,signals);
+a.equal(f().weight,.25);a(Math.abs(f().probabilities[2]-1.75/3.25)<1e-12);a.deepEqual(f([]).probabilities,own.hierarchical.probabilities);
+a.equal(f([s,{...s,t:400,at:6.667}]).weight,.25);
+a.equal(f(Array.from({length:8},(_,i)=>({...s,source:'old'+i,t:300+i}))).weight,1);
+a.equal(f([{...s,source:'new'}]).weight,0);a.equal(f([{...s,peer:'mira'}]).weight,0);a.equal(f([{...s,observer:'aster'}]).weight,0);
+a.equal(f([{...s,epoch:1}]).weight,0);a.equal(f([{...s,scene:'other'}]).weight,0);a.equal(f([{...s,cue:'other'}]).weight,0);a.equal(f([{...s,motor:'grasp'}]).weight,0);
+a.equal(f([{...s,t:600,at:10}]).weight,0);a.equal(f([s],{...q,at:80},3901).weight,0);
+a.equal(f([{...s,provenance:'firsthand'}]).weight,0);
+a(f([s],q,600,{hierarchical:{specificCount:10,probabilities:[.3,.2,.5]}}).probabilities[2]<f().probabilities[2]);
+a.deepEqual(own.hierarchical.probabilities,[.3,.2,.5]);a.equal(tentativeSocialExpectation(q,600,{},labels,[s]),null);
+console.log('18 weak social hypothesis scope, age, deduplication, bounded influence and immutable own-memory guards passed');

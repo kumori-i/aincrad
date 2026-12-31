@@ -1,0 +1,331 @@
+{
+  "checks": 882,
+  "total": {
+    "matchedQueries": 13,
+    "scored": 10,
+    "worse": 1,
+    "logLossOwn": 4.087963955257561,
+    "logLossSocial": 4.001020308603547,
+    "brierOwn": 2.0231224654886524,
+    "brierSocial": 1.9755576912261417,
+    "noOwnSpecific": 1,
+    "noOwnSpecific:worse": 1,
+    "better": 9,
+    "unknown": 3
+  },
+  "runs": [
+    {
+      "cohort": "mixed-calibration",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "matchedQueries": 11,
+        "scored": 9,
+        "worse": 1,
+        "logLossOwn": 3.394816774697616,
+        "logLossSocial": 3.3650315418835497,
+        "brierOwn": 1.6481224654886524,
+        "brierSocial": 1.643377760430294,
+        "noOwnSpecific": 1,
+        "noOwnSpecific:worse": 1,
+        "better": 8,
+        "unknown": 2
+      },
+      "cases": [
+        {
+          "t": 4958,
+          "actor": "mira",
+          "target": "object:636",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "actual": "material-detached",
+          "before": 0.3333333333333333,
+          "after": 0.3076923076923077,
+          "weight": 0.25,
+          "ownSpecificCount": 0,
+          "sources": [
+            {
+              "t": 4335,
+              "source": "object:634",
+              "peer": "aster"
+            }
+          ]
+        },
+        {
+          "t": 5700,
+          "actor": "aster",
+          "target": "object:634",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "actual": "observed-nondetachment",
+          "before": 0.625,
+          "after": 0.6470588235294118,
+          "weight": 0.25,
+          "ownSpecificCount": 1,
+          "sources": [
+            {
+              "t": 4920,
+              "source": "object:636",
+              "peer": "mira"
+            }
+          ]
+        },
+        {
+          "t": 9659,
+          "actor": "mira",
+          "target": "object:635",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "weight": 0.25,
+          "actual": "unknown"
+        },
+        {
+          "t": 9955,
+          "actor": "aster",
+          "target": "object:729",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "actual": "observed-nondetachment",
+          "before": 0.8571428571428571,
+          "after": 0.8620689655172413,
+          "weight": 0.25,
+          "ownSpecificCount": 4,
+          "sources": [
+            {
+              "t": 9630,
+              "source": "object:722",
+              "peer": "mira"
+            }
+          ]
+        },
+        {
+          "t": 10106,
+          "actor": "mira",
+          "target": "object:637",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "weight": 0.25,
+          "actual": "unknown"
+        },
+        {
+          "t": 16512,
+          "actor": "mira",
+          "target": "object:635",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "actual": "observed-nondetachment",
+          "before": 0.6181818181818182,
+          "after": 0.6363636363636364,
+          "weight": 0.25,
+          "ownSpecificCount": 2,
+          "sources": [
+            {
+              "t": 14670,
+              "source": "object:637",
+              "peer": "aster"
+            }
+          ]
+        },
+        {
+          "t": 19438,
+          "actor": "aster",
+          "target": "object:736",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "actual": "observed-nondetachment",
+          "before": 0.75,
+          "after": 0.7575757575757576,
+          "weight": 0.25,
+          "ownSpecificCount": 5,
+          "sources": [
+            {
+              "t": 18030,
+              "source": "object:722",
+              "peer": "mira"
+            }
+          ]
+        },
+        {
+          "t": 20770,
+          "actor": "aster",
+          "target": "object:731",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "actual": "observed-nondetachment",
+          "before": 0.7777777777777778,
+          "after": 0.7837837837837838,
+          "weight": 0.25,
+          "ownSpecificCount": 6,
+          "sources": [
+            {
+              "t": 18030,
+              "source": "object:722",
+              "peer": "mira"
+            }
+          ]
+        },
+        {
+          "t": 21240,
+          "actor": "aster",
+          "target": "object:732",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "actual": "observed-nondetachment",
+          "before": 0.8,
+          "after": 0.8048780487804879,
+          "weight": 0.25,
+          "ownSpecificCount": 7,
+          "sources": [
+            {
+              "t": 18030,
+              "source": "object:722",
+              "peer": "mira"
+            }
+          ]
+        },
+        {
+          "t": 26392,
+          "actor": "mira",
+          "target": "object:739",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "actual": "observed-nondetachment",
+          "before": 0.925925925925926,
+          "after": 0.927927927927928,
+          "weight": 0.25,
+          "ownSpecificCount": 6,
+          "sources": [
+            {
+              "t": 24765,
+              "source": "object:722",
+              "peer": "aster"
+            }
+          ]
+        },
+        {
+          "t": 28477,
+          "actor": "aster",
+          "target": "object:493",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "actual": "observed-nondetachment",
+          "before": 0.7032967032967034,
+          "after": 0.713527851458886,
+          "weight": 0.25,
+          "ownSpecificCount": 4,
+          "sources": [
+            {
+              "t": 25500,
+              "source": "object:637",
+              "peer": "mira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "mixed-calibration",
+      "i": 1,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 0,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 1,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    },
+    {
+      "cohort": "original-fresh",
+      "i": 2,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    },
+    {
+      "cohort": "repaired-host",
+      "i": 3,
+      "status": "audited",
+      "stats": {
+        "matchedQueries": 1,
+        "scored": 1,
+        "better": 1,
+        "logLossOwn": 0.6931471805599453,
+        "logLossSocial": 0.6359887667199967,
+        "brierOwn": 0.375,
+        "brierSocial": 0.33217993079584773
+      },
+      "cases": [
+        {
+          "t": 2357,
+          "actor": "aster",
+          "target": "object:7",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "grasp",
+          "actual": "observed-nondetachment",
+          "before": 0.5,
+          "after": 0.5294117647058824,
+          "weight": 0.25,
+          "ownSpecificCount": 1,
+          "sources": [
+            {
+              "t": 1695,
+              "source": "object:8",
+              "peer": "mira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "unified-sparse",
+      "i": 0,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    },
+    {
+      "cohort": "unified-sparse",
+      "i": 1,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    },
+    {
+      "cohort": "unified-enriched",
+      "i": 0,
+      "status": "audited",
+      "stats": {
+        "matchedQueries": 1,
+        "unknown": 1
+      },
+      "cases": [
+        {
+          "t": 21250,
+          "actor": "aster",
+          "target": "object:566",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "weight": 0.25,
+          "actual": "unknown"
+        }
+      ]
+    },
+    {
+      "cohort": "unified-enriched",
+      "i": 1,
+      "status": "audited",
+      "stats": {},
+      "cases": []
+    }
+  ]
+}
