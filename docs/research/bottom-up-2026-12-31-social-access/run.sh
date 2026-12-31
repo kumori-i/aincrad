@@ -179,3 +179,8 @@ cp "$access/"{access-code-blind.mjs,access-code-blind-run.mjs} code-blind/
 sha256sum -c code-blind-live-freeze.sha256
 (cd code-blind;node access-code-blind-run.mjs 0 unified-shadow unified 240 active)
 node audit-code-blind-live.mjs
+cp "$access/"{availability-memory.mjs,guards-availability-memory.mjs,audit-availability-memory.mjs,memory-freeze.sha256} .
+sha256sum -c memory-freeze.sha256
+node guards-availability-memory.mjs
+node audit-availability-memory.mjs
+cmp availability-memory-results.json "$access/availability-memory-results.json"

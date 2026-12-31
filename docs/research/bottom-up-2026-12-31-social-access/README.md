@@ -27,3 +27,16 @@ run actual original active first, then the same active host using only
 generic success/failure and local observation, and compare complete
 exact trajectory, including all resulting decisions. Both live results
 pending. No rule retuning or expected success.
+
+## Bounded private memory extraction (read-only)
+
+A separate portable memory prototype retains only host-attested,
+actor/session/epoch/scene-scoped own paid observations with original
+times, deduplicates event identity, caps records at 64, returns an
+independent copy, and clears on retirement. A different target and
+strictly prior time are required for relevance. Using the three
+code-blind observed experiences in order, it reproduced all 701 menu
+reasons and the same one qualifying offer (seven exact checks; scope,
+capacity, retirement, duplicate and future-event tests passed).
+This is an extracted memory primitive, not an installed live module;
+the direct active prototype still uses a scoped prior history.
