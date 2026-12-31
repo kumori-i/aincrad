@@ -1,0 +1,817 @@
+{
+  "ordinary": {
+    "contacts": 371,
+    "old:unchanged": 253,
+    "typed:observation-without-detachment": 114,
+    "typed:observed-nondetachment": 139,
+    "old:change": 48,
+    "typed:material-detached": 48,
+    "old:unknown": 70,
+    "typed:unknown": 38,
+    "typed:custody-acquired": 32,
+    "native-held-code": 32,
+    "menus": 545,
+    "pressureOld:not-physical-contact": 305,
+    "pressureTyped:not-physical-contact": 305,
+    "custody:not-physical-contact": 305,
+    "pressureOld:insufficient-pressure": 158,
+    "pressureTyped:insufficient-pressure": 158,
+    "custody:no-custody-supported-near-tie": 56,
+    "custody:previous-motor-contact": 78,
+    "pressureOld:no-visible-feasible-source": 69,
+    "pressureTyped:no-visible-feasible-source": 69,
+    "custody:not-visible-feasible": 69,
+    "custody:eligible": 4,
+    "custody:preserve-known-success": 33,
+    "pressureOld:eligible": 9,
+    "pressureTyped:eligible": 9,
+    "regulation-native:unchanged": 5,
+    "pressureOld:no-untested-near-tie": 4,
+    "pressureTyped:no-untested-near-tie": 4,
+    "menu-unmatched": 1,
+    "regulation-native:ambiguous-observed-change": 3,
+    "regulation-native:changed-or-unusable-source": 1
+  },
+  "runs": [
+    {
+      "kind": "fresh-shadow",
+      "dir": "holdout",
+      "i": 0,
+      "held": 7,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 2637,
+          "at": 43.94999999999879,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 1,
+          "gap": 0.025234562810510397,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:723"
+            },
+            "score": 9.715276891831309,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 9,
+            "event": 21,
+            "at": 32.899999999999416,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:721",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.4999999999998614,
+            "heldTarget": "object:721"
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:723"
+            },
+            "score": 9.740511454641819,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        },
+        {
+          "t": 5567,
+          "at": 92.78333333332935,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 3,
+          "gap": 0.4574299561791122,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:728"
+            },
+            "score": 9.50564004201442,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 9,
+            "event": 21,
+            "at": 32.899999999999416,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:721",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.4999999999998614,
+            "heldTarget": "object:721"
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:728"
+            },
+            "score": 9.963069998193532,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ],
+      "regulationOffers": [
+        {
+          "t": 5567,
+          "at": 92.78333333332935,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 2,
+          "gap": 0.4021909632720053,
+          "choice": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:728"
+            },
+            "score": 9.560879034921527,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:728"
+            },
+            "score": 9.963069998193532,
+            "origin": null
+          },
+          "value": 0.75,
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 13,
+              "event": 29,
+              "at": 43.28333333333216,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:721",
+              "kind": "unchanged",
+              "paidSeconds": 4.785884190580909,
+              "wallSeconds": 4.799999999999727,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 14,
+              "event": 31,
+              "at": 48.749999999998515,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:723",
+              "kind": "unchanged",
+              "paidSeconds": 4.785884190580909,
+              "wallSeconds": 4.799999999999727,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 29,
+              "event": 65,
+              "at": 92.11666666666272,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:726",
+              "kind": "unchanged",
+              "paidSeconds": 4.592144194425459,
+              "wallSeconds": 4.5999999999997385,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "unchanged"
+        },
+        {
+          "t": 6133,
+          "at": 102.21666666666215,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 3,
+          "gap": 1.4933062801137567,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:728"
+            },
+            "score": 8.468044468201697,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:728"
+            },
+            "score": 9.961350748315454,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 5,
+              "event": 12,
+              "at": 18.566666666666894,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:721",
+              "kind": "unchanged",
+              "paidSeconds": 3.9122129641012853,
+              "wallSeconds": 3.916666666666586,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 22,
+              "event": 51,
+              "at": 71.3166666666639,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:726",
+              "kind": "unchanged",
+              "paidSeconds": 3.7492743575651044,
+              "wallSeconds": 3.749999999999787,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "unchanged"
+        }
+      ]
+    },
+    {
+      "kind": "fresh-shadow",
+      "dir": "holdout",
+      "i": 1,
+      "held": 5,
+      "pressureDiffs": [],
+      "offers": [],
+      "regulationOffers": []
+    },
+    {
+      "kind": "fresh-shadow",
+      "dir": "holdout",
+      "i": 2,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": [],
+      "regulationOffers": [
+        {
+          "t": 4359,
+          "at": 72.64999999999716,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 4,
+          "gap": 0.8241489799693227,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:652"
+            },
+            "score": 8.969235262367874,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:652"
+            },
+            "score": 9.793384242337197,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 2,
+              "event": 5,
+              "at": 6.483333333333316,
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:651",
+              "kind": "unchanged",
+              "paidSeconds": 3.9999999999999907,
+              "wallSeconds": 3.9999999999999862,
+              "scene": "valley"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 13,
+              "event": 28,
+              "at": 43.999999999998785,
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:654",
+              "kind": "unchanged",
+              "paidSeconds": 3.8287073524647273,
+              "wallSeconds": 3.8333333333331154,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "ambiguous-observed-change"
+        }
+      ]
+    },
+    {
+      "kind": "fresh-shadow",
+      "dir": "holdout",
+      "i": 3,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": [],
+      "regulationOffers": [
+        {
+          "t": 5237,
+          "at": 87.28333333332967,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 6,
+          "gap": 1.2021193937398493,
+          "choice": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:727"
+            },
+            "score": 8.746117054484785,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:727"
+            },
+            "score": 9.948236448224634,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 6,
+              "event": 13,
+              "at": 20.750000000000103,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:721",
+              "kind": "unchanged",
+              "paidSeconds": 4.890266205126607,
+              "wallSeconds": 4.899999999999736,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 10,
+              "event": 21,
+              "at": 39.11666666666573,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:724",
+              "kind": "unchanged",
+              "paidSeconds": 4.785884190580909,
+              "wallSeconds": 4.799999999999727,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "ambiguous-observed-change"
+        }
+      ]
+    },
+    {
+      "kind": "fresh-shadow",
+      "dir": "holdout",
+      "i": 4,
+      "held": 2,
+      "pressureDiffs": [],
+      "offers": [],
+      "regulationOffers": []
+    },
+    {
+      "kind": "fresh-shadow",
+      "dir": "holdout",
+      "i": 5,
+      "held": 6,
+      "pressureDiffs": [],
+      "offers": [
+        {
+          "t": 8692,
+          "at": 144.8666666666741,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 4,
+          "gap": 0.9836254948750138,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:723"
+            },
+            "score": 8.69990649074316,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 47,
+            "event": 103,
+            "at": 129.39999999999512,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:728",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.4451331025633034,
+            "wallSeconds": 2.4500000000010402,
+            "heldTarget": "object:728"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:723"
+            },
+            "score": 9.683531985618174,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        },
+        {
+          "t": 8747,
+          "at": 145.7833333333415,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 3,
+          "gap": 0.5672289053909481,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "score": 9.408260917291045,
+            "origin": null
+          },
+          "evidence": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sequence": 33,
+            "event": 74,
+            "at": 101.2166666666622,
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "verb": "grasp",
+            "target": "object:722",
+            "kind": "change",
+            "effect": "custody-acquired",
+            "paidSeconds": 2.499999999999996,
+            "wallSeconds": 2.499999999999858,
+            "heldTarget": "object:722"
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:726"
+            },
+            "score": 9.975489822681993,
+            "origin": null
+          },
+          "nativeEffect": "observed-nondetachment"
+        }
+      ],
+      "regulationOffers": [
+        {
+          "t": 3960,
+          "at": 65.99999999999754,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 5,
+          "gap": 0.6192637803032994,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:516"
+            },
+            "score": 9.345820043701679,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:516"
+            },
+            "score": 9.965083824004978,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 4,
+              "event": 11,
+              "at": 10.316666666666759,
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:521",
+              "kind": "unchanged",
+              "paidSeconds": 3.9999999999999907,
+              "wallSeconds": 4.000000000000109,
+              "scene": "valley"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 12,
+              "event": 28,
+              "at": 39.89999999999902,
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:518",
+              "kind": "unchanged",
+              "paidSeconds": 3.9122129641012853,
+              "wallSeconds": 3.916666666666444,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "changed-or-unusable-source"
+        },
+        {
+          "t": 8116,
+          "at": 135.26666666666645,
+          "actor": "aster",
+          "reason": "eligible",
+          "index": 4,
+          "gap": 1.2245910693891346,
+          "choice": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:721"
+            },
+            "score": 8.5781154721044,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:721"
+            },
+            "score": 9.802706541493535,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 31,
+              "event": 70,
+              "at": 88.68333333332959,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:725",
+              "kind": "unchanged",
+              "paidSeconds": 4.686592946956381,
+              "wallSeconds": 4.699999999999733,
+              "scene": "valley"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 43,
+              "event": 95,
+              "at": 119.53333333332783,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:728",
+              "kind": "unchanged",
+              "paidSeconds": 4.592144194425459,
+              "wallSeconds": 4.5999999999997385,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "unchanged"
+        },
+        {
+          "t": 9463,
+          "at": 157.71666666668432,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 5,
+          "gap": 1.0194638050161302,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:729"
+            },
+            "score": 8.973995296750218,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "score": 9.993459101766348,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 50,
+              "event": 109,
+              "at": 150.21666666667835,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:726",
+              "kind": "unchanged",
+              "paidSeconds": 4.416840996533865,
+              "wallSeconds": 4.433333333336861,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 52,
+              "event": 113,
+              "at": 157.0666666666838,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "pull",
+              "target": "object:727",
+              "kind": "unchanged",
+              "paidSeconds": 4.416840996533865,
+              "wallSeconds": 4.433333333336861,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "unchanged"
+        },
+        {
+          "t": 9768,
+          "at": 162.8000000000217,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 6,
+          "gap": 1.005517111159861,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "score": 8.80548746790737,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.81100457906723,
+            "origin": null
+          },
+          "value": 0.75,
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 27,
+              "event": 62,
+              "at": 82.51666666666327,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:725",
+              "kind": "unchanged",
+              "paidSeconds": 3.8287073524647273,
+              "wallSeconds": 3.8333333333331154,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 40,
+              "event": 89,
+              "at": 123.38333333332761,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:729",
+              "kind": "unchanged",
+              "paidSeconds": 3.6737153555403674,
+              "wallSeconds": 3.683333333333124,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 44,
+              "event": 97,
+              "at": 138.11666666666872,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:730",
+              "kind": "unchanged",
+              "paidSeconds": 3.6018414095285287,
+              "wallSeconds": 3.616666666669545,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "ambiguous-observed-change"
+        },
+        {
+          "t": 10388,
+          "at": 173.13333333336325,
+          "actor": "mira",
+          "reason": "eligible",
+          "index": 2,
+          "gap": 0.10101350490003824,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "score": 9.19950895756483,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:727"
+            },
+            "score": 9.300522462464869,
+            "origin": null
+          },
+          "value": 0.5,
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 40,
+              "event": 89,
+              "at": 123.38333333332761,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:729",
+              "kind": "unchanged",
+              "paidSeconds": 3.6737153555403674,
+              "wallSeconds": 3.683333333333124,
+              "scene": "valley"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 44,
+              "event": 97,
+              "at": 138.11666666666872,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "verb": "strike",
+              "target": "object:730",
+              "kind": "unchanged",
+              "paidSeconds": 3.6018414095285287,
+              "wallSeconds": 3.616666666669545,
+              "scene": "valley"
+            }
+          ],
+          "nativeEffect": "unchanged"
+        }
+      ]
+    }
+  ]
+}

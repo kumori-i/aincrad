@@ -1,0 +1,329 @@
+{
+  "audit": {
+    "contacts": 371,
+    "old:unchanged": 253,
+    "typed:observation-without-detachment": 114,
+    "typed:observed-nondetachment": 139,
+    "old:change": 48,
+    "typed:material-detached": 48,
+    "old:unknown": 70,
+    "typed:unknown": 38,
+    "typed:custody-acquired": 32,
+    "native-held-code": 32,
+    "menus": 545,
+    "pressureOld:not-physical-contact": 305,
+    "pressureTyped:not-physical-contact": 305,
+    "custody:not-physical-contact": 305,
+    "pressureOld:insufficient-pressure": 158,
+    "pressureTyped:insufficient-pressure": 158,
+    "custody:no-custody-supported-near-tie": 56,
+    "custody:previous-motor-contact": 78,
+    "pressureOld:no-visible-feasible-source": 69,
+    "pressureTyped:no-visible-feasible-source": 69,
+    "custody:not-visible-feasible": 69,
+    "custody:eligible": 4,
+    "custody:preserve-known-success": 33,
+    "pressureOld:eligible": 9,
+    "pressureTyped:eligible": 9,
+    "regulation-native:unchanged": 5,
+    "pressureOld:no-untested-near-tie": 4,
+    "pressureTyped:no-untested-near-tie": 4,
+    "menu-unmatched": 1,
+    "regulation-native:ambiguous-observed-change": 3,
+    "regulation-native:changed-or-unusable-source": 1
+  },
+  "panels": 6,
+  "gateRuns": 4,
+  "strict": 0,
+  "results": [
+    {
+      "dir": "holdout",
+      "i": 0,
+      "t": 5567,
+      "actor": "mira",
+      "target": "object:728",
+      "base": {
+        "type": "pull",
+        "targetId": "object:728"
+      },
+      "choice": {
+        "type": "strike",
+        "targetId": "object:728"
+      },
+      "value": 0.75,
+      "proof": [
+        {
+          "event": 29,
+          "target": "object:721",
+          "at": 43.28333333333216
+        },
+        {
+          "event": 31,
+          "target": "object:723",
+          "at": 48.749999999998515
+        },
+        {
+          "event": 65,
+          "target": "object:726",
+          "at": 92.11666666666272
+        }
+      ],
+      "gap": 0.4021909632720053,
+      "active": "unchanged",
+      "shadow": "unchanged",
+      "delay": null,
+      "secondary": {
+        "activeCode": "object_struck",
+        "controlCode": "nothing_detached",
+        "activeInventoryBefore": [
+          "object:721",
+          "object:726"
+        ],
+        "activeInventoryAfter": [
+          "object:721",
+          "object:726"
+        ],
+        "controlInventoryBefore": [
+          "object:721",
+          "object:726"
+        ],
+        "controlInventoryAfter": [
+          "object:721",
+          "object:726"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 12,
+          "unchanged": 47,
+          "paidSeconds": 181.33122490035294,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 10,
+          "unchanged": 52,
+          "paidSeconds": 183.42948284294573,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 10,
+          "unchanged": 52,
+          "paidSeconds": 183.42948284294573,
+          "diagnostics": 0
+        }
+      }
+    },
+    {
+      "dir": "holdout",
+      "i": 2,
+      "t": 4359,
+      "actor": "aster",
+      "target": "object:652",
+      "base": {
+        "type": "strike",
+        "targetId": "object:652"
+      },
+      "choice": {
+        "type": "grasp",
+        "targetId": "object:652"
+      },
+      "value": 0.5,
+      "proof": [
+        {
+          "event": 5,
+          "target": "object:651",
+          "at": 6.483333333333316
+        },
+        {
+          "event": 28,
+          "target": "object:654",
+          "at": 43.999999999998785
+        }
+      ],
+      "gap": 0.8241489799693227,
+      "active": "unchanged",
+      "shadow": "ambiguous-observed-change",
+      "delay": null,
+      "secondary": {
+        "activeCode": "object_still_attached",
+        "controlCode": "object_struck",
+        "activeInventoryBefore": [
+          "object:721"
+        ],
+        "activeInventoryAfter": [
+          "object:721"
+        ],
+        "controlInventoryBefore": [
+          "object:721"
+        ],
+        "controlInventoryAfter": [
+          "object:721"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 10,
+          "unchanged": 50,
+          "paidSeconds": 184.30232480606867,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 9,
+          "unchanged": 47,
+          "paidSeconds": 174.92373015956173,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 9,
+          "unchanged": 47,
+          "paidSeconds": 174.92373015956173,
+          "diagnostics": 0
+        }
+      }
+    },
+    {
+      "dir": "holdout",
+      "i": 3,
+      "t": 5237,
+      "actor": "mira",
+      "target": "object:727",
+      "base": {
+        "type": "pull",
+        "targetId": "object:727"
+      },
+      "choice": {
+        "type": "strike",
+        "targetId": "object:727"
+      },
+      "value": 0.5,
+      "proof": [
+        {
+          "event": 13,
+          "target": "object:721",
+          "at": 20.750000000000103
+        },
+        {
+          "event": 21,
+          "target": "object:724",
+          "at": 39.11666666666573
+        }
+      ],
+      "gap": 1.2021193937398493,
+      "active": "ambiguous-observed-change",
+      "shadow": "ambiguous-observed-change",
+      "delay": null,
+      "secondary": {
+        "activeCode": "object_struck",
+        "controlCode": "nothing_detached",
+        "activeInventoryBefore": [
+          "object:721",
+          "object:724"
+        ],
+        "activeInventoryAfter": [
+          "object:721",
+          "object:724"
+        ],
+        "controlInventoryBefore": [
+          "object:721",
+          "object:724"
+        ],
+        "controlInventoryAfter": [
+          "object:721",
+          "object:724"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 10,
+          "unchanged": 48,
+          "paidSeconds": 177.29045725556426,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 10,
+          "unchanged": 46,
+          "paidSeconds": 169.38082426588213,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 10,
+          "unchanged": 46,
+          "paidSeconds": 169.38082426588213,
+          "diagnostics": 0
+        }
+      }
+    },
+    {
+      "dir": "holdout",
+      "i": 5,
+      "t": 3960,
+      "actor": "aster",
+      "target": "object:516",
+      "base": {
+        "type": "strike",
+        "targetId": "object:516"
+      },
+      "choice": {
+        "type": "grasp",
+        "targetId": "object:516"
+      },
+      "value": 0.5,
+      "proof": [
+        {
+          "event": 11,
+          "target": "object:521",
+          "at": 10.316666666666759
+        },
+        {
+          "event": 28,
+          "target": "object:518",
+          "at": 39.89999999999902
+        }
+      ],
+      "gap": 0.6192637803032994,
+      "active": "unchanged",
+      "shadow": "changed-or-unusable-source",
+      "delay": null,
+      "secondary": {
+        "activeCode": "object_still_attached",
+        "controlCode": "object_struck",
+        "activeInventoryBefore": [
+          "object:722",
+          "object:725"
+        ],
+        "activeInventoryAfter": [
+          "object:722",
+          "object:725"
+        ],
+        "controlInventoryBefore": [
+          "object:722",
+          "object:725"
+        ],
+        "controlInventoryAfter": [
+          "object:722",
+          "object:725"
+        ]
+      },
+      "totals": {
+        "active": {
+          "changes": 9,
+          "unchanged": 55,
+          "paidSeconds": 194.74053906405408,
+          "diagnostics": 0
+        },
+        "shadow": {
+          "changes": 9,
+          "unchanged": 52,
+          "paidSeconds": 189.44887946278754,
+          "diagnostics": 0
+        },
+        "withheld": {
+          "changes": 9,
+          "unchanged": 52,
+          "paidSeconds": 189.44887946278754,
+          "diagnostics": 0
+        }
+      }
+    }
+  ]
+}

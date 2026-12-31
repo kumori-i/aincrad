@@ -1,0 +1,36 @@
+[
+  {
+    "site": 0,
+    "tick": 5567,
+    "actor": "mira",
+    "base": {
+      "type": "pull",
+      "targetId": "object:728"
+    },
+    "pressureChoice": {
+      "type": "strike",
+      "targetId": "object:728"
+    },
+    "custodyChoice": {
+      "type": "grasp",
+      "targetId": "object:728"
+    },
+    "custodyEvidence": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 9,
+      "event": 21,
+      "at": 32.899999999999416,
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "verb": "grasp",
+      "target": "object:721",
+      "kind": "change",
+      "effect": "custody-acquired",
+      "paidSeconds": 2.499999999999996,
+      "wallSeconds": 2.4999999999998614,
+      "heldTarget": "object:721"
+    }
+  }
+]
