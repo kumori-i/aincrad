@@ -169,3 +169,13 @@ patch --batch active/source/src/discovery.js < discovery-access.patch
 sha256sum -c live-freeze.sha256
 (cd active; node access-run.mjs 0 unified-shadow unified 240 active)
 node audit-live-access.mjs
+cp "$access/"{MASKING-PROTOCOL.md,access-code-blind.mjs,audit-code-blind.mjs,code-blind-freeze.sha256,audit-code-blind-live.mjs,code-blind-live-freeze.sha256} .
+sha256sum -c code-blind-freeze.sha256
+node audit-code-blind.mjs
+cmp code-blind-results.json "$access/code-blind-results.json"
+mkdir code-blind
+cp -a active/. code-blind/
+cp "$access/"{access-code-blind.mjs,access-code-blind-run.mjs} code-blind/
+sha256sum -c code-blind-live-freeze.sha256
+(cd code-blind;node access-code-blind-run.mjs 0 unified-shadow unified 240 active)
+node audit-code-blind-live.mjs

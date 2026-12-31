@@ -1,0 +1,145 @@
+{
+  "sites": [
+    {
+      "i": 0,
+      "allContacts": 127,
+      "prior": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 78,
+          "observedAt": 5910,
+          "at": 98.4999999999957,
+          "target": "object:726",
+          "motor": "strike",
+          "peer": "mira",
+          "paid": 3.6737153555403674
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 81,
+          "observedAt": 6225,
+          "at": 103.7499999999954,
+          "target": "object:724",
+          "motor": "pull",
+          "peer": "mira",
+          "paid": 4.686592946956381
+        }
+      ],
+      "counts": {
+        "not-contact": 147,
+        "not-currently-visible-held": 70,
+        "no-own-distinct-access-experience": 4,
+        "eligible": 1,
+        "priority-or-scope": 6,
+        "no-existing-near-tie-available-same-motor": 2
+      },
+      "choices": [
+        {
+          "actor": "aster",
+          "t": 6259,
+          "offer": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.12521596997976303,
+            "choice": {
+              "action": {
+                "type": "strike",
+                "targetId": "object:725"
+              },
+              "score": 9.833771608769894,
+              "origin": null
+            },
+            "target": {
+              "id": "object:725",
+              "scene": "valley",
+              "position": {
+                "x": -11080,
+                "y": -6760
+              },
+              "appearance": {
+                "shape": "long narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "smell": "fresh green"
+              },
+              "motion": "still",
+              "count": 1
+            },
+            "base": {
+              "action": {
+                "type": "strike",
+                "targetId": "object:724"
+              },
+              "score": 9.958987578749657,
+              "origin": null
+            },
+            "grip": {
+              "slot": 0,
+              "visibility": "occupied",
+              "position": {
+                "x": -11090,
+                "y": -6760
+              },
+              "body": {
+                "id": "object:724",
+                "appearance": {
+                  "shape": "small round clusters",
+                  "color": "purple",
+                  "texture": "soft"
+                }
+              }
+            },
+            "seenAt": 6255,
+            "peer": "mira",
+            "evidence": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "event": 78,
+              "observedAt": 5910,
+              "at": 98.4999999999957,
+              "target": "object:726",
+              "motor": "strike",
+              "peer": "mira",
+              "paid": 3.6737153555403674
+            }
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "allContacts": 290,
+      "prior": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 348,
+          "observedAt": 26355,
+          "at": 439.2499999999292,
+          "target": "object:729",
+          "motor": "grasp",
+          "peer": "aster",
+          "paid": 2.1291100517900943
+        }
+      ],
+      "counts": {
+        "not-contact": 278,
+        "not-currently-visible-held": 189,
+        "no-own-distinct-access-experience": 3,
+        "priority-or-scope": 1
+      },
+      "choices": []
+    }
+  ],
+  "checks": 6
+}
