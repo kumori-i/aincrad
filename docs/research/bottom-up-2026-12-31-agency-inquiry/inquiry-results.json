@@ -1,0 +1,195 @@
+{
+  "checks": 3932,
+  "runs": [
+    {
+      "cohort": "long-site0",
+      "mode": "unified-active",
+      "stats": {
+        "no-unused-discrepancy": 237,
+        "not-contact": 110,
+        "priority-or-scope": 317,
+        "recent-body-intention": 15,
+        "no-feasible-near-tie-observed-move": 6
+      },
+      "offers": []
+    },
+    {
+      "cohort": "long-site0",
+      "mode": "unified-shadow",
+      "stats": {
+        "no-unused-discrepancy": 307,
+        "not-contact": 135,
+        "no-feasible-near-tie-observed-move": 9,
+        "preserve-known-success": 1,
+        "priority-or-scope": 257,
+        "eligible": 2
+      },
+      "offers": [
+        {
+          "t": 45920,
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "incumbent": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:741"
+            },
+            "score": 4.114085929701105,
+            "origin": null
+          },
+          "reason": "eligible",
+          "signal": {
+            "id": 2,
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "observedAt": 45495,
+            "begin": 45435,
+            "initialNet": 21.6854540310596,
+            "provenance": "own-observed-discrepancy",
+            "cause": "unknown"
+          },
+          "index": 4,
+          "gap": 1.325783838096009,
+          "choice": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 400,
+                "y": -2000
+              }
+            },
+            "score": 2.788302091605096,
+            "origin": {
+              "objectId": "object:740",
+              "scene": "valley",
+              "position": {
+                "x": 400.008894033745,
+                "y": -1997.392844629853
+              },
+              "observedAt": 765.2999999996326
+            }
+          }
+        },
+        {
+          "t": 47885,
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "incumbent": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:741"
+            },
+            "score": 2.7419602106480547,
+            "origin": null
+          },
+          "reason": "eligible",
+          "signal": {
+            "id": 3,
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "observedAt": 47715,
+            "begin": 47655,
+            "initialNet": 27.87128100078417,
+            "provenance": "own-observed-discrepancy",
+            "cause": "unknown"
+          },
+          "index": 4,
+          "gap": 0.28357179787625064,
+          "choice": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 400,
+                "y": -2000
+              }
+            },
+            "score": 2.458388412771804,
+            "origin": {
+              "objectId": "object:740",
+              "scene": "valley",
+              "position": {
+                "x": 400.008894033745,
+                "y": -1997.392844629853
+              },
+              "observedAt": 797.8333333329364
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-active",
+      "stats": {
+        "no-unused-discrepancy": 135,
+        "not-contact": 84,
+        "priority-or-scope": 14,
+        "no-feasible-near-tie-observed-move": 3
+      },
+      "offers": []
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-shadow",
+      "stats": {
+        "no-unused-discrepancy": 180,
+        "not-contact": 75,
+        "priority-or-scope": 2,
+        "no-feasible-near-tie-observed-move": 5
+      },
+      "offers": []
+    },
+    {
+      "cohort": "sparse-site0",
+      "mode": "unified-shadow",
+      "stats": {
+        "not-contact": 10,
+        "no-unused-discrepancy": 20,
+        "priority-or-scope": 6
+      },
+      "offers": []
+    },
+    {
+      "cohort": "sparse-site1",
+      "mode": "unified-shadow",
+      "stats": {
+        "not-contact": 8,
+        "no-unused-discrepancy": 20
+      },
+      "offers": []
+    }
+  ],
+  "gates": 2
+}
