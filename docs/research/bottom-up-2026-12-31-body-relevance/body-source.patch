@@ -1,0 +1,12 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -731,7 +731,8 @@
+     if(typeof chooseLateOptional==='function'&&selected!==sequence&&selected!==freeHand&&contact(selected)){
+       const index=chooseLateOptional(choices,choices.indexOf(sequence),choices.indexOf(freeHand));
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+-      if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate))selected=candidate;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&(contact(candidate)||
++        (candidate.action.type==='sample'&&['inspect_object','strike'].includes(selected.action.type)&&candidate.action.targetId===selected.action.targetId&&npc.inventory.items.includes(candidate.action.targetId))))selected=candidate;
+     }
+     // Separate opt-in route attention experiment. Only already admitted
+     // optional observed-object routes can be exchanged; no new route supplied.

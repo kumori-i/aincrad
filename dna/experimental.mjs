@@ -15,3 +15,5 @@ export {createFeaturePredictor,FEATURE_RULES} from "./experimental/feature-predi
 export {createSelectiveFeaturePredictor,SELECTIVE_FEATURE_RULES} from "./experimental/selective-feature.mjs";
 
 export {createBodyChainMemory,BODY_CHAIN_RULES} from "./experimental/body-chain-memory.mjs";
+
+export {appraiseBodyPaths,relevantNeeds} from './experimental/body-relevance.mjs';

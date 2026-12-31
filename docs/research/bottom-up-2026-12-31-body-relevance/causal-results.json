@@ -1,0 +1,1713 @@
+{
+  "checks": 146,
+  "withheldExact": true,
+  "firstAcquisition": 51156,
+  "firstContinuation": 53114,
+  "shadow": {
+    "proposals": [],
+    "relevant": [
+      {
+        "t": 51156,
+        "endTick": 51396,
+        "motor": "pull",
+        "code": "nothing_detached",
+        "effect": "observed-nondetachment",
+        "event": 599
+      },
+      {
+        "t": 52922,
+        "endTick": 53034,
+        "motor": "grasp",
+        "code": "object_held",
+        "effect": "custody-acquired",
+        "event": 620
+      },
+      {
+        "t": 53114,
+        "endTick": 53267,
+        "motor": "strike",
+        "code": "object_struck",
+        "effect": "observed-nondetachment",
+        "event": 624
+      },
+      {
+        "t": 55665,
+        "endTick": 55731,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 665
+      },
+      {
+        "t": 55877,
+        "endTick": 55943,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 669
+      }
+    ],
+    "completed": [
+      {
+        "t": 51396,
+        "action": "pull",
+        "result": "nothing_detached",
+        "event": 599,
+        "ingestion": null,
+        "paid": 3.98482618121156
+      },
+      {
+        "t": 53034,
+        "action": "grasp",
+        "result": "object_held",
+        "event": 620,
+        "ingestion": null,
+        "paid": 1.8558417984423174
+      },
+      {
+        "t": 53267,
+        "action": "strike",
+        "result": "object_struck",
+        "event": 624,
+        "ingestion": null,
+        "paid": 2.5456898355173574
+      },
+      {
+        "t": 54581,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 647,
+        "ingestion": "ingestion:107",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 55731,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 665,
+        "ingestion": null,
+        "paid": 1.0942752719061215
+      },
+      {
+        "t": 55943,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 669,
+        "ingestion": null,
+        "paid": 1.0843521677965327
+      },
+      {
+        "t": 56721,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 680,
+        "ingestion": "ingestion:116",
+        "paid": 2.0995149744206762
+      }
+    ],
+    "firstCustody": {
+      "t": 52922,
+      "endTick": 53034,
+      "motor": "grasp",
+      "code": "object_held",
+      "effect": "custody-acquired",
+      "event": 620
+    },
+    "firstSample": {
+      "t": 54581,
+      "at": 909.6833333328346,
+      "event": 647,
+      "ingestionId": "ingestion:107",
+      "paid": 2.127757473150792
+    },
+    "samples": [
+      {
+        "t": 54581,
+        "at": 909.6833333328346,
+        "event": 647,
+        "ingestionId": "ingestion:107",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 56721,
+        "at": 945.3499999994689,
+        "event": 680,
+        "ingestionId": "ingestion:116",
+        "paid": 2.0995149744206762
+      }
+    ],
+    "feedback": [],
+    "relevantRelief": [],
+    "endpointFeedback": [
+      {
+        "id": "feedback:115",
+        "at": 942.8499999994712,
+        "objectId": "object:748",
+        "actionId": 647,
+        "ingestionId": "ingestion:107",
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 678
+      },
+      {
+        "id": "feedback:117",
+        "at": 952.9666666661286,
+        "objectId": "object:748",
+        "actionId": 647,
+        "ingestionId": "ingestion:107",
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 689
+      }
+    ],
+    "endpointEnergy": {
+      "id": "feedback:115",
+      "at": 942.8499999994712,
+      "objectId": "object:748",
+      "actionId": 647,
+      "ingestionId": "ingestion:107",
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none",
+      "source": "experienced",
+      "proofEventId": 678
+    },
+    "laterNeed": [
+      {
+        "t": 51600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 544.3254765001248
+      },
+      {
+        "t": 52200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 535.0987143216425
+      },
+      {
+        "t": 52800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 530.6861124920781
+      },
+      {
+        "t": 53400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 525.0504231277902
+      },
+      {
+        "t": 54000,
+        "body": {
+          "hunger": "content",
+          "thirst": "dry mouth",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 519.8326456329029
+      },
+      {
+        "t": 54600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 519.3051139136742
+      },
+      {
+        "t": 55200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 516.5924050239595
+      },
+      {
+        "t": 55800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 513.3973974873137
+      },
+      {
+        "t": 56400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "damp",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 509.6849609934153
+      },
+      {
+        "t": 57000,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 506.74009445065303
+      },
+      {
+        "t": 57600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 503.20009747645884
+      }
+    ]
+  },
+  "withheld": {
+    "proposals": [],
+    "relevant": [
+      {
+        "t": 51156,
+        "endTick": 51396,
+        "motor": "pull",
+        "code": "nothing_detached",
+        "effect": "observed-nondetachment",
+        "event": 599
+      },
+      {
+        "t": 52922,
+        "endTick": 53034,
+        "motor": "grasp",
+        "code": "object_held",
+        "effect": "custody-acquired",
+        "event": 620
+      },
+      {
+        "t": 53114,
+        "endTick": 53267,
+        "motor": "strike",
+        "code": "object_struck",
+        "effect": "observed-nondetachment",
+        "event": 624
+      },
+      {
+        "t": 55665,
+        "endTick": 55731,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 665
+      },
+      {
+        "t": 55877,
+        "endTick": 55943,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 669
+      }
+    ],
+    "completed": [
+      {
+        "t": 51396,
+        "action": "pull",
+        "result": "nothing_detached",
+        "event": 599,
+        "ingestion": null,
+        "paid": 3.98482618121156
+      },
+      {
+        "t": 53034,
+        "action": "grasp",
+        "result": "object_held",
+        "event": 620,
+        "ingestion": null,
+        "paid": 1.8558417984423174
+      },
+      {
+        "t": 53267,
+        "action": "strike",
+        "result": "object_struck",
+        "event": 624,
+        "ingestion": null,
+        "paid": 2.5456898355173574
+      },
+      {
+        "t": 54581,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 647,
+        "ingestion": "ingestion:107",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 55731,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 665,
+        "ingestion": null,
+        "paid": 1.0942752719061215
+      },
+      {
+        "t": 55943,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 669,
+        "ingestion": null,
+        "paid": 1.0843521677965327
+      },
+      {
+        "t": 56721,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 680,
+        "ingestion": "ingestion:116",
+        "paid": 2.0995149744206762
+      }
+    ],
+    "firstCustody": {
+      "t": 52922,
+      "endTick": 53034,
+      "motor": "grasp",
+      "code": "object_held",
+      "effect": "custody-acquired",
+      "event": 620
+    },
+    "firstSample": {
+      "t": 54581,
+      "at": 909.6833333328346,
+      "event": 647,
+      "ingestionId": "ingestion:107",
+      "paid": 2.127757473150792
+    },
+    "samples": [
+      {
+        "t": 54581,
+        "at": 909.6833333328346,
+        "event": 647,
+        "ingestionId": "ingestion:107",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 56721,
+        "at": 945.3499999994689,
+        "event": 680,
+        "ingestionId": "ingestion:116",
+        "paid": 2.0995149744206762
+      }
+    ],
+    "feedback": [],
+    "relevantRelief": [],
+    "endpointFeedback": [
+      {
+        "id": "feedback:115",
+        "at": 942.8499999994712,
+        "objectId": "object:748",
+        "actionId": 647,
+        "ingestionId": "ingestion:107",
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 678
+      },
+      {
+        "id": "feedback:117",
+        "at": 952.9666666661286,
+        "objectId": "object:748",
+        "actionId": 647,
+        "ingestionId": "ingestion:107",
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 689
+      }
+    ],
+    "endpointEnergy": {
+      "id": "feedback:115",
+      "at": 942.8499999994712,
+      "objectId": "object:748",
+      "actionId": 647,
+      "ingestionId": "ingestion:107",
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none",
+      "source": "experienced",
+      "proofEventId": 678
+    },
+    "laterNeed": [
+      {
+        "t": 51600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 544.3254765001248
+      },
+      {
+        "t": 52200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 535.0987143216425
+      },
+      {
+        "t": 52800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 530.6861124920781
+      },
+      {
+        "t": 53400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 525.0504231277902
+      },
+      {
+        "t": 54000,
+        "body": {
+          "hunger": "content",
+          "thirst": "dry mouth",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 519.8326456329029
+      },
+      {
+        "t": 54600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 519.3051139136742
+      },
+      {
+        "t": 55200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 516.5924050239595
+      },
+      {
+        "t": 55800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 513.3973974873137
+      },
+      {
+        "t": 56400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "damp",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 509.6849609934153
+      },
+      {
+        "t": 57000,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 506.74009445065303
+      },
+      {
+        "t": 57600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 503.20009747645884
+      }
+    ]
+  },
+  "active": {
+    "proposals": [
+      {
+        "t": 51156,
+        "actor": "mira",
+        "kind": "acquisition",
+        "action": {
+          "type": "grasp",
+          "targetId": "object:748"
+        },
+        "base": {
+          "type": "pull",
+          "targetId": "object:748"
+        },
+        "assessment": {
+          "needs": [
+            "energy"
+          ],
+          "adverse": false,
+          "support": [
+            {
+              "need": "energy",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "secondMotor": "sample",
+              "supports": [
+                {
+                  "sourceTarget": "object:746",
+                  "recognitionEvent": 546,
+                  "recognizedAt": 724.3333333330032
+                },
+                {
+                  "sourceTarget": "object:747",
+                  "recognitionEvent": 558,
+                  "recognizedAt": 746.6333333329829
+                }
+              ]
+            }
+          ],
+          "eligible": true
+        }
+      }
+    ],
+    "relevant": [
+      {
+        "t": 51156,
+        "endTick": 51268,
+        "motor": "grasp",
+        "code": "object_held",
+        "effect": "custody-acquired",
+        "event": 599
+      },
+      {
+        "t": 52790,
+        "endTick": 53026,
+        "motor": "pull",
+        "code": "nothing_detached",
+        "effect": "observed-nondetachment",
+        "event": 620
+      },
+      {
+        "t": 53106,
+        "endTick": 53259,
+        "motor": "strike",
+        "code": "object_struck",
+        "effect": "observed-nondetachment",
+        "event": 624
+      },
+      {
+        "t": 55803,
+        "endTick": 55869,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 669
+      },
+      {
+        "t": 56807,
+        "endTick": 56872,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 681
+      }
+    ],
+    "completed": [
+      {
+        "t": 51268,
+        "action": "grasp",
+        "result": "object_held",
+        "event": 599,
+        "ingestion": null,
+        "paid": 1.8558417984423174
+      },
+      {
+        "t": 53026,
+        "action": "pull",
+        "result": "nothing_detached",
+        "event": 620,
+        "ingestion": null,
+        "paid": 3.9246029977122863
+      },
+      {
+        "t": 53259,
+        "action": "strike",
+        "result": "object_struck",
+        "event": 624,
+        "ingestion": null,
+        "paid": 2.5456898355173574
+      },
+      {
+        "t": 55657,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 664,
+        "ingestion": "ingestion:112",
+        "paid": 2.1084625484932578
+      },
+      {
+        "t": 55869,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 669,
+        "ingestion": null,
+        "paid": 1.0891897068849155
+      },
+      {
+        "t": 56872,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 681,
+        "ingestion": null,
+        "paid": 1.0797505582734905
+      }
+    ],
+    "firstCustody": {
+      "t": 51156,
+      "endTick": 51268,
+      "motor": "grasp",
+      "code": "object_held",
+      "effect": "custody-acquired",
+      "event": 599
+    },
+    "firstSample": {
+      "t": 55657,
+      "at": 927.6166666661517,
+      "event": 664,
+      "ingestionId": "ingestion:112",
+      "paid": 2.1084625484932578
+    },
+    "samples": [
+      {
+        "t": 55657,
+        "at": 927.6166666661517,
+        "event": 664,
+        "ingestionId": "ingestion:112",
+        "paid": 2.1084625484932578
+      }
+    ],
+    "feedback": [],
+    "relevantRelief": [],
+    "endpointFeedback": [],
+    "endpointEnergy": null,
+    "laterNeed": [
+      {
+        "t": 51600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 545.9958605419987
+      },
+      {
+        "t": 52200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 539.8547725257908
+      },
+      {
+        "t": 52800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 535.3849178410343
+      },
+      {
+        "t": 53400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 525.117699309939
+      },
+      {
+        "t": 54000,
+        "body": {
+          "hunger": "content",
+          "thirst": "dry mouth",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 519.9710329261621
+      },
+      {
+        "t": 54600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 519.5596178340217
+      },
+      {
+        "t": 55200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 511.38218911052843
+      },
+      {
+        "t": 55800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 512.5173085903101
+      },
+      {
+        "t": 56400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 504.38381045231375
+      },
+      {
+        "t": 57000,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 501.5611290905042
+      },
+      {
+        "t": 57600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "winded",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "wet",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 495.7528751223264
+      }
+    ]
+  },
+  "continuationOnly": {
+    "proposals": [
+      {
+        "t": 53114,
+        "actor": "mira",
+        "kind": "continuation",
+        "action": {
+          "type": "sample",
+          "targetId": "object:748"
+        },
+        "base": {
+          "type": "strike",
+          "targetId": "object:748"
+        },
+        "assessment": {
+          "needs": [
+            "energy"
+          ],
+          "adverse": false,
+          "support": [
+            {
+              "need": "energy",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "secondMotor": "sample",
+              "supports": [
+                {
+                  "sourceTarget": "object:746",
+                  "recognitionEvent": 546,
+                  "recognizedAt": 724.3333333330032
+                },
+                {
+                  "sourceTarget": "object:747",
+                  "recognitionEvent": 558,
+                  "recognizedAt": 746.6333333329829
+                }
+              ]
+            }
+          ],
+          "eligible": true
+        }
+      }
+    ],
+    "relevant": [
+      {
+        "t": 51156,
+        "endTick": 51396,
+        "motor": "pull",
+        "code": "nothing_detached",
+        "effect": "observed-nondetachment",
+        "event": 599
+      },
+      {
+        "t": 52922,
+        "endTick": 53034,
+        "motor": "grasp",
+        "code": "object_held",
+        "effect": "custody-acquired",
+        "event": 620
+      },
+      {
+        "t": 54821,
+        "endTick": 54887,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 655
+      },
+      {
+        "t": 55095,
+        "endTick": 55161,
+        "motor": "inspect_object",
+        "code": "OBJECT_OBSERVED",
+        "effect": "observation-without-detachment",
+        "event": 659
+      }
+    ],
+    "completed": [
+      {
+        "t": 51396,
+        "action": "pull",
+        "result": "nothing_detached",
+        "event": 599,
+        "ingestion": null,
+        "paid": 3.98482618121156
+      },
+      {
+        "t": 53034,
+        "action": "grasp",
+        "result": "object_held",
+        "event": 620,
+        "ingestion": null,
+        "paid": 1.8558417984423174
+      },
+      {
+        "t": 53242,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 624,
+        "ingestion": "ingestion:106",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 54887,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 655,
+        "ingestion": null,
+        "paid": 1.0891897068849155
+      },
+      {
+        "t": 55161,
+        "action": "inspect_object",
+        "result": "OBJECT_OBSERVED",
+        "event": 659,
+        "ingestion": null,
+        "paid": 1.0843521677965327
+      },
+      {
+        "t": 55754,
+        "action": "sample",
+        "result": "SWALLOWED",
+        "event": 675,
+        "ingestion": "ingestion:115",
+        "paid": 2.1084625484932578
+      }
+    ],
+    "firstCustody": {
+      "t": 52922,
+      "endTick": 53034,
+      "motor": "grasp",
+      "code": "object_held",
+      "effect": "custody-acquired",
+      "event": 620
+    },
+    "firstSample": {
+      "t": 53242,
+      "at": 887.3666666661883,
+      "event": 624,
+      "ingestionId": "ingestion:106",
+      "paid": 2.127757473150792
+    },
+    "samples": [
+      {
+        "t": 53242,
+        "at": 887.3666666661883,
+        "event": 624,
+        "ingestionId": "ingestion:106",
+        "paid": 2.127757473150792
+      },
+      {
+        "t": 55754,
+        "at": 929.2333333328169,
+        "event": 675,
+        "ingestionId": "ingestion:115",
+        "paid": 2.1084625484932578
+      }
+    ],
+    "feedback": [
+      {
+        "t": 55232,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:748",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 620,
+        "acquiredAt": 883.8999999995248,
+        "outputTarget": "object:748",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 624,
+        "sampledAt": 887.3666666661883,
+        "ingestionId": "ingestion:106",
+        "feedbackId": "feedback:110",
+        "recognitionEvent": 661,
+        "recognizedAt": 920.5333333328248,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "t": 55605,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:748",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 620,
+        "acquiredAt": 883.8999999995248,
+        "outputTarget": "object:748",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 624,
+        "sampledAt": 887.3666666661883,
+        "ingestionId": "ingestion:106",
+        "feedbackId": "feedback:113",
+        "recognitionEvent": 672,
+        "recognizedAt": 926.7499999994858,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "relevantRelief": [
+      {
+        "t": 55232,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:748",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 620,
+        "acquiredAt": 883.8999999995248,
+        "outputTarget": "object:748",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 624,
+        "sampledAt": 887.3666666661883,
+        "ingestionId": "ingestion:106",
+        "feedbackId": "feedback:110",
+        "recognitionEvent": 661,
+        "recognizedAt": 920.5333333328248,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ],
+    "endpointFeedback": [
+      {
+        "id": "feedback:110",
+        "at": 920.5333333328248,
+        "objectId": "object:748",
+        "actionId": 624,
+        "ingestionId": "ingestion:106",
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 661
+      },
+      {
+        "id": "feedback:113",
+        "at": 926.7499999994858,
+        "objectId": "object:748",
+        "actionId": 624,
+        "ingestionId": "ingestion:106",
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "source": "experienced",
+        "proofEventId": 672
+      }
+    ],
+    "endpointEnergy": {
+      "id": "feedback:110",
+      "at": 920.5333333328248,
+      "objectId": "object:748",
+      "actionId": 624,
+      "ingestionId": "ingestion:106",
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none",
+      "source": "experienced",
+      "proofEventId": 661
+    },
+    "laterNeed": [
+      {
+        "t": 51600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 544.3254765001248
+      },
+      {
+        "t": 52200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 535.0987143216425
+      },
+      {
+        "t": 52800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 530.6861124920781
+      },
+      {
+        "t": 53400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 529.7538823264148
+      },
+      {
+        "t": 54000,
+        "body": {
+          "hunger": "content",
+          "thirst": "dry mouth",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 524.381915369947
+      },
+      {
+        "t": 54600,
+        "body": {
+          "hunger": "content",
+          "thirst": "dry mouth",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "availableEnergyKcal": 520.6828677507295
+      },
+      {
+        "t": 55200,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 523.9084719895872
+      },
+      {
+        "t": 55800,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 520.8727835374438
+      },
+      {
+        "t": 56400,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 516.4197042417038
+      },
+      {
+        "t": 57000,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 513.0574850450411
+      },
+      {
+        "t": 57600,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "availableEnergyKcal": 508.62922865322867
+      }
+    ]
+  },
+  "deltas": {
+    "custodySecondsEarlier": 29.433333333333334,
+    "activeSampleSecondsLater": 17.933333333333334,
+    "continuationSampleSecondsEarlier": 22.316666666666666,
+    "continuationRecognitionSecondsEarlier": 22.31666666664637
+  },
+  "hashes": {
+    "shadow": "6ec00133fd92eb3a84936c45a89b3344f5e406bac96466ed6995a7f889477564",
+    "withheld": "6ec00133fd92eb3a84936c45a89b3344f5e406bac96466ed6995a7f889477564",
+    "active": "44b12782f98f08115e0c0e092021b232af566fc72dd3807b0fd233e7ee335eaa",
+    "continuationOnly": "e64df056858de5c7fda26958f702716f95fc566b5e392af708bbba3011a78cb7"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "checks": 1558,
+  "sites": [
+    {
+      "i": 0,
+      "menuCount": 421,
+      "liveFeedback": 88,
+      "counters": {
+        "acquisition": {
+          "no-existing-scope": 2,
+          "no-current-need": 69,
+          "source-not-visible-feasible": 46,
+          "not-compatible-incumbent": 210,
+          "already-tried-source": 43,
+          "no-near-tie": 11,
+          "preserve-known-success": 27,
+          "no-relevant-conditional-path": 11,
+          "eligible": 1,
+          "priority-or-scope": 1
+        },
+        "continuation": {
+          "no-existing-scope": 2,
+          "no-current-need": 69,
+          "not-held": 78,
+          "not-compatible-incumbent": 204,
+          "continuity-interrupted": 46,
+          "no-certified-acquisition": 1,
+          "no-near-tie": 5,
+          "no-relevant-conditional-path": 14,
+          "eligible": 1,
+          "priority-or-scope": 1
+        }
+      },
+      "eligible": [
+        {
+          "kind": "acquisition",
+          "t": 51156,
+          "at": 852.5999999995532,
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:748"
+            },
+            "score": 9.95352217881009,
+            "origin": null
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.36543700052425265,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:748"
+              },
+              "score": 9.588085178285837,
+              "origin": null
+            },
+            "assessment": {
+              "needs": [
+                "energy"
+              ],
+              "adverse": false,
+              "support": [
+                {
+                  "need": "energy",
+                  "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "secondMotor": "sample",
+                  "supports": [
+                    {
+                      "sourceTarget": "object:746",
+                      "recognitionEvent": 546,
+                      "recognizedAt": 724.3333333330032
+                    },
+                    {
+                      "sourceTarget": "object:747",
+                      "recognitionEvent": 558,
+                      "recognizedAt": 746.6333333329829
+                    }
+                  ]
+                }
+              ],
+              "eligible": true
+            }
+          }
+        },
+        {
+          "kind": "continuation",
+          "t": 53114,
+          "at": 885.2333333328569,
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:748"
+            },
+            "score": 9.430039117112756,
+            "origin": null
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.04628882324323058,
+            "choice": {
+              "action": {
+                "type": "sample",
+                "targetId": "object:748"
+              },
+              "score": 9.383750293869525,
+              "origin": null
+            },
+            "assessment": {
+              "needs": [
+                "energy"
+              ],
+              "adverse": false,
+              "support": [
+                {
+                  "need": "energy",
+                  "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "secondMotor": "sample",
+                  "supports": [
+                    {
+                      "sourceTarget": "object:746",
+                      "recognitionEvent": 546,
+                      "recognizedAt": 724.3333333330032
+                    },
+                    {
+                      "sourceTarget": "object:747",
+                      "recognitionEvent": 558,
+                      "recognizedAt": 746.6333333329829
+                    }
+                  ]
+                }
+              ],
+              "eligible": true
+            },
+            "acquisition": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "sourceTarget": "object:748",
+              "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstMotor": "grasp",
+              "firstEvent": 620,
+              "outputTarget": "object:748",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "acquiredAt": 883.8999999995248,
+              "completedTick": 53034
+            }
+          }
+        }
+      ],
+      "scopeCount": 2
+    },
+    {
+      "i": 1,
+      "menuCount": 306,
+      "liveFeedback": 19,
+      "counters": {
+        "acquisition": {
+          "no-existing-scope": 2,
+          "no-current-need": 43,
+          "priority-or-scope": 5,
+          "not-compatible-incumbent": 164,
+          "source-not-visible-feasible": 31,
+          "preserve-known-success": 18,
+          "already-tried-source": 22,
+          "no-relevant-conditional-path": 10,
+          "no-near-tie": 11
+        },
+        "continuation": {
+          "no-existing-scope": 2,
+          "no-current-need": 43,
+          "priority-or-scope": 5,
+          "not-compatible-incumbent": 159,
+          "continuity-interrupted": 17,
+          "not-held": 60,
+          "no-relevant-conditional-path": 14,
+          "no-near-tie": 6
+        }
+      },
+      "eligible": [],
+      "scopeCount": 2
+    }
+  ]
+}
