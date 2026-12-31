@@ -1,0 +1,931 @@
+{
+  "motion": {
+    "totals": {
+      "all-peer-certified-custody": 113,
+      "complete-peer-motion": 434,
+      "no-prior-visible-source": 70,
+      "matched-ablation-checks": 1736,
+      "no-unique-new-grip": 306,
+      "motion-or-observer-discontinuity": 54,
+      "undetected-peer-certified-custody": 111,
+      "rejected:unseen-boundary": 54,
+      "custody-with-complete-motion": 19,
+      "own-or-already-held": 1,
+      "visible-peer-custody": 2,
+      "certified-custody": 2,
+      "correct-class": 2,
+      "incomplete-visible-window": 1,
+      "before-own-custody-same-cue": 1,
+      "grounded-technique-before-own-custody": 1
+    },
+    "runs": [
+      {
+        "dir": "social",
+        "i": 0,
+        "inputHash": "11bc4c7ad65f0ee52e8af98d664eb57b1c3694548546eb492ad9fea91e44cd89",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "complete-peer-motion": 30,
+          "no-prior-visible-source": 3,
+          "matched-ablation-checks": 120,
+          "no-unique-new-grip": 23,
+          "motion-or-observer-discontinuity": 4,
+          "undetected-peer-certified-custody": 5,
+          "rejected:unseen-boundary": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "social",
+        "i": 1,
+        "inputHash": "8d0f676c2fe5a9dbb4298ffdfed2bcc3e0e7b1e45a5d92eab818eef7538826fb",
+        "stats": {
+          "rejected:unseen-boundary": 4,
+          "all-peer-certified-custody": 5,
+          "complete-peer-motion": 18,
+          "no-unique-new-grip": 15,
+          "matched-ablation-checks": 72,
+          "no-prior-visible-source": 2,
+          "custody-with-complete-motion": 1,
+          "undetected-peer-certified-custody": 5,
+          "motion-or-observer-discontinuity": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "social",
+        "i": 2,
+        "inputHash": "98ccd9302ba0eb4cc6972c720fc724b7ab22d14dc721981242db31d1ab34fbbf",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "complete-peer-motion": 4,
+          "motion-or-observer-discontinuity": 3,
+          "matched-ablation-checks": 16,
+          "undetected-peer-certified-custody": 5,
+          "no-unique-new-grip": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "social",
+        "i": 3,
+        "inputHash": "3125c10db48aa13227953c47336571514ae0efdd9b4fca389d1eb021705561a9",
+        "stats": {
+          "rejected:unseen-boundary": 4,
+          "all-peer-certified-custody": 7,
+          "complete-peer-motion": 18,
+          "no-unique-new-grip": 12,
+          "matched-ablation-checks": 72,
+          "no-prior-visible-source": 3,
+          "motion-or-observer-discontinuity": 3,
+          "custody-with-complete-motion": 2,
+          "undetected-peer-certified-custody": 7
+        },
+        "rows": []
+      },
+      {
+        "dir": "social",
+        "i": 4,
+        "inputHash": "0b9b468cc31e9925d46294fe2354d691e792343677062e7e23877180c44629bf",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "complete-peer-motion": 15,
+          "no-unique-new-grip": 10,
+          "matched-ablation-checks": 60,
+          "no-prior-visible-source": 4,
+          "motion-or-observer-discontinuity": 1,
+          "custody-with-complete-motion": 1,
+          "undetected-peer-certified-custody": 5,
+          "rejected:unseen-boundary": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "fresh",
+        "i": 0,
+        "inputHash": "da0b71f3d58858a46eea93358d91ca833b382c19441c6f17e9b8138969c9587d",
+        "stats": {
+          "rejected:unseen-boundary": 1,
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 27,
+          "no-unique-new-grip": 15,
+          "matched-ablation-checks": 108,
+          "no-prior-visible-source": 4,
+          "motion-or-observer-discontinuity": 8,
+          "custody-with-complete-motion": 2,
+          "undetected-peer-certified-custody": 6
+        },
+        "rows": []
+      },
+      {
+        "dir": "fresh",
+        "i": 1,
+        "inputHash": "6611174046c46ea2b9bf747e58dd2c110f3cfa407dc2843ebbb1bc5e04762f16",
+        "stats": {
+          "rejected:unseen-boundary": 4,
+          "all-peer-certified-custody": 4,
+          "complete-peer-motion": 12,
+          "no-unique-new-grip": 8,
+          "matched-ablation-checks": 48,
+          "no-prior-visible-source": 1,
+          "undetected-peer-certified-custody": 3,
+          "motion-or-observer-discontinuity": 1,
+          "own-or-already-held": 1,
+          "custody-with-complete-motion": 2,
+          "visible-peer-custody": 1,
+          "certified-custody": 1,
+          "correct-class": 1
+        },
+        "rows": [
+          {
+            "hypothesis": {
+              "reason": "visible-peer-custody",
+              "observer": "mira",
+              "peer": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "t": 9165,
+              "at": 152.7500000000137,
+              "begin": 9015,
+              "source": "object:721",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "anchor": {
+                "x": 10082.099778122914,
+                "y": -1199.983015480099
+              },
+              "slot": 1,
+              "body": {
+                "id": "object:721",
+                "appearance": {
+                  "shape": "long narrow blades",
+                  "color": "green",
+                  "texture": "fibrous"
+                }
+              },
+              "sourceStillVisible": false,
+              "provenance": "tentative-observation",
+              "effect": "custody-acquired",
+              "uncertain": true
+            },
+            "prediction": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03602663974418759,
+              "margin": 0.18245930303723823,
+              "ownEvent": 5,
+              "ownEnd": 300
+            },
+            "status": "certified-custody",
+            "recognized": "correct-class",
+            "truth": {
+              "event": 111,
+              "verb": "grasp",
+              "target": "object:721",
+              "effect": "custody-acquired"
+            },
+            "priorOwn": true
+          }
+        ]
+      },
+      {
+        "dir": "fresh",
+        "i": 2,
+        "inputHash": "2ae103d609f7668165a3245063cfccca552b3f251bfe4fd9f3a52e24cbeb5a3e",
+        "stats": {
+          "rejected:unseen-boundary": 5,
+          "all-peer-certified-custody": 5,
+          "complete-peer-motion": 7,
+          "no-prior-visible-source": 3,
+          "matched-ablation-checks": 28,
+          "no-unique-new-grip": 2,
+          "undetected-peer-certified-custody": 5,
+          "motion-or-observer-discontinuity": 1,
+          "incomplete-visible-window": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "fresh",
+        "i": 3,
+        "inputHash": "973c6137ed8ab59e1cf757f2d55ad463e984388aaad8a0d1ffd763af78b0b5a5",
+        "stats": {
+          "rejected:unseen-boundary": 3,
+          "all-peer-certified-custody": 7,
+          "complete-peer-motion": 24,
+          "no-unique-new-grip": 19,
+          "matched-ablation-checks": 96,
+          "no-prior-visible-source": 2,
+          "motion-or-observer-discontinuity": 3,
+          "undetected-peer-certified-custody": 7
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 0,
+        "inputHash": "d0564deeacd1bf683e297739c8bdfb1ce59759e57f72e5b0444409d16a0d55d3",
+        "stats": {
+          "rejected:unseen-boundary": 3,
+          "all-peer-certified-custody": 7,
+          "complete-peer-motion": 25,
+          "no-unique-new-grip": 17,
+          "matched-ablation-checks": 100,
+          "no-prior-visible-source": 6,
+          "motion-or-observer-discontinuity": 2,
+          "undetected-peer-certified-custody": 7,
+          "custody-with-complete-motion": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 1,
+        "inputHash": "f7f0b77a8c215f904b94cd8310967455bdf52cfe47a937ef937520fe322aa490",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "complete-peer-motion": 9,
+          "no-prior-visible-source": 4,
+          "matched-ablation-checks": 36,
+          "no-unique-new-grip": 3,
+          "motion-or-observer-discontinuity": 2,
+          "undetected-peer-certified-custody": 5
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 2,
+        "inputHash": "a42653cedb2ff0b50f8ea7a388c15196f60f5763a4879f4afca49fa85f500e62",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 27,
+          "no-unique-new-grip": 19,
+          "matched-ablation-checks": 108,
+          "no-prior-visible-source": 3,
+          "motion-or-observer-discontinuity": 5,
+          "undetected-peer-certified-custody": 6
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 3,
+        "inputHash": "150a543420b2c7d282e0d67a512db32248967999a7fa6764b6c0cbc0f8027060",
+        "stats": {
+          "rejected:unseen-boundary": 4,
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 28,
+          "no-prior-visible-source": 3,
+          "matched-ablation-checks": 112,
+          "no-unique-new-grip": 22,
+          "custody-with-complete-motion": 3,
+          "motion-or-observer-discontinuity": 3,
+          "undetected-peer-certified-custody": 6
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 4,
+        "inputHash": "e65ca98ccdf1994e56667d06dcd3a8cbfc321fd941927bc6a9fa5d8e10506df6",
+        "stats": {
+          "all-peer-certified-custody": 2,
+          "complete-peer-motion": 10,
+          "no-prior-visible-source": 3,
+          "matched-ablation-checks": 40,
+          "no-unique-new-grip": 7,
+          "undetected-peer-certified-custody": 2,
+          "rejected:unseen-boundary": 1
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 5,
+        "inputHash": "c170f8ce11f4d900716540dfe1954d328fa09ea7214a4c66f4291af061af2277",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 31,
+          "no-prior-visible-source": 8,
+          "matched-ablation-checks": 124,
+          "no-unique-new-grip": 21,
+          "motion-or-observer-discontinuity": 2,
+          "custody-with-complete-motion": 3,
+          "undetected-peer-certified-custody": 6,
+          "rejected:unseen-boundary": 3
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 0,
+        "inputHash": "9f265a67eca57374fd410d7a9c410445eedc304d9fd66c10b3c68c67bdedb48f",
+        "stats": {
+          "rejected:unseen-boundary": 2,
+          "all-peer-certified-custody": 4,
+          "complete-peer-motion": 8,
+          "no-unique-new-grip": 3,
+          "matched-ablation-checks": 32,
+          "no-prior-visible-source": 3,
+          "motion-or-observer-discontinuity": 2,
+          "undetected-peer-certified-custody": 4
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 1,
+        "inputHash": "65ae6b0ad7aa51b09a735f3fae57940e1aeb30d014e80181623dedc1ef17a424",
+        "stats": {
+          "rejected:unseen-boundary": 2,
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 31,
+          "no-unique-new-grip": 23,
+          "matched-ablation-checks": 124,
+          "no-prior-visible-source": 4,
+          "custody-with-complete-motion": 1,
+          "motion-or-observer-discontinuity": 4,
+          "undetected-peer-certified-custody": 6
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 2,
+        "inputHash": "4cfc83156b7cc493a0caba13664fc2a44e9fdf97e21e95fdabc0098e1a175276",
+        "stats": {
+          "rejected:unseen-boundary": 4,
+          "all-peer-certified-custody": 3,
+          "complete-peer-motion": 27,
+          "no-unique-new-grip": 18,
+          "matched-ablation-checks": 108,
+          "no-prior-visible-source": 3,
+          "motion-or-observer-discontinuity": 5,
+          "visible-peer-custody": 1,
+          "custody-with-complete-motion": 1,
+          "certified-custody": 1,
+          "correct-class": 1,
+          "before-own-custody-same-cue": 1,
+          "grounded-technique-before-own-custody": 1,
+          "undetected-peer-certified-custody": 2
+        },
+        "rows": [
+          {
+            "hypothesis": {
+              "reason": "visible-peer-custody",
+              "observer": "aster",
+              "peer": "mira",
+              "epoch": 0,
+              "scene": "valley",
+              "t": 9660,
+              "at": 161.00000000002026,
+              "begin": 9495,
+              "source": "object:722",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "anchor": {
+                "x": -3800,
+                "y": 5040
+              },
+              "slot": 1,
+              "body": {
+                "id": "object:722",
+                "appearance": {
+                  "shape": "round",
+                  "color": "red-green",
+                  "texture": "smooth"
+                }
+              },
+              "sourceStillVisible": false,
+              "provenance": "tentative-observation",
+              "effect": "custody-acquired",
+              "uncertain": true
+            },
+            "prediction": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.012983257243635095,
+              "margin": 0.19605527616688254,
+              "ownEvent": 76,
+              "ownEnd": 5625
+            },
+            "status": "certified-custody",
+            "recognized": "correct-class",
+            "truth": {
+              "event": 124,
+              "verb": "grasp",
+              "target": "object:722",
+              "effect": "custody-acquired"
+            },
+            "priorOwn": false
+          }
+        ]
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 3,
+        "inputHash": "944dd9f180ade52c9a428c5e03a248ed66553ea63bcf1dd8290200edda4270be",
+        "stats": {
+          "rejected:unseen-boundary": 3,
+          "all-peer-certified-custody": 7,
+          "complete-peer-motion": 32,
+          "no-unique-new-grip": 26,
+          "matched-ablation-checks": 128,
+          "no-prior-visible-source": 5,
+          "motion-or-observer-discontinuity": 1,
+          "custody-with-complete-motion": 2,
+          "undetected-peer-certified-custody": 7
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 4,
+        "inputHash": "6f9b8f8b77cf0cba2e4e0667e694179a7bdac4005ba235b10a311543d3a2e1ea",
+        "stats": {
+          "rejected:unseen-boundary": 5,
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 30,
+          "no-unique-new-grip": 25,
+          "matched-ablation-checks": 120,
+          "no-prior-visible-source": 3,
+          "motion-or-observer-discontinuity": 2,
+          "undetected-peer-certified-custody": 6
+        },
+        "rows": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 5,
+        "inputHash": "fb3ebfcec287831560f4322b48468282dda7878cabdf3302a19ff85a5f4e7169",
+        "stats": {
+          "rejected:unseen-boundary": 4,
+          "all-peer-certified-custody": 6,
+          "complete-peer-motion": 21,
+          "no-unique-new-grip": 17,
+          "matched-ablation-checks": 84,
+          "no-prior-visible-source": 3,
+          "motion-or-observer-discontinuity": 1,
+          "undetected-peer-certified-custody": 6
+        },
+        "rows": []
+      }
+    ]
+  },
+  "state": {
+    "totals": {
+      "all-peer-certified-custody": 113,
+      "unobserved-or-moving": 8080,
+      "no-unique-transition": 21862,
+      "source-not-identified": 89,
+      "visible-custody-transition": 38,
+      "ablation-checks": 114,
+      "certified-custody": 37,
+      "before-own-custody-same-cue": 19,
+      "new-certified-state-observations": 35,
+      "new-before-own-custody": 17,
+      "undetected-peer-certified-custody": 76,
+      "ambiguous-or-own-transition": 5,
+      "grips-or-source-unseen": 124,
+      "unverified": 1
+    },
+    "runs": [
+      {
+        "dir": "social",
+        "i": 0,
+        "inputHash": "11bc4c7ad65f0ee52e8af98d664eb57b1c3694548546eb492ad9fea91e44cd89",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "unobserved-or-moving": 132,
+          "no-unique-transition": 1299,
+          "source-not-identified": 4,
+          "visible-custody-transition": 3,
+          "ablation-checks": 9,
+          "certified-custody": 3,
+          "before-own-custody-same-cue": 2,
+          "new-certified-state-observations": 3,
+          "new-before-own-custody": 2,
+          "undetected-peer-certified-custody": 2
+        },
+        "observations": 3,
+        "unverified": []
+      },
+      {
+        "dir": "social",
+        "i": 1,
+        "inputHash": "8d0f676c2fe5a9dbb4298ffdfed2bcc3e0e7b1e45a5d92eab818eef7538826fb",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "unobserved-or-moving": 341,
+          "no-unique-transition": 1091,
+          "source-not-identified": 4,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 2,
+          "new-before-own-custody": 1,
+          "undetected-peer-certified-custody": 3
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "social",
+        "i": 2,
+        "inputHash": "98ccd9302ba0eb4cc6972c720fc724b7ab22d14dc721981242db31d1ab34fbbf",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "unobserved-or-moving": 1176,
+          "no-unique-transition": 261,
+          "source-not-identified": 1,
+          "undetected-peer-certified-custody": 5
+        },
+        "observations": 0,
+        "unverified": []
+      },
+      {
+        "dir": "social",
+        "i": 3,
+        "inputHash": "3125c10db48aa13227953c47336571514ae0efdd9b4fca389d1eb021705561a9",
+        "stats": {
+          "all-peer-certified-custody": 7,
+          "unobserved-or-moving": 188,
+          "no-unique-transition": 1240,
+          "source-not-identified": 5,
+          "visible-custody-transition": 4,
+          "ablation-checks": 12,
+          "certified-custody": 4,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 4,
+          "new-before-own-custody": 1,
+          "ambiguous-or-own-transition": 1,
+          "undetected-peer-certified-custody": 3
+        },
+        "observations": 4,
+        "unverified": []
+      },
+      {
+        "dir": "social",
+        "i": 4,
+        "inputHash": "0b9b468cc31e9925d46294fe2354d691e792343677062e7e23877180c44629bf",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "unobserved-or-moving": 70,
+          "no-unique-transition": 1360,
+          "source-not-identified": 4,
+          "visible-custody-transition": 3,
+          "ablation-checks": 9,
+          "certified-custody": 3,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 3,
+          "new-before-own-custody": 1,
+          "ambiguous-or-own-transition": 1,
+          "undetected-peer-certified-custody": 2
+        },
+        "observations": 3,
+        "unverified": []
+      },
+      {
+        "dir": "fresh",
+        "i": 0,
+        "inputHash": "da0b71f3d58858a46eea93358d91ca833b382c19441c6f17e9b8138969c9587d",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1302,
+          "source-not-identified": 6,
+          "visible-custody-transition": 3,
+          "ablation-checks": 9,
+          "certified-custody": 3,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 3,
+          "new-before-own-custody": 1,
+          "unobserved-or-moving": 127,
+          "undetected-peer-certified-custody": 3
+        },
+        "observations": 3,
+        "unverified": []
+      },
+      {
+        "dir": "fresh",
+        "i": 1,
+        "inputHash": "6611174046c46ea2b9bf747e58dd2c110f3cfa407dc2843ebbb1bc5e04762f16",
+        "stats": {
+          "all-peer-certified-custody": 4,
+          "no-unique-transition": 822,
+          "source-not-identified": 3,
+          "visible-custody-transition": 3,
+          "ablation-checks": 9,
+          "certified-custody": 3,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 2,
+          "new-before-own-custody": 1,
+          "unobserved-or-moving": 609,
+          "undetected-peer-certified-custody": 1,
+          "ambiguous-or-own-transition": 1
+        },
+        "observations": 3,
+        "unverified": []
+      },
+      {
+        "dir": "fresh",
+        "i": 2,
+        "inputHash": "2ae103d609f7668165a3245063cfccca552b3f251bfe4fd9f3a52e24cbeb5a3e",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "unobserved-or-moving": 1130,
+          "no-unique-transition": 195,
+          "source-not-identified": 3,
+          "grips-or-source-unseen": 110,
+          "undetected-peer-certified-custody": 5
+        },
+        "observations": 0,
+        "unverified": []
+      },
+      {
+        "dir": "fresh",
+        "i": 3,
+        "inputHash": "973c6137ed8ab59e1cf757f2d55ad463e984388aaad8a0d1ffd763af78b0b5a5",
+        "stats": {
+          "all-peer-certified-custody": 7,
+          "no-unique-transition": 1278,
+          "source-not-identified": 4,
+          "visible-custody-transition": 3,
+          "ablation-checks": 9,
+          "certified-custody": 3,
+          "new-certified-state-observations": 3,
+          "unobserved-or-moving": 153,
+          "undetected-peer-certified-custody": 4,
+          "before-own-custody-same-cue": 1,
+          "new-before-own-custody": 1
+        },
+        "observations": 3,
+        "unverified": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 0,
+        "inputHash": "d0564deeacd1bf683e297739c8bdfb1ce59759e57f72e5b0444409d16a0d55d3",
+        "stats": {
+          "all-peer-certified-custody": 7,
+          "no-unique-transition": 1318,
+          "source-not-identified": 7,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 2,
+          "new-before-own-custody": 1,
+          "unobserved-or-moving": 111,
+          "undetected-peer-certified-custody": 5
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 1,
+        "inputHash": "f7f0b77a8c215f904b94cd8310967455bdf52cfe47a937ef937520fe322aa490",
+        "stats": {
+          "all-peer-certified-custody": 5,
+          "no-unique-transition": 406,
+          "source-not-identified": 4,
+          "unobserved-or-moving": 1028,
+          "undetected-peer-certified-custody": 5
+        },
+        "observations": 0,
+        "unverified": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 2,
+        "inputHash": "a42653cedb2ff0b50f8ea7a388c15196f60f5763a4879f4afca49fa85f500e62",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1296,
+          "source-not-identified": 4,
+          "unobserved-or-moving": 136,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 2,
+          "new-before-own-custody": 1,
+          "undetected-peer-certified-custody": 4
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 3,
+        "inputHash": "150a543420b2c7d282e0d67a512db32248967999a7fa6764b6c0cbc0f8027060",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1352,
+          "source-not-identified": 4,
+          "unobserved-or-moving": 82,
+          "undetected-peer-certified-custody": 6
+        },
+        "observations": 0,
+        "unverified": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 4,
+        "inputHash": "e65ca98ccdf1994e56667d06dcd3a8cbfc321fd941927bc6a9fa5d8e10506df6",
+        "stats": {
+          "all-peer-certified-custody": 2,
+          "no-unique-transition": 393,
+          "source-not-identified": 3,
+          "unobserved-or-moving": 1028,
+          "grips-or-source-unseen": 14,
+          "undetected-peer-certified-custody": 2
+        },
+        "observations": 0,
+        "unverified": []
+      },
+      {
+        "dir": "native-holdout",
+        "i": 5,
+        "inputHash": "c170f8ce11f4d900716540dfe1954d328fa09ea7214a4c66f4291af061af2277",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1380,
+          "source-not-identified": 8,
+          "unobserved-or-moving": 48,
+          "undetected-peer-certified-custody": 4,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 2,
+          "new-before-own-custody": 1
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 0,
+        "inputHash": "9f265a67eca57374fd410d7a9c410445eedc304d9fd66c10b3c68c67bdedb48f",
+        "stats": {
+          "all-peer-certified-custody": 4,
+          "no-unique-transition": 391,
+          "source-not-identified": 4,
+          "unobserved-or-moving": 1043,
+          "undetected-peer-certified-custody": 4
+        },
+        "observations": 0,
+        "unverified": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 1,
+        "inputHash": "65ae6b0ad7aa51b09a735f3fae57940e1aeb30d014e80181623dedc1ef17a424",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1266,
+          "source-not-identified": 5,
+          "unobserved-or-moving": 165,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "new-certified-state-observations": 2,
+          "undetected-peer-certified-custody": 4,
+          "before-own-custody-same-cue": 1,
+          "new-before-own-custody": 1
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 2,
+        "inputHash": "4cfc83156b7cc493a0caba13664fc2a44e9fdf97e21e95fdabc0098e1a175276",
+        "stats": {
+          "all-peer-certified-custody": 3,
+          "no-unique-transition": 1311,
+          "source-not-identified": 4,
+          "unobserved-or-moving": 119,
+          "visible-custody-transition": 4,
+          "ablation-checks": 12,
+          "certified-custody": 3,
+          "new-certified-state-observations": 2,
+          "before-own-custody-same-cue": 3,
+          "undetected-peer-certified-custody": 0,
+          "new-before-own-custody": 1,
+          "unverified": 1
+        },
+        "observations": 4,
+        "unverified": [
+          {
+            "hypothesis": {
+              "reason": "visible-custody-transition",
+              "observer": "mira",
+              "peer": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 7080,
+              "t": 7095,
+              "at": 118.24999999999457,
+              "source": "object:721",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "anchor": {
+                "x": -3811.6099415603585,
+                "y": 5250.449977860421
+              },
+              "slot": 1,
+              "body": {
+                "id": "object:721",
+                "appearance": {
+                  "shape": "long narrow blades",
+                  "color": "green",
+                  "texture": "fibrous"
+                }
+              },
+              "sourceStillVisible": false,
+              "effect": "custody-observed",
+              "provenance": "tentative-observation",
+              "motor": null
+            },
+            "status": "unverified",
+            "priorOwn": false,
+            "priorMotion": false,
+            "truth": {
+              "event": 96,
+              "effect": "observation-or-position",
+              "verb": "grasp"
+            }
+          }
+        ]
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 3,
+        "inputHash": "944dd9f180ade52c9a428c5e03a248ed66553ea63bcf1dd8290200edda4270be",
+        "stats": {
+          "all-peer-certified-custody": 7,
+          "no-unique-transition": 1372,
+          "source-not-identified": 5,
+          "unobserved-or-moving": 58,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "before-own-custody-same-cue": 2,
+          "new-certified-state-observations": 2,
+          "new-before-own-custody": 2,
+          "ambiguous-or-own-transition": 1,
+          "undetected-peer-certified-custody": 5
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 4,
+        "inputHash": "6f9b8f8b77cf0cba2e4e0667e694179a7bdac4005ba235b10a311543d3a2e1ea",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1354,
+          "source-not-identified": 4,
+          "unobserved-or-moving": 78,
+          "visible-custody-transition": 2,
+          "ablation-checks": 6,
+          "certified-custody": 2,
+          "new-certified-state-observations": 2,
+          "undetected-peer-certified-custody": 4,
+          "before-own-custody-same-cue": 1,
+          "new-before-own-custody": 1
+        },
+        "observations": 2,
+        "unverified": []
+      },
+      {
+        "dir": "native-prediction-fresh",
+        "i": 5,
+        "inputHash": "fb3ebfcec287831560f4322b48468282dda7878cabdf3302a19ff85a5f4e7169",
+        "stats": {
+          "all-peer-certified-custody": 6,
+          "no-unique-transition": 1175,
+          "source-not-identified": 3,
+          "unobserved-or-moving": 258,
+          "ambiguous-or-own-transition": 1,
+          "undetected-peer-certified-custody": 5,
+          "visible-custody-transition": 1,
+          "ablation-checks": 3,
+          "certified-custody": 1,
+          "before-own-custody-same-cue": 1,
+          "new-certified-state-observations": 1,
+          "new-before-own-custody": 1
+        },
+        "observations": 1,
+        "unverified": []
+      }
+    ]
+  },
+  "memory": {
+    "retained": 38,
+    "checks": 30240,
+    "peak": 2
+  }
+}

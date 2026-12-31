@@ -283,6 +283,27 @@
       ]
     },
     {
+      "id": "peer-physical-outcome-memory",
+      "status": "research-only",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-peer-custody/peer-custody.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-custody/visible-custody-transition.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-custody/peer-custody-memory.mjs"
+      ],
+      "requires": [
+        "senses",
+        "experience"
+      ],
+      "parameters": {
+        "limit": 16,
+        "ttlTicks": 3600
+      },
+      "capabilities": [
+        "peer-custody-observation"
+      ],
+      "scope": "Observer-local tentative state change, no motor label or private peer receipt; separate from firsthand evidence."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],
