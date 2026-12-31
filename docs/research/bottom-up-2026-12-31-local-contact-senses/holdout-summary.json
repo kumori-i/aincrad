@@ -1,0 +1,1305 @@
+{
+  "radial-holdout": {
+    "checks": 1453,
+    "counts": {
+      "own:unseen-boundary": 15,
+      "own:complete:directed": 88,
+      "own:complete:local": 40,
+      "peer:unseen-boundary": 15,
+      "peer:complete:directed": 80,
+      "peer:complete:local": 32,
+      "all:baseline:correct": 32,
+      "all:calibrated:correct": 32,
+      "directed:baseline:correct": 32,
+      "directed:calibrated:abstained": 3,
+      "directed:calibrated:correct": 29
+    },
+    "unqualified": [],
+    "rows": [
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 85,
+        "end": 7065,
+        "all": "grasp",
+        "directed": null
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 89,
+        "end": 7365,
+        "all": "grasp",
+        "directed": null
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 102,
+        "end": 8505,
+        "all": "grasp",
+        "directed": null
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 114,
+        "end": 9870,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 290,
+        "end": 23130,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 298,
+        "end": 23550,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 344,
+        "end": 26190,
+        "all": "strike",
+        "directed": "strike"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 423,
+        "end": 35655,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 504,
+        "end": 45465,
+        "all": "strike",
+        "directed": "strike"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 506,
+        "end": 45615,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 569,
+        "end": 50130,
+        "all": "pull",
+        "directed": "pull"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 598,
+        "end": 51915,
+        "all": "strike",
+        "directed": "strike"
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 602,
+        "end": 52230,
+        "all": "pull",
+        "directed": "pull"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 53,
+        "end": 4725,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 65,
+        "end": 6015,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 90,
+        "end": 7965,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 119,
+        "end": 10905,
+        "all": "strike",
+        "directed": "strike"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 174,
+        "end": 15225,
+        "all": "strike",
+        "directed": "strike"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 180,
+        "end": 15735,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 184,
+        "end": 16140,
+        "all": "pull",
+        "directed": "pull"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 199,
+        "end": 17190,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 203,
+        "end": 17415,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 207,
+        "end": 17685,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 234,
+        "end": 19260,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 412,
+        "end": 41805,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 569,
+        "end": 56190,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 581,
+        "end": 56640,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 615,
+        "end": 58725,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 622,
+        "end": 59190,
+        "all": "pull",
+        "directed": "pull"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 628,
+        "end": 59655,
+        "all": "strike",
+        "directed": "strike"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 634,
+        "end": 59880,
+        "all": "grasp",
+        "directed": "grasp"
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 680,
+        "end": 62910,
+        "all": "strike",
+        "directed": "strike"
+      }
+    ]
+  },
+  "prefix-holdout": {
+    "checks": 2371,
+    "counts": {
+      "boundary:short": 1,
+      "observed-window": 35,
+      "onset:1-alignment": 33,
+      "all:prefix:abstained": 121,
+      "directed:prefix:abstained": 156,
+      "all:prefix:correct": 129,
+      "all:first:correct": 29,
+      "directed:first:abstained": 13,
+      "directed:prefix:correct": 94,
+      "directed:first:correct": 22,
+      "all:first:abstained": 6,
+      "onset:2-alignment": 2
+    },
+    "unqualified": [],
+    "rows": [
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 85,
+        "first": {
+          "all": {
+            "t": 7005,
+            "label": "grasp",
+            "lead": 0.9166666666666666,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 89,
+        "first": {
+          "all": {
+            "t": 7350,
+            "label": "grasp",
+            "lead": 0.08333333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 102,
+        "first": {
+          "all": {
+            "t": 8430,
+            "label": "grasp",
+            "lead": 1.2,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 114,
+        "first": {
+          "all": {
+            "t": 9795,
+            "label": "grasp",
+            "lead": 1.1833333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 250,
+        "first": {
+          "all": {
+            "t": 20025,
+            "label": "pull",
+            "lead": 3,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 20025,
+            "label": "pull",
+            "lead": 3,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 290,
+        "first": {
+          "all": {
+            "t": 23055,
+            "label": "grasp",
+            "lead": 1.0333333333333334,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 23055,
+            "label": "grasp",
+            "lead": 1.0333333333333334,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 298,
+        "first": {
+          "all": {
+            "t": 23490,
+            "label": "grasp",
+            "lead": 0.9,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 23490,
+            "label": "grasp",
+            "lead": 0.9,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 344,
+        "first": {
+          "all": {
+            "t": 26070,
+            "label": "strike",
+            "lead": 1.9333333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 26070,
+            "label": "strike",
+            "lead": 1.9333333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 423,
+        "first": {
+          "directed": {
+            "t": 35580,
+            "label": "grasp",
+            "lead": 1.1166666666666667,
+            "status": "correct"
+          },
+          "all": {
+            "t": 35595,
+            "label": "grasp",
+            "lead": 0.8666666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 504,
+        "first": {
+          "all": {
+            "t": 45360,
+            "label": "strike",
+            "lead": 1.6333333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 45360,
+            "label": "strike",
+            "lead": 1.6333333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 506,
+        "first": {
+          "all": {
+            "t": 45555,
+            "label": "grasp",
+            "lead": 1,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 45555,
+            "label": "grasp",
+            "lead": 1,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 569,
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 598,
+        "first": {
+          "all": {
+            "t": 51825,
+            "label": "strike",
+            "lead": 1.3666666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 51825,
+            "label": "strike",
+            "lead": 1.3666666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 602,
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 604,
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 53,
+        "first": {
+          "all": {
+            "t": 4635,
+            "label": "grasp",
+            "lead": 1.2833333333333334,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 4635,
+            "label": "grasp",
+            "lead": 1.2833333333333334,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 65,
+        "first": {
+          "all": {
+            "t": 5940,
+            "label": "grasp",
+            "lead": 1.0166666666666666,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 5940,
+            "label": "grasp",
+            "lead": 1.0166666666666666,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 90,
+        "first": {
+          "all": {
+            "t": 7890,
+            "label": "grasp",
+            "lead": 1.1833333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 7890,
+            "label": "grasp",
+            "lead": 1.1833333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 119,
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 174,
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 180,
+        "first": {
+          "all": {
+            "t": 15660,
+            "label": "grasp",
+            "lead": 1.1333333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 15675,
+            "label": "grasp",
+            "lead": 0.8833333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 184,
+        "first": {
+          "all": {
+            "t": 16035,
+            "label": "pull",
+            "lead": 1.7166666666666666,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 16035,
+            "label": "pull",
+            "lead": 1.7166666666666666,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 199,
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 203,
+        "first": {
+          "all": {
+            "t": 17340,
+            "label": "grasp",
+            "lead": 1.0333333333333334,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 17340,
+            "label": "grasp",
+            "lead": 1.0333333333333334,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 207,
+        "first": {
+          "all": {
+            "t": 17625,
+            "label": "grasp",
+            "lead": 0.85,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 17625,
+            "label": "grasp",
+            "lead": 0.85,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 234,
+        "first": {
+          "all": {
+            "t": 19200,
+            "label": "grasp",
+            "lead": 1,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 19215,
+            "label": "grasp",
+            "lead": 0.75,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 412,
+        "first": {
+          "all": {
+            "t": 41745,
+            "label": "grasp",
+            "lead": 0.9,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 569,
+        "first": {
+          "all": {
+            "t": 56145,
+            "label": "grasp",
+            "lead": 0.75,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 56145,
+            "label": "grasp",
+            "lead": 0.75,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 576,
+        "first": {
+          "all": {
+            "t": 56415,
+            "label": "strike",
+            "lead": 1.1333333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 581,
+        "first": {
+          "all": {
+            "t": 56580,
+            "label": "grasp",
+            "lead": 0.9333333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 56580,
+            "label": "grasp",
+            "lead": 0.9333333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 615,
+        "first": {
+          "all": {
+            "t": 58680,
+            "label": "grasp",
+            "lead": 0.7166666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 58680,
+            "label": "grasp",
+            "lead": 0.7166666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 622,
+        "first": {
+          "all": {
+            "t": 59100,
+            "label": "pull",
+            "lead": 1.45,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 59100,
+            "label": "pull",
+            "lead": 1.45,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 628,
+        "first": {
+          "all": {
+            "t": 59550,
+            "label": "strike",
+            "lead": 1.6,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 634,
+        "first": {
+          "all": {
+            "t": 59835,
+            "label": "grasp",
+            "lead": 0.6833333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 59835,
+            "label": "grasp",
+            "lead": 0.6833333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 680,
+        "first": {
+          "all": {
+            "t": 62805,
+            "label": "strike",
+            "lead": 1.6166666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 62805,
+            "label": "strike",
+            "lead": 1.6166666666666667,
+            "status": "correct"
+          }
+        }
+      }
+    ],
+    "wrong": []
+  },
+  "access-context-holdout": {
+    "checks": 729,
+    "counts": {
+      "no-admission-query": 98,
+      "no-current-sensory-context": 42,
+      "unknown-outcome": 10,
+      "query:beyond-reach|still": 78,
+      "actual:access-confirmed": 139,
+      "actual:beyond-reach|still:access-confirmed": 73,
+      "prior-specific-available": 119,
+      "query:beyond-reach|unknown": 9,
+      "actual:beyond-reach|unknown:access-confirmed": 9,
+      "query:beyond-reach|active": 16,
+      "actual:beyond-reach|active:access-confirmed": 15,
+      "query:peer-unobserved|activity-unknown": 15,
+      "actual:peer-unobserved|activity-unknown:access-confirmed": 15,
+      "query:within-reach|still": 21,
+      "actual:within-reach|still:access-confirmed": 20,
+      "query:coincident|still": 1,
+      "query:within-reach|active": 2,
+      "actual:within-reach|active:access-confirmed": 2,
+      "query:coincident|active": 5,
+      "actual:coincident|active:access-confirmed": 3,
+      "query:within-reach|unknown": 3,
+      "actual:within-reach|unknown:access-confirmed": 2,
+      "actual:contended-confirmed": 1,
+      "actual:within-reach|unknown:contended-confirmed": 1
+    },
+    "metrics": {
+      "uniform": {
+        "n": 140,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "uniform:access-confirmed": {
+        "n": 139,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general": {
+        "n": 140,
+        "brier": 0.026577326230756027,
+        "meanPrediction": 0.10677575525618169
+      },
+      "general:access-confirmed": {
+        "n": 139,
+        "brier": 0.020445463469826217,
+        "meanPrediction": 0.10709428586953551
+      },
+      "context": {
+        "n": 140,
+        "brier": 0.06677690616331379,
+        "meanPrediction": 0.20364181794986275
+      },
+      "context:access-confirmed": {
+        "n": 139,
+        "brier": 0.06405987351380926,
+        "meanPrediction": 0.20270878546508958
+      },
+      "hierarchical": {
+        "n": 140,
+        "brier": 0.024971702242909732,
+        "meanPrediction": 0.0802957160750344
+      },
+      "hierarchical:access-confirmed": {
+        "n": 139,
+        "brier": 0.0186585490216357,
+        "meanPrediction": 0.08051367086694111
+      },
+      "uniform:contended-confirmed": {
+        "n": 1,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general:contended-confirmed": {
+        "n": 1,
+        "brier": 0.87890625,
+        "meanPrediction": 0.0625
+      },
+      "context:contended-confirmed": {
+        "n": 1,
+        "brier": 0.44444444444444453,
+        "meanPrediction": 0.3333333333333333
+      },
+      "hierarchical:contended-confirmed": {
+        "n": 1,
+        "brier": 0.9025,
+        "meanPrediction": 0.05
+      }
+    }
+  },
+  "prefix-general-holdout": {
+    "checks": 8803,
+    "counts": {
+      "boundary:no-observed-still-onset": 2,
+      "boundary:short": 1,
+      "observed-window": 124,
+      "source:directed": 89,
+      "onset:1-alignment": 115,
+      "all:prefix:abstained": 519,
+      "directed:all:prefix:abstained": 398,
+      "directed:prefix:abstained": 564,
+      "directed:directed:prefix:abstained": 408,
+      "all:first:abstained": 23,
+      "directed:first:abstained": 29,
+      "directed:all:first:abstained": 17,
+      "directed:directed:first:abstained": 16,
+      "all:prefix:wrong": 2,
+      "directed:all:prefix:wrong": 2,
+      "directed:prefix:wrong": 2,
+      "directed:directed:prefix:wrong": 2,
+      "all:first:wrong": 1,
+      "directed:first:wrong": 1,
+      "directed:all:first:wrong": 1,
+      "directed:directed:first:wrong": 1,
+      "all:prefix:correct": 617,
+      "directed:all:prefix:correct": 488,
+      "directed:prefix:correct": 572,
+      "directed:directed:prefix:correct": 478,
+      "all:first:correct": 100,
+      "directed:first:correct": 94,
+      "directed:all:first:correct": 71,
+      "directed:directed:first:correct": 72,
+      "source:local": 35,
+      "local:all:prefix:abstained": 121,
+      "local:directed:prefix:abstained": 156,
+      "local:all:prefix:correct": 129,
+      "local:all:first:correct": 29,
+      "local:directed:first:abstained": 13,
+      "local:directed:prefix:correct": 94,
+      "local:directed:first:correct": 22,
+      "onset:2-alignment": 9,
+      "local:all:first:abstained": 6
+    },
+    "unqualified": [],
+    "wrong": [
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "event": 56,
+        "truth": "grasp",
+        "first": {
+          "all": {
+            "t": 4440,
+            "label": "pull",
+            "lead": 1.5166666666666666,
+            "status": "wrong"
+          },
+          "directed": {
+            "t": 4440,
+            "label": "pull",
+            "lead": 1.5166666666666666,
+            "status": "wrong"
+          }
+        }
+      }
+    ]
+  },
+  "general-port-holdout": {
+    "checks": 13384,
+    "counts": {
+      "unknown": 519,
+      "pull": 251,
+      "grasp": 119,
+      "strike": 249
+    },
+    "comparable": 1138,
+    "total": 1138
+  },
+  "access-motion-context-holdout": {
+    "checks": 729,
+    "counts": {
+      "no-admission-query": 98,
+      "no-current-sensory-context": 42,
+      "unknown-outcome": 10,
+      "query:beyond-reach|still|unrecognized": 78,
+      "actual:access-confirmed": 139,
+      "actual:beyond-reach|still|unrecognized:access-confirmed": 73,
+      "prior-specific-available": 116,
+      "query:beyond-reach|unknown|unrecognized": 9,
+      "actual:beyond-reach|unknown|unrecognized:access-confirmed": 9,
+      "query:beyond-reach|active|unrecognized": 8,
+      "actual:beyond-reach|active|unrecognized:access-confirmed": 8,
+      "query:beyond-reach|active|grasp": 3,
+      "actual:beyond-reach|active|grasp:access-confirmed": 2,
+      "query:beyond-reach|active|pull": 1,
+      "actual:beyond-reach|active|pull:access-confirmed": 1,
+      "query:beyond-reach|active|strike": 4,
+      "actual:beyond-reach|active|strike:access-confirmed": 4,
+      "query:peer-unobserved|activity-unknown": 15,
+      "actual:peer-unobserved|activity-unknown:access-confirmed": 15,
+      "query:within-reach|still|unrecognized": 21,
+      "actual:within-reach|still|unrecognized:access-confirmed": 20,
+      "query:coincident|still|unrecognized": 1,
+      "query:within-reach|active|strike": 2,
+      "actual:within-reach|active|strike:access-confirmed": 2,
+      "query:coincident|active|unrecognized": 4,
+      "actual:coincident|active|unrecognized:access-confirmed": 3,
+      "query:within-reach|unknown|unrecognized": 3,
+      "actual:within-reach|unknown|unrecognized:access-confirmed": 2,
+      "query:coincident|active|strike": 1,
+      "actual:contended-confirmed": 1,
+      "actual:within-reach|unknown|unrecognized:contended-confirmed": 1
+    },
+    "metrics": {
+      "uniform": {
+        "n": 140,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "uniform:access-confirmed": {
+        "n": 139,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general": {
+        "n": 140,
+        "brier": 0.026577326230756027,
+        "meanPrediction": 0.10677575525618169
+      },
+      "general:access-confirmed": {
+        "n": 139,
+        "brier": 0.020445463469826217,
+        "meanPrediction": 0.10709428586953551
+      },
+      "context": {
+        "n": 140,
+        "brier": 0.07294924963774059,
+        "meanPrediction": 0.21401880207684687
+      },
+      "context:access-confirmed": {
+        "n": 139,
+        "brier": 0.07027662233697293,
+        "meanPrediction": 0.21316042415413836
+      },
+      "hierarchical": {
+        "n": 140,
+        "brier": 0.02509846826497311,
+        "meanPrediction": 0.08107326498538814
+      },
+      "hierarchical:access-confirmed": {
+        "n": 139,
+        "brier": 0.018786227029469322,
+        "meanPrediction": 0.08129681365434775
+      },
+      "uniform:contended-confirmed": {
+        "n": 1,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general:contended-confirmed": {
+        "n": 1,
+        "brier": 0.87890625,
+        "meanPrediction": 0.0625
+      },
+      "context:contended-confirmed": {
+        "n": 1,
+        "brier": 0.44444444444444453,
+        "meanPrediction": 0.3333333333333333
+      },
+      "hierarchical:contended-confirmed": {
+        "n": 1,
+        "brier": 0.9025,
+        "meanPrediction": 0.05
+      }
+    }
+  },
+  "access-feature-holdout": {
+    "checks": 729,
+    "counts": {
+      "no-admission-query": 98,
+      "no-current-sensory-context": 42,
+      "unknown-outcome": 10,
+      "query:beyond-reach|still|unrecognized": 78,
+      "actual:access-confirmed": 139,
+      "actual:beyond-reach|still|unrecognized:access-confirmed": 73,
+      "prior-specific-available": 116,
+      "query:beyond-reach|unknown|unrecognized": 9,
+      "actual:beyond-reach|unknown|unrecognized:access-confirmed": 9,
+      "query:beyond-reach|active|unrecognized": 8,
+      "actual:beyond-reach|active|unrecognized:access-confirmed": 8,
+      "query:beyond-reach|active|grasp": 3,
+      "actual:beyond-reach|active|grasp:access-confirmed": 2,
+      "query:beyond-reach|active|pull": 1,
+      "actual:beyond-reach|active|pull:access-confirmed": 1,
+      "query:beyond-reach|active|strike": 4,
+      "actual:beyond-reach|active|strike:access-confirmed": 4,
+      "query:peer-unobserved|activity-unknown": 15,
+      "actual:peer-unobserved|activity-unknown:access-confirmed": 15,
+      "query:within-reach|still|unrecognized": 21,
+      "actual:within-reach|still|unrecognized:access-confirmed": 20,
+      "query:coincident|still|unrecognized": 1,
+      "query:within-reach|active|strike": 2,
+      "actual:within-reach|active|strike:access-confirmed": 2,
+      "query:coincident|active|unrecognized": 4,
+      "actual:coincident|active|unrecognized:access-confirmed": 3,
+      "query:within-reach|unknown|unrecognized": 3,
+      "actual:within-reach|unknown|unrecognized:access-confirmed": 2,
+      "query:coincident|active|strike": 1,
+      "actual:contended-confirmed": 1,
+      "actual:within-reach|unknown|unrecognized:contended-confirmed": 1
+    },
+    "metrics": {
+      "uniform": {
+        "n": 140,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "uniform:access-confirmed": {
+        "n": 139,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general": {
+        "n": 140,
+        "brier": 0.026577326230756027,
+        "meanPrediction": 0.10677575525618169
+      },
+      "general:access-confirmed": {
+        "n": 139,
+        "brier": 0.020445463469826217,
+        "meanPrediction": 0.10709428586953551
+      },
+      "hierarchical": {
+        "n": 140,
+        "brier": 0.02509846826497311,
+        "meanPrediction": 0.08107326498538814
+      },
+      "hierarchical:access-confirmed": {
+        "n": 139,
+        "brier": 0.018786227029469322,
+        "meanPrediction": 0.08129681365434775
+      },
+      "featureFixed": {
+        "n": 140,
+        "brier": 0.026403732276584914,
+        "meanPrediction": 0.08968204583870987
+      },
+      "featureFixed:access-confirmed": {
+        "n": 139,
+        "brier": 0.020068295253696678,
+        "meanPrediction": 0.08998465733669304
+      },
+      "featureAdaptive": {
+        "n": 140,
+        "brier": 0.026141945286181908,
+        "meanPrediction": 0.08724931662257143
+      },
+      "featureAdaptive:access-confirmed": {
+        "n": 139,
+        "brier": 0.019796823171839055,
+        "meanPrediction": 0.08753852115718691
+      },
+      "featureSelective": {
+        "n": 140,
+        "brier": 0.025051513889666255,
+        "meanPrediction": 0.08078905541642542
+      },
+      "featureSelective:access-confirmed": {
+        "n": 139,
+        "brier": 0.018738934852901262,
+        "meanPrediction": 0.08101055941222704
+      },
+      "uniform:contended-confirmed": {
+        "n": 1,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general:contended-confirmed": {
+        "n": 1,
+        "brier": 0.87890625,
+        "meanPrediction": 0.0625
+      },
+      "hierarchical:contended-confirmed": {
+        "n": 1,
+        "brier": 0.9025,
+        "meanPrediction": 0.05
+      },
+      "featureFixed:contended-confirmed": {
+        "n": 1,
+        "brier": 0.9070294784580498,
+        "meanPrediction": 0.047619047619047616
+      },
+      "featureAdaptive:contended-confirmed": {
+        "n": 1,
+        "brier": 0.9081139191798384,
+        "meanPrediction": 0.04704988631102076
+      },
+      "featureSelective:contended-confirmed": {
+        "n": 1,
+        "brier": 0.9025,
+        "meanPrediction": 0.05
+      }
+    }
+  }
+}

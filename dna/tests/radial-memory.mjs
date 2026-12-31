@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {radiusAt,radialVector,createRadialMemory} from '../experimental.mjs';
+const body={x:4,y:7},hands=[{x:16,y:3},{x:16,y:11}],v=Math.hypot(12,4);a.equal(radiusAt({ownMotor:{visibility:'pose',geometry:{body,hands}}},'own').value,v);a.equal(radiusAt({peerMotor:{visibility:'unknown'},peerLocalContact:{visibility:'radius',value:v}},'peer').value,v);
+const s=(begin,peer='a',source='directed',vals=[4,14,14,4])=>({observer:'a',peer,epoch:0,scene:'v',begin,first:begin+15,last:begin+60,end:begin+75,source,samples:vals.map((value,i)=>({t:begin+15*(i+1),value}))});
+const q=s(200,'b','local'),m=createRadialMemory('a',0,'v'),proof=(s,event,command)=>({actor:'a',epoch:0,scene:'v',end:s.end,event,command});
+a.equal(m.recognize(q).baseline.label,null);a(m.remember(s(0),proof(s(0),1,'pull')).ok);a(m.remember(s(80,'a','directed',[4,5,22,4]),proof(s(80),2,'strike')).ok);
+a.equal(m.remember(s(80),proof(s(80),2,'pull')).ok,false);a.equal(m.recognize(q).calibrated.label,null);a.equal(m.recognize({...q,samples:[]}).baseline.label,null);a.equal(radialVector(s(0,'a','directed',[4,4,4,4]).samples),null);
+a.equal(m.recognize({...q,peer:'a'}).baseline.reason,'wrong-scope');
+a(m.remember(s(160),proof(s(160),3,'pull')).ok);
+const q2=s(250,'b','local');a.equal(m.recognize(q2).baseline.label,'pull');a.equal(m.recognize(q2,{directedOnly:true}).calibrated.label,'pull');
+m.close();a.equal(m.recognize(q2).baseline.label,null);
+console.log('Representation invariance, blank prior, own identity, masked radius, constant signal, open-set calibration, directed-only and retirement guards passed');

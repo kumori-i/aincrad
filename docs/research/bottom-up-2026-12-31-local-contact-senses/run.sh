@@ -217,3 +217,11 @@ node audit-prefix-general.mjs ../holdout/unified-unified-shadow-1.json prefix-ge
 node replay-general-port.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json general-port-holdout-results.json
 node audit-access-motion-context.mjs ../holdout/unified-unified-shadow-1.json access-motion-context-holdout-results.json general-port-holdout-results.json
 node audit-access-feature.mjs ../holdout/unified-unified-shadow-1.json access-feature-holdout-results.json general-port-holdout-results.json
+cd "$lab/native-local-contact"
+cmp native-local-holdout-results.json "$local/native-local-holdout-results.json"
+(cd radial;sha256sum -c "$local/radial/holdout-expected.sha256")
+(cd prefix;sha256sum -c "$local/prefix/holdout-expected.sha256")
+(cd access-forecast;sha256sum -c "$local/access-forecast/holdout-expected.sha256")
+(cd prefix-general;sha256sum -c "$local/prefix-general/holdout-expected.sha256")
+cmp "$local/radial/radial-memory.mjs" "$repo/dna/experimental/radial-memory.mjs"
+cmp "$local/prefix/prefix-memory.mjs" "$repo/dna/experimental/prefix-memory.mjs"

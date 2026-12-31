@@ -760,6 +760,45 @@
       "scope": "Bounded private host-attested own paid observations of temporary access constraints, different-target relevance, exact read-only menu parity. Native choice prototype changed one target but both failed; no behavioral improvement, default installation or moral claim."
     },
     {
+      "id": "rotation-invariant-motion-memory",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/radial-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/native-motor.patch",
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/radial/audit-radial.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "radial-motion-recognition"
+      ],
+      "entry": "dna/experimental/radial-memory.mjs",
+      "factory": "createRadialMemory",
+      "scope": "Actor-private own paid motion trajectories projected to body-relative hand radius. Unchanged fresh native holdout supports cross-representation recognition; no target/intent inference, action effect or default activation."
+    },
+    {
+      "id": "ongoing-motion-prefix-memory",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/prefix-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-local-contact-senses/prefix/audit-prefix.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "capabilities": [
+        "ongoing-motion-recognition"
+      ],
+      "entry": "dna/experimental/prefix-memory.mjs",
+      "factory": "createPrefixMemory",
+      "scope": "Use earlier own full paid motion prefixes with uncertainty about observed onset to tentatively recognize another ongoing visible movement, before its completion. No private target, social intention, causal action or default activation."
+    },
+    {
       "id": "developmental-neural-system",
       "status": "planned",
       "implementation": [],
