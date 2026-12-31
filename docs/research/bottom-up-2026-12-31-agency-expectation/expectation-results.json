@@ -1,0 +1,2903 @@
+{
+  "checks": 1815,
+  "runs": [
+    {
+      "cohort": "long-site0",
+      "mode": "unified-active",
+      "actors": [
+        {
+          "actor": "mira",
+          "stats": {
+            "neutral-periods": 38,
+            "missing-context": 1,
+            "scored": 22,
+            "below-threshold": 17,
+            "globalLoss": 13.31411037484544,
+            "contextLoss": 11.902393382734093,
+            "globalBrier": 4.329693507612694,
+            "contextBrier": 3.808174020249718,
+            "tie": 1,
+            "better": 19,
+            "context-supported": 21,
+            "short-censored-window": 15,
+            "discrepancy": 5,
+            "worse": 2
+          },
+          "distinctContexts": 10,
+          "episodes": [
+            {
+              "begin": 3405,
+              "end": 3465,
+              "bodyAt": 3000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "741dd57f87a67d60e8ff8ace415ae5dd9086ab8ef750c4c2e56c5fe79ab5e4eb"
+            },
+            {
+              "begin": 8160,
+              "end": 8220,
+              "bodyAt": 7800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.26666666666666666,
+              "n": 1,
+              "matchedDimensions": 4,
+              "windowHash": "33d85aec1d71e2bf4a82f33ba88f51707deb11eae93fd53de91a3c93af07d067"
+            },
+            {
+              "begin": 8745,
+              "end": 8805,
+              "bodyAt": 8400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.16999999999999998,
+              "n": 2,
+              "matchedDimensions": 4,
+              "windowHash": "1c2caee787600531f60f65ac5960e9fe0649f67f4f416f800604c2d6e202cf33"
+            },
+            {
+              "begin": 11880,
+              "end": 11940,
+              "bodyAt": 11400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2,
+              "contextual": 0.12000000000000002,
+              "n": 3,
+              "matchedDimensions": 4,
+              "windowHash": "0d23a027bfa2ce0515d436eed000c3da506811006c223967ad289b01b3f7981f"
+            },
+            {
+              "begin": 12060,
+              "end": 12120,
+              "bodyAt": 12000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.16666666666666666,
+              "contextual": 0.09047619047619046,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "eb47b5f2f5fb978dd888309b136ce9dcf8515c47cb4e9597b2e8f33cea5f5a2d"
+            },
+            {
+              "begin": 12780,
+              "end": 12840,
+              "bodyAt": 12600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.14285714285714285,
+              "contextual": 0.07142857142857142,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "17c821c6ecb3956e5286fb1d70991785b3a0e1fc01714bf77861b651a20e7c87"
+            },
+            {
+              "begin": 14115,
+              "end": 14175,
+              "bodyAt": 13800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.125,
+              "contextual": 0.05833333333333333,
+              "n": 6,
+              "matchedDimensions": 4,
+              "windowHash": "fc2b77750639f9840b22d56c6e749f748bb98b8284cf02bd144c1948256fb956"
+            },
+            {
+              "begin": 16110,
+              "end": 16170,
+              "bodyAt": 15600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1111111111111111,
+              "contextual": 0.05277777777777778,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "94733b770c18a128b2d9984e72a27cf519abd4166b2ba3203119ea96b22626d6"
+            },
+            {
+              "begin": 17085,
+              "end": 17145,
+              "bodyAt": 16800,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1,
+              "contextual": 0.045454545454545456,
+              "n": 8,
+              "matchedDimensions": 3,
+              "windowHash": "5f796e15e233d0d79141c5fce0dbea457f53d8afda35ebe7abe98bb8eb0b866c"
+            },
+            {
+              "begin": 18345,
+              "end": 18405,
+              "bodyAt": 18000,
+              "context": {
+                "wetness": "damp",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.09090909090909091,
+              "contextual": 0.03977272727272727,
+              "n": 9,
+              "matchedDimensions": 3,
+              "windowHash": "84cdef9d8aeb95db24433a60c9e8a9740afc4a879a424992540002d86b7594c2"
+            },
+            {
+              "begin": 19785,
+              "end": 19845,
+              "bodyAt": 19200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.08333333333333333,
+              "contextual": 0.03669871794871794,
+              "n": 10,
+              "matchedDimensions": 3,
+              "windowHash": "b4f06c5c8b757bb3504d0b89cb6978b819e530ccee43d1b124cffa5fa24cd1c9"
+            },
+            {
+              "begin": 23505,
+              "end": 23565,
+              "bodyAt": 23400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.07692307692307693,
+              "contextual": 0.04301948051948052,
+              "n": 11,
+              "matchedDimensions": 3,
+              "windowHash": "50069cee7d20dd15276fcf78903c971e4087dd2cd7b742d378a6ab2bdaa1b87b"
+            },
+            {
+              "begin": 27225,
+              "end": 27285,
+              "bodyAt": 27000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.07142857142857142,
+              "contextual": 0.039999999999999994,
+              "n": 12,
+              "matchedDimensions": 4,
+              "windowHash": "4b9d2cac671668a61cf4f6509751868030936acaabd903f03d95c99e08c8b1c8"
+            },
+            {
+              "begin": 27960,
+              "end": 28020,
+              "bodyAt": 27600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.06666666666666667,
+              "contextual": 0.033576923076923074,
+              "n": 13,
+              "matchedDimensions": 4,
+              "windowHash": "3da65b381a2cc1ac731656efc01d6aa7dea3ec27e7a9370b82dcfaecce02be15"
+            },
+            {
+              "begin": 30915,
+              "end": 30975,
+              "bodyAt": 30600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.877593090643792,
+              "global": 0.0625,
+              "contextual": 0.03211659663865546,
+              "n": 14,
+              "matchedDimensions": 4,
+              "windowHash": "e41d96f445f45463087e6cbb5d1ea88c9bbc682a1fce5660fafea25b143a1e09"
+            },
+            {
+              "begin": 32070,
+              "end": 32130,
+              "bodyAt": 31800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.84745180660771,
+              "global": 0.11764705882352941,
+              "contextual": 0.13826797385620918,
+              "n": 15,
+              "matchedDimensions": 4,
+              "windowHash": "c2dd7b50f30e33801fdd201a0ed917850d0c21101b1f3b21403213969ca8f0c4"
+            },
+            {
+              "begin": 40170,
+              "end": 40230,
+              "bodyAt": 39600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.16666666666666666,
+              "contextual": 0.24139515455304933,
+              "n": 16,
+              "matchedDimensions": 4,
+              "windowHash": "3c33035d8e04ab30814153dbb2f5cdde1aa12ec57becf486b296a69ad0d9ddf6"
+            },
+            {
+              "begin": 45690,
+              "end": 45750,
+              "bodyAt": 45600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.15789473684210525,
+              "contextual": 0.1406954887218045,
+              "n": 17,
+              "matchedDimensions": 3,
+              "windowHash": "4b335feb769849949a9ab8d0368d0284761ac059ec8fa84d862cfccc33379fd5"
+            },
+            {
+              "begin": 46410,
+              "end": 46470,
+              "bodyAt": 46200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.15,
+              "contextual": 0.1263787878787879,
+              "n": 18,
+              "matchedDimensions": 4,
+              "windowHash": "71fbcc1755dfef6851adab3ad987910896c643706703488be0c63c68d179d29b"
+            },
+            {
+              "begin": 49185,
+              "end": 49245,
+              "bodyAt": 48600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.871497169787304,
+              "global": 0.14285714285714285,
+              "contextual": 0.19622758194186765,
+              "n": 19,
+              "matchedDimensions": 4,
+              "windowHash": "499bbc55c2dacc2fdf8132dcacf4173c8925b0a7dfef96956d4eef1cd1bd53b0"
+            },
+            {
+              "begin": 50280,
+              "end": 50340,
+              "bodyAt": 49800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.870600493334834,
+              "global": 0.18181818181818182,
+              "contextual": 0.2669411506368028,
+              "n": 20,
+              "matchedDimensions": 4,
+              "windowHash": "4716dac5647bfc05103b7bad609a136c3bf660cca6c03e59476937885902a9d1"
+            },
+            {
+              "begin": 51405,
+              "end": 51465,
+              "bodyAt": 51000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.85959115038599,
+              "global": 0.21739130434782608,
+              "contextual": 0.32333937198067636,
+              "n": 21,
+              "matchedDimensions": 3,
+              "windowHash": "b50f3089e601c5510f60aa47bb4c4ad3c9086b2c96d55a93c560e84aa7ae0912"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "stats": {
+            "neutral-periods": 33,
+            "missing-context": 2,
+            "scored": 19,
+            "below-threshold": 13,
+            "globalLoss": 13.20420139561996,
+            "contextLoss": 13.283471554329974,
+            "globalBrier": 4.622681931668841,
+            "contextBrier": 4.585718725250397,
+            "tie": 1,
+            "better": 10,
+            "context-supported": 18,
+            "discrepancy": 6,
+            "worse": 8,
+            "short-censored-window": 12
+          },
+          "distinctContexts": 7,
+          "episodes": [
+            {
+              "begin": 4920,
+              "end": 4980,
+              "bodyAt": 4800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "76b955d78afdc37ef91faad848b228e941435f52ddb66e6514d8e77189f480f7"
+            },
+            {
+              "begin": 8565,
+              "end": 8625,
+              "bodyAt": 8400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.26666666666666666,
+              "n": 1,
+              "matchedDimensions": 4,
+              "windowHash": "a01a3a6aeb676700f794a8e566b6a3ba63814d9a99e1a96c57ed6df63b6ffcb6"
+            },
+            {
+              "begin": 9435,
+              "end": 9495,
+              "bodyAt": 9000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.16999999999999998,
+              "n": 2,
+              "matchedDimensions": 4,
+              "windowHash": "d4cac3845ac6a12505ffb4dbaf5b160f8a04b6a9ba84f3b94102e823e38348c2"
+            },
+            {
+              "begin": 10080,
+              "end": 10140,
+              "bodyAt": 9600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2,
+              "contextual": 0.12000000000000002,
+              "n": 3,
+              "matchedDimensions": 4,
+              "windowHash": "23c1c9928bbdb1122587c14f139f8484779c2f872a0413ff6c10e913630f66ef"
+            },
+            {
+              "begin": 10620,
+              "end": 10680,
+              "bodyAt": 10200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.16666666666666666,
+              "contextual": 0.09047619047619046,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "3d4f19802deb5ccc027be114f68cac628f2aae738704b98ba026bc9fac31c83b"
+            },
+            {
+              "begin": 13575,
+              "end": 13635,
+              "bodyAt": 13200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.14285714285714285,
+              "contextual": 0.07142857142857142,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "141a69fec20ce9678e614143432de2e6dfcd648ab2f77eead3cae680bef35462"
+            },
+            {
+              "begin": 17670,
+              "end": 17730,
+              "bodyAt": 17400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.8788445805032,
+              "global": 0.125,
+              "contextual": 0.06944444444444443,
+              "n": 6,
+              "matchedDimensions": 2,
+              "windowHash": "6ba0e918af7ed2d45a22df723c5aab7cb31de997f9a57bd2e6c2eaebca4a4a6b"
+            },
+            {
+              "begin": 19290,
+              "end": 19350,
+              "bodyAt": 19200,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.876896275368694,
+              "global": 0.2222222222222222,
+              "contextual": 0.2777777777777778,
+              "n": 7,
+              "matchedDimensions": 4,
+              "windowHash": "7007952c1e8d85303a6979647a0dfb1ff8bd20b8d19d34373989e788b48b5a60"
+            },
+            {
+              "begin": 19800,
+              "end": 19860,
+              "bodyAt": 19800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3,
+              "contextual": 0.3974545454545454,
+              "n": 8,
+              "matchedDimensions": 4,
+              "windowHash": "51503398a26cb4180e9a7d00dec2c3854dc5a2c152cb58fb9b578d214511a841"
+            },
+            {
+              "begin": 21435,
+              "end": 21495,
+              "bodyAt": 21000,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2727272727272727,
+              "contextual": 0.30303030303030304,
+              "n": 9,
+              "matchedDimensions": 3,
+              "windowHash": "17b31403723ac299d82a786428b308187ccb752c732898635b0cf5c2f8551ba8"
+            },
+            {
+              "begin": 23715,
+              "end": 23775,
+              "bodyAt": 23400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.693070856090927,
+              "global": 0.25,
+              "contextual": 0.3048534798534798,
+              "n": 10,
+              "matchedDimensions": 4,
+              "windowHash": "78721ca0071e6d4ffb5379fdf606b006a0bd548f1cc4acf96bc7fb6f9792a5cc"
+            },
+            {
+              "begin": 24600,
+              "end": 24660,
+              "bodyAt": 24600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.86784044296584,
+              "global": 0.3076923076923077,
+              "contextual": 0.3837912087912088,
+              "n": 11,
+              "matchedDimensions": 4,
+              "windowHash": "e68ee00d1c4698fe530f1571de949c6c7d740c5b342b8f1a956081d9b1fe3df3"
+            },
+            {
+              "begin": 25035,
+              "end": 25095,
+              "bodyAt": 24600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.35714285714285715,
+              "contextual": 0.44615079365079363,
+              "n": 12,
+              "matchedDimensions": 4,
+              "windowHash": "ddaa6ce813b1820af2e13afa5d86f660b78f1cbef988c25461c1988f249b26e2"
+            },
+            {
+              "begin": 25935,
+              "end": 25995,
+              "bodyAt": 25800,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.3416666666666667,
+              "n": 13,
+              "matchedDimensions": 4,
+              "windowHash": "124a11adff8e2feb7525787af115d88f6681e0ee21e760cfb6675753adf0d1b9"
+            },
+            {
+              "begin": 27690,
+              "end": 27750,
+              "bodyAt": 27600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3125,
+              "contextual": 0.2889928698752228,
+              "n": 14,
+              "matchedDimensions": 3,
+              "windowHash": "07be4f6f58b3e0283ae8c3df0a2a8e2ec691dc477d03c39ba439ae12d62afc6e"
+            },
+            {
+              "begin": 33870,
+              "end": 33930,
+              "bodyAt": 33600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.29411764705882354,
+              "contextual": 0.2562091503267974,
+              "n": 15,
+              "matchedDimensions": 4,
+              "windowHash": "cd4698f90eb1efca19f28b2ea61b2ac09b0816d882a7671af83e70026b6ab55f"
+            },
+            {
+              "begin": 36270,
+              "end": 36330,
+              "bodyAt": 36000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 22.011360188359973,
+              "global": 0.2777777777777778,
+              "contextual": 0.24492904756062647,
+              "n": 16,
+              "matchedDimensions": 3,
+              "windowHash": "50f0660ca77411672c900354bc7f8167863a806d4a902470f82819960765cdd7"
+            },
+            {
+              "begin": 38355,
+              "end": 38415,
+              "bodyAt": 37800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3157894736842105,
+              "contextual": 0.35543024227234754,
+              "n": 17,
+              "matchedDimensions": 4,
+              "windowHash": "4d006de261750656d170c9dab27441733179305978dbc28a6333ec483e666332"
+            },
+            {
+              "begin": 40185,
+              "end": 40245,
+              "bodyAt": 39600,
+              "context": {
+                "wetness": "wet",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.877585670024317,
+              "global": 0.3,
+              "contextual": 0.2608571428571429,
+              "n": 18,
+              "matchedDimensions": 4,
+              "windowHash": "bbccb1514b9671927d2934b974fd2a605c2840ce7dac780a07b996378c554ed0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "long-site0",
+      "mode": "unified-shadow",
+      "actors": [
+        {
+          "actor": "mira",
+          "stats": {
+            "neutral-periods": 33,
+            "missing-context": 1,
+            "scored": 21,
+            "below-threshold": 18,
+            "globalLoss": 10.283976674574115,
+            "contextLoss": 10.725694678177433,
+            "globalBrier": 3.065324255012823,
+            "contextBrier": 3.0276973673091887,
+            "tie": 1,
+            "better": 17,
+            "context-supported": 20,
+            "short-censored-window": 11,
+            "discrepancy": 3,
+            "worse": 3
+          },
+          "distinctContexts": 10,
+          "episodes": [
+            {
+              "begin": 3405,
+              "end": 3465,
+              "bodyAt": 3000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "741dd57f87a67d60e8ff8ace415ae5dd9086ab8ef750c4c2e56c5fe79ab5e4eb"
+            },
+            {
+              "begin": 8430,
+              "end": 8490,
+              "bodyAt": 8400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.26666666666666666,
+              "n": 1,
+              "matchedDimensions": 4,
+              "windowHash": "99838118883342ae48691f5c78aeb13705b75bfb1991c7f56ce10bcb42e136db"
+            },
+            {
+              "begin": 12315,
+              "end": 12375,
+              "bodyAt": 12000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.16999999999999998,
+              "n": 2,
+              "matchedDimensions": 4,
+              "windowHash": "0320ca4b0a5075ca7eff3880e01e551e4403e1b28d81c2a1087ed95e31c6b34c"
+            },
+            {
+              "begin": 13830,
+              "end": 13890,
+              "bodyAt": 13800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2,
+              "contextual": 0.125,
+              "n": 3,
+              "matchedDimensions": 3,
+              "windowHash": "9b01f7b563cc8cbf5206dd11ae352a66e6b980050720fcb3d0e0e115ba48f14e"
+            },
+            {
+              "begin": 14235,
+              "end": 14295,
+              "bodyAt": 13800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.16666666666666666,
+              "contextual": 0.10119047619047619,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "a9cff0f926ca32291060af3198b240dbbeefeddcf36a50b490236e17b485683e"
+            },
+            {
+              "begin": 15300,
+              "end": 15360,
+              "bodyAt": 15000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.14285714285714285,
+              "contextual": 0.07785714285714286,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "450903e0b5e35447c361f49ccd070c2b7304e5865d00b1a39767546271a53e3e"
+            },
+            {
+              "begin": 16065,
+              "end": 16125,
+              "bodyAt": 15600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.125,
+              "contextual": 0.0625,
+              "n": 6,
+              "matchedDimensions": 4,
+              "windowHash": "2c9f586d56381eaf882c104a24b70ca77d6c71a35046cfafc9c70e358f8bbb5c"
+            },
+            {
+              "begin": 16995,
+              "end": 17055,
+              "bodyAt": 16800,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1111111111111111,
+              "contextual": 0.05277777777777778,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "a4500498437a3f6dbf07731188367df7512e5da7337e12073c55aa49ecc7e92c"
+            },
+            {
+              "begin": 18600,
+              "end": 18660,
+              "bodyAt": 18600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1,
+              "contextual": 0.04636363636363637,
+              "n": 8,
+              "matchedDimensions": 4,
+              "windowHash": "8b6d8c8e25c136386acaf83858ad54de289084de7f3df847438e7b57e6c0c730"
+            },
+            {
+              "begin": 19590,
+              "end": 19650,
+              "bodyAt": 19200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.09090909090909091,
+              "contextual": 0.03961038961038961,
+              "n": 9,
+              "matchedDimensions": 4,
+              "windowHash": "fa7b721dc53722409d7fffec6b3d5a7b69a5209b6c72885662563a18e3b3d31c"
+            },
+            {
+              "begin": 21330,
+              "end": 21390,
+              "bodyAt": 21000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.08333333333333333,
+              "contextual": 0.03826121794871795,
+              "n": 10,
+              "matchedDimensions": 3,
+              "windowHash": "94a26cd476d1e360dd92e76ed6f4da13372ac9a773ace4dbd3496b1c854f0d77"
+            },
+            {
+              "begin": 24345,
+              "end": 24405,
+              "bodyAt": 24000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.07692307692307693,
+              "contextual": 0.04418498168498169,
+              "n": 11,
+              "matchedDimensions": 3,
+              "windowHash": "b9ef96d930a4a37834d4de7d702c35b98cc191f85660a6460c8bd3ced3378fb5"
+            },
+            {
+              "begin": 24615,
+              "end": 24675,
+              "bodyAt": 24600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.07142857142857142,
+              "contextual": 0.04071428571428572,
+              "n": 12,
+              "matchedDimensions": 4,
+              "windowHash": "a799473c01442ccf80fd9cf357b422d712d21c49107c33acea0dcf4e5ad33062"
+            },
+            {
+              "begin": 25830,
+              "end": 25890,
+              "bodyAt": 25800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.06666666666666667,
+              "contextual": 0.03413636363636364,
+              "n": 13,
+              "matchedDimensions": 4,
+              "windowHash": "d25f5304a63fe1644751ad15edc9f2ed50166cc2145975440f13397e917f7583"
+            },
+            {
+              "begin": 27720,
+              "end": 27780,
+              "bodyAt": 27600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.0625,
+              "contextual": 0.02809873949579832,
+              "n": 14,
+              "matchedDimensions": 4,
+              "windowHash": "9398951c0ffbc29cbad4db74ad1f3fd8cc3b9073bce01d6814989f1160177c05"
+            },
+            {
+              "begin": 31995,
+              "end": 32055,
+              "bodyAt": 31800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.058823529411764705,
+              "contextual": 0.026960784313725485,
+              "n": 15,
+              "matchedDimensions": 4,
+              "windowHash": "a668a9edbf113eb6cf707accd38c83abb5dedc47e40aab07388a0669c8e9f345"
+            },
+            {
+              "begin": 38370,
+              "end": 38430,
+              "bodyAt": 37800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 22.147410488580114,
+              "global": 0.05555555555555555,
+              "contextual": 0.023916629179787072,
+              "n": 16,
+              "matchedDimensions": 3,
+              "windowHash": "d76b6f4ad50f82f549c48e1b069c3d86426c681e9695ecf97b6af8cacb38db5d"
+            },
+            {
+              "begin": 40110,
+              "end": 40170,
+              "bodyAt": 39600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.10526315789473684,
+              "contextual": 0.0774436090225564,
+              "n": 17,
+              "matchedDimensions": 4,
+              "windowHash": "ef9d13dec57adda28b6503758885f5f5b304c71a50d4079268b5a5c4132668ce"
+            },
+            {
+              "begin": 41085,
+              "end": 41145,
+              "bodyAt": 40800,
+              "context": {
+                "wetness": "wet",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1,
+              "contextual": 0.07851731601731601,
+              "n": 18,
+              "matchedDimensions": 4,
+              "windowHash": "f3ffdf89f4de410b65b7d3a8ece222397f553b46ad153501758c9a35d85c4d71"
+            },
+            {
+              "begin": 41790,
+              "end": 41850,
+              "bodyAt": 41400,
+              "context": {
+                "wetness": "wet",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 21.989977178514035,
+              "global": 0.09523809523809523,
+              "contextual": 0.06994227994227993,
+              "n": 19,
+              "matchedDimensions": 4,
+              "windowHash": "0755630ce4239f6c2e8ffa5951f9382bb999e72926794c33796fa1767e6fb7c5"
+            },
+            {
+              "begin": 45060,
+              "end": 45120,
+              "bodyAt": 45000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.76781243539351,
+              "global": 0.13636363636363635,
+              "contextual": 0.10686758893280632,
+              "n": 20,
+              "matchedDimensions": 3,
+              "windowHash": "249ed675e9d97e0f7aed0cff80063bd9139f93880b7b84c3cfbc5258ce47fdf4"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "stats": {
+            "neutral-periods": 39,
+            "missing-context": 2,
+            "scored": 18,
+            "below-threshold": 14,
+            "globalLoss": 10.970609174112866,
+            "contextLoss": 11.236415408855342,
+            "globalBrier": 3.5720494071587288,
+            "contextBrier": 3.5151471676887525,
+            "tie": 1,
+            "better": 11,
+            "context-supported": 17,
+            "discrepancy": 4,
+            "worse": 6,
+            "short-censored-window": 19
+          },
+          "distinctContexts": 6,
+          "episodes": [
+            {
+              "begin": 4920,
+              "end": 4980,
+              "bodyAt": 4800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "76b955d78afdc37ef91faad848b228e941435f52ddb66e6514d8e77189f480f7"
+            },
+            {
+              "begin": 8775,
+              "end": 8835,
+              "bodyAt": 8400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.26666666666666666,
+              "n": 1,
+              "matchedDimensions": 4,
+              "windowHash": "349ddc03cc6b3196f7bd4fc157cefd3c8537a8b7ae3f09b9cde705c1b1078a5d"
+            },
+            {
+              "begin": 9300,
+              "end": 9360,
+              "bodyAt": 9000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.16999999999999998,
+              "n": 2,
+              "matchedDimensions": 4,
+              "windowHash": "1779f9df176e5819e87dae17187dc7c962faf7d9ea2773d2213d97eca866ea5f"
+            },
+            {
+              "begin": 9900,
+              "end": 9960,
+              "bodyAt": 9600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2,
+              "contextual": 0.12000000000000002,
+              "n": 3,
+              "matchedDimensions": 4,
+              "windowHash": "214619292d20b9c16872e2aaaf7f242baed95447cbe645179cb83c67ed0771f0"
+            },
+            {
+              "begin": 10350,
+              "end": 10410,
+              "bodyAt": 10200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.16666666666666666,
+              "contextual": 0.09047619047619046,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "38d51108e1fe01aebf6af380662e7e251d0940d204dccaa3f8df377fef7c2f65"
+            },
+            {
+              "begin": 11085,
+              "end": 11145,
+              "bodyAt": 10800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.14285714285714285,
+              "contextual": 0.07142857142857142,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "533fc412c9bc977714d135ae63d74ca037c8475774c7b3ff50ecc3d0c30271b1"
+            },
+            {
+              "begin": 16830,
+              "end": 16890,
+              "bodyAt": 16800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.125,
+              "contextual": 0.05833333333333333,
+              "n": 6,
+              "matchedDimensions": 4,
+              "windowHash": "2a867ec707a60843fbe5a73e527c09daf8d4e43d779e54622d5a28d41f1be7e3"
+            },
+            {
+              "begin": 21225,
+              "end": 21285,
+              "bodyAt": 21000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1111111111111111,
+              "contextual": 0.05277777777777778,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "c2965a0f405f457d5ffd97476bcb281235c1f4f1569d83f0775a6a9bce1e6c6b"
+            },
+            {
+              "begin": 22980,
+              "end": 23040,
+              "bodyAt": 22800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1,
+              "contextual": 0.057386363636363645,
+              "n": 8,
+              "matchedDimensions": 3,
+              "windowHash": "7ae3f80645934b36004742c86d3a4bef7fab2ea2b13f620343bddf8e579116b7"
+            },
+            {
+              "begin": 24735,
+              "end": 24795,
+              "bodyAt": 24600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.09090909090909091,
+              "contextual": 0.05181818181818182,
+              "n": 9,
+              "matchedDimensions": 4,
+              "windowHash": "637152cc5501aa3bc1effef5e9fc4f322fa29ffe337902bbf4288ee5c530f7b7"
+            },
+            {
+              "begin": 27120,
+              "end": 27180,
+              "bodyAt": 27000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.877593162588493,
+              "global": 0.08333333333333333,
+              "contextual": 0.04173951048951049,
+              "n": 10,
+              "matchedDimensions": 3,
+              "windowHash": "669c3bc73df595ecd456a6958b024f72a2ed3b94190a647c96788d6aaac50c95"
+            },
+            {
+              "begin": 29175,
+              "end": 29235,
+              "bodyAt": 28800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.15384615384615385,
+              "contextual": 0.19084249084249086,
+              "n": 11,
+              "matchedDimensions": 4,
+              "windowHash": "c2de228ab632862e60d4e7760782fe58cbf8a790624d5b06b2e60c835e7d2214"
+            },
+            {
+              "begin": 35550,
+              "end": 35610,
+              "bodyAt": 35400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.14285714285714285,
+              "contextual": 0.11240842490842491,
+              "n": 12,
+              "matchedDimensions": 3,
+              "windowHash": "f1c1290335100dd7a7382196bcaddaf6aab0d1c5db1e0d42a6128f0c766966bc"
+            },
+            {
+              "begin": 38025,
+              "end": 38085,
+              "bodyAt": 37800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.13333333333333333,
+              "contextual": 0.14727777777777779,
+              "n": 13,
+              "matchedDimensions": 4,
+              "windowHash": "01ce112717fc876f9fdbb4129f0bf8760c37eb9be95c5071eacf825087c24877"
+            },
+            {
+              "begin": 39435,
+              "end": 39495,
+              "bodyAt": 39000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.125,
+              "contextual": 0.12700980392156863,
+              "n": 14,
+              "matchedDimensions": 4,
+              "windowHash": "79a1760c46226c8186f3238474b9fa11c69f63c0ed292cd3acf7242791bdf5fe"
+            },
+            {
+              "begin": 45435,
+              "end": 45495,
+              "bodyAt": 45000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 21.6854540310596,
+              "global": 0.11764705882352941,
+              "contextual": 0.08585009761480349,
+              "n": 15,
+              "matchedDimensions": 4,
+              "windowHash": "3a95bdef58805c88522f031cb6ba1d90d386d8ecacbe2ddf32c6f224686b59e4"
+            },
+            {
+              "begin": 47655,
+              "end": 47715,
+              "bodyAt": 47400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.87128100078417,
+              "global": 0.16666666666666666,
+              "contextual": 0.15845864661654135,
+              "n": 16,
+              "matchedDimensions": 4,
+              "windowHash": "16b22c4cc0377e9fef31223dcd39b2fc77c86a42b04a19145df7e4dccbe5ab97"
+            },
+            {
+              "begin": 49875,
+              "end": 49935,
+              "bodyAt": 49800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.847261338565378,
+              "global": 0.21052631578947367,
+              "contextual": 0.24087044534412957,
+              "n": 17,
+              "matchedDimensions": 4,
+              "windowHash": "75ff81dd7fd5d4573b0708ca5706330935838965aa9f78645d4a599ed84948f7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-active",
+      "actors": [
+        {
+          "actor": "mira",
+          "stats": {
+            "neutral-periods": 44,
+            "missing-context": 1,
+            "scored": 16,
+            "below-threshold": 9,
+            "globalLoss": 12.178084608990005,
+            "contextLoss": 11.78240577849027,
+            "globalBrier": 4.520236097832858,
+            "contextBrier": 4.291435948910262,
+            "tie": 2,
+            "discrepancy": 7,
+            "worse": 3,
+            "context-supported": 15,
+            "short-censored-window": 27,
+            "better": 11
+          },
+          "distinctContexts": 13,
+          "episodes": [
+            {
+              "begin": 4845,
+              "end": 4905,
+              "bodyAt": 4800,
+              "context": {
+                "wetness": "damp",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "f67ed1baec15a57b33e2e032eae5986c84fc2955aec238443197ae46e6e93431"
+            },
+            {
+              "begin": 8640,
+              "end": 8700,
+              "bodyAt": 8400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cool",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.872533149343838,
+              "global": 0.3333333333333333,
+              "contextual": 0.27777777777777773,
+              "n": 1,
+              "matchedDimensions": 2,
+              "windowHash": "50ae68f59fb59ed40055abb60702ed8b04c9f4a2ff8a8bf265c6020be6654844"
+            },
+            {
+              "begin": 9990,
+              "end": 10050,
+              "bodyAt": 9600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.83922004248452,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 2,
+              "matchedDimensions": 4,
+              "windowHash": "3052aa1b6216349b60cd3c78d994408ec1c0f16dbe28d7acc2449af7341bda23"
+            },
+            {
+              "begin": 11895,
+              "end": 11955,
+              "bodyAt": 11400,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.6,
+              "contextual": 0.6066666666666667,
+              "n": 3,
+              "matchedDimensions": 3,
+              "windowHash": "28af905c16bd08d84f95692d7127bcdc0b6320a6b5febd40a9eb2f390aa21a86"
+            },
+            {
+              "begin": 12135,
+              "end": 12195,
+              "bodyAt": 12000,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.45833333333333337,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "233107d3844547417c6214cb1a6e12794a37cd485366b6c7075a022d50c40771"
+            },
+            {
+              "begin": 13755,
+              "end": 13815,
+              "bodyAt": 13200,
+              "context": {
+                "wetness": "damp",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.42857142857142855,
+              "contextual": 0.3795918367346939,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "8ee2654ebd02cfed0d9e96fda3cf2335022a2a697f5b2c5c221c2a0a0a1a2834"
+            },
+            {
+              "begin": 18435,
+              "end": 18495,
+              "bodyAt": 18000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.375,
+              "contextual": 0.3292824074074074,
+              "n": 6,
+              "matchedDimensions": 2,
+              "windowHash": "413784b752aa321b6b5ce69901b6f554575298eda2cabfa24f6fcd260741108a"
+            },
+            {
+              "begin": 24240,
+              "end": 24300,
+              "bodyAt": 24000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.2833333333333333,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "a208eb8946b57664bd1a5bb257a2abfb7937c50952dec864a8fde26b72972efe"
+            },
+            {
+              "begin": 28110,
+              "end": 28170,
+              "bodyAt": 27600,
+              "context": {
+                "wetness": "wet",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.849948495762355,
+              "global": 0.3,
+              "contextual": 0.22972727272727272,
+              "n": 8,
+              "matchedDimensions": 4,
+              "windowHash": "8f9116ba822b385d60e6c92bf09c13b6ac27e9309ac27add0ac906582b06666e"
+            },
+            {
+              "begin": 29265,
+              "end": 29325,
+              "bodyAt": 28800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.689205145897876,
+              "global": 0.36363636363636365,
+              "contextual": 0.38070707070707066,
+              "n": 9,
+              "matchedDimensions": 4,
+              "windowHash": "30bba3d7e145e0d7b876998ab31ea7075493d49f3cde060cd0a700d5aacf4745"
+            },
+            {
+              "begin": 42150,
+              "end": 42210,
+              "bodyAt": 42000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.628238172532146,
+              "global": 0.4166666666666667,
+              "contextual": 0.49471153846153854,
+              "n": 10,
+              "matchedDimensions": 3,
+              "windowHash": "3ffff69df675c90550ec5ab9c229c9c8e2205b37be910ff0c755d7129d37eb9d"
+            },
+            {
+              "begin": 48225,
+              "end": 48285,
+              "bodyAt": 48000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.680201586763143,
+              "global": 0.46153846153846156,
+              "contextual": 0.5468864468864469,
+              "n": 11,
+              "matchedDimensions": 4,
+              "windowHash": "88a5506b3820cf8178f3a503730ef0c195589005d395cd1d1ca62b0e03bd3163"
+            },
+            {
+              "begin": 49515,
+              "end": 49575,
+              "bodyAt": 49200,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.4658333333333333,
+              "n": 12,
+              "matchedDimensions": 4,
+              "windowHash": "0e2999abb4da0dfa72d33ae117ff9d73eddb890039d8901e4178e598c6dc739f"
+            },
+            {
+              "begin": 50415,
+              "end": 50475,
+              "bodyAt": 50400,
+              "context": {
+                "wetness": "damp",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.4666666666666667,
+              "contextual": 0.42451388888888897,
+              "n": 13,
+              "matchedDimensions": 3,
+              "windowHash": "09f172d050119ca51d3b1960059d780b06d61ecf453e100b18a09551869c8051"
+            },
+            {
+              "begin": 52560,
+              "end": 52620,
+              "bodyAt": 52200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.4375,
+              "contextual": 0.4354936974789916,
+              "n": 14,
+              "matchedDimensions": 4,
+              "windowHash": "5b4a717c47d0e4533a57ae90c130d3bc1df231bb7d845b4f9de35e882eb17ae5"
+            },
+            {
+              "begin": 53700,
+              "end": 53760,
+              "bodyAt": 53400,
+              "context": {
+                "wetness": "damp",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.881585681192355,
+              "global": 0.4117647058823529,
+              "contextual": 0.4215686274509804,
+              "n": 15,
+              "matchedDimensions": 4,
+              "windowHash": "5a76190a4e2baafa7316691ac0f71ec8fd39a66b30b499db368ab76605839602"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "stats": {
+            "neutral-periods": 54,
+            "missing-context": 2,
+            "short-censored-window": 40,
+            "scored": 12,
+            "discrepancy": 8,
+            "globalLoss": 8.769507120030227,
+            "contextLoss": 9.141255645459898,
+            "globalBrier": 3.2177687074398698,
+            "contextBrier": 3.3842354144924096,
+            "tie": 4,
+            "below-threshold": 4,
+            "worse": 5,
+            "context-supported": 11,
+            "better": 3
+          },
+          "distinctContexts": 8,
+          "episodes": [
+            {
+              "begin": 2310,
+              "end": 2370,
+              "bodyAt": 1800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cool",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.873649530461243,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "55aeac9225073f82ff0bc4c22dfbaf325a38b0ebe8e9ac56cf2996dc36756cbe"
+            },
+            {
+              "begin": 3075,
+              "end": 3135,
+              "bodyAt": 3000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cold",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.6666666666666666,
+              "contextual": 0.7291666666666666,
+              "n": 1,
+              "matchedDimensions": 3,
+              "windowHash": "b1794707f800fbf4a23093f68a040ca72713d1d5530f9f3dc3ee92132737518c"
+            },
+            {
+              "begin": 12345,
+              "end": 12405,
+              "bodyAt": 12000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.42072982239194,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 2,
+              "matchedDimensions": 3,
+              "windowHash": "df3c00187b8c78bca8716f4c13050a42e840b5e83f445932f4fabd8b49b13113"
+            },
+            {
+              "begin": 13410,
+              "end": 13470,
+              "bodyAt": 13200,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.6,
+              "contextual": 0.6416666666666666,
+              "n": 3,
+              "matchedDimensions": 3,
+              "windowHash": "59aeda1be9ddc56b934bc52a2772fa5feeb16e6a1e373b59cd47d1bcac8b18cc"
+            },
+            {
+              "begin": 14040,
+              "end": 14100,
+              "bodyAt": 13800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cool",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "50a56698d1809a5c136b811c2ae444afc3cc0073e80230e4c8976820d6653aa3"
+            },
+            {
+              "begin": 16335,
+              "end": 16395,
+              "bodyAt": 16200,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.563900730251007,
+              "global": 0.42857142857142855,
+              "contextual": 0.39285714285714285,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "f2a6fd24e7779a5101ef8c473d6184f73662217e26b6886bccd1c219a9eeb3b1"
+            },
+            {
+              "begin": 20100,
+              "end": 20160,
+              "bodyAt": 19800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.594360188985696,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 6,
+              "matchedDimensions": 4,
+              "windowHash": "1b745bb44cae3d5485810d7bddbb0aa26398997d28fdd5970969d3e782b0030f"
+            },
+            {
+              "begin": 27930,
+              "end": 27990,
+              "bodyAt": 27600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5555555555555556,
+              "contextual": 0.5888888888888889,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "f7d2fe41ddd8e3f7b5f9fff0fe0f3900cddee8778839790f217f4e0818e7dcae"
+            },
+            {
+              "begin": 35505,
+              "end": 35565,
+              "bodyAt": 35400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.600228066888626,
+              "global": 0.5,
+              "contextual": 0.5125,
+              "n": 8,
+              "matchedDimensions": 4,
+              "windowHash": "38ec68efc88cf5e03c9cde2d72fdb5f8bbc7a9f485cf86a5d366f00a028402de"
+            },
+            {
+              "begin": 43095,
+              "end": 43155,
+              "bodyAt": 42600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.600228060869117,
+              "global": 0.5454545454545454,
+              "contextual": 0.5577651515151516,
+              "n": 9,
+              "matchedDimensions": 3,
+              "windowHash": "0103b2c2440f557602b36bfa5afb1d36f8b65a2e6c8bdb00e978ddc943dc65f1"
+            },
+            {
+              "begin": 43980,
+              "end": 44040,
+              "bodyAt": 43800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.45933068355953,
+              "global": 0.5833333333333334,
+              "contextual": 0.5801282051282052,
+              "n": 10,
+              "matchedDimensions": 4,
+              "windowHash": "e49e3d0ed7e95282311a0c2e2e00355d27683c2e8f825ac12e8f799fd8f55ee1"
+            },
+            {
+              "begin": 51555,
+              "end": 51615,
+              "bodyAt": 51000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.600228072136403,
+              "global": 0.6153846153846154,
+              "contextual": 0.6595848595848597,
+              "n": 11,
+              "matchedDimensions": 4,
+              "windowHash": "8659c6a8f4c766f89ba0cbe5736a277bbf851fc31c1e4a14733e1b1171cd3af7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "enriched-site1",
+      "mode": "unified-shadow",
+      "actors": [
+        {
+          "actor": "mira",
+          "stats": {
+            "neutral-periods": 43,
+            "missing-context": 1,
+            "scored": 18,
+            "below-threshold": 14,
+            "globalLoss": 10.970609174112868,
+            "contextLoss": 10.770166948303862,
+            "globalBrier": 3.594798023968377,
+            "contextBrier": 3.4479821087085596,
+            "tie": 1,
+            "short-censored-window": 24,
+            "better": 12,
+            "context-supported": 17,
+            "discrepancy": 4,
+            "worse": 5
+          },
+          "distinctContexts": 11,
+          "episodes": [
+            {
+              "begin": 5145,
+              "end": 5205,
+              "bodyAt": 4800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "2c8ff4401ff5050adfcd7c7d85f610f45747de6d3225b08d672cd87723e7b484"
+            },
+            {
+              "begin": 10935,
+              "end": 10995,
+              "bodyAt": 10800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.2708333333333333,
+              "n": 1,
+              "matchedDimensions": 3,
+              "windowHash": "cba94acbd3ee6d641cd2e21bce5881a692ab655ba758334ef299911ef76b4305"
+            },
+            {
+              "begin": 12165,
+              "end": 12225,
+              "bodyAt": 12000,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.175,
+              "n": 2,
+              "matchedDimensions": 3,
+              "windowHash": "debf7c5bf037094f1ce776fdd4b0cd0ba52581ee4db273e76bcd24eb51868c72"
+            },
+            {
+              "begin": 13545,
+              "end": 13605,
+              "bodyAt": 13200,
+              "context": {
+                "wetness": "damp",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2,
+              "contextual": 0.13333333333333333,
+              "n": 3,
+              "matchedDimensions": 2,
+              "windowHash": "8a6d636b69f5a80afca37d39ac759b570149c7ca241325339e671052e24a54f4"
+            },
+            {
+              "begin": 16785,
+              "end": 16845,
+              "bodyAt": 16200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.16666666666666666,
+              "contextual": 0.11190476190476188,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "e7144896b9024dd254fdd8abb1f0f12b1782277438fb123d357242b6f5570871"
+            },
+            {
+              "begin": 18135,
+              "end": 18195,
+              "bodyAt": 18000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.14285714285714285,
+              "contextual": 0.08428571428571428,
+              "n": 5,
+              "matchedDimensions": 4,
+              "windowHash": "ec989566d047c5ecf26807e797169254f41b68c6f9f5ae329b58b024da116d5e"
+            },
+            {
+              "begin": 22395,
+              "end": 22455,
+              "bodyAt": 22200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.125,
+              "contextual": 0.06666666666666667,
+              "n": 6,
+              "matchedDimensions": 4,
+              "windowHash": "aba8a0c7e259698581ca5163dbd36e9a82fa984bbd17e6f4af7813b5bd681b04"
+            },
+            {
+              "begin": 24825,
+              "end": 24885,
+              "bodyAt": 24600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1111111111111111,
+              "contextual": 0.059920634920634916,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "780190c8093b4d04608178a1c9d88c1c0407a600c64e4cf61b86ed3c16707af9"
+            },
+            {
+              "begin": 31335,
+              "end": 31395,
+              "bodyAt": 31200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.1,
+              "contextual": 0.055454545454545465,
+              "n": 8,
+              "matchedDimensions": 4,
+              "windowHash": "0acd5f27f43f759a9bdcb00354d38563fdb647828f447cdebc4ad237769dce9d"
+            },
+            {
+              "begin": 32580,
+              "end": 32640,
+              "bodyAt": 32400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.09090909090909091,
+              "contextual": 0.04575757575757576,
+              "n": 9,
+              "matchedDimensions": 4,
+              "windowHash": "1a7185311df92d0161a3e8fa16ba77e20d2e6e9bcfd93fc5266ae4b40fd11b45"
+            },
+            {
+              "begin": 34710,
+              "end": 34770,
+              "bodyAt": 34200,
+              "context": {
+                "wetness": "wet",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.83895853790747,
+              "global": 0.08333333333333333,
+              "contextual": 0.046346153846153836,
+              "n": 10,
+              "matchedDimensions": 4,
+              "windowHash": "af1363aabb5c58392bfc4176269a2f74e6a739604fb0ba2dd8da776cd403219f"
+            },
+            {
+              "begin": 35790,
+              "end": 35850,
+              "bodyAt": 35400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.858504550906307,
+              "global": 0.15384615384615385,
+              "contextual": 0.14305694305694305,
+              "n": 11,
+              "matchedDimensions": 4,
+              "windowHash": "dd9a3d7cef64352c8c4052903f67bf32cad499eccd410185ce629abd080f6391"
+            },
+            {
+              "begin": 36075,
+              "end": 36135,
+              "bodyAt": 36000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.858504550906307,
+              "global": 0.21428571428571427,
+              "contextual": 0.2539285714285714,
+              "n": 12,
+              "matchedDimensions": 4,
+              "windowHash": "c90fb092f3077ed6f68297c689a44bde1c9044267a8473f380d1ece08d14351a"
+            },
+            {
+              "begin": 39135,
+              "end": 39195,
+              "bodyAt": 39000,
+              "context": {
+                "wetness": "wet",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.26666666666666666,
+              "contextual": 0.3157393162393162,
+              "n": 13,
+              "matchedDimensions": 4,
+              "windowHash": "d7db66954025b904d53e1d71c4335812ae3d1be3da41e638d4e6c3b23ce3a5bd"
+            },
+            {
+              "begin": 47415,
+              "end": 47475,
+              "bodyAt": 47400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.3259803921568627,
+              "n": 14,
+              "matchedDimensions": 3,
+              "windowHash": "6f26bb59416e9056e9fca214d8823076763a4276bc0886020195bb87870238a4"
+            },
+            {
+              "begin": 53010,
+              "end": 53070,
+              "bodyAt": 52800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "hot",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.23529411764705882,
+              "contextual": 0.19411764705882356,
+              "n": 15,
+              "matchedDimensions": 3,
+              "windowHash": "7881d3be1296d841a1c15c36e78b0001380af898ce59cb8bea01128d726cb2ed"
+            },
+            {
+              "begin": 54750,
+              "end": 54810,
+              "bodyAt": 54600,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.874880810403674,
+              "global": 0.2222222222222222,
+              "contextual": 0.27478696741854636,
+              "n": 16,
+              "matchedDimensions": 4,
+              "windowHash": "5759a8df34cc8f1b52f6bde76b06299d512e68f5291d16ec4331adc45ee0e6e6"
+            },
+            {
+              "begin": 56085,
+              "end": 56145,
+              "bodyAt": 55800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2631578947368421,
+              "contextual": 0.27092105263157895,
+              "n": 17,
+              "matchedDimensions": 4,
+              "windowHash": "157d2f40f6d55272d7c38280430a2beff8295d4ba8eafceea5ff39d36566ba61"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "stats": {
+            "neutral-periods": 52,
+            "missing-context": 2,
+            "short-censored-window": 39,
+            "scored": 11,
+            "discrepancy": 7,
+            "globalLoss": 8.283999304248526,
+            "contextLoss": 8.503223521376384,
+            "globalBrier": 3.062052014944331,
+            "contextBrier": 3.1421954537197836,
+            "tie": 2,
+            "below-threshold": 4,
+            "worse": 4,
+            "context-supported": 10,
+            "better": 5
+          },
+          "distinctContexts": 8,
+          "episodes": [
+            {
+              "begin": 2310,
+              "end": 2370,
+              "bodyAt": 1800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cool",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.873649530461243,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "55aeac9225073f82ff0bc4c22dfbaf325a38b0ebe8e9ac56cf2996dc36756cbe"
+            },
+            {
+              "begin": 3075,
+              "end": 3135,
+              "bodyAt": 3000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cold",
+                "stamina": "easy breathing",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.6666666666666666,
+              "contextual": 0.7291666666666666,
+              "n": 1,
+              "matchedDimensions": 3,
+              "windowHash": "b1794707f800fbf4a23093f68a040ca72713d1d5530f9f3dc3ee92132737518c"
+            },
+            {
+              "begin": 13635,
+              "end": 13695,
+              "bodyAt": 13200,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 2,
+              "matchedDimensions": 2,
+              "windowHash": "a5ed7400fd2f0eb79c9c7ac41c1d7698b160e9d62b7d44f2c79fbea1488b14f6"
+            },
+            {
+              "begin": 14055,
+              "end": 14115,
+              "bodyAt": 13800,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "cool",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.4,
+              "contextual": 0.39666666666666667,
+              "n": 3,
+              "matchedDimensions": 4,
+              "windowHash": "74135e751a6b1ff7c37c9651b83b51376f99ecdf6df13427a33cf6b34718d02d"
+            },
+            {
+              "begin": 16410,
+              "end": 16470,
+              "bodyAt": 16200,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.621433970902885,
+              "global": 0.3333333333333333,
+              "contextual": 0.27095238095238094,
+              "n": 4,
+              "matchedDimensions": 4,
+              "windowHash": "fbc3cb6224b1a1bcbfb57e6e53bdcdabeb889626ad11fa1addb78e1173713626"
+            },
+            {
+              "begin": 19230,
+              "end": 19290,
+              "bodyAt": 19200,
+              "context": {
+                "wetness": "wet",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.42857142857142855,
+              "contextual": 0.4193452380952381,
+              "n": 5,
+              "matchedDimensions": 3,
+              "windowHash": "52ca7cacdc547531dde5ca50af5bd4fefd271c8cb538fb7afa30406f01ebe1f8"
+            },
+            {
+              "begin": 21150,
+              "end": 21210,
+              "bodyAt": 21000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "comfortable",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.621357489807476,
+              "global": 0.375,
+              "contextual": 0.3667534722222222,
+              "n": 6,
+              "matchedDimensions": 3,
+              "windowHash": "f351085981ba2913361c393cf4a29b7b3c524bb09db24f17a9efa60d73d2d034"
+            },
+            {
+              "begin": 37650,
+              "end": 37710,
+              "bodyAt": 37200,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.861771235471004,
+              "global": 0.4444444444444444,
+              "contextual": 0.4231481481481481,
+              "n": 7,
+              "matchedDimensions": 3,
+              "windowHash": "1d5352c0a73466c7e34bef6b06664cfa3ca1169c52a3653a515b6e4f09d5c3c2"
+            },
+            {
+              "begin": 45240,
+              "end": 45300,
+              "bodyAt": 45000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.741704047569527,
+              "global": 0.5,
+              "contextual": 0.5225,
+              "n": 8,
+              "matchedDimensions": 4,
+              "windowHash": "0455424baea24344b49108c0a04b00102d99a8d8e7edb9bbab54ef9791e0335a"
+            },
+            {
+              "begin": 51300,
+              "end": 51360,
+              "bodyAt": 51000,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.52853230068305,
+              "global": 0.5454545454545454,
+              "contextual": 0.5888429752066116,
+              "n": 9,
+              "matchedDimensions": 4,
+              "windowHash": "b8f38d190256fbfabd6c08593826072d358921364c9fa151f5628ef3aad7f361"
+            },
+            {
+              "begin": 53655,
+              "end": 53715,
+              "bodyAt": 53400,
+              "context": {
+                "wetness": "soaked",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": true,
+              "net": 27.863024979605232,
+              "global": 0.5833333333333334,
+              "contextual": 0.660897435897436,
+              "n": 10,
+              "matchedDimensions": 4,
+              "windowHash": "34f8abd8980b48b53f65427c874351056f944b179ac20abcebe6b52f29a32c66"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "sparse-site0",
+      "mode": "unified-shadow",
+      "actors": [
+        {
+          "actor": "mira",
+          "stats": {
+            "neutral-periods": 233,
+            "missing-context": 1,
+            "short-censored-window": 228,
+            "scored": 4,
+            "below-threshold": 4,
+            "globalLoss": 1.6094379124341,
+            "contextLoss": 1.3349360688447485,
+            "globalBrier": 0.4636111111111111,
+            "contextBrier": 0.36863611111111116,
+            "tie": 1,
+            "better": 3,
+            "context-supported": 3
+          },
+          "distinctContexts": 3,
+          "episodes": [
+            {
+              "begin": 24855,
+              "end": 24915,
+              "bodyAt": 24600,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "b206b4476405135574b5bba2113d7892ddc28ddf1b4f6924c199fdde47ec1797"
+            },
+            {
+              "begin": 29220,
+              "end": 29280,
+              "bodyAt": 28800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.26666666666666666,
+              "n": 1,
+              "matchedDimensions": 4,
+              "windowHash": "dc975f0c7fb1d2b0b00998b75066a09e361150ee4b8588e21a5ad6d6a4cdeb69"
+            },
+            {
+              "begin": 35460,
+              "end": 35520,
+              "bodyAt": 35400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.25,
+              "contextual": 0.175,
+              "n": 2,
+              "matchedDimensions": 3,
+              "windowHash": "add7fbb9628bfbb9df8ee73e91810c34a0752efc63d3463d2aaf4ab114a4298a"
+            },
+            {
+              "begin": 50580,
+              "end": 50640,
+              "bodyAt": 50400,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.2,
+              "contextual": 0.13,
+              "n": 3,
+              "matchedDimensions": 3,
+              "windowHash": "5c4492e8444e74cd266a42ef6a5adfec4cef732dac6902b13b23abe8af21d6bf"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "stats": {
+            "neutral-periods": 282,
+            "missing-context": 1,
+            "short-censored-window": 280,
+            "scored": 1,
+            "below-threshold": 1,
+            "globalLoss": 0.6931471805599453,
+            "contextLoss": 0.6931471805599453,
+            "globalBrier": 0.25,
+            "contextBrier": 0.25,
+            "tie": 1
+          },
+          "distinctContexts": 1,
+          "episodes": [
+            {
+              "begin": 40290,
+              "end": 40350,
+              "bodyAt": 40200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "abce3c4898fddef0ad1489cb69175006c028c47eebe925c63f0179bf74bea337"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cohort": "sparse-site1",
+      "mode": "unified-shadow",
+      "actors": [
+        {
+          "actor": "mira",
+          "stats": {
+            "neutral-periods": 262,
+            "missing-context": 1,
+            "short-censored-window": 260,
+            "scored": 1,
+            "below-threshold": 1,
+            "globalLoss": 0.6931471805599453,
+            "contextLoss": 0.6931471805599453,
+            "globalBrier": 0.25,
+            "contextBrier": 0.25,
+            "tie": 1
+          },
+          "distinctContexts": 1,
+          "episodes": [
+            {
+              "begin": 37470,
+              "end": 37530,
+              "bodyAt": 37200,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "breathing hard",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "c5e6f42cc218ac5e7e3805a77084055f0dbde8ffb8e799ee378be07a5f2f53f0"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "stats": {
+            "neutral-periods": 271,
+            "missing-context": 1,
+            "short-censored-window": 268,
+            "scored": 2,
+            "below-threshold": 2,
+            "globalLoss": 1.0986122886681096,
+            "contextLoss": 1.0090001299784224,
+            "globalBrier": 0.3611111111111111,
+            "contextBrier": 0.3233506944444444,
+            "tie": 1,
+            "better": 1,
+            "context-supported": 1
+          },
+          "distinctContexts": 2,
+          "episodes": [
+            {
+              "begin": 39015,
+              "end": 39075,
+              "bodyAt": 39000,
+              "context": {
+                "wetness": "dry",
+                "thermal": "warm",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.5,
+              "contextual": 0.5,
+              "n": 0,
+              "matchedDimensions": 0,
+              "windowHash": "0f54343ff4fb59b8ee9113ec6bddfc19caddf0c5845809d04334b17974a3e2a1"
+            },
+            {
+              "begin": 56010,
+              "end": 56070,
+              "bodyAt": 55800,
+              "context": {
+                "wetness": "dry",
+                "thermal": "comfortable",
+                "stamina": "winded",
+                "fatigue": "fresh"
+              },
+              "outcome": false,
+              "net": 0,
+              "global": 0.3333333333333333,
+              "contextual": 0.2708333333333333,
+              "n": 1,
+              "matchedDimensions": 3,
+              "windowHash": "625e750930b4d7cfd8a040e1296988cfa5f8fd716bcd664934e8ffae43880c9f"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
