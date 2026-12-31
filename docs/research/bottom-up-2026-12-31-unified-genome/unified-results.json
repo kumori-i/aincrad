@@ -1,0 +1,403 @@
+{
+  "checks": 96,
+  "sites": [
+    {
+      "i": 0,
+      "status": "no-proposal",
+      "first": null,
+      "active": {
+        "menus": 36,
+        "contacts": 24,
+        "forecasts": 17,
+        "peerMotionHypotheses": 0,
+        "peerStateHypotheses": 0,
+        "liveBodyFeedback": 1,
+        "intentionsFormed": 0,
+        "counts": {
+          "contact:unknown": 7,
+          "contact:observed-nondetachment": 10,
+          "contact:material-detached": 4,
+          "contact:custody-acquired": 3
+        },
+        "byActor": {},
+        "forecastGroups": {
+          "all": {
+            "n": 17,
+            "hLoss": 0.9981330678355941,
+            "motorLoss": 1.0110769685355725
+          },
+          "firstHalf": {
+            "n": 16,
+            "hLoss": 1.0088489737512896,
+            "motorLoss": 1.017001108326911
+          },
+          "mira": {
+            "n": 10,
+            "hLoss": 0.9983545833086838,
+            "motorLoss": 1.0203592144986464
+          },
+          "aster": {
+            "n": 7,
+            "hLoss": 0.9978166171597522,
+            "motorLoss": 0.9978166171597522
+          },
+          "secondHalf": {
+            "n": 1,
+            "hLoss": 0.8266785731844679,
+            "motorLoss": 0.916290731874155
+          }
+        },
+        "choices": [],
+        "learnerStats": {
+          "aster": {
+            "peaks": {
+              "own": 7,
+              "attempts": 300,
+              "contacts": 11,
+              "peer": 0,
+              "motion": 4
+            },
+            "own": 7,
+            "attempts": 300,
+            "contacts": 11,
+            "peer": 0,
+            "motion": 4
+          },
+          "mira": {
+            "peaks": {
+              "own": 10,
+              "attempts": 254,
+              "contacts": 13,
+              "peer": 0,
+              "motion": 5
+            },
+            "own": 10,
+            "attempts": 254,
+            "contacts": 13,
+            "peer": 0,
+            "motion": 5
+          }
+        },
+        "chainStats": {
+          "aster": {
+            "capturePeak": 899,
+            "contactPeak": 11,
+            "memoryPeak": 1,
+            "recognitions": 1,
+            "accepted": 1,
+            "unqualified": 0,
+            "projectionFailures": 0,
+            "records": 1,
+            "lastRecognition": 264
+          },
+          "mira": {
+            "capturePeak": 761,
+            "contactPeak": 13,
+            "memoryPeak": 0,
+            "recognitions": 2,
+            "accepted": 0,
+            "unqualified": 2,
+            "projectionFailures": 0,
+            "records": 0,
+            "lastRecognition": 498
+          }
+        },
+        "hash": "fe1fc0ba6003b7b47d5d5cfddfbc60df01d8f71e379308e482f04969f51917e1"
+      },
+      "shadow": {
+        "menus": 36,
+        "contacts": 24,
+        "forecasts": 17,
+        "peerMotionHypotheses": 0,
+        "peerStateHypotheses": 0,
+        "liveBodyFeedback": 1,
+        "intentionsFormed": 0,
+        "counts": {
+          "contact:unknown": 7,
+          "contact:observed-nondetachment": 10,
+          "contact:material-detached": 4,
+          "contact:custody-acquired": 3
+        },
+        "byActor": {},
+        "forecastGroups": {
+          "all": {
+            "n": 17,
+            "hLoss": 0.9981330678355941,
+            "motorLoss": 1.0110769685355725
+          },
+          "firstHalf": {
+            "n": 16,
+            "hLoss": 1.0088489737512896,
+            "motorLoss": 1.017001108326911
+          },
+          "mira": {
+            "n": 10,
+            "hLoss": 0.9983545833086838,
+            "motorLoss": 1.0203592144986464
+          },
+          "aster": {
+            "n": 7,
+            "hLoss": 0.9978166171597522,
+            "motorLoss": 0.9978166171597522
+          },
+          "secondHalf": {
+            "n": 1,
+            "hLoss": 0.8266785731844679,
+            "motorLoss": 0.916290731874155
+          }
+        },
+        "choices": [],
+        "learnerStats": {
+          "aster": {
+            "peaks": {
+              "own": 7,
+              "attempts": 300,
+              "contacts": 11,
+              "peer": 0,
+              "motion": 4
+            },
+            "own": 7,
+            "attempts": 300,
+            "contacts": 11,
+            "peer": 0,
+            "motion": 4
+          },
+          "mira": {
+            "peaks": {
+              "own": 10,
+              "attempts": 254,
+              "contacts": 13,
+              "peer": 0,
+              "motion": 5
+            },
+            "own": 10,
+            "attempts": 254,
+            "contacts": 13,
+            "peer": 0,
+            "motion": 5
+          }
+        },
+        "chainStats": {
+          "aster": {
+            "capturePeak": 899,
+            "contactPeak": 11,
+            "memoryPeak": 1,
+            "recognitions": 1,
+            "accepted": 1,
+            "unqualified": 0,
+            "projectionFailures": 0,
+            "records": 1,
+            "lastRecognition": 264
+          },
+          "mira": {
+            "capturePeak": 761,
+            "contactPeak": 13,
+            "memoryPeak": 0,
+            "recognitions": 2,
+            "accepted": 0,
+            "unqualified": 2,
+            "projectionFailures": 0,
+            "records": 0,
+            "lastRecognition": 498
+          }
+        },
+        "hash": "fe1fc0ba6003b7b47d5d5cfddfbc60df01d8f71e379308e482f04969f51917e1"
+      }
+    },
+    {
+      "i": 1,
+      "status": "no-proposal",
+      "first": null,
+      "active": {
+        "menus": 28,
+        "contacts": 20,
+        "forecasts": 13,
+        "peerMotionHypotheses": 1,
+        "peerStateHypotheses": 1,
+        "liveBodyFeedback": 1,
+        "intentionsFormed": 0,
+        "counts": {
+          "contact:unknown": 10,
+          "contact:observed-nondetachment": 6,
+          "contact:material-detached": 3,
+          "contact:custody-acquired": 1,
+          "unknownForecast": 3
+        },
+        "byActor": {},
+        "forecastGroups": {
+          "all": {
+            "n": 10,
+            "hLoss": 1.075055681536833,
+            "motorLoss": 1.075055681536833
+          },
+          "firstHalf": {
+            "n": 10,
+            "hLoss": 1.075055681536833,
+            "motorLoss": 1.075055681536833
+          },
+          "mira": {
+            "n": 6,
+            "hLoss": 1.0789817827253791,
+            "motorLoss": 1.0789817827253791
+          },
+          "aster": {
+            "n": 4,
+            "hLoss": 1.0691665297540138,
+            "motorLoss": 1.0691665297540138
+          }
+        },
+        "choices": [],
+        "learnerStats": {
+          "aster": {
+            "peaks": {
+              "own": 4,
+              "attempts": 287,
+              "contacts": 10,
+              "peer": 1,
+              "motion": 4
+            },
+            "own": 4,
+            "attempts": 287,
+            "contacts": 10,
+            "peer": 0,
+            "motion": 4
+          },
+          "mira": {
+            "peaks": {
+              "own": 6,
+              "attempts": 278,
+              "contacts": 10,
+              "peer": 0,
+              "motion": 4
+            },
+            "own": 6,
+            "attempts": 278,
+            "contacts": 10,
+            "peer": 0,
+            "motion": 4
+          }
+        },
+        "chainStats": {
+          "aster": {
+            "capturePeak": 860,
+            "contactPeak": 10,
+            "memoryPeak": 0,
+            "recognitions": 1,
+            "accepted": 0,
+            "unqualified": 1,
+            "projectionFailures": 0,
+            "records": 0,
+            "lastRecognition": 239
+          },
+          "mira": {
+            "capturePeak": 833,
+            "contactPeak": 10,
+            "memoryPeak": 1,
+            "recognitions": 1,
+            "accepted": 1,
+            "unqualified": 0,
+            "projectionFailures": 0,
+            "records": 1,
+            "lastRecognition": 268
+          }
+        },
+        "hash": "27b585b17fc4d303d4572a60a14298f8d30a18e9821ece537c2a019d83a02a9b"
+      },
+      "shadow": {
+        "menus": 28,
+        "contacts": 20,
+        "forecasts": 13,
+        "peerMotionHypotheses": 1,
+        "peerStateHypotheses": 1,
+        "liveBodyFeedback": 1,
+        "intentionsFormed": 0,
+        "counts": {
+          "contact:unknown": 10,
+          "contact:observed-nondetachment": 6,
+          "contact:material-detached": 3,
+          "contact:custody-acquired": 1,
+          "unknownForecast": 3
+        },
+        "byActor": {},
+        "forecastGroups": {
+          "all": {
+            "n": 10,
+            "hLoss": 1.075055681536833,
+            "motorLoss": 1.075055681536833
+          },
+          "firstHalf": {
+            "n": 10,
+            "hLoss": 1.075055681536833,
+            "motorLoss": 1.075055681536833
+          },
+          "mira": {
+            "n": 6,
+            "hLoss": 1.0789817827253791,
+            "motorLoss": 1.0789817827253791
+          },
+          "aster": {
+            "n": 4,
+            "hLoss": 1.0691665297540138,
+            "motorLoss": 1.0691665297540138
+          }
+        },
+        "choices": [],
+        "learnerStats": {
+          "aster": {
+            "peaks": {
+              "own": 4,
+              "attempts": 287,
+              "contacts": 10,
+              "peer": 1,
+              "motion": 4
+            },
+            "own": 4,
+            "attempts": 287,
+            "contacts": 10,
+            "peer": 0,
+            "motion": 4
+          },
+          "mira": {
+            "peaks": {
+              "own": 6,
+              "attempts": 278,
+              "contacts": 10,
+              "peer": 0,
+              "motion": 4
+            },
+            "own": 6,
+            "attempts": 278,
+            "contacts": 10,
+            "peer": 0,
+            "motion": 4
+          }
+        },
+        "chainStats": {
+          "aster": {
+            "capturePeak": 860,
+            "contactPeak": 10,
+            "memoryPeak": 0,
+            "recognitions": 1,
+            "accepted": 0,
+            "unqualified": 1,
+            "projectionFailures": 0,
+            "records": 0,
+            "lastRecognition": 239
+          },
+          "mira": {
+            "capturePeak": 833,
+            "contactPeak": 10,
+            "memoryPeak": 1,
+            "recognitions": 1,
+            "accepted": 1,
+            "unqualified": 0,
+            "projectionFailures": 0,
+            "records": 1,
+            "lastRecognition": 268
+          }
+        },
+        "hash": "27b585b17fc4d303d4572a60a14298f8d30a18e9821ece537c2a019d83a02a9b"
+      }
+    }
+  ]
+}
