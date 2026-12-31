@@ -5,3 +5,5 @@ export {selectiveScores,discountForVerb} from './experimental/selective-curiosit
 export {createDependencyLearner,DEPENDENCY_RULES} from './experimental/dependency-learner.mjs';
 export {relationalDependencyAdapter,createRelationalDependencyLearner} from './adapters/relational-dependency.mjs';
 export {continuationGate} from './experimental/continuation-gate.mjs';
+
+export {createOutcomePredictor,PREDICTION_RULES} from './experimental/outcome-predictor.mjs';

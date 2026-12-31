@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {EXPERIENCE_RULES} from '../index.mjs';
-import {DEPENDENCY_RULES} from '../experimental.mjs';
+import {DEPENDENCY_RULES,PREDICTION_RULES} from '../experimental.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url)));
 const g=read('genome.json'),p=read('package.json'),caps=read('capabilities.json');
 assert.equal(g.schema,1);assert.equal(g.genomeVersion,p.version);assert.equal(g.genomeVersion,caps.dnaVersion);
@@ -21,6 +21,7 @@ for(const m of g.modules){
 const byId=id=>g.modules.find(m=>m.id===id);
 assert.deepEqual(byId('firsthand-experience').parameters,EXPERIENCE_RULES);
 assert.deepEqual(byId('dependency-memory').parameters,DEPENDENCY_RULES);
+assert.deepEqual(byId('outcome-prediction').parameters,PREDICTION_RULES);
 // Native research source has host-relative imports; keep exact configured values
 // checked against its immutable source without executing the native lab.
 const reg=readFileSync(new URL('../../docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs',import.meta.url),'utf8');

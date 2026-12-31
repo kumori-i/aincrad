@@ -182,6 +182,29 @@
       ]
     },
     {
+      "id": "outcome-prediction",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "factory": "createOutcomePredictor",
+      "implementation": [
+        "dna/experimental/outcome-predictor.mjs",
+        "docs/research/bottom-up-2026-12-31-outcome-prediction/native-prediction-port.mjs"
+      ],
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "parameters": {
+        "maxRecords": 64,
+        "prior": 1
+      },
+      "capabilities": [
+        "physical-outcome-prediction"
+      ],
+      "scope": "Blank individual categorical prediction from trusted observable paid outcomes; no native choice influence."
+    },
+    {
       "id": "decision-arbitration",
       "status": "research-only",
       "implementation": [

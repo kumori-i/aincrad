@@ -1,0 +1,1468 @@
+{
+  "checks": 2452,
+  "groups": {
+    "calibration": {
+      "metrics": {
+        "n": 333,
+        "cueMotor": {
+          "logLoss": 0.9434775865104413,
+          "brier": 0.5547671140528273,
+          "accuracy": 0.4864864864864865,
+          "confidence": 0.3998426998426986,
+          "ties": 221,
+          "support": 112,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 221,
+              "accuracy": 0.22624434389140272,
+              "confidence": 0.3333333333333335
+            },
+            {
+              "count": 81,
+              "accuracy": 1,
+              "confidence": 0.5
+            },
+            {
+              "count": 31,
+              "accuracy": 1,
+              "confidence": 0.6122887864823349
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "motor": {
+          "logLoss": 0.8583830756458204,
+          "brier": 0.5114057877489815,
+          "accuracy": 0.5735735735735735,
+          "confidence": 0.5163790413790411,
+          "ties": 103,
+          "support": 274,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 59,
+              "accuracy": 0.3559322033898305,
+              "confidence": 0.3333333333333333
+            },
+            {
+              "count": 175,
+              "accuracy": 0.49714285714285716,
+              "confidence": 0.48523356009070306
+            },
+            {
+              "count": 92,
+              "accuracy": 0.8260869565217391,
+              "confidence": 0.6710360593512771
+            },
+            {
+              "count": 7,
+              "accuracy": 1,
+              "confidence": 0.8051948051948052
+            }
+          ]
+        },
+        "cue": {
+          "logLoss": 1.0449301528668622,
+          "brier": 0.631460984794317,
+          "accuracy": 0.3633633633633634,
+          "confidence": 0.4057057057057052,
+          "ties": 215,
+          "support": 148,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 185,
+              "accuracy": 0.25405405405405407,
+              "confidence": 0.3333333333333342
+            },
+            {
+              "count": 129,
+              "accuracy": 0.4883720930232558,
+              "confidence": 0.477408637873754
+            },
+            {
+              "count": 19,
+              "accuracy": 0.5789473684210527,
+              "confidence": 0.6235588972431078
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "uniform": {
+          "logLoss": 1.0986122886681078,
+          "brier": 0.6666666666666636,
+          "accuracy": 0.2132132132132132,
+          "confidence": 0.3333333333333318,
+          "ties": 333,
+          "support": 0,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 333,
+              "accuracy": 0.2132132132132132,
+              "confidence": 0.3333333333333318
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        }
+      },
+      "supported": {
+        "n": 112,
+        "cueMotor": {
+          "logLoss": 0.6373635760029038,
+          "brier": 0.33396531827016507,
+          "accuracy": 1,
+          "confidence": 0.5310799319727894,
+          "ties": 0,
+          "support": 112,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 81,
+              "accuracy": 1,
+              "confidence": 0.5
+            },
+            {
+              "count": 31,
+              "accuracy": 1,
+              "confidence": 0.6122887864823349
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "motor": {
+          "logLoss": 0.6881080348998256,
+          "brier": 0.4013727168698278,
+          "accuracy": 0.7053571428571429,
+          "confidence": 0.5631541821273964,
+          "ties": 28,
+          "support": 112,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 70,
+              "accuracy": 0.5428571428571428,
+              "confidence": 0.47430839002267566
+            },
+            {
+              "count": 35,
+              "accuracy": 0.9714285714285714,
+              "confidence": 0.6924376417233561
+            },
+            {
+              "count": 7,
+              "accuracy": 1,
+              "confidence": 0.8051948051948052
+            }
+          ]
+        },
+        "cue": {
+          "logLoss": 0.923216189928728,
+          "brier": 0.5498051303854876,
+          "accuracy": 0.5535714285714286,
+          "confidence": 0.49404761904761896,
+          "ties": 28,
+          "support": 112,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 96,
+              "accuracy": 0.53125,
+              "confidence": 0.4717261904761902
+            },
+            {
+              "count": 16,
+              "accuracy": 0.6875,
+              "confidence": 0.6279761904761904
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "uniform": {
+          "logLoss": 1.098612288668108,
+          "brier": 0.6666666666666664,
+          "accuracy": 0.1875,
+          "confidence": 0.3333333333333332,
+          "ties": 112,
+          "support": 0,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 112,
+              "accuracy": 0.1875,
+              "confidence": 0.3333333333333332
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        }
+      },
+      "actors": {
+        "aster": {
+          "n": 166,
+          "cueMotor": {
+            "logLoss": 0.939493430298657,
+            "brier": 0.5519123432505537,
+            "accuracy": 0.4578313253012048,
+            "confidence": 0.4016924842226053,
+            "ties": 109,
+            "support": 57,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 109,
+                "accuracy": 0.1743119266055046,
+                "confidence": 0.33333333333333315
+              },
+              {
+                "count": 41,
+                "accuracy": 1,
+                "confidence": 0.5
+              },
+              {
+                "count": 16,
+                "accuracy": 1,
+                "confidence": 0.6154761904761903
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "motor": {
+            "logLoss": 0.8521029413108389,
+            "brier": 0.50582530601219,
+            "accuracy": 0.5903614457831325,
+            "confidence": 0.5260729063439905,
+            "ties": 46,
+            "support": 138,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 28,
+                "accuracy": 0.2857142857142857,
+                "confidence": 0.3333333333333333
+              },
+              {
+                "count": 82,
+                "accuracy": 0.573170731707317,
+                "confidence": 0.4875725900116144
+              },
+              {
+                "count": 52,
+                "accuracy": 0.75,
+                "confidence": 0.6691468253968259
+              },
+              {
+                "count": 4,
+                "accuracy": 1,
+                "confidence": 0.8045454545454547
+              }
+            ]
+          },
+          "cue": {
+            "logLoss": 1.0264993983950839,
+            "brier": 0.6180502281233787,
+            "accuracy": 0.35542168674698793,
+            "confidence": 0.41333907056798647,
+            "ties": 101,
+            "support": 80,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 86,
+                "accuracy": 0.18604651162790697,
+                "confidence": 0.3333333333333329
+              },
+              {
+                "count": 70,
+                "accuracy": 0.5142857142857142,
+                "confidence": 0.4785714285714285
+              },
+              {
+                "count": 10,
+                "accuracy": 0.7,
+                "confidence": 0.6447619047619046
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "uniform": {
+            "logLoss": 1.0986122886681078,
+            "brier": 0.6666666666666681,
+            "accuracy": 0.1927710843373494,
+            "confidence": 0.33333333333333404,
+            "ties": 166,
+            "support": 0,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 166,
+                "accuracy": 0.1927710843373494,
+                "confidence": 0.33333333333333404
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          }
+        },
+        "mira": {
+          "n": 167,
+          "cueMotor": {
+            "logLoss": 0.947437885499402,
+            "brier": 0.557604790419162,
+            "accuracy": 0.5149700598802395,
+            "confidence": 0.3980039920159685,
+            "ties": 112,
+            "support": 55,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 112,
+                "accuracy": 0.2767857142857143,
+                "confidence": 0.3333333333333332
+              },
+              {
+                "count": 40,
+                "accuracy": 1,
+                "confidence": 0.5
+              },
+              {
+                "count": 15,
+                "accuracy": 1,
+                "confidence": 0.6088888888888887
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "motor": {
+            "logLoss": 0.8646256043859835,
+            "brier": 0.5169528534274692,
+            "accuracy": 0.5568862275449101,
+            "confidence": 0.5067432235096905,
+            "ties": 57,
+            "support": 136,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 31,
+                "accuracy": 0.41935483870967744,
+                "confidence": 0.33333333333333337
+              },
+              {
+                "count": 93,
+                "accuracy": 0.43010752688172044,
+                "confidence": 0.4831711896228024
+              },
+              {
+                "count": 40,
+                "accuracy": 0.925,
+                "confidence": 0.6734920634920637
+              },
+              {
+                "count": 3,
+                "accuracy": 1,
+                "confidence": 0.8060606060606061
+              }
+            ]
+          },
+          "cue": {
+            "logLoss": 1.0632505435394093,
+            "brier": 0.6447914375330979,
+            "accuracy": 0.3712574850299401,
+            "confidence": 0.3981180496150559,
+            "ties": 114,
+            "support": 68,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 99,
+                "accuracy": 0.31313131313131315,
+                "confidence": 0.3333333333333329
+              },
+              {
+                "count": 59,
+                "accuracy": 0.4576271186440678,
+                "confidence": 0.4760290556900723
+              },
+              {
+                "count": 9,
+                "accuracy": 0.4444444444444444,
+                "confidence": 0.6
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "uniform": {
+            "logLoss": 1.0986122886681078,
+            "brier": 0.6666666666666681,
+            "accuracy": 0.23353293413173654,
+            "confidence": 0.33333333333333404,
+            "ties": 167,
+            "support": 0,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 167,
+                "accuracy": 0.23353293413173654,
+                "confidence": 0.33333333333333404
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          }
+        }
+      },
+      "effectCounts": {
+        "material-detached": 71,
+        "custody-acquired": 49,
+        "observed-nondetachment": 213
+      }
+    },
+    "holdout": {
+      "metrics": {
+        "n": 219,
+        "cueMotor": {
+          "logLoss": 0.8749635371679133,
+          "brier": 0.5053155965582586,
+          "accuracy": 0.5981735159817352,
+          "confidence": 0.43020221787345025,
+          "ties": 116,
+          "support": 103,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 116,
+              "accuracy": 0.2413793103448276,
+              "confidence": 0.3333333333333333
+            },
+            {
+              "count": 69,
+              "accuracy": 1,
+              "confidence": 0.5
+            },
+            {
+              "count": 34,
+              "accuracy": 1,
+              "confidence": 0.6190476190476192
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "motor": {
+          "logLoss": 0.8669836447929312,
+          "brier": 0.519850080897913,
+          "accuracy": 0.5296803652968036,
+          "confidence": 0.5143687362865441,
+          "ties": 73,
+          "support": 180,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 39,
+              "accuracy": 0.358974358974359,
+              "confidence": 0.3333333333333335
+            },
+            {
+              "count": 115,
+              "accuracy": 0.43478260869565216,
+              "confidence": 0.4811318150448584
+            },
+            {
+              "count": 62,
+              "accuracy": 0.7903225806451613,
+              "confidence": 0.6757808499743987
+            },
+            {
+              "count": 3,
+              "accuracy": 1,
+              "confidence": 0.8060606060606061
+            }
+          ]
+        },
+        "cue": {
+          "logLoss": 1.035597633255959,
+          "brier": 0.6258256036221364,
+          "accuracy": 0.4155251141552511,
+          "confidence": 0.43761506124519806,
+          "ties": 113,
+          "support": 122,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 97,
+              "accuracy": 0.27835051546391754,
+              "confidence": 0.33333333333333287
+            },
+            {
+              "count": 90,
+              "accuracy": 0.5222222222222223,
+              "confidence": 0.4845855379188711
+            },
+            {
+              "count": 32,
+              "accuracy": 0.53125,
+              "confidence": 0.6216145833333334
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "uniform": {
+          "logLoss": 1.0986122886681078,
+          "brier": 0.6666666666666671,
+          "accuracy": 0.2191780821917808,
+          "confidence": 0.33333333333333354,
+          "ties": 219,
+          "support": 0,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 219,
+              "accuracy": 0.2191780821917808,
+              "confidence": 0.33333333333333354
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        }
+      },
+      "supported": {
+        "n": 103,
+        "cueMotor": {
+          "logLoss": 0.6230872733424517,
+          "brier": 0.3235998282808267,
+          "accuracy": 1,
+          "confidence": 0.5392972723069811,
+          "ties": 0,
+          "support": 103,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 69,
+              "accuracy": 1,
+              "confidence": 0.5
+            },
+            {
+              "count": 34,
+              "accuracy": 1,
+              "confidence": 0.6190476190476192
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "motor": {
+          "logLoss": 0.7097647947149306,
+          "brier": 0.4181884022713783,
+          "accuracy": 0.6213592233009708,
+          "confidence": 0.5626206587371637,
+          "ties": 24,
+          "support": 103,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 65,
+              "accuracy": 0.4307692307692308,
+              "confidence": 0.47804639804639787
+            },
+            {
+              "count": 36,
+              "accuracy": 0.9444444444444444,
+              "confidence": 0.7016313932980601
+            },
+            {
+              "count": 2,
+              "accuracy": 1,
+              "confidence": 0.8090909090909091
+            }
+          ]
+        },
+        "cue": {
+          "logLoss": 0.9543363105073978,
+          "brier": 0.5721761216172913,
+          "accuracy": 0.5533980582524272,
+          "confidence": 0.5223724764986901,
+          "ties": 16,
+          "support": 103,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 73,
+              "accuracy": 0.547945205479452,
+              "confidence": 0.48099586866710137
+            },
+            {
+              "count": 30,
+              "accuracy": 0.5666666666666667,
+              "confidence": 0.6230555555555556
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        },
+        "uniform": {
+          "logLoss": 1.0986122886681082,
+          "brier": 0.6666666666666661,
+          "accuracy": 0.1941747572815534,
+          "confidence": 0.33333333333333304,
+          "ties": 103,
+          "support": 0,
+          "bins": [
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 103,
+              "accuracy": 0.1941747572815534,
+              "confidence": 0.33333333333333304
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            },
+            {
+              "count": 0,
+              "accuracy": null,
+              "confidence": null
+            }
+          ]
+        }
+      },
+      "actors": {
+        "aster": {
+          "n": 107,
+          "cueMotor": {
+            "logLoss": 0.8724475312695589,
+            "brier": 0.5034579439252332,
+            "accuracy": 0.5794392523364486,
+            "confidence": 0.4311526479750781,
+            "ties": 56,
+            "support": 51,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 56,
+                "accuracy": 0.19642857142857142,
+                "confidence": 0.33333333333333337
+              },
+              {
+                "count": 34,
+                "accuracy": 1,
+                "confidence": 0.5
+              },
+              {
+                "count": 17,
+                "accuracy": 1,
+                "confidence": 0.6156862745098037
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "motor": {
+            "logLoss": 0.8359123875104241,
+            "brier": 0.49613486392757716,
+            "accuracy": 0.5794392523364486,
+            "confidence": 0.5298836158649245,
+            "ties": 30,
+            "support": 89,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 18,
+                "accuracy": 0.2777777777777778,
+                "confidence": 0.33333333333333326
+              },
+              {
+                "count": 51,
+                "accuracy": 0.5686274509803921,
+                "confidence": 0.48795518207282923
+              },
+              {
+                "count": 36,
+                "accuracy": 0.7222222222222222,
+                "confidence": 0.6720458553791889
+              },
+              {
+                "count": 2,
+                "accuracy": 1,
+                "confidence": 0.8090909090909091
+              }
+            ]
+          },
+          "cue": {
+            "logLoss": 1.0511559059813484,
+            "brier": 0.6381209867124418,
+            "accuracy": 0.3644859813084112,
+            "confidence": 0.42861593235425016,
+            "ties": 58,
+            "support": 61,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 46,
+                "accuracy": 0.21739130434782608,
+                "confidence": 0.33333333333333354
+              },
+              {
+                "count": 51,
+                "accuracy": 0.47058823529411764,
+                "confidence": 0.47703081232492983
+              },
+              {
+                "count": 10,
+                "accuracy": 0.5,
+                "confidence": 0.62
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "uniform": {
+            "logLoss": 1.0986122886681082,
+            "brier": 0.6666666666666662,
+            "accuracy": 0.18691588785046728,
+            "confidence": 0.3333333333333331,
+            "ties": 107,
+            "support": 0,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 107,
+                "accuracy": 0.18691588785046728,
+                "confidence": 0.3333333333333331
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          }
+        },
+        "mira": {
+          "n": 112,
+          "cueMotor": {
+            "logLoss": 0.8773672213743786,
+            "brier": 0.5070903182701648,
+            "accuracy": 0.6160714285714286,
+            "confidence": 0.42929421768707504,
+            "ties": 60,
+            "support": 52,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 60,
+                "accuracy": 0.2833333333333333,
+                "confidence": 0.33333333333333326
+              },
+              {
+                "count": 35,
+                "accuracy": 1,
+                "confidence": 0.5
+              },
+              {
+                "count": 17,
+                "accuracy": 1,
+                "confidence": 0.622408963585434
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "motor": {
+            "logLoss": 0.8966677923753269,
+            "brier": 0.5425065828249288,
+            "accuracy": 0.48214285714285715,
+            "confidence": 0.49954648526077117,
+            "ties": 43,
+            "support": 91,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 21,
+                "accuracy": 0.42857142857142855,
+                "confidence": 0.3333333333333332
+              },
+              {
+                "count": 64,
+                "accuracy": 0.328125,
+                "confidence": 0.4756944444444442
+              },
+              {
+                "count": 26,
+                "accuracy": 0.8846153846153846,
+                "confidence": 0.6809523809523809
+              },
+              {
+                "count": 1,
+                "accuracy": 1,
+                "confidence": 0.8
+              }
+            ]
+          },
+          "cue": {
+            "logLoss": 1.0207339262772406,
+            "brier": 0.6140791215626458,
+            "accuracy": 0.4642857142857143,
+            "confidence": 0.44621244331065774,
+            "ties": 55,
+            "support": 61,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 51,
+                "accuracy": 0.3333333333333333,
+                "confidence": 0.3333333333333335
+              },
+              {
+                "count": 39,
+                "accuracy": 0.5897435897435898,
+                "confidence": 0.4944647944647946
+              },
+              {
+                "count": 22,
+                "accuracy": 0.5454545454545454,
+                "confidence": 0.6223484848484846
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          },
+          "uniform": {
+            "logLoss": 1.098612288668108,
+            "brier": 0.6666666666666664,
+            "accuracy": 0.25,
+            "confidence": 0.3333333333333332,
+            "ties": 112,
+            "support": 0,
+            "bins": [
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 112,
+                "accuracy": 0.25,
+                "confidence": 0.3333333333333332
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              },
+              {
+                "count": 0,
+                "accuracy": null,
+                "confidence": null
+              }
+            ]
+          }
+        }
+      },
+      "effectCounts": {
+        "material-detached": 48,
+        "custody-acquired": 32,
+        "observed-nondetachment": 139
+      }
+    }
+  },
+  "sites": [
+    {
+      "dir": "social",
+      "i": 0,
+      "cohort": "calibration",
+      "inputHash": "2f08651449c9e96626e14b96609051fa47a13911c8c1981374e5621c8147a9aa",
+      "stats": {
+        "contacts": 69,
+        "excludedInspection": 22,
+        "completedMotor": 47,
+        "predictions": 47,
+        "verified:material-detached": 11,
+        "verified:observed-nondetachment": 27,
+        "verified:custody-acquired": 5,
+        "unknownMotor": 4
+      },
+      "n": 43,
+      "context": 0.9769791628335545,
+      "motor": 0.8705313942892292,
+      "support": 12
+    },
+    {
+      "dir": "social",
+      "i": 1,
+      "cohort": "calibration",
+      "inputHash": "38f04ec41a358d01740c665d8be94f636717d579e183d0791b08af66a40a0d1c",
+      "stats": {
+        "contacts": 57,
+        "excludedInspection": 18,
+        "completedMotor": 39,
+        "predictions": 39,
+        "verified:material-detached": 8,
+        "verified:observed-nondetachment": 25,
+        "verified:custody-acquired": 5,
+        "unknownMotor": 1
+      },
+      "n": 38,
+      "context": 0.9657727398762169,
+      "motor": 0.9099883624791092,
+      "support": 12
+    },
+    {
+      "dir": "social",
+      "i": 2,
+      "cohort": "calibration",
+      "inputHash": "a4612fef082b01b4ac73a5c47c1a1dc3022539cfe683afe973a3e81985471077",
+      "stats": {
+        "contacts": 71,
+        "excludedInspection": 25,
+        "completedMotor": 46,
+        "predictions": 46,
+        "verified:observed-nondetachment": 25,
+        "unknownMotor": 8,
+        "verified:material-detached": 8,
+        "verified:custody-acquired": 5
+      },
+      "n": 38,
+      "context": 0.9561768684660086,
+      "motor": 0.8043771907857945,
+      "support": 12
+    },
+    {
+      "dir": "social",
+      "i": 3,
+      "cohort": "calibration",
+      "inputHash": "8ee00d7a3ff14f0895167259a4d187f7923a40b253e305d032855c9bde46a79f",
+      "stats": {
+        "contacts": 65,
+        "completedMotor": 43,
+        "excludedInspection": 22,
+        "predictions": 43,
+        "verified:material-detached": 9,
+        "verified:observed-nondetachment": 20,
+        "unknownMotor": 7,
+        "verified:custody-acquired": 7
+      },
+      "n": 36,
+      "context": 1.00850893131074,
+      "motor": 0.8263060634474853,
+      "support": 8
+    },
+    {
+      "dir": "social",
+      "i": 4,
+      "cohort": "calibration",
+      "inputHash": "42907bece2ac56670ac293397216ad225d552de4916c5722497d16e10d83a5f2",
+      "stats": {
+        "contacts": 42,
+        "excludedInspection": 12,
+        "completedMotor": 30,
+        "predictions": 30,
+        "verified:observed-nondetachment": 16,
+        "verified:material-detached": 5,
+        "unknownMotor": 4,
+        "verified:custody-acquired": 5
+      },
+      "n": 26,
+      "context": 1.0518278531171679,
+      "motor": 1.0190857371315298,
+      "support": 3
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "cohort": "calibration",
+      "inputHash": "96af4b571c1c7601667803d0fb61990f85fe48fd98b48fde369420587142f5d2",
+      "stats": {
+        "contacts": 68,
+        "excludedInspection": 21,
+        "completedMotor": 47,
+        "predictions": 47,
+        "verified:material-detached": 9,
+        "verified:observed-nondetachment": 29,
+        "unknownMotor": 3,
+        "verified:custody-acquired": 6
+      },
+      "n": 44,
+      "context": 0.7922561744774718,
+      "motor": 0.8341667074933189,
+      "support": 26
+    },
+    {
+      "dir": "fresh",
+      "i": 1,
+      "cohort": "calibration",
+      "inputHash": "1926e8225e54416293c5989345731bff97dda65a6f1583dfeb9d2fe6c9f3e8af",
+      "stats": {
+        "contacts": 39,
+        "excludedInspection": 14,
+        "completedMotor": 25,
+        "predictions": 25,
+        "verified:observed-nondetachment": 16,
+        "verified:material-detached": 3,
+        "verified:custody-acquired": 4,
+        "unknownMotor": 2
+      },
+      "n": 23,
+      "context": 1.04572553543661,
+      "motor": 0.8641806938647573,
+      "support": 3
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "cohort": "calibration",
+      "inputHash": "7adf25dbae23f88826148a5c6ae2fdf9f13afb34577f2659cbf46d932d0276f4",
+      "stats": {
+        "contacts": 64,
+        "excludedInspection": 23,
+        "completedMotor": 41,
+        "predictions": 41,
+        "verified:observed-nondetachment": 26,
+        "verified:material-detached": 10,
+        "verified:custody-acquired": 5
+      },
+      "n": 41,
+      "context": 0.8929263549795504,
+      "motor": 0.8557645275001947,
+      "support": 19
+    },
+    {
+      "dir": "fresh",
+      "i": 3,
+      "cohort": "calibration",
+      "inputHash": "33a0024474be9f27b525554095f328a31978f3c1af3a095bb268f71e46acd6cb",
+      "stats": {
+        "contacts": 69,
+        "completedMotor": 47,
+        "excludedInspection": 22,
+        "predictions": 47,
+        "verified:material-detached": 8,
+        "verified:observed-nondetachment": 29,
+        "unknownMotor": 3,
+        "verified:custody-acquired": 7
+      },
+      "n": 44,
+      "context": 0.9081604985155614,
+      "motor": 0.8034940692255124,
+      "support": 17
+    },
+    {
+      "dir": "native-holdout",
+      "i": 0,
+      "cohort": "holdout",
+      "inputHash": "bd3ccfcb7414fc5629a7776be99b6501acffde6546e90b300eb20d17fac86f6f",
+      "stats": {
+        "contacts": 75,
+        "excludedInspection": 29,
+        "completedMotor": 46,
+        "predictions": 46,
+        "verified:observed-nondetachment": 25,
+        "verified:material-detached": 10,
+        "unknownMotor": 4,
+        "verified:custody-acquired": 7
+      },
+      "n": 42,
+      "context": 0.7795001938287773,
+      "motor": 0.8296913604604861,
+      "support": 26
+    },
+    {
+      "dir": "native-holdout",
+      "i": 1,
+      "cohort": "holdout",
+      "inputHash": "5cd576e9075fbc0052a7e5be09d5b86252594fa01ed4cd837641701e1996dc70",
+      "stats": {
+        "contacts": 52,
+        "excludedInspection": 15,
+        "completedMotor": 37,
+        "predictions": 37,
+        "verified:observed-nondetachment": 24,
+        "verified:material-detached": 8,
+        "verified:custody-acquired": 5
+      },
+      "n": 37,
+      "context": 0.9561515750084845,
+      "motor": 0.8659952213455286,
+      "support": 13
+    },
+    {
+      "dir": "native-holdout",
+      "i": 2,
+      "cohort": "holdout",
+      "inputHash": "f25facb3ba2f3ace0b1412ec0ea2a4c6d16c32bcc683c7d0e59ec4b2252d86dc",
+      "stats": {
+        "contacts": 70,
+        "excludedInspection": 22,
+        "completedMotor": 48,
+        "predictions": 48,
+        "verified:observed-nondetachment": 27,
+        "unknownMotor": 6,
+        "verified:material-detached": 9,
+        "verified:custody-acquired": 6
+      },
+      "n": 42,
+      "context": 0.8673252142230378,
+      "motor": 0.8524356261210833,
+      "support": 21
+    },
+    {
+      "dir": "native-holdout",
+      "i": 3,
+      "cohort": "holdout",
+      "inputHash": "e54ca843a7598c8e8c64f91f8ea3ed9ce55236aefc2fc4bf870414104a962f8f",
+      "stats": {
+        "contacts": 71,
+        "excludedInspection": 24,
+        "completedMotor": 47,
+        "predictions": 47,
+        "verified:material-detached": 10,
+        "verified:observed-nondetachment": 24,
+        "unknownMotor": 7,
+        "verified:custody-acquired": 6
+      },
+      "n": 40,
+      "context": 0.9328887563680015,
+      "motor": 0.8645825047765239,
+      "support": 15
+    },
+    {
+      "dir": "native-holdout",
+      "i": 4,
+      "cohort": "holdout",
+      "inputHash": "54b4432e82e503b1643dcd6e87058defb8e9b62a963b11e9caab7989b7ca4150",
+      "stats": {
+        "contacts": 28,
+        "excludedInspection": 9,
+        "completedMotor": 19,
+        "predictions": 19,
+        "unknownMotor": 6,
+        "verified:observed-nondetachment": 9,
+        "verified:material-detached": 2,
+        "verified:custody-acquired": 2
+      },
+      "n": 13,
+      "context": 1.0362330412668537,
+      "motor": 1.0384176162300611,
+      "support": 2
+    },
+    {
+      "dir": "native-holdout",
+      "i": 5,
+      "cohort": "holdout",
+      "inputHash": "f757e13faed3f2044fabfeb459aa79c1643e048d532bf96cf4054d08ab8156a1",
+      "stats": {
+        "contacts": 75,
+        "excludedInspection": 24,
+        "completedMotor": 51,
+        "predictions": 51,
+        "verified:observed-nondetachment": 30,
+        "verified:material-detached": 9,
+        "unknownMotor": 6,
+        "verified:custody-acquired": 6
+      },
+      "n": 45,
+      "context": 0.8063590985576424,
+      "motor": 0.8687896084753283,
+      "support": 26
+    }
+  ],
+  "predictionHash": "47d2a841f742e6dfe5d7c38abcf2ce2f48a2a261c05c664cedbcc76b88ecd14b"
+}

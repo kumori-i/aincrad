@@ -158,6 +158,15 @@
       "limit": "Selected single diagnostic, not fresh holdout, generalized emotion or learned utility. Five sites lacked disagreement; combined and pressure-only had identical total custody/detachment. No native integration."
     },
     {
+      "id": "physical-outcome-prediction",
+      "name": "Predicting physical outcomes from individual experience",
+      "status": "research-diagnostic",
+      "implementation": ["dna/experimental/outcome-predictor.mjs", "docs/research/bottom-up-2026-12-31-outcome-prediction/native-prediction-port.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-31-outcome-prediction/README.md"],
+      "finding": "613 prequential forecasts, 552 certified outcomes on 15 ordinary native streams; both learned models beat uniform. Visual cue+motor did not beat motor-only overall log loss; on supported distinct-target subsets it improved calibration 0.63736 vs 0.68811 (112) and holdout 0.62309 vs 0.70976 (103). 2452 independent probability checks and 41 guards, exact repeat.",
+      "limit": "Retrospective prequential audit with no choice influence; 61 unknowns unscored. Prior cohorts used for other experiments; no new causal holdout, learned value, uncertainty-directed action or global utility."
+    },
+    {
       "id": "communication",
       "name": "Emergent communication and teaching",
       "status": "native-scaffold",
