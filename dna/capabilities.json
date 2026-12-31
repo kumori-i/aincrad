@@ -167,6 +167,15 @@
       "limit": "Retrospective prequential audit with no choice influence; 61 unknowns unscored. Prior cohorts used for other experiments; no new causal holdout, learned value, uncertainty-directed action or global utility."
     },
     {
+      "id": "general-specific-prediction",
+      "name": "General expectations adapted by specific firsthand evidence",
+      "status": "research-verified",
+      "implementation": ["dna/experimental/general-specific.mjs"],
+      "evidence": ["docs/research/bottom-up-2026-12-31-general-specific/README.md"],
+      "finding": "Six new native ordinary simulations frozen before outcomes: 278 motor forecasts, 224 certified outcomes. Hierarchical log loss 0.79467 vs motor-only 0.85245 and cue+motor 0.87875; improved over motor-only at each site and both agents, and over fallback 0.82253 overall. 100 supported cases 0.54372 vs 0.60612 cue+motor. 1668 checks, 26 guards, exact repeat.",
+      "limit": "Prequential prediction only, no causal choice effect. All sites start near grassy cues; 54 unknown outcomes excluded. Top-label accuracy favors simple fallback. No reward, learned value, neural system or native integration."
+    },
+    {
       "id": "communication",
       "name": "Emergent communication and teaching",
       "status": "native-scaffold",

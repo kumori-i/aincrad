@@ -205,6 +205,27 @@
       "scope": "Blank individual categorical prediction from trusted observable paid outcomes; no native choice influence."
     },
     {
+      "id": "general-specific-prediction",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/general-specific.mjs"
+      ],
+      "entry": "dna/experimental.mjs",
+      "factory": "createGeneralSpecificPredictor",
+      "requires": [
+        "senses",
+        "action",
+        "experience"
+      ],
+      "parameters": {
+        "priorMass": 3
+      },
+      "capabilities": [
+        "general-specific-prediction"
+      ],
+      "scope": "Combine individual general motor priors with independent matching cue observations. No action preference or supplied knowledge."
+    },
+    {
       "id": "decision-arbitration",
       "status": "research-only",
       "implementation": [

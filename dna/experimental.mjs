@@ -7,3 +7,5 @@ export {relationalDependencyAdapter,createRelationalDependencyLearner} from './a
 export {continuationGate} from './experimental/continuation-gate.mjs';
 
 export {createOutcomePredictor,PREDICTION_RULES} from './experimental/outcome-predictor.mjs';
+
+export {createGeneralSpecificPredictor,GENERAL_SPECIFIC_RULES} from './experimental/general-specific.mjs';
