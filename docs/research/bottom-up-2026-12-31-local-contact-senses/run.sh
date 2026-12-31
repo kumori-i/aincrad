@@ -202,3 +202,18 @@ node audit-radial-port-replay.mjs
 cmp radial-port-replay-results.json "$local/live-radial/radial-port-replay-results.json"
 (cd live-radial;node live-radial-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-live-radial.mjs
+cd "$lab/native-local-contact"
+mkdir prefix-general
+cp "$local/prefix-general/"{PROTOCOL.md,CONTEXT-PROTOCOL.md,FEATURE-PROTOCOL.md,prefix-general.mjs,prefix-memory.mjs,radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,guards-prefix-general.mjs,audit-prefix-general.mjs,freeze.sha256,native-general-prefix-port.mjs,replay-general-port.mjs,audit-access-motion-context.mjs,context-freeze.sha256,audit-access-feature.mjs,feature-freeze.sha256,outcome-predictor.mjs,general-specific.mjs,feature-predictor.mjs,selective-feature.mjs} prefix-general/
+cd prefix-general
+sha256sum -c freeze.sha256;sha256sum -c context-freeze.sha256;sha256sum -c feature-freeze.sha256
+node guards-prefix-general.mjs
+node audit-prefix-general.mjs
+node replay-general-port.mjs
+node audit-access-motion-context.mjs
+node audit-access-feature.mjs
+sha256sum -c "$local/prefix-general/expected.sha256"
+node audit-prefix-general.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json
+node replay-general-port.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json general-port-holdout-results.json
+node audit-access-motion-context.mjs ../holdout/unified-unified-shadow-1.json access-motion-context-holdout-results.json general-port-holdout-results.json
+node audit-access-feature.mjs ../holdout/unified-unified-shadow-1.json access-feature-holdout-results.json general-port-holdout-results.json

@@ -1,0 +1,1968 @@
+{
+  "prefix-general": {
+    "checks": 1461,
+    "counts": {
+      "observed-window": 29,
+      "source:directed": 23,
+      "onset:1-alignment": 26,
+      "all:prefix:abstained": 254,
+      "directed:all:prefix:abstained": 205,
+      "directed:prefix:abstained": 255,
+      "directed:directed:prefix:abstained": 205,
+      "all:first:abstained": 15,
+      "directed:first:abstained": 15,
+      "directed:all:first:abstained": 13,
+      "directed:directed:first:abstained": 13,
+      "source:local": 6,
+      "local:all:prefix:abstained": 49,
+      "local:directed:prefix:abstained": 50,
+      "all:prefix:correct": 65,
+      "local:all:prefix:correct": 13,
+      "directed:prefix:correct": 64,
+      "local:directed:prefix:correct": 12,
+      "all:first:correct": 14,
+      "directed:first:correct": 14,
+      "local:all:first:correct": 4,
+      "local:directed:first:correct": 4,
+      "onset:2-alignment": 3,
+      "local:all:first:abstained": 2,
+      "local:directed:first:abstained": 2,
+      "directed:all:prefix:correct": 52,
+      "directed:directed:prefix:correct": 52,
+      "directed:all:first:correct": 10,
+      "directed:directed:first:correct": 10,
+      "boundary:short": 1
+    },
+    "screen": [
+      {
+        "decision": 6259,
+        "peer": "mira",
+        "observedFirst": 6195,
+        "last": 6255,
+        "all": {
+          "label": "grasp",
+          "reason": "tentative-consistent-prefix",
+          "variants": [
+            {
+              "offset": 0,
+              "baseline": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.037242120390709524,
+                "margin": 0.05372838502256183,
+                "ownEvent": 33,
+                "ownEnd": 2580
+              },
+              "calibrated": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.037242120390709524,
+                "margin": 0.05372838502256183,
+                "ownEvent": 33,
+                "ownEnd": 2580,
+                "calibration": {
+                  "bound": 0.04829737219080887,
+                  "events": [
+                    31,
+                    33,
+                    50
+                  ],
+                  "distance": 0.037242120390709524
+                }
+              }
+            },
+            {
+              "offset": 1,
+              "baseline": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.006324552979371663,
+                "margin": 0.05532064611288722,
+                "ownEvent": 50,
+                "ownEnd": 3840
+              },
+              "calibrated": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.006324552979371663,
+                "margin": 0.05532064611288722,
+                "ownEvent": 50,
+                "ownEnd": 3840,
+                "calibration": {
+                  "bound": 0.04272512201257824,
+                  "events": [
+                    31,
+                    33,
+                    50
+                  ],
+                  "distance": 0.006324552979371663
+                }
+              }
+            }
+          ]
+        },
+        "directed": {
+          "label": "grasp",
+          "reason": "tentative-consistent-prefix",
+          "variants": [
+            {
+              "offset": 0,
+              "baseline": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.037242120390709524,
+                "margin": 0.05372838502256183,
+                "ownEvent": 33,
+                "ownEnd": 2580
+              },
+              "calibrated": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.037242120390709524,
+                "margin": 0.05372838502256183,
+                "ownEvent": 33,
+                "ownEnd": 2580,
+                "calibration": {
+                  "bound": 0.04829737219080887,
+                  "events": [
+                    31,
+                    33,
+                    50
+                  ],
+                  "distance": 0.037242120390709524
+                }
+              }
+            },
+            {
+              "offset": 1,
+              "baseline": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.006324552979371663,
+                "margin": 0.05532064611288722,
+                "ownEvent": 50,
+                "ownEnd": 3840
+              },
+              "calibrated": {
+                "label": "grasp",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.006324552979371663,
+                "margin": 0.05532064611288722,
+                "ownEvent": 50,
+                "ownEnd": 3840,
+                "calibration": {
+                  "bound": 0.04272512201257824,
+                  "events": [
+                    31,
+                    33,
+                    50
+                  ],
+                  "distance": 0.006324552979371663
+                }
+              }
+            }
+          ]
+        },
+        "validation": {
+          "actual": "grasp",
+          "completed": 6324,
+          "event": 75
+        }
+      }
+    ],
+    "unqualified": [],
+    "rows": [
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 10,
+        "begin": 330,
+        "observedFirst": 345,
+        "last": 570,
+        "actualEnd": 575,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 12,
+        "begin": 600,
+        "observedFirst": 615,
+        "last": 900,
+        "actualEnd": 914,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 14,
+        "begin": 945,
+        "observedFirst": 960,
+        "last": 1245,
+        "actualEnd": 1247,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 20,
+        "begin": 1560,
+        "observedFirst": 1575,
+        "last": 1710,
+        "actualEnd": 1723,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 22,
+        "begin": 1755,
+        "observedFirst": 1770,
+        "last": 2040,
+        "actualEnd": 2051,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 25,
+        "begin": 2085,
+        "observedFirst": 2100,
+        "last": 2235,
+        "actualEnd": 2241,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 27,
+        "begin": 2280,
+        "observedFirst": 2295,
+        "last": 2550,
+        "actualEnd": 2563,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 43,
+        "begin": 3180,
+        "observedFirst": 3195,
+        "last": 3450,
+        "actualEnd": 3460,
+        "offsets": [
+          0
+        ],
+        "source": "local",
+        "first": {
+          "all": {
+            "t": 3345,
+            "label": "pull",
+            "lead": 1.9166666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 3345,
+            "label": "pull",
+            "lead": 1.9166666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 47,
+        "begin": 3525,
+        "observedFirst": 3555,
+        "last": 3810,
+        "actualEnd": 3816,
+        "offsets": [
+          0,
+          1
+        ],
+        "source": "local",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 51,
+        "begin": 3855,
+        "observedFirst": 3870,
+        "last": 4080,
+        "actualEnd": 4091,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "strike",
+        "event": 53,
+        "begin": 4125,
+        "observedFirst": 4140,
+        "last": 4350,
+        "actualEnd": 4361,
+        "offsets": [
+          0
+        ],
+        "source": "local",
+        "first": {}
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 69,
+        "begin": 5550,
+        "observedFirst": 5565,
+        "last": 5700,
+        "actualEnd": 5707,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 5640,
+            "label": "grasp",
+            "lead": 1.1166666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 5640,
+            "label": "grasp",
+            "lead": 1.1166666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 73,
+        "begin": 5985,
+        "observedFirst": 6000,
+        "last": 6135,
+        "actualEnd": 6140,
+        "offsets": [
+          0
+        ],
+        "source": "local",
+        "first": {
+          "all": {
+            "t": 6075,
+            "label": "grasp",
+            "lead": 1.0833333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 6075,
+            "label": "grasp",
+            "lead": 1.0833333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 75,
+        "begin": 6165,
+        "observedFirst": 6195,
+        "last": 6315,
+        "actualEnd": 6324,
+        "offsets": [
+          0,
+          1
+        ],
+        "source": "local",
+        "first": {
+          "all": {
+            "t": 6255,
+            "label": "grasp",
+            "lead": 1.15,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 6255,
+            "label": "grasp",
+            "lead": 1.15,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 77,
+        "begin": 6360,
+        "observedFirst": 6375,
+        "last": 6480,
+        "actualEnd": 6505,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 6420,
+            "label": "grasp",
+            "lead": 1.4166666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 6420,
+            "label": "grasp",
+            "lead": 1.4166666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 92,
+        "begin": 7005,
+        "observedFirst": 7020,
+        "last": 7155,
+        "actualEnd": 7156,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 7095,
+            "label": "grasp",
+            "lead": 1.0166666666666666,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 7095,
+            "label": "grasp",
+            "lead": 1.0166666666666666,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "grasp",
+        "event": 97,
+        "begin": 7425,
+        "observedFirst": 7440,
+        "last": 7560,
+        "actualEnd": 7571,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 7530,
+            "label": "grasp",
+            "lead": 0.6833333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 7530,
+            "label": "grasp",
+            "lead": 0.6833333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "aster",
+        "peer": "mira",
+        "truth": "pull",
+        "event": 100,
+        "begin": 7605,
+        "observedFirst": 7620,
+        "last": 7875,
+        "actualEnd": 7887,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 7770,
+            "label": "pull",
+            "lead": 1.95,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 7770,
+            "label": "pull",
+            "lead": 1.95,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 12,
+        "begin": 375,
+        "observedFirst": 390,
+        "last": 615,
+        "actualEnd": 623,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "strike",
+        "event": 20,
+        "begin": 870,
+        "observedFirst": 900,
+        "last": 1110,
+        "actualEnd": 1120,
+        "offsets": [
+          0,
+          1
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 22,
+        "begin": 1155,
+        "observedFirst": 1170,
+        "last": 1455,
+        "actualEnd": 1460,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 31,
+        "begin": 2220,
+        "observedFirst": 2235,
+        "last": 2370,
+        "actualEnd": 2378,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 33,
+        "begin": 2415,
+        "observedFirst": 2430,
+        "last": 2565,
+        "actualEnd": 2568,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 2505,
+            "label": "grasp",
+            "lead": 1.05,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 2505,
+            "label": "grasp",
+            "lead": 1.05,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 35,
+        "begin": 2595,
+        "observedFirst": 2610,
+        "last": 2895,
+        "actualEnd": 2902,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 2760,
+            "label": "pull",
+            "lead": 2.3666666666666667,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 2760,
+            "label": "pull",
+            "lead": 2.3666666666666667,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 50,
+        "begin": 3675,
+        "observedFirst": 3690,
+        "last": 3825,
+        "actualEnd": 3838,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 3765,
+            "label": "grasp",
+            "lead": 1.2166666666666666,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 3765,
+            "label": "grasp",
+            "lead": 1.2166666666666666,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 53,
+        "begin": 3870,
+        "observedFirst": 3885,
+        "last": 4155,
+        "actualEnd": 4166,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 3960,
+            "label": "pull",
+            "lead": 3.433333333333333,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 3960,
+            "label": "pull",
+            "lead": 3.433333333333333,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "pull",
+        "event": 81,
+        "begin": 5925,
+        "observedFirst": 5940,
+        "last": 6135,
+        "actualEnd": 6219,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {
+          "all": {
+            "t": 6090,
+            "label": "pull",
+            "lead": 2.15,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 6090,
+            "label": "pull",
+            "lead": 2.15,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 87,
+        "begin": 6330,
+        "observedFirst": 6345,
+        "last": 6480,
+        "actualEnd": 6486,
+        "offsets": [
+          0
+        ],
+        "source": "local",
+        "first": {
+          "all": {
+            "t": 6420,
+            "label": "grasp",
+            "lead": 1.1,
+            "status": "correct"
+          },
+          "directed": {
+            "t": 6420,
+            "label": "grasp",
+            "lead": 1.1,
+            "status": "correct"
+          }
+        }
+      },
+      {
+        "actor": "mira",
+        "peer": "aster",
+        "truth": "grasp",
+        "event": 97,
+        "begin": 7020,
+        "observedFirst": 7035,
+        "last": 7155,
+        "actualEnd": 7169,
+        "offsets": [
+          0
+        ],
+        "source": "directed",
+        "first": {}
+      }
+    ]
+  },
+  "general-port": {
+    "checks": 3248,
+    "comparable": 319,
+    "total": 319,
+    "counts": {
+      "unknown": 254,
+      "grasp": 37,
+      "pull": 28
+    }
+  },
+  "access-motion-context": {
+    "checks": 202,
+    "counts": {
+      "no-admission-query": 26,
+      "unknown-outcome": 3,
+      "no-current-sensory-context": 15,
+      "query:within-reach|still|unrecognized": 9,
+      "actual:access-confirmed": 32,
+      "actual:within-reach|still|unrecognized:access-confirmed": 9,
+      "query:within-reach|active|unrecognized": 11,
+      "actual:within-reach|active|unrecognized:access-confirmed": 9,
+      "prior-specific-available": 23,
+      "query:within-reach|unknown|unrecognized": 2,
+      "actual:within-reach|unknown|unrecognized:access-confirmed": 2,
+      "query:coincident|active|unrecognized": 3,
+      "actual:coincident|active|unrecognized:access-confirmed": 2,
+      "query:coincident|still|unrecognized": 4,
+      "actual:coincident|still|unrecognized:access-confirmed": 3,
+      "query:within-reach|active|grasp": 1,
+      "actual:contended-confirmed": 2,
+      "actual:within-reach|active|grasp:contended-confirmed": 1,
+      "actual:coincident|still|unrecognized:contended-confirmed": 1,
+      "query:peer-unobserved|activity-unknown": 7,
+      "actual:peer-unobserved|activity-unknown:access-confirmed": 7
+    },
+    "metrics": {
+      "uniform": {
+        "n": 34,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "uniform:access-confirmed": {
+        "n": 32,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general": {
+        "n": 34,
+        "brier": 0.12389251533946911,
+        "meanPrediction": 0.2891106442577031
+      },
+      "general:access-confirmed": {
+        "n": 32,
+        "brier": 0.09774690865929705,
+        "meanPrediction": 0.29051339285714295
+      },
+      "context": {
+        "n": 34,
+        "brier": 0.1397630718954248,
+        "meanPrediction": 0.3583333333333334
+      },
+      "context:access-confirmed": {
+        "n": 32,
+        "brier": 0.1328732638888889,
+        "meanPrediction": 0.3494791666666667
+      },
+      "hierarchical": {
+        "n": 34,
+        "brier": 0.12243489062291583,
+        "meanPrediction": 0.28599439775910374
+      },
+      "hierarchical:access-confirmed": {
+        "n": 32,
+        "brier": 0.09619818239795916,
+        "meanPrediction": 0.28720238095238104
+      },
+      "uniform:contended-confirmed": {
+        "n": 2,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general:contended-confirmed": {
+        "n": 2,
+        "brier": 0.5422222222222224,
+        "meanPrediction": 0.26666666666666666
+      },
+      "context:contended-confirmed": {
+        "n": 2,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "hierarchical:contended-confirmed": {
+        "n": 2,
+        "brier": 0.5422222222222224,
+        "meanPrediction": 0.26666666666666666
+      }
+    },
+    "screen": [
+      {
+        "index": 1,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:725"
+          },
+          "score": 9.833771608769894,
+          "origin": null
+        },
+        "context": "coincident|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "context": 0.5,
+          "hierarchical": 0.42857142857142855,
+          "specificCount": 0,
+          "otherCount": 5,
+          "generalCount": 5,
+          "specificEvents": [],
+          "otherEvents": [
+            35,
+            53,
+            50,
+            78,
+            81
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:725"
+          },
+          "score": 9.380328989587724,
+          "origin": null
+        },
+        "context": "coincident|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "context": 0.5,
+          "hierarchical": 0.42857142857142855,
+          "specificCount": 0,
+          "otherCount": 5,
+          "generalCount": 5,
+          "specificEvents": [],
+          "otherEvents": [
+            35,
+            53,
+            50,
+            78,
+            81
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:727"
+          },
+          "score": 8.910725709982216,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.5,
+          "specificCount": 1,
+          "otherCount": 4,
+          "generalCount": 5,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            35,
+            53,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:725"
+          },
+          "score": 8.583529452327639,
+          "origin": null
+        },
+        "context": "coincident|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "context": 0.5,
+          "hierarchical": 0.42857142857142855,
+          "specificCount": 0,
+          "otherCount": 5,
+          "generalCount": 5,
+          "specificEvents": [],
+          "otherEvents": [
+            35,
+            53,
+            50,
+            78,
+            81
+          ]
+        }
+      },
+      {
+        "index": 11,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:727"
+          },
+          "score": 8.18454409437254,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.5,
+          "specificCount": 1,
+          "otherCount": 4,
+          "generalCount": 5,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            35,
+            53,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 17,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:66"
+          },
+          "score": 4.182717760605738,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.55,
+          "specificCount": 1,
+          "otherCount": 3,
+          "generalCount": 4,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            35,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 19,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:66"
+          },
+          "score": 4.127685859892518,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.55,
+          "specificCount": 1,
+          "otherCount": 3,
+          "generalCount": 4,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            35,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 24,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:727"
+          },
+          "score": 4.073082139901817,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.5,
+          "specificCount": 1,
+          "otherCount": 4,
+          "generalCount": 5,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            35,
+            53,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 25,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:67"
+          },
+          "score": 4.048808276513592,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.55,
+          "specificCount": 1,
+          "otherCount": 3,
+          "generalCount": 4,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            53,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 31,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:67"
+          },
+          "score": 2.6919466724308827,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.55,
+          "specificCount": 1,
+          "otherCount": 3,
+          "generalCount": 4,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            53,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 32,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:67"
+          },
+          "score": 1.1858545699622483,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.55,
+          "specificCount": 1,
+          "otherCount": 3,
+          "generalCount": 4,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            53,
+            50,
+            81
+          ]
+        }
+      },
+      {
+        "index": 37,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:66"
+          },
+          "score": 1.0368606872856616,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "context": 0.6666666666666666,
+          "hierarchical": 0.55,
+          "specificCount": 1,
+          "otherCount": 3,
+          "generalCount": 4,
+          "specificEvents": [
+            78
+          ],
+          "otherEvents": [
+            35,
+            50,
+            81
+          ]
+        }
+      }
+    ]
+  },
+  "access-feature": {
+    "checks": 202,
+    "counts": {
+      "no-admission-query": 26,
+      "unknown-outcome": 3,
+      "no-current-sensory-context": 15,
+      "query:within-reach|still|unrecognized": 9,
+      "actual:access-confirmed": 32,
+      "actual:within-reach|still|unrecognized:access-confirmed": 9,
+      "query:within-reach|active|unrecognized": 11,
+      "actual:within-reach|active|unrecognized:access-confirmed": 9,
+      "prior-specific-available": 23,
+      "query:within-reach|unknown|unrecognized": 2,
+      "actual:within-reach|unknown|unrecognized:access-confirmed": 2,
+      "query:coincident|active|unrecognized": 3,
+      "actual:coincident|active|unrecognized:access-confirmed": 2,
+      "query:coincident|still|unrecognized": 4,
+      "actual:coincident|still|unrecognized:access-confirmed": 3,
+      "query:within-reach|active|grasp": 1,
+      "actual:contended-confirmed": 2,
+      "actual:within-reach|active|grasp:contended-confirmed": 1,
+      "actual:coincident|still|unrecognized:contended-confirmed": 1,
+      "query:peer-unobserved|activity-unknown": 7,
+      "actual:peer-unobserved|activity-unknown:access-confirmed": 7
+    },
+    "metrics": {
+      "uniform": {
+        "n": 34,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "uniform:access-confirmed": {
+        "n": 32,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general": {
+        "n": 34,
+        "brier": 0.12389251533946911,
+        "meanPrediction": 0.2891106442577031
+      },
+      "general:access-confirmed": {
+        "n": 32,
+        "brier": 0.09774690865929705,
+        "meanPrediction": 0.29051339285714295
+      },
+      "hierarchical": {
+        "n": 34,
+        "brier": 0.12243489062291583,
+        "meanPrediction": 0.28599439775910374
+      },
+      "hierarchical:access-confirmed": {
+        "n": 32,
+        "brier": 0.09619818239795916,
+        "meanPrediction": 0.28720238095238104
+      },
+      "featureFixed": {
+        "n": 34,
+        "brier": 0.12730798079648528,
+        "meanPrediction": 0.2959973155929038
+      },
+      "featureFixed:access-confirmed": {
+        "n": 32,
+        "brier": 0.1014058947197224,
+        "meanPrediction": 0.2978652033730158
+      },
+      "featureAdaptive": {
+        "n": 34,
+        "brier": 0.1268689426052284,
+        "meanPrediction": 0.29491262869837115
+      },
+      "featureAdaptive:access-confirmed": {
+        "n": 32,
+        "brier": 0.1008738430922671,
+        "meanPrediction": 0.29675619737986203
+      },
+      "featureSelective": {
+        "n": 34,
+        "brier": 0.12261737847805317,
+        "meanPrediction": 0.2862741292169042
+      },
+      "featureSelective:access-confirmed": {
+        "n": 32,
+        "brier": 0.09639207574404257,
+        "meanPrediction": 0.28749959562629407
+      },
+      "uniform:contended-confirmed": {
+        "n": 2,
+        "brier": 0.25,
+        "meanPrediction": 0.5
+      },
+      "general:contended-confirmed": {
+        "n": 2,
+        "brier": 0.5422222222222224,
+        "meanPrediction": 0.26666666666666666
+      },
+      "hierarchical:contended-confirmed": {
+        "n": 2,
+        "brier": 0.5422222222222224,
+        "meanPrediction": 0.26666666666666666
+      },
+      "featureFixed:contended-confirmed": {
+        "n": 2,
+        "brier": 0.5417413580246915,
+        "meanPrediction": 0.2661111111111111
+      },
+      "featureAdaptive:contended-confirmed": {
+        "n": 2,
+        "brier": 0.54279053481261,
+        "meanPrediction": 0.2654155297945167
+      },
+      "featureSelective:contended-confirmed": {
+        "n": 2,
+        "brier": 0.5422222222222224,
+        "meanPrediction": 0.26666666666666666
+      }
+    },
+    "screen": [
+      {
+        "index": 1,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:725"
+          },
+          "score": 9.833771608769894,
+          "origin": null
+        },
+        "context": "coincident|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "hierarchical": 0.42857142857142855,
+          "featureFixed": 0.4423809523809523,
+          "featureAdaptive": 0.44062305427452797,
+          "featureSelective": 0.42857142857142855,
+          "specificCount": 0,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "coincident",
+              "count": 1,
+              "supported": false,
+              "events": [
+                81
+              ],
+              "weight": 0,
+              "probability": 0.44000000000000006
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.42857142857142855
+            },
+            {
+              "key": "pattern",
+              "value": "grasp",
+              "count": 0,
+              "supported": false,
+              "events": [],
+              "weight": 0,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:725"
+          },
+          "score": 9.380328989587724,
+          "origin": null
+        },
+        "context": "coincident|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "hierarchical": 0.42857142857142855,
+          "featureFixed": 0.4423809523809523,
+          "featureAdaptive": 0.44062305427452797,
+          "featureSelective": 0.42857142857142855,
+          "specificCount": 0,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "coincident",
+              "count": 1,
+              "supported": false,
+              "events": [
+                81
+              ],
+              "weight": 0,
+              "probability": 0.44000000000000006
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.42857142857142855
+            },
+            {
+              "key": "pattern",
+              "value": "grasp",
+              "count": 0,
+              "supported": false,
+              "events": [],
+              "weight": 0,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:727"
+          },
+          "score": 8.910725709982216,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "hierarchical": 0.5,
+          "featureFixed": 0.4690476190476191,
+          "featureAdaptive": 0.47091215340761855,
+          "featureSelective": 0.48097826086956513,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 3,
+              "supported": false,
+              "events": [
+                35,
+                53,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.4166666666666667
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.42857142857142855
+            }
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:725"
+          },
+          "score": 8.583529452327639,
+          "origin": null
+        },
+        "context": "coincident|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "hierarchical": 0.42857142857142855,
+          "featureFixed": 0.4423809523809523,
+          "featureAdaptive": 0.44062305427452797,
+          "featureSelective": 0.42857142857142855,
+          "specificCount": 0,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "coincident",
+              "count": 1,
+              "supported": false,
+              "events": [
+                81
+              ],
+              "weight": 0,
+              "probability": 0.44000000000000006
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.42857142857142855
+            },
+            {
+              "key": "pattern",
+              "value": "grasp",
+              "count": 0,
+              "supported": false,
+              "events": [],
+              "weight": 0,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 11,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:727"
+          },
+          "score": 8.18454409437254,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "hierarchical": 0.5,
+          "featureFixed": 0.4690476190476191,
+          "featureAdaptive": 0.47091215340761855,
+          "featureSelective": 0.48097826086956513,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 3,
+              "supported": false,
+              "events": [
+                35,
+                53,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.4166666666666667
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.42857142857142855
+            }
+          ]
+        }
+      },
+      {
+        "index": 17,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:66"
+          },
+          "score": 4.182717760605738,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "hierarchical": 0.55,
+          "featureFixed": 0.53,
+          "featureAdaptive": 0.5306513409961686,
+          "featureSelective": 0.536,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 2,
+              "supported": false,
+              "events": [
+                35,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.5
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 2,
+              "supported": true,
+              "events": [
+                50,
+                78
+              ],
+              "weight": 0.38888888888888884,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 19,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:66"
+          },
+          "score": 4.127685859892518,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "hierarchical": 0.55,
+          "featureFixed": 0.53,
+          "featureAdaptive": 0.5306513409961686,
+          "featureSelective": 0.536,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 2,
+              "supported": false,
+              "events": [
+                35,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.5
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 2,
+              "supported": true,
+              "events": [
+                50,
+                78
+              ],
+              "weight": 0.38888888888888884,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 24,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:727"
+          },
+          "score": 4.073082139901817,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.42857142857142855,
+          "hierarchical": 0.5,
+          "featureFixed": 0.4690476190476191,
+          "featureAdaptive": 0.47091215340761855,
+          "featureSelective": 0.48097826086956513,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 3,
+              "supported": false,
+              "events": [
+                35,
+                53,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.4166666666666667
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.42857142857142855
+            }
+          ]
+        }
+      },
+      {
+        "index": 25,
+        "choice": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:67"
+          },
+          "score": 4.048808276513592,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "hierarchical": 0.55,
+          "featureFixed": 0.53,
+          "featureAdaptive": 0.5307377049180328,
+          "featureSelective": 0.5366847826086957,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 2,
+              "supported": false,
+              "events": [
+                53,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.5
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 31,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:67"
+          },
+          "score": 2.6919466724308827,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "hierarchical": 0.55,
+          "featureFixed": 0.53,
+          "featureAdaptive": 0.5307377049180328,
+          "featureSelective": 0.5366847826086957,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 2,
+              "supported": false,
+              "events": [
+                53,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.5
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 32,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:67"
+          },
+          "score": 1.1858545699622483,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "hierarchical": 0.55,
+          "featureFixed": 0.53,
+          "featureAdaptive": 0.5307377049180328,
+          "featureSelective": 0.5366847826086957,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 2,
+              "supported": false,
+              "events": [
+                53,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.5
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 3,
+              "supported": true,
+              "events": [
+                50,
+                53,
+                78
+              ],
+              "weight": 0.3629629629629629,
+              "probability": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "index": 37,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:66"
+          },
+          "score": 1.0368606872856616,
+          "origin": null
+        },
+        "context": "within-reach|active|grasp",
+        "prediction": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "hierarchical": 0.55,
+          "featureFixed": 0.53,
+          "featureAdaptive": 0.5306513409961686,
+          "featureSelective": 0.536,
+          "specificCount": 1,
+          "experts": [
+            {
+              "key": "relation",
+              "value": "within-reach",
+              "count": 2,
+              "supported": false,
+              "events": [
+                35,
+                78
+              ],
+              "weight": 0,
+              "probability": 0.5
+            },
+            {
+              "key": "activity",
+              "value": "active",
+              "count": 2,
+              "supported": true,
+              "events": [
+                50,
+                78
+              ],
+              "weight": 0.38888888888888884,
+              "probability": 0.5
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
