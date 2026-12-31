@@ -1,0 +1,531 @@
+{
+  "checks": 744,
+  "sites": [
+    {
+      "i": 0,
+      "modes": [
+        {
+          "mode": "unified-active",
+          "agents": [
+            {
+              "actor": "aster",
+              "nativeWaterCompletions": 6,
+              "recordedEndpoints": 6,
+              "missingEndpoints": 0,
+              "fillCount": 2,
+              "independentDrinkCount": 2,
+              "recognizedReliefCount": 2,
+              "firstFill": {
+                "t": 2492,
+                "at": 41.53333333333226,
+                "event": 30,
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "ozark-water:3:-22",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2532,
+                "at": 42.19999999999889,
+                "event": 32,
+                "session": "capture-1",
+                "epoch": 0,
+                "ingestionId": "ingestion:2",
+                "fill": {
+                  "t": 2492,
+                  "at": 41.53333333333226,
+                  "event": 30,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "ozark-water:3:-22",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3432,
+                "at": 57.199999999998035,
+                "feedback": "feedback:3",
+                "drink": {
+                  "t": 2532,
+                  "at": 42.19999999999889,
+                  "event": 32,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:2",
+                  "fill": {
+                    "t": 2492,
+                    "at": 41.53333333333226,
+                    "event": 30,
+                    "session": "capture-1",
+                    "epoch": 0,
+                    "source": "ozark-water:3:-22",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 225,
+              "waterDecisions": 7
+            },
+            {
+              "actor": "mira",
+              "nativeWaterCompletions": 3,
+              "recordedEndpoints": 3,
+              "missingEndpoints": 0,
+              "fillCount": 1,
+              "independentDrinkCount": 1,
+              "recognizedReliefCount": 1,
+              "firstFill": {
+                "t": 2821,
+                "at": 47.01666666666528,
+                "event": 32,
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "ozark-water:5:-24",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2861,
+                "at": 47.68333333333191,
+                "event": 34,
+                "session": "capture-2",
+                "epoch": 0,
+                "ingestionId": "ingestion:2",
+                "fill": {
+                  "t": 2821,
+                  "at": 47.01666666666528,
+                  "event": 32,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "ozark-water:5:-24",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3761,
+                "at": 62.683333333331056,
+                "feedback": "feedback:4",
+                "drink": {
+                  "t": 2861,
+                  "at": 47.68333333333191,
+                  "event": 34,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:2",
+                  "fill": {
+                    "t": 2821,
+                    "at": 47.01666666666528,
+                    "event": 32,
+                    "session": "capture-2",
+                    "epoch": 0,
+                    "source": "ozark-water:5:-24",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 154,
+              "waterDecisions": 3
+            }
+          ]
+        },
+        {
+          "mode": "unified-shadow",
+          "agents": [
+            {
+              "actor": "aster",
+              "nativeWaterCompletions": 5,
+              "recordedEndpoints": 5,
+              "missingEndpoints": 0,
+              "fillCount": 2,
+              "independentDrinkCount": 2,
+              "recognizedReliefCount": 2,
+              "firstFill": {
+                "t": 2492,
+                "at": 41.53333333333226,
+                "event": 30,
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "ozark-water:3:-22",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2532,
+                "at": 42.19999999999889,
+                "event": 32,
+                "session": "capture-1",
+                "epoch": 0,
+                "ingestionId": "ingestion:2",
+                "fill": {
+                  "t": 2492,
+                  "at": 41.53333333333226,
+                  "event": 30,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "ozark-water:3:-22",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3432,
+                "at": 57.199999999998035,
+                "feedback": "feedback:3",
+                "drink": {
+                  "t": 2532,
+                  "at": 42.19999999999889,
+                  "event": 32,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:2",
+                  "fill": {
+                    "t": 2492,
+                    "at": 41.53333333333226,
+                    "event": 30,
+                    "session": "capture-1",
+                    "epoch": 0,
+                    "source": "ozark-water:3:-22",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 196,
+              "waterDecisions": 5
+            },
+            {
+              "actor": "mira",
+              "nativeWaterCompletions": 3,
+              "recordedEndpoints": 3,
+              "missingEndpoints": 0,
+              "fillCount": 1,
+              "independentDrinkCount": 1,
+              "recognizedReliefCount": 1,
+              "firstFill": {
+                "t": 2821,
+                "at": 47.01666666666528,
+                "event": 32,
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "ozark-water:5:-24",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2861,
+                "at": 47.68333333333191,
+                "event": 34,
+                "session": "capture-2",
+                "epoch": 0,
+                "ingestionId": "ingestion:2",
+                "fill": {
+                  "t": 2821,
+                  "at": 47.01666666666528,
+                  "event": 32,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "ozark-water:5:-24",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3761,
+                "at": 62.683333333331056,
+                "feedback": "feedback:4",
+                "drink": {
+                  "t": 2861,
+                  "at": 47.68333333333191,
+                  "event": 34,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:2",
+                  "fill": {
+                    "t": 2821,
+                    "at": 47.01666666666528,
+                    "event": 32,
+                    "session": "capture-2",
+                    "epoch": 0,
+                    "source": "ozark-water:5:-24",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 190,
+              "waterDecisions": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "modes": [
+        {
+          "mode": "unified-active",
+          "agents": [
+            {
+              "actor": "aster",
+              "nativeWaterCompletions": 9,
+              "recordedEndpoints": 9,
+              "missingEndpoints": 0,
+              "fillCount": 3,
+              "independentDrinkCount": 3,
+              "recognizedReliefCount": 3,
+              "firstFill": {
+                "t": 2334,
+                "at": 38.899999999999075,
+                "event": 31,
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "ozark-water:-75:87",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2374,
+                "at": 39.566666666665704,
+                "event": 33,
+                "session": "capture-1",
+                "epoch": 0,
+                "ingestionId": "ingestion:1",
+                "fill": {
+                  "t": 2334,
+                  "at": 38.899999999999075,
+                  "event": 31,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "ozark-water:-75:87",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3274,
+                "at": 54.56666666666485,
+                "feedback": "feedback:3",
+                "drink": {
+                  "t": 2374,
+                  "at": 39.566666666665704,
+                  "event": 33,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:1",
+                  "fill": {
+                    "t": 2334,
+                    "at": 38.899999999999075,
+                    "event": 31,
+                    "session": "capture-1",
+                    "epoch": 0,
+                    "source": "ozark-water:-75:87",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 70,
+              "waterDecisions": 11
+            },
+            {
+              "actor": "mira",
+              "nativeWaterCompletions": 6,
+              "recordedEndpoints": 6,
+              "missingEndpoints": 0,
+              "fillCount": 2,
+              "independentDrinkCount": 2,
+              "recognizedReliefCount": 2,
+              "firstFill": {
+                "t": 2651,
+                "at": 44.18333333333211,
+                "event": 31,
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "ozark-water:-79:90",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2691,
+                "at": 44.84999999999874,
+                "event": 33,
+                "session": "capture-2",
+                "epoch": 0,
+                "ingestionId": "ingestion:1",
+                "fill": {
+                  "t": 2651,
+                  "at": 44.18333333333211,
+                  "event": 31,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "ozark-water:-79:90",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3591,
+                "at": 59.849999999997884,
+                "feedback": "feedback:2",
+                "drink": {
+                  "t": 2691,
+                  "at": 44.84999999999874,
+                  "event": 33,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:1",
+                  "fill": {
+                    "t": 2651,
+                    "at": 44.18333333333211,
+                    "event": 31,
+                    "session": "capture-2",
+                    "epoch": 0,
+                    "source": "ozark-water:-79:90",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 185,
+              "waterDecisions": 6
+            }
+          ]
+        },
+        {
+          "mode": "unified-shadow",
+          "agents": [
+            {
+              "actor": "aster",
+              "nativeWaterCompletions": 8,
+              "recordedEndpoints": 8,
+              "missingEndpoints": 0,
+              "fillCount": 3,
+              "independentDrinkCount": 3,
+              "recognizedReliefCount": 3,
+              "firstFill": {
+                "t": 2334,
+                "at": 38.899999999999075,
+                "event": 31,
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "ozark-water:-75:87",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2374,
+                "at": 39.566666666665704,
+                "event": 33,
+                "session": "capture-1",
+                "epoch": 0,
+                "ingestionId": "ingestion:1",
+                "fill": {
+                  "t": 2334,
+                  "at": 38.899999999999075,
+                  "event": 31,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "ozark-water:-75:87",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3274,
+                "at": 54.56666666666485,
+                "feedback": "feedback:3",
+                "drink": {
+                  "t": 2374,
+                  "at": 39.566666666665704,
+                  "event": 33,
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:1",
+                  "fill": {
+                    "t": 2334,
+                    "at": 38.899999999999075,
+                    "event": 31,
+                    "session": "capture-1",
+                    "epoch": 0,
+                    "source": "ozark-water:-75:87",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 132,
+              "waterDecisions": 9
+            },
+            {
+              "actor": "mira",
+              "nativeWaterCompletions": 5,
+              "recordedEndpoints": 5,
+              "missingEndpoints": 0,
+              "fillCount": 2,
+              "independentDrinkCount": 2,
+              "recognizedReliefCount": 2,
+              "firstFill": {
+                "t": 2651,
+                "at": 44.18333333333211,
+                "event": 31,
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "ozark-water:-79:90",
+                "amount": 1
+              },
+              "firstDrink": {
+                "t": 2691,
+                "at": 44.84999999999874,
+                "event": 33,
+                "session": "capture-2",
+                "epoch": 0,
+                "ingestionId": "ingestion:1",
+                "fill": {
+                  "t": 2651,
+                  "at": 44.18333333333211,
+                  "event": 31,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "ozark-water:-79:90",
+                  "amount": 1
+                },
+                "amount": 0.5
+              },
+              "firstRelief": {
+                "t": 3591,
+                "at": 59.849999999997884,
+                "feedback": "feedback:2",
+                "drink": {
+                  "t": 2691,
+                  "at": 44.84999999999874,
+                  "event": 33,
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "ingestionId": "ingestion:1",
+                  "fill": {
+                    "t": 2651,
+                    "at": 44.18333333333211,
+                    "event": 31,
+                    "session": "capture-2",
+                    "epoch": 0,
+                    "source": "ozark-water:-79:90",
+                    "amount": 1
+                  },
+                  "amount": 0.5
+                },
+                "thirst": "quenched"
+              },
+              "understandingDecisions": 148,
+              "waterDecisions": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
