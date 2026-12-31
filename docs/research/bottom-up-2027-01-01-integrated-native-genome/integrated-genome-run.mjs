@@ -179,7 +179,7 @@ try{
   for(const n of s.agents){const events=learners.get(n.id)?.appraisal?.flush()??[];appraisalEvents.push(...events);learners.get(n.id)?.expression?.stateEvents(events);}
   if(t%15===0){
    const fs0=frames.slice(-s.agents.length),poses=new Map(fs0.map(f=>[f.actor,learners.get(f.actor)?.appraisal?.pose(f.scene,f.at)??null]));
-   for(const f of fs0){const visible=f.awake&&f.peer?.id?poses.get(f.peer.id)??null:null;const ex=learners.get(f.actor)?.expression?.frame(f,poses.get(f.actor),visible);if(ex?.observation)expressionObservations.push(ex.observation);if(ex?.calibration)expressionCalibrations.push(ex.calibration);}
+   for(const f of fs0){const other=fs0.find(o=>o.actor===f.peer?.id),visible=other?.awake?poses.get(other.actor):null;const ex=learners.get(f.actor)?.expression?.frame(f,poses.get(f.actor),visible);if(ex?.observation)expressionObservations.push(ex.observation);if(ex?.calibration)expressionCalibrations.push(ex.calibration);}
   }
   if(t%3600===0)console.error(mode,Math.round(t/60),'sim seconds');
   if(t%600===0)for(const n of s.agents)bodySamples.push({t,actor:n.id,epoch:n.epoch,lifecycle:n.lifecycle,body:bodySignals(n),physiology:structuredClone(n.physiology),position:{...n.position}});
