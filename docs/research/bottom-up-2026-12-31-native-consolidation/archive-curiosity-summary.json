@@ -1,0 +1,85 @@
+{
+  "checks": 942,
+  "counts": {
+    "menus-after-archive": 90,
+    "recent:no-stronger-conflict": 4,
+    "archive:no-stronger-conflict": 5,
+    "recent:not-motor": 52,
+    "archive:not-motor": 52,
+    "recent:no-near-tie": 9,
+    "archive:no-near-tie": 9,
+    "recent:eligible": 9,
+    "archive:eligible": 8,
+    "recent:preserve-known-success": 9,
+    "archive:preserve-known-success": 9,
+    "recent:not-feasible": 7,
+    "archive:not-feasible": 7,
+    "difference": 2
+  },
+  "differences": [
+    {
+      "actor": "mira",
+      "t": 49888,
+      "base": {
+        "type": "pull",
+        "targetId": "object:749"
+      },
+      "recent": {
+        "reason": "eligible",
+        "index": 2,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:749"
+          },
+          "score": 9.456001839134842,
+          "origin": null
+        },
+        "divergence": 0.16743809841341986
+      },
+      "archive": {
+        "reason": "no-stronger-conflict"
+      },
+      "archivedContrast": false
+    },
+    {
+      "actor": "mira",
+      "t": 52627,
+      "base": {
+        "type": "strike",
+        "targetId": "object:525"
+      },
+      "recent": {
+        "reason": "eligible",
+        "index": 3,
+        "choice": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:525"
+          },
+          "score": 8.935283529572189,
+          "origin": null
+        },
+        "divergence": 0.18104250690511364
+      },
+      "archive": {
+        "reason": "eligible",
+        "index": 2,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:525"
+          },
+          "score": 9.09232030948624,
+          "origin": null
+        },
+        "divergence": 0.23324723383212037,
+        "archiveEvidence": [
+          8,
+          23
+        ]
+      },
+      "archivedContrast": true
+    }
+  ]
+}

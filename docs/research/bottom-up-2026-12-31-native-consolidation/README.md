@@ -33,3 +33,20 @@ declarative private module receives exact own receipts and
 reports parallel archive forecasts and stored associations.
 Test will check all original behavior and every live forecast
 against the offline replay. Actual live results pending.
+
+## Actual optional-menu opportunities, not activated
+
+Read-only replay of all late native site1 menus after any
+archive evidence, same original bodily/sequence/known-success
+guards. Positive reuse: 942 menu-alignment checks, 90 menus,
+six offers in both, nine protected choices and 75 no-reuse
+in both; no changed offer. The existing predictive-curiosity
+gate on the same 90 menus had nine recent-only offers vs
+eight with archive context. One existing offer was suppressed
+(tick49888), another module-level offer changed from pull to
+grasp using archived contrast (tick52627), but original unified
+assembly at that later tick ranked a positive detachment reuse
+ahead of curiosity. No new gate or causal choice benefit.
+Improved predictive accuracy alone is not evidence of improved
+decision-making. The older memory remains a separate research
+mechanism, not a new default policy.

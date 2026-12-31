@@ -257,3 +257,10 @@ cd adaptive;sha256sum -c freeze.sha256
 node stress-reversal.mjs
 node audit-reliable-native.mjs
 sha256sum -c "$consolidation/adaptive/expected.sha256"
+cd "$lab/native-memory-consolidation"
+cp "$consolidation/"{REUSE-PROTOCOL.md,audit-archive-reuse.mjs,reuse-freeze.sha256,CURIOSITY-PROTOCOL.md,audit-archive-curiosity.mjs,curiosity-freeze.sha256} .
+sha256sum -c reuse-freeze.sha256;sha256sum -c curiosity-freeze.sha256
+node audit-archive-reuse.mjs
+cmp archive-reuse-results.json "$consolidation/archive-reuse-results.json"
+node audit-archive-curiosity.mjs
+sha256sum -c "$consolidation/curiosity-expected.sha256"
