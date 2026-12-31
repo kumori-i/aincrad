@@ -270,3 +270,11 @@ sha256sum -c freeze.sha256
 (cd active;node peer-inquiry-run.mjs 1 unified-shadow unified 900 active)
 (cd withheld;node peer-inquiry-run.mjs 1 unified-shadow unified 900 withheld)
 node audit-peer-inquiry.mjs
+sha256sum -c "$inquiry/expected.sha256"
+node --input-type=module - <<'JS'
+import fs from 'node:fs';import a from 'node:assert/strict';
+const s=JSON.parse(fs.readFileSync('../native-local-contact/holdout/unified-unified-shadow-1.json')),w=JSON.parse(fs.readFileSync('withheld/unified-unified-shadow-1.json'));
+const f=x=>(x.endTick??x.t??x.observedAt)<54000;
+for(const k of ['decisions','rows','frames','menus','forecasts','chainReceipts','contacts','bodySamples','hypotheses','stateHypotheses','accepted'])a.deepEqual(s[k].filter(f),w[k].filter(f),k);
+console.log('11 full common-prefix withheld/native behavioral and learning comparisons verified');
+JS

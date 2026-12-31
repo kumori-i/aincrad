@@ -1,0 +1,681 @@
+{
+  "checks": 51,
+  "first": {
+    "shadow": {
+      "t": 45299,
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 754.9833333329753,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:741"
+        },
+        "score": 9.330700765363872,
+        "origin": null
+      },
+      "proposal": {
+        "reason": "eligible",
+        "mechanism": "peer-inquiry",
+        "index": 2,
+        "gap": 0.6404473567381501,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:741"
+          },
+          "score": 8.690253408625722,
+          "origin": null
+        },
+        "proposal": {
+          "reason": "eligible",
+          "index": 2,
+          "gap": 0.6404473567381501,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:741"
+            },
+            "score": 8.690253408625722,
+            "origin": null
+          },
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:741",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "motor": "grasp",
+            "sequence": 219,
+            "at": 754.9833333329753
+          },
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 38,
+              "scene": "valley",
+              "target": "object:721",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 117.66666666666127,
+              "event": 85,
+              "startedAt": 115.16666666666141,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 40,
+              "scene": "valley",
+              "target": "object:727",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "grasp",
+              "at": 122.58333333332766,
+              "event": 89,
+              "startedAt": 120.1333333333278,
+              "paid": 2.4451331025633034,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 46,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 141.7000000000049,
+              "event": 102,
+              "startedAt": 139.300000000003,
+              "paid": 2.3929420952904543,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 52,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 164.43333333335633,
+              "event": 114,
+              "startedAt": 162.08333333335446,
+              "paid": 2.3432964734781905,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 127,
+              "scene": "valley",
+              "target": "object:729",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 378.9833333333173,
+              "event": 285,
+              "startedAt": 376.7166666666527,
+              "paid": 2.2511508809553304,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 133,
+              "scene": "valley",
+              "target": "object:733",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 392.3999999999718,
+              "event": 298,
+              "startedAt": 390.21666666664044,
+              "paid": 2.1677741009335527,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 191,
+              "scene": "valley",
+              "target": "object:738",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 594.116666666455,
+              "event": 423,
+              "startedAt": 592.0833333331235,
+              "paid": 2.0240685366780475,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 202,
+              "scene": "valley",
+              "target": "object:739",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 621.4499999997635,
+              "event": 446,
+              "startedAt": 619.4499999997653,
+              "paid": 1.99241309060578,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 205,
+              "scene": "valley",
+              "target": "object:736",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 630.6666666664217,
+              "event": 452,
+              "startedAt": 628.6999999997569,
+              "paid": 1.9623014988561431,
+              "effect": "custody-acquired"
+            }
+          ],
+          "probability": 0.625,
+          "baseline": 0.045454545454545456,
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:741"
+            },
+            "score": 9.330700765363872,
+            "origin": null
+          },
+          "hypothesis": {
+            "reason": "visible-custody-transition",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "begin": 41790,
+            "t": 41805,
+            "at": 696.749999999695,
+            "source": "object:742",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "anchor": {
+              "x": -6319.998886111798,
+              "y": 7121.171555666241
+            },
+            "slot": 0,
+            "body": {
+              "id": "object:742",
+              "appearance": {
+                "shape": "small round clusters",
+                "color": "purple",
+                "texture": "soft"
+              }
+            },
+            "sourceStillVisible": false,
+            "effect": "custody-observed",
+            "provenance": "tentative-observation",
+            "motor": null
+          }
+        },
+        "coeligible": [
+          {
+            "module": "lifetime",
+            "kind": "peer-inquiry",
+            "index": 2
+          }
+        ],
+        "kind": "peer-inquiry",
+        "assemblyModule": "lifetime"
+      },
+      "actual": {
+        "type": "strike",
+        "targetId": "object:741"
+      },
+      "selected": 0,
+      "priorOutcomesCount": 64
+    },
+    "active": {
+      "t": 45299,
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 754.9833333329753,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:741"
+        },
+        "score": 9.330700765363872,
+        "origin": null
+      },
+      "proposal": {
+        "reason": "eligible",
+        "mechanism": "peer-inquiry",
+        "index": 2,
+        "gap": 0.6404473567381501,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:741"
+          },
+          "score": 8.690253408625722,
+          "origin": null
+        },
+        "proposal": {
+          "reason": "eligible",
+          "index": 2,
+          "gap": 0.6404473567381501,
+          "choice": {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:741"
+            },
+            "score": 8.690253408625722,
+            "origin": null
+          },
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:741",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "motor": "grasp",
+            "sequence": 219,
+            "at": 754.9833333329753
+          },
+          "evidence": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 38,
+              "scene": "valley",
+              "target": "object:721",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 117.66666666666127,
+              "event": 85,
+              "startedAt": 115.16666666666141,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 40,
+              "scene": "valley",
+              "target": "object:727",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "grasp",
+              "at": 122.58333333332766,
+              "event": 89,
+              "startedAt": 120.1333333333278,
+              "paid": 2.4451331025633034,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 46,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 141.7000000000049,
+              "event": 102,
+              "startedAt": 139.300000000003,
+              "paid": 2.3929420952904543,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 52,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 164.43333333335633,
+              "event": 114,
+              "startedAt": 162.08333333335446,
+              "paid": 2.3432964734781905,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 127,
+              "scene": "valley",
+              "target": "object:729",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 378.9833333333173,
+              "event": 285,
+              "startedAt": 376.7166666666527,
+              "paid": 2.2511508809553304,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 133,
+              "scene": "valley",
+              "target": "object:733",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 392.3999999999718,
+              "event": 298,
+              "startedAt": 390.21666666664044,
+              "paid": 2.1677741009335527,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 191,
+              "scene": "valley",
+              "target": "object:738",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 594.116666666455,
+              "event": 423,
+              "startedAt": 592.0833333331235,
+              "paid": 2.0240685366780475,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 202,
+              "scene": "valley",
+              "target": "object:739",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 621.4499999997635,
+              "event": 446,
+              "startedAt": 619.4499999997653,
+              "paid": 1.99241309060578,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 205,
+              "scene": "valley",
+              "target": "object:736",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 630.6666666664217,
+              "event": 452,
+              "startedAt": 628.6999999997569,
+              "paid": 1.9623014988561431,
+              "effect": "custody-acquired"
+            }
+          ],
+          "probability": 0.625,
+          "baseline": 0.045454545454545456,
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:741"
+            },
+            "score": 9.330700765363872,
+            "origin": null
+          },
+          "hypothesis": {
+            "reason": "visible-custody-transition",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "begin": 41790,
+            "t": 41805,
+            "at": 696.749999999695,
+            "source": "object:742",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "anchor": {
+              "x": -6319.998886111798,
+              "y": 7121.171555666241
+            },
+            "slot": 0,
+            "body": {
+              "id": "object:742",
+              "appearance": {
+                "shape": "small round clusters",
+                "color": "purple",
+                "texture": "soft"
+              }
+            },
+            "sourceStillVisible": false,
+            "effect": "custody-observed",
+            "provenance": "tentative-observation",
+            "motor": null
+          }
+        },
+        "coeligible": [
+          {
+            "module": "lifetime",
+            "kind": "peer-inquiry",
+            "index": 2
+          }
+        ],
+        "kind": "peer-inquiry",
+        "assemblyModule": "lifetime"
+      },
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:741"
+      },
+      "selected": 2,
+      "priorOutcomesCount": 64
+    },
+    "withheldAction": {
+      "type": "strike",
+      "targetId": "object:741"
+    },
+    "control": {
+      "effect": "observed-nondetachment",
+      "proof": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 222,
+        "scene": "valley",
+        "target": "object:741",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "at": 757.6333333329729,
+        "event": 504,
+        "startedAt": 754.9833333329753,
+        "paid": 2.643874535094892,
+        "effect": "observed-nondetachment"
+      },
+      "code": "object_struck",
+      "paid": 2.643874535094892,
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 222
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "strike",
+          "targetId": "object:741"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.643874535094892
+        },
+        "eventId": 504,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -6320.0648976873,
+            "y": 7122.525574419506
+          },
+          "at": 757.6333333329729,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 666
+      }
+    },
+    "activePhysical": {
+      "effect": "custody-acquired",
+      "proof": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 222,
+        "scene": "valley",
+        "target": "object:741",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "at": 756.9333333329736,
+        "event": 504,
+        "startedAt": 754.9833333329753,
+        "paid": 1.9336584667653358,
+        "effect": "custody-acquired"
+      },
+      "code": "object_held",
+      "paid": 1.9336584667653358,
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 222
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "grasp",
+          "targetId": "object:741"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_held",
+          "durationSeconds": 1.9336584667653358,
+          "materialId": "object:741"
+        },
+        "eventId": 504,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -6320.0648976873,
+            "y": 7122.525574419506
+          },
+          "at": 756.9333333329736,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 666
+      }
+    },
+    "withheldPhysical": {
+      "effect": "observed-nondetachment",
+      "proof": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 222,
+        "scene": "valley",
+        "target": "object:741",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "at": 757.6333333329729,
+        "event": 504,
+        "startedAt": 754.9833333329753,
+        "paid": 2.643874535094892,
+        "effect": "observed-nondetachment"
+      },
+      "code": "object_struck",
+      "paid": 2.643874535094892,
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 222
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "strike",
+          "targetId": "object:741"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.643874535094892
+        },
+        "eventId": 504,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -6320.0648976873,
+            "y": 7122.525574419506
+          },
+          "at": 757.6333333329729,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 666
+      }
+    }
+  },
+  "later": [],
+  "custodyTimes": {
+    "control": {
+      "t": 45498,
+      "completion": 45615,
+      "at": 760.2499999996372,
+      "paid": 1.9336584667653358,
+      "receipt": 506
+    },
+    "active": {
+      "t": 45299,
+      "completion": 45416,
+      "at": 756.9333333329736,
+      "paid": 1.9336584667653358,
+      "receipt": 504
+    },
+    "withheld": {
+      "t": 45498,
+      "completion": 45615,
+      "at": 760.2499999996372,
+      "paid": 1.9336584667653358,
+      "receipt": 506
+    }
+  },
+  "beforeSameCue": 0,
+  "activeOffers": 1,
+  "trajectoryHash": "3679b9b6750a4a7ed4640c5224715eca50a8fcedff984ec6305fe6a8a7c3a9be"
+}
