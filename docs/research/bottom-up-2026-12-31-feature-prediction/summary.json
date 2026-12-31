@@ -1,0 +1,1605 @@
+{
+  "checks": 19845,
+  "streams": 25,
+  "groups": {
+    "earlier-fifteen": {
+      "all": {
+        "n": 552,
+        "hierarchical": {
+          "loss": 0.8135046058465618,
+          "brier": 0.47839623480153914
+        },
+        "motor": {
+          "loss": 0.861795257970488,
+          "brier": 0.5147559692700248
+        },
+        "cueMotor": {
+          "loss": 0.9162953821517207,
+          "brier": 0.535147762003352
+        },
+        "uniform": {
+          "loss": 1.0986122886681164,
+          "brier": 0.6666666666666697
+        },
+        "featureFixed": {
+          "loss": 0.8289311856284421,
+          "brier": 0.49126181794020235
+        },
+        "featureAdaptive": {
+          "loss": 0.8271742811910705,
+          "brier": 0.4897804794752025
+        }
+      },
+      "partial": {
+        "n": 259,
+        "hierarchical": {
+          "loss": 0.7380919467204452,
+          "brier": 0.43133729080453137
+        },
+        "motor": {
+          "loss": 0.8285161679880446,
+          "brier": 0.4994949478970817
+        },
+        "cueMotor": {
+          "loss": 0.779631029658485,
+          "brier": 0.4364346124550208
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666655
+        },
+        "featureFixed": {
+          "loss": 0.7709702171436053,
+          "brier": 0.45875737533172134
+        },
+        "featureAdaptive": {
+          "loss": 0.7672257721651129,
+          "brier": 0.4556002369816056
+        }
+      },
+      "unseen": {
+        "n": 337,
+        "hierarchical": {
+          "loss": 0.9659854855646633,
+          "brier": 0.581952953453059
+        },
+        "motor": {
+          "loss": 0.9659854855646633,
+          "brier": 0.581952953453059
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666636
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666636
+        },
+        "featureFixed": {
+          "loss": 0.9687583003741104,
+          "brier": 0.5844723313857463
+        },
+        "featureAdaptive": {
+          "loss": 0.968731594202322,
+          "brier": 0.5844500318911919
+        }
+      },
+      "unseenPartial": {
+        "n": 88,
+        "hierarchical": {
+          "loss": 1.0687310536652592,
+          "brier": 0.6588256358940882
+        },
+        "motor": {
+          "loss": 1.0687310536652592,
+          "brier": 0.6588256358940882
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681082,
+          "brier": 0.6666666666666659
+        },
+        "uniform": {
+          "loss": 1.0986122886681082,
+          "brier": 0.6666666666666659
+        },
+        "featureFixed": {
+          "loss": 1.079349674015072,
+          "brier": 0.6684737082044937
+        },
+        "featureAdaptive": {
+          "loss": 1.0792474015162934,
+          "brier": 0.6683883112764843
+        }
+      },
+      "learnedReliability": {
+        "n": 180,
+        "hierarchical": {
+          "loss": 0.58775996399414,
+          "brier": 0.32806629491843037
+        },
+        "motor": {
+          "loss": 0.7178703712625195,
+          "brier": 0.42613759040159976
+        },
+        "cueMotor": {
+          "loss": 0.6396336993153736,
+          "brier": 0.3353883219954649
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666683
+        },
+        "featureFixed": {
+          "loss": 0.630273222943548,
+          "brier": 0.3632350846436618
+        },
+        "featureAdaptive": {
+          "loss": 0.6248853826689396,
+          "brier": 0.35869231335099533
+        }
+      }
+    },
+    "fresh-six": {
+      "all": {
+        "n": 224,
+        "hierarchical": {
+          "loss": 0.7946702282212146,
+          "brier": 0.46495323042469866
+        },
+        "motor": {
+          "loss": 0.8524535509505899,
+          "brier": 0.5084011719562221
+        },
+        "cueMotor": {
+          "loss": 0.8787477655293067,
+          "brier": 0.5079499210398449
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666669
+        },
+        "featureFixed": {
+          "loss": 0.8127026781339122,
+          "brier": 0.4800103857956764
+        },
+        "featureAdaptive": {
+          "loss": 0.8104422192953912,
+          "brier": 0.47806634387313846
+        }
+      },
+      "partial": {
+        "n": 119,
+        "hierarchical": {
+          "loss": 0.7206388876364436,
+          "brier": 0.41815056036303394
+        },
+        "motor": {
+          "loss": 0.8225955477250826,
+          "brier": 0.49499156540923234
+        },
+        "cueMotor": {
+          "loss": 0.7491447414113307,
+          "brier": 0.4142922883439091
+        },
+        "uniform": {
+          "loss": 1.098612288668108,
+          "brier": 0.6666666666666667
+        },
+        "featureFixed": {
+          "loss": 0.7545823227662272,
+          "brier": 0.4464934410613451
+        },
+        "featureAdaptive": {
+          "loss": 0.7503273414231286,
+          "brier": 0.44283406803068515
+        }
+      },
+      "unseen": {
+        "n": 124,
+        "hierarchical": {
+          "loss": 0.9970502750694445,
+          "brier": 0.6032534370904975
+        },
+        "motor": {
+          "loss": 0.9970502750694445,
+          "brier": 0.6032534370904975
+        },
+        "cueMotor": {
+          "loss": 1.098612288668108,
+          "brier": 0.666666666666667
+        },
+        "uniform": {
+          "loss": 1.098612288668108,
+          "brier": 0.666666666666667
+        },
+        "featureFixed": {
+          "loss": 0.9992378764640139,
+          "brier": 0.6051482398847334
+        },
+        "featureAdaptive": {
+          "loss": 0.9992378764640139,
+          "brier": 0.6051482398847334
+        }
+      },
+      "unseenPartial": {
+        "n": 37,
+        "hierarchical": {
+          "loss": 1.113479217970587,
+          "brier": 0.6853342372985228
+        },
+        "motor": {
+          "loss": 1.113479217970587,
+          "brier": 0.6853342372985228
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666669
+        },
+        "uniform": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666669
+        },
+        "featureFixed": {
+          "loss": 1.1208106388604937,
+          "brier": 0.6916843872035301
+        },
+        "featureAdaptive": {
+          "loss": 1.1208106388604937,
+          "brier": 0.6916843872035301
+        }
+      },
+      "learnedReliability": {
+        "n": 83,
+        "hierarchical": {
+          "loss": 0.5535372400595778,
+          "brier": 0.30454879401392426
+        },
+        "motor": {
+          "loss": 0.6997160659697947,
+          "brier": 0.4147184277548593
+        },
+        "cueMotor": {
+          "loss": 0.597568455854173,
+          "brier": 0.3048287025653633
+        },
+        "uniform": {
+          "loss": 1.0986122886681084,
+          "brier": 0.666666666666666
+        },
+        "featureFixed": {
+          "loss": 0.5989349052103926,
+          "brier": 0.3423541826478248
+        },
+        "featureAdaptive": {
+          "loss": 0.5928343897907695,
+          "brier": 0.3371076116761559
+        }
+      }
+    },
+    "long-shadow": {
+      "all": {
+        "n": 198,
+        "hierarchical": {
+          "loss": 0.5611718558334308,
+          "brier": 0.3154344608645267
+        },
+        "motor": {
+          "loss": 0.6804410044330662,
+          "brier": 0.40870896064291745
+        },
+        "cueMotor": {
+          "loss": 0.7170060023850658,
+          "brier": 0.39338544649060503
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666681
+        },
+        "featureFixed": {
+          "loss": 0.5944070977383822,
+          "brier": 0.34417200493179495
+        },
+        "featureAdaptive": {
+          "loss": 0.5795838894207261,
+          "brier": 0.33129665334592223
+        }
+      },
+      "partial": {
+        "n": 117,
+        "hierarchical": {
+          "loss": 0.47416336176587476,
+          "brier": 0.2557717290123892
+        },
+        "motor": {
+          "loss": 0.6642472096739307,
+          "brier": 0.4050087075232867
+        },
+        "cueMotor": {
+          "loss": 0.5233367078167793,
+          "brier": 0.25501696642569655
+        },
+        "uniform": {
+          "loss": 1.098612288668108,
+          "brier": 0.6666666666666666
+        },
+        "featureFixed": {
+          "loss": 0.5304076172973312,
+          "brier": 0.304404495895458
+        },
+        "featureAdaptive": {
+          "loss": 0.5053221878366827,
+          "brier": 0.2826154393655196
+        }
+      },
+      "unseen": {
+        "n": 75,
+        "hierarchical": {
+          "loss": 0.8469441279467932,
+          "brier": 0.5142350562474856
+        },
+        "motor": {
+          "loss": 0.8469441279467932,
+          "brier": 0.5142350562474856
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681084,
+          "brier": 0.6666666666666661
+        },
+        "uniform": {
+          "loss": 1.0986122886681084,
+          "brier": 0.6666666666666661
+        },
+        "featureFixed": {
+          "loss": 0.8490839439054503,
+          "brier": 0.5160628504861687
+        },
+        "featureAdaptive": {
+          "loss": 0.8490839439054503,
+          "brier": 0.5160628504861687
+        }
+      },
+      "unseenPartial": {
+        "n": 13,
+        "hierarchical": {
+          "loss": 1.161264954109718,
+          "brier": 0.7225973409306743
+        },
+        "motor": {
+          "loss": 1.161264954109718,
+          "brier": 0.7225973409306743
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666667
+        },
+        "uniform": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666667
+        },
+        "featureFixed": {
+          "loss": 1.1736100461788928,
+          "brier": 0.7331423076923076
+        },
+        "featureAdaptive": {
+          "loss": 1.1736100461788928,
+          "brier": 0.7331423076923076
+        }
+      },
+      "learnedReliability": {
+        "n": 105,
+        "hierarchical": {
+          "loss": 0.39330437766719206,
+          "brier": 0.20087168440334052
+        },
+        "motor": {
+          "loss": 0.6051120939075975,
+          "brier": 0.36716431760119783
+        },
+        "cueMotor": {
+          "loss": 0.4575909271480558,
+          "brier": 0.2079712863981571
+        },
+        "uniform": {
+          "loss": 1.0986122886681082,
+          "brier": 0.6666666666666661
+        },
+        "featureFixed": {
+          "loss": 0.45468923012686296,
+          "brier": 0.2539697716168434
+        },
+        "featureAdaptive": {
+          "loss": 0.4267368944421402,
+          "brier": 0.22969053719776944
+        }
+      }
+    },
+    "long-active": {
+      "all": {
+        "n": 208,
+        "hierarchical": {
+          "loss": 0.559678066480531,
+          "brier": 0.31895131263339677
+        },
+        "motor": {
+          "loss": 0.6642079033436088,
+          "brier": 0.39846630025739643
+        },
+        "cueMotor": {
+          "loss": 0.7171490624063883,
+          "brier": 0.3946272864566287
+        },
+        "uniform": {
+          "loss": 1.0986122886681078,
+          "brier": 0.6666666666666676
+        },
+        "featureFixed": {
+          "loss": 0.5863484169625398,
+          "brier": 0.34161324537791926
+        },
+        "featureAdaptive": {
+          "loss": 0.5764070102193631,
+          "brier": 0.33316527956677616
+        }
+      },
+      "partial": {
+        "n": 120,
+        "hierarchical": {
+          "loss": 0.45519441335909744,
+          "brier": 0.24401053676845674
+        },
+        "motor": {
+          "loss": 0.6191100744375103,
+          "brier": 0.36810341372535504
+        },
+        "cueMotor": {
+          "loss": 0.5083657570667222,
+          "brier": 0.24617340763593448
+        },
+        "uniform": {
+          "loss": 1.098612288668108,
+          "brier": 0.6666666666666667
+        },
+        "featureFixed": {
+          "loss": 0.5014230208612449,
+          "brier": 0.28329122019229536
+        },
+        "featureAdaptive": {
+          "loss": 0.48419124917307255,
+          "brier": 0.26864807945298086
+        }
+      },
+      "unseen": {
+        "n": 80,
+        "hierarchical": {
+          "loss": 0.8476273871021048,
+          "brier": 0.5213136964194293
+        },
+        "motor": {
+          "loss": 0.8476273871021048,
+          "brier": 0.5213136964194293
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681084,
+          "brier": 0.666666666666666
+        },
+        "uniform": {
+          "loss": 1.0986122886681084,
+          "brier": 0.666666666666666
+        },
+        "featureFixed": {
+          "loss": 0.8491022890821176,
+          "brier": 0.5225302892765724
+        },
+        "featureAdaptive": {
+          "loss": 0.8491022890821176,
+          "brier": 0.5225302892765724
+        }
+      },
+      "unseenPartial": {
+        "n": 13,
+        "hierarchical": {
+          "loss": 1.165018043661213,
+          "brier": 0.724010989010989
+        },
+        "motor": {
+          "loss": 1.165018043661213,
+          "brier": 0.724010989010989
+        },
+        "cueMotor": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666667
+        },
+        "uniform": {
+          "loss": 1.0986122886681096,
+          "brier": 0.6666666666666667
+        },
+        "featureFixed": {
+          "loss": 1.1740943635382144,
+          "brier": 0.7314977142857142
+        },
+        "featureAdaptive": {
+          "loss": 1.1740943635382144,
+          "brier": 0.7314977142857142
+        }
+      },
+      "learnedReliability": {
+        "n": 108,
+        "hierarchical": {
+          "loss": 0.37402209043861173,
+          "brier": 0.18915853291733278
+        },
+        "motor": {
+          "loss": 0.5561506027479598,
+          "brier": 0.3270395073138865
+        },
+        "cueMotor": {
+          "loss": 0.4427828091110123,
+          "brier": 0.19945193441029754
+        },
+        "uniform": {
+          "loss": 1.0986122886681082,
+          "brier": 0.6666666666666663
+        },
+        "featureFixed": {
+          "loss": 0.4245291140482506,
+          "brier": 0.2321095012718626
+        },
+        "featureAdaptive": {
+          "loss": 0.40538270106139224,
+          "brier": 0.2158393448948466
+        }
+      }
+    }
+  },
+  "sites": [
+    {
+      "dir": "social",
+      "i": 0,
+      "file": "shadow-0.json",
+      "group": "earlier-fifteen",
+      "inputHash": "2f08651449c9e96626e14b96609051fa47a13911c8c1981374e5621c8147a9aa",
+      "stats": {
+        "contacts": 69,
+        "inspection": 22,
+        "forecasts": 47,
+        "certified:material-detached": 11,
+        "certified:observed-nondetachment": 27,
+        "certified:custody-acquired": 5,
+        "unknown": 4
+      },
+      "all": {
+        "n": 43,
+        "baseline": {
+          "loss": 0.8293661327025069,
+          "brier": 0.4946105349708792
+        },
+        "adaptive": {
+          "loss": 0.8409498337740087,
+          "brier": 0.5052866962004193
+        },
+        "fixed": {
+          "loss": 0.8420773852622757,
+          "brier": 0.5062955471759334
+        }
+      },
+      "partial": {
+        "n": 15,
+        "baseline": {
+          "loss": 0.6943842459989076,
+          "brier": 0.40624246635382544
+        },
+        "adaptive": {
+          "loss": 0.7275908557372119,
+          "brier": 0.4368474618785077
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 1,
+      "file": "shadow-1.json",
+      "group": "earlier-fifteen",
+      "inputHash": "38f04ec41a358d01740c665d8be94f636717d579e183d0791b08af66a40a0d1c",
+      "stats": {
+        "contacts": 57,
+        "inspection": 18,
+        "forecasts": 39,
+        "certified:material-detached": 8,
+        "certified:observed-nondetachment": 25,
+        "certified:custody-acquired": 5,
+        "unknown": 1
+      },
+      "all": {
+        "n": 38,
+        "baseline": {
+          "loss": 0.8732505671741333,
+          "brier": 0.5229561041948458
+        },
+        "adaptive": {
+          "loss": 0.8797599988626852,
+          "brier": 0.5294357709233801
+        },
+        "fixed": {
+          "loss": 0.8803975090017848,
+          "brier": 0.530027582162251
+        }
+      },
+      "partial": {
+        "n": 6,
+        "baseline": {
+          "loss": 0.5985117547033452,
+          "brier": 0.3540018968621399
+        },
+        "adaptive": {
+          "loss": 0.6397381553975057,
+          "brier": 0.3950397861428579
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 2,
+      "file": "shadow-2.json",
+      "group": "earlier-fifteen",
+      "inputHash": "a4612fef082b01b4ac73a5c47c1a1dc3022539cfe683afe973a3e81985471077",
+      "stats": {
+        "contacts": 71,
+        "inspection": 25,
+        "forecasts": 46,
+        "certified:observed-nondetachment": 25,
+        "unknown": 8,
+        "certified:material-detached": 8,
+        "certified:custody-acquired": 5
+      },
+      "all": {
+        "n": 38,
+        "baseline": {
+          "loss": 0.7754693024372559,
+          "brier": 0.4458524473385845
+        },
+        "adaptive": {
+          "loss": 0.7840019826589192,
+          "brier": 0.4530629592773188
+        },
+        "fixed": {
+          "loss": 0.7843175401437877,
+          "brier": 0.4533425809762504
+        }
+      },
+      "partial": {
+        "n": 18,
+        "baseline": {
+          "loss": 0.7189206073288469,
+          "brier": 0.40957191672965476
+        },
+        "adaptive": {
+          "loss": 0.7369340433523581,
+          "brier": 0.42479410860031563
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 3,
+      "file": "shadow-3.json",
+      "group": "earlier-fifteen",
+      "inputHash": "8ee00d7a3ff14f0895167259a4d187f7923a40b253e305d032855c9bde46a79f",
+      "stats": {
+        "contacts": 65,
+        "inspection": 22,
+        "forecasts": 43,
+        "certified:material-detached": 9,
+        "certified:observed-nondetachment": 20,
+        "unknown": 7,
+        "certified:custody-acquired": 7
+      },
+      "all": {
+        "n": 36,
+        "baseline": {
+          "loss": 0.8095458079663391,
+          "brier": 0.4699244142101284
+        },
+        "adaptive": {
+          "loss": 0.8155448383563596,
+          "brier": 0.47557978201276874
+        },
+        "fixed": {
+          "loss": 0.8158836283782697,
+          "brier": 0.47587357306626354
+        }
+      },
+      "partial": {
+        "n": 10,
+        "baseline": {
+          "loss": 0.712041582566681,
+          "brier": 0.41829138321995474
+        },
+        "adaptive": {
+          "loss": 0.7336380919707547,
+          "brier": 0.43865070730945954
+        }
+      }
+    },
+    {
+      "dir": "social",
+      "i": 4,
+      "file": "shadow-4.json",
+      "group": "earlier-fifteen",
+      "inputHash": "42907bece2ac56670ac293397216ad225d552de4916c5722497d16e10d83a5f2",
+      "stats": {
+        "contacts": 42,
+        "inspection": 12,
+        "forecasts": 30,
+        "certified:observed-nondetachment": 16,
+        "certified:material-detached": 5,
+        "unknown": 4,
+        "certified:custody-acquired": 5
+      },
+      "all": {
+        "n": 26,
+        "baseline": {
+          "loss": 1.0062636218543515,
+          "brier": 0.6125475863422293
+        },
+        "adaptive": {
+          "loss": 1.0142357782770872,
+          "brier": 0.6189742857279129
+        },
+        "fixed": {
+          "loss": 1.0143567900343704,
+          "brier": 0.6190835008721437
+        }
+      },
+      "partial": {
+        "n": 9,
+        "baseline": {
+          "loss": 1.1255253714738798,
+          "brier": 0.7019830246913581
+        },
+        "adaptive": {
+          "loss": 1.1485560455840045,
+          "brier": 0.7205490451388888
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 0,
+      "file": "shadow-0.json",
+      "group": "earlier-fifteen",
+      "inputHash": "96af4b571c1c7601667803d0fb61990f85fe48fd98b48fde369420587142f5d2",
+      "stats": {
+        "contacts": 68,
+        "inspection": 21,
+        "forecasts": 47,
+        "certified:material-detached": 9,
+        "certified:observed-nondetachment": 29,
+        "unknown": 3,
+        "certified:custody-acquired": 6
+      },
+      "all": {
+        "n": 44,
+        "baseline": {
+          "loss": 0.7490022798844731,
+          "brier": 0.4335168751717859
+        },
+        "adaptive": {
+          "loss": 0.7760014949428066,
+          "brier": 0.4541061066836713
+        },
+        "fixed": {
+          "loss": 0.7811805054269055,
+          "brier": 0.45827867301415526
+        }
+      },
+      "partial": {
+        "n": 29,
+        "baseline": {
+          "loss": 0.7213846656461049,
+          "brier": 0.4204494575416373
+        },
+        "adaptive": {
+          "loss": 0.7623489919415072,
+          "brier": 0.4516882915596706
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 1,
+      "file": "shadow-1.json",
+      "group": "earlier-fifteen",
+      "inputHash": "1926e8225e54416293c5989345731bff97dda65a6f1583dfeb9d2fe6c9f3e8af",
+      "stats": {
+        "contacts": 39,
+        "inspection": 14,
+        "forecasts": 25,
+        "certified:observed-nondetachment": 16,
+        "certified:material-detached": 3,
+        "certified:custody-acquired": 4,
+        "unknown": 2
+      },
+      "all": {
+        "n": 23,
+        "baseline": {
+          "loss": 0.8464386986557042,
+          "brier": 0.4914576247165533
+        },
+        "adaptive": {
+          "loss": 0.8512359647802706,
+          "brier": 0.495794544434575
+        },
+        "fixed": {
+          "loss": 0.8514754050964994,
+          "brier": 0.49598975032041814
+        }
+      },
+      "partial": {
+        "n": 8,
+        "baseline": {
+          "loss": 0.8464528880821947,
+          "brier": 0.49869791666666663
+        },
+        "adaptive": {
+          "loss": 0.8602450281903233,
+          "brier": 0.5111665608559788
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 2,
+      "file": "shadow-2.json",
+      "group": "earlier-fifteen",
+      "inputHash": "7adf25dbae23f88826148a5c6ae2fdf9f13afb34577f2659cbf46d932d0276f4",
+      "stats": {
+        "contacts": 64,
+        "inspection": 23,
+        "forecasts": 41,
+        "certified:observed-nondetachment": 26,
+        "certified:material-detached": 10,
+        "certified:custody-acquired": 5
+      },
+      "all": {
+        "n": 41,
+        "baseline": {
+          "loss": 0.8034516607379089,
+          "brier": 0.4731606690033737
+        },
+        "adaptive": {
+          "loss": 0.8161251789280245,
+          "brier": 0.4836940495927776
+        },
+        "fixed": {
+          "loss": 0.8168155476538046,
+          "brier": 0.4842878128283835
+        }
+      },
+      "partial": {
+        "n": 20,
+        "baseline": {
+          "loss": 0.7381381654899182,
+          "brier": 0.4270549631519275
+        },
+        "adaptive": {
+          "loss": 0.7641188777796545,
+          "brier": 0.44864839336020534
+        }
+      }
+    },
+    {
+      "dir": "fresh",
+      "i": 3,
+      "file": "shadow-3.json",
+      "group": "earlier-fifteen",
+      "inputHash": "33a0024474be9f27b525554095f328a31978f3c1af3a095bb268f71e46acd6cb",
+      "stats": {
+        "contacts": 69,
+        "inspection": 22,
+        "forecasts": 47,
+        "certified:material-detached": 8,
+        "certified:observed-nondetachment": 29,
+        "unknown": 3,
+        "certified:custody-acquired": 7
+      },
+      "all": {
+        "n": 44,
+        "baseline": {
+          "loss": 0.7618430094335235,
+          "brier": 0.44498447399161695
+        },
+        "adaptive": {
+          "loss": 0.7718697280306995,
+          "brier": 0.453467936775237
+        },
+        "fixed": {
+          "loss": 0.7725136527019832,
+          "brier": 0.4540129109118396
+        }
+      },
+      "partial": {
+        "n": 23,
+        "baseline": {
+          "loss": 0.7037571068461747,
+          "brier": 0.40690418515232174
+        },
+        "adaptive": {
+          "loss": 0.7229386554668593,
+          "brier": 0.42313341830359463
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 0,
+      "file": "shadow-0.json",
+      "group": "earlier-fifteen",
+      "inputHash": "bd3ccfcb7414fc5629a7776be99b6501acffde6546e90b300eb20d17fac86f6f",
+      "stats": {
+        "contacts": 75,
+        "inspection": 29,
+        "forecasts": 46,
+        "certified:observed-nondetachment": 25,
+        "certified:material-detached": 10,
+        "unknown": 4,
+        "certified:custody-acquired": 7
+      },
+      "all": {
+        "n": 42,
+        "baseline": {
+          "loss": 0.7501081545685211,
+          "brier": 0.43273725907029487
+        },
+        "adaptive": {
+          "loss": 0.7745524737879932,
+          "brier": 0.4513759227454163
+        },
+        "fixed": {
+          "loss": 0.7783923130331962,
+          "brier": 0.45442187763500475
+        }
+      },
+      "partial": {
+        "n": 31,
+        "baseline": {
+          "loss": 0.6787634757729463,
+          "brier": 0.3873644585253455
+        },
+        "adaptive": {
+          "loss": 0.7118815856831988,
+          "brier": 0.41261684156905853
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 1,
+      "file": "shadow-1.json",
+      "group": "earlier-fifteen",
+      "inputHash": "5cd576e9075fbc0052a7e5be09d5b86252594fa01ed4cd837641701e1996dc70",
+      "stats": {
+        "contacts": 52,
+        "inspection": 15,
+        "forecasts": 37,
+        "certified:observed-nondetachment": 24,
+        "certified:material-detached": 8,
+        "certified:custody-acquired": 5
+      },
+      "all": {
+        "n": 37,
+        "baseline": {
+          "loss": 0.8346490213466387,
+          "brier": 0.4935267426227248
+        },
+        "adaptive": {
+          "loss": 0.8393835804701897,
+          "brier": 0.4982838740884335
+        },
+        "fixed": {
+          "loss": 0.8398064639893161,
+          "brier": 0.4986565303287983
+        }
+      },
+      "partial": {
+        "n": 8,
+        "baseline": {
+          "loss": 0.6543049494659819,
+          "brier": 0.3818663858772676
+        },
+        "adaptive": {
+          "loss": 0.6762022854124053,
+          "brier": 0.40386811890616997
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 2,
+      "file": "shadow-2.json",
+      "group": "earlier-fifteen",
+      "inputHash": "f25facb3ba2f3ace0b1412ec0ea2a4c6d16c32bcc683c7d0e59ec4b2252d86dc",
+      "stats": {
+        "contacts": 70,
+        "inspection": 22,
+        "forecasts": 48,
+        "certified:observed-nondetachment": 27,
+        "unknown": 6,
+        "certified:material-detached": 9,
+        "certified:custody-acquired": 6
+      },
+      "all": {
+        "n": 42,
+        "baseline": {
+          "loss": 0.7855448248853512,
+          "brier": 0.46444402737285406
+        },
+        "adaptive": {
+          "loss": 0.8054848316576255,
+          "brier": 0.48105197964597785
+        },
+        "fixed": {
+          "loss": 0.8075898323140551,
+          "brier": 0.48287006500377944
+        }
+      },
+      "partial": {
+        "n": 25,
+        "baseline": {
+          "loss": 0.745635390542033,
+          "brier": 0.4353390952380951
+        },
+        "adaptive": {
+          "loss": 0.7791346019194537,
+          "brier": 0.4632404550569433
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 3,
+      "file": "shadow-3.json",
+      "group": "earlier-fifteen",
+      "inputHash": "e54ca843a7598c8e8c64f91f8ea3ed9ce55236aefc2fc4bf870414104a962f8f",
+      "stats": {
+        "contacts": 71,
+        "inspection": 24,
+        "forecasts": 47,
+        "certified:material-detached": 10,
+        "certified:observed-nondetachment": 24,
+        "unknown": 7,
+        "certified:custody-acquired": 6
+      },
+      "all": {
+        "n": 40,
+        "baseline": {
+          "loss": 0.8166922827912042,
+          "brier": 0.4806305862622827
+        },
+        "adaptive": {
+          "loss": 0.8325553289837815,
+          "brier": 0.49407383593561
+        },
+        "fixed": {
+          "loss": 0.8340709281242773,
+          "brier": 0.4953901209561603
+        }
+      },
+      "partial": {
+        "n": 23,
+        "baseline": {
+          "loss": 0.7755886213489513,
+          "brier": 0.4569217070886326
+        },
+        "adaptive": {
+          "loss": 0.8031765277708253,
+          "brier": 0.4803012717378975
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 4,
+      "file": "shadow-4.json",
+      "group": "earlier-fifteen",
+      "inputHash": "54b4432e82e503b1643dcd6e87058defb8e9b62a963b11e9caab7989b7ca4150",
+      "stats": {
+        "contacts": 28,
+        "inspection": 9,
+        "forecasts": 19,
+        "unknown": 6,
+        "certified:observed-nondetachment": 9,
+        "certified:material-detached": 2,
+        "certified:custody-acquired": 2
+      },
+      "all": {
+        "n": 13,
+        "baseline": {
+          "loss": 1.0246311302778017,
+          "brier": 0.6166185897435899
+        },
+        "adaptive": {
+          "loss": 1.0299984008932541,
+          "brier": 0.6207108974358976
+        },
+        "fixed": {
+          "loss": 1.0299984008932541,
+          "brier": 0.6207108974358976
+        }
+      },
+      "partial": {
+        "n": 5,
+        "baseline": {
+          "loss": 1.0238186098337325,
+          "brier": 0.621875
+        },
+        "adaptive": {
+          "loss": 1.0377735134339086,
+          "brier": 0.632515
+        }
+      }
+    },
+    {
+      "dir": "native-holdout",
+      "i": 5,
+      "file": "shadow-5.json",
+      "group": "earlier-fifteen",
+      "inputHash": "f757e13faed3f2044fabfeb459aa79c1643e048d532bf96cf4054d08ab8156a1",
+      "stats": {
+        "contacts": 75,
+        "inspection": 24,
+        "forecasts": 51,
+        "certified:observed-nondetachment": 30,
+        "certified:material-detached": 9,
+        "unknown": 6,
+        "certified:custody-acquired": 6
+      },
+      "all": {
+        "n": 45,
+        "baseline": {
+          "loss": 0.7817734355418915,
+          "brier": 0.457948593474427
+        },
+        "adaptive": {
+          "loss": 0.8051070141650786,
+          "brier": 0.4774151686975391
+        },
+        "fixed": {
+          "loss": 0.8107468340691197,
+          "brier": 0.4823185584026204
+        }
+      },
+      "partial": {
+        "n": 29,
+        "baseline": {
+          "loss": 0.7052650433603822,
+          "brier": 0.4130296661193212
+        },
+        "adaptive": {
+          "loss": 0.7414723205342933,
+          "brier": 0.4432364207758745
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 0,
+      "file": "shadow-0.json",
+      "group": "fresh-six",
+      "inputHash": "c5a48c0271f6609bd1d8372957e55c356bfa8beba6af57e16ac1d4c8454a934c",
+      "stats": {
+        "contacts": 34,
+        "inspection": 11,
+        "forecasts": 23,
+        "certified:observed-nondetachment": 15,
+        "certified:material-detached": 4,
+        "certified:custody-acquired": 4
+      },
+      "all": {
+        "n": 23,
+        "baseline": {
+          "loss": 1.0018974277342667,
+          "brier": 0.6032940821256039
+        },
+        "adaptive": {
+          "loss": 1.0092505121212072,
+          "brier": 0.609093464682846
+        },
+        "fixed": {
+          "loss": 1.0093135697984963,
+          "brier": 0.6091462560386475
+        }
+      },
+      "partial": {
+        "n": 10,
+        "baseline": {
+          "loss": 0.9361890270103382,
+          "brier": 0.5561875000000001
+        },
+        "adaptive": {
+          "loss": 0.9531011211003012,
+          "brier": 0.5695260798816568
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 1,
+      "file": "shadow-1.json",
+      "group": "fresh-six",
+      "inputHash": "f759171b7862653f0cc6203be5fac7be55c1624a42b05fb6d938138ffbbdf0f5",
+      "stats": {
+        "contacts": 69,
+        "inspection": 20,
+        "forecasts": 49,
+        "certified:observed-nondetachment": 29,
+        "certified:material-detached": 9,
+        "certified:custody-acquired": 6,
+        "unknown": 5
+      },
+      "all": {
+        "n": 44,
+        "baseline": {
+          "loss": 0.7565847365188477,
+          "brier": 0.442124787898114
+        },
+        "adaptive": {
+          "loss": 0.7744867221594017,
+          "brier": 0.4576495181880007
+        },
+        "fixed": {
+          "loss": 0.7774662590653769,
+          "brier": 0.4602620717828799
+        }
+      },
+      "partial": {
+        "n": 25,
+        "baseline": {
+          "loss": 0.7137755698713282,
+          "brier": 0.41663724574829913
+        },
+        "adaptive": {
+          "loss": 0.7452830645987031,
+          "brier": 0.44396077105850035
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 2,
+      "file": "shadow-2.json",
+      "group": "fresh-six",
+      "inputHash": "8f46f6ecf0b5ad5d9a6b447bc01cd80e3af82cfd3431afa0279462d53ed5efa1",
+      "stats": {
+        "contacts": 79,
+        "inspection": 24,
+        "forecasts": 55,
+        "unknown": 27,
+        "certified:observed-nondetachment": 20,
+        "certified:material-detached": 5,
+        "certified:custody-acquired": 3
+      },
+      "all": {
+        "n": 28,
+        "baseline": {
+          "loss": 0.8919592256575127,
+          "brier": 0.5295660734531908
+        },
+        "adaptive": {
+          "loss": 0.8982575377651809,
+          "brier": 0.5346250091149343
+        },
+        "fixed": {
+          "loss": 0.898393133191267,
+          "brier": 0.5347281887755104
+        }
+      },
+      "partial": {
+        "n": 8,
+        "baseline": {
+          "loss": 1.0361994112190809,
+          "brier": 0.6364819834183674
+        },
+        "adaptive": {
+          "loss": 1.0582435035959197,
+          "brier": 0.6541882582344688
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 3,
+      "file": "shadow-3.json",
+      "group": "fresh-six",
+      "inputHash": "cb191cb7d15264409e633f5260d214d30be0554f40c40ae5d665277b607287b2",
+      "stats": {
+        "contacts": 75,
+        "inspection": 24,
+        "forecasts": 51,
+        "certified:observed-nondetachment": 23,
+        "unknown": 11,
+        "certified:material-detached": 10,
+        "certified:custody-acquired": 7
+      },
+      "all": {
+        "n": 40,
+        "baseline": {
+          "loss": 0.7454887054902705,
+          "brier": 0.42833244685374156
+        },
+        "adaptive": {
+          "loss": 0.7588831133664069,
+          "brier": 0.4398321436967495
+        },
+        "fixed": {
+          "loss": 0.7607760366331096,
+          "brier": 0.4415030229875283
+        }
+      },
+      "partial": {
+        "n": 20,
+        "baseline": {
+          "loss": 0.570177521178142,
+          "brier": 0.3124502536848072
+        },
+        "adaptive": {
+          "loss": 0.5969663369304145,
+          "brier": 0.33544964737082333
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 4,
+      "file": "shadow-4.json",
+      "group": "fresh-six",
+      "inputHash": "01de363e388ea11e1a84103f248a4c309372c00a2aeac89676bb19425fae4edc",
+      "stats": {
+        "contacts": 76,
+        "inspection": 25,
+        "forecasts": 51,
+        "certified:material-detached": 8,
+        "certified:observed-nondetachment": 32,
+        "unknown": 5,
+        "certified:custody-acquired": 6
+      },
+      "all": {
+        "n": 46,
+        "baseline": {
+          "loss": 0.7655036972554555,
+          "brier": 0.44758172646012223
+        },
+        "adaptive": {
+          "loss": 0.786706144235196,
+          "brier": 0.46567152683330415
+        },
+        "fixed": {
+          "loss": 0.7909870570385769,
+          "brier": 0.4694068688243142
+        }
+      },
+      "partial": {
+        "n": 28,
+        "baseline": {
+          "loss": 0.7144070351791997,
+          "brier": 0.41940848669825076
+        },
+        "adaptive": {
+          "loss": 0.749239626645917,
+          "brier": 0.4491274444541924
+        }
+      }
+    },
+    {
+      "dir": "native-prediction-fresh",
+      "i": 5,
+      "file": "shadow-5.json",
+      "group": "fresh-six",
+      "inputHash": "a1192698902e30d0804181f5e0d98e2b14e475cd83740dee86b10ef08e18b3c0",
+      "stats": {
+        "contacts": 69,
+        "inspection": 20,
+        "forecasts": 49,
+        "certified:observed-nondetachment": 29,
+        "certified:material-detached": 8,
+        "unknown": 6,
+        "certified:custody-acquired": 6
+      },
+      "all": {
+        "n": 43,
+        "baseline": {
+          "loss": 0.7363996573270374,
+          "brier": 0.42489213280748694
+        },
+        "adaptive": {
+          "loss": 0.7570665428247874,
+          "brier": 0.4408710767950078
+        },
+        "fixed": {
+          "loss": 0.7593306646348829,
+          "brier": 0.4426791906921396
+        }
+      },
+      "partial": {
+        "n": 28,
+        "baseline": {
+          "loss": 0.6733287647684687,
+          "brier": 0.38206471324640956
+        },
+        "adaptive": {
+          "loss": 0.705067196068585,
+          "brier": 0.4066038057986736
+        }
+      }
+    },
+    {
+      "dir": "native-lifetime",
+      "i": 0,
+      "file": "long-shadow-0.json",
+      "group": "long-shadow",
+      "inputHash": "4c456eff6e503727c13f33919ad4259548af3680f2d83b96fe696148615cdd51",
+      "stats": {
+        "contacts": 170,
+        "inspection": 54,
+        "forecasts": 116,
+        "certified:material-detached": 20,
+        "certified:observed-nondetachment": 64,
+        "unknown": 12,
+        "certified:custody-acquired": 20
+      },
+      "all": {
+        "n": 104,
+        "baseline": {
+          "loss": 0.5544041124454954,
+          "brier": 0.3137963545357688
+        },
+        "adaptive": {
+          "loss": 0.5716984581946124,
+          "brier": 0.32901959149347754
+        },
+        "fixed": {
+          "loss": 0.5868637964170678,
+          "brier": 0.3422468570501343
+        }
+      },
+      "partial": {
+        "n": 62,
+        "baseline": {
+          "loss": 0.4726810173023226,
+          "brier": 0.25455735969589266
+        },
+        "adaptive": {
+          "loss": 0.5016908875911643,
+          "brier": 0.280093112012049
+        }
+      }
+    },
+    {
+      "dir": "native-lifetime",
+      "i": 0,
+      "file": "long-active-0.json",
+      "group": "long-active",
+      "inputHash": "25fa67d9fb421f2cd247499c3ebd48d7d021f74786539f58eec1ce19edbdc3df",
+      "stats": {
+        "contacts": 163,
+        "inspection": 61,
+        "forecasts": 102,
+        "certified:material-detached": 22,
+        "certified:observed-nondetachment": 60,
+        "unknown": 6,
+        "certified:custody-acquired": 14
+      },
+      "all": {
+        "n": 96,
+        "baseline": {
+          "loss": 0.6075744638739554,
+          "brier": 0.355575304761621
+        },
+        "adaptive": {
+          "loss": 0.6242516050156882,
+          "brier": 0.3700055505780704
+        },
+        "fixed": {
+          "loss": 0.6307582272221625,
+          "brier": 0.37580337726888624
+        }
+      },
+      "partial": {
+        "n": 54,
+        "baseline": {
+          "loss": 0.5060208325377944,
+          "brier": 0.27812334500251357
+        },
+        "adaptive": {
+          "loss": 0.5356690834564299,
+          "brier": 0.30377711534286794
+        }
+      }
+    },
+    {
+      "dir": "native-lifetime",
+      "i": 1,
+      "file": "long-shadow-1.json",
+      "group": "long-shadow",
+      "inputHash": "03a04e01b1fcc944c57ba1bb5d4322be38866e980229ba60d5712ed1f038f05e",
+      "stats": {
+        "contacts": 167,
+        "inspection": 57,
+        "forecasts": 110,
+        "certified:observed-nondetachment": 55,
+        "certified:material-detached": 19,
+        "unknown": 16,
+        "certified:custody-acquired": 20
+      },
+      "all": {
+        "n": 94,
+        "baseline": {
+          "loss": 0.5686595719222091,
+          "brier": 0.31724683382400415
+        },
+        "adaptive": {
+          "loss": 0.5883081963091915,
+          "brier": 0.3338159558209676
+        },
+        "fixed": {
+          "loss": 0.6027528779236657,
+          "brier": 0.3463019557795897
+        }
+      },
+      "partial": {
+        "n": 55,
+        "baseline": {
+          "loss": 0.4758343682520612,
+          "brier": 0.2571406544237121
+        },
+        "adaptive": {
+          "loss": 0.5094156535679943,
+          "brier": 0.2854587902003408
+        }
+      }
+    },
+    {
+      "dir": "native-lifetime",
+      "i": 1,
+      "file": "long-active-1.json",
+      "group": "long-active",
+      "inputHash": "def67a5d25cfd486e843b2d15e34af5eba9affebd8be54d3be136d098db36301",
+      "stats": {
+        "contacts": 173,
+        "inspection": 53,
+        "forecasts": 120,
+        "certified:observed-nondetachment": 73,
+        "certified:material-detached": 17,
+        "unknown": 8,
+        "certified:custody-acquired": 22
+      },
+      "all": {
+        "n": 112,
+        "baseline": {
+          "loss": 0.5186240115718813,
+          "brier": 0.2875593193806335
+        },
+        "adaptive": {
+          "loss": 0.5353973575367982,
+          "brier": 0.3015879044142384
+        },
+        "fixed": {
+          "loss": 0.5482828653114332,
+          "brier": 0.3123074180428048
+        }
+      },
+      "partial": {
+        "n": 66,
+        "baseline": {
+          "loss": 0.4136091613037998,
+          "brier": 0.2161000573042282
+        },
+        "adaptive": {
+          "loss": 0.44207302112305313,
+          "brier": 0.2399061409976187
+        }
+      }
+    }
+  ],
+  "predictionHash": "02889e748f21b55f83c9973ab4b38ab070137112034c3fa2038bf97ecda9baaa",
+  "fullCompactSha256": "d5759cc9d2c897e73d41a038f2321c3073289aa51f3e9fd680cdffa5cf90d240"
+}

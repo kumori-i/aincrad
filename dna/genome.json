@@ -339,6 +339,30 @@
       "scope": "Blank individual research assembly; one bounded, provenance-separated recurrent chooser with authored precedence, not a native save or production genome executor."
     },
     {
+      "id": "feature-prediction",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/feature-predictor.mjs",
+        "docs/research/bottom-up-2026-12-31-feature-prediction/appearance-port.mjs"
+      ],
+      "requires": [
+        "senses",
+        "experience"
+      ],
+      "capabilities": [
+        "feature-level-generalization"
+      ],
+      "entry": "dna/experimental/feature-predictor.mjs",
+      "factory": "createFeaturePredictor",
+      "parameters": {
+        "priorMass": 3,
+        "calibrationLimit": 64,
+        "maxFeatures": 8,
+        "logWeightCap": 4
+      },
+      "scope": "Negative diagnostic of learned reliability for partial feature resemblance; existing predictor stays preferred. Not used by recurrent lifetime or native defaults."
+    },
+    {
       "id": "affective-regulation",
       "status": "planned",
       "implementation": [],
