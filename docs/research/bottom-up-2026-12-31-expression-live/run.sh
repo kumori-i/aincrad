@@ -151,3 +151,5 @@ sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 node guards-temporal.mjs
 node expression-live-run.mjs 0 unified-shadow unified 480
 node audit-expression-live.mjs
+cmp expression-live-results.json "$here/expression-live-results.json"
+cmp expression-temporal.mjs "$repo/dna/experimental/expression-temporal.mjs"

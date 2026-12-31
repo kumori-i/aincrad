@@ -670,7 +670,8 @@
       "implementation": [
         "dna/experimental/expression-pose.mjs",
         "dna/experimental/expression-association.mjs",
-        "docs/research/bottom-up-2026-12-31-expression-observation/audit-expression.mjs"
+        "docs/research/bottom-up-2026-12-31-expression-observation/audit-expression.mjs",
+        "docs/research/bottom-up-2026-12-31-expression-live/native-expression-port.mjs"
       ],
       "requires": [
         "body",
@@ -690,7 +691,7 @@
         "minOwnRelief": 2,
         "minOwnConcern": 2
       },
-      "scope": "Authored body-relative numerical pose projection plus individual own proprioceptive calibration and uncertain visible peer match. One controlled read-only native trajectory, no supplied private peer label, no live expression rendering, choice effect, subjective feeling or independent generalization."
+      "scope": "Body-relative numerical pose projection and private proprioceptive calibration; live 480s native opt-in replay exactly matches previous read-only recognition and ordinary behavior. No rendered body, choice effect, subjective feeling or independent generalization."
     },
     {
       "id": "open-set-motion-calibration",
@@ -709,6 +710,32 @@
       "entry": "dna/experimental/own-motion-calibration.mjs",
       "factory": "calibrateOwnMotion",
       "scope": "Optional uncertainty filter for a tentative motion recognition, requiring prior distinct own witnessed variation. Caller provides scoped personally acquired memory. Read-only exploratory and secondary native evidence; no native decision effect or default activation."
+    },
+    {
+      "id": "social-temporal-hypothesis",
+      "status": "experimental-opt-in",
+      "implementation": [
+        "dna/experimental/expression-temporal.mjs",
+        "docs/research/bottom-up-2026-12-31-expression-live/native-expression-port.mjs"
+      ],
+      "requires": [
+        "body",
+        "senses",
+        "experience"
+      ],
+      "capabilities": [
+        "social-temporal-hypothesis"
+      ],
+      "entry": "dna/experimental/expression-temporal.mjs",
+      "factory": "createExpressionTemporal",
+      "parameters": {
+        "ownLimit": 32,
+        "witnessLimit": 64,
+        "minOwnSources": 2,
+        "minTolerance": 2,
+        "relativeTolerance": 0.1
+      },
+      "scope": "Private prior own experienced bodily-consequence delays and locally witnessed peer actions can support one tentative timing hypothesis or explicit abstention. A native live calibration had two plausible sources and abstained. No private peer body labels, social action, causation, subjective empathy, or default installation."
     },
     {
       "id": "developmental-neural-system",

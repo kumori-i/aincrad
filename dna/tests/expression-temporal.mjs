@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {createExpressionTemporal as make} from '../experimental.mjs';
+const s={actor:'a',session:'cap',epoch:0,scene:'v'},m=make(s,(_,r)=>r),r=(id,source,sample,at)=>({...s,ingestionId:id,sourceTarget:source,sampledAt:sample,recognizedAt:at,effect:'discomfort',pain:'aching'});
+const q={...s,peer:'b',at:200,category:'bodilyConcern',provenance:'tentative-own-pose-match'};
+a.equal(m.infer(q).reason,'insufficient-own-delay');a(m.rememberOwn(r('i1','s1',10,80)));a.equal(m.infer(q).reason,'insufficient-own-delay');
+a(m.rememberOwn(r('i2','s2',20,90)));a.equal(m.infer(q).reason,'no-matching-visible-source');
+a(m.witness({...s,peer:'b',sourceTarget:'o1',sourceCue:'soft',at:130}));a.equal(m.infer(q).reason,'tentative-temporal-source');a.equal(m.infer(q).guaranteed,false);a.equal(m.infer(q).candidate.sourceTarget,'o1');
+a(m.witness({...s,peer:'b',sourceTarget:'o2',sourceCue:'rough',at:135}));a.equal(m.infer(q).reason,'ambiguous-visible-source');a.equal(m.infer(q).candidates.length,2);
+for(const patch of [{actor:'b'},{session:'x'},{epoch:1},{scene:'w'},{peer:'a'},{category:'bodilyRelief'},{provenance:'known-peer-label'}])a.equal(m.infer({...q,...patch}).reason,'scope-or-not-concern');
+a.equal(m.rememberOwn(r('i2','s2',21,91)),null);a.equal(m.witness({...s,peer:'b',sourceTarget:'o3',sourceCue:'soft',at:120}),null);
+m.close();a.equal(m.infer(q).reason,'scope-or-not-concern');a.equal(m.inspect().records.length,0);
+console.log('Own delayed consequence, distinct sources, blank calibration, witnessed timing, unknown/ambiguous alternatives, temporal scope and retirement guards passed');
