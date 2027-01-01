@@ -59,3 +59,5 @@ different currently visible objects after recovery. Prior
 behavior exactly reproduced; no post-recovery decision was
 allowed in that fixture. The continued-life forecast test
 is separate. No save or default change.
+
+[Continued-life diagnostic](../docs/research/bottom-up-2027-01-01-integrated-native-genome/lifetime-continuation/RESULT.md): 132 validation checks, 123 post-recovery ordinary decisions, seven scored historical forecasts (four improve, three equal). The portable package code is unchanged from the second full regression.

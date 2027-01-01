@@ -1,0 +1,700 @@
+{
+  "checks": 132,
+  "fields": 30,
+  "prefixHash": "96757f4267dcbf77eda8567e07a5922f6ec1ea94fd2037efe89eb83155199e9a",
+  "stats": {
+    "post-recovery-forecast": 32,
+    "historical-own-evidence": 11,
+    "improved": 4,
+    "no-matching-history": 8,
+    "equal": 3,
+    "historical-unknown": 4,
+    "current-experience-present": 13
+  },
+  "averages": {
+    "current": 0.16420634920634922,
+    "historical": 0.09662455458373828
+  },
+  "qualified": [
+    {
+      "t": 14850,
+      "actor": "aster",
+      "query": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 3,
+        "sequence": 82,
+        "scene": "valley",
+        "target": "object:654",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "at": 247.5000000000891,
+        "life": "fixture-body:aster"
+      },
+      "prior": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.7142857142857143
+      ],
+      "current": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effect": "observed-nondetachment",
+      "evidence": [
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:162",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 30,
+          "at": 40.91666666666563
+        },
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:653",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 82,
+          "at": 93.76666666666263
+        },
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:651",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 107,
+          "at": 125.16666666666084
+        },
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:652",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 149,
+          "at": 195.56666666671444
+        }
+      ],
+      "score": {
+        "current": 0.22222222222222224,
+        "historical": 0.04081632653061224
+      }
+    },
+    {
+      "t": 15571,
+      "actor": "aster",
+      "query": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 3,
+        "sequence": 88,
+        "scene": "valley",
+        "target": "object:656",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "strike",
+        "at": 259.5166666667593,
+        "life": "fixture-body:aster"
+      },
+      "prior": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "current": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "effect": "observed-nondetachment",
+      "evidence": [
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:163",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 10,
+          "at": 10.900000000000121
+        }
+      ],
+      "score": {
+        "current": 0.125,
+        "historical": 0.125
+      }
+    },
+    {
+      "t": 16489,
+      "actor": "mira",
+      "query": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 3,
+        "sequence": 80,
+        "scene": "valley",
+        "target": "object:726",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "at": 274.8166666667454,
+        "life": "fixture-body:mira"
+      },
+      "prior": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "current": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effect": "observed-nondetachment",
+      "evidence": [
+        {
+          "actor": "mira",
+          "life": "fixture-body:mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:728",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 154,
+          "at": 227.01666666673947
+        }
+      ],
+      "score": {
+        "current": 0.22222222222222224,
+        "historical": 0.125
+      }
+    },
+    {
+      "t": 16830,
+      "actor": "mira",
+      "query": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 3,
+        "sequence": 82,
+        "scene": "valley",
+        "target": "object:728",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "pull",
+        "at": 280.50000000007356,
+        "life": "fixture-body:mira"
+      },
+      "prior": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "current": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effect": "observed-nondetachment",
+      "evidence": [
+        {
+          "actor": "mira",
+          "life": "fixture-body:mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "pull",
+          "effect": "observed-nondetachment",
+          "event": 86,
+          "at": 132.59999999999766
+        }
+      ],
+      "score": {
+        "current": 0.22222222222222224,
+        "historical": 0.125
+      }
+    },
+    {
+      "t": 17289,
+      "actor": "aster",
+      "query": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 3,
+        "sequence": 96,
+        "scene": "valley",
+        "target": "object:729",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "at": 288.1500000000666,
+        "life": "fixture-body:aster"
+      },
+      "prior": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "current": [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "effect": "observed-nondetachment",
+      "evidence": [
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:722",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 17,
+          "at": 23.549999999999944
+        },
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 113,
+          "at": 136.800000000001
+        },
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:724",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "effect": "observed-nondetachment",
+          "event": 127,
+          "at": 167.06666666669176
+        }
+      ],
+      "score": {
+        "current": 0.05555555555555556,
+        "historical": 0.05555555555555556
+      }
+    },
+    {
+      "t": 19021,
+      "actor": "mira",
+      "query": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 3,
+        "sequence": 95,
+        "scene": "valley",
+        "target": "object:728",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "grasp",
+        "at": 317.016666666707,
+        "life": "fixture-body:mira"
+      },
+      "prior": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "current": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "effect": "custody-acquired",
+      "evidence": [
+        {
+          "actor": "mira",
+          "life": "fixture-body:mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 102,
+          "at": 153.13333333334734
+        }
+      ],
+      "score": {
+        "current": 0.22222222222222224,
+        "historical": 0.125
+      }
+    },
+    {
+      "t": 19836,
+      "actor": "aster",
+      "query": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 3,
+        "sequence": 112,
+        "scene": "valley",
+        "target": "object:729",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 330.600000000028,
+        "life": "fixture-body:aster"
+      },
+      "prior": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "current": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "effect": "custody-acquired",
+      "evidence": [
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 109,
+          "at": 128.3333333333276
+        },
+        {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:724",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 137,
+          "at": 177.28333333336656
+        }
+      ],
+      "score": {
+        "current": 0.08000000000000002,
+        "historical": 0.08000000000000002
+      }
+    }
+  ],
+  "boundary": [
+    {
+      "t": 14400,
+      "actor": "aster",
+      "kind": "collapse",
+      "scope": {
+        "actor": "aster",
+        "life": "fixture-body:aster",
+        "session": "capture-1",
+        "epoch": 1,
+        "scene": "valley",
+        "state": "collapsed"
+      },
+      "event": {
+        "id": 188,
+        "at": 240.00000000008313,
+        "type": "collapse",
+        "details": {
+          "collapseId": 1,
+          "position": {
+            "x": 3040.075370833984,
+            "y": -1682.534332411572
+          },
+          "scene": "valley",
+          "verifiedCause": "controlled lifetime continuation fixture",
+          "hydration": 99.99908424908425,
+          "nourishment": 53.33333333337179,
+          "thermal": {
+            "hot": 0,
+            "cold": 0,
+            "wetness": 0
+          },
+          "reason": "controlled lifetime continuation fixture"
+        }
+      },
+      "memory": {
+        "records": 31,
+        "evictions": 0,
+        "transitions": 1
+      }
+    },
+    {
+      "t": 14400,
+      "actor": "aster",
+      "kind": "rescue",
+      "scope": {
+        "actor": "aster",
+        "life": "fixture-body:aster",
+        "session": "capture-1",
+        "epoch": 2,
+        "scene": "valley",
+        "state": "recovering"
+      },
+      "event": {
+        "id": 189,
+        "at": 240.00000000008313,
+        "type": "rescue",
+        "details": {
+          "collapseId": 1,
+          "cause": "controlled lifetime continuation fixture",
+          "hydrationGain": 0.0009157509157518007,
+          "nourishmentGain": 0,
+          "healthGain": 65,
+          "thermalRelief": 0,
+          "provenance": "divine",
+          "position": {
+            "x": 3040.075370833984,
+            "y": -1682.534332411572
+          },
+          "scene": "valley",
+          "verified": "Partial bodily relief was received during recovery, without gathering supplies.",
+          "observedAttribution": "A warmth and a benevolent presence; divine attribution is an interpretation, not a witnessed human action."
+        }
+      },
+      "memory": {
+        "records": 31,
+        "evictions": 0,
+        "transitions": 2
+      }
+    },
+    {
+      "t": 14400,
+      "actor": "mira",
+      "kind": "collapse",
+      "scope": {
+        "actor": "mira",
+        "life": "fixture-body:mira",
+        "session": "capture-2",
+        "epoch": 1,
+        "scene": "valley",
+        "state": "collapsed"
+      },
+      "event": {
+        "id": 162,
+        "at": 240.00000000008313,
+        "type": "collapse",
+        "details": {
+          "collapseId": 1,
+          "position": {
+            "x": 2649.7262333711265,
+            "y": -2753.069760912499
+          },
+          "scene": "valley",
+          "verifiedCause": "controlled lifetime continuation fixture",
+          "hydration": 92.52999919616461,
+          "nourishment": 95.55555555559403,
+          "thermal": {
+            "hot": 0,
+            "cold": 0,
+            "wetness": 94.08133333333238
+          },
+          "reason": "controlled lifetime continuation fixture"
+        }
+      },
+      "memory": {
+        "records": 19,
+        "evictions": 0,
+        "transitions": 1
+      }
+    },
+    {
+      "t": 14400,
+      "actor": "mira",
+      "kind": "rescue",
+      "scope": {
+        "actor": "mira",
+        "life": "fixture-body:mira",
+        "session": "capture-2",
+        "epoch": 2,
+        "scene": "valley",
+        "state": "recovering"
+      },
+      "event": {
+        "id": 163,
+        "at": 240.00000000008313,
+        "type": "rescue",
+        "details": {
+          "collapseId": 1,
+          "cause": "controlled lifetime continuation fixture",
+          "hydrationGain": 7.47000080383539,
+          "nourishmentGain": 0,
+          "healthGain": 65,
+          "thermalRelief": 0,
+          "provenance": "divine",
+          "position": {
+            "x": 2649.7262333711265,
+            "y": -2753.069760912499
+          },
+          "scene": "valley",
+          "verified": "Partial bodily relief was received during recovery, without gathering supplies.",
+          "observedAttribution": "A warmth and a benevolent presence; divine attribution is an interpretation, not a witnessed human action."
+        }
+      },
+      "memory": {
+        "records": 19,
+        "evictions": 0,
+        "transitions": 2
+      }
+    },
+    {
+      "t": 14850,
+      "actor": "aster",
+      "kind": "recovery",
+      "scope": {
+        "actor": "aster",
+        "life": "fixture-body:aster",
+        "session": "capture-1",
+        "epoch": 3,
+        "scene": "valley",
+        "state": "awake"
+      },
+      "event": {
+        "id": 191,
+        "at": 247.5000000000891,
+        "type": "recovery",
+        "details": {
+          "collapseId": 1,
+          "identity": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "hurting",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      },
+      "memory": {
+        "records": 31,
+        "evictions": 0,
+        "transitions": 3
+      }
+    },
+    {
+      "t": 14850,
+      "actor": "mira",
+      "kind": "recovery",
+      "scope": {
+        "actor": "mira",
+        "life": "fixture-body:mira",
+        "session": "capture-2",
+        "epoch": 3,
+        "scene": "valley",
+        "state": "awake"
+      },
+      "event": {
+        "id": 165,
+        "at": 247.5000000000891,
+        "type": "recovery",
+        "details": {
+          "collapseId": 1,
+          "identity": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "hurting",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      },
+      "memory": {
+        "records": 19,
+        "evictions": 0,
+        "transitions": 3
+      }
+    }
+  ],
+  "lifeStats": {
+    "aster": {
+      "scope": {
+        "actor": "aster",
+        "life": "fixture-body:aster",
+        "session": "capture-1",
+        "epoch": 3,
+        "scene": "valley",
+        "state": "awake"
+      },
+      "stats": {
+        "records": 43,
+        "evictions": 0,
+        "transitions": 3
+      }
+    },
+    "mira": {
+      "scope": {
+        "actor": "mira",
+        "life": "fixture-body:mira",
+        "session": "capture-2",
+        "epoch": 3,
+        "scene": "valley",
+        "state": "awake"
+      },
+      "stats": {
+        "records": 21,
+        "evictions": 0,
+        "transitions": 3
+      }
+    }
+  },
+  "postDecisions": 123,
+  "postContacts": 50
+}

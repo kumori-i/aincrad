@@ -396,3 +396,16 @@ sha256sum -c freeze.sha256
 (cd fresh;node lifetime-boundary-run.mjs 3 unified-shadow fresh 240 shadow)
 node audit-boundary.mjs
 cmp boundary-audit-results.json "$lifetimeBoundary/boundary-audit-results.json"
+
+lifetimeContinuation="$integrated/lifetime-continuation"
+mkdir "$lab/native-lifetime-continuation"
+cd "$lab/native-lifetime-continuation"
+mkdir fresh
+cp ../native-lifetime-boundary/fresh/*.mjs ../native-lifetime-boundary/fresh/fresh-panel.json fresh/
+cp -aL ../native-lifetime-boundary/fresh/source fresh/source
+cp "$lifetimeContinuation/"{PROTOCOL.md,freeze.sha256,audit-continuation.mjs} .
+cp "$lifetimeContinuation/lifetime-continuation-run.mjs" fresh/
+sha256sum -c freeze.sha256
+(cd fresh;node lifetime-continuation-run.mjs 3 unified-shadow fresh 480 shadow)
+node audit-continuation.mjs
+cmp continuation-audit-results.json "$lifetimeContinuation/continuation-audit-results.json"
