@@ -1,0 +1,269 @@
+{
+  "checks": 88,
+  "gate": {
+    "i": 1,
+    "t": 16546,
+    "actor": "aster",
+    "base": {
+      "type": "catch",
+      "targetId": "object:374"
+    },
+    "offer": {
+      "type": "grasp",
+      "targetId": "object:374"
+    },
+    "proposal": {
+      "reason": "eligible",
+      "index": 1,
+      "gap": 1.4390382305718958,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:374"
+        },
+        "score": 8.320973027963191,
+        "origin": null
+      },
+      "admission": {
+        "admitted": 3,
+        "denied": 0,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:613",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "grasp",
+            "sequence": 12,
+            "at": 35.11666666666596,
+            "effect": "admitted"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:612",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "grasp",
+            "sequence": 29,
+            "at": 81.19999999999668,
+            "effect": "admitted"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:614",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "grasp",
+            "sequence": 68,
+            "at": 189.7833333333765,
+            "effect": "admitted"
+          }
+        ],
+        "defer": false
+      },
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:374"
+        },
+        "score": 9.760011258535087,
+        "origin": null
+      },
+      "baseAdmission": {
+        "admitted": 0,
+        "denied": 3,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:613",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "catch",
+            "sequence": 9,
+            "at": 28.916666666666305,
+            "effect": "no-work-refused"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:612",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "catch",
+            "sequence": 28,
+            "at": 80.53333333333005,
+            "effect": "no-work-refused"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:614",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "catch",
+            "sequence": 74,
+            "at": 210.08333333339266,
+            "effect": "no-work-refused"
+          }
+        ],
+        "defer": true
+      }
+    },
+    "ordinaryAdmission": "no-work-refused"
+  },
+  "first": {
+    "active": {
+      "admission": "admitted",
+      "receipt": {
+        "t": 16546,
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:374",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motion": "still",
+        "motor": "grasp",
+        "sequence": 100,
+        "at": 275.7666666667445,
+        "effect": "admitted"
+      },
+      "dispatchCode": "ACTION_STARTED",
+      "physical": "observed-nondetachment",
+      "paid": 2.2960720972127295,
+      "code": "object_still_attached",
+      "proof": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 100,
+        "scene": "valley",
+        "target": "object:374",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 278.06666666674244,
+        "event": 227,
+        "startedAt": 275.7666666667445,
+        "paid": 2.2960720972127295,
+        "effect": "observed-nondetachment"
+      }
+    },
+    "withheld": {
+      "admission": "no-work-refused",
+      "receipt": {
+        "t": 16546,
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:374",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motion": "still",
+        "motor": "catch",
+        "sequence": 100,
+        "at": 275.7666666667445,
+        "effect": "no-work-refused"
+      },
+      "dispatchCode": "fish_unavailable",
+      "physical": "unknown",
+      "paid": 0,
+      "code": "fish_unavailable",
+      "proof": null
+    },
+    "ordinary": {
+      "admission": "no-work-refused",
+      "receipt": null,
+      "dispatchCode": "fish_unavailable",
+      "physical": "unknown",
+      "paid": 0,
+      "code": "fish_unavailable",
+      "proof": null
+    }
+  },
+  "firstPositive": {
+    "active": {
+      "t": 16724,
+      "endTick": 16990,
+      "effect": "material-detached",
+      "at": 283.1666666667378
+    },
+    "withheld": {
+      "t": 16764,
+      "endTick": 17030,
+      "effect": "material-detached",
+      "at": 283.83333333340386
+    },
+    "ordinary": {
+      "t": 16764,
+      "endTick": 17030,
+      "effect": "material-detached",
+      "at": 283.83333333340386
+    }
+  },
+  "prefix": {
+    "decisions": "69b287a6f34290ee37e20fdea07fc7c4fbbe99ae1e31c138678a7a1822345bf7",
+    "rows": "1e340b8d4a3d1e7a5e484f1b01d25e119908b6a2b1401b1cb0706e8dc421dc0e",
+    "frames": "ea20e828651e4971474b203572a498245ceae1c409b2164dbf01f565e1140dbc",
+    "menus": "dfc8822d1747fd45b0859cf28494670b302028688ef10626633079d2819e81ef",
+    "forecasts": "4c8407805900095d4093bb3b7113d89a4a1dde27443dedf7bf6b2eefb5d9fc8c",
+    "contacts": "5f989bf2533d90f2f2c9ff91d583cf7ecbd08b8779a1aec94872cde7a12ce094",
+    "bodySamples": "1cbf3d9164bebf4beb189cfd7f218cab0bc9a726579fe812a59f978bcd35b612",
+    "chainReceipts": "5a569318457cd4aca28038a73814e034aad505aa473289d05ba9737b3ef6cffe",
+    "agencyOnsets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "agencyOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "accepted": "bea11bd6f862cafff1b8e9e3ce5c3e9a4b24d5bcff5ac3a8ff2e72b02d231b55",
+    "socialPredictions": "ee074a1a25fe48cc73d979f4629c0514be4142b0bbf596780b6bb9d44bddaa07",
+    "archiveForecasts": "96f2e2af7bbe334523db30bfc152f53b743914a476095d71c3b82b8c27c36295",
+    "radialFull": "99b721ee1696faee2c4a0953c1d1770354b89092c726b44891cd3009f538c4e7",
+    "radialPrefix": "a8c9de6e0603152f532bb15bc8e5436d4b75f863854cb7948046034553ee5961",
+    "expressionObservations": "4c7c4c258a9e8ee38308d3229dc05e9ff0dd5dc2ecd708a0f2501eba42f718cb",
+    "expressionCalibrations": "c553eb12ccae4d64a52682b6710bc1f91bf6d39be284c1f1d4c100fce926a626",
+    "waterFeedback": "056c8ab59f6a9d7d7e5b7c2d17ed647a318fbffb3410878ac72542387e5e55f9",
+    "waterEndpoints": "dcc6a53544b96cac000bd3fd789b04affbfbe9b73d48a96113bcaa376f5e2c3a",
+    "menuBodies": "9c60a82dd0a88fba41b0b47c703980fc4229f7a262c25541fbd8ed70495a4a94",
+    "stateHypotheses": "36482dd6c2c0a74783af0e36e0b717f24803568fdf1be7cfce8b4c5b6a35bb75"
+  },
+  "activeOfferCount": 7,
+  "learnedAdmission": {
+    "active": {
+      "aster": {
+        "records": 47,
+        "evictions": 0,
+        "lastSequence": 138
+      },
+      "mira": {
+        "records": 55,
+        "evictions": 0,
+        "lastSequence": 146
+      }
+    },
+    "withheld": {
+      "aster": {
+        "records": 51,
+        "evictions": 0,
+        "lastSequence": 149
+      },
+      "mira": {
+        "records": 48,
+        "evictions": 0,
+        "lastSequence": 139
+      }
+    }
+  }
+}

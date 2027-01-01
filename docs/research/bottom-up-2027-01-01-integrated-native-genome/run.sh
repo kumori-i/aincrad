@@ -451,4 +451,7 @@ cp admission-memory.mjs native-admission-port.mjs admission-opportunity.mjs fres
 patch --batch fresh/source/src/discovery.js <admission-discovery.patch
 patch --batch fresh/source/src/controller.js <admission-controller.patch
 sha256sum -c causal-freeze.sha256
-# Active admission protocol frozen; no active result yet.
+(cd fresh;node admission-live-run.mjs 1 admission-withheld fresh 420 shadow)
+(cd fresh;node admission-live-run.mjs 1 admission-active fresh 420 shadow)
+node audit-admission-causal.mjs
+cmp admission-causal-results.json "$admission/admission-causal-results.json"
