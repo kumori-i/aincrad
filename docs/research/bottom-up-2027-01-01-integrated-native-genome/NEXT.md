@@ -374,3 +374,36 @@ in main/new native research; any future world complexity requires
 general physically grounded affordances, conservation, no prescribed
 food/motor reward and no staged placements. User prefers native
 core genome, not specialized movement host.
+
+**Superseding route direction**: the proposed active frontier-vs-object
+route comparison is NOT warranted. Every candidate at 756s was already
+tried and shorter; changing goal/length would confound learned visible
+context. Fixed additional motor+requested-distance control (native
+visible endpoint distance, no hidden path), nonredundant strict route
+context improves 2.81% over distance in calibration, only 0.23% in
+fresh holdout; all 3/6 comparable new-source candidates fail
+preserve-intent/bounded-score criteria (zero final predictive gates).
+No rank, no activation, don't chase locomotion. Full source-only
+reconstruction of previous exact checkpoint 858779d... succeeded:
+49 lab directories, 2237 printed checksum OKs. Final distance audit
+source and compact evidence added afterward, exact raw replay.
+
+**Next direction**: focus on actual native multi-stage skill
+composition; earlier approach→acquire→sample temporal audit found 2
+paths but none with both prior distinct prerequisite experiences.
+Explore naturally occurring 3+ action chains and genuine opportunity
+awareness; test physical sensory affordances rather than write skills
+into DNA. Existing ordinary native plant pull gives held material;
+ordinary strike currently doesn't displace plant fruit. Dec23 branch
+research/bottom-up-learning-20261223 is an isolated authored
+alternate-verb loose-output lab, with staged second encounter, not
+native production. Consider research-only physically grounded loose
+detachment for existing apple_tree/bramble producer stocks (force
+contact, exact finite stock decrement, no auto-custody, material
+position physically valid, unchanged nutrition/specimen semantics,
+distinct resultObjectId, native paid receipt), alongside normal pull.
+This would allow natural strike→grasp→sample in ordinary unplaced
+habitats; not a prescribed food recipe. Require exact conservation,
+strict native validation, guards and comparison, learn from
+observations only. Do not modify main/saves; if not warranted,
+continue with ordinary natural multi-stage opportunities instead.

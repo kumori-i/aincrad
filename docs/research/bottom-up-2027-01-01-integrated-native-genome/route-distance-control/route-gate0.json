@@ -1,0 +1,256 @@
+{
+  "seed": 74195,
+  "tile": 80,
+  "variants": {
+    "all": {
+      "metrics": {
+        "n": 464,
+        "motor": 132.50697404645507,
+        "distance": 127.79487413273868,
+        "context": 100.36573729982723,
+        "contextCount": 328,
+        "contextDistance": 52.84715059644594,
+        "contextLoss": 25.418013763534553,
+        "better": 312,
+        "worse": 16,
+        "tied": 0
+      },
+      "byActor": {
+        "aster": {
+          "n": 304,
+          "motor": 64.13084676678427,
+          "distance": 58.01591463941429,
+          "context": 42.195319155351676,
+          "contextCount": 244,
+          "contextDistance": 28.309995792117576,
+          "contextLoss": 12.489400308054934,
+          "better": 237,
+          "worse": 7,
+          "tied": 0
+        },
+        "mira": {
+          "n": 160,
+          "motor": 68.37612727967078,
+          "distance": 69.77895949332435,
+          "context": 58.17041814447565,
+          "contextCount": 84,
+          "contextDistance": 24.537154804328374,
+          "contextLoss": 12.928613455479601,
+          "better": 75,
+          "worse": 9,
+          "tied": 0
+        }
+      },
+      "byDimension": {
+        "progress": {
+          "n": 116,
+          "motor": 50.30629254896473,
+          "distance": 48.21267993825544,
+          "context": 34.21817337560314,
+          "contextCount": 82,
+          "contextDistance": 21.313329227566342,
+          "contextLoss": 7.318822664914015,
+          "better": 82,
+          "worse": 0,
+          "tied": 0
+        },
+        "wetness": {
+          "n": 116,
+          "motor": 23.060625514565263,
+          "distance": 22.778821725395627,
+          "context": 22.876679082390922,
+          "contextCount": 82,
+          "contextDistance": 4.47240462738082,
+          "contextLoss": 4.570261984376117,
+          "better": 69,
+          "worse": 13,
+          "tied": 0
+        },
+        "effort": {
+          "n": 116,
+          "motor": 1.5057397341217713,
+          "distance": 1.1421071063179167,
+          "context": 1.099191344579381,
+          "contextCount": 82,
+          "contextDistance": 0.057431338234110126,
+          "contextLoss": 0.014515576495573926,
+          "better": 82,
+          "worse": 0,
+          "tied": 0
+        },
+        "traversal": {
+          "n": 116,
+          "motor": 57.634316248803266,
+          "distance": 55.66126536276966,
+          "context": 42.17169349725384,
+          "contextCount": 82,
+          "contextDistance": 27.003985403264686,
+          "contextLoss": 13.514413537748837,
+          "better": 79,
+          "worse": 3,
+          "tied": 0
+        }
+      }
+    },
+    "distinct": {
+      "metrics": {
+        "n": 464,
+        "motor": 233.16566597151802,
+        "distance": 241.0385861457533,
+        "context": 234.27289730304253,
+        "contextCount": 128,
+        "contextDistance": 31.389065078209217,
+        "contextLoss": 24.6233762354986,
+        "better": 102,
+        "worse": 26,
+        "tied": 0
+      },
+      "byActor": {
+        "aster": {
+          "n": 304,
+          "motor": 142.1266648163893,
+          "distance": 141.1807173976227,
+          "context": 134.82647046925945,
+          "contextCount": 108,
+          "contextDistance": 29.08687641723356,
+          "contextLoss": 22.732629488870362,
+          "better": 83,
+          "worse": 25,
+          "tied": 0
+        },
+        "mira": {
+          "n": 160,
+          "motor": 91.03900115512853,
+          "distance": 99.85786874812993,
+          "context": 99.44642683378251,
+          "contextCount": 20,
+          "contextDistance": 2.3021886609756557,
+          "contextLoss": 1.8907467466282353,
+          "better": 19,
+          "worse": 1,
+          "tied": 0
+        }
+      },
+      "byDimension": {
+        "progress": {
+          "n": 116,
+          "motor": 96.75502872810664,
+          "distance": 102.82367680001451,
+          "context": 98.44498437323978,
+          "contextCount": 32,
+          "contextDistance": 10.599859210488505,
+          "contextLoss": 6.221166783713749,
+          "better": 32,
+          "worse": 0,
+          "tied": 0
+        },
+        "wetness": {
+          "n": 116,
+          "motor": 28.858570261889092,
+          "distance": 27.66665197144842,
+          "context": 28.214161149639704,
+          "contextCount": 32,
+          "contextDistance": 3.704475596988004,
+          "contextLoss": 4.251984775179287,
+          "better": 6,
+          "worse": 26,
+          "tied": 0
+        },
+        "effort": {
+          "n": 116,
+          "motor": 2.2790714222916457,
+          "distance": 1.690537237940264,
+          "context": 1.6130042576627106,
+          "contextCount": 32,
+          "contextDistance": 0.10906890604920476,
+          "contextLoss": 0.031535925771651804,
+          "better": 32,
+          "worse": 0,
+          "tied": 0
+        },
+        "traversal": {
+          "n": 116,
+          "motor": 105.27299555923048,
+          "distance": 108.85772013634951,
+          "context": 106.00074752249986,
+          "contextCount": 32,
+          "contextDistance": 16.975661364683518,
+          "contextLoss": 14.118688750833934,
+          "better": 32,
+          "worse": 0,
+          "tied": 0
+        }
+      }
+    }
+  },
+  "menu": {
+    "distinct-alternatives": 26,
+    "unmatched-range": 22,
+    "comparable-new-origin": 3,
+    "preserve-intent-or-score": 3,
+    "no-new-visible-origin": 1
+  },
+  "comparisonMenus": [
+    {
+      "actor": "aster",
+      "at": 56.649999999998066,
+      "t": 3399,
+      "base": {
+        "type": "move",
+        "target": {
+          "x": -2160,
+          "y": -640
+        }
+      },
+      "alternative": {
+        "type": "move",
+        "target": {
+          "x": -2400,
+          "y": -720
+        }
+      },
+      "ratio": 1.00606111620971
+    },
+    {
+      "actor": "aster",
+      "at": 56.649999999998066,
+      "t": 3399,
+      "base": {
+        "type": "move",
+        "target": {
+          "x": -2160,
+          "y": -640
+        }
+      },
+      "alternative": {
+        "type": "move",
+        "target": {
+          "x": -2240,
+          "y": -640
+        }
+      },
+      "ratio": 0.8912514623090696
+    },
+    {
+      "actor": "mira",
+      "at": 98.11666666666238,
+      "t": 5887,
+      "base": {
+        "type": "move",
+        "target": {
+          "x": -2320,
+          "y": -720
+        }
+      },
+      "alternative": {
+        "type": "move",
+        "target": {
+          "x": -2080,
+          "y": -560
+        }
+      },
+      "ratio": 1.1039999459384287
+    }
+  ],
+  "checks": 2784
+}

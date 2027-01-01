@@ -1267,4 +1267,19 @@ replay cmp chain3.json "$chainAudit/chain3.json"
 replay node audit-chain.mjs body-context-body-cadence-0.json chain4.json
 replay cmp chain4.json "$chainAudit/chain4.json"
 
+distanceControl="$integrated/route-distance-control"
+(cd "$distanceControl";sha256sum -c freeze.sha256;sha256sum -c gate-freeze.sha256;sha256sum -c results.sha256)
+cd "$lab/native-embodied-route/fresh"
+cp "$distanceControl/"{audit-distance.mjs,audit-comparable-gate.mjs} .
+replay node audit-distance.mjs seeded-embodied-route-1.json route-records.json route-distance0.json
+replay cmp route-distance0.json "$distanceControl/route-distance0.json"
+replay node audit-comparable-gate.mjs seeded-embodied-route-1.json route-records.json route-gate0.json
+replay cmp route-gate0.json "$distanceControl/route-gate0.json"
+cd "$lab/native-embodied-route-holdout/fresh"
+cp "$distanceControl/"{audit-distance.mjs,audit-comparable-gate.mjs} .
+replay node audit-distance.mjs body-context-embodied-route-0.json route-records.json route-distance1.json
+replay cmp route-distance1.json "$distanceControl/route-distance1.json"
+replay node audit-comparable-gate.mjs body-context-embodied-route-0.json route-records.json route-gate1.json
+replay cmp route-gate1.json "$distanceControl/route-gate1.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

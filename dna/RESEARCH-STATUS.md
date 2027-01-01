@@ -83,3 +83,13 @@ coverage was worse than average control despite faster common detections;
 worsened all five. No rank or memory override. Pivot to physically
 grounded firsthand movement outcome vs actual visible context, not
 infer action consequences from temporal bodily changes.
+
+The native visible-route outcome study initially showed context
+prediction gains, but [distance-aware independent control](../docs/research/bottom-up-2027-01-01-integrated-native-genome/route-distance-control/RESULT.md)
+reduced strict holdout advantage over motor+distance to 0.23%; no
+bounded comparable choice qualified. Do not activate route ranking.
+[Ordinary three-stage audit](../docs/research/bottom-up-2027-01-01-integrated-native-genome/approach-acquire-sample/RESULT.md)
+identified two actual approach/acquire/sample paths with sustained
+body relief, but neither had evidence of both earlier distinct
+prerequisite skills. Next focus on independently composed useful
+procedures and naturally available physical affordances.
