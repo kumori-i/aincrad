@@ -1203,3 +1203,16 @@ same-individual second unfamiliar cue without requiring or staging
 an encounter. Keep no new social cause inference until reliability
 improves. Preserve negative/nulls, actual paid receipts and body
 safety; no default/main/save changes.
+
+## Jan1 16:06 UTC: frozen need-matched held choice and goal traces
+Fresh rich static geometry74213/74214 (shared visible recess vs open)
+full3600s matched active/withheld, same prior multi social sample active.
+One possible own need-matched held sample after all prior ranks abstain:
+actual distinct earlier bodily relief of inactive need for incumbent,
+actual distinct prior relief of current mild need for different held
+native sample option, no adverse/known success/active run override.
+22 guards, same prior body/near-tie protections. Two previous rich sites
+74211/74212 extended3600s shadow, all runs actual native goal/receipt
+snapshots for interruption, resumption and independently recognized
+feedback. No behavioral result yet. Clean previous reciprocal branch
+full source-only reconstruction passed.

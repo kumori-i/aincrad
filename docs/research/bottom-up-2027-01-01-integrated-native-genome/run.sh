@@ -2142,6 +2142,39 @@ cd hardened-replay
 replay node audit-sample-multi.mjs hardened-multi-results.json "../${files[0]}" "../${files[1]}" "../${files[2]}" "../${files[3]}" "../${files[4]}" "../${files[5]}"
 replay cmp hardened-multi-results.json ../multi-sample-results.json
 
+needJudgment="$integrated/need-judgment"
+mkdir -p "$lab/need-judgment-panel"
+cd "$lab/need-judgment-panel"
+cp "$lab/rich-social-panel-v1/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json} .
+cp "$integrated/rich-social-panel/rich-social-panel.json" prior-rich-social-panel.json
+cp "$integrated/rich-social-holdout/rich-social-holdout-panel.json" prior-rich-holdout-panel.json
+cp "$integrated/social-choice-holdout/social-choice-holdout-panel.json" prior-social-choice-panel.json
+cp "$integrated/social-sampling/fresh-holdout/sample-holdout-panel.json" prior-sample-holdout-panel.json
+cp "$integrated/thermal-recess/research-rock-recess.mjs" .
+cp -aL "$lab/rich-social-panel-v1/source" source
+cp "$needJudgment/"{select-need-judgment.mjs,need-panel-freeze.sha256} .
+node select-need-judgment.mjs
+sha256sum -c need-panel-freeze.sha256
+cmp need-judgment-panel.json "$needJudgment/need-judgment-panel.json"
+cmp need-judgment-selection.json "$needJudgment/need-judgment-selection.json"
+mkdir -p "$lab/need-judgment-v1/fresh"
+cd "$lab/need-judgment-v1/fresh"
+cp "$lab/social-sample-multi-v1/fresh/"*.mjs .
+cp -aL "$lab/social-sample-multi-v1/fresh/source" source
+cp "$needJudgment/"*.mjs "$needJudgment/"*.sha256 "$needJudgment/need-judgment-panel.json" .
+cp "$repo/dna/experimental/observed-sample-inquiry.mjs" .
+sha256sum -c need-judgment-run-freeze.sha256
+sha256sum -c need-audit-freeze.sha256
+node test-need-matched-held-sample.mjs
+node --check need-judgment-run.mjs
+mkdir -p "$lab/need-judgment-extension-v1/fresh"
+cd "$lab/need-judgment-extension-v1/fresh"
+cp "$lab/need-judgment-v1/fresh/"*.mjs "$lab/social-sample-holdout-v1/fresh/sample-holdout-panel.json" .
+cp -aL "$lab/need-judgment-v1/fresh/source" source
+cp "$needJudgment/need-extension-freeze.sha256" .
+sha256sum -c need-extension-freeze.sha256
+node --check need-judgment-extension-run.mjs
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"
