@@ -1,0 +1,14 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';
+const out=[];let checks=0;const eq=(x,y,k)=>{a.deepEqual(x,y,k);checks++},ok=x=>{a.ok(x);checks++},hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex'),same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+for(let i=3;i<process.argv.length;i+=2){const d=JSON.parse(fs.readFileSync(process.argv[i])),original=JSON.parse(fs.readFileSync(process.argv[i+1]));eq(d.site,original.site);eq(d.plannedSeconds,1800);eq(original.plannedSeconds,900);eq(d.proofDiagnostics.length,0);eq(d.ecologyValidation.accepted,true);const cut=54000,prefix={};
+ for(const f of ['decisions','rows','frames','menus','forecasts','contacts','bodySamples','peerRouteQueries','appraisalEvents','spatialQueries','noveltyQueries','sampleQueries','needQueries','thermalQueries','jointChoices','peerAppearanceSelections','waterFeedback','waterEndpoints','locationFrames','metabolicReceipts','digestiveTransfers','authenticBodyFeedback','chainReceipts','socialPredictions','archiveForecasts']){
+  ok(Array.isArray(d[f]));const pred=x=>Number.isFinite(x.t)&&x.t<cut&&(f!=='contacts'||x.endTick<cut),x=original[f].filter(pred);eq(d[f].filter(pred),x,f);prefix[f]={count:x.length,hash:hash(x)};
+ }
+ const mv=x=>x.entry?.t<cut&&Number.isFinite(x.endTick)&&x.endTick<cut;eq(d.moves.filter(mv),original.moves.filter(mv));prefix.moves={count:original.moves.filter(mv).length,hash:hash(original.moves.filter(mv))};
+ const memory=[];
+ for(const p of original.interventionLive){const x=d.interventionLive.find(y=>same(y.scope,p.scope));ok(x);const r=p.records.filter(z=>z.record.recognizedTick<cut),q=p.predictions.filter(z=>z.t<cut);eq(x.records.filter(z=>z.record.recognizedTick<cut),r);eq(x.predictions.filter(z=>z.t<cut),q);memory.push({actor:p.scope.actor,records:r.length,queries:q.length,recordHash:hash(r),queryHash:hash(q)});}
+ for(const p of original.observedChangeLive){const x=d.observedChangeLive.find(y=>same(y.scope,p.scope));ok(x);eq(x.witnesses.filter(z=>z.end<cut),p.witnesses.filter(z=>z.end<cut));eq(x.queries.filter(z=>z.t<cut),p.queries.filter(z=>z.t<cut));eq(x.training.filter(z=>z.recognizedTick<cut),p.training.filter(z=>z.recognizedTick<cut));}
+ for(const p of original.visibilityLive){const x=d.visibilityLive.find(y=>same(y.scope,p.scope));ok(x);eq(x.queries.filter(z=>z.t<cut),p.queries.filter(z=>z.t<cut));eq(x.training.filter(z=>z.recognizedTick<cut),p.training.filter(z=>z.recognizedTick<cut));}
+ out.push({seed:d.site.ecologySeed,originalSeconds:900,extensionSeconds:d.plannedSeconds,prefix,memory});
+}
+const result={checks,authority:false,out};fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks,out:out.map(x=>({seed:x.seed,originalSeconds:x.originalSeconds,extensionSeconds:x.extensionSeconds,fields:Object.keys(x.prefix).length,memory:x.memory}))}));
