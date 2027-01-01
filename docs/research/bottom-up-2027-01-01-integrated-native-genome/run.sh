@@ -993,6 +993,12 @@ cd "$lab/native-mature-ecology"
 ln -s ../native-repeated-source/fresh/source source
 cp "$mature/"{PROTOCOL.md,mature-world.mjs,freeze.sha256} .
 sha256sum -c freeze.sha256
+cp "$mature/"{SITE-PROTOCOL.md,select-mature.mjs,selection-freeze.sha256,fresh-birth-clock.mjs,test-birth-clock.mjs,birth-freeze.sha256} .
+cp ../native-repeated-source/{prior-starts.json,old-habitat-panel.json,seeded-panel.json,repeated-panel.json} .
+sha256sum -c selection-freeze.sha256
+sha256sum -c birth-freeze.sha256
+node test-birth-clock.mjs
 # Fixed whole-world natural maturation pending, no agents.
+# Site selection frozen before seeing any mature result.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

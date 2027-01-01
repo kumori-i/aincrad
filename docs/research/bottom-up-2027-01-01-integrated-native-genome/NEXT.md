@@ -209,7 +209,7 @@ raw parity hashes and all then-new portable module guards. New
 
 **Next**: [natural environmental maturity](mature-ecology/PROTOCOL.md),
 a fixed independently seeded aged world before human decisions
-to expose natural bodily consequence diversity. No learned food
+to expose natural bodily consequence diversity. [Site selection](mature-ecology/SITE-PROTOCOL.md) frozen before mature outcome; [blank birth-clock proof](mature-ecology/BIRTH-CLOCK.md) passed. No learned food
 label or prescribed adverse outcome.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
