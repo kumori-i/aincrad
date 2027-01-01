@@ -499,3 +499,9 @@ cp habitat-panel.json fresh/
 cp "$mixed/mixed-run.mjs" fresh/
 sha256sum -c runner-freeze.sha256
 # The two actual independent habitat simulations follow this frozen selection.
+cp "$mixed/"{MOTION-PROTOCOL.md,motion-continuity.mjs,audit-motion-continuity.mjs,motion-freeze.sha256,LOCAL-SENSE-PROTOCOL.md,local-sense-freeze.sha256,audit-local-sense.mjs,MOTION-EFFECTS-PROTOCOL.md,audit-motion-effects.mjs,effects-freeze.sha256,audit-habitat-social.mjs,audit-habitat-delayed.mjs,social-freeze.sha256} .
+cp "$mixed/local-sense-run.mjs" fresh/
+sha256sum -c motion-freeze.sha256;sha256sum -c local-sense-freeze.sha256;sha256sum -c effects-freeze.sha256;sha256sum -c social-freeze.sha256
+(cd fresh;node mixed-run.mjs 0 admission-withheld habitat 480 shadow)
+node audit-habitat.mjs;cmp habitat-results.json "$mixed/partial/habitat-site0-partial.json"
+node audit-habitat-social.mjs;cmp habitat-social-validation-results.json "$mixed/partial/site0-social-results.json"

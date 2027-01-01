@@ -1,0 +1,191 @@
+{
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "full-observed": 12,
+        "full:all:abstained": 4,
+        "full:directed:abstained": 4,
+        "full:all:correct": 8,
+        "full:directed:correct": 8,
+        "prefix-episode": 13,
+        "prefix:all:abstained": 78,
+        "first-prefix:all:abstained": 6,
+        "prefix:directed:abstained": 81,
+        "first-prefix:directed:abstained": 7,
+        "prefix:all:correct": 37,
+        "first-prefix:all:correct": 7,
+        "prefix:directed:correct": 34,
+        "first-prefix:directed:correct": 6,
+        "anticipation": 7,
+        "candidate-covered": 7,
+        "outcome:wrong": 2,
+        "outcome:abstained": 1,
+        "outcome:correct": 3,
+        "outcome-unqualified": 1,
+        "observed-corroborated": 1,
+        "observed-contradiction": 1
+      },
+      "metrics": {
+        "uniform": {
+          "n": 6,
+          "brier": 0.22222222222222224
+        },
+        "general": {
+          "n": 6,
+          "brier": 0.21217077137328758
+        },
+        "hierarchical": {
+          "n": 6,
+          "brier": 0.1400476291707159
+        }
+      },
+      "errors": [],
+      "anticipation": [
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "t": 5340,
+          "motor": "grasp",
+          "candidates": [
+            "object:722",
+            "object:723"
+          ],
+          "tentative": "observed-nondetachment",
+          "actual": "custody-acquired",
+          "actualMotor": "grasp",
+          "target": "object:722",
+          "status": "wrong"
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "t": 5595,
+          "motor": "grasp",
+          "candidates": [
+            "object:723"
+          ],
+          "tentative": "observed-nondetachment",
+          "actual": "custody-acquired",
+          "actualMotor": "grasp",
+          "target": "object:723",
+          "status": "wrong"
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "t": 5970,
+          "motor": "grasp",
+          "candidates": [
+            "object:533",
+            "object:725"
+          ],
+          "tentative": null,
+          "actual": "custody-acquired",
+          "actualMotor": "grasp",
+          "target": "object:725",
+          "status": "abstained"
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "t": 10140,
+          "motor": "grasp",
+          "candidates": [
+            "object:721"
+          ],
+          "tentative": "custody-acquired",
+          "actual": "custody-acquired",
+          "actualMotor": "grasp",
+          "target": "object:721",
+          "status": "correct"
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "t": 10530,
+          "motor": "pull",
+          "candidates": [
+            "object:728"
+          ],
+          "tentative": "observed-nondetachment",
+          "actual": "observed-nondetachment",
+          "actualMotor": "pull",
+          "target": "object:728",
+          "status": "correct"
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "t": 11160,
+          "motor": "pull",
+          "candidates": [
+            "object:726",
+            "object:728"
+          ],
+          "tentative": "observed-nondetachment",
+          "actual": "observed-nondetachment",
+          "actualMotor": "pull",
+          "target": "object:726",
+          "status": "correct"
+        }
+      ],
+      "observed": [
+        {
+          "r": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "id": 1,
+            "peer": "mira",
+            "source": "object:723",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "expected": "observed-nondetachment",
+            "queryT": 5595,
+            "queryAt": 93.24999999999599,
+            "disappearance": {
+              "t": 5610,
+              "at": 93.49999999999598,
+              "lastVisible": 5595,
+              "position": {
+                "x": -8680,
+                "y": -5200
+              }
+            },
+            "nonphysicalRefusals": [],
+            "t": 5610,
+            "at": 93.49999999999598,
+            "delayTicks": 0,
+            "effect": "custody-observed",
+            "provenance": "tentative-observation",
+            "uncertain": true,
+            "contradiction": true
+          },
+          "corroborated": true,
+          "truth": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "sequence": 31,
+            "scene": "valley",
+            "target": "object:723",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 93.29999999999599,
+            "event": 68,
+            "startedAt": 90.84999999999613,
+            "paid": 2.4451331025633034,
+            "effect": "custody-acquired"
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "pending"
+    }
+  ],
+  "checks": 31
+}

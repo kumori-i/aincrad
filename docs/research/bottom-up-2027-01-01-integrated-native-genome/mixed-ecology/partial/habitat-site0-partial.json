@@ -1,0 +1,407 @@
+{
+  "checks": 87,
+  "sites": [
+    {
+      "i": 0,
+      "status": "observed",
+      "decisions": 298,
+      "contacts": 155,
+      "counts": {
+        "optional:detach-reuse": 2,
+        "optional:predictive-curiosity": 5,
+        "optional:custody-reuse": 4,
+        "optional:persistence": 1,
+        "optional:admission-reuse": 2,
+        "admission-gate-ordinary:no-work-refused": 2,
+        "menus": 260,
+        "animal-visible-menu": 192,
+        "animal-within-reach-menu": 128,
+        "animal-contact-option-menu": 127,
+        "selected-animal-contact": 26,
+        "animal-motor:inspect_object": 7,
+        "animal-admission:admitted": 22,
+        "animal-physical:unknown": 11,
+        "animal-motor:grasp": 4,
+        "animal-physical:observed-nondetachment": 15,
+        "animal-motor:catch": 4,
+        "animal-admission:no-work-refused": 4,
+        "animal-motor:pull": 4,
+        "animal-motor:strike": 7,
+        "admission:admitted": 93,
+        "admission:no-work-refused": 21,
+        "appraisal:predictionSurprise": 96,
+        "appraisal:controlDiscrepancy": 7,
+        "appraisal:bodilyRelief": 5,
+        "body:water relief": 5,
+        "observed-social-contradiction": 1,
+        "physical:unknown": 59,
+        "physical:observed-nondetachment": 66,
+        "physical:material-detached": 15,
+        "physical:custody-acquired": 15,
+        "motion-proof:not-same-object-custody": 13,
+        "motion-proof:motion-observed-custody": 15
+      },
+      "distinctActorAnimalObservations": 4,
+      "animalMotionCounts": {
+        "still": 185,
+        "moving": 183
+      },
+      "examples": [
+        {
+          "actor": "mira",
+          "t": 149,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 295,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_resists_grasp",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 1478,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 1496,
+          "action": {
+            "type": "catch",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "no-work-refused",
+          "code": "fish_unavailable",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 1536,
+          "action": {
+            "type": "pull",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_resists_pull",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "t": 1870,
+          "action": {
+            "type": "strike",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 1937,
+          "action": {
+            "type": "strike",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 2207,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_resists_grasp",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 2549,
+          "action": {
+            "type": "pull",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_resists_pull",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 2963,
+          "action": {
+            "type": "catch",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "no-work-refused",
+          "code": "fish_unavailable",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 3629,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 3767,
+          "action": {
+            "type": "catch",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "no-work-refused",
+          "code": "fish_unavailable",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 3999,
+          "action": {
+            "type": "pull",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_resists_pull",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "t": 4367,
+          "action": {
+            "type": "strike",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "t": 4960,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_resists_grasp",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 9445,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 11855,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "mira",
+          "t": 12108,
+          "action": {
+            "type": "strike",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 13297,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "aster",
+          "t": 14675,
+          "action": {
+            "type": "strike",
+            "targetId": "object:537"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "moving",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 15971,
+          "action": {
+            "type": "catch",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "no-work-refused",
+          "code": "fish_unavailable",
+          "physical": "unknown"
+        },
+        {
+          "actor": "aster",
+          "t": 16011,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_resists_grasp",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 16179,
+          "action": {
+            "type": "strike",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 16408,
+          "action": {
+            "type": "pull",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_resists_pull",
+          "physical": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 16719,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "OBJECT_OBSERVED",
+          "physical": "unknown"
+        },
+        {
+          "actor": "aster",
+          "t": 16842,
+          "action": {
+            "type": "strike",
+            "targetId": "object:536"
+          },
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motion": "still",
+          "admission": "admitted",
+          "code": "object_recoiled",
+          "physical": "observed-nondetachment"
+        }
+      ],
+      "admissionStats": {
+        "aster": {
+          "records": 50,
+          "evictions": 0,
+          "lastSequence": 144
+        },
+        "mira": {
+          "records": 46,
+          "evictions": 0,
+          "lastSequence": 135
+        }
+      }
+    },
+    {
+      "i": 1,
+      "status": "pending"
+    }
+  ]
+}
