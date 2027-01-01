@@ -1,0 +1,82 @@
+{
+  "checks": 64,
+  "seed": 74200,
+  "seconds": 960,
+  "counts": {
+    "route-attempts": 24,
+    "reached": 15,
+    "route-source-no-longer-visible": 4,
+    "route-not-arrived": 5,
+    "actual-sustained": 39,
+    "no-reached-source-before-acquisition": 37,
+    "three-stage-path": 1,
+    "repeated-ingestion-same-acquisition": 1
+  },
+  "paths": [
+    {
+      "actor": "aster",
+      "route": {
+        "actor": "aster",
+        "epoch": 0,
+        "session": "capture-1",
+        "scene": "valley",
+        "at": 507.1166666665341,
+        "arrived": 508.2166666665331,
+        "source": "object:733",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "end": {
+          "x": -1919.9242950669732,
+          "y": 3917.5389898589174
+        },
+        "routeEvent": 412,
+        "t": 30427
+      },
+      "acquisition": {
+        "event": 437,
+        "motor": "grasp",
+        "source": "object:733",
+        "at": 527.6833333331821
+      },
+      "sample": {
+        "event": 439,
+        "output": "object:733",
+        "at": 530.5666666665128
+      },
+      "feedback": 576.0499999998048,
+      "priorBody": [
+        {
+          "source": "object:719",
+          "first": 69,
+          "recognized": 140.58333333333735
+        },
+        {
+          "source": "object:719",
+          "first": 69,
+          "recognized": 190.2000000000435
+        },
+        {
+          "source": "object:719",
+          "first": 69,
+          "recognized": 245.0000000000871
+        },
+        {
+          "source": "object:719",
+          "first": 69,
+          "recognized": 248.36666666675646
+        },
+        {
+          "source": "object:719",
+          "first": 69,
+          "recognized": 251.70000000009244
+        },
+        {
+          "source": "object:719",
+          "first": 69,
+          "recognized": 254.9833333334284
+        }
+      ],
+      "priorRoute": []
+    }
+  ],
+  "routeHash": "e516ed177a404c2c48fe2ec73080b355ecc895e19c953b25cd2b8a3cd44f3ec5"
+}

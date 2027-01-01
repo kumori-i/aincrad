@@ -1,0 +1,51 @@
+{
+  "checks": 61,
+  "seed": 74195,
+  "seconds": 1440,
+  "counts": {
+    "route-attempts": 13,
+    "reached": 6,
+    "route-source-no-longer-visible": 6,
+    "route-not-arrived": 1,
+    "actual-sustained": 47,
+    "no-reached-source-before-acquisition": 45,
+    "three-stage-path": 1,
+    "repeated-ingestion-same-acquisition": 1
+  },
+  "paths": [
+    {
+      "actor": "mira",
+      "route": {
+        "actor": "mira",
+        "epoch": 0,
+        "session": "capture-2",
+        "scene": "valley",
+        "at": 158.30000000001812,
+        "arrived": 161.60000000002074,
+        "source": "object:506",
+        "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "end": {
+          "x": -2399.997606835659,
+          "y": -717.4634697941347
+        },
+        "routeEvent": 125,
+        "t": 9498
+      },
+      "acquisition": {
+        "event": 151,
+        "motor": "pull",
+        "source": "object:506",
+        "at": 192.55000000004537
+      },
+      "sample": {
+        "event": 155,
+        "output": "object:722",
+        "at": 198.13333333338315
+      },
+      "feedback": 231.3000000000762,
+      "priorBody": [],
+      "priorRoute": []
+    }
+  ],
+  "routeHash": "b4bea5fde8ccc5ce038a77f2b9ed2a1f3db32575614514eabe68134bece425d6"
+}

@@ -339,3 +339,38 @@ records; full DNA regression exit 0, January 1 07:33 UTC. No
 directional/choice authority. Detailed route holdout source frozen
 before run; same prior 74200 ordinary scene, no resource/placement
 changes. Started 07:33.
+Independent 74200 route holdout finished, exact 48 baseline fields
+(after random UUID only), 61 qualified movement outcomes, 2285 checks.
+Context replicated gain 6.34% total, 6.59% nonredundant; strict route
+separation gain 6.00%, 6.34% nonredundant, both agents. 25 alternatives,
+7 dual supported, 4 strict comparisons all from ONE Aster menu
+(t45368, 756.133s; 3 unique targets). Current base predicted
+negligible .278/steady .662; dry alternative .059-.077/.812-.836
+from prior observations. Actual base ACTION_TIMEOUT/limited/wetter.
+No causal choice claim yet. Next matched active calibration test:
+general dynamic gate with ordinary optional understanding menu,
+bodyAllows, same move primitive, exact visible route cue and firsthand
+strict different origin/target support >=3 both, lower expected
+negligible progress >=.15 and higher steady >=.10, candidate existing
+currently visible feasible stationary nonempty origin, bounded native
+score gap <=1.5, preserve care/known successful path/intent authority,
+one bounded gate; not actor/time/target scripted, no hidden terrain
+or wetness valence. Verify actual paid/native progress and subsequent
+natural exploration vs unchanged matched control; calibration lead
+found retrospectively, independent fresh world required. If gate fails
+report, don't relax. No need to focus on movement forever.
+
+Separate 5-world temporal approach/acquire/sample audit: 101
+movement records, 56 reached qualified, 200 actual sustained body
+receipts; two distinct three-stage paths. Aster 74200 approached
+previously untouched loose fruit733, later grasped/sampled and
+sustained relief, with six earlier body feedbacks on one different
+similar-looking fruit but no prior matching route evidence. No case
+both prerequisite skills. This is not an authored or proven learned
+full sequence. Pivot after route calibration to multi-action
+composition and natural opportunities; earlier Dec23 alternate loose
+material release was an isolated authored lab rule, not implemented
+in main/new native research; any future world complexity requires
+general physically grounded affordances, conservation, no prescribed
+food/motor reward and no staged placements. User prefers native
+core genome, not specialized movement host.

@@ -1229,6 +1229,42 @@ replay node extract-routes.mjs seeded-embodied-route-1.json route-records.json
 replay node audit-gate.mjs seeded-embodied-route-1.json route-records.json route-curiosity-results.json
 replay cmp route-curiosity-results.json "$routeCuriosity/route-curiosity-results.json"
 (cd "$integrated/embodied-route-holdout";sha256sum -c freeze.sha256)
-# Independent embodied route holdout underway.
+routeHoldout="$integrated/embodied-route-holdout"
+(cd "$routeHoldout";sha256sum -c results.sha256)
+mkdir "$lab/native-embodied-route-holdout"
+cd "$lab/native-embodied-route-holdout"
+mkdir fresh
+cp ../native-body-context/fresh/*.mjs ../native-body-context/fresh/body-context-panel.json fresh/
+ln -s ../../native-repeated-source/fresh/source fresh/source
+cp "$embodiedRoute/visual-route.mjs" fresh/
+cp "$routeHoldout/"*.mjs fresh/
+cp "$routeCuriosity/audit-gate.mjs" fresh/
+cd fresh
+replay node holdout-run.mjs 0 admission-withheld body-context 960 shadow
+replay node audit-route.mjs body-context-embodied-route-0.json route-holdout-results.json
+replay cmp route-holdout-results.json "$routeHoldout/route-holdout-results.json"
+replay node audit-route-distinct.mjs body-context-embodied-route-0.json route-holdout-distinct.json
+replay cmp route-holdout-distinct.json "$routeHoldout/route-holdout-distinct.json"
+replay node audit-route-menu.mjs body-context-embodied-route-0.json route-holdout-menu.json
+replay cmp route-holdout-menu.json "$routeHoldout/route-holdout-menu.json"
+replay node extract-routes.mjs body-context-embodied-route-0.json route-records.json
+replay node audit-gate.mjs body-context-embodied-route-0.json route-records.json route-holdout-curiosity.json
+replay cmp route-holdout-curiosity.json "$routeHoldout/route-holdout-curiosity.json"
+replay node audit-parity.mjs body-context-embodied-route-0.json ../../native-body-context/fresh/body-context-body-cadence-0.json route-holdout-parity.json
+replay cmp route-holdout-parity.json "$routeHoldout/route-holdout-parity.json"
+chainAudit="$integrated/approach-acquire-sample"
+(cd "$chainAudit";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cd "$lab/native-body-context/fresh"
+cp "$chainAudit/audit-chain.mjs" .
+for i in 0 1;do
+ replay node audit-chain.mjs ../../native-interoceptive-episode/fresh/repeated-interoceptive-$i.json chain$i.json
+ replay cmp chain$i.json "$chainAudit/chain$i.json"
+done
+replay node audit-chain.mjs ../../native-interoceptive-horizon-live/fresh/seeded-horizon-live-0.json chain2.json
+replay cmp chain2.json "$chainAudit/chain2.json"
+replay node audit-chain.mjs ../../native-interoceptive-horizon-live/fresh/seeded-portable-long-1.json chain3.json
+replay cmp chain3.json "$chainAudit/chain3.json"
+replay node audit-chain.mjs body-context-body-cadence-0.json chain4.json
+replay cmp chain4.json "$chainAudit/chain4.json"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
