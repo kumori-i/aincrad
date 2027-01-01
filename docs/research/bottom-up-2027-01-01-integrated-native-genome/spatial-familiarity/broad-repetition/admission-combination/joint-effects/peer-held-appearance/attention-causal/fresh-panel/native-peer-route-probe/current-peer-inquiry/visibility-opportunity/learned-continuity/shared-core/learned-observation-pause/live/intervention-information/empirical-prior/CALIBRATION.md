@@ -16,3 +16,10 @@ improvement. 32 frozen core scope/chronology safeguards.
 The candidate remains read-only, has no rank authority and adds no task reward
 or external knowledge. All four fresh native 900-second raw/instrumented
 runs are in progress. No result assumed.
+
+A private optional stateful assembly wraps the same attested completed
+action acquisition path, keeps at most 64 immutable recent own records,
+and computes both original and empirical prediction without decision
+authority. 82 lifecycle, isolation and bounded history guards; exact
+chronological replay of all recorded live predictions in calibration
+(2,232 checks). This does not yet demonstrate improved fresh-site forecasts.

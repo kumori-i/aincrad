@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {createEmpiricalInterventionMemory as make} from './empirical-intervention-memory.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},context={coarse:'pose',fine:'near'},r=(t,action,event,x={})=>({...s,id:'r'+t,action,source:'b',decisionTick:t,windowEndTick:t+30,completionTick:t+31,recognizedTick:t+31,admitted:true,completed:true,observedAtStart:true,completeWindow:true,eventOccurred:event,context,elapsedActionSeconds:3,completionCode:'DONE',authority:false,provenance:'own-completed-information-intervention',...x}),q={...s,t:1000,source:'b',action:'pull',observed:true,context};let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++};
+const m=make(s,30,(_,x)=>x),b=make({...s,actor:'other'},30,(_,x)=>x);
+eq(m.predict(q).empirical.reason,'no-comparable-prior-own-action');eq(m.receive(r(1,'move',false)).reason,'retained-own-completed-intervention');eq(m.receive(r(40,'move',false)).reason,'retained-own-completed-intervention');let x=r(80,'pull',true);eq(m.receive(x).reason,'retained-own-completed-intervention');x.eventOccurred=false;
+eq(m.predict(q).empirical.general.p,1.75/4);eq(m.predict(q).original.general.p,2/3);
+eq(m.predict({...q,t:111}).empirical.reason,'unverified-overlap-stale-or-foreign-history');
+eq(m.receive(r(120,'pull',false,{actor:'other'})).reason,'unverified-or-incomparable-intervention');eq(m.inspect().retainedHistory,3);
+eq(b.predict({...q,actor:'other'}).empirical.reason,'no-comparable-prior-own-action');
+eq(make(s,30,()=>null).receive(r(1,'pull',false)).reason,'unattested-own-intervention');
+const big=make(s,30,(_,v)=>v);for(let i=0;i<66;i++)eq(big.receive(r(i*40,'pull',false)).reason,'retained-own-completed-intervention');
+eq(big.inspect().retainedHistory,64);eq(big.inspect().base.actions[0].complete,66);
+m.close();eq(m.predict(q).empirical.reason,'closed');eq(m.receive(r(200,'pull',true)).reason,'closed');eq(m.inspect().retainedHistory,0);
+console.log(n+' private empirical intervention assembly, bounded history and retirement safeguards passed');
