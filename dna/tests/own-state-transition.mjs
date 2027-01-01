@@ -1,0 +1,24 @@
+import a from 'node:assert/strict';import {createOwnStateTransitionMemory,STATE_TRANSITION_RULES} from '../experimental/own-state-transition.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'world'};let checks=0;
+const eq=(x,y)=>{a.deepEqual(x,y);checks++;},ok=x=>{a.ok(x);checks++;};
+const r=(event,target,before,after,extra={})=>({...s,target,cue:'c',motor:'m',before,after,t:event*4,completed:event*4+1,observed:event*4+2,event,paid:1,...extra});
+const q=(t,before,target='new',extra={})=>({...s,t,before,target,cue:'c',motor:'m',...extra});
+const make=()=>createOwnStateTransitionMemory(s,(_,e)=>e),m=make();
+eq(m.predict(q(1,4)).selected.after,null);
+ok(m.receive(r(1,'a',2,1)));eq(m.predict(q(7,4)).selected.after,null);
+ok(m.receive(r(2,'b',4,3)));eq(m.predict(q(11,4)).selected.after,3);
+eq(m.predict(q(11,2)).selected.after,1);eq(m.predict(q(11,0)).selected.after,null);
+eq(m.predict(q(10,4)).selected.after,null);eq(m.predict(q(11,4,'a')).selected.after,null);
+eq(m.predict(q(11,4,'new',{motor:'different'})).selected.after,null);eq(m.predict(q(11,4,'new',{actor:'B'})),null);
+eq(m.predict(q(11,4,'new',{epoch:1})),null);eq(m.predict(q(11,4,'new',{session:'b'})),null);eq(m.predict(q(11,4,'new',{scene:'b'})),null);eq(m.predict(q(11,-1)),null);
+eq(m.predict(q(11,3)).guaranteed,false);
+const before=m.inspect();
+for(const bad of [null,r(2,'c',4,3),r(3,'',4,3),r(3,'c',-1,3),r(3,'c',4,NaN),r(3,'c',4,3,{actor:'B'}),r(3,'c',4,3,{session:'B'}),r(3,'c',4,3,{epoch:1}),r(3,'c',4,3,{scene:'B'}),r(3,'c',4,3,{t:14}),r(3,'c',4,3,{completed:14}),r(3,'c',4,3,{observed:9}),r(3,'c',4,3,{paid:0}),r(3,'c',4,3,{paid:Infinity}),r(3,'c',4,3,{motor:''}),r(3,'c',4,3,{cue:''})]){eq(m.receive(bad),null);eq(m.inspect(),before);}
+ok(m.receive(r(3,'c',4,4)));eq(m.predict(q(15,4)).selected.after,null);
+ok(m.receive(r(4,'d',3,2,{cue:'z'})));ok(m.receive(r(5,'e',3,2,{cue:'z'})));eq(m.predict(q(23,3,'new',{cue:'z'})).selected.after,2);
+const repeated=make();ok(repeated.receive(r(1,'same',4,3)));ok(repeated.receive(r(2,'same',4,3)));eq(repeated.predict(q(11,4)).selected.after,null);
+const conflict=make();ok(conflict.receive(r(1,'a',4,3)));ok(conflict.receive(r(2,'a',4,4)));ok(conflict.receive(r(3,'b',4,3)));ok(conflict.receive(r(4,'c',4,3)));eq(conflict.predict(q(19,4)).selected.after,null);eq(conflict.predict(q(19,4)).selected.ambiguous,1);
+const capped=make();for(let i=1;i<=STATE_TRANSITION_RULES.limit+3;i++)ok(capped.receive(r(i,'x'+i,1,0)));eq(capped.inspect().length,STATE_TRANSITION_RULES.limit);eq(capped.inspect()[0].event,4);
+const clone=capped.inspect();clone[0].after=99;eq(capped.inspect()[0].after,0);
+m.close();eq(m.receive(r(6,'f',3,2)),null);eq(m.predict(q(27,3)),null);eq(m.inspect(),[]);
+console.log(checks+' own state transition safeguards passed');

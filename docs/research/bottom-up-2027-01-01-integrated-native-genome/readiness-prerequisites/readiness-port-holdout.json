@@ -1,0 +1,321 @@
+{
+  "assertions": 2447,
+  "results": [
+    {
+      "seed": 74197,
+      "menus": 406,
+      "ecologyValidation": {
+        "accepted": true,
+        "digest": "aa2986af6d0432316b7c94ac79fce058befa559aa31439c7005d83ba1b8cf0a8",
+        "elapsed": 959.9999999994556,
+        "plants": 641,
+        "animals": 44,
+        "materials": 9
+      },
+      "proofDiagnostics": 0,
+      "stats": {
+        "aster/grasp": {
+          "all": {
+            "n": 52,
+            "positive": 32,
+            "baselineBrier": 0.2760957245900302,
+            "contextBrier": 0.13173427565625212,
+            "selectiveBrier": 0.19952573848960478,
+            "paired": 24,
+            "correct": 23,
+            "wrong": 1,
+            "abstain": 28,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 1,
+            "targets": 15
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 14,
+            "baselineBrier": 0.26274610782058216,
+            "contextBrier": 0.11178613154972736,
+            "selectiveBrier": 0.18098746592963316,
+            "paired": 13,
+            "correct": 13,
+            "wrong": 0,
+            "abstain": 13,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 13
+          }
+        },
+        "aster/pull": {
+          "all": {
+            "n": 52,
+            "positive": 35,
+            "baselineBrier": 0.29607906374841864,
+            "contextBrier": 0.07295575426882922,
+            "selectiveBrier": 0.1881916316272512,
+            "paired": 25,
+            "correct": 25,
+            "wrong": 0,
+            "abstain": 27,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 16
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 14,
+            "baselineBrier": 0.30065137740720027,
+            "contextBrier": 0.07525835377194957,
+            "selectiveBrier": 0.18501047114311453,
+            "paired": 14,
+            "correct": 14,
+            "wrong": 0,
+            "abstain": 12,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 14
+          }
+        },
+        "aster/catch": {
+          "all": {
+            "n": 52,
+            "positive": 28,
+            "baselineBrier": 0.32382092761427217,
+            "contextBrier": 0.18082471151008084,
+            "selectiveBrier": 0.2634887428621261,
+            "paired": 17,
+            "correct": 16,
+            "wrong": 1,
+            "abstain": 35,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 1,
+            "targets": 13
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 14,
+            "baselineBrier": 0.2827199777200643,
+            "contextBrier": 0.14363987304632603,
+            "selectiveBrier": 0.2164007717465738,
+            "paired": 9,
+            "correct": 9,
+            "wrong": 0,
+            "abstain": 17,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 9
+          }
+        },
+        "aster/strike": {
+          "all": {
+            "n": 52,
+            "positive": 52,
+            "baselineBrier": 0.03580885282130644,
+            "contextBrier": 0.07318693487473926,
+            "selectiveBrier": 0.03580885282130644,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 52,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 26,
+            "baselineBrier": 0.03992280550306989,
+            "contextBrier": 0.07677814080310023,
+            "selectiveBrier": 0.03992280550306989,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 26,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          }
+        },
+        "aster/inspect_object": {
+          "all": {
+            "n": 52,
+            "positive": 52,
+            "baselineBrier": 0.03580885282130644,
+            "contextBrier": 0.07318693487473926,
+            "selectiveBrier": 0.03580885282130644,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 52,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 26,
+            "baselineBrier": 0.03992280550306989,
+            "contextBrier": 0.07677814080310023,
+            "selectiveBrier": 0.03992280550306989,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 26,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          }
+        },
+        "mira/grasp": {
+          "all": {
+            "n": 65,
+            "positive": 40,
+            "baselineBrier": 0.24921130278226356,
+            "contextBrier": 0.10428850427038139,
+            "selectiveBrier": 0.13832554390718874,
+            "paired": 35,
+            "correct": 34,
+            "wrong": 1,
+            "abstain": 30,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 1,
+            "targets": 19
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 18,
+            "baselineBrier": 0.2536216834887902,
+            "contextBrier": 0.07798628861264945,
+            "selectiveBrier": 0.14991647552763035,
+            "paired": 13,
+            "correct": 13,
+            "wrong": 0,
+            "abstain": 13,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 13
+          }
+        },
+        "mira/pull": {
+          "all": {
+            "n": 65,
+            "positive": 42,
+            "baselineBrier": 0.2387157232047704,
+            "contextBrier": 0.08519906022476849,
+            "selectiveBrier": 0.09987520035917148,
+            "paired": 39,
+            "correct": 39,
+            "wrong": 0,
+            "abstain": 26,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 21
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 18,
+            "baselineBrier": 0.26429575034847647,
+            "contextBrier": 0.062215472923674985,
+            "selectiveBrier": 0.11564562783820491,
+            "paired": 18,
+            "correct": 18,
+            "wrong": 0,
+            "abstain": 8,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 18
+          }
+        },
+        "mira/catch": {
+          "all": {
+            "n": 65,
+            "positive": 38,
+            "baselineBrier": 0.28961306658026154,
+            "contextBrier": 0.12604543378488342,
+            "selectiveBrier": 0.17048577566522533,
+            "paired": 38,
+            "correct": 37,
+            "wrong": 1,
+            "abstain": 27,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 1,
+            "targets": 21
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 18,
+            "baselineBrier": 0.28742267535575483,
+            "contextBrier": 0.10094461429823984,
+            "selectiveBrier": 0.12297719976832533,
+            "paired": 18,
+            "correct": 18,
+            "wrong": 0,
+            "abstain": 8,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 18
+          }
+        },
+        "mira/strike": {
+          "all": {
+            "n": 65,
+            "positive": 65,
+            "baselineBrier": 0.04003367453315858,
+            "contextBrier": 0.07145255202506924,
+            "selectiveBrier": 0.04003367453315858,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 65,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 26,
+            "baselineBrier": 0.054195295015675674,
+            "contextBrier": 0.06207460770096854,
+            "selectiveBrier": 0.054195295015675674,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 26,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          }
+        },
+        "mira/inspect_object": {
+          "all": {
+            "n": 65,
+            "positive": 65,
+            "baselineBrier": 0.04003367453315858,
+            "contextBrier": 0.07145255202506924,
+            "selectiveBrier": 0.04003367453315858,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 65,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          },
+          "firstTarget": {
+            "n": 26,
+            "positive": 26,
+            "baselineBrier": 0.054195295015675674,
+            "contextBrier": 0.06207460770096854,
+            "selectiveBrier": 0.054195295015675674,
+            "paired": 0,
+            "correct": 0,
+            "wrong": 0,
+            "abstain": 26,
+            "wrongUnavailable": 0,
+            "wrongAvailable": 0,
+            "targets": 0
+          }
+        }
+      },
+      "gate": []
+    }
+  ]
+}

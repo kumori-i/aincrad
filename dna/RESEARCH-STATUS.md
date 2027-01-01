@@ -108,3 +108,17 @@ for 248.12s and never selected. No full skill or overall benefit
 claim; choice gate off by default. Next priority is learned
 procedural readiness/prerequisites and retaining intended goals
 through actual available actions, not more motor-specific ranks.
+
+[State prerequisites and optional preparation](../docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md):
+three native habitats, 2,260 distinct observations, 673/702 tentative
+availability predictions correct (1,558 abstentions; first-target 297/297
+conditional), independent live shadow 172/176 with 49 original fields
+identical. Learned body-state transition from 883 actual paid success/failure
+observations: 685/708 conditional forecasts, 81/81 release predictions.
+Six ordinary selected state-changing actions corrected the learned bottleneck
+and left a conservative source still available, but none initiated the
+anticipated later procedure. Fresh independent habitat zero prospective
+procedure queries rather than a failed choice. No instruction to release or
+rank a motor, no default changes. Study goal maintenance and own estimated
+cost/benefit with unfinished paths, not increasing a rank threshold just to
+force a successful story.

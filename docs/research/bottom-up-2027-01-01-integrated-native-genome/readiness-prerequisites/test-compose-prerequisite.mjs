@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {createOwnReadinessMemory} from './own-readiness.mjs';import {createOwnStateTransitionMemory} from './own-state-transition.mjs';import {composeStatePrerequisites} from './compose-prerequisite.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},mem=createOwnReadinessMemory(s,(_,e)=>e),transition=createOwnStateTransitionMemory(s,(_,e)=>e),batch=(t,context,available)=>({...s,t,context,rows:['a','b'].map(target=>({target,cue:'future',motor:'required',available}))}),tr=(event,target,before,after)=>({...s,event,target,cue:'held',motor:'prep',before,after,t:10*event,completed:10*event+1,observed:10*event+2,paid:1});
+const q={t:30,state:7,target:'unknown-output',source:'source',cue:'future',motor:'required'},opts=[{index:2,target:'held-new',cue:'held',motor:'prep',permitted:true},{index:3,target:'other',cue:'held',motor:'no-experience',permitted:true}];
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++;},ok=x=>{a.ok(x);checks++;};
+const plan=(query=q,options=opts,scope=s,R=mem,T=transition)=>composeStatePrerequisites(scope,query,options,R,T);
+eq(plan().reason,'no-learned-blockage');eq(mem.receive(batch(1,'7',false)),2);eq(mem.receive(batch(2,'5',true)),2);eq(plan().reason,'no-learned-preparation');
+ok(transition.receive(tr(1,'old-one',4,2)));eq(plan().reason,'no-learned-preparation');ok(transition.receive(tr(2,'old-two',9,7)));
+let p=plan();eq(p.reason,'tentative-preparation');eq(p.authority,false);eq(p.candidates.length,1);eq(p.candidates[0].after,5);eq(p.candidates[0].index,2);eq(p.candidates[0].transitionTargets,2);eq(p.candidates[0].readinessMatched,2);
+eq(plan({...q,state:5}).reason,'no-learned-blockage');eq(plan({...q,state:6}).reason,'no-learned-blockage');eq(plan({...q,t:22}).reason,'no-learned-preparation');eq(plan({...q,source:'held-new'}).reason,'no-learned-preparation');eq(plan(q,opts.map(o=>({...o,permitted:false}))).reason,'no-learned-preparation');
+eq(plan(q,[{...opts[0],index:-1}]).candidates.length,0);eq(plan(q,[opts[0],opts[0]]).candidates.length,1);eq(plan(q,[{...opts[0],target:'old-one'}]).candidates.length,0);eq(plan(q,opts,{...s,actor:'B'}).reason,'no-learned-blockage');
+for(const bad of [null,{...q,state:-1},{...q,motor:''},{...q,t:NaN}])eq(plan(bad).reason,'invalid');
+eq(plan(q,null).reason,'invalid');eq(plan(q,opts,null).reason,'invalid');eq(plan(q,opts,s,null).reason,'invalid');
+ok(transition.receive(tr(3,'old-three',7,7)));eq(plan({...q,t:40}).reason,'no-learned-preparation');mem.close();eq(plan({...q,t:40}).reason,'no-learned-blockage');
+console.log(checks+' composed prerequisite safeguards passed');

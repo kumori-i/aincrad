@@ -519,3 +519,41 @@ motor evidence; if sparse, report and allow gradual learning.
 Current native body interface exposes inventory capacity but
 learning task is recognizing future prerequisite availability,
 not hardcoding the grasp sequence. 
+
+Jan 1 09:12 UTC: state prerequisites test completed live shadow.
+Three native 960s habitats (74196,74200, fresh frozen 74197).
+Readiness learned from distinct previous own menu contrast, not authored
+capacity threshold: 673/702 tentative, 1,558 abstentions, 297/297
+first-target tentative; never false unavailable in these cohorts, 29
+optimistic errors on known targets. Fresh 174/178, Brier improvements
+36.62% grasp/47.34% pull/30.51% catch. Actual portable live holdout 172/176,
+404 abstained, 979 checks, entirety 49 native fields exact and ecology valid.
+Previous Aster gate only one paired contrast before use; strong model
+abstains despite contextual p=0.091. Do not claim that earlier agent knew.
+Own paid success/failure endpoint transition 883 observations, 685/708
+conditional, 81/81 release; general-only baseline 577/589 (context increased
+coverage but worsened conditional accuracy).
+Composition queries real prior procedure knowledge and relevant current
+need; tentative inferred prep with no action authority. 28 distinct menus
+in 74196, 6 in74200. Six ordinary selected changes with exact expected
+capacity endpoint and later remaining nonempty source/action offered; none
+initiated it. Existing 1.5 near-tie margin no qualifying continuation.
+Fresh 74197 had 9 loose origins, 4 self grasps, 3 complete conservative
+paths, no later different-source opportunities. 17 conservative live
+endpoint records, zero prospective procedure queries.
+
+NEXT: don't retune the score gap, force release, or overfocus on the one
+apple path. Teach a generic learned conditional *goal* to persist through
+actual preparations and compete with curiosity on the basis of own
+previous outcomes, time/cost, unmet needs, safety, uncertainty. Current
+success-only procedure memory omits unfinished paths; characterize distinct
+own completed and censored/failed stages, use actually observed offers and
+paid attempts, don't call absence a negative or infer private peer custody.
+A useful next investigation: record private, voluntarily pursued procedure
+intent at first action, track actual loose successor with local observation
+regardless of peer visibility, label missing state UNKNOWN, maintain after
+capacity change without leaving safety or care. Or compare alternative goal
+uses (direct pull/sample, exploration, social learning), with a new fixed
+ordinary native habitat and no prior scene-specific knowledge. This is
+learning how to judge, not an authored reward. No user update until verified
+publication.

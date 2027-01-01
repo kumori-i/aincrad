@@ -1,0 +1,1087 @@
+{
+  "hashes": {
+    "state-transitions-first.json": "3b510f6a198606d522ac8227ff63b8882f43353a5b78d49f111176ae0d1e2223",
+    "state-transitions-holdout.json": "49baf72fe2d3723b2ba22d0c950adb65b5031daecc2f94e7ee449c172deeeb6d",
+    "transition-forecasts-first.json": "ab3bbbed9fb794bcec99824e01dd3dbc81d59c172f32fd391edc3506fb7ddb99",
+    "transition-forecasts-holdout.json": "ec6076756c866b7d468be023788e41e9121e10011241ca37e3152829db5bf313",
+    "prerequisite-first.json": "d9306d34d416910c37c86d84b4fce456e973f192bdb3d39338c433b04f2c543d",
+    "prerequisite-holdout.json": "bed7bbcd77c43c6e88d7ed001e40226424e6fd3967044facf89bc904843dbdeb",
+    "retention-opportunities-first.json": "06070ce2e52aa17582abfd7481add056e6780555d7e1918a98c63375c7c7ae89",
+    "retention-opportunities-holdout.json": "db593da036fa4eb4abd3293b88c1da067e93e6eecbcd1c47a0befb3fc409bbec"
+  },
+  "transitions": [
+    {
+      "checks": 1244,
+      "results": [
+        {
+          "seed": 74196,
+          "stats": {
+            "aster/inspect_object": {
+              "n": 50,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 50,
+              "targets": 36
+            },
+            "mira/inspect_object": {
+              "n": 50,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 50,
+              "targets": 37
+            },
+            "mira/grasp": {
+              "n": 25,
+              "decrease": 0,
+              "increase": 21,
+              "unchanged": 4,
+              "targets": 21
+            },
+            "aster/pull": {
+              "n": 21,
+              "decrease": 0,
+              "increase": 5,
+              "unchanged": 16,
+              "targets": 21
+            },
+            "mira/strike": {
+              "n": 40,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 40,
+              "targets": 30
+            },
+            "mira/pull": {
+              "n": 22,
+              "decrease": 0,
+              "increase": 6,
+              "unchanged": 16,
+              "targets": 21
+            },
+            "mira/sample": {
+              "n": 10,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 10,
+              "targets": 10
+            },
+            "aster/strike": {
+              "n": 40,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 40,
+              "targets": 35
+            },
+            "aster/sample": {
+              "n": 14,
+              "decrease": 2,
+              "increase": 0,
+              "unchanged": 12,
+              "targets": 12
+            },
+            "aster/release": {
+              "n": 19,
+              "decrease": 19,
+              "increase": 0,
+              "unchanged": 0,
+              "targets": 16
+            },
+            "mira/release": {
+              "n": 23,
+              "decrease": 23,
+              "increase": 0,
+              "unchanged": 0,
+              "targets": 16
+            },
+            "aster/grasp": {
+              "n": 21,
+              "decrease": 0,
+              "increase": 15,
+              "unchanged": 6,
+              "targets": 18
+            }
+          },
+          "reasons": {
+            "no-near-next-own-optional-observation": 42,
+            "no-own-optional-start": 112
+          },
+          "observations": 335,
+          "success": 291,
+          "fail": 44,
+          "gate": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:723",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "release",
+              "before": 2,
+              "after": 1,
+              "minus": [
+                "object:723"
+              ],
+              "plus": [],
+              "t": 1911,
+              "completed": 1983,
+              "observed": 2023,
+              "event": 23,
+              "paid": 1.2,
+              "code": "object_released",
+              "ok": true
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "release",
+              "before": 4,
+              "after": 3,
+              "minus": [
+                "object:725"
+              ],
+              "plus": [],
+              "t": 7233,
+              "completed": 7304,
+              "observed": 7344,
+              "event": 89,
+              "paid": 1.1736638892303854,
+              "code": "object_released",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "seed": 74200,
+          "stats": {
+            "aster/inspect_object": {
+              "n": 54,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 54,
+              "targets": 41
+            },
+            "mira/inspect_object": {
+              "n": 37,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 37,
+              "targets": 30
+            },
+            "mira/grasp": {
+              "n": 18,
+              "decrease": 0,
+              "increase": 15,
+              "unchanged": 3,
+              "targets": 15
+            },
+            "mira/pull": {
+              "n": 18,
+              "decrease": 0,
+              "increase": 7,
+              "unchanged": 11,
+              "targets": 17
+            },
+            "aster/strike": {
+              "n": 29,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 29,
+              "targets": 21
+            },
+            "aster/pull": {
+              "n": 18,
+              "decrease": 0,
+              "increase": 4,
+              "unchanged": 14,
+              "targets": 17
+            },
+            "mira/sample": {
+              "n": 15,
+              "decrease": 5,
+              "increase": 0,
+              "unchanged": 10,
+              "targets": 10
+            },
+            "mira/strike": {
+              "n": 35,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 35,
+              "targets": 29
+            },
+            "aster/grasp": {
+              "n": 21,
+              "decrease": 0,
+              "increase": 16,
+              "unchanged": 5,
+              "targets": 18
+            },
+            "mira/release": {
+              "n": 18,
+              "decrease": 18,
+              "increase": 0,
+              "unchanged": 0,
+              "targets": 15
+            },
+            "aster/release": {
+              "n": 12,
+              "decrease": 12,
+              "increase": 0,
+              "unchanged": 0,
+              "targets": 11
+            },
+            "aster/sample": {
+              "n": 12,
+              "decrease": 1,
+              "increase": 0,
+              "unchanged": 11,
+              "targets": 10
+            }
+          },
+          "reasons": {
+            "no-near-next-own-optional-observation": 39,
+            "no-own-optional-start": 75
+          },
+          "observations": 287,
+          "success": 251,
+          "fail": 36,
+          "gate": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:716",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "release",
+              "before": 2,
+              "after": 1,
+              "minus": [
+                "object:716"
+              ],
+              "plus": [],
+              "t": 4054,
+              "completed": 4126,
+              "observed": 4166,
+              "event": 58,
+              "paid": 1.2,
+              "code": "object_released",
+              "ok": true
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "release",
+              "before": 3,
+              "after": 2,
+              "minus": [
+                "object:722"
+              ],
+              "plus": [],
+              "t": 6516,
+              "completed": 6587,
+              "observed": 6627,
+              "event": 84,
+              "paid": 1.1736638892303854,
+              "code": "object_released",
+              "ok": true
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:724",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "release",
+              "before": 3,
+              "after": 2,
+              "minus": [
+                "object:724"
+              ],
+              "plus": [],
+              "t": 8952,
+              "completed": 9021,
+              "observed": 9060,
+              "event": 119,
+              "paid": 1.1486122057394181,
+              "code": "object_released",
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "checks": 522,
+      "results": [
+        {
+          "seed": 74197,
+          "stats": {
+            "aster/inspect_object": {
+              "n": 41,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 41,
+              "targets": 32
+            },
+            "mira/inspect_object": {
+              "n": 49,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 49,
+              "targets": 30
+            },
+            "aster/strike": {
+              "n": 29,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 29,
+              "targets": 24
+            },
+            "mira/pull": {
+              "n": 15,
+              "decrease": 0,
+              "increase": 7,
+              "unchanged": 8,
+              "targets": 15
+            },
+            "aster/grasp": {
+              "n": 19,
+              "decrease": 0,
+              "increase": 14,
+              "unchanged": 5,
+              "targets": 15
+            },
+            "aster/pull": {
+              "n": 16,
+              "decrease": 0,
+              "increase": 5,
+              "unchanged": 11,
+              "targets": 15
+            },
+            "mira/strike": {
+              "n": 33,
+              "decrease": 0,
+              "increase": 0,
+              "unchanged": 33,
+              "targets": 25
+            },
+            "aster/sample": {
+              "n": 12,
+              "decrease": 2,
+              "increase": 0,
+              "unchanged": 10,
+              "targets": 11
+            },
+            "mira/sample": {
+              "n": 12,
+              "decrease": 2,
+              "increase": 0,
+              "unchanged": 10,
+              "targets": 10
+            },
+            "mira/release": {
+              "n": 12,
+              "decrease": 12,
+              "increase": 0,
+              "unchanged": 0,
+              "targets": 9
+            },
+            "mira/grasp": {
+              "n": 13,
+              "decrease": 0,
+              "increase": 11,
+              "unchanged": 2,
+              "targets": 11
+            },
+            "aster/release": {
+              "n": 10,
+              "decrease": 10,
+              "increase": 0,
+              "unchanged": 0,
+              "targets": 7
+            }
+          },
+          "reasons": {
+            "no-near-next-own-optional-observation": 32,
+            "no-own-optional-start": 74
+          },
+          "observations": 261,
+          "success": 235,
+          "fail": 26,
+          "gate": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "release",
+              "before": 4,
+              "after": 3,
+              "minus": [
+                "object:722"
+              ],
+              "plus": [],
+              "t": 6107,
+              "completed": 6179,
+              "observed": 6219,
+              "event": 69,
+              "paid": 1.2,
+              "code": "object_released",
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "forecasts": [
+    {
+      "checks": 3110,
+      "results": [
+        {
+          "seed": 74196,
+          "stats": {
+            "aster/inspect_object": {
+              "n": 50,
+              "predicted": 47,
+              "correct": 47,
+              "wrong": 0,
+              "baselinePredicted": 47,
+              "baselineCorrect": 47,
+              "baselineWrong": 0
+            },
+            "mira/inspect_object": {
+              "n": 50,
+              "predicted": 48,
+              "correct": 48,
+              "wrong": 0,
+              "baselinePredicted": 48,
+              "baselineCorrect": 48,
+              "baselineWrong": 0
+            },
+            "mira/grasp": {
+              "n": 25,
+              "predicted": 16,
+              "correct": 15,
+              "wrong": 1,
+              "baselinePredicted": 0,
+              "baselineCorrect": 0,
+              "baselineWrong": 0
+            },
+            "aster/pull": {
+              "n": 21,
+              "predicted": 10,
+              "correct": 9,
+              "wrong": 1,
+              "baselinePredicted": 0,
+              "baselineCorrect": 0,
+              "baselineWrong": 0
+            },
+            "mira/strike": {
+              "n": 40,
+              "predicted": 38,
+              "correct": 38,
+              "wrong": 0,
+              "baselinePredicted": 38,
+              "baselineCorrect": 38,
+              "baselineWrong": 0
+            },
+            "mira/pull": {
+              "n": 22,
+              "predicted": 10,
+              "correct": 10,
+              "wrong": 0,
+              "baselinePredicted": 0,
+              "baselineCorrect": 0,
+              "baselineWrong": 0
+            },
+            "mira/sample": {
+              "n": 10,
+              "predicted": 8,
+              "correct": 8,
+              "wrong": 0,
+              "baselinePredicted": 8,
+              "baselineCorrect": 8,
+              "baselineWrong": 0
+            },
+            "aster/strike": {
+              "n": 40,
+              "predicted": 38,
+              "correct": 38,
+              "wrong": 0,
+              "baselinePredicted": 38,
+              "baselineCorrect": 38,
+              "baselineWrong": 0
+            },
+            "aster/sample": {
+              "n": 14,
+              "predicted": 8,
+              "correct": 7,
+              "wrong": 1,
+              "baselinePredicted": 4,
+              "baselineCorrect": 3,
+              "baselineWrong": 1
+            },
+            "aster/release": {
+              "n": 19,
+              "predicted": 16,
+              "correct": 16,
+              "wrong": 0,
+              "baselinePredicted": 16,
+              "baselineCorrect": 16,
+              "baselineWrong": 0
+            },
+            "mira/release": {
+              "n": 23,
+              "predicted": 21,
+              "correct": 21,
+              "wrong": 0,
+              "baselinePredicted": 21,
+              "baselineCorrect": 21,
+              "baselineWrong": 0
+            },
+            "aster/grasp": {
+              "n": 21,
+              "predicted": 10,
+              "correct": 8,
+              "wrong": 2,
+              "baselinePredicted": 1,
+              "baselineCorrect": 0,
+              "baselineWrong": 1
+            }
+          }
+        },
+        {
+          "seed": 74200,
+          "stats": {
+            "aster/inspect_object": {
+              "n": 54,
+              "predicted": 51,
+              "correct": 51,
+              "wrong": 0,
+              "baselinePredicted": 51,
+              "baselineCorrect": 51,
+              "baselineWrong": 0
+            },
+            "mira/inspect_object": {
+              "n": 37,
+              "predicted": 35,
+              "correct": 35,
+              "wrong": 0,
+              "baselinePredicted": 35,
+              "baselineCorrect": 35,
+              "baselineWrong": 0
+            },
+            "mira/grasp": {
+              "n": 18,
+              "predicted": 11,
+              "correct": 10,
+              "wrong": 1,
+              "baselinePredicted": 0,
+              "baselineCorrect": 0,
+              "baselineWrong": 0
+            },
+            "aster/strike": {
+              "n": 29,
+              "predicted": 27,
+              "correct": 27,
+              "wrong": 0,
+              "baselinePredicted": 27,
+              "baselineCorrect": 27,
+              "baselineWrong": 0
+            },
+            "mira/pull": {
+              "n": 18,
+              "predicted": 10,
+              "correct": 8,
+              "wrong": 2,
+              "baselinePredicted": 2,
+              "baselineCorrect": 1,
+              "baselineWrong": 1
+            },
+            "mira/sample": {
+              "n": 15,
+              "predicted": 9,
+              "correct": 7,
+              "wrong": 2,
+              "baselinePredicted": 9,
+              "baselineCorrect": 7,
+              "baselineWrong": 2
+            },
+            "aster/pull": {
+              "n": 18,
+              "predicted": 13,
+              "correct": 10,
+              "wrong": 3,
+              "baselinePredicted": 1,
+              "baselineCorrect": 0,
+              "baselineWrong": 1
+            },
+            "mira/strike": {
+              "n": 35,
+              "predicted": 33,
+              "correct": 33,
+              "wrong": 0,
+              "baselinePredicted": 33,
+              "baselineCorrect": 33,
+              "baselineWrong": 0
+            },
+            "aster/grasp": {
+              "n": 21,
+              "predicted": 7,
+              "correct": 6,
+              "wrong": 1,
+              "baselinePredicted": 1,
+              "baselineCorrect": 0,
+              "baselineWrong": 1
+            },
+            "mira/release": {
+              "n": 18,
+              "predicted": 16,
+              "correct": 16,
+              "wrong": 0,
+              "baselinePredicted": 16,
+              "baselineCorrect": 16,
+              "baselineWrong": 0
+            },
+            "aster/release": {
+              "n": 12,
+              "predicted": 10,
+              "correct": 10,
+              "wrong": 0,
+              "baselinePredicted": 10,
+              "baselineCorrect": 10,
+              "baselineWrong": 0
+            },
+            "aster/sample": {
+              "n": 12,
+              "predicted": 9,
+              "correct": 8,
+              "wrong": 1,
+              "baselinePredicted": 9,
+              "baselineCorrect": 8,
+              "baselineWrong": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "checks": 1305,
+      "results": [
+        {
+          "seed": 74197,
+          "stats": {
+            "aster/inspect_object": {
+              "n": 41,
+              "predicted": 39,
+              "correct": 39,
+              "wrong": 0,
+              "baselinePredicted": 39,
+              "baselineCorrect": 39,
+              "baselineWrong": 0
+            },
+            "mira/inspect_object": {
+              "n": 49,
+              "predicted": 47,
+              "correct": 47,
+              "wrong": 0,
+              "baselinePredicted": 47,
+              "baselineCorrect": 47,
+              "baselineWrong": 0
+            },
+            "aster/strike": {
+              "n": 29,
+              "predicted": 27,
+              "correct": 27,
+              "wrong": 0,
+              "baselinePredicted": 27,
+              "baselineCorrect": 27,
+              "baselineWrong": 0
+            },
+            "aster/grasp": {
+              "n": 19,
+              "predicted": 11,
+              "correct": 9,
+              "wrong": 2,
+              "baselinePredicted": 1,
+              "baselineCorrect": 0,
+              "baselineWrong": 1
+            },
+            "mira/pull": {
+              "n": 15,
+              "predicted": 6,
+              "correct": 5,
+              "wrong": 1,
+              "baselinePredicted": 2,
+              "baselineCorrect": 1,
+              "baselineWrong": 1
+            },
+            "aster/pull": {
+              "n": 16,
+              "predicted": 8,
+              "correct": 6,
+              "wrong": 2,
+              "baselinePredicted": 0,
+              "baselineCorrect": 0,
+              "baselineWrong": 0
+            },
+            "mira/strike": {
+              "n": 33,
+              "predicted": 31,
+              "correct": 31,
+              "wrong": 0,
+              "baselinePredicted": 31,
+              "baselineCorrect": 31,
+              "baselineWrong": 0
+            },
+            "aster/sample": {
+              "n": 12,
+              "predicted": 5,
+              "correct": 4,
+              "wrong": 1,
+              "baselinePredicted": 2,
+              "baselineCorrect": 1,
+              "baselineWrong": 1
+            },
+            "mira/sample": {
+              "n": 12,
+              "predicted": 7,
+              "correct": 6,
+              "wrong": 1,
+              "baselinePredicted": 7,
+              "baselineCorrect": 6,
+              "baselineWrong": 1
+            },
+            "mira/release": {
+              "n": 12,
+              "predicted": 10,
+              "correct": 10,
+              "wrong": 0,
+              "baselinePredicted": 10,
+              "baselineCorrect": 10,
+              "baselineWrong": 0
+            },
+            "mira/grasp": {
+              "n": 13,
+              "predicted": 8,
+              "correct": 7,
+              "wrong": 1,
+              "baselinePredicted": 0,
+              "baselineCorrect": 0,
+              "baselineWrong": 0
+            },
+            "aster/release": {
+              "n": 10,
+              "predicted": 8,
+              "correct": 8,
+              "wrong": 0,
+              "baselinePredicted": 8,
+              "baselineCorrect": 8,
+              "baselineWrong": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "composition": [
+    {
+      "checks": 1990,
+      "results": [
+        {
+          "summary": {
+            "seed": 74196,
+            "queries": 178,
+            "distinctMenusQueried": 88,
+            "blocked": 104,
+            "available": 30,
+            "abstained": 44,
+            "proposals": 38,
+            "distinctMenus": 28,
+            "conservativeMenus": 28,
+            "candidates": 79,
+            "selected": 8,
+            "selectedWithEndpoint": 6,
+            "selectedCorrect": 6,
+            "knownBenefit": 20,
+            "unknown": 59,
+            "continuations": 6,
+            "conservativeContinuations": 6,
+            "sourceStillAvailable": 6,
+            "sourceActionChosen": 0,
+            "looseReleaseAfterPrep": 0
+          },
+          "continuations": [
+            {
+              "actor": "mira",
+              "t": 22394,
+              "prep": {
+                "type": "release",
+                "targetId": "object:726"
+              },
+              "after": 3,
+              "observed": 22498,
+              "value": "known-personal-benefit",
+              "knownSourceOptions": 1,
+              "firstMenus": [
+                {
+                  "source": "object:634",
+                  "motor": "strike",
+                  "conservative": true,
+                  "t": 22498
+                }
+              ],
+              "performed": []
+            },
+            {
+              "actor": "mira",
+              "t": 24209,
+              "prep": {
+                "type": "release",
+                "targetId": "object:741"
+              },
+              "after": 3,
+              "observed": 24311,
+              "value": "known-personal-benefit",
+              "knownSourceOptions": 1,
+              "firstMenus": [
+                {
+                  "source": "object:634",
+                  "motor": "strike",
+                  "conservative": true,
+                  "t": 24311
+                }
+              ],
+              "performed": []
+            },
+            {
+              "actor": "mira",
+              "t": 26006,
+              "prep": {
+                "type": "release",
+                "targetId": "object:745"
+              },
+              "after": 3,
+              "observed": 26106,
+              "value": "unknown",
+              "knownSourceOptions": 1,
+              "firstMenus": [
+                {
+                  "source": "object:634",
+                  "motor": "strike",
+                  "conservative": true,
+                  "t": 26106
+                }
+              ],
+              "performed": []
+            },
+            {
+              "actor": "mira",
+              "t": 27795,
+              "prep": {
+                "type": "release",
+                "targetId": "object:738"
+              },
+              "after": 3,
+              "observed": 27893,
+              "value": "known-personal-benefit",
+              "knownSourceOptions": 1,
+              "firstMenus": [
+                {
+                  "source": "object:634",
+                  "motor": "strike",
+                  "conservative": true,
+                  "t": 27893
+                }
+              ],
+              "performed": []
+            },
+            {
+              "actor": "mira",
+              "t": 28059,
+              "prep": {
+                "type": "release",
+                "targetId": "object:745"
+              },
+              "after": 3,
+              "observed": 28156,
+              "value": "unknown",
+              "knownSourceOptions": 1,
+              "firstMenus": [
+                {
+                  "source": "object:634",
+                  "motor": "strike",
+                  "conservative": true,
+                  "t": 28156
+                }
+              ],
+              "performed": []
+            },
+            {
+              "actor": "mira",
+              "t": 28633,
+              "prep": {
+                "type": "release",
+                "targetId": "object:748"
+              },
+              "after": 3,
+              "observed": 28729,
+              "value": "unknown",
+              "knownSourceOptions": 1,
+              "firstMenus": [
+                {
+                  "source": "object:634",
+                  "motor": "strike",
+                  "conservative": true,
+                  "t": 28729
+                }
+              ],
+              "performed": []
+            }
+          ]
+        },
+        {
+          "summary": {
+            "seed": 74200,
+            "queries": 58,
+            "distinctMenusQueried": 53,
+            "blocked": 6,
+            "available": 52,
+            "abstained": 0,
+            "proposals": 6,
+            "distinctMenus": 6,
+            "conservativeMenus": 5,
+            "candidates": 8,
+            "selected": 0,
+            "selectedWithEndpoint": 0,
+            "selectedCorrect": 0,
+            "knownBenefit": 6,
+            "unknown": 2,
+            "continuations": 0,
+            "conservativeContinuations": 0,
+            "sourceStillAvailable": 0,
+            "sourceActionChosen": 0,
+            "looseReleaseAfterPrep": 0
+          },
+          "continuations": []
+        }
+      ]
+    },
+    {
+      "checks": 607,
+      "results": [
+        {
+          "summary": {
+            "seed": 74197,
+            "queries": 0,
+            "distinctMenusQueried": 0,
+            "blocked": 0,
+            "available": 0,
+            "abstained": 0,
+            "proposals": 0,
+            "distinctMenus": 0,
+            "conservativeMenus": 0,
+            "candidates": 0,
+            "selected": 0,
+            "selectedWithEndpoint": 0,
+            "selectedCorrect": 0,
+            "knownBenefit": 0,
+            "unknown": 0,
+            "continuations": 0,
+            "conservativeContinuations": 0,
+            "sourceStillAvailable": 0,
+            "sourceActionChosen": 0,
+            "looseReleaseAfterPrep": 0
+          },
+          "continuations": []
+        }
+      ]
+    }
+  ],
+  "retention": [
+    [
+      {
+        "seed": 74196,
+        "counts": {
+          "noncontact-incumbent": 7,
+          "not-close-alternative": 6,
+          "state-changed": 6,
+          "known-incumbent": 3
+        },
+        "gates": [],
+        "controls": [
+          {
+            "actor": "mira",
+            "t": 22538,
+            "source": "object:634",
+            "motor": "strike",
+            "gap": 5.17831114702858
+          },
+          {
+            "actor": "mira",
+            "t": 24311,
+            "source": "object:634",
+            "motor": "strike",
+            "gap": 5.674660276668146
+          },
+          {
+            "actor": "mira",
+            "t": 24598,
+            "source": "object:634",
+            "motor": "strike",
+            "gap": 5.731942037679255
+          },
+          {
+            "actor": "mira",
+            "t": 26106,
+            "source": "object:634",
+            "motor": "strike",
+            "gap": 5.539973033359274
+          },
+          {
+            "actor": "mira",
+            "t": 28769,
+            "source": "object:634",
+            "motor": "strike",
+            "gap": 5.836168264178559
+          },
+          {
+            "actor": "mira",
+            "t": 28967,
+            "source": "object:634",
+            "motor": "strike",
+            "gap": 5.788036259356886
+          }
+        ]
+      },
+      {
+        "seed": 74200,
+        "counts": {},
+        "gates": [],
+        "controls": []
+      }
+    ],
+    [
+      {
+        "seed": 74197,
+        "counts": {},
+        "gates": [],
+        "controls": []
+      }
+    ]
+  ]
+}

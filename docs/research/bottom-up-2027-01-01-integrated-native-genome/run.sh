@@ -1362,4 +1362,37 @@ replay cmp procedure-capacity.json "$looseChoice/procedure-capacity.json"
 cmp own-loose-procedure.mjs "$repo/dna/experimental/own-loose-procedure.mjs"
 node "$repo/dna/tests/own-loose-procedure.mjs"
 
+readiness="$integrated/readiness-prerequisites"
+(cd "$readiness";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cp "$readiness/"*.mjs .
+cmp own-readiness.mjs "$repo/dna/experimental/own-readiness.mjs"
+cmp own-state-transition.mjs "$repo/dna/experimental/own-state-transition.mjs"
+cmp compose-prerequisite.mjs "$repo/dna/experimental/compose-prerequisite.mjs"
+node test-readiness.mjs
+node test-readiness-native.mjs
+node test-state-transition.mjs
+node test-compose-prerequisite.mjs
+replay node readiness-holdout-run.mjs 1 admission-withheld repeated 960 shadow
+replay node readiness-live-run.mjs 1 admission-withheld repeated 960 shadow
+replay node audit-readiness-port.mjs readiness-port-first.json repeated-loose-0.json body-context-loose-0.json
+replay cmp readiness-port-first.json "$readiness/readiness-port-first.json"
+replay node audit-readiness-port.mjs readiness-port-holdout.json repeated-loose-1.json
+replay cmp readiness-port-holdout.json "$readiness/readiness-port-holdout.json"
+replay node audit-readiness-holdout-loose.mjs repeated-loose-1.json readiness-holdout-loose.json
+replay cmp readiness-holdout-loose.json "$readiness/readiness-holdout-loose.json"
+replay node audit-readiness-live.mjs repeated-readiness-live-1.json repeated-loose-1.json readiness-live-parity.json
+replay cmp readiness-live-parity.json "$readiness/readiness-live-parity.json"
+replay node audit-live.mjs repeated-readiness-live-1.json readiness-live-loose.json
+replay cmp readiness-live-loose.json "$readiness/readiness-live-loose.json"
+replay node audit-state-transitions.mjs state-transitions-first.json repeated-loose-0.json body-context-loose-0.json
+replay node audit-state-transitions.mjs state-transitions-holdout.json repeated-loose-1.json
+replay node audit-transition-forecast.mjs transition-forecasts-first.json state-transitions-first.json
+replay node audit-transition-forecast.mjs transition-forecasts-holdout.json state-transitions-holdout.json
+replay node audit-prerequisite-plan.mjs prerequisite-first.json repeated-procedure-shadow-0.json state-transitions-first.json body-context-loose-0.json state-transitions-first.json
+replay node audit-prerequisite-plan.mjs prerequisite-holdout.json repeated-readiness-live-1.json state-transitions-holdout.json
+replay node audit-retention-opportunities.mjs prerequisite-first.json retention-opportunities-first.json repeated-procedure-shadow-0.json body-context-loose-0.json
+replay node audit-retention-opportunities.mjs prerequisite-holdout.json retention-opportunities-holdout.json repeated-readiness-live-1.json
+replay node compact-prerequisite-results.mjs prerequisite-compact.json
+replay cmp prerequisite-compact.json "$readiness/prerequisite-compact.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

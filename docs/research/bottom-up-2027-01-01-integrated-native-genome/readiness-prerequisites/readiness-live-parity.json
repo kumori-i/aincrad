@@ -1,0 +1,151 @@
+{
+  "checks": 979,
+  "seed": 74197,
+  "fields": 49,
+  "exact": [
+    "site",
+    "seconds",
+    "ecologyValidation",
+    "motionReceipts",
+    "admissionAccepted",
+    "admissionStats",
+    "contacts",
+    "rows",
+    "final",
+    "accepted",
+    "menus",
+    "decisions",
+    "moves",
+    "proofDiagnostics",
+    "frames",
+    "menuBodies",
+    "hypotheses",
+    "stateHypotheses",
+    "proposals",
+    "forecasts",
+    "bodySamples",
+    "chainReceipts",
+    "chainQueries",
+    "chainEnded",
+    "intentionEvents",
+    "agencyOnsets",
+    "agencyEnded",
+    "agencyOffers",
+    "radialLearned",
+    "radialFull",
+    "radialPrefix",
+    "socialPredictions",
+    "socialRegistered",
+    "socialObserved",
+    "appraisalEvents",
+    "expressionObservations",
+    "expressionCalibrations",
+    "expressionWitnesses",
+    "expressionStats",
+    "appraisalStats",
+    "archiveForecasts",
+    "archiveStats",
+    "socialStats",
+    "radialStats",
+    "agencyStats",
+    "waterEndpoints",
+    "waterFeedback",
+    "chainStats",
+    "learnerStats"
+  ],
+  "normalized": [
+    "final[*].discovery.changeMemory.worldId"
+  ],
+  "behaviorHash": "ff22f5c8024f01e0211523c0ed8ae1f5051e185c957cb86eac266b55a08e598b",
+  "queries": 580,
+  "queryHash": "047f40f1e7b4bd1666a793018399f9cc03dc6077dddc067ae914cb6e34d17239",
+  "procedureQueries": {
+    "total": 0,
+    "blocked": 0,
+    "available": 0,
+    "abstain": 0
+  },
+  "procedureHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "stats": {
+    "aster/grasp": {
+      "n": 52,
+      "correct": 23,
+      "wrong": 1,
+      "abstain": 28,
+      "baselineBrier": 0.2760957245900302,
+      "selectedBrier": 0.19952573848960478
+    },
+    "aster/pull": {
+      "n": 52,
+      "correct": 25,
+      "wrong": 0,
+      "abstain": 27,
+      "baselineBrier": 0.29607906374841864,
+      "selectedBrier": 0.1881916316272512
+    },
+    "aster/catch": {
+      "n": 52,
+      "correct": 16,
+      "wrong": 1,
+      "abstain": 35,
+      "baselineBrier": 0.32382092761427217,
+      "selectedBrier": 0.2634887428621261
+    },
+    "aster/strike": {
+      "n": 52,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 52,
+      "baselineBrier": 0.03580885282130644,
+      "selectedBrier": 0.03580885282130644
+    },
+    "aster/inspect_object": {
+      "n": 52,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 52,
+      "baselineBrier": 0.03580885282130644,
+      "selectedBrier": 0.03580885282130644
+    },
+    "mira/grasp": {
+      "n": 64,
+      "correct": 33,
+      "wrong": 1,
+      "abstain": 30,
+      "baselineBrier": 0.25205336087004937,
+      "selectedBrier": 0.1436484519340604
+    },
+    "mira/pull": {
+      "n": 64,
+      "correct": 38,
+      "wrong": 0,
+      "abstain": 26,
+      "baselineBrier": 0.24390369206210613,
+      "selectedBrier": 0.10592346747665465
+    },
+    "mira/catch": {
+      "n": 64,
+      "correct": 37,
+      "wrong": 1,
+      "abstain": 26,
+      "baselineBrier": 0.30065647811051915,
+      "selectedBrier": 0.17888130099577648
+    },
+    "mira/strike": {
+      "n": 64,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 64,
+      "baselineBrier": 0.042276869466635635,
+      "selectedBrier": 0.042276869466635635
+    },
+    "mira/inspect_object": {
+      "n": 64,
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 64,
+      "baselineBrier": 0.042276869466635635,
+      "selectedBrier": 0.042276869466635635
+    }
+  }
+}

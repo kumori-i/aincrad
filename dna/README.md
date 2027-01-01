@@ -187,3 +187,19 @@ handling can make even an exact endpoint connection ambiguous.
 The authored loose physical affordance is separate from this genome
 mechanism. The module supplies bounded evidence only, no choice
 authority or normal-game activation.
+
+### Learn readiness and possible preparation
+
+The opt-in individual memories project whether an action is likely to be
+available in a sensed own body state (createOwnReadinessMemory), and how a
+paid previous operation changed a numerical body state
+(createOwnStateTransitionMemory). The state and actual outcomes are observed
+through the host, and the relationship is learned from distinct past own
+targets; no motor-specific capacity or transition mapping is passed in.
+composeStatePrerequisites connects the two hypotheses: an already permitted
+action might change a blocking state to one in which the next action was
+previously available. The modules supply evidence and tentative alternatives,
+not instructions to release an item or guaranteed physical success.
+[Three native habitats and live matched shadow](../docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md)
+verified the learned projections. A self-maintained goal and causal full-path
+improvement are still unproven; production and normal-game defaults unchanged.

@@ -1,0 +1,7 @@
+import a from 'node:assert/strict';import {ownMenuBatch} from './native-readiness-port.mjs';
+const scope={actor:'A',session:'s',epoch:0,scene:'w'},obj=(id,x=1,motion='still')=>({id,scene:'w',position:{x,y:0},motion,appearance:{shape:'s',color:'c',texture:'t'}}),choice=(targetId,type)=>({action:{targetId,type},score:1}),menu={t:1,actualMatch:true,need:'understanding',view:{actor:'A',epoch:0,scene:'w',position:{x:0,y:0},inventory:['held'],objects:[obj('x'),obj('held'),obj('far',90),obj('moving',1,'moving'),obj('unlisted'),obj('bad',NaN),{...obj('other'),scene:'z'}]},trace:{choices:['x','held','far','moving','bad','other'].flatMap(x=>[choice(x,'grasp'),choice(x,'inspect_object')])}};
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++};
+const b=ownMenuBatch(scope,menu,80);eq(b.context,'1');eq(b.rows.map(x=>x.target),['x','x','x','x','x']);eq(b.rows.find(x=>x.motor==='grasp').available,true);eq(b.rows.find(x=>x.motor==='pull').available,false);
+for(const m of [null,{...menu,actualMatch:false},{...menu,need:'water'},{...menu,t:-1},{...menu,view:{...menu.view,actor:'B'}},{...menu,view:{...menu.view,epoch:1}},{...menu,view:{...menu.view,scene:'z'}},{...menu,view:{...menu.view,inventory:['a','a']}},{...menu,view:{...menu.view,position:{x:NaN,y:0}}},{...menu,trace:{choices:[]}}])eq(ownMenuBatch(scope,m,80),null);
+eq(ownMenuBatch(scope,menu,0),null);eq(ownMenuBatch(scope,menu,NaN),null);
+console.log(n+' native adapter safeguards passed');

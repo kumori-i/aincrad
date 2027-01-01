@@ -1230,6 +1230,76 @@
       "capabilities": [
         "own-loose-procedure-ancestry"
       ]
+    },
+    {
+      "id": "own-readiness",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-readiness.mjs"
+      ],
+      "factory": "createOwnReadinessMemory",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "targets": 64,
+        "contexts": 16,
+        "motors": 16,
+        "minMatchedTargets": 2
+      },
+      "capabilities": [
+        "own-opportunity-readiness"
+      ]
+    },
+    {
+      "id": "own-state-transition",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-state-transition.mjs"
+      ],
+      "factory": "createOwnStateTransitionMemory",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 128,
+        "minDistinct": 2
+      },
+      "capabilities": [
+        "learned-own-state-transition"
+      ]
+    },
+    {
+      "id": "compose-prerequisite",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/compose-prerequisite.mjs"
+      ],
+      "factory": "composeStatePrerequisites",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "maxOptions": 512
+      },
+      "capabilities": [
+        "learned-state-prerequisite-composition"
+      ]
     }
   ],
   "experimentalRuntime": {

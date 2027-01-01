@@ -76,3 +76,7 @@ export {createOwnBodyForecast,OWN_BODY_FORECAST_RULES} from './experimental/own-
 export {createOwnBodySurprise,BODY_SURPRISE_RULES} from './experimental/own-body-surprise.mjs';
 
 export {createOwnLooseProcedureMemory,LOOSE_PROCEDURE_RULES} from './experimental/own-loose-procedure.mjs';
+
+export {createOwnReadinessMemory,READINESS_RULES} from './experimental/own-readiness.mjs';
+export {createOwnStateTransitionMemory,STATE_TRANSITION_RULES} from './experimental/own-state-transition.mjs';
+export {composeStatePrerequisites,STATE_PREREQUISITE_RULES} from './experimental/compose-prerequisite.mjs';
