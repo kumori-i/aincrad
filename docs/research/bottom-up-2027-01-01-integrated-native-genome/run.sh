@@ -1854,4 +1854,36 @@ node select-rich-social.mjs
 cmp rich-social-panel.json "$richSocial/rich-social-panel.json"
 cmp rich-social-selection.json "$richSocial/rich-social-selection.json"
 
+# Prepared only: next scheduled native rich-social behavioral runs are
+# not part of a claimed result until their actual evidence is verified.
+mkdir -p "$lab/rich-social-live-v1/fresh"
+cd "$lab/rich-social-live-v1/fresh"
+cp "$lab/thermal-holdout-v1/fresh/"*.mjs "$lab/thermal-holdout-v1/fresh/"*panel.json .
+cp -aL "$lab/thermal-holdout-v1/fresh/source" source
+cp "$richSocial/"{rich-social-run.mjs,rich-social-panel.json,rich-social-run-freeze.sha256} .
+sha256sum -c rich-social-run-freeze.sha256
+node --check rich-social-run.mjs
+
+adaptiveAmbient="$integrated/adaptive-ambient"
+mkdir -p "$lab/adaptive-ambient-v1/fresh"
+cd "$lab/adaptive-ambient-v1/fresh"
+cp "$lab/thermal-choice-v1/fresh/"*.mjs "$lab/thermal-choice-v1/fresh/"*panel.json .
+cp -aL "$lab/thermal-choice-v1/fresh/source" source
+cp "$adaptiveAmbient/"*.mjs "$adaptiveAmbient/"*.sha256 .
+sha256sum -c adaptive-ambient-freeze.sha256
+sha256sum -c adaptive-ambient-audit-freeze.sha256
+node test-own-ambient-persistence.mjs
+node test-own-ambient-effect.mjs
+cmp own-ambient-effect.mjs "$ambientEffect/own-ambient-effect.mjs"
+cmp own-ambient-effect.mjs "$repo/dna/experimental/own-ambient-effect.mjs"
+cmp own-ambient-persistence.mjs "$repo/dna/experimental/own-ambient-persistence.mjs"
+sha256sum -c adaptive-ambient-intervals-freeze.sha256
+(cd "$adaptiveAmbient";sha256sum -c results.sha256)
+replay node adaptive-ambient-run.mjs 1 admission-withheld prepared-holdout 3600 shadow on active shadow physical feedback
+replay node adaptive-ambient-run.mjs 1 admission-withheld prepared-holdout 3600 shadow on active shadow physical fixed
+replay node audit-adaptive-ambient.mjs prepared-holdout-adaptive-ambient-feedback-1.json prepared-holdout-adaptive-ambient-fixed-1.json "$lab/thermal-choice-v1/fresh/prepared-holdout-thermal-choice-active-1.json" adaptive-ambient-results.json
+replay cmp adaptive-ambient-results.json "$adaptiveAmbient/adaptive-ambient-results.json"
+replay node audit-adaptive-ambient-intervals.mjs prepared-holdout-adaptive-ambient-feedback-1.json prepared-holdout-adaptive-ambient-fixed-1.json adaptive-ambient-results.json adaptive-ambient-intervals.json
+replay cmp adaptive-ambient-intervals.json "$adaptiveAmbient/adaptive-ambient-intervals.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

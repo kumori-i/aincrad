@@ -1,0 +1,70 @@
+{
+  "splitAt": 3147.066666679127,
+  "out": [
+    {
+      "arm": "feedback",
+      "fullOverlappingCoveredSeconds": 294.9500000000604,
+      "coveredSecondsStrictlyAfterChoice": 260.15,
+      "endingWaterDeficitMl": 127.49583880254903,
+      "ordinaryStop": {
+        "at": 3395.6666666822925,
+        "action": {
+          "type": "sample",
+          "targetId": "object:750"
+        },
+        "need": "food",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "waits": 50
+      }
+    },
+    {
+      "arm": "fixed",
+      "fullOverlappingCoveredSeconds": 46.34999999999865,
+      "coveredSecondsStrictlyAfterChoice": 11.55,
+      "endingWaterDeficitMl": 303.93870084658954,
+      "ordinaryStop": {
+        "at": 3147.066666679127,
+        "action": {
+          "type": "sample",
+          "targetId": "object:750"
+        },
+        "need": "food",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "shivering",
+          "energy": "waning",
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "waits": 6
+      }
+    }
+  ],
+  "stopDelay": 248.6000000031654,
+  "sameResumedAction": true,
+  "scope": "Post-outcome interval correction and endpoint diagnostics only, no policy adjustment."
+}

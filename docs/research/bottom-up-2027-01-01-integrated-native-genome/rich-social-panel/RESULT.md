@@ -31,3 +31,10 @@ Independent static re-execution from exact frozen source and all input
 panels exited zero. Both the selected panel and complete selection
 report reproduced byte-for-byte. These starts remain frozen for the
 next behavioral run.
+
+Prepared next life runner copies the exact frozen ordinary native thermal
+holdout host/adapters, changing only frozen panel, allowed seed assertion,
+and result filename. It can run active/withheld under the same 3600s
+horizon and actual native observations. Syntax and source/panel hashes
+checked; no agent run or result claimed yet. Next use these exact starts,
+not another outcome-selected site.

@@ -1513,6 +1513,55 @@
       "capabilities": [
         "learned-ambient-intention"
       ]
+    },
+    {
+      "id": "own-ambient-effect-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-ambient-effect.mjs"
+      ],
+      "factory": "createOwnAmbientEffectMemory",
+      "requires": [
+        "senses",
+        "body",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64,
+        "minimumDistinctFeatures": 2,
+        "defaultNearRadius": 40,
+        "stationaryTolerance": 3
+      },
+      "capabilities": [
+        "own-ambient-effect-memory"
+      ]
+    },
+    {
+      "id": "own-ambient-persistence",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-ambient-persistence.mjs"
+      ],
+      "factory": "assessOwnAmbientPersistence",
+      "requires": [
+        "senses",
+        "body",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "recentLimit": 8,
+        "maximumReceiptGap": 8,
+        "epsilon": 1e-09
+      },
+      "capabilities": [
+        "own-ambient-persistence"
+      ]
     }
   ],
   "experimentalRuntime": {

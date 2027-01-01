@@ -363,3 +363,18 @@ learned procedure remained retained and resumed. 805 checks,47 exact
 fields. Not a decision-performance improvement; no automatic
 goal abandonment or widened gate. Alternate path is a possibility,
 not guaranteed actual access.
+
+### Jan 1 13:50 UTC: adaptive own body care and retained effects
+[Matched adaptive ambient](../docs/research/bottom-up-2027-01-01-integrated-native-genome/adaptive-ambient/RESULT.md):
+Mira reproduced earlier learned return and six own paid stays, then
+continued44 actual additional waits (220s paid,17.6 cold-strain relief)
+while her own earlier outcome and present warning supported it. At
+comfortable she stopped after50 total waits and resumed the exact same
+ordinary sample action delayed248.6s versus fixed cap. Strict post-split
+protection260.15s vs11.55s. No arbitrary six-count stop in feedback arm,
+existing safety priorities unchanged. Later shivering returned, not
+complete survival/optimal trade-off. 5857 checks,44 exact fields and39
+pure guards. Independent same-context effect memory stored50 actual
+paid receipts and made49 prospective forecasts; previous-paid baseline
+equally precise, no forecast authority. The two exact tested portable
+research modules bring declarative genome to68, capabilities to84.

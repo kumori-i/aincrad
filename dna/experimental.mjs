@@ -97,3 +97,6 @@ export {createConsolidatingBodyChain,BODY_CHAIN_ARCHIVE_RULES} from './experimen
 export {createOwnLocalTransition} from './experimental/own-local-transition.mjs';
 
 export {ambientCareEligible,learnedAmbientApproach,learnedAmbientStay} from './experimental/learned-ambient-intention.mjs';
+
+export {createOwnAmbientEffectMemory,AMBIENT_EFFECT_RULES} from './experimental/own-ambient-effect.mjs';
+export {assessOwnAmbientPersistence,AMBIENT_PERSISTENCE_RULES} from './experimental/own-ambient-persistence.mjs';

@@ -1004,3 +1004,32 @@ found no peer private thermal warning at 10-second simultaneous
 visible body sample positions (paired46/128 per arm). This is a
 nonopportunity, not proof of a missing social learning mechanism.
 Keep private peer signals off the observer port.
+
+## Jan 1 13:49 UTC: feedback determines when to cease care
+
+[Matched adaptive persistence](adaptive-ambient/RESULT.md), 5857 checks:
+Mira returned and first six waits exactly as prior, then continued44
+more paid waits (220s,17.6 strain easing). She ceased when her body felt
+comfortable, and ordinary food sampling was identical to the fixed
+arm's earlier action, delayed248.60s. Genuine post-split cover260.15s vs
+11.55s fixed. Current body care gates preserved, later shivering still
+returned. Live own-effect memory50 accepted,49 prior-only forecasts;
+average error equal to the last-paid comparator in this constant-rate
+host. No predictive advantage or optimal competing-care trade-off
+demonstrated. Two optional portable genome modules (68 total) preserve
+the exact tested implementation.
+
+**Next hourly cycle:** launch two ordinary full native rich-social lives
+from the frozen outcome-blind 74205/74206 panel prepared in
+rich-social-live-v1/fresh. Command e.g.
+node rich-social-run.mjs 0 admission-withheld rich-social 3600 shadow on active shadow physical active
+and corresponding site1 and matched withheld if resource capacity allows.
+First audit genuine exploration, actual native bodily discovery sequences,
+peer visibility before own skill and whether actual competing options
+are available. Use prior learning mechanisms with no imported acquired
+memory, no target label, forced placement, or weakened safety. Prefer
+new positive independent learning and social transfer; no more tuning
+the one sparse blocked route. Later test unfamiliar feature transfer and
+sensed variable conditions, compare direct learned effect forecasts
+with last-paid rate, and explore actual body-signal tradeoffs from
+experience rather than authored goal rewards.
