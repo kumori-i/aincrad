@@ -2450,6 +2450,20 @@ node test-own-ambient-axis-transfer.mjs
 node --check spatial-repetition-run.mjs
 node --check audit-spatial-repetition.mjs
 node --check audit-ambient-axis-transfer.mjs
+(cd "$spatialRepetition/original-site1";sha256sum -c results.sha256)
+(cd "$ambientAxis";sha256sum -c original-site1-results.sha256)
+peerSpatialOriginal="$integrated/peer-spatial-interest"
+cp "$peerSpatialOriginal/"{peer-visible-location-visit.mjs,audit-peer-visible-location-visit.mjs} .
+(cd "$peerSpatialOriginal";sha256sum -c original-site1-results.sha256)
+for arm in multi single withheld;do
+ replay node spatial-repetition-run.mjs 1 admission-withheld diverse-need 3600 shadow on active shadow physical active withheld "$arm"
+ replay node audit-ambient-axis-transfer.mjs "ambient-axis-1-$arm.json" "diverse-need-spatial-repetition-$arm-1.json"
+ replay cmp "ambient-axis-1-$arm.json" "$ambientAxis/ambient-axis-1-$arm.json"
+ replay node audit-peer-visible-location-visit.mjs "peer-spatial-1-$arm.json" "diverse-need-spatial-repetition-$arm-1.json"
+ replay cmp "peer-spatial-1-$arm.json" "$peerSpatialOriginal/peer-spatial-1-$arm.json"
+done
+replay node --max-old-space-size=6144 audit-spatial-repetition.mjs spatial-repetition-result-1.json diverse-need-spatial-repetition-multi-1.json diverse-need-spatial-repetition-single-1.json diverse-need-spatial-repetition-withheld-1.json "$noveltyCausal/spatial-novelty-result-1.json"
+replay cmp spatial-repetition-result-1.json "$spatialRepetition/original-site1/spatial-repetition-result-1.json"
 cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
 cmp spatial-novelty-arbitration.mjs "$repo/dna/experimental/spatial-novelty-arbitration.mjs"
 recoveryProtection="$spatialRepetition/recovery-protection"

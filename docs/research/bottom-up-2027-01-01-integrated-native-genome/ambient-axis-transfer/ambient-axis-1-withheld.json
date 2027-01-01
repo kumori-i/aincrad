@@ -1,0 +1,60 @@
+{
+  "checks": 22,
+  "authority": false,
+  "interpretation": "only prior verified reversible visual/sensory transition; cross-context tentative per-axis hypotheses; no semantic purpose, bodily reward or decision authority",
+  "out": [
+    {
+      "seed": 74220,
+      "arm": "withheld",
+      "transitions": 1,
+      "counts": {
+        "insufficient-prior": 3
+      },
+      "scores": {},
+      "predictions": [
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 735.9999999996593,
+          "cue": {
+            "id": "recess:structure:158:-21",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "hot"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "breezy"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

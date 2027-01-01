@@ -1,0 +1,102 @@
+{
+  "checks": 42,
+  "authority": false,
+  "interpretation": "only prior verified reversible visual/sensory transition; cross-context tentative per-axis hypotheses; no semantic purpose, bodily reward or decision authority",
+  "out": [
+    {
+      "seed": 74220,
+      "arm": "single",
+      "transitions": 2,
+      "counts": {
+        "insufficient-prior": 6
+      },
+      "scores": {},
+      "predictions": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 448.9999999999203,
+          "cue": {
+            "id": "recess:structure:141:-11",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "comfortable"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "breezy"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "none"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 706.9999999996857,
+          "cue": {
+            "id": "recess:structure:137:-9",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "hot"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "breezy"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

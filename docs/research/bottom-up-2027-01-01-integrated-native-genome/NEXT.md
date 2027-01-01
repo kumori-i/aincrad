@@ -1520,3 +1520,14 @@ tentative attention. No qualifying new choice: 16 protected,
 action authority. Peer-visible location recognition perception-only
 candidate can enter optional genome; actual social-directed curiosity
 is not yet demonstrated. See peer-spatial-interest/inquiry-shadow.
+
+## Jan1 18:40 UTC: original site74220 full-life repetition opportunity null
+Three original-protocol 3600s lives completed. 275 checks, 50 fields
+matched through first choice, then exact multi/single full-life parity;
+only first actual curiosity-based earlier sensory association. Aster
+later ordinarily discovered a second different-feature sensation, not
+a second experimental choice. No later learned thermal reuse or
+peer-visit opportunity. Ambient-axis transfer had 15 insufficient-
+prior axes (matched repeated branches included), no scored forecast.
+Corrected 74219 triplet still underway. Results separately retained in
+spatial-familiarity/repetition/original-site1.
