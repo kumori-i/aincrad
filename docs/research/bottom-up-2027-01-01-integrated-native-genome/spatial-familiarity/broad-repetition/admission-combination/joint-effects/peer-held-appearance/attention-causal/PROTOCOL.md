@@ -37,3 +37,16 @@ no pending recovery, and no held target. Existing choice scores,
 other ranks, body priorities, menu, genuine earlier observation and
 source/motor uncertainty rules unchanged. No native default activation.
 The corrected active/withheld repeat tests the same calibrated gate.
+
+Second correction: v2 active selected the intended different
+inspection; v2 withheld shadow proposal inadvertently marked the
+later spatial shadow query protected at the same gate. Actual ordinary
+spatial choice was ineligible, but the full earlier diagnostic parity
+correctly detected the difference. Retain v2 withheld as an invalid
+control for this strict audit; do not ignore protected-rank mismatch.
+v3 removes only the withheld shadow proposal from later native ranks;
+it still records the tentative observation/selection separately.
+Active v2 is unchanged by that correction. Reexecute corrected
+withheld v3 and require original exact ordinary behavior plus all
+other ordinary fields through240s. No action permission inferred
+from shadow records.

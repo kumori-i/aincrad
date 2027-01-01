@@ -1,0 +1,277 @@
+{
+  "checks": 36,
+  "seed": 74225,
+  "horizon": 1799.9999999986917,
+  "authority": false,
+  "interpretation": "descriptive full-life bodily outcomes and independently observed follow-through, not matched causal efficiency after divergent actions",
+  "summaries": [
+    {
+      "arm": "multi",
+      "horizon": 1799.9999999986917,
+      "body": [
+        {
+          "actor": "aster",
+          "samples": 180,
+          "bodyStates": {
+            "settled": 84,
+            "uncomfortable": 96
+          },
+          "hunger": {
+            "content": 147,
+            "peckish": 33
+          },
+          "thirst": {
+            "quenched": 166,
+            "dry mouth": 14
+          },
+          "phys": {
+            "health": {
+              "min": 99.99239108635622,
+              "max": 100,
+              "last": 99.99239108635622
+            },
+            "availableEnergyKcal": {
+              "min": 186.65098140486225,
+              "max": 1084.3838677775937,
+              "last": 225.2328258492613
+            },
+            "storedEnergyKcal": {
+              "min": 82717.02999995404,
+              "max": 84000,
+              "last": 82717.02999995404
+            },
+            "waterDeficitMl": {
+              "min": 0.006944444444444445,
+              "max": 378.19108633357104,
+              "last": 77.16538096843216
+            },
+            "stamina": {
+              "min": 26.278389113736075,
+              "max": 98.35800000000063,
+              "last": 64.62120022483747
+            },
+            "fatigue": {
+              "min": 5.247069972225467,
+              "max": 25.231409705263616,
+              "last": 20.536949705262064
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 11.720101859578678,
+              "last": 11.720101859578678
+            }
+          },
+          "paidContacts": 103,
+          "typedEffects": {
+            "observation-without-detachment": 32,
+            "observed-nondetachment": 32,
+            "material-detached": 12,
+            "custody-acquired": 11
+          },
+          "authenticBodyFeedback": {
+            "water relief": 28,
+            "sustained": 20
+          }
+        },
+        {
+          "actor": "mira",
+          "samples": 180,
+          "bodyStates": {
+            "settled": 102,
+            "uncomfortable": 78
+          },
+          "hunger": {
+            "content": 180
+          },
+          "thirst": {
+            "quenched": 177,
+            "dry mouth": 3
+          },
+          "phys": {
+            "health": {
+              "min": 99.99330774735797,
+              "max": 100,
+              "last": 99.99330774735797
+            },
+            "availableEnergyKcal": {
+              "min": 273.0485404395596,
+              "max": 1087.957201110935,
+              "last": 309.8535404395261
+            },
+            "storedEnergyKcal": {
+              "min": 82744.37333328836,
+              "max": 84000,
+              "last": 82744.37333328836
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 358.40421535380153,
+              "last": 288.7458337612251
+            },
+            "stamina": {
+              "min": 26.838186938479772,
+              "max": 99.36000000000026,
+              "last": 60.772409160687914
+            },
+            "fatigue": {
+              "min": 5.157736638892099,
+              "max": 26.37225644183065,
+              "last": 21.85164533071796
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 10.770152018936589,
+              "last": 10.770152018936589
+            }
+          },
+          "paidContacts": 143,
+          "typedEffects": {
+            "observation-without-detachment": 59,
+            "observed-nondetachment": 41,
+            "material-detached": 18,
+            "custody-acquired": 13
+          },
+          "authenticBodyFeedback": {
+            "water relief": 33,
+            "sustained": 30
+          }
+        }
+      ],
+      "secondGate": null
+    },
+    {
+      "arm": "single",
+      "horizon": 1799.9999999986917,
+      "body": [
+        {
+          "actor": "aster",
+          "samples": 180,
+          "bodyStates": {
+            "settled": 84,
+            "uncomfortable": 96
+          },
+          "hunger": {
+            "content": 147,
+            "peckish": 33
+          },
+          "thirst": {
+            "quenched": 166,
+            "dry mouth": 14
+          },
+          "phys": {
+            "health": {
+              "min": 99.99239108635622,
+              "max": 100,
+              "last": 99.99239108635622
+            },
+            "availableEnergyKcal": {
+              "min": 186.65098140486225,
+              "max": 1084.3838677775937,
+              "last": 225.2328258492613
+            },
+            "storedEnergyKcal": {
+              "min": 82717.02999995404,
+              "max": 84000,
+              "last": 82717.02999995404
+            },
+            "waterDeficitMl": {
+              "min": 0.006944444444444445,
+              "max": 378.19108633357104,
+              "last": 77.16538096843216
+            },
+            "stamina": {
+              "min": 26.278389113736075,
+              "max": 98.35800000000063,
+              "last": 64.62120022483747
+            },
+            "fatigue": {
+              "min": 5.247069972225467,
+              "max": 25.231409705263616,
+              "last": 20.536949705262064
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 11.720101859578678,
+              "last": 11.720101859578678
+            }
+          },
+          "paidContacts": 103,
+          "typedEffects": {
+            "observation-without-detachment": 32,
+            "observed-nondetachment": 32,
+            "material-detached": 12,
+            "custody-acquired": 11
+          },
+          "authenticBodyFeedback": {
+            "water relief": 28,
+            "sustained": 20
+          }
+        },
+        {
+          "actor": "mira",
+          "samples": 180,
+          "bodyStates": {
+            "settled": 102,
+            "uncomfortable": 78
+          },
+          "hunger": {
+            "content": 180
+          },
+          "thirst": {
+            "quenched": 177,
+            "dry mouth": 3
+          },
+          "phys": {
+            "health": {
+              "min": 99.99330774735797,
+              "max": 100,
+              "last": 99.99330774735797
+            },
+            "availableEnergyKcal": {
+              "min": 273.0485404395596,
+              "max": 1087.957201110935,
+              "last": 309.8535404395261
+            },
+            "storedEnergyKcal": {
+              "min": 82744.37333328836,
+              "max": 84000,
+              "last": 82744.37333328836
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 358.40421535380153,
+              "last": 288.7458337612251
+            },
+            "stamina": {
+              "min": 26.838186938479772,
+              "max": 99.36000000000026,
+              "last": 60.772409160687914
+            },
+            "fatigue": {
+              "min": 5.157736638892099,
+              "max": 26.37225644183065,
+              "last": 21.85164533071796
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 10.770152018936589,
+              "last": 10.770152018936589
+            }
+          },
+          "paidContacts": 143,
+          "typedEffects": {
+            "observation-without-detachment": 59,
+            "observed-nondetachment": 41,
+            "material-detached": 18,
+            "custody-acquired": 13
+          },
+          "authenticBodyFeedback": {
+            "water relief": 33,
+            "sustained": 30
+          }
+        }
+      ],
+      "secondGate": null
+    }
+  ]
+}

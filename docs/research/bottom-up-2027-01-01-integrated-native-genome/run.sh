@@ -2801,6 +2801,23 @@ cp -aL "$lab/joint-fresh-v1/fresh/source" source
 cp "$jointRepeat/"*.mjs .
 node --check joint-repeat-run.mjs
 node --check audit-joint-repeat.mjs
+(cd "$jointRepeat";sha256sum -c results.sha256)
+for i in 0 1;do
+ for arm in multi single;do replay node joint-repeat-run.mjs "$i" admission-active joint-fresh 1800 shadow on active shadow physical active withheld multi "$arm";done
+ m="joint-fresh-joint-repeat-multi-$i.json";ss="joint-fresh-joint-repeat-single-$i.json"
+ replay node --max-old-space-size=5120 audit-joint-repeat.mjs "joint-repeat-result-$i.json" "$m" "$ss" "$lab/joint-fresh-v1/fresh/joint-fresh-joint-fresh-active-$i.json"
+ compareArchive "joint-repeat-result-$i.json" "$jointRepeat/joint-repeat-result-$i.json"
+ replay node --max-old-space-size=4096 audit-joint-repeat-followthrough.mjs "joint-repeat-followthrough-$i.json" "joint-repeat-result-$i.json" "$m" "$ss"
+ compareArchive "joint-repeat-followthrough-$i.json" "$jointRepeat/joint-repeat-followthrough-$i.json"
+ replay node audit-portable-joint-parity.mjs "portable-joint-repeat-$i.json" "$m" "$ss"
+ compareArchive "portable-joint-repeat-$i.json" "$jointRepeat/portable-joint-repeat-$i.json"
+ replay node audit-joint-effect-retention.mjs "joint-effect-retention-repeat-$i.json" "$m" "$ss"
+ compareArchive "joint-effect-retention-repeat-$i.json" "$jointRepeat/joint-effect-retention-repeat-$i.json"
+ replay node --max-old-space-size=4096 audit-custody-consequence.mjs "custody-consequence-repeat-$i.json" "$m" "$ss"
+ compareArchive "custody-consequence-repeat-$i.json" "$jointRepeat/custody-consequence-repeat-$i.json"
+ replay node --max-old-space-size=4096 audit-context-conditioned-custody.mjs "context-conditioned-repeat-$i.json" "$m" "$ss"
+ compareArchive "context-conditioned-repeat-$i.json" "$jointRepeat/context-conditioned-repeat-$i.json"
+done
 peerHeldAttention="$peerHeldAppearance/attention-causal"
 mkdir -p "$lab/peer-held-attention-v1/fresh"
 cd "$lab/peer-held-attention-v1/fresh"
@@ -2820,6 +2837,33 @@ cp "$peerHeldAttention/peer-held-attention-v2-run.mjs" .
 node --check source/src/discovery.js
 node --check source/src/controller.js
 node --check peer-held-attention-v2-run.mjs
+cp "$peerHeldAttention/"{peer-held-attention-v3-run.mjs,audit-peer-held-attention-v3-causal.mjs,audit-calibrated-held-followthrough.mjs} .
+node --check peer-held-attention-v3-run.mjs
+node --check audit-peer-held-attention-v3-causal.mjs
+(cd "$peerHeldAttention";sha256sum -c results.sha256)
+replay node peer-held-attention-v2-run.mjs 1 admission-active joint-fresh 240 shadow on active shadow physical active withheld multi withheld active
+replay node peer-held-attention-v3-run.mjs 1 admission-active joint-fresh 240 shadow on active shadow physical active withheld multi withheld withheld
+replay node --max-old-space-size=4096 audit-peer-held-attention-v3-causal.mjs peer-held-attention-v3-result.json joint-fresh-peer-held-attention-v2-active-1.json joint-fresh-peer-held-attention-v3-withheld-1.json "$lab/joint-fresh-v1/fresh/joint-fresh-joint-fresh-withheld-1.json" "$freshJoint/peer-held-attention-fresh-1.json"
+compareArchive peer-held-attention-v3-result.json "$peerHeldAttention/peer-held-attention-v3-result.json"
+replay node audit-calibrated-held-followthrough.mjs peer-held-attention-followthrough.json peer-held-attention-v3-result.json joint-fresh-peer-held-attention-v2-active-1.json joint-fresh-peer-held-attention-v3-withheld-1.json
+compareArchive peer-held-attention-followthrough.json "$peerHeldAttention/peer-held-attention-followthrough.json"
+peerFresh="$peerHeldAttention/fresh-panel"
+mkdir -p "$lab/peer-fresh-panel"
+cd "$lab/peer-fresh-panel"
+cp "$lab/joint-fresh-panel/"*.json "$lab/joint-fresh-panel/peer-cue.mjs" .
+cp -aL "$lab/joint-fresh-panel/source" source
+cp "$peerFresh/"{select-peer-fresh.mjs,peer-held-fresh-run.mjs,audit-peer-held-fresh.mjs,peer-fresh-panel.json,peer-fresh-selection.json,peer-fresh-source-freeze.sha256} .
+sha256sum -c peer-fresh-source-freeze.sha256
+node select-peer-fresh.mjs
+cmp peer-fresh-panel.json "$peerFresh/peer-fresh-panel.json"
+cmp peer-fresh-selection.json "$peerFresh/peer-fresh-selection.json"
+mkdir -p "$lab/peer-held-fresh-v1/fresh"
+cd "$lab/peer-held-fresh-v1/fresh"
+cp "$lab/peer-held-attention-v2/fresh/"*.mjs "$lab/peer-fresh-panel/peer-fresh-panel.json" .
+cp -aL "$lab/peer-held-attention-v2/fresh/source" source
+cp "$peerFresh/"{peer-held-fresh-run.mjs,audit-peer-held-fresh.mjs} .
+node --check peer-held-fresh-run.mjs
+node --check audit-peer-held-fresh.mjs
 cd "$lab/joint-admission-v1/fresh"
 (cd "$custodyConsequence";sha256sum -c calibration-results.sha256)
 (cd "$portableJoint";sha256sum -c calibration-results.sha256)
@@ -2864,6 +2908,21 @@ replay node audit-fresh-route-witness.mjs fresh-route-witness-result.json joint-
 compareArchive fresh-route-witness-result.json "$freshRoute/fresh-route-witness-result.json"
 replay node audit-planned-approach-history.mjs fresh-planned-approach-history.json fresh-route-witness-result.json
 compareArchive fresh-planned-approach-history.json "$freshRoute/fresh-planned-approach-history.json"
+cp "$spatialFamiliarity/inquiry-regulation/own-inquiry-route-regulation.mjs" .
+cp "$freshRoute/"{audit-fresh-movement-regulation-opportunity.mjs,audit-fresh-paid-goal-followthrough.mjs} .
+replay node audit-fresh-movement-regulation-opportunity.mjs fresh-movement-regulation-opportunity.json joint-fresh-fresh-route-witness-withheld-1.json fresh-paid-movement-result.json
+compareArchive fresh-movement-regulation-opportunity.json "$freshRoute/fresh-movement-regulation-opportunity.json"
+replay node audit-fresh-paid-goal-followthrough.mjs fresh-paid-goal-followthrough.json joint-fresh-fresh-route-witness-withheld-1.json fresh-paid-movement-result.json fresh-movement-regulation-opportunity.json "$lab/joint-fresh-v1/fresh/joint-fresh-joint-fresh-withheld-1.json"
+compareArchive fresh-paid-goal-followthrough.json "$freshRoute/fresh-paid-goal-followthrough.json"
+routeAppraisal="$plannedApproach/route-appraisal"
+cp "$routeAppraisal/"*.mjs .
+(cd "$routeAppraisal";sha256sum -c route-appraisal-freeze.sha256;sha256sum -c results.sha256)
+cp "$repo/dna/experimental/functional-appraisal.mjs" .
+node test-own-paid-route-appraisal.mjs
+replay node audit-own-paid-route-appraisal.mjs fresh-route-appraisal.json fresh-paid-movement-result.json joint-fresh-fresh-route-witness-withheld-1.json fresh-planned-approach-history.json
+compareArchive fresh-route-appraisal.json "$routeAppraisal/fresh-route-appraisal.json"
+replay node audit-optional-route-regulation-opportunity.mjs fresh-route-regulation-opportunity.json joint-fresh-fresh-route-witness-withheld-1.json fresh-paid-movement-result.json fresh-planned-approach-history.json fresh-route-appraisal.json
+compareArchive fresh-route-regulation-opportunity.json "$routeAppraisal/fresh-route-regulation-opportunity.json"
 cmp "$portableJoint/own-evidence-dominance.mjs" "$repo/dna/experimental/own-evidence-dominance.mjs"
 cmp "$plannedApproach/own-planned-approach-memory.mjs" "$repo/dna/experimental/own-planned-approach-memory.mjs"
 cd "$lab/broad-repetition-v1/fresh"

@@ -1,0 +1,74 @@
+{
+  "checks": 17,
+  "seed": 74226,
+  "authority": false,
+  "outcomes": [
+    {
+      "actor": "aster",
+      "target": {
+        "x": -8640,
+        "y": 9280
+      },
+      "failedAttempts": 2,
+      "paidFailedSeconds": 13.000000000000178,
+      "knownGoal": null,
+      "arrived": null,
+      "sameGoal": false,
+      "followups": []
+    },
+    {
+      "actor": "aster",
+      "target": {
+        "x": -9360,
+        "y": 9440
+      },
+      "failedAttempts": 2,
+      "paidFailedSeconds": 13.000000000000178,
+      "knownGoal": {
+        "techniqueId": "technique:aster:117",
+        "sourceId": "object:515",
+        "previousSuccesses": 2,
+        "need": "food"
+      },
+      "arrived": null,
+      "sameGoal": false,
+      "followups": []
+    },
+    {
+      "actor": "mira",
+      "target": {
+        "x": -8640,
+        "y": 9280
+      },
+      "failedAttempts": 5,
+      "paidFailedSeconds": 37.966666666667194,
+      "knownGoal": null,
+      "arrived": null,
+      "sameGoal": false,
+      "followups": []
+    },
+    {
+      "actor": "mira",
+      "target": {
+        "x": -9120,
+        "y": 9200
+      },
+      "failedAttempts": 4,
+      "paidFailedSeconds": 13.383333333333308,
+      "knownGoal": {
+        "techniqueId": "technique:mira:93",
+        "sourceId": "object:725",
+        "previousSuccesses": 6,
+        "need": "food"
+      },
+      "arrived": {
+        "startedAt": 449.3166666665867,
+        "endedAt": 453.2333333332498,
+        "paid": 3.7499999999999916,
+        "eventId": 377
+      },
+      "sameGoal": true,
+      "followups": []
+    }
+  ]
+}

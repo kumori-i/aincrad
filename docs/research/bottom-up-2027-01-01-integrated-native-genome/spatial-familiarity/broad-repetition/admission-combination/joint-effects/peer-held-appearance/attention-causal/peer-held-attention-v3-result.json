@@ -1,0 +1,71 @@
+{
+  "checks": 161,
+  "seed": 74226,
+  "at": 61.983333333331096,
+  "actor": "mira",
+  "observedAt": 32.24999999999945,
+  "priorPeer": "aster",
+  "observedItem": "object:718",
+  "inspectedDifferentItem": "object:717",
+  "prefixFields": 57,
+  "prefixHash": "66e32e60baf214a2bffd9961a351982908653cd7c0b70d4f8d660f4d42cbd9e8",
+  "originalOrdinaryFields": 57,
+  "originalOrdinaryHash": "a29a441f42e5bde2b95404421ef0563a2ee79546a7e7fe1fc854e673b9795377",
+  "arms": [
+    {
+      "arm": "active",
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:717"
+      },
+      "paid": 1.6531719099931654,
+      "completedAt": 63.64999999999767,
+      "code": "OBJECT_OBSERVED",
+      "laterOnInspectedTarget": [
+        {
+          "at": 66.61666666666417,
+          "paid": 4.890266205126607,
+          "code": "nothing_detached",
+          "typed": "observed-nondetachment"
+        },
+        {
+          "at": 72.18333333333052,
+          "paid": 2.4451331025633034,
+          "code": "object_held",
+          "typed": "custody-acquired"
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:516"
+      },
+      "paid": 1.6531719099931654,
+      "completedAt": 63.64999999999767,
+      "code": "OBJECT_OBSERVED",
+      "laterOnInspectedTarget": [
+        {
+          "at": 66.61666666666417,
+          "paid": 1.5900627587521914,
+          "code": "OBJECT_OBSERVED",
+          "typed": "observation-without-detachment"
+        },
+        {
+          "at": 68.88333333333071,
+          "paid": 2.4451331025633034,
+          "code": "object_held",
+          "typed": "custody-acquired"
+        },
+        {
+          "at": 129.23333333332832,
+          "paid": 3.6737153555403674,
+          "code": "object_struck",
+          "typed": "observed-nondetachment"
+        }
+      ]
+    }
+  ],
+  "authority": "one first optional native near-tie inspection directed by observed peer appearance alone, no source/motor/food inference"
+}

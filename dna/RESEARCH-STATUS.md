@@ -494,3 +494,17 @@ travel-continuation and travel-holdout replay parity, original native
 core tests, all prior optional guards, 99 capability and77 module
 manifest verification and both new pure tests). No production or
 normal-game activation; version 0.3.0 remains the same research package.
+
+### Jan1 20:34 UTC: repeated judgment and observed appearance attention
+Independent longer74226 multi/first-only native lives: second exact
+56-field gate, Aster reused his own joint evidence on a different
+object at1667.67s, strict paid detachment and subsequent sample; matched
+first-only strike observed nondetachment. Longer74225 had no gate.
+Same optional DNA77 module, no added module or native default.
+One calibrated early social appearance-guided inspection also changed
+Mira's native choice without source or action imitation; actual own
+later food relief verified, though the ordinary control acquired and
+experienced relief earlier. Fresh independent social holdouts pending.
+Exact measured route appraisal remains a separate diagnostic: existing
+decaying control-discrepancy signal cannot alone distinguish previously
+valuable food persistence from costly optional unachieved approaches.

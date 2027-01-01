@@ -1,0 +1,521 @@
+{
+  "checks": 259,
+  "seed": 74226,
+  "shortParity": {
+    "fields": 56,
+    "hash": "917690e5ae6264cb1f448dd1ce892c449751236eca2359d6dc4eaef44cabc4e1",
+    "cutoff": 72000
+  },
+  "firstPrefix": {
+    "fields": 56,
+    "hash": "ffeb11bcc31e0350f0b02a8e78d7293cf591ca36f2294c89a6e4909216b1be9b",
+    "cutoff": 42700
+  },
+  "secondPrefix": {
+    "fields": 56,
+    "hash": "5972cce09903300f6741ccfe4b98c6bb37c07adceefa546f52375002e4df4a15",
+    "cutoff": 100060
+  },
+  "secondMatched": {
+    "multi": {
+      "actor": "aster",
+      "t": 100060,
+      "at": 1667.6666666654787,
+      "activate": true,
+      "source": "object:367",
+      "original": {
+        "type": "strike",
+        "targetId": "object:367"
+      },
+      "choice": {
+        "type": "pull",
+        "targetId": "object:367"
+      },
+      "actual": {
+        "type": "pull",
+        "targetId": "object:367"
+      },
+      "priorDistinctNegative": 4,
+      "priorDistinctPositive": 3,
+      "admitted": true,
+      "code": "piece_detached",
+      "paid": 3.8673169335306716,
+      "typed": "material-detached",
+      "ownVisibleOutput": {
+        "ok": true,
+        "effect": "new-visible-owned-output",
+        "authority": false,
+        "actor": "aster",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 430
+        },
+        "eventId": 1158,
+        "request": {
+          "type": "pull",
+          "targetId": "object:367"
+        },
+        "clock": {
+          "startedAt": 1667.6666666654787,
+          "endedAt": 1671.5499999988085,
+          "wallSeconds": 3.8833333333298015,
+          "paidSeconds": 3.8673169335306716,
+          "exactClockEquality": false
+        },
+        "sourceBefore": {
+          "id": "object:367",
+          "scene": "valley",
+          "position": {
+            "x": -6556.793627761705,
+            "y": 7183.099271782605
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        "sourceAfter": {
+          "id": "object:367",
+          "scene": "valley",
+          "position": {
+            "x": -6556.793627761705,
+            "y": 7183.099271782605
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        "output": {
+          "id": "object:757",
+          "scene": "valley",
+          "position": {
+            "x": -6556.793627761705,
+            "y": 7183.099271782605
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        "visibleCountDelta": -1,
+        "inventoryBefore": [],
+        "inventoryAfter": [
+          "object:757"
+        ]
+      }
+    },
+    "single": {
+      "actor": "aster",
+      "t": 100060,
+      "at": 1667.6666666654787,
+      "activate": false,
+      "source": "object:367",
+      "original": {
+        "type": "strike",
+        "targetId": "object:367"
+      },
+      "choice": {
+        "type": "pull",
+        "targetId": "object:367"
+      },
+      "actual": {
+        "type": "strike",
+        "targetId": "object:367"
+      },
+      "priorDistinctNegative": 4,
+      "priorDistinctPositive": 3,
+      "admitted": true,
+      "code": "object_struck",
+      "paid": 2.643874535094892,
+      "typed": "observed-nondetachment",
+      "ownVisibleOutput": null
+    }
+  },
+  "arms": [
+    {
+      "arm": "multi",
+      "records": [
+        {
+          "actor": "aster",
+          "t": 42700,
+          "at": 711.6666666663481,
+          "activate": true,
+          "source": "object:511",
+          "original": {
+            "type": "grasp",
+            "targetId": "object:511"
+          },
+          "choice": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "priorDistinctNegative": 2,
+          "priorDistinctPositive": 2,
+          "admitted": true,
+          "code": "piece_detached",
+          "paid": 4.335548201867105,
+          "typed": "material-detached",
+          "ownVisibleOutput": {
+            "ok": true,
+            "effect": "new-visible-owned-output",
+            "authority": false,
+            "actor": "aster",
+            "token": {
+              "session": "capture-1",
+              "actor": "aster",
+              "epoch": 0,
+              "sequence": 222
+            },
+            "eventId": 576,
+            "request": {
+              "type": "pull",
+              "targetId": "object:511"
+            },
+            "clock": {
+              "startedAt": 711.6666666663481,
+              "endedAt": 716.0166666663441,
+              "wallSeconds": 4.349999999996044,
+              "paidSeconds": 4.335548201867105,
+              "exactClockEquality": false
+            },
+            "sourceBefore": {
+              "id": "object:511",
+              "scene": "valley",
+              "position": {
+                "x": -9241.30436184185,
+                "y": 9436.809915793767
+              },
+              "appearance": {
+                "shape": "tuft of narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "details": "dense blades"
+              },
+              "motion": "still",
+              "count": 49
+            },
+            "sourceAfter": {
+              "id": "object:511",
+              "scene": "valley",
+              "position": {
+                "x": -9241.30436184185,
+                "y": 9436.809915793767
+              },
+              "appearance": {
+                "shape": "tuft of narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "details": "dense blades"
+              },
+              "motion": "still",
+              "count": 48
+            },
+            "output": {
+              "id": "object:740",
+              "scene": "valley",
+              "position": {
+                "x": -9241.30436184185,
+                "y": 9436.809915793767
+              },
+              "appearance": {
+                "shape": "long narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "smell": "fresh green"
+              },
+              "motion": "still",
+              "count": 1
+            },
+            "visibleCountDelta": -1,
+            "inventoryBefore": [
+              "object:739",
+              "object:738"
+            ],
+            "inventoryAfter": [
+              "object:739",
+              "object:738",
+              "object:740"
+            ]
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 100060,
+          "at": 1667.6666666654787,
+          "activate": true,
+          "source": "object:367",
+          "original": {
+            "type": "strike",
+            "targetId": "object:367"
+          },
+          "choice": {
+            "type": "pull",
+            "targetId": "object:367"
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:367"
+          },
+          "priorDistinctNegative": 4,
+          "priorDistinctPositive": 3,
+          "admitted": true,
+          "code": "piece_detached",
+          "paid": 3.8673169335306716,
+          "typed": "material-detached",
+          "ownVisibleOutput": {
+            "ok": true,
+            "effect": "new-visible-owned-output",
+            "authority": false,
+            "actor": "aster",
+            "token": {
+              "session": "capture-1",
+              "actor": "aster",
+              "epoch": 0,
+              "sequence": 430
+            },
+            "eventId": 1158,
+            "request": {
+              "type": "pull",
+              "targetId": "object:367"
+            },
+            "clock": {
+              "startedAt": 1667.6666666654787,
+              "endedAt": 1671.5499999988085,
+              "wallSeconds": 3.8833333333298015,
+              "paidSeconds": 3.8673169335306716,
+              "exactClockEquality": false
+            },
+            "sourceBefore": {
+              "id": "object:367",
+              "scene": "valley",
+              "position": {
+                "x": -6556.793627761705,
+                "y": 7183.099271782605
+              },
+              "appearance": {
+                "shape": "tuft of narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "details": "dense blades"
+              },
+              "motion": "still",
+              "count": 46
+            },
+            "sourceAfter": {
+              "id": "object:367",
+              "scene": "valley",
+              "position": {
+                "x": -6556.793627761705,
+                "y": 7183.099271782605
+              },
+              "appearance": {
+                "shape": "tuft of narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "details": "dense blades"
+              },
+              "motion": "still",
+              "count": 45
+            },
+            "output": {
+              "id": "object:757",
+              "scene": "valley",
+              "position": {
+                "x": -6556.793627761705,
+                "y": 7183.099271782605
+              },
+              "appearance": {
+                "shape": "long narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "smell": "fresh green"
+              },
+              "motion": "still",
+              "count": 1
+            },
+            "visibleCountDelta": -1,
+            "inventoryBefore": [],
+            "inventoryAfter": [
+              "object:757"
+            ]
+          }
+        }
+      ],
+      "active": 2,
+      "shadow": 0,
+      "byActor": {
+        "aster": [
+          "object:511",
+          "object:367"
+        ]
+      },
+      "strictAcquisition": 2
+    },
+    {
+      "arm": "single",
+      "records": [
+        {
+          "actor": "aster",
+          "t": 42700,
+          "at": 711.6666666663481,
+          "activate": true,
+          "source": "object:511",
+          "original": {
+            "type": "grasp",
+            "targetId": "object:511"
+          },
+          "choice": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "priorDistinctNegative": 2,
+          "priorDistinctPositive": 2,
+          "admitted": true,
+          "code": "piece_detached",
+          "paid": 4.335548201867105,
+          "typed": "material-detached",
+          "ownVisibleOutput": {
+            "ok": true,
+            "effect": "new-visible-owned-output",
+            "authority": false,
+            "actor": "aster",
+            "token": {
+              "session": "capture-1",
+              "actor": "aster",
+              "epoch": 0,
+              "sequence": 222
+            },
+            "eventId": 576,
+            "request": {
+              "type": "pull",
+              "targetId": "object:511"
+            },
+            "clock": {
+              "startedAt": 711.6666666663481,
+              "endedAt": 716.0166666663441,
+              "wallSeconds": 4.349999999996044,
+              "paidSeconds": 4.335548201867105,
+              "exactClockEquality": false
+            },
+            "sourceBefore": {
+              "id": "object:511",
+              "scene": "valley",
+              "position": {
+                "x": -9241.30436184185,
+                "y": 9436.809915793767
+              },
+              "appearance": {
+                "shape": "tuft of narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "details": "dense blades"
+              },
+              "motion": "still",
+              "count": 49
+            },
+            "sourceAfter": {
+              "id": "object:511",
+              "scene": "valley",
+              "position": {
+                "x": -9241.30436184185,
+                "y": 9436.809915793767
+              },
+              "appearance": {
+                "shape": "tuft of narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "details": "dense blades"
+              },
+              "motion": "still",
+              "count": 48
+            },
+            "output": {
+              "id": "object:740",
+              "scene": "valley",
+              "position": {
+                "x": -9241.30436184185,
+                "y": 9436.809915793767
+              },
+              "appearance": {
+                "shape": "long narrow blades",
+                "color": "green",
+                "texture": "fibrous",
+                "smell": "fresh green"
+              },
+              "motion": "still",
+              "count": 1
+            },
+            "visibleCountDelta": -1,
+            "inventoryBefore": [
+              "object:739",
+              "object:738"
+            ],
+            "inventoryAfter": [
+              "object:739",
+              "object:738",
+              "object:740"
+            ]
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 100060,
+          "at": 1667.6666666654787,
+          "activate": false,
+          "source": "object:367",
+          "original": {
+            "type": "strike",
+            "targetId": "object:367"
+          },
+          "choice": {
+            "type": "pull",
+            "targetId": "object:367"
+          },
+          "actual": {
+            "type": "strike",
+            "targetId": "object:367"
+          },
+          "priorDistinctNegative": 4,
+          "priorDistinctPositive": 3,
+          "admitted": true,
+          "code": "object_struck",
+          "paid": 2.643874535094892,
+          "typed": "observed-nondetachment",
+          "ownVisibleOutput": null
+        }
+      ],
+      "active": 1,
+      "shadow": 1,
+      "byActor": {
+        "aster": [
+          "object:511"
+        ]
+      },
+      "strictAcquisition": 1
+    }
+  ],
+  "authority": "first and second matched genuine gates; any subsequent divergence is descriptive"
+}

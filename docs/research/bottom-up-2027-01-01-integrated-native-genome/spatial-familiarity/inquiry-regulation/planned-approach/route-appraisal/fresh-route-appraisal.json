@@ -1,0 +1,1324 @@
+{
+  "checks": 389,
+  "seed": 74226,
+  "authority": false,
+  "signal": "isolated existing decaying control discrepancy, not full internal state or experienced frustration",
+  "summary": {
+    "understanding": {
+      "completed": 51,
+      "failedControlEvents": 22,
+      "maxSignal": 0.8267356805294497,
+      "failedPaid": 128.06666666666789,
+      "knownGoalFailures": 0
+    },
+    "water": {
+      "completed": 1,
+      "failedControlEvents": 0,
+      "maxSignal": 0,
+      "failedPaid": 0,
+      "knownGoalFailures": 0
+    },
+    "food": {
+      "completed": 14,
+      "failedControlEvents": 6,
+      "maxSignal": 0.7982517340714161,
+      "failedPaid": 26.383333333333486,
+      "knownGoalFailures": 6
+    }
+  },
+  "rows": [
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 4,
+      "at": 0.016666666666666666,
+      "endedAt": 0.7166666666666672,
+      "goal": {
+        "x": -9040,
+        "y": 9280
+      },
+      "code": "ARRIVED",
+      "paid": 0.6666666666666671,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 7,
+      "at": 1.3833333333333333,
+      "endedAt": 2.883333333333328,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 1.4166666666666665,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 27,
+      "at": 38.38333333333244,
+      "endedAt": 40.033333333332344,
+      "goal": {
+        "x": -9280,
+        "y": 9360
+      },
+      "code": "ARRIVED",
+      "paid": 1.566666666666666,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "water",
+      "eventId": 40,
+      "at": 52.366666666664976,
+      "endedAt": 52.93333333333161,
+      "goal": {
+        "x": -9200,
+        "y": 9360
+      },
+      "code": "ARRIVED",
+      "paid": 0.5166666666666666,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 49,
+      "at": 54.9333333333315,
+      "endedAt": 56.81666666666472,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 1.7999999999999985,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 53,
+      "at": 61.46666666666446,
+      "endedAt": 62.58333333333106,
+      "goal": {
+        "x": -9280,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 1.0500000000000012,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 70,
+      "at": 85.76666666666308,
+      "endedAt": 86.88333333332969,
+      "goal": {
+        "x": -9280,
+        "y": 9360
+      },
+      "code": "ARRIVED",
+      "paid": 1.0500000000000012,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 95,
+      "at": 119.36666666666117,
+      "endedAt": 122.11666666666102,
+      "goal": {
+        "x": -9280,
+        "y": 9440
+      },
+      "code": "ARRIVED",
+      "paid": 2.633333333333329,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 118,
+      "at": 153.81666666668121,
+      "endedAt": 154.400000000015,
+      "goal": {
+        "x": -9280,
+        "y": 9440
+      },
+      "code": "ARRIVED",
+      "paid": 0.5333333333333333,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 122,
+      "at": 160.01666666668615,
+      "endedAt": 161.11666666668702,
+      "goal": {
+        "x": -9200,
+        "y": 9520
+      },
+      "code": "ARRIVED",
+      "paid": 1.0333333333333345,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "food",
+      "eventId": 139,
+      "at": 181.61666666670334,
+      "endedAt": 184.8000000000392,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 3.0666666666666607,
+      "priorGoalArrivals": [
+        7
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 164,
+      "at": 211.8000000000607,
+      "endedAt": 215.06666666672996,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 3.1499999999999937,
+      "priorGoalArrivals": [
+        49
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 179,
+      "at": 229.2333333334079,
+      "endedAt": 232.53333333341052,
+      "goal": {
+        "x": -9280,
+        "y": 9520
+      },
+      "code": "ARRIVED",
+      "paid": 3.1666666666666603,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 187,
+      "at": 241.15000000008405,
+      "endedAt": 244.96666666675375,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 3.683333333333325,
+      "priorGoalArrivals": [
+        7,
+        139
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 245,
+      "at": 280.05000000007396,
+      "endedAt": 292.0666666667297,
+      "goal": {
+        "x": -9040,
+        "y": 9760
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 11.96666666666684,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0.42466669163844306,
+      "strength": 0.8493333832768861,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 252,
+      "at": 295.8833333333929,
+      "endedAt": 307.90000000004864,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 11.983333333333508,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.35600228771303394,
+      "after": 0.6021561033574394,
+      "strength": 1,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 241,
+      "at": 296.41666666672575,
+      "endedAt": 299.16666666672324,
+      "goal": {
+        "x": -9200,
+        "y": 8880
+      },
+      "code": "ARRIVED",
+      "paid": 2.633333333333329,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 243,
+      "at": 299.8333333333893,
+      "endedAt": 300.9333333333883,
+      "goal": {
+        "x": -9200,
+        "y": 9040
+      },
+      "code": "ARRIVED",
+      "paid": 1.0333333333333345,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 245,
+      "at": 301.60000000005437,
+      "endedAt": 306.58333333338317,
+      "goal": {
+        "x": -9200,
+        "y": 9760
+      },
+      "code": "ARRIVED",
+      "paid": 4.799999999999988,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 247,
+      "at": 307.2500000000492,
+      "endedAt": 309.2500000000474,
+      "goal": {
+        "x": -9360,
+        "y": 9120
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.9999999999999978,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0,
+      "after": 0.499970548222663,
+      "strength": 0.999941096445326,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 254,
+      "at": 308.5666666667147,
+      "endedAt": 309.5666666667138,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.0000000000000013,
+      "priorGoalArrivals": [],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0.5838885807498052,
+      "after": 0.7678388055039184,
+      "strength": 0.9506338078899506,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 258,
+      "at": 310.23333333337985,
+      "endedAt": 322.2500000000356,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 12.000000000000176,
+      "priorGoalArrivals": [],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.7445449907267301,
+      "after": 0.6996936644767826,
+      "strength": 0.9512620279875279,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 251,
+      "at": 311.88333333337835,
+      "endedAt": 315.56666666670833,
+      "goal": {
+        "x": -9440,
+        "y": 9120
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 3.6166666666666587,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.44268716853960105,
+      "after": 0.6231957484870716,
+      "strength": 0.797300289076937,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 264,
+      "at": 326.0333333333655,
+      "endedAt": 338.0500000000212,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 11.983333333333508,
+      "priorGoalArrivals": [],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.5874643097874899,
+      "after": 0.663248182074675,
+      "strength": 0.9839277113397303,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "food",
+      "eventId": 263,
+      "at": 329.38333333336243,
+      "endedAt": 332.26666666669314,
+      "goal": {
+        "x": -9360,
+        "y": 9440
+      },
+      "code": "ARRIVED",
+      "paid": 2.749999999999995,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.3291110075480809,
+      "after": 0.28805654896722105,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "food",
+      "eventId": 267,
+      "at": 333.60000000002526,
+      "endedAt": 337.3333333333552,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 3.599999999999992,
+      "priorGoalArrivals": [
+        7,
+        139,
+        187
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0.27084419483178945,
+      "after": 0.22792738630726259,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 271,
+      "at": 338.6666666666873,
+      "endedAt": 348.3000000000119,
+      "goal": {
+        "x": -9520,
+        "y": 10000
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 9.400000000000047,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.2143079532329243,
+      "after": 0.1626996283513129,
+      "strength": 0.05885586490043425,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 266,
+      "at": 338.7166666666873,
+      "endedAt": 339.71666666668636,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.0000000000000013,
+      "priorGoalArrivals": [],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.6431273179117664,
+      "after": 0.8070423598767505,
+      "strength": 1,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 273,
+      "at": 348.96666666667795,
+      "endedAt": 349.06666666667786,
+      "goal": {
+        "x": -9519.999999942878,
+        "y": 9934.958482702383
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.15776383325999083,
+      "after": 0.15703649136275824,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 275,
+      "at": 349.7333333333439,
+      "endedAt": 351.85000000000866,
+      "goal": {
+        "x": -9200,
+        "y": 10000
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.0999999999999974,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.1522724980391036,
+      "after": 0.5071526692529721,
+      "strength": 0.8563915086167124,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 277,
+      "at": 352.5166666666747,
+      "endedAt": 352.61666666667463,
+      "goal": {
+        "x": -9480.018874554555,
+        "y": 9921.229821385878
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.4917672520838276,
+      "after": 0.48950004724519997,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 282,
+      "at": 352.6333333333413,
+      "endedAt": 353.78333333334024,
+      "goal": {
+        "x": -8560,
+        "y": 8720
+      },
+      "code": "ARRIVED",
+      "paid": 1.0833333333333344,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.44429973728065986,
+      "after": 0.4213054625282779,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 280,
+      "at": 353.2833333333407,
+      "endedAt": 355.63333333333856,
+      "goal": {
+        "x": -9200,
+        "y": 9280
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.2999999999999967,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.4746501551165109,
+      "after": 0.6766431215554081,
+      "strength": 0.8737007147426298,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 282,
+      "at": 356.3000000000046,
+      "endedAt": 356.4000000000045,
+      "goal": {
+        "x": -9454.95209380633,
+        "y": 9840.485912221138
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.6561158970510068,
+      "after": 0.6530909922201317,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 284,
+      "at": 357.0666666666706,
+      "endedAt": 359.6666666666682,
+      "goal": {
+        "x": -9680,
+        "y": 9360
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.5666666666666624,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.6332782652566359,
+      "after": 0.7692865150188462,
+      "strength": 0.9475092778767323,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 286,
+      "at": 360.3333333333343,
+      "endedAt": 360.4333333333342,
+      "goal": {
+        "x": -9514.956415911574,
+        "y": 9840.005019420827
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.74594878128751,
+      "after": 0.7425097180332224,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 288,
+      "at": 361.10000000000025,
+      "endedAt": 362.61666666666554,
+      "goal": {
+        "x": -9200,
+        "y": 9840
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.4999999999999996,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7199843081188625,
+      "after": 0.7962980092099745,
+      "strength": 0.76074103207826,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 290,
+      "at": 363.2833333333316,
+      "endedAt": 363.39999999999816,
+      "goal": {
+        "x": -9454.956415547173,
+        "y": 9840.000776848476
+      },
+      "code": "ARRIVED",
+      "paid": 0.08333333333333333,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7721408316864867,
+      "after": 0.7679893094886493,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 293,
+      "at": 364.0666666666642,
+      "endedAt": 367.233333333328,
+      "goal": {
+        "x": -9760,
+        "y": 9520
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 3.1166666666666605,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7446909288938461,
+      "after": 0.7761902379781683,
+      "strength": 0.745048109354181,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 296,
+      "at": 367.89999999999407,
+      "endedAt": 368.0166666666606,
+      "goal": {
+        "x": -9519.96874108001,
+        "y": 9762.506029321827
+      },
+      "code": "ARRIVED",
+      "paid": 0.08333333333333333,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7526430670020162,
+      "after": 0.7485963772383333,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 300,
+      "at": 368.6833333333267,
+      "endedAt": 371.23333333332437,
+      "goal": {
+        "x": -8960,
+        "y": 10000
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.533333333333329,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7258863172240834,
+      "after": 0.7819156041044437,
+      "strength": 0.7706672960746517,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 303,
+      "at": 371.8999999999904,
+      "endedAt": 371.99999999999034,
+      "goal": {
+        "x": -9376.441203545493,
+        "y": 9760.008025868941
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7581947435242744,
+      "after": 0.7546992224543857,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 307,
+      "at": 372.6666666666564,
+      "endedAt": 375.11666666665417,
+      "goal": {
+        "x": -8800,
+        "y": 9200
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.4333333333333296,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.731804021307573,
+      "after": 0.8267356805294497,
+      "strength": 1,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 309,
+      "at": 375.78333333332023,
+      "endedAt": 375.88333333332014,
+      "goal": {
+        "x": -9428.941202713786,
+        "y": 9760.001074878188
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.8016551197738531,
+      "after": 0.7979592324231596,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 312,
+      "at": 376.5499999999862,
+      "endedAt": 379.69999999998333,
+      "goal": {
+        "x": -9200,
+        "y": 9520
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 3.099999999999994,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7737516586113439,
+      "after": 0.8232491297125731,
+      "strength": 0.932221767043171,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 314,
+      "at": 380.3666666666494,
+      "endedAt": 380.4666666666493,
+      "goal": {
+        "x": -9477.479991155249,
+        "y": 9681.175189411915
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7982743399447899,
+      "after": 0.7945940390739897,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 316,
+      "at": 381.13333333331536,
+      "endedAt": 387.79999999997597,
+      "goal": {
+        "x": -9360,
+        "y": 8800
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 6.516666666666649,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7704885546460435,
+      "after": 0.6837952595932574,
+      "strength": 0.5421406231920386,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 318,
+      "at": 388.466666666642,
+      "endedAt": 388.5833333333086,
+      "goal": {
+        "x": -9452.539091780816,
+        "y": 9280.0122508177
+      },
+      "code": "ARRIVED",
+      "paid": 0.08333333333333333,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.6630510617117354,
+      "after": 0.659486075781664,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 320,
+      "at": 389.24999999997465,
+      "endedAt": 390.99999999997306,
+      "goal": {
+        "x": -9360,
+        "y": 9440
+      },
+      "code": "ARRIVED",
+      "paid": 1.649999999999999,
+      "priorGoalArrivals": [
+        263
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0.63947934209319,
+      "after": 0.589802152676275,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 356,
+      "at": 430.7499999999369,
+      "endedAt": 435.48333333326593,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 4.649999999999989,
+      "priorGoalArrivals": [
+        49,
+        164
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0.012022055666411836,
+      "after": 0.3369510141370307,
+      "strength": 0.6609666708338036,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 358,
+      "at": 436.149999999932,
+      "endedAt": 436.2499999999319,
+      "goal": {
+        "x": -8957.628013746245,
+        "y": 8727.49598968164
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.3267289799600231,
+      "after": 0.3252226545161341,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 360,
+      "at": 436.91666666659796,
+      "endedAt": 439.53333333326225,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 2.583333333333329,
+      "priorGoalArrivals": [
+        49,
+        164
+      ],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.31535642188847657,
+      "after": 0.631447370438941,
+      "strength": 0.9770382444879434,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 362,
+      "at": 440.1999999999283,
+      "endedAt": 440.2999999999282,
+      "goal": {
+        "x": -9034.44246105304,
+        "y": 8720.192389923694
+      },
+      "code": "ARRIVED",
+      "paid": 0.06666666666666667,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.6122912428987417,
+      "after": 0.6094683837866983,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 364,
+      "at": 440.9666666665943,
+      "endedAt": 442.96666666659246,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.9999999999999978,
+      "priorGoalArrivals": [
+        49,
+        164
+      ],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.5909790295853792,
+      "after": 0.7652868377184284,
+      "strength": 0.9821436372161417,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 370,
+      "at": 443.6333333332585,
+      "endedAt": 447.866666666588,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 4.149999999999991,
+      "priorGoalArrivals": [
+        49,
+        164
+      ],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.7420704416188146,
+      "after": 0.7625083106531799,
+      "strength": 0.7814005979316366,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 372,
+      "at": 448.53333333325406,
+      "endedAt": 448.6499999999206,
+      "goal": {
+        "x": -9119.998063301977,
+        "y": 8812.517151156702
+      },
+      "code": "ARRIVED",
+      "paid": 0.08333333333333333,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.7393762063272398,
+      "after": 0.7354008476787196,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "food",
+      "eventId": 377,
+      "at": 449.3166666665867,
+      "endedAt": 453.2333333332498,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 3.7499999999999916,
+      "priorGoalArrivals": [
+        49,
+        164
+      ],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.7130910985360293,
+      "after": 0.5950353108231626,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 385,
+      "at": 467.1499999999038,
+      "endedAt": 470.88333333323374,
+      "goal": {
+        "x": -9120,
+        "y": 9200
+      },
+      "code": "ARRIVED",
+      "paid": 3.599999999999992,
+      "priorGoalArrivals": [
+        7,
+        139,
+        187,
+        267
+      ],
+      "differentPlan": "previously-arrived-via-plan",
+      "pre": 0.017477423451726332,
+      "after": 0.014708025952748534,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "need": "understanding",
+      "eventId": 395,
+      "at": 470.7666666665672,
+      "endedAt": 474.0666666665642,
+      "goal": {
+        "x": -9360,
+        "y": 9440
+      },
+      "code": "ARRIVED",
+      "paid": 3.1666666666666603,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.2646501359458629,
+      "after": 0.22721945947170216,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 403,
+      "at": 477.4166666665611,
+      "endedAt": 489.43333333321686,
+      "goal": {
+        "x": -8800,
+        "y": 9280
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 11.96666666666684,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.010875246274615601,
+      "after": 0.2466284703608472,
+      "strength": 0.4837937211495404,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 405,
+      "at": 490.0999999998829,
+      "endedAt": 491.099999999882,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.0000000000000013,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.2391465381295157,
+      "after": 0.6006323372083897,
+      "strength": 0.9649034062357968,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 411,
+      "at": 491.7666666665481,
+      "endedAt": 503.7833333332038,
+      "goal": {
+        "x": -8640,
+        "y": 9280
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 12.000000000000176,
+      "priorGoalArrivals": [],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.5824110408740114,
+      "after": 0.6596391734548841,
+      "strength": 0.9775119426155141,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 416,
+      "at": 507.51666666653375,
+      "endedAt": 507.6666666665336,
+      "goal": {
+        "x": -8800,
+        "y": 9040
+      },
+      "code": "ARRIVED",
+      "paid": 0.11666666666666665,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.555115581505563,
+      "after": 0.5512811180933442,
+      "strength": null,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "understanding",
+      "eventId": 419,
+      "at": 508.3333333331997,
+      "endedAt": 520.3499999998554,
+      "goal": {
+        "x": -8560,
+        "y": 8720
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 11.983333333333508,
+      "priorGoalArrivals": [],
+      "differentPlan": "no-own-comparable-approach",
+      "pre": 0.5345569825547658,
+      "after": 0.6442593800506573,
+      "strength": 0.9736484885240212,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "food",
+      "eventId": 421,
+      "at": 521.0166666665215,
+      "endedAt": 522.0166666665206,
+      "goal": {
+        "x": -9360,
+        "y": 9440
+      },
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.0000000000000013,
+      "priorGoalArrivals": [
+        263,
+        320
+      ],
+      "differentPlan": "own-goal-approach-history",
+      "pre": 0.6247145764280829,
+      "after": 0.7982517340714161,
+      "strength": 1,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "need": "food",
+      "eventId": 426,
+      "at": 522.6833333331866,
+      "endedAt": 534.6999999998424,
+      "goal": {
+        "x": -9360,
+        "y": 9440
+      },
+      "code": "ACTION_TIMEOUT",
+      "paid": 12.000000000000176,
+      "priorGoalArrivals": [
+        263,
+        320
+      ],
+      "differentPlan": "different-plan-no-exact-prior-blocked-segment",
+      "pre": 0.7740352866794068,
+      "after": 0.7221121365716203,
+      "strength": 1,
+      "authority": false
+    }
+  ]
+}

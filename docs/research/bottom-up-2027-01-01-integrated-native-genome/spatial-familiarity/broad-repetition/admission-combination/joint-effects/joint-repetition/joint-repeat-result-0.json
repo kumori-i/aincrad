@@ -1,0 +1,39 @@
+{
+  "checks": 188,
+  "seed": 74225,
+  "shortParity": {
+    "fields": 56,
+    "hash": "e8a0edaff8bfdad2b6ca3528b65cbef6356e1e2bf8505fd384f9e0fac80d5629",
+    "cutoff": 72000
+  },
+  "firstPrefix": {
+    "fields": 56,
+    "hash": "567051e7d35ee1f39471b011836f767b38f48b5b0a000492b20e521b95bc8d69",
+    "cutoff": null
+  },
+  "secondPrefix": {
+    "fields": 56,
+    "hash": "567051e7d35ee1f39471b011836f767b38f48b5b0a000492b20e521b95bc8d69",
+    "cutoff": null
+  },
+  "secondMatched": null,
+  "arms": [
+    {
+      "arm": "multi",
+      "records": [],
+      "active": 0,
+      "shadow": 0,
+      "byActor": {},
+      "strictAcquisition": 0
+    },
+    {
+      "arm": "single",
+      "records": [],
+      "active": 0,
+      "shadow": 0,
+      "byActor": {},
+      "strictAcquisition": 0
+    }
+  ],
+  "authority": "first and second matched genuine gates; any subsequent divergence is descriptive"
+}

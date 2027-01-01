@@ -1,0 +1,81 @@
+{
+  "checks": 222,
+  "seed": 74226,
+  "actor": "mira",
+  "target": "object:717",
+  "authority": false,
+  "arms": [
+    {
+      "arm": "active",
+      "inspections": [
+        {
+          "at": 61.983333333331096,
+          "endedAt": 63.64999999999767,
+          "paid": 1.6531719099931654
+        }
+      ],
+      "verifiedChains": 9,
+      "firstSustained": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:717",
+        "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 60,
+        "acquiredAt": 74.63333333333038,
+        "outputTarget": "object:717",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "secondMotor": "sample",
+        "secondEvent": 62,
+        "sampledAt": 78.73333333333015,
+        "ingestionId": "ingestion:4",
+        "feedbackId": "feedback:6",
+        "recognitionEvent": 97,
+        "recognizedAt": 124.2166666666609,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    },
+    {
+      "arm": "withheld",
+      "inspections": [
+        {
+          "at": 66.61666666666417,
+          "endedAt": 68.21666666666408,
+          "paid": 1.5900627587521914
+        }
+      ],
+      "verifiedChains": 2,
+      "firstSustained": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:717",
+        "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 60,
+        "acquiredAt": 71.33333333333057,
+        "outputTarget": "object:717",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "secondMotor": "sample",
+        "secondEvent": 62,
+        "sampledAt": 75.43333333333034,
+        "ingestionId": "ingestion:4",
+        "feedbackId": "feedback:7",
+        "recognitionEvent": 94,
+        "recognizedAt": 120.91666666666109,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    }
+  ]
+}

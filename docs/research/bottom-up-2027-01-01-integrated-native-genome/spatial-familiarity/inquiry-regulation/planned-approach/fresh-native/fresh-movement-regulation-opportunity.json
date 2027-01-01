@@ -1,0 +1,992 @@
+{
+  "checks": 116,
+  "seed": 74226,
+  "authority": false,
+  "meaning": "actual own paid failed movement, no decision authority or inference of subjective frustration",
+  "failed": 28,
+  "selectedSpatialFailures": 0,
+  "repeated": [
+    {
+      "actor": "aster",
+      "target": {
+        "x": -8640,
+        "y": 9280
+      },
+      "type": "move",
+      "needs": [
+        "understanding"
+      ],
+      "failedAttempts": 2,
+      "paidSeconds": 13.000000000000178,
+      "sameOrNearPriorStart": 1
+    },
+    {
+      "actor": "aster",
+      "target": {
+        "x": -9360,
+        "y": 9440
+      },
+      "type": "move",
+      "needs": [
+        "food"
+      ],
+      "failedAttempts": 2,
+      "paidSeconds": 13.000000000000178,
+      "sameOrNearPriorStart": 1
+    },
+    {
+      "actor": "mira",
+      "target": {
+        "x": -8640,
+        "y": 9280
+      },
+      "type": "move",
+      "needs": [
+        "understanding"
+      ],
+      "failedAttempts": 5,
+      "paidSeconds": 37.966666666667194,
+      "sameOrNearPriorStart": 3
+    },
+    {
+      "actor": "mira",
+      "target": {
+        "x": -9120,
+        "y": 9200
+      },
+      "type": "move",
+      "needs": [
+        "food"
+      ],
+      "failedAttempts": 4,
+      "paidSeconds": 13.383333333333308,
+      "sameOrNearPriorStart": 2
+    }
+  ],
+  "details": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 247,
+      "startedAt": 307.2500000000492,
+      "endedAt": 309.2500000000474,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9360,
+          "y": 9120
+        }
+      },
+      "start": {
+        "x": -9199.999999999996,
+        "y": 9757.580799441523
+      },
+      "end": {
+        "x": -9209.996001741667,
+        "y": 9759.966539967176
+      },
+      "paidSeconds": 1.9999999999999978,
+      "propelledDistance": 12.083621879130078,
+      "remainingBefore": 657.3501926800451,
+      "remainingAfter": 657.3114724170306,
+      "ratio": 0.999941096445326,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 251,
+      "startedAt": 311.88333333337835,
+      "endedAt": 315.56666666670833,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9440,
+          "y": 9120
+        }
+      },
+      "start": {
+        "x": -9209.996001741667,
+        "y": 9759.966539967176
+      },
+      "end": {
+        "x": -9359.987417732831,
+        "y": 9656.262543542542
+      },
+      "paidSeconds": 3.6166666666666587,
+      "propelledDistance": 267.96351441380295,
+      "remainingBefore": 680.0433894189238,
+      "remainingAfter": 542.1987909685679,
+      "ratio": 0.797300289076937,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 271,
+      "startedAt": 338.6666666666873,
+      "endedAt": 348.3000000000119,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9520,
+          "y": 10000
+        }
+      },
+      "start": {
+        "x": -9119.997042574223,
+        "y": 9201.916155743656
+      },
+      "end": {
+        "x": -9519.999999999412,
+        "y": 9947.458482702383
+      },
+      "paidSeconds": 9.400000000000047,
+      "propelledDistance": 1140.0000000457076,
+      "remainingBefore": 892.7150656353635,
+      "remainingAfter": 52.54151729761725,
+      "ratio": 0.05885586490043425,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 275,
+      "startedAt": 349.7333333333439,
+      "endedAt": 351.85000000000866,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9200,
+          "y": 10000
+        }
+      },
+      "start": {
+        "x": -9519.999999954185,
+        "y": 9937.458482702383
+      },
+      "end": {
+        "x": -9467.52477285487,
+        "y": 9920.000068141657
+      },
+      "paidSeconds": 2.0999999999999974,
+      "propelledDistance": 68.3457965827927,
+      "remainingBefore": 326.05435337772536,
+      "remainingAfter": 279.2301795801969,
+      "ratio": 0.8563915086167124,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 280,
+      "startedAt": 353.2833333333407,
+      "endedAt": 355.63333333333856,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9200,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -9477.47668290918,
+        "y": 9920.97960184241
+      },
+      "end": {
+        "x": -9442.458689307512,
+        "y": 9840.012598357112
+      },
+      "paidSeconds": 2.2999999999999967,
+      "propelledDistance": 195.0673039762149,
+      "remainingBefore": 698.4612799120189,
+      "remainingAfter": 610.2461194791829,
+      "ratio": 0.8737007147426298,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 284,
+      "startedAt": 357.0666666666706,
+      "endedAt": 359.6666666666682,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9680,
+          "y": 9360
+        }
+      },
+      "start": {
+        "x": -9452.451520619836,
+        "y": 9840.391177758862
+      },
+      "end": {
+        "x": -9527.456414668823,
+        "y": 9840.000038064602
+      },
+      "paidSeconds": 2.5666666666666624,
+      "propelledDistance": 95.0021866604001,
+      "remainingBefore": 531.5580816211634,
+      "remainingAfter": 503.6562140664097,
+      "ratio": 0.9475092778767323,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 288,
+      "startedAt": 361.10000000000025,
+      "endedAt": 362.61666666666554,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9200,
+          "y": 9840
+        }
+      },
+      "start": {
+        "x": -9517.456415462862,
+        "y": 9840.00402314966
+      },
+      "end": {
+        "x": -9441.502121158443,
+        "y": 9840.000127588239
+      },
+      "paidSeconds": 1.4999999999999996,
+      "propelledDistance": 75.95429440558917,
+      "remainingBefore": 317.4564154883552,
+      "remainingAfter": 241.50212115847629,
+      "ratio": 0.76074103207826,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 293,
+      "startedAt": 364.0666666666642,
+      "endedAt": 367.233333333328,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9760,
+          "y": 9520
+        }
+      },
+      "start": {
+        "x": -9454.00212114389,
+        "y": 9840.00073079735
+      },
+      "end": {
+        "x": -9533.712005011866,
+        "y": 9760.025448959786
+      },
+      "paidSeconds": 3.1166666666666605,
+      "propelledDistance": 183.26294880674754,
+      "remainingBefore": 442.75859062843296,
+      "remainingAfter": 329.87645084803574,
+      "ratio": 0.745048109354181,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 300,
+      "startedAt": 368.6833333333267,
+      "endedAt": 371.23333333332437,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8960,
+          "y": 10000
+        }
+      },
+      "start": {
+        "x": -9521.41077494408,
+        "y": 9762.245750475231
+      },
+      "end": {
+        "x": -9363.941205034846,
+        "y": 9760.000000000005
+      },
+      "paidSeconds": 2.533333333333329,
+      "propelledDistance": 157.50192392210562,
+      "remainingBefore": 609.6795399145337,
+      "remainingAfter": 469.8600824979714,
+      "ratio": 0.7706672960746517,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 307,
+      "startedAt": 372.6666666666564,
+      "endedAt": 375.11666666665417,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8800,
+          "y": 9200
+        }
+      },
+      "start": {
+        "x": -9373.941202973581,
+        "y": 9760.006420694595
+      },
+      "end": {
+        "x": -9439.983026450695,
+        "y": 9753.750650226826
+      },
+      "paidSeconds": 2.4333333333333296,
+      "propelledDistance": 72.19289868591133,
+      "remainingBefore": 801.8825947044454,
+      "remainingAfter": 846.2966718424592,
+      "ratio": 1,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 312,
+      "startedAt": 376.5499999999862,
+      "endedAt": 379.69999999998333,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9200,
+          "y": 9520
+        }
+      },
+      "start": {
+        "x": -9431.280571337824,
+        "y": 9758.676832826812
+      },
+      "end": {
+        "x": -9464.986131273161,
+        "y": 9680.542537754221
+      },
+      "paidSeconds": 3.099999999999994,
+      "propelledDistance": 220.2409052512854,
+      "remainingBefore": 332.3512196556349,
+      "remainingAfter": 309.82504126632904,
+      "ratio": 0.932221767043171,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 316,
+      "startedAt": 381.13333333331536,
+      "endedAt": 387.79999999997597,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9360,
+          "y": 8800
+        }
+      },
+      "start": {
+        "x": -9474.973335343626,
+        "y": 9681.048259866564
+      },
+      "end": {
+        "x": -9440.043606816695,
+        "y": 9275.004997029448
+      },
+      "paidSeconds": 6.516666666666649,
+      "propelledDistance": 684.8368809848664,
+      "remainingBefore": 888.5183757547945,
+      "remainingAfter": 481.7019059492822,
+      "ratio": 0.5421406231920386,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 403,
+      "startedAt": 477.4166666665611,
+      "endedAt": 489.43333333321686,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8800,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -9119.997042964695,
+        "y": 9201.916053233908
+      },
+      "end": {
+        "x": -8930.87558995743,
+        "y": 9189.084795313458
+      },
+      "paidSeconds": 11.96666666666684,
+      "propelledDistance": 376.3256171178107,
+      "remainingBefore": 329.38611119584033,
+      "remainingAfter": 159.35493243041188,
+      "ratio": 0.4837937211495404,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 405,
+      "startedAt": 490.0999999998829,
+      "endedAt": 491.099999999882,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8917.745225211254,
+        "y": 9175.954430567283
+      },
+      "end": {
+        "x": -8898.049678091991,
+        "y": 9156.25888344802
+      },
+      "paidSeconds": 1.0000000000000013,
+      "propelledDistance": 0,
+      "remainingBefore": 296.5938142413439,
+      "remainingAfter": 286.18438162993994,
+      "ratio": 0.9649034062357968,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 411,
+      "startedAt": 491.7666666665481,
+      "endedAt": 503.7833333332038,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8884.919313345816,
+        "y": 9143.128518701844
+      },
+      "end": {
+        "x": -8863.644158775869,
+        "y": 9121.248984274629
+      },
+      "paidSeconds": 12.000000000000176,
+      "propelledDistance": 359.8859090328383,
+      "remainingBefore": 280.56955009861167,
+      "remainingAfter": 274.2600859556547,
+      "ratio": 0.9775119426155141,
+      "priorExactTargetFailures": 1,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 419,
+      "startedAt": 508.3333333331997,
+      "endedAt": 520.3499999998554,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8560,
+          "y": 8720
+        }
+      },
+      "start": {
+        "x": -8787.631585684663,
+        "y": 9029.657255466902
+      },
+      "end": {
+        "x": -8770.925694481426,
+        "y": 9029.082897465718
+      },
+      "paidSeconds": 11.983333333333508,
+      "propelledDistance": 257.6378471044346,
+      "remainingBefore": 384.322461826795,
+      "remainingAfter": 374.1949840634898,
+      "ratio": 0.9736484885240212,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "food",
+      "eventId": 421,
+      "startedAt": 521.0166666665215,
+      "endedAt": 522.0166666665206,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9360,
+          "y": 9440
+        }
+      },
+      "start": {
+        "x": -8757.805036844526,
+        "y": 9015.962239828817
+      },
+      "end": {
+        "x": -8738.124050389175,
+        "y": 8996.281253373467
+      },
+      "paidSeconds": 1.0000000000000013,
+      "propelledDistance": 0,
+      "remainingBefore": 736.5098748155494,
+      "remainingAfter": 763.9476571154512,
+      "ratio": 1,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "food",
+      "eventId": 426,
+      "startedAt": 522.6833333331866,
+      "endedAt": 534.6999999998424,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9360,
+          "y": 9440
+        }
+      },
+      "start": {
+        "x": -8725.003392752275,
+        "y": 8983.160595736566
+      },
+      "end": {
+        "x": -8703.643291181877,
+        "y": 8961.278440849128
+      },
+      "paidSeconds": 12.000000000000176,
+      "propelledDistance": 359.9616614634844,
+      "remainingBefore": 782.2550303474507,
+      "remainingAfter": 812.3905836519768,
+      "ratio": 1,
+      "priorExactTargetFailures": 1,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 245,
+      "startedAt": 280.05000000007396,
+      "endedAt": 292.0666666667297,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9040,
+          "y": 9760
+        }
+      },
+      "start": {
+        "x": -9119.998622977,
+        "y": 9201.290460282053
+      },
+      "end": {
+        "x": -9023.646831473541,
+        "y": 9280.908656170079
+      },
+      "paidSeconds": 11.96666666666684,
+      "propelledDistance": 504.16580308516717,
+      "remainingBefore": 564.4077687718843,
+      "remainingAfter": 479.37035979878294,
+      "ratio": 0.8493333832768861,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 252,
+      "startedAt": 295.8833333333929,
+      "endedAt": 307.90000000004864,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8949.487927432396,
+        "y": 9206.749752128933
+      },
+      "end": {
+        "x": -9010.821679057015,
+        "y": 9269.086851865964
+      },
+      "paidSeconds": 11.983333333333508,
+      "propelledDistance": 364.0369936180031,
+      "remainingBefore": 318.03832479682785,
+      "remainingAfter": 370.98222930601304,
+      "ratio": 1,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 254,
+      "startedAt": 308.5666666667147,
+      "endedAt": 309.5666666667138,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8997.680867052884,
+        "y": 9255.946039861834
+      },
+      "end": {
+        "x": -8977.969649046689,
+        "y": 9236.234821855638
+      },
+      "paidSeconds": 1.0000000000000013,
+      "propelledDistance": 0,
+      "remainingBefore": 358.48876642655296,
+      "remainingAfter": 340.7915411138451,
+      "ratio": 0.9506338078899506,
+      "priorExactTargetFailures": 1,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 258,
+      "startedAt": 310.23333333337985,
+      "endedAt": 322.2500000000356,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8964.828837042558,
+        "y": 9223.094009851508
+      },
+      "end": {
+        "x": -8943.644361776345,
+        "y": 9201.19781094316
+      },
+      "paidSeconds": 12.000000000000176,
+      "propelledDistance": 359.9396261767541,
+      "remainingBefore": 329.7757800221251,
+      "remainingAfter": 313.7031772850156,
+      "ratio": 0.9512620279875279,
+      "priorExactTargetFailures": 2,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 264,
+      "startedAt": 326.0333333333655,
+      "endedAt": 338.0500000000212,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8869.824206231135,
+        "y": 9127.37765539795
+      },
+      "end": {
+        "x": -8850.887720046048,
+        "y": 9109.084334658588
+      },
+      "paidSeconds": 11.983333333333508,
+      "propelledDistance": 249.0453952297359,
+      "remainingBefore": 275.885385335284,
+      "remainingAfter": 271.4512757850256,
+      "ratio": 0.9839277113397303,
+      "priorExactTargetFailures": 3,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "understanding",
+      "eventId": 266,
+      "startedAt": 338.7166666666873,
+      "endedAt": 339.71666666668636,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -8640,
+          "y": 9280
+        }
+      },
+      "start": {
+        "x": -8837.759705571989,
+        "y": 9095.956320184529
+      },
+      "end": {
+        "x": -8818.0676838609,
+        "y": 9076.26429847344
+      },
+      "paidSeconds": 1.0000000000000013,
+      "propelledDistance": 0,
+      "remainingBefore": 270.1499162093883,
+      "remainingAfter": 270.58517348906076,
+      "ratio": 1,
+      "priorExactTargetFailures": 4,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "food",
+      "eventId": 356,
+      "startedAt": 430.7499999999369,
+      "endedAt": 435.48333333326593,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9120,
+          "y": 9200
+        }
+      },
+      "start": {
+        "x": -8559.891385924882,
+        "y": 8721.193266044575
+      },
+      "end": {
+        "x": -8959.982423308003,
+        "y": 8739.990494879126
+      },
+      "paidSeconds": 4.649999999999989,
+      "propelledDistance": 419.39445090211933,
+      "remainingBefore": 736.8701025568962,
+      "remainingAfter": 487.0465785239951,
+      "ratio": 0.6609666708338036,
+      "priorExactTargetFailures": 0,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "food",
+      "eventId": 360,
+      "startedAt": 436.91666666659796,
+      "endedAt": 439.53333333326225,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9120,
+          "y": 9200
+        }
+      },
+      "start": {
+        "x": -8958.130656791764,
+        "y": 8730.163442382607
+      },
+      "end": {
+        "x": -9046.93946754064,
+        "y": 8720.000299437252
+      },
+      "paidSeconds": 2.583333333333329,
+      "propelledDistance": 95.01729846546655,
+      "remainingBefore": 496.9387036088329,
+      "remainingAfter": 485.5281185920885,
+      "ratio": 0.9770382444879434,
+      "priorExactTargetFailures": 1,
+      "sameOrNearPriorStart": false,
+      "newPaidReposition": 358,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "food",
+      "eventId": 364,
+      "startedAt": 440.9666666665943,
+      "endedAt": 442.96666666659246,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9120,
+          "y": 9200
+        }
+      },
+      "start": {
+        "x": -9036.940648657259,
+        "y": 8720.153990481987
+      },
+      "end": {
+        "x": -9037.417563907627,
+        "y": 8728.89757465757
+      },
+      "paidSeconds": 1.9999999999999978,
+      "propelledDistance": 8.846785362068484,
+      "remainingBefore": 486.9815691541494,
+      "remainingAfter": 478.28584958628034,
+      "ratio": 0.9821436372161417,
+      "priorExactTargetFailures": 2,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": 362,
+      "actualOptionalSpatialSelection": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "need": "food",
+      "eventId": 370,
+      "startedAt": 443.6333333332585,
+      "endedAt": 447.866666666588,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -9120,
+          "y": 9200
+        }
+      },
+      "start": {
+        "x": -9037.417563907627,
+        "y": 8728.89757465757
+      },
+      "end": {
+        "x": -9119.999991225563,
+        "y": 8826.26715115104
+      },
+      "paidSeconds": 4.149999999999991,
+      "propelledDistance": 351.1775655983452,
+      "remainingBefore": 478.28584958628034,
+      "remainingAfter": 373.73284884896026,
+      "ratio": 0.7814005979316366,
+      "priorExactTargetFailures": 3,
+      "sameOrNearPriorStart": true,
+      "newPaidReposition": null,
+      "actualOptionalSpatialSelection": false
+    }
+  ]
+}
