@@ -296,3 +296,13 @@ belief revision with actual prior prediction errors and temporally
 credible firsthand evidence; preserve separate causal and correlated
 body effects. User already got module52 update at 06:23. No additional
 routine message needed until another meaningful evidence step.
+Distinct bodily surprise observer: prior four native lives 864 own samples,
+840 resolved, 3160 checks; 170 broad low-probability windows -> 72 actual
+distinct known transition onsets, 90 novel values. Numeric strength only,
+no cause or rank, 118 guards. Calibration context: 48 original fields
+exact after only explicit random world UUID normalization, 32957 checks,
+21 selected warmth predictions (19 better, 2 worse), aggregate slight
+worsening, no activation. Fresh fixed seed74199 no geometry gate, 74200
+one site (946 qualifying), running ordinary 960s context+live surprise
+and dense cadence shadow; source/protocol frozen. Test actual sensory
+sampling opportunity at matched budget; no forced actions.

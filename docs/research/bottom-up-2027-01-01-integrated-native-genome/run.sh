@@ -1137,4 +1137,48 @@ replay cmp portable-long-results.json "$longBody/portable-long-results.json"
 replay node audit-prefix.mjs seeded-portable-long-1.json ../../native-seeded-habitat/fresh/seeded-admission-withheld-1.json portable-prefix-results.json
 replay cmp portable-prefix-results.json "$longBody/portable-prefix-results.json"
 
+bodyContext="$integrated/body-context"
+bodySurprise="$integrated/body-surprise"
+bodyCadence="$integrated/body-surprise-cadence"
+(cd "$bodyContext";sha256sum -c selection-freeze.sha256;sha256sum -c model-freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c guards.sha256;sha256sum -c calibration.sha256)
+(cd "$bodySurprise";sha256sum -c freeze.sha256;sha256sum -c guards.sha256;sha256sum -c prior-results.sha256;sha256sum -c calibration.sha256)
+(cd "$bodyCadence";sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c live-freeze.sha256)
+mkdir "$lab/native-body-context"
+cd "$lab/native-body-context"
+cp ../native-repeated-source/{prior-starts.json,old-habitat-panel.json,seeded-panel.json,repeated-panel.json} .
+ln -s ../native-repeated-source/fresh/source source
+ln -s ../native-repeated-source/fresh/peer-cue.mjs peer-cue.mjs
+cp "$bodyContext/select.mjs" .
+replay node select.mjs
+for f in body-context-panel.json body-context-identities.json body-context-selection.json;do replay cmp "$f" "$bodyContext/$f";done
+if [ "$prepare_only" = 1 ];then cp "$bodyContext/"{body-context-panel.json,body-context-identities.json,body-context-selection.json} .;fi
+mkdir fresh
+cp ../native-repeated-source/fresh/*.mjs ../native-repeated-source/fresh/repeated-panel.json fresh/
+ln -s ../../native-repeated-source/fresh/source fresh/source
+cp body-context-panel.json fresh/
+cp "$bodyContext/"{context-run.mjs,context-forecast.mjs,audit-context.mjs,audit-parity.mjs,test-context.mjs} fresh/
+cp "$bodySurprise/"{own-body-surprise.mjs,audit-surprise.mjs,test-surprise.mjs} fresh/
+cp "$bodyCadence/"{dense-run.mjs,dense-live-run.mjs,audit-cadence.mjs} fresh/
+cp "$distribution/distribution.mjs" fresh/
+cp "$portable/own-body-forecast.mjs" fresh/
+cd fresh
+node test-context.mjs
+node test-surprise.mjs
+for i in 0 1;do
+ replay node audit-surprise.mjs ../../native-interoceptive-episode/fresh/repeated-interoceptive-$i.json surprise-$i.json
+ replay cmp surprise-$i.json "$bodySurprise/surprise-$i.json"
+done
+replay node audit-surprise.mjs ../../native-interoceptive-horizon-live/fresh/seeded-horizon-live-0.json surprise-2.json
+replay cmp surprise-2.json "$bodySurprise/surprise-2.json"
+replay node audit-surprise.mjs ../../native-interoceptive-horizon-live/fresh/seeded-portable-long-1.json surprise-long.json
+replay cmp surprise-long.json "$bodySurprise/surprise-long.json"
+replay node context-run.mjs 0 admission-withheld repeated 960 shadow
+replay node audit-parity.mjs repeated-body-context-0.json ../../native-interoceptive-episode/fresh/repeated-interoceptive-0.json context-parity.json
+replay cmp context-parity.json "$bodyContext/context-parity.json"
+replay node audit-context.mjs repeated-body-context-0.json context-calibration.json
+replay cmp context-calibration.json "$bodyContext/context-calibration.json"
+replay node audit-surprise.mjs repeated-body-context-0.json surprise-context-calibration.json
+replay cmp surprise-context-calibration.json "$bodySurprise/surprise-context-calibration.json"
+# Fresh body-context holdout and dense attention audit pending.
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
