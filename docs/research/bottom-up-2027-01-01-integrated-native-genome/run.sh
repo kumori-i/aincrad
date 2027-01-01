@@ -2524,6 +2524,23 @@ replay node --max-old-space-size=6144 audit-ambient-axis-opportunity.mjs ambient
 replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$ambientAxis/ambient-axis-opportunity-v2-0.json.gz" ambient-axis-opportunity-v2-0.json
 replay node --max-old-space-size=6144 audit-context-revisit-opportunity.mjs contextual-revisit-v2-0.json diverse-need-spatial-repetition-v2-multi-0.json diverse-need-spatial-repetition-v2-single-0.json diverse-need-spatial-repetition-v2-withheld-0.json
 replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$contextRevisit/contextual-revisit-v2-0.json.gz" contextual-revisit-v2-0.json
+contextRoute="$contextRevisit/native-route"
+mkdir -p "$lab/context-route-v1/fresh"
+cd "$lab/context-route-v1/fresh"
+cp "$lab/spatial-repetition-recovery-v2/fresh/"*.mjs "$lab/spatial-repetition-recovery-v2/fresh/diverse-need-panel.json" .
+cp -aL "$lab/spatial-repetition-recovery-v2/fresh/source" source
+cp "$contextRoute/"*.mjs "$contextRoute/"*.sha256 "$contextRoute/context-route-native.patch" .
+cp "$contextRevisit/"{own-context-revisit-inquiry.mjs,test-own-context-revisit-inquiry.mjs} .
+sha256sum -c context-route-run-freeze.sha256
+sha256sum -c context-route-arbitration-freeze.sha256
+sha256sum -c context-route-audit-freeze.sha256
+sha256sum -c context-route-native-freeze.sha256
+(cd source;patch -p1 < ../context-route-native.patch)
+node --check source/src/discovery.js
+node --check source/src/controller.js
+node --check context-route-run.mjs
+node test-context-revisit-arbitration.mjs
+node test-own-context-revisit-inquiry.mjs
 genericSpatial="$spatialFamiliarity/generic-visual-holdout"
 mkdir -p "$lab/generic-spatial-panel"
 cd "$lab/generic-spatial-panel"
@@ -2580,6 +2597,18 @@ sha256sum -c peer-inquiry-freeze.sha256
 node test-peer-location-inquiry.mjs
 replay node audit-peer-location-inquiry-shadow.mjs peer-location-inquiry-shadow-replay.json generic-spatial-generic-novelty-active-0.json peer-generic-0-active.json generic-spatial-generic-novelty-withheld-0.json peer-generic-0-withheld.json generic-spatial-generic-novelty-active-1.json peer-generic-1-active.json generic-spatial-generic-novelty-withheld-1.json peer-generic-1-withheld.json
 replay cmp peer-location-inquiry-shadow-replay.json "$peerInquiry/peer-location-inquiry-shadow.json"
+broadRepetition="$spatialFamiliarity/broad-repetition"
+mkdir -p "$lab/broad-repetition-v1/fresh"
+cd "$lab/broad-repetition-v1/fresh"
+cp "$lab/spatial-repetition-recovery-v2/fresh/"*.mjs "$lab/generic-spatial-panel/generic-spatial-panel.json" .
+cp -aL "$lab/spatial-repetition-recovery-v2/fresh/source" source
+cp "$broadRepetition/"*.mjs "$broadRepetition/"*.sha256 .
+sha256sum -c broad-repetition-freeze.sha256
+sha256sum -c broad-repetition-audit-freeze.sha256
+node --check broad-repetition-run.mjs
+node --check audit-broad-repetition.mjs
+cmp own-location-inquiry-history.mjs "$repo/dna/experimental/own-location-inquiry-history.mjs"
+cmp own-ambient-axis-transfer.mjs "$repo/dna/experimental/own-ambient-axis-transfer.mjs"
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

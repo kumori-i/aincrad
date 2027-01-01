@@ -1686,6 +1686,48 @@
       "capabilities": [
         "peer-visible-location-visit"
       ]
+    },
+    {
+      "id": "own-location-inquiry-history",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-location-inquiry-history.mjs"
+      ],
+      "factory": "createOwnLocationInquiryHistory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 128
+      },
+      "capabilities": [
+        "own-location-inquiry-history"
+      ]
+    },
+    {
+      "id": "own-ambient-axis-transfer",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-ambient-axis-transfer.mjs"
+      ],
+      "factory": "createOwnAmbientAxisTransfer",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64,
+        "minOtherFeatures": 2
+      },
+      "capabilities": [
+        "own-ambient-axis-transfer"
+      ]
     }
   ],
   "experimentalRuntime": {

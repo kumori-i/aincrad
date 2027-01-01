@@ -457,3 +457,17 @@ The compact private retired-location memory variant exceeds the original
 128 detailed-memory capacity in explicit synthetic stress, but in the
 actual 900s fresh lives only 24–40 identities were personally observed.
 No native postlimit evidence yet, not promoted.
+
+### Jan1 19:01 UTC: repeated private inquiries and conditional sensory hypothesis
+The 75-module optional research genome incorporates the exact verified
+own selected-location history and individual ambient-axis prediction.
+93 capability records, five ports. Actual full-life 74219 corrected
+multi/single/withheld: first and second 50-field matched prefixes,
+Mira independently made two distinct paid exploration choices and later
+learned a return after further cold-context personal observation,
+with six paid waits reducing strain2.4. Original 74220 had no qualified
+second choice. 153 own scope/selection guards and 96 prior-only sensory
+prediction guards. Multi scored 8/8 same-identity changed-condition
+axes (baseline 5); single 6/6 (baseline 4), partly common matched
+history. No action authority in optional exported modules; no claim
+of independently replicated repeated second choice or subjective emotion.

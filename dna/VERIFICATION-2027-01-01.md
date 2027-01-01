@@ -127,3 +127,12 @@ other individual's memory. This test was added to the future package
 suite after the completed full regression; no actual module source
 was changed. This is software assembly and lifetime isolation proof,
 not new native learning behavior.
+
+## 75-module private repeat inquiry and ambient-axis hypothesis genome, 19:02 UTC
+Full `npm test` terminal exit 0. Exact copies of the verified scoped
+selected-location history and prior-only ambient-axis transfer modules
+passed through experimental exports. 75 genome modules, 93 capability
+records and five ports; 153 and 96 targeted guards and all prior exact
+dependency and travel parity. [Transcript](verification-75-2027-01-01.txt).
+No native app/default/save changes or stable entry change. New actual
+native research tests remain separate and opt-in.

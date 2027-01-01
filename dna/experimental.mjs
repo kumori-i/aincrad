@@ -110,3 +110,7 @@ export {createVisibleLocationFamiliarity,VISIBLE_LOCATION_RULES} from './experim
 export {assessSpatialNovelty,SPATIAL_NOVELTY_RULES} from './experimental/spatial-novelty-arbitration.mjs';
 
 export {createPeerVisibleLocationVisit,PEER_LOCATION_VISIT_RULES} from './experimental/peer-visible-location-visit.mjs';
+
+export {createOwnLocationInquiryHistory,LOCATION_INQUIRY_RULES} from './experimental/own-location-inquiry-history.mjs';
+
+export {createOwnAmbientAxisTransfer,AMBIENT_AXIS_TRANSFER_RULES} from './experimental/own-ambient-axis-transfer.mjs';

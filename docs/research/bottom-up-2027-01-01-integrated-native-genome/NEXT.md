@@ -1569,3 +1569,18 @@ Known-location context revisit 51/71 optional windows, no matching
 ordinary near moves. Next: generic current-context route opportunity,
 reusing learned associations (not scripted benefit). No subjective
 claims or full survival. See recovery-protection/RESULT.md.
+
+## Jan1 19:02 UTC: 75-module optional genome, independent broad repetition and changed-context routes
+Fresh exact full source-only prep passed. Portable own selected-location
+history and individual ambient-axis prediction exact modules integrated;
+75 modules,93 capabilities,5 ports; npm test exit0 incl153+96 guards.
+Six broad ordinary-object 1800s multi/first-only/withheld lives in
+previous independent generic visual 74221/22, recovery protection,
+full actor-private selected history. Two 1800s context inquiry active/
+withheld lives on calibration 74219 with prior multi curiosity intact,
+known personally observed location under changed sensed ambient vector,
+same generic novelty base, explicit read-only context evidence and
+existing observed-map route; 31 new pure guards, no learned benefit
+label, prior priority and native recovery preserved. Source frozen
+before outcomes. See spatial-familiarity/broad-repetition and
+contextual-revisit/native-route protocols.
