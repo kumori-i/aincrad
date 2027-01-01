@@ -1,0 +1,31 @@
+--- a/src/npc.js
++++ b/src/npc.js
+@@ -1,3 +1,4 @@
++import {beginResearchPaidMovement,noteResearchPaidMovement,finishResearchPaidMovement} from './research-paid-movement.js';
+ import {beginResearchRecessTick,finishResearchRecessTick} from './research-recess-runtime.js';
+ import {observeChangeMemory,finishChangeMemory,interruptChangeMemory} from './change-memory.js';
+ import {observeConnectedSequence,retireConnectedSequence,noteConnectedSequenceRequest,interruptConnectedSequence} from './connected-sequence.js';
+@@ -97,6 +98,7 @@
+   finishChangeMemory(npc,active,event.id,result);
+   finishMotorEvidence(npc,active,event);
+   finishTimeoutRouteEvidence(npc,active,event);
++  finishResearchPaidMovement(npc,active,request,result,event,ozarkAgentWorld(npc));
+   recordActionCompletion(npc,active,request,result,event);
+   npc.nextDecisionAt=npc.elapsed+.65;return {eventId:event.id,...result};
+ }
+@@ -294,6 +296,7 @@
+     }
+     if(distance(npc.position,target)<6)return complete(npc,request,{ok:true,code:'ARRIVED',distance:0},context,startPosition);
+     npc.active={request,context,startPosition,startScene,route,index:0,startedAt:npc.elapsed,expiresAt:npc.elapsed+(request.duration||NPC_RULES.maxActionSeconds),startHydration:npc.hydration,startNourishment:npc.nourishment,startRisk:npc.riskCost,blockedFor:0,travelled:0};
++    beginResearchPaidMovement(npc,npc.active,environment,ozarkAgentWorld(npc));
+     if(npc.mode==='discovery'&&ozarkPersistentWorldAgent(npc)&&request.type==='move')procedureMoves.set(npc.active,{scene:npc.scene,world:ozarkAgentWorld(npc),target:Object.freeze({...request.target}),actor:npc,epoch:npc.epoch,memory:npc.memory,discovery:npc.discovery,physiology:npc.physiology,environment,ecology:environment.ecology,context:procedureWalkingContext(npc),contextChanged:false,seconds:0,propelled:0});
+     if(npc.mode==='discovery')npc.active.expiresAt=Math.min(npc.active.expiresAt,captureNpcRunDeadline(npc,raw,npc.active,{travel:true}));
+     if(recoveryRoute)markRecovery(npc.active);
+@@ -511,6 +514,7 @@
+       let funded=0;
+       const motion=ozark.advance(npc.position,dx,dy,duration,false,mode,
+         (seconds,effort)=>{const paid=fundNpcEffort(npc,seconds,effort).paidSeconds;funded+=paid;return paid;});
++      noteResearchPaidMovement(npc,active,environment,ozark,funded,motion,before,duration);
+       const personal=procedureMoves.get(active);
+       if(personal&&(personal.epoch!==npc.epoch||personal.scene!==npc.scene||personal.world!==ozarkAgentWorld(npc)||personal.memory!==npc.memory||personal.discovery!==npc.discovery||personal.physiology!==npc.physiology||personal.environment!==environment||personal.ecology!==environment.ecology||npc.active!==active||active.request.type!=='move'||active.request.target?.x!==personal.target.x||active.request.target?.y!==personal.target.y||!Number.isFinite(motion.paidSeconds)||Math.abs(funded-motion.paidSeconds)>=1e-8))personal.contextChanged=true;
+       if(personal&&npc.active===active&&funded>0){

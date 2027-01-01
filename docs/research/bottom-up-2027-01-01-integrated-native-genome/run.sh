@@ -2626,6 +2626,22 @@ sha256sum -c broad-repetition-freeze.sha256
 sha256sum -c broad-repetition-audit-freeze.sha256
 node --check broad-repetition-run.mjs
 node --check audit-broad-repetition.mjs
+inquiryRegulation="$spatialFamiliarity/inquiry-regulation"
+mkdir -p "$lab/inquiry-regulation-v1/fresh"
+cd "$lab/inquiry-regulation-v1/fresh"
+cp "$lab/broad-repetition-v1/fresh/"*.mjs "$lab/broad-repetition-v1/fresh/generic-spatial-panel.json" .
+cp -aL "$lab/broad-repetition-v1/fresh/source" source
+cp "$inquiryRegulation/"{own-inquiry-route-regulation.mjs,test-own-inquiry-route-regulation.mjs,research-paid-movement.js,test-paid-movement-observer.mjs,paid-movement-observer.patch,paid-movement-native.test.mjs,paid-movement-run.mjs,audit-paid-movement.mjs,inquiry-regulation-freeze.sha256} .
+sha256sum -c inquiry-regulation-freeze.sha256
+node test-own-inquiry-route-regulation.mjs
+node test-paid-movement-observer.mjs
+cp research-paid-movement.js source/src/
+cp paid-movement-native.test.mjs source/tests/
+(cd source;patch -p1 < ../paid-movement-observer.patch)
+node --test source/tests/paid-movement-native.test.mjs
+node --check paid-movement-run.mjs
+node --check audit-paid-movement.mjs
+cd "$lab/broad-repetition-v1/fresh"
 cmp own-location-inquiry-history.mjs "$repo/dna/experimental/own-location-inquiry-history.mjs"
 cmp own-ambient-axis-transfer.mjs "$repo/dna/experimental/own-ambient-axis-transfer.mjs"
 diverseAmbient="$integrated/diverse-ambient"
