@@ -522,9 +522,18 @@ node audit-local-sense.mjs
 cmp local-sense-results.json "$mixed/local-sense-results.json"
 node audit-motion-effects.mjs
 cmp motion-effects-results.json "$mixed/motion-effects-results.json"
-cp "$mixed/"{ADAPTIVE-SENSE-PROTOCOL.md,adaptive-cadence.mjs,audit-adaptive-sense.mjs,adaptive-freeze.sha256} .
+cp "$mixed/"{ADAPTIVE-SENSE-PROTOCOL.md,adaptive-cadence.mjs,audit-adaptive-sense.mjs,adaptive-freeze.sha256,guards-adaptive-cadence.mjs} .
 cp "$mixed/local-sense-site1-run.mjs" fresh/
 sha256sum -c adaptive-freeze.sha256
 node audit-adaptive-sense.mjs
 cmp adaptive-sense-results.json "$mixed/adaptive-site0-partial.json"
-# Independent cadence replication pending.
+node guards-adaptive-cadence.mjs
+(cd fresh;node local-sense-site1-run.mjs 1 admission-withheld habitat 480 shadow)
+node audit-adaptive-sense.mjs
+cmp adaptive-sense-results.json "$mixed/adaptive-sense-results.json"
+cp "$mixed/"{ADAPTIVE-LIVE-PROTOCOL.md,adaptive-live-freeze.sha256,audit-adaptive-live.mjs} .
+cp "$mixed/adaptive-live-run.mjs" fresh/
+cp "$repo/dna/experimental/adaptive-cadence.mjs" fresh/
+cmp adaptive-cadence.mjs fresh/adaptive-cadence.mjs
+sha256sum -c adaptive-live-freeze.sha256
+# Actual live adaptive port result pending.

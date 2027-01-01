@@ -980,6 +980,29 @@
       "capabilities": [
         "motion-custody-observation"
       ]
+    },
+    {
+      "id": "adaptive-observation-cadence",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/adaptive-cadence.mjs"
+      ],
+      "factory": "createAdaptiveCadence",
+      "requires": [
+        "body",
+        "senses",
+        "development"
+      ],
+      "parameters": {
+        "baseTicks": 60,
+        "fastTicks": 15,
+        "holdTicks": 120,
+        "trackLimit": 64
+      },
+      "capabilities": [
+        "adaptive-local-attention"
+      ]
     }
   ],
   "experimentalRuntime": {

@@ -54,3 +54,5 @@ export {createLifetimeHistory,LIFETIME_HISTORY_RULES} from "./experimental/lifet
 export {createAdmissionMemory,ADMISSION_RULES} from "./experimental/admission-memory.mjs";
 
 export {attestReachEnvelope} from "./experimental/reach-envelope.mjs";
+
+export {createAdaptiveCadence,CADENCE_RULES} from "./experimental/adaptive-cadence.mjs";

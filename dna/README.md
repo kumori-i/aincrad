@@ -44,6 +44,8 @@ The current research package uses structured associations and individual private
 
 [Movement-aware reach proof](experimental/reach-envelope.mjs) combines fresh local observations and a conservative host speed bound instead of assuming the body must remain stationary. In [new actual matched native sensing replays](../docs/research/bottom-up-2027-01-01-integrated-native-genome/motion-custody/RESULT.md), both historical-choice grasp outcomes qualified with the additional observations; the original old trace remains unknown. No new predictor or choice authority is enabled.
 
+[Motion-sensitive observation cadence](experimental/adaptive-cadence.mjs) allocates local sampling according to actual sampled motion. In [two ordinary habitat sensing replays](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/ADAPTIVE-SENSE-RESULT.md), it used 28% and 44% fewer local samples than continuous high-frequency sensing, with close moving-body forecast coverage. No choice authority or whole-simulation speed claim.
+
 These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs

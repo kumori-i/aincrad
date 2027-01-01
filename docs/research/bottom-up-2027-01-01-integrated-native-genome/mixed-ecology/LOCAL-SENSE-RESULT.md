@@ -53,8 +53,8 @@ than general motor forecasting in both habitats.
 The separately specified observation cadence only increases
 sampling in response to directly sampled visible motion or
 position change. In the site-0 calibration it used 2770
-versus 3840 fixed high-rate samples (27.86% fewer), retained
-2206 of 2225 moving-animal forecasts (99.15%), and its
+versus 3840 fixed high-rate samples (27.86% fewer), produced
+2206 moving-animal forecasts versus 2225 (99.15% of the count), and its
 moving-animal position-persistence MSE was 120.21 versus
 119.96 full rate. This is observational evidence only.
 [Independent habitat-1 replay](ADAPTIVE-SENSE-PROTOCOL.md)
