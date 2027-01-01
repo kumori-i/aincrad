@@ -1,0 +1,45 @@
+{
+  "checks": 1827,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74221,
+      "arm": "multi",
+      "windows": 206,
+      "eligibleBodyAndIncumbentWindows": 107,
+      "reasons": {
+        "scope-body-or-ordinary-choice": 79,
+        "protected-or-unknown-incumbent": 20,
+        "no-new-route-outranks-ordinary-option": 106,
+        "eligible": 1
+      },
+      "candidateReasons": {
+        "already-offered-and-raw-score-not-higher": 249,
+        "native-route-not-near": 54,
+        "new-route-does-not-outrank": 59,
+        "planner-never-offered": 14,
+        "ordinary-incumbent-already-targets-location": 8,
+        "new-route-outranks": 1
+      },
+      "windowReasons": {
+        "already-offered-and-raw-score-not-higher": 102,
+        "native-route-not-near": 54,
+        "new-route-does-not-outrank": 47,
+        "planner-never-offered": 12,
+        "ordinary-incumbent-already-targets-location": 6,
+        "new-route-outranks": 1
+      },
+      "scored": {
+        "already-offered-rank": 249,
+        "new-route-rank": 60
+      },
+      "newRouteScoreGap": {
+        "count": 60,
+        "min": -6.05584339325852,
+        "median": -4.889876388800233,
+        "max": 0.6861342537079942
+      },
+      "aboveBaseAlreadyOffered": []
+    }
+  ]
+}

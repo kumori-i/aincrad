@@ -1,4 +1,28 @@
-Frozen before the live observer probe. The pure test passed 26 assertions;
-the observer unit test passed 29 assertions, and 3 native engineering
-fixture tests passed with exact funding and behavior parity. No native
-life observer or route-regulation policy result is claimed yet.
+## Exact real native life measurement verified
+
+The frozen 360-second seed74221 multi-curiosity probe completed.
+45,730 exact measurement, native-provenance and behavior assertions;
+56 ordinary trace fields exactly reproduced the longer matched native
+trajectory's prefix. 35 completed movement attempts have full valid
+exact own payment, of which 27 arrived and 8 paid attempts were blocked.
+Neither actor had a dropped or invalid record. One movement remains
+horizon-censored per actor. Compared with actual summed funded work,
+native elapsed completion durations total 2.617 seconds longer.
+The one selected generic spatial curiosity route was an arrival;
+zero selected spatial failures, so no genuine changed-approach
+curiosity-regulation intervention yet.
+
+A separate 36-check read-only audit found Aster's two failed optional
+moves to one remembered target cost 10.45 paid seconds; one was from
+a near-identical earlier approach. Mira had four failed food-driven
+moves toward one target, costing 10.5833 paid seconds; two started
+near a prior approach. The food attempts are not optional curiosity,
+and no care or recovery priority is overridden. These are a genuine
+native measurement of the problem, not a claim of emotion or improved
+route behavior. Evaluate safe alternative feasible routes before
+providing any learned-arbitration authority.
+
+Pure route regulation: 26 guards. Pure exact-payment observer: 29
+guards. Native engineering fixture: three exact paid and full behavior
+parity tests. No default, save, policy or genome promotion of the
+route-regulation prototype.

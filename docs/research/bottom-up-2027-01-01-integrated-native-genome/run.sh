@@ -2543,6 +2543,11 @@ node test-context-revisit-arbitration.mjs
 node test-own-context-revisit-inquiry.mjs
 contextScopeCorrection="$contextRoute/scope-correction"
 (cd "$contextScopeCorrection";sha256sum -c scope-correction-freeze.sha256)
+for arm in active withheld;do
+ replay node context-route-run.mjs 0 admission-withheld diverse-need 1800 shadow on active shadow physical active withheld multi "$arm"
+done
+replay node --max-old-space-size=6144 audit-context-route-causal.mjs invalid-v1-control-parity.json diverse-need-context-revisit-active-0.json diverse-need-context-revisit-withheld-0.json "$spatialFamiliarity/repetition/recovery-protection/spatial-repetition-v2-result-0.json"
+replay cmp invalid-v1-control-parity.json "$contextScopeCorrection/invalid-v1-control-parity.json"
 mkdir -p "$lab/context-route-v2/fresh"
 cd "$lab/context-route-v2/fresh"
 cp "$lab/context-route-v1/fresh/"*.mjs "$lab/context-route-v1/fresh/diverse-need-panel.json" .
@@ -2582,6 +2587,12 @@ node --check audit-context-holdout.mjs
 cp "$contextHoldout/"{context-holdout-v2-run.mjs,scope-corrected-run-freeze.sha256} .
 sha256sum -c scope-corrected-run-freeze.sha256
 node --check context-holdout-v2-run.mjs
+cp "$contextHoldout/audit-context-holdout-v2-control.mjs" .
+(cd "$contextHoldout";sha256sum -c scope-corrected-analysis-freeze.sha256)
+node --check audit-context-holdout-v2-control.mjs
+replay node context-holdout-run.mjs 0 admission-withheld context-holdout 1800 shadow on active shadow physical active withheld multi withheld
+replay node audit-context-revisit-opportunity.mjs context-holdout-shadow-control.json context-holdout-context-revisit-withheld-0.json
+replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$contextHoldout/context-holdout-shadow-control.json.gz" context-holdout-shadow-control.json
 mkdir -p "$lab/generic-spatial-v1/fresh"
 cd "$lab/generic-spatial-v1/fresh"
 cp "$lab/spatial-novelty-v1/fresh/"*.mjs "$lab/generic-spatial-panel/generic-spatial-panel.json" .
@@ -2638,6 +2649,43 @@ sha256sum -c broad-repetition-freeze.sha256
 sha256sum -c broad-repetition-audit-freeze.sha256
 node --check broad-repetition-run.mjs
 node --check audit-broad-repetition.mjs
+cp "$locationMemory/"{audit-consolidated-location-familiarity,consolidated-location-familiarity}.mjs .
+cp "$peerInquiry/"{audit-peer-location-inquiry-shadow,peer-location-inquiry}.mjs .
+cp "$repo/dna/experimental/own-location-inquiry-history.mjs" .
+sha256sum -c broad-diagnostic-freeze.sha256
+(cd "$broadRepetition";sha256sum -c results.sha256)
+for i in 0 1;do
+ for arm in multi single withheld;do
+  replay node broad-repetition-run.mjs "$i" admission-withheld generic-spatial 1800 shadow on active shadow physical active withheld "$arm"
+  raw="generic-spatial-broad-repetition-$arm-$i.json"
+  replay node audit-peer-visible-location-visit.mjs "peer-broad-$i-$arm.json" "$raw"
+  replay cmp "peer-broad-$i-$arm.json" "$broadRepetition/peer-broad-$i-$arm.json"
+  replay node audit-consolidated-location-familiarity.mjs "memory-broad-$i-$arm.json" "$raw"
+  replay cmp "memory-broad-$i-$arm.json" "$broadRepetition/memory-broad-$i-$arm.json"
+  replay node audit-natural-nourishment-reuse.mjs "nourishment-broad-$i-$arm.json" "$raw"
+  replay cmp "nourishment-broad-$i-$arm.json" "$broadRepetition/nourishment-broad-$i-$arm.json"
+ done
+ replay node --max-old-space-size=6144 audit-broad-repetition.mjs "broad-repetition-result-$i.json" "generic-spatial-broad-repetition-multi-$i.json" "generic-spatial-broad-repetition-single-$i.json" "generic-spatial-broad-repetition-withheld-$i.json" "$genericSpatial/generic-spatial-result-$i.json"
+ replay cmp "broad-repetition-result-$i.json" "$broadRepetition/broad-repetition-result-$i.json"
+ replay node --max-old-space-size=4096 audit-broad-life-tradeoffs.mjs "broad-life-tradeoffs-$i.json" "generic-spatial-broad-repetition-multi-$i.json" "generic-spatial-broad-repetition-single-$i.json" "generic-spatial-broad-repetition-withheld-$i.json"
+ replay cmp "broad-life-tradeoffs-$i.json" "$broadRepetition/broad-life-tradeoffs-$i.json"
+ replay node --max-old-space-size=4096 audit-peer-location-inquiry-shadow.mjs "peer-inquiry-broad-$i.json" "generic-spatial-broad-repetition-multi-$i.json" "peer-broad-$i-multi.json" "generic-spatial-broad-repetition-single-$i.json" "peer-broad-$i-single.json" "generic-spatial-broad-repetition-withheld-$i.json" "peer-broad-$i-withheld.json"
+ replay cmp "peer-inquiry-broad-$i.json" "$broadRepetition/peer-inquiry-broad-$i.json"
+ replay node audit-broad-opportunity-bottleneck.mjs "broad-opportunity-$i.json" "generic-spatial-broad-repetition-multi-$i.json"
+ replay cmp "broad-opportunity-$i.json" "$broadRepetition/broad-opportunity-$i.json"
+ replay node audit-ordinary-opportunity-learning.mjs "ordinary-learning-$i.json" "generic-spatial-broad-repetition-multi-$i.json"
+ replay cmp "ordinary-learning-$i.json" "$broadRepetition/ordinary-learning-$i.json"
+done
+admissionCombination="$broadRepetition/admission-combination"
+mkdir -p "$lab/admission-combination-v1/fresh"
+cd "$lab/admission-combination-v1/fresh"
+cp "$lab/broad-repetition-v1/fresh/"*.mjs "$lab/broad-repetition-v1/fresh/generic-spatial-panel.json" .
+cp -aL "$lab/broad-repetition-v1/fresh/source" source
+cp "$admissionCombination/"*.mjs "$admissionCombination/admission-combination-freeze.sha256" .
+sha256sum -c admission-combination-freeze.sha256
+node --check admission-combination-run.mjs
+node --check audit-admission-combination.mjs
+cd "$lab/broad-repetition-v1/fresh"
 inquiryRegulation="$spatialFamiliarity/inquiry-regulation"
 mkdir -p "$lab/inquiry-regulation-v1/fresh"
 cd "$lab/inquiry-regulation-v1/fresh"
@@ -2653,6 +2701,14 @@ cp paid-movement-native.test.mjs source/tests/
 node --test source/tests/paid-movement-native.test.mjs
 node --check paid-movement-run.mjs
 node --check audit-paid-movement.mjs
+cp "$inquiryRegulation/"{audit-movement-regulation-opportunity.mjs,movement-opportunity-freeze.sha256} .
+sha256sum -c movement-opportunity-freeze.sha256
+(cd "$inquiryRegulation";sha256sum -c results.sha256)
+replay node paid-movement-run.mjs 0 admission-withheld generic-spatial 360 shadow on active shadow physical active withheld multi
+replay node --max-old-space-size=4096 audit-paid-movement.mjs paid-movement-live-result.json generic-spatial-paid-movement-multi-0.json "$lab/broad-repetition-v1/fresh/generic-spatial-broad-repetition-multi-0.json"
+replay cmp paid-movement-live-result.json "$inquiryRegulation/paid-movement-live-result.json"
+replay node audit-movement-regulation-opportunity.mjs movement-regulation-opportunity.json generic-spatial-paid-movement-multi-0.json paid-movement-live-result.json
+replay cmp movement-regulation-opportunity.json "$inquiryRegulation/movement-regulation-opportunity.json"
 cd "$lab/broad-repetition-v1/fresh"
 cmp own-location-inquiry-history.mjs "$repo/dna/experimental/own-location-inquiry-history.mjs"
 cmp own-ambient-axis-transfer.mjs "$repo/dna/experimental/own-ambient-axis-transfer.mjs"

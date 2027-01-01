@@ -24,7 +24,7 @@ The fixture regulation's attestations are not integrated live.
 
 Frozen observer-only test: 360 seconds of seed 74221, same multi-arm
 as the longer broad repetition cohort and identical initial state.
-Compare 56 ordinary trace arrays plus appraisal events before the horizon;
+Compare 55 ordinary trace arrays plus appraisal events before the horizon;
 independently bind every emitted payment summary to real native request,
 admission and completion metadata. The probe may establish measurement
 parity, not a new behavior or improved learning. The native fixture uses

@@ -1,0 +1,72 @@
+{
+  "checks": 1604,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74222,
+      "arm": "multi",
+      "windows": 180,
+      "eligibleBodyAndIncumbentWindows": 100,
+      "reasons": {
+        "scope-body-or-ordinary-choice": 61,
+        "no-new-route-outranks-ordinary-option": 100,
+        "protected-or-unknown-incumbent": 19
+      },
+      "candidateReasons": {
+        "new-route-does-not-outrank": 27,
+        "native-route-not-near": 115,
+        "already-offered-and-raw-score-not-higher": 171,
+        "ordinary-incumbent-already-targets-location": 11,
+        "planner-never-offered": 11,
+        "already-offered-and-raw-score-would-win": 1
+      },
+      "windowReasons": {
+        "new-route-does-not-outrank": 18,
+        "native-route-not-near": 89,
+        "already-offered-and-raw-score-not-higher": 80,
+        "ordinary-incumbent-already-targets-location": 8,
+        "planner-never-offered": 9,
+        "already-offered-and-raw-score-would-win": 1
+      },
+      "scored": {
+        "new-route-rank": 27,
+        "already-offered-rank": 172
+      },
+      "newRouteScoreGap": {
+        "count": 27,
+        "min": -6.123557045917734,
+        "median": -5.0219398984589665,
+        "max": -0.8758995903023612
+      },
+      "aboveBaseAlreadyOffered": [
+        {
+          "actor": "mira",
+          "t": 12936,
+          "at": 215.60000000006372,
+          "id": "object:734",
+          "position": {
+            "x": -299.6917959873689,
+            "y": 2751.334319375333
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:722"
+            },
+            "score": 4.198563550924883
+          },
+          "alreadyOffered": true,
+          "score": 4.806557749523207,
+          "gap": 0.6079941985983242,
+          "option": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

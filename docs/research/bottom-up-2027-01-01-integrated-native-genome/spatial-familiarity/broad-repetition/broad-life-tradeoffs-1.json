@@ -1,0 +1,536 @@
+{
+  "checks": 2768,
+  "seed": 74222,
+  "commonHorizon": 1799.9999999986917,
+  "scope": "descriptive actual sampled body states and separately attested own physical events; no learned policy causal claim across divergent lifetimes",
+  "summaries": [
+    {
+      "arm": "multi",
+      "trajectorySeconds": 1799.9999999986917,
+      "comparisonHorizon": 1799.9999999986917,
+      "agents": [
+        {
+          "actor": "aster",
+          "samples": 180,
+          "lastSampleAt": 1800,
+          "states": {
+            "settled": 180
+          },
+          "hunger": {
+            "content": 180
+          },
+          "thirst": {
+            "quenched": 178,
+            "dry mouth": 2
+          },
+          "thermal": {
+            "comfortable": 91,
+            "warm": 75,
+            "hot": 14
+          },
+          "body": {
+            "health": {
+              "min": 99.99843442884236,
+              "max": 100,
+              "lastAtCommonSample": 99.99843442884236
+            },
+            "condition": {
+              "min": 100,
+              "max": 100,
+              "lastAtCommonSample": 100
+            },
+            "availableEnergyKcal": {
+              "min": 369.30308280178804,
+              "max": 1081.777777777726,
+              "lastAtCommonSample": 392.29141613510046
+            },
+            "storedEnergyKcal": {
+              "min": 83162.66999997,
+              "max": 84000,
+              "lastAtCommonSample": 83162.66999997
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 374.8289457215396,
+              "lastAtCommonSample": 32.39567567569846
+            },
+            "stamina": {
+              "min": 28.095422430784172,
+              "max": 97.88299999999958,
+              "lastAtCommonSample": 59.92946629860258
+            },
+            "fatigue": {
+              "min": 5.312222222222076,
+              "max": 26.69799741330514,
+              "lastAtCommonSample": 22.79805484749211
+            },
+            "sleepPressure": {
+              "min": 10.319999999999965,
+              "max": 65.36000000021612,
+              "lastAtCommonSample": 60.70484444466604
+            },
+            "hoursSinceMeal": {
+              "min": 1.0736338091273692,
+              "max": 6.0202916772268775,
+              "lastAtCommonSample": 6.0202916772268775
+            }
+          },
+          "contacts": 130,
+          "paidContacts": 130,
+          "physicalContactSeconds": 312.88077373829833,
+          "verifiedTypedContactOutcomes": 65,
+          "effectCounts": {
+            "observed-nondetachment": 35,
+            "material-detached": 18,
+            "custody-acquired": 12
+          },
+          "distinctObjectEffects": 40,
+          "authenticBodyFeedback": 118,
+          "bodyOutcomeCounts": {
+            "water relief": 62,
+            "sustained": 56
+          },
+          "optionalInquiryChoices": 0
+        },
+        {
+          "actor": "mira",
+          "samples": 180,
+          "lastSampleAt": 1800,
+          "states": {
+            "settled": 98,
+            "uncomfortable": 82
+          },
+          "hunger": {
+            "content": 158,
+            "peckish": 15,
+            "hungry": 7
+          },
+          "thirst": {
+            "quenched": 175,
+            "dry mouth": 5
+          },
+          "thermal": {
+            "comfortable": 92,
+            "warm": 61,
+            "hot": 27
+          },
+          "body": {
+            "health": {
+              "min": 99.99009892598677,
+              "max": 100,
+              "lastAtCommonSample": 99.99009892598677
+            },
+            "condition": {
+              "min": 100,
+              "max": 100,
+              "lastAtCommonSample": 100
+            },
+            "availableEnergyKcal": {
+              "min": 168.7716167676942,
+              "max": 1084.5333333332883,
+              "lastAtCommonSample": 192.31628343433383
+            },
+            "storedEnergyKcal": {
+              "min": 82738.2488888437,
+              "max": 84000,
+              "lastAtCommonSample": 82738.2488888437
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 364.24310330688576,
+              "lastAtCommonSample": 101.000052184744
+            },
+            "stamina": {
+              "min": 26.667053856740555,
+              "max": 98.48000000000022,
+              "lastAtCommonSample": 50.110704162471954
+            },
+            "fatigue": {
+              "min": 5.243333333333169,
+              "max": 26.930405926271963,
+              "lastAtCommonSample": 23.509039259605917
+            },
+            "sleepPressure": {
+              "min": 10.319999999999965,
+              "max": 65.04000000021402,
+              "lastAtCommonSample": 60.33484444466678
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 11.910110350784889,
+              "lastAtCommonSample": 11.910110350784889
+            }
+          },
+          "contacts": 151,
+          "paidContacts": 151,
+          "physicalContactSeconds": 378.5027103678756,
+          "verifiedTypedContactOutcomes": 87,
+          "effectCounts": {
+            "material-detached": 21,
+            "observed-nondetachment": 49,
+            "custody-acquired": 17
+          },
+          "distinctObjectEffects": 49,
+          "authenticBodyFeedback": 51,
+          "bodyOutcomeCounts": {
+            "water relief": 29,
+            "sustained": 22
+          },
+          "optionalInquiryChoices": 0
+        }
+      ]
+    },
+    {
+      "arm": "single",
+      "trajectorySeconds": 1799.9999999986917,
+      "comparisonHorizon": 1799.9999999986917,
+      "agents": [
+        {
+          "actor": "aster",
+          "samples": 180,
+          "lastSampleAt": 1800,
+          "states": {
+            "settled": 180
+          },
+          "hunger": {
+            "content": 180
+          },
+          "thirst": {
+            "quenched": 178,
+            "dry mouth": 2
+          },
+          "thermal": {
+            "comfortable": 91,
+            "warm": 75,
+            "hot": 14
+          },
+          "body": {
+            "health": {
+              "min": 99.99843442884236,
+              "max": 100,
+              "lastAtCommonSample": 99.99843442884236
+            },
+            "condition": {
+              "min": 100,
+              "max": 100,
+              "lastAtCommonSample": 100
+            },
+            "availableEnergyKcal": {
+              "min": 369.30308280178804,
+              "max": 1081.777777777726,
+              "lastAtCommonSample": 392.29141613510046
+            },
+            "storedEnergyKcal": {
+              "min": 83162.66999997,
+              "max": 84000,
+              "lastAtCommonSample": 83162.66999997
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 374.8289457215396,
+              "lastAtCommonSample": 32.39567567569846
+            },
+            "stamina": {
+              "min": 28.095422430784172,
+              "max": 97.88299999999958,
+              "lastAtCommonSample": 59.92946629860258
+            },
+            "fatigue": {
+              "min": 5.312222222222076,
+              "max": 26.69799741330514,
+              "lastAtCommonSample": 22.79805484749211
+            },
+            "sleepPressure": {
+              "min": 10.319999999999965,
+              "max": 65.36000000021612,
+              "lastAtCommonSample": 60.70484444466604
+            },
+            "hoursSinceMeal": {
+              "min": 1.0736338091273692,
+              "max": 6.0202916772268775,
+              "lastAtCommonSample": 6.0202916772268775
+            }
+          },
+          "contacts": 130,
+          "paidContacts": 130,
+          "physicalContactSeconds": 312.88077373829833,
+          "verifiedTypedContactOutcomes": 65,
+          "effectCounts": {
+            "observed-nondetachment": 35,
+            "material-detached": 18,
+            "custody-acquired": 12
+          },
+          "distinctObjectEffects": 40,
+          "authenticBodyFeedback": 118,
+          "bodyOutcomeCounts": {
+            "water relief": 62,
+            "sustained": 56
+          },
+          "optionalInquiryChoices": 0
+        },
+        {
+          "actor": "mira",
+          "samples": 180,
+          "lastSampleAt": 1800,
+          "states": {
+            "settled": 98,
+            "uncomfortable": 82
+          },
+          "hunger": {
+            "content": 158,
+            "peckish": 15,
+            "hungry": 7
+          },
+          "thirst": {
+            "quenched": 175,
+            "dry mouth": 5
+          },
+          "thermal": {
+            "comfortable": 92,
+            "warm": 61,
+            "hot": 27
+          },
+          "body": {
+            "health": {
+              "min": 99.99009892598677,
+              "max": 100,
+              "lastAtCommonSample": 99.99009892598677
+            },
+            "condition": {
+              "min": 100,
+              "max": 100,
+              "lastAtCommonSample": 100
+            },
+            "availableEnergyKcal": {
+              "min": 168.7716167676942,
+              "max": 1084.5333333332883,
+              "lastAtCommonSample": 192.31628343433383
+            },
+            "storedEnergyKcal": {
+              "min": 82738.2488888437,
+              "max": 84000,
+              "lastAtCommonSample": 82738.2488888437
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 364.24310330688576,
+              "lastAtCommonSample": 101.000052184744
+            },
+            "stamina": {
+              "min": 26.667053856740555,
+              "max": 98.48000000000022,
+              "lastAtCommonSample": 50.110704162471954
+            },
+            "fatigue": {
+              "min": 5.243333333333169,
+              "max": 26.930405926271963,
+              "lastAtCommonSample": 23.509039259605917
+            },
+            "sleepPressure": {
+              "min": 10.319999999999965,
+              "max": 65.04000000021402,
+              "lastAtCommonSample": 60.33484444466678
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 11.910110350784889,
+              "lastAtCommonSample": 11.910110350784889
+            }
+          },
+          "contacts": 151,
+          "paidContacts": 151,
+          "physicalContactSeconds": 378.5027103678756,
+          "verifiedTypedContactOutcomes": 87,
+          "effectCounts": {
+            "material-detached": 21,
+            "observed-nondetachment": 49,
+            "custody-acquired": 17
+          },
+          "distinctObjectEffects": 49,
+          "authenticBodyFeedback": 51,
+          "bodyOutcomeCounts": {
+            "water relief": 29,
+            "sustained": 22
+          },
+          "optionalInquiryChoices": 0
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "trajectorySeconds": 1799.9999999986917,
+      "comparisonHorizon": 1799.9999999986917,
+      "agents": [
+        {
+          "actor": "aster",
+          "samples": 180,
+          "lastSampleAt": 1800,
+          "states": {
+            "settled": 180
+          },
+          "hunger": {
+            "content": 180
+          },
+          "thirst": {
+            "quenched": 178,
+            "dry mouth": 2
+          },
+          "thermal": {
+            "comfortable": 91,
+            "warm": 75,
+            "hot": 14
+          },
+          "body": {
+            "health": {
+              "min": 99.99843442884236,
+              "max": 100,
+              "lastAtCommonSample": 99.99843442884236
+            },
+            "condition": {
+              "min": 100,
+              "max": 100,
+              "lastAtCommonSample": 100
+            },
+            "availableEnergyKcal": {
+              "min": 369.30308280178804,
+              "max": 1081.777777777726,
+              "lastAtCommonSample": 392.29141613510046
+            },
+            "storedEnergyKcal": {
+              "min": 83162.66999997,
+              "max": 84000,
+              "lastAtCommonSample": 83162.66999997
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 374.8289457215396,
+              "lastAtCommonSample": 32.39567567569846
+            },
+            "stamina": {
+              "min": 28.095422430784172,
+              "max": 97.88299999999958,
+              "lastAtCommonSample": 59.92946629860258
+            },
+            "fatigue": {
+              "min": 5.312222222222076,
+              "max": 26.69799741330514,
+              "lastAtCommonSample": 22.79805484749211
+            },
+            "sleepPressure": {
+              "min": 10.319999999999965,
+              "max": 65.36000000021612,
+              "lastAtCommonSample": 60.70484444466604
+            },
+            "hoursSinceMeal": {
+              "min": 1.0736338091273692,
+              "max": 6.0202916772268775,
+              "lastAtCommonSample": 6.0202916772268775
+            }
+          },
+          "contacts": 130,
+          "paidContacts": 130,
+          "physicalContactSeconds": 312.88077373829833,
+          "verifiedTypedContactOutcomes": 65,
+          "effectCounts": {
+            "observed-nondetachment": 35,
+            "material-detached": 18,
+            "custody-acquired": 12
+          },
+          "distinctObjectEffects": 40,
+          "authenticBodyFeedback": 118,
+          "bodyOutcomeCounts": {
+            "water relief": 62,
+            "sustained": 56
+          },
+          "optionalInquiryChoices": 0
+        },
+        {
+          "actor": "mira",
+          "samples": 180,
+          "lastSampleAt": 1800,
+          "states": {
+            "settled": 98,
+            "uncomfortable": 82
+          },
+          "hunger": {
+            "content": 158,
+            "peckish": 15,
+            "hungry": 7
+          },
+          "thirst": {
+            "quenched": 175,
+            "dry mouth": 5
+          },
+          "thermal": {
+            "comfortable": 92,
+            "warm": 61,
+            "hot": 27
+          },
+          "body": {
+            "health": {
+              "min": 99.99009892598677,
+              "max": 100,
+              "lastAtCommonSample": 99.99009892598677
+            },
+            "condition": {
+              "min": 100,
+              "max": 100,
+              "lastAtCommonSample": 100
+            },
+            "availableEnergyKcal": {
+              "min": 168.7716167676942,
+              "max": 1084.5333333332883,
+              "lastAtCommonSample": 192.31628343433383
+            },
+            "storedEnergyKcal": {
+              "min": 82738.2488888437,
+              "max": 84000,
+              "lastAtCommonSample": 82738.2488888437
+            },
+            "waterDeficitMl": {
+              "min": 0,
+              "max": 364.24310330688576,
+              "lastAtCommonSample": 101.000052184744
+            },
+            "stamina": {
+              "min": 26.667053856740555,
+              "max": 98.48000000000022,
+              "lastAtCommonSample": 50.110704162471954
+            },
+            "fatigue": {
+              "min": 5.243333333333169,
+              "max": 26.930405926271963,
+              "lastAtCommonSample": 23.509039259605917
+            },
+            "sleepPressure": {
+              "min": 10.319999999999965,
+              "max": 65.04000000021402,
+              "lastAtCommonSample": 60.33484444466678
+            },
+            "hoursSinceMeal": {
+              "min": 2.0666666666665705,
+              "max": 11.910110350784889,
+              "lastAtCommonSample": 11.910110350784889
+            }
+          },
+          "contacts": 151,
+          "paidContacts": 151,
+          "physicalContactSeconds": 378.5027103678756,
+          "verifiedTypedContactOutcomes": 87,
+          "effectCounts": {
+            "material-detached": 21,
+            "observed-nondetachment": 49,
+            "custody-acquired": 17
+          },
+          "distinctObjectEffects": 49,
+          "authenticBodyFeedback": 51,
+          "bodyOutcomeCounts": {
+            "water relief": 29,
+            "sustained": 22
+          },
+          "optionalInquiryChoices": 0
+        }
+      ]
+    }
+  ]
+}

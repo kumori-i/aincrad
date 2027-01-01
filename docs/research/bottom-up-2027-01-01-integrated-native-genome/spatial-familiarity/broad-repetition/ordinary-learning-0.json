@@ -1,0 +1,1750 @@
+{
+  "checks": 912,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74221,
+      "arm": "multi",
+      "considered": 106,
+      "byAction": {
+        "inspect_object": 37,
+        "catch": 7,
+        "strike": 31,
+        "pull": 9,
+        "grasp": 13,
+        "move": 9
+      },
+      "counts": {
+        "inspection-not-physical-effect-proof": 33,
+        "not-admitted": 16,
+        "first-observed-cue-motor-effect": 20,
+        "previously-observed-cue-motor-effect": 22,
+        "unverified-typed-effect": 6,
+        "movement-outcome-not-information-proof": 9
+      },
+      "details": [
+        {
+          "actor": "aster",
+          "t": 967,
+          "at": 16.116666666667033,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 1113,
+          "at": 18.550000000000228,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:728"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 1257,
+          "at": 20.95000000000009,
+          "action": {
+            "type": "catch",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 1297,
+          "at": 21.61666666666672,
+          "action": {
+            "type": "strike",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.9999999999999907
+        },
+        {
+          "actor": "aster",
+          "t": 1577,
+          "at": 26.283333333333122,
+          "action": {
+            "type": "catch",
+            "targetId": "object:730"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 1591,
+          "at": 26.516666666666442,
+          "action": {
+            "type": "pull",
+            "targetId": "object:729"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "nothing_detached"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.785884190580909
+        },
+        {
+          "actor": "aster",
+          "t": 1617,
+          "at": 26.94999999999975,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:730"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 1657,
+          "at": 27.61666666666638,
+          "action": {
+            "type": "pull",
+            "targetId": "object:658"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "piece_detached"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "material-detached",
+          "prior": 1,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.890266205126607
+        },
+        {
+          "actor": "mira",
+          "t": 1919,
+          "at": 31.983333333332798,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:730"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 1991,
+          "at": 33.18333333333273,
+          "action": {
+            "type": "pull",
+            "targetId": "object:731"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "nothing_detached"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.785884190580909
+        },
+        {
+          "actor": "mira",
+          "t": 2061,
+          "at": 34.34999999999933,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:658"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_still_attached"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.499999999999996
+        },
+        {
+          "actor": "aster",
+          "t": 2319,
+          "at": 38.64999999999909,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 2461,
+          "at": 41.01666666666562,
+          "action": {
+            "type": "strike",
+            "targetId": "object:731"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.9122129641012853
+        },
+        {
+          "actor": "mira",
+          "t": 2579,
+          "at": 42.983333333332176,
+          "action": {
+            "type": "strike",
+            "targetId": "object:658"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "unverified-typed-effect"
+        },
+        {
+          "actor": "mira",
+          "t": 2859,
+          "at": 47.64999999999858,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 2928,
+          "at": 48.79999999999851,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:731"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 0,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.499999999999996
+        },
+        {
+          "actor": "aster",
+          "t": 3118,
+          "at": 51.966666666665,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_still_attached"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 1,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.4451331025633034
+        },
+        {
+          "actor": "mira",
+          "t": 3209,
+          "at": 53.48333333333158,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 3347,
+          "at": 55.78333333333145,
+          "action": {
+            "type": "pull",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "piece_detached"
+          },
+          "analysis": "unverified-typed-effect"
+        },
+        {
+          "actor": "aster",
+          "t": 3633,
+          "at": 60.549999999997844,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:733"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 3669,
+          "at": 61.14999999999781,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 3805,
+          "at": 63.41666666666435,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:734"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 3939,
+          "at": 65.64999999999756,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:728"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 4317,
+          "at": 71.9499999999972,
+          "action": {
+            "type": "strike",
+            "targetId": "object:730"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.9122129641012853
+        },
+        {
+          "actor": "aster",
+          "t": 4400,
+          "at": 73.33333333333046,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:729"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 4440,
+          "at": 73.99999999999709,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:728"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 1,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.4451331025633034
+        },
+        {
+          "actor": "mira",
+          "t": 4592,
+          "at": 76.53333333333028,
+          "action": {
+            "type": "strike",
+            "targetId": "object:734"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 1,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.8287073524647273
+        },
+        {
+          "actor": "aster",
+          "t": 4627,
+          "at": 77.11666666666358,
+          "action": {
+            "type": "pull",
+            "targetId": "object:733"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "nothing_detached"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 1,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.686592946956381
+        },
+        {
+          "actor": "mira",
+          "t": 4862,
+          "at": 81.03333333333002,
+          "action": {
+            "type": "strike",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.7492743575651044
+        },
+        {
+          "actor": "aster",
+          "t": 4949,
+          "at": 82.48333333332994,
+          "action": {
+            "type": "pull",
+            "targetId": "object:728"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "nothing_detached"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 2,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.686592946956381
+        },
+        {
+          "actor": "aster",
+          "t": 5271,
+          "at": 87.8499999999963,
+          "action": {
+            "type": "strike",
+            "targetId": "object:658"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "unverified-typed-effect"
+        },
+        {
+          "actor": "mira",
+          "t": 5481,
+          "at": 91.3499999999961,
+          "action": {
+            "type": "catch",
+            "targetId": "object:660"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 5521,
+          "at": 92.01666666666273,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 0,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.499999999999996
+        },
+        {
+          "actor": "aster",
+          "t": 5536,
+          "at": 92.26666666666272,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:734"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 5576,
+          "at": 92.93333333332934,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 5711,
+          "at": 95.18333333332922,
+          "action": {
+            "type": "strike",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 2,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.6737153555403674
+        },
+        {
+          "actor": "aster",
+          "t": 5956,
+          "at": 99.26666666666232,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 5972,
+          "at": 99.53333333332897,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:733"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 5996,
+          "at": 99.93333333332895,
+          "action": {
+            "type": "pull",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 6012,
+          "at": 100.1999999999956,
+          "action": {
+            "type": "strike",
+            "targetId": "object:733"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 6036,
+          "at": 100.59999999999557,
+          "action": {
+            "type": "strike",
+            "targetId": "object:732"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 6076,
+          "at": 101.2666666666622,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2240,
+              "y": 4880
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 6173,
+          "at": 102.88333333332878,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 6311,
+          "at": 105.18333333332865,
+          "action": {
+            "type": "catch",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "aster",
+          "t": 6351,
+          "at": 105.84999999999528,
+          "action": {
+            "type": "strike",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_recoiled"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.6737153555403674
+        },
+        {
+          "actor": "aster",
+          "t": 6612,
+          "at": 110.19999999999503,
+          "action": {
+            "type": "pull",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_resists_pull"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.686592946956381
+        },
+        {
+          "actor": "mira",
+          "t": 6666,
+          "at": 111.09999999999498,
+          "action": {
+            "type": "strike",
+            "targetId": "object:735"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 3,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.6018414095285287
+        },
+        {
+          "actor": "mira",
+          "t": 6923,
+          "at": 115.38333333332807,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:735"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 6934,
+          "at": 115.56666666666139,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_resists_grasp"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.3929420952904543
+        },
+        {
+          "actor": "aster",
+          "t": 7118,
+          "at": 118.63333333332788,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2400,
+              "y": 4880
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 7226,
+          "at": 120.43333333332778,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:313"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 7362,
+          "at": 122.69999999999432,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:659"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 7633,
+          "at": 127.21666666666073,
+          "action": {
+            "type": "catch",
+            "targetId": "object:730"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 7673,
+          "at": 127.88333333332736,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:735"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 1,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.4451331025633034
+        },
+        {
+          "actor": "aster",
+          "t": 8001,
+          "at": 133.34999999999826,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:736"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 8132,
+          "at": 135.53333333333333,
+          "action": {
+            "type": "strike",
+            "targetId": "object:657"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 1,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.6018414095285287
+        },
+        {
+          "actor": "mira",
+          "t": 8195,
+          "at": 136.58333333333417,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:734"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 2,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.3929420952904543
+        },
+        {
+          "actor": "mira",
+          "t": 8378,
+          "at": 139.6333333333366,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2320,
+              "y": 4880
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 8388,
+          "at": 139.8000000000034,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:657"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 8516,
+          "at": 141.93333333333842,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:659"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 8644,
+          "at": 144.06666666667346,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:736"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 8771,
+          "at": 146.1833333333418,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 8897,
+          "at": 148.28333333334348,
+          "action": {
+            "type": "strike",
+            "targetId": "object:313"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "unverified-typed-effect"
+        },
+        {
+          "actor": "aster",
+          "t": 8956,
+          "at": 149.2666666666776,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:736"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 2,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.3929420952904543
+        },
+        {
+          "actor": "aster",
+          "t": 9139,
+          "at": 152.31666666668002,
+          "action": {
+            "type": "strike",
+            "targetId": "object:733"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 2,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.4684385614936843
+        },
+        {
+          "actor": "mira",
+          "t": 9149,
+          "at": 152.48333333334682,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:313"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 9273,
+          "at": 154.55000000001513,
+          "action": {
+            "type": "strike",
+            "targetId": "object:736"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "HELD_BY_ANOTHER"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 9312,
+          "at": 155.20000000001565,
+          "action": {
+            "type": "strike",
+            "targetId": "object:664"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_recoiled"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.4684385614936843
+        },
+        {
+          "actor": "aster",
+          "t": 9387,
+          "at": 156.45000000001664,
+          "action": {
+            "type": "strike",
+            "targetId": "object:736"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 3,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.406576082864151
+        },
+        {
+          "actor": "mira",
+          "t": 9560,
+          "at": 159.33333333335227,
+          "action": {
+            "type": "strike",
+            "targetId": "object:659"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 1,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.406576082864151
+        },
+        {
+          "actor": "aster",
+          "t": 9631,
+          "at": 160.51666666668655,
+          "action": {
+            "type": "strike",
+            "targetId": "object:659"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 3,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.347730672919192
+        },
+        {
+          "actor": "mira",
+          "t": 9804,
+          "at": 163.40000000002217,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2480,
+              "y": 4800
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 10709,
+          "at": 178.4833333333675,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:737"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 10837,
+          "at": 180.61666666670254,
+          "action": {
+            "type": "strike",
+            "targetId": "object:737"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 4,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.29175518748274
+        },
+        {
+          "actor": "aster",
+          "t": 11180,
+          "at": 186.33333333337376,
+          "action": {
+            "type": "pull",
+            "targetId": "object:657"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "piece_detached"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "material-detached",
+          "prior": 5,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 4.502301761910661
+        },
+        {
+          "actor": "aster",
+          "t": 11490,
+          "at": 191.50000000004454,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:739"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 11617,
+          "at": 193.6166666667129,
+          "action": {
+            "type": "strike",
+            "targetId": "object:739"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 5,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.238509658684876
+        },
+        {
+          "actor": "mira",
+          "t": 11671,
+          "at": 194.5166666667136,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:738"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 11793,
+          "at": 196.55000000004856,
+          "action": {
+            "type": "strike",
+            "targetId": "object:662"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "piece_displaced"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "material-detached",
+          "prior": 0,
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.347730672919192
+        },
+        {
+          "actor": "aster",
+          "t": 11955,
+          "at": 199.2500000000507,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:737"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 3,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.3432964734781905
+        },
+        {
+          "actor": "mira",
+          "t": 12033,
+          "at": 200.55000000005174,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:740"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 12154,
+          "at": 202.56666666672,
+          "action": {
+            "type": "strike",
+            "targetId": "object:740"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "unverified-typed-effect"
+        },
+        {
+          "actor": "aster",
+          "t": 12367,
+          "at": 206.11666666672284,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:663"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 12391,
+          "at": 206.51666666672315,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2400,
+              "y": 4880
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 12493,
+          "at": 208.2166666667245,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2480,
+              "y": 4800
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 12599,
+          "at": 209.98333333339258,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:661"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 12723,
+          "at": 212.0500000000609,
+          "action": {
+            "type": "strike",
+            "targetId": "object:661"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "piece_displaced"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "material-detached",
+          "prior": 0,
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.187860944969248
+        },
+        {
+          "actor": "aster",
+          "t": 12954,
+          "at": 215.90000000006395,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:741"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 13041,
+          "at": 217.3500000000651,
+          "action": {
+            "type": "strike",
+            "targetId": "object:657"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 2,
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.187860944969248
+        },
+        {
+          "actor": "aster",
+          "t": 13077,
+          "at": 217.9500000000656,
+          "action": {
+            "type": "strike",
+            "targetId": "object:741"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.139682398169829
+        },
+        {
+          "actor": "mira",
+          "t": 13272,
+          "at": 221.20000000006817,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2400,
+              "y": 5280
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 13305,
+          "at": 221.7500000000686,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2240,
+              "y": 4960
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 13509,
+          "at": 225.15000000007132,
+          "action": {
+            "type": "strike",
+            "targetId": "object:740"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "unverified-typed-effect"
+        },
+        {
+          "actor": "aster",
+          "t": 13773,
+          "at": 229.55000000007482,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:740"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 13895,
+          "at": 231.58333333340977,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:662"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 14016,
+          "at": 233.60000000007804,
+          "action": {
+            "type": "strike",
+            "targetId": "object:662"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "piece_displaced"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "material-detached",
+          "prior": 0,
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.0502597949338264
+        },
+        {
+          "actor": "aster",
+          "t": 14239,
+          "at": 237.31666666674766,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:742"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "aster",
+          "t": 14359,
+          "at": 239.31666666674926,
+          "action": {
+            "type": "strike",
+            "targetId": "object:742"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.008792135410999
+        },
+        {
+          "actor": "mira",
+          "t": 19903,
+          "at": 331.71666666669364,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:742"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 20018,
+          "at": 333.63333333335856,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:745"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED"
+          },
+          "analysis": "inspection-not-physical-effect-proof"
+        },
+        {
+          "actor": "mira",
+          "t": 20133,
+          "at": 335.5500000000235,
+          "action": {
+            "type": "strike",
+            "targetId": "object:742"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "observed-nondetachment",
+          "prior": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 3.008792135410999
+        },
+        {
+          "actor": "mira",
+          "t": 20354,
+          "at": 339.23333333335347,
+          "action": {
+            "type": "catch",
+            "targetId": "object:742"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 20996,
+          "at": 349.93333333334374,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:742"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "first-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.2084204982669324
+        },
+        {
+          "actor": "mira",
+          "t": 21272,
+          "at": 354.53333333333956,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:740"
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "object_held"
+          },
+          "analysis": "previously-observed-cue-motor-effect",
+          "effect": "custody-acquired",
+          "prior": 1,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "repeatSameTarget": false,
+          "paidSeconds": 2.1677741009335527
+        },
+        {
+          "actor": "mira",
+          "t": 21545,
+          "at": 359.0833333333354,
+          "action": {
+            "type": "catch",
+            "targetId": "object:740"
+          },
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable"
+          },
+          "analysis": "not-admitted"
+        },
+        {
+          "actor": "mira",
+          "t": 21585,
+          "at": 359.7500000000015,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2480,
+              "y": 4800
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED"
+          },
+          "analysis": "movement-outcome-not-information-proof"
+        }
+      ]
+    }
+  ]
+}

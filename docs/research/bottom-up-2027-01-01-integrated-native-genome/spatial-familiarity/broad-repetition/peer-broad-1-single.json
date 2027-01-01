@@ -1,0 +1,1324 @@
+{
+  "checks": 97804,
+  "authority": false,
+  "interpretation": "only personally co-visible peer position and feature cue; geometry only, not motive, motor, benefit, or causal social action selection",
+  "out": [
+    {
+      "seed": 74222,
+      "arm": "single",
+      "broadLocations": true,
+      "counts": {
+        "no-continuous-peer": 7427,
+        "entry-unconfirmed": 321,
+        "peer-not-near": 2541,
+        "unknown-or-own-near": 1314,
+        "confirmed-visible-visit": 3,
+        "optional-current-peer-visited-location": 20,
+        "ambiguous-peer-location": 2119,
+        "unknown-own-frame": 675
+      },
+      "records": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "aster",
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": {
+              "shape": "tuft of narrow blades",
+              "texture": "fibrous",
+              "color": "green"
+            },
+            "motion": "still"
+          },
+          "priorTick": 1830,
+          "entryTick": 1845,
+          "entryAt": 30.749999999999535,
+          "peerBefore": {
+            "x": -160.65763089890538,
+            "y": 2699.8849857573196
+          },
+          "peerAtEntry": {
+            "x": -160.085799580882,
+            "y": 2717.3756406605435
+          },
+          "observerAtEntry": {
+            "x": -240,
+            "y": 2640
+          },
+          "nearFrames": 2,
+          "lastTick": 1860,
+          "confirmedAt": 30.99999999999952,
+          "confirmedTick": 1860,
+          "peerAtConfirmation": {
+            "x": -160.085799580882,
+            "y": 2717.3756406605435
+          },
+          "observerAtConfirmation": {
+            "x": -240,
+            "y": 2640
+          },
+          "provenance": "personally-visible-peer-near-encounter",
+          "uncertain": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": {
+              "shape": "low tangled stems",
+              "texture": "prickly stems",
+              "color": "green and purple"
+            },
+            "motion": "still"
+          },
+          "priorTick": 9735,
+          "entryTick": 9750,
+          "entryAt": 162.50000000002146,
+          "peerBefore": {
+            "x": -319.97557880217306,
+            "y": 2694.9634457897337
+          },
+          "peerAtEntry": {
+            "x": -319.99752577958424,
+            "y": 2717.4634350859615
+          },
+          "observerAtEntry": {
+            "x": -79.99842292730975,
+            "y": 2561.7334718260627
+          },
+          "nearFrames": 2,
+          "lastTick": 9765,
+          "confirmedAt": 162.75000000002166,
+          "confirmedTick": 9765,
+          "peerAtConfirmation": {
+            "x": -319.99752577958424,
+            "y": 2717.4634350859615
+          },
+          "observerAtConfirmation": {
+            "x": -79.99842292730975,
+            "y": 2561.7334718260627
+          },
+          "provenance": "personally-visible-peer-near-encounter",
+          "uncertain": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "cue": {
+            "id": "recess:structure:-4:21",
+            "position": {
+              "x": -240,
+              "y": 2160
+            },
+            "appearance": {
+              "shape": "low arch",
+              "texture": "rough stone",
+              "color": "gray"
+            },
+            "motion": "still"
+          },
+          "priorTick": 67155,
+          "entryTick": 67170,
+          "entryAt": 1119.4999999993106,
+          "peerBefore": {
+            "x": -238.41257144223175,
+            "y": 2109.984900957593
+          },
+          "peerAtEntry": {
+            "x": -239.6021844039517,
+            "y": 2147.466027154669
+          },
+          "observerAtEntry": {
+            "x": -319.1403607224275,
+            "y": 2127.4329745327504
+          },
+          "nearFrames": 2,
+          "lastTick": 67185,
+          "confirmedAt": 1119.7499999993104,
+          "confirmedTick": 67185,
+          "peerAtConfirmation": {
+            "x": -239.9438228155209,
+            "y": 2182.460982225266
+          },
+          "observerAtConfirmation": {
+            "x": -319.1403607224275,
+            "y": 2127.4329745327504
+          },
+          "provenance": "personally-visible-peer-near-encounter",
+          "uncertain": true,
+          "authority": false
+        }
+      ],
+      "opportunities": [
+        {
+          "actor": "mira",
+          "t": 1925,
+          "at": 32.083333333332796,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "strike",
+            "targetId": "object:653"
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 2205,
+          "at": 36.7499999999992,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "strike",
+            "targetId": "object:723"
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 2245,
+          "at": 37.416666666665826,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "sample",
+            "targetId": "object:722"
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 2491,
+          "at": 41.51666666666559,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": -240,
+              "y": 2560
+            }
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 2565,
+          "at": 42.749999999998856,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:654"
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 2707,
+          "at": 45.11666666666539,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:654"
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 2747,
+          "at": 45.78333333333202,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:651",
+            "position": {
+              "x": -191.37791100258954,
+              "y": 2741.536494748286
+            },
+            "appearance": [
+              "tuft of narrow blades",
+              "fibrous",
+              "green"
+            ],
+            "peer": "aster",
+            "confirmedAt": 30.99999999999952,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:654"
+          },
+          "priorObservedPeer": "aster",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -160,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": false,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 9848,
+          "at": 164.1333333333561,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 9975,
+          "at": 166.25000000002444,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "release",
+            "targetId": "object:730"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10082,
+          "at": 168.0333333333592,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "strike",
+            "targetId": "object:731"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10316,
+          "at": 171.9333333333623,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:657"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10355,
+          "at": 172.58333333336282,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:730"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10665,
+          "at": 177.7500000000336,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:728"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10848,
+          "at": 180.80000000003602,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "release",
+            "targetId": "object:729"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10954,
+          "at": 182.5666666667041,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:730"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10993,
+          "at": 183.2166666667046,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:723"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 11303,
+          "at": 188.3833333333754,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:725"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 11613,
+          "at": 193.55000000004617,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:729"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 11793,
+          "at": 196.55000000004856,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "sample",
+            "targetId": "object:728"
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 12029,
+          "at": 200.48333333338502,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "cue": {
+            "id": "object:655",
+            "position": {
+              "x": -299.6917959873689,
+              "y": 2751.334319375333
+            },
+            "appearance": [
+              "low tangled stems",
+              "prickly stems",
+              "green and purple"
+            ],
+            "peer": "mira",
+            "confirmedAt": 162.75000000002166,
+            "provenance": "personally-visible-peer-near-encounter",
+            "authority": false
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "priorObservedPeer": "mira",
+          "plannedNearRoute": {
+            "type": "move",
+            "target": {
+              "x": -320,
+              "y": 2720
+            }
+          },
+          "alreadyInMenu": true,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "authority": false
+        }
+      ],
+      "distinctObserverFeature": 3,
+      "distinctPlannedOpportunities": 2
+    }
+  ]
+}

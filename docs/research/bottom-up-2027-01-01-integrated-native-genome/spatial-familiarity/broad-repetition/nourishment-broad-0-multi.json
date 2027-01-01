@@ -1,0 +1,152 @@
+{
+  "checks": 38,
+  "authority": false,
+  "out": [
+    {
+      "summary": {
+        "seed": 74221,
+        "seconds": 1799.9999999986917,
+        "verifiedSustainedChains": 19,
+        "rejections": {},
+        "paths": 2,
+        "distinctDiscoveredAndReused": 2,
+        "lateDistinct": 0
+      },
+      "recordsHash": "e3dab5099ffd139ebecebb4a900bbd90f4164ebbb91624aecb978871725142bb",
+      "paths": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "distinctDiscoveredAndReused": 1,
+          "targets": [
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:662",
+                "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                "firstMotor": "pull",
+                "firstEvent": 13,
+                "acquiredAt": 13.733333333333595,
+                "output": "object:729",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 67.84999999999744,
+                "need": "understanding",
+                "sampledAt": 71.28333333333057,
+                "recognitionAt": 116.76666666666132,
+                "recognizedEvent": 87,
+                "secondEvent": 55,
+                "ingestion": "ingestion:4",
+                "portion": {
+                  "energyKcal": 15.833333333333332,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:729"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:662",
+                "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                "firstMotor": "pull",
+                "firstEvent": 13,
+                "acquiredAt": 13.733333333333595,
+                "output": "object:729",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 117.56666666666128,
+                "need": "food",
+                "sampledAt": 120.84999999999442,
+                "recognitionAt": 166.33333333335784,
+                "recognizedEvent": 132,
+                "secondEvent": 91,
+                "ingestion": "ingestion:8",
+                "portion": {
+                  "energyKcal": 15.833333333333336,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:729"
+                }
+              },
+              "laterFoodCount": 5
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "distinctDiscoveredAndReused": 1,
+          "targets": [
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:670",
+                "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                "firstMotor": "pull",
+                "firstEvent": 454,
+                "acquiredAt": 702.19999999969,
+                "output": "object:753",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 711.7499999996813,
+                "need": "understanding",
+                "sampledAt": 714.4999999996788,
+                "recognitionAt": 759.9833333329708,
+                "recognizedEvent": 504,
+                "secondEvent": 465,
+                "ingestion": "ingestion:26",
+                "portion": {
+                  "energyKcal": 15.833333333333332,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:753"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:670",
+                "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                "firstMotor": "pull",
+                "firstEvent": 454,
+                "acquiredAt": 702.19999999969,
+                "output": "object:753",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 845.533333332893,
+                "need": "food",
+                "sampledAt": 848.2499999995572,
+                "recognitionAt": 893.7333333328492,
+                "recognizedEvent": 549,
+                "secondEvent": 538,
+                "ingestion": "ingestion:37",
+                "portion": {
+                  "energyKcal": 15.833333333333336,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:753"
+                }
+              },
+              "laterFoodCount": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

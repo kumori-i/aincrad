@@ -1,0 +1,61 @@
+{
+  "checks": 3135,
+  "authority": false,
+  "interpretation": "bounded detail/retired-identity filter replay on actual own local frames; conservative abstention, no new actions, no learned benefit",
+  "out": [
+    {
+      "seed": 74222,
+      "arm": "multi",
+      "broad": true,
+      "counts": {
+        "pre-limit-exact": 447,
+        "checked-current-candidate": 896
+      },
+      "additional": [],
+      "scopes": [
+        {
+          "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+          "actualIndividualObservedIdentities": 52,
+          "baseline": {
+            "first-near-observation": 24,
+            "identity-change": 8386,
+            "unknown-frame": 330,
+            "retained": 52,
+            "saturated": false
+          },
+          "consolidated": {
+            "first-near-observation": 24,
+            "identity-change": 8386,
+            "unknown-frame": 330,
+            "retained": 52,
+            "saturated": false,
+            "archiveSetBits": 0,
+            "archiveFill": 0,
+            "archiveBytes": 4096
+          }
+        },
+        {
+          "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+          "actualIndividualObservedIdentities": 51,
+          "baseline": {
+            "first-near-observation": 31,
+            "identity-change": 8256,
+            "unknown-frame": 345,
+            "retained": 51,
+            "saturated": false
+          },
+          "consolidated": {
+            "first-near-observation": 31,
+            "identity-change": 8256,
+            "unknown-frame": 345,
+            "retained": 51,
+            "saturated": false,
+            "archiveSetBits": 0,
+            "archiveFill": 0,
+            "archiveBytes": 4096
+          }
+        }
+      ]
+    }
+  ]
+}
