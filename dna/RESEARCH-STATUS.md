@@ -717,3 +717,31 @@ missed in that window. 202 native matched checks. One causal example,
 not general efficiency; independent cohort Brier slightly worse than
 base despite higher ordering AUC. Generic private reliability learner
 optional and no default rank. Full81 package regression passed.
+
+### Jan1 23:44 UTC: need-care bottleneck is too few genuine alternatives
+Same extended74236 actual native procedure diagnostics reproduce all62
+ordinary fields and three private memory streams (1601 checks).
+158 food decisions;30 native comparative ordering evaluations,29 with
+fewer than two qualifying known methods. One multiple-candidate choice
+stopped at first source having only one authenticated bodily outcome, not yet repeated.
+56 paid remembered-purpose moves,19 route blocked but17 of those still
+advanced >20px toward own remembered source. 53/56 paid moves devoted
+to same source659 across individually learned lives. More route-ranking
+rules or weakening safety are not warranted. Next prioritize discovering
+additional genuinely nourishing methods/places through generic own
+experience and ordinary curiosity before the body becomes depleted.
+
+### Jan1 23:47 UTC: independent live expert replication and concrete alternative-source opportunity
+Fresh74239/74240 exact native actual expert calibration and query parity,
+154 live checks,62 ordinary fields and prior memories unchanged. 249
+private paired calibrations,150 actual queries,11 witnessed; each of
+four individuals selected a different expert at least once. Overall
+selected19/150; Brier .081206 vs base .082399, no-witness .073333;
+AUC .60663 vs base .59222. Modest base improvement, no generalized
+calibration or new rank claim. One shared and no disagreement gate.
+Separate six known long-life candidate-only diagnostic found nine real
+native local near-ties using existing generic single-source transfer.
+First Mira289.37s, existing inspect vs grasp same unfamiliar appearance;
+two earlier own positive ingestions from another source teach the
+hypothesis, no food label. Freeze next actual 600s matched study, no
+forced action or body-safety relaxation.

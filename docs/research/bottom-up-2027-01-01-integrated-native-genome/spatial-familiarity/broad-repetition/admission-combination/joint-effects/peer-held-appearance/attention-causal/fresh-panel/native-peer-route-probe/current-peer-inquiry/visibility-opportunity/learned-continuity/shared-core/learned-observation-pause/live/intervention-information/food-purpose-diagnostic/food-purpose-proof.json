@@ -1,0 +1,3046 @@
+{
+  "checks": 1601,
+  "authority": false,
+  "seed": 74236,
+  "seconds": 1800,
+  "ordinaryFields": 62,
+  "ordinaryHash": "05bca72a82772d312e4aeb591bd24fdc531f311b6c0f24f812f9ee772b9cbf47",
+  "identicalEarlierPrivateMemories": true,
+  "out": [
+    {
+      "actor": "aster",
+      "counts": {
+        "actual-food-decisions": 89,
+        "matched-native-decision-observer": 89,
+        "current-native-order-evaluation": 19,
+        "actual-food-run-purpose": 52,
+        "food-moves": 32,
+        "purpose-paid-completion": 28,
+        "purpose-progress-over20": 17,
+        "purpose-paid-not-arrived": 10,
+        "failed-purpose-progress-at-most20": 2,
+        "multiple-native-candidates": 1,
+        "food-move-no-exact-remembered-purpose": 4
+      },
+      "diagnosticReasons": {
+        "less-than-two": 18,
+        "insufficient-known-prefix": 1
+      },
+      "gateReasons": {
+        "outcome-not-repeated": 1
+      },
+      "firstBarriers": {
+        "outcome-not-repeated": 1
+      },
+      "receiptResults": {
+        "ARRIVED": 18,
+        "ROUTE_BLOCKED": 10
+      },
+      "repeated": [
+        {
+          "sourceId": "object:659",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "attempts": 27,
+          "receiptCodes": {
+            "ARRIVED": 17,
+            "ROUTE_BLOCKED": 10
+          },
+          "paidSeconds": 72.23333333327326,
+          "sumOwnProgress": 5124.268891252684,
+          "firstTick": 11590,
+          "lastTick": 78054
+        }
+      ],
+      "orders": [
+        {
+          "t": 85311,
+          "candidateCount": 2,
+          "reason": "insufficient-known-prefix",
+          "quotedPrefix": 0,
+          "before": [],
+          "after": [],
+          "changed": false,
+          "firstBarrier": {
+            "index": 0,
+            "reason": "outcome-not-repeated",
+            "sourceId": "object:761",
+            "primitive": "grasp",
+            "episodes": 1
+          }
+        }
+      ],
+      "attempts": [
+        {
+          "t": 11590,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 192.9500000000457,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "runStartedAt": 193.16666666671253,
+          "ownStart": {
+            "x": -7359.999999617574,
+            "y": 7440.851416378517
+          },
+          "ownEnd": {
+            "x": -7599.999924880418,
+            "y": 7677.4620404128145
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.300000000002626,
+          "positiveProgress": 332.90336194770515,
+          "nearBefore": 357.25342119720864,
+          "nearAfter": 24.350059249503506,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 18779,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 312.88333333337744,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 312.98333333337735,
+          "ownStart": {
+            "x": -7282.491572781684,
+            "y": 7520.00000108471
+          },
+          "ownEnd": {
+            "x": -7599.997552794051,
+            "y": 7677.461893534882
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.283333333330347,
+          "positiveProgress": 345.17024518700924,
+          "nearBefore": 369.52087941325624,
+          "nearAfter": 24.35063422624697,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 30241,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 504.01666666653693,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 6,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 504.01666666653693,
+          "ownStart": {
+            "x": -7477.664665283284,
+            "y": 7735.943929542414
+          },
+          "ownEnd": {
+            "x": -7599.945079963207,
+            "y": 7682.3596927365115
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 2.716666666664196,
+          "positiveProgress": 111.80805230029074,
+          "nearBefore": 131.37443595331374,
+          "nearAfter": 19.566383653022996,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 40646,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 523.333333333186,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 677.4333333330459,
+          "ownStart": {
+            "x": -6159.932505690369,
+            "y": 7121.810282171051
+          },
+          "ownEnd": {
+            "x": -6959.957970181556,
+            "y": 7126.24723999557
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 7.483333333326527,
+          "positiveProgress": 692.636144004541,
+          "nearBefore": 1556.4295000376585,
+          "nearAfter": 863.7933560331174,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "wet",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 41473,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 523.333333333186,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 677.4333333330459,
+          "ownStart": {
+            "x": -6720.000869057404,
+            "y": 7277.494936852651
+          },
+          "ownEnd": {
+            "x": -7039.962863825826,
+            "y": 7279.99999965591
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 3.183333333330438,
+          "positiveProgress": 276.35239339560667,
+          "nearBefore": 980.7632223749849,
+          "nearAfter": 704.4108289793783,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 41704,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 523.333333333186,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 677.4333333330459,
+          "ownStart": {
+            "x": -7039.962863825826,
+            "y": 7279.99999965591
+          },
+          "ownEnd": {
+            "x": -7029.962863825834,
+            "y": 7279.999990809
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.038280544973986,
+          "nearBefore": 704.4108289793783,
+          "nearAfter": 712.4491095243523,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 41750,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 523.333333333186,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 677.4333333330459,
+          "ownStart": {
+            "x": -7029.962863825834,
+            "y": 7279.999990809
+          },
+          "ownEnd": {
+            "x": -7119.880555790308,
+            "y": 7359.987591623308
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.133333333331393,
+          "positiveProgress": 119.70573868385225,
+          "nearBefore": 712.4491095243523,
+          "nearAfter": 592.7433708405,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 41918,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 523.333333333186,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 677.4333333330459,
+          "ownStart": {
+            "x": -7119.880555790308,
+            "y": 7359.987591623308
+          },
+          "ownEnd": {
+            "x": -7109.885361955891,
+            "y": 7359.677591280585
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.374324229376043,
+          "nearBefore": 592.7433708405,
+          "nearAfter": 601.117695069876,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 41964,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 523.333333333186,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 677.4333333330459,
+          "ownStart": {
+            "x": -7109.885361955891,
+            "y": 7359.677591280585
+          },
+          "ownEnd": {
+            "x": -7599.99992083766,
+            "y": 7677.4581940098515
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 5.549999999994952,
+          "positiveProgress": 576.7638525274126,
+          "nearBefore": 601.117695069876,
+          "nearAfter": 24.35384254246342,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 51608,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7199.999999999997,
+            "y": 6881.191182707498
+          },
+          "ownEnd": {
+            "x": -7439.740640261717,
+            "y": 6924.977926761596
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 3.633333333330029,
+          "positiveProgress": 120.7980750476396,
+          "nearBefore": 914.4996630410808,
+          "nearAfter": 793.7015879934412,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 51866,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7439.740640261717,
+            "y": 6924.977926761596
+          },
+          "ownEnd": {
+            "x": -7438.760403552366,
+            "y": 6915.026085927173
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -9.939421104553048,
+          "nearBefore": 793.7015879934412,
+          "nearAfter": 803.6410090979942,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 51912,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7438.760403552366,
+            "y": 6915.026085927173
+          },
+          "ownEnd": {
+            "x": -7361.455575275896,
+            "y": 6908.814556349886
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.7666666666641504,
+          "positiveProgress": -25.355420655359808,
+          "nearBefore": 803.6410090979942,
+          "nearAfter": 828.996429753354,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 52118,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7361.455575275896,
+            "y": 6908.814556349886
+          },
+          "ownEnd": {
+            "x": -7361.941042516767,
+            "y": 6896.323987045085
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.11666666666656056,
+          "positiveProgress": -11.80991714026743,
+          "nearBefore": 828.996429753354,
+          "nearAfter": 840.8063468936215,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 52165,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7361.941042516767,
+            "y": 6896.323987045085
+          },
+          "ownEnd": {
+            "x": -7428.795931387598,
+            "y": 6959.999999999971
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 3.7166666666632864,
+          "positiveProgress": 78.88189512217093,
+          "nearBefore": 840.8063468936215,
+          "nearAfter": 761.9244517714505,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 52428,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7428.795931387598,
+            "y": 6959.999999999971
+          },
+          "ownEnd": {
+            "x": -7416.295949171748,
+            "y": 6959.978914378469
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.11666666666656056,
+          "positiveProgress": -2.998381683584739,
+          "nearBefore": 761.9244517714505,
+          "nearAfter": 764.9228334550353,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 52475,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7416.295949171748,
+            "y": 6959.978914378469
+          },
+          "ownEnd": {
+            "x": -7409.963088905337,
+            "y": 7119.999994683005
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 4.549999999995862,
+          "positiveProgress": 151.858420814812,
+          "nearBefore": 764.9228334550353,
+          "nearAfter": 613.0644126402233,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 52788,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7409.963088905337,
+            "y": 7119.999994683005
+          },
+          "ownEnd": {
+            "x": -7399.963142746783,
+            "y": 7119.967179655983
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -3.2757666904019516,
+          "nearBefore": 613.0644126402233,
+          "nearAfter": 616.3401793306252,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 52834,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7399.963142746783,
+            "y": 7119.967179655983
+          },
+          "ownEnd": {
+            "x": -7361.149338150266,
+            "y": 7147.484952155204
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.266666666664605,
+          "positiveProgress": 11.352227753562602,
+          "nearBefore": 616.3401793306252,
+          "nearAfter": 604.9879515770626,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 53010,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7361.149338150266,
+            "y": 7147.484952155204
+          },
+          "ownEnd": {
+            "x": -7361.829844858006,
+            "y": 7137.5081334928855
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.878569834583686,
+          "nearBefore": 604.9879515770626,
+          "nearAfter": 613.8665214116463,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 53056,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 724.633333333003,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 860.1333333328797,
+          "ownStart": {
+            "x": -7361.829844858006,
+            "y": 7137.5081334928855
+          },
+          "ownEnd": {
+            "x": -7599.999999997872,
+            "y": 7677.463638670595
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 6.683333333327255,
+          "positiveProgress": 589.5180475170315,
+          "nearBefore": 613.8665214116463,
+          "nearAfter": 24.34847389461484,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 63063,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 989.9833333327616,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1051.0499999993729,
+          "ownStart": {
+            "x": -6631.86736799612,
+            "y": 7254.820556392874
+          },
+          "ownEnd": {
+            "x": -7040.141083639166,
+            "y": 7279.99999999964
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 4.233333333329483,
+          "positiveProgress": 365.91685868919035,
+          "nearBefore": 1070.1848851850384,
+          "nearAfter": 704.2680264958481,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 63357,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 989.9833333327616,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1051.0499999993729,
+          "ownStart": {
+            "x": -7040.141083639166,
+            "y": 7279.99999999964
+          },
+          "ownEnd": {
+            "x": -7027.641083639166,
+            "y": 7279.999999972959
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.11666666666656056,
+          "positiveProgress": -10.054474514313142,
+          "nearBefore": 704.2680264958481,
+          "nearAfter": 714.3225010101612,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 63404,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 989.9833333327616,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1051.0499999993729,
+          "ownStart": {
+            "x": -7027.641083639166,
+            "y": 7279.999999972959
+          },
+          "ownEnd": {
+            "x": -7119.886523477748,
+            "y": 7359.987646508591
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.1499999999980446,
+          "positiveProgress": 121.58404005747184,
+          "nearBefore": 714.3225010101612,
+          "nearAfter": 592.7384609526894,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 63573,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 989.9833333327616,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1051.0499999993729,
+          "ownStart": {
+            "x": -7119.886523477748,
+            "y": 7359.987646508591
+          },
+          "ownEnd": {
+            "x": -7109.891306462348,
+            "y": 7359.678394483488
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.37388702830458,
+          "nearBefore": 592.7384609526894,
+          "nearAfter": 601.112347980994,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 63619,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 989.9833333327616,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1051.0499999993729,
+          "ownStart": {
+            "x": -7109.891306462348,
+            "y": 7359.678394483488
+          },
+          "ownEnd": {
+            "x": -7599.999920845232,
+            "y": 7677.45820129821
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 5.549999999994952,
+          "positiveProgress": 576.7585126073077,
+          "nearBefore": 601.112347980994,
+          "nearAfter": 24.353835373686294,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 72291,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1195.3499999992416,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1204.849999999233,
+          "ownStart": {
+            "x": -7168.022058964905,
+            "y": 7657.972525178324
+          },
+          "ownEnd": {
+            "x": -7599.09242551671,
+            "y": 7679.999477790958
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 4.783333333328983,
+          "positiveProgress": 416.49165259966077,
+          "nearBefore": 438.55258937884304,
+          "nearAfter": 22.06093677918226,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 78054,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1300.066666665813,
+          "technique": {
+            "id": "technique:aster:43",
+            "successes": 8,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1300.8999999991456,
+          "ownStart": {
+            "x": -7360,
+            "y": 7440.900136019939
+          },
+          "ownEnd": {
+            "x": -7599.99992486368,
+            "y": 7677.4620261685295
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.2999999999969987,
+          "positiveProgress": 332.8678164231377,
+          "nearBefore": 357.2178896834967,
+          "nearAfter": 24.350073260359004,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 85311,
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:761",
+          "sourcePosition": {
+            "x": -7359.999999734684,
+            "y": 7440.842919084118
+          },
+          "observedAt": 1406.816666665716,
+          "technique": {
+            "id": "technique:aster:267",
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1421.8499999990356,
+          "ownStart": {
+            "x": -7599.99992486368,
+            "y": 7677.4620261685295
+          },
+          "ownEnd": {
+            "x": -7359.999999734513,
+            "y": 7440.842931943448
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.7499999999965894,
+          "positiveProgress": 337.0290154147159,
+          "nearBefore": 337.029028274046,
+          "nearAfter": 0.000012859330128094258,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "counts": {
+        "actual-food-decisions": 69,
+        "matched-native-decision-observer": 69,
+        "current-native-order-evaluation": 11,
+        "actual-food-run-purpose": 48,
+        "food-moves": 28,
+        "purpose-paid-completion": 28,
+        "purpose-progress-over20": 19,
+        "purpose-paid-not-arrived": 9
+      },
+      "diagnosticReasons": {
+        "less-than-two": 11
+      },
+      "gateReasons": {},
+      "firstBarriers": {},
+      "receiptResults": {
+        "ARRIVED": 19,
+        "ROUTE_BLOCKED": 9
+      },
+      "repeated": [
+        {
+          "sourceId": "object:659",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "attempts": 26,
+          "receiptCodes": {
+            "ARRIVED": 17,
+            "ROUTE_BLOCKED": 9
+          },
+          "paidSeconds": 91.0833333332505,
+          "sumOwnProgress": 7584.802570711958,
+          "firstTick": 21756,
+          "lastTick": 97067
+        }
+      ],
+      "orders": [],
+      "attempts": [
+        {
+          "t": 21756,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 323.05000000003486,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "runStartedAt": 362.5999999999989,
+          "ownStart": {
+            "x": -7313.746380412318,
+            "y": 7360.001824104589
+          },
+          "ownEnd": {
+            "x": -7599.999925051605,
+            "y": 7677.4621747273195
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 4.616666666662468,
+          "positiveProgress": 424.03416667223416,
+          "nearBefore": 448.38409380591384,
+          "nearAfter": 24.34992713367966,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 38174,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 551.7999999998268,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 5,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 636.2333333330834,
+          "ownStart": {
+            "x": -6355.608704239458,
+            "y": 7258.269065351082
+          },
+          "ownEnd": {
+            "x": -7040.5258789045665,
+            "y": 7279.999999994822
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 8.299999999992451,
+          "positiveProgress": 621.1431046236146,
+          "nearBefore": 1325.1028611123506,
+          "nearAfter": 703.959756488736,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 38712,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 551.7999999998268,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 5,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 636.2333333330834,
+          "ownStart": {
+            "x": -7040.5258789045665,
+            "y": 7279.999999994822
+          },
+          "ownEnd": {
+            "x": -7030.5258789045665,
+            "y": 7279.99999982824
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.035460360945535,
+          "nearBefore": 703.959756488736,
+          "nearAfter": 711.9952168496816,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 38758,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 551.7999999998268,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 5,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 636.2333333330834,
+          "ownStart": {
+            "x": -7030.5258789045665,
+            "y": 7279.99999982824
+          },
+          "ownEnd": {
+            "x": -7119.899254931767,
+            "y": 7359.987757470955
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.133333333331393,
+          "positiveProgress": 119.26722704736176,
+          "nearBefore": 711.9952168496816,
+          "nearAfter": 592.7279898023198,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 38926,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 551.7999999998268,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 5,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 636.2333333330834,
+          "ownStart": {
+            "x": -7119.899254931767,
+            "y": 7359.987757470955
+          },
+          "ownEnd": {
+            "x": -7109.903993108584,
+            "y": 7359.679957071263
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.373032750525567,
+          "nearBefore": 592.7279898023198,
+          "nearAfter": 601.1010225528454,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 38972,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 551.7999999998268,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 5,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 636.2333333330834,
+          "ownStart": {
+            "x": -7109.903993108584,
+            "y": 7359.679957071263
+          },
+          "ownEnd": {
+            "x": -7599.999920861291,
+            "y": 7677.458216753088
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 5.549999999994952,
+          "positiveProgress": 576.7472023804664,
+          "nearBefore": 601.1010225528454,
+          "nearAfter": 24.353820172378988,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 47748,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 779.533333332953,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 7,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 795.7999999996049,
+          "ownStart": {
+            "x": -7137.684591366024,
+            "y": 7657.802343965602
+          },
+          "ownEnd": {
+            "x": -7598.38854563246,
+            "y": 7679.998344588111
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 5.583333333328255,
+          "positiveProgress": 446.5238745448272,
+          "nearBefore": 468.7663239868109,
+          "nearAfter": 22.24244944198371,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 58902,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 816.1333333329197,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 981.6999999994358,
+          "ownStart": {
+            "x": -6160.079679697251,
+            "y": 7117.461878883004
+          },
+          "ownEnd": {
+            "x": -6959.960073072462,
+            "y": 7126.247496638859
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 7.483333333326527,
+          "positiveProgress": 694.1259635696252,
+          "nearBefore": 1557.9175797881232,
+          "nearAfter": 863.791616218498,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 59391,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 816.1333333329197,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 981.6999999994358,
+          "ownStart": {
+            "x": -6959.960073072462,
+            "y": 7126.247496638859
+          },
+          "ownEnd": {
+            "x": -6948.435624396786,
+            "y": 7120.347188751942
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.13333333333321207,
+          "positiveProgress": -12.533028307669724,
+          "nearBefore": 863.791616218498,
+          "nearAfter": 876.3246445261677,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 59439,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 816.1333333329197,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 981.6999999994358,
+          "ownStart": {
+            "x": -6948.435624396786,
+            "y": 7120.347188751942
+          },
+          "ownEnd": {
+            "x": -7359.993210708225,
+            "y": 7144.995485374967
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 4.833333333328937,
+          "positiveProgress": 268.5924658111728,
+          "nearBefore": 876.3246445261677,
+          "nearAfter": 607.7321787149949,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 59769,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 816.1333333329197,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 981.6999999994358,
+          "ownStart": {
+            "x": -7359.993210708225,
+            "y": 7144.995485374967
+          },
+          "ownEnd": {
+            "x": -7358.945226625529,
+            "y": 7135.050550515328
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -9.53411569933337,
+          "nearBefore": 607.7321787149949,
+          "nearAfter": 617.2662944143283,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 59815,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 816.1333333329197,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 981.6999999994358,
+          "ownStart": {
+            "x": -7358.945226625529,
+            "y": 7135.050550515328
+          },
+          "ownEnd": {
+            "x": -7599.999999997856,
+            "y": 7677.463225833525
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 6.666666666660603,
+          "positiveProgress": 592.9174145366271,
+          "nearBefore": 617.2662944143283,
+          "nearAfter": 24.34887987770116,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 68735,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1040.8166666660488,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1145.5833333326202,
+          "ownStart": {
+            "x": -6321.341441853825,
+            "y": 7258.176833913371
+          },
+          "ownEnd": {
+            "x": -7040.573917549758,
+            "y": 7279.999999995432
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 8.16666666665924,
+          "positiveProgress": 653.5543828454465,
+          "nearBefore": 1357.475659551721,
+          "nearAfter": 703.9212767062745,
+          "body": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 69265,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1040.8166666660488,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1145.5833333326202,
+          "ownStart": {
+            "x": -7040.573917549758,
+            "y": 7279.999999995432
+          },
+          "ownEnd": {
+            "x": -7030.573917549758,
+            "y": 7279.999999845008
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.03521991020682,
+          "nearBefore": 703.9212767062745,
+          "nearAfter": 711.9564966164813,
+          "body": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 69311,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1040.8166666660488,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1145.5833333326202,
+          "ownStart": {
+            "x": -7030.573917549758,
+            "y": 7279.999999845008
+          },
+          "ownEnd": {
+            "x": -7119.900830634873,
+            "y": 7359.98777061229
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.133333333331393,
+          "positiveProgress": 119.22980242464246,
+          "nearBefore": 711.9564966164813,
+          "nearAfter": 592.7266941918389,
+          "body": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 69479,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1040.8166666660488,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1145.5833333326202,
+          "ownStart": {
+            "x": -7119.900830634873,
+            "y": 7359.98777061229
+          },
+          "ownEnd": {
+            "x": -7109.90556371459,
+            "y": 7359.680135776252
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.372934659395924,
+          "nearBefore": 592.7266941918389,
+          "nearAfter": 601.0996288512348,
+          "body": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 69525,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1040.8166666660488,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1145.5833333326202,
+          "ownStart": {
+            "x": -7109.90556371459,
+            "y": 7359.680135776252
+          },
+          "ownEnd": {
+            "x": -7599.999920863271,
+            "y": 7677.458218656886
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 5.549999999994952,
+          "positiveProgress": 576.7458105514181,
+          "nearBefore": 601.0996288512348,
+          "nearAfter": 24.353818299816638,
+          "body": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 79826,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1329.5499999991196,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1330.433333332452,
+          "ownStart": {
+            "x": -7359.999999734684,
+            "y": 7440.842919084118
+          },
+          "ownEnd": {
+            "x": -7599.999924883246,
+            "y": 7677.462042813431
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.2999999999969987,
+          "positiveProgress": 332.9095616272585,
+          "nearBefore": 357.25961851548425,
+          "nearAfter": 24.35005688822576,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 85336,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1373.2666666657465,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1422.266666665702,
+          "ownStart": {
+            "x": -7199.999999933119,
+            "y": 6802.534176853836
+          },
+          "ownEnd": {
+            "x": -7519.688453359909,
+            "y": 6838.730502887592
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 4.183333333329529,
+          "positiveProgress": 118.83291333291834,
+          "nearBefore": 985.6612682068759,
+          "nearAfter": 866.8283548739576,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 85627,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1373.2666666657465,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1422.266666665702,
+          "ownStart": {
+            "x": -7519.688453359909,
+            "y": 6838.730502887592
+          },
+          "ownEnd": {
+            "x": -7518.390898245204,
+            "y": 6826.298031261876
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.11666666666656056,
+          "positiveProgress": -12.499771618576688,
+          "nearBefore": 866.8283548739576,
+          "nearAfter": 879.3281264925342,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 85674,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1373.2666666657465,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1422.266666665702,
+          "ownStart": {
+            "x": -7518.390898245204,
+            "y": 6826.298031261876
+          },
+          "ownEnd": {
+            "x": -7599.999999999988,
+            "y": 7677.502776905264
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 6.783333333327164,
+          "positiveProgress": 855.0181400054016,
+          "nearBefore": 879.3281264925342,
+          "nearAfter": 24.30998648713266,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 86539,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:722",
+          "sourcePosition": {
+            "x": -7359.999999734684,
+            "y": 7440.842919084118
+          },
+          "observedAt": 1387.4999999990669,
+          "technique": {
+            "id": "technique:mira:255",
+            "successes": 6,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1442.3166666656837,
+          "ownStart": {
+            "x": -7599.999999999988,
+            "y": 7677.502776905264
+          },
+          "ownEnd": {
+            "x": -7359.999999732732,
+            "y": 7440.843065060224
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.7499999999965894,
+          "positiveProgress": 337.0575470547326,
+          "nearBefore": 337.05769303083866,
+          "nearAfter": 0.00014597610608174959,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 87767,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:765",
+          "sourcePosition": {
+            "x": -7599.99992486368,
+            "y": 7677.4620261685295
+          },
+          "observedAt": 1461.716666665666,
+          "technique": {
+            "id": "technique:mira:274",
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1462.7833333323317,
+          "ownStart": {
+            "x": -7359.999999732732,
+            "y": 7440.843065060224
+          },
+          "ownEnd": {
+            "x": -7599.999924883199,
+            "y": 7677.462042772402
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 3.2999999999969987,
+          "positiveProgress": 337.0289091856304,
+          "nearBefore": 337.0289257895145,
+          "nearAfter": 0.000016603884082905764,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 96337,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1511.5333333322874,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1605.6166666655351,
+          "ownStart": {
+            "x": -6407.307642110004,
+            "y": 7257.117224822452
+          },
+          "ownEnd": {
+            "x": -7040.78994914531,
+            "y": 7279.999999997491
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 7.166666666660149,
+          "positiveProgress": 573.1496677884538,
+          "nearBefore": 1276.8979139902897,
+          "nearAfter": 703.7482462018359,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 96807,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1511.5333333322874,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1605.6166666655351,
+          "ownStart": {
+            "x": -7040.78994914531,
+            "y": 7279.999999997491
+          },
+          "ownEnd": {
+            "x": -7030.78994914531,
+            "y": 7279.999999905522
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.034138116295594,
+          "nearBefore": 703.7482462018359,
+          "nearAfter": 711.7823843181314,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 96853,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1511.5333333322874,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1605.6166666655351,
+          "ownStart": {
+            "x": -7030.78994914531,
+            "y": 7279.999999905522
+          },
+          "ownEnd": {
+            "x": -7119.907881830244,
+            "y": 7359.9878277853895
+          },
+          "code": "ROUTE_BLOCKED",
+          "paidSeconds": 2.133333333331393,
+          "positiveProgress": 119.06148696298794,
+          "nearBefore": 711.7823843181314,
+          "nearAfter": 592.7208973551435,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 97021,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1511.5333333322874,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1605.6166666655351,
+          "ownStart": {
+            "x": -7119.907881830244,
+            "y": 7359.9878277853895
+          },
+          "ownEnd": {
+            "x": -7109.912593339061,
+            "y": 7359.6808946036435
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 0.09999999999990905,
+          "positiveProgress": -8.372516975473218,
+          "nearBefore": 592.7208973551435,
+          "nearAfter": 601.0934143306167,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "t": 97067,
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "sourceId": "object:659",
+          "sourcePosition": {
+            "x": -7604.418374941888,
+            "y": 7701.407868536073
+          },
+          "observedAt": 1511.5333333322874,
+          "technique": {
+            "id": "technique:mira:101",
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "runStartedAt": 1605.6166666655351,
+          "ownStart": {
+            "x": -7109.912593339061,
+            "y": 7359.6808946036435
+          },
+          "ownEnd": {
+            "x": -7599.9999208720965,
+            "y": 7677.458227151379
+          },
+          "code": "ARRIVED",
+          "paidSeconds": 5.549999999994952,
+          "positiveProgress": 576.7396043859225,
+          "nearBefore": 601.0934143306167,
+          "nearAfter": 24.35380994469427,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    }
+  ]
+}

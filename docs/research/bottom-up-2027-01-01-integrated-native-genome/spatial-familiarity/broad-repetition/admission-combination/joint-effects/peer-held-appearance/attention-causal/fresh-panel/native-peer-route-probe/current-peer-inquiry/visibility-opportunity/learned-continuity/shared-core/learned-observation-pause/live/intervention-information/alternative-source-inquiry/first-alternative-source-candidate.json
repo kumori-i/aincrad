@@ -1,0 +1,69 @@
+{
+  "analysisOnly": true,
+  "authority": false,
+  "selection": "first frozen panel order then earliest native eligible time",
+  "candidate": {
+    "panelIndex": 0,
+    "seed": 74235,
+    "band": "rich-three-shared-forms",
+    "scope": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "t": 17362,
+    "at": 289.36666666673216,
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "base": {
+      "type": "inspect_object",
+      "targetId": "object:735"
+    },
+    "candidate": {
+      "type": "grasp",
+      "targetId": "object:735"
+    },
+    "gap": 0.9826651462353766,
+    "source": "object:735",
+    "cue": "[\"round\",\"red-green\",\"smooth\"]",
+    "kind": "local-actual-menu",
+    "priorKnownSource": "object:730",
+    "supportedMotors": [
+      "grasp"
+    ],
+    "evidence": [
+      {
+        "source": "object:730",
+        "ingestion": "ingestion:7",
+        "recognizedAt": 219.61666666673358,
+        "firstMotor": "grasp",
+        "energy": "easing",
+        "hunger": "easing"
+      },
+      {
+        "source": "object:730",
+        "ingestion": "ingestion:10",
+        "recognizedAt": 270.26666666674953,
+        "firstMotor": "grasp",
+        "energy": "easing",
+        "hunger": "easing"
+      }
+    ],
+    "authority": false
+  }
+}

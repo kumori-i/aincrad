@@ -3426,7 +3426,23 @@ for h in 300 120;do
  replay node --max-old-space-size=4096 audit-place-sensory-recurrence.mjs "compact-place-recurrence-$h.json" "$h" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json observation-pause-holdout-intervention-information-live-2.json observation-pause-holdout-intervention-information-live-3.json
  compareArchive "compact-place-recurrence-$h.json" "$compact/compact-place-recurrence-$h.json"
 done
-# FOOD_PURPOSE_DIAGNOSTIC_REPLAY
+# Same-life native procedure eligibility diagnostic, no rank.
+foodPurpose="$intInfo/food-purpose-diagnostic"
+foodPurposeLive="$lab/food-purpose-diagnostic-v1/fresh"
+intStage "$foodPurposeLive" "$phaseExtended"
+intOverlay "$foodPurpose"
+node --check food-purpose-diagnostic-run.mjs
+replay node --max-old-space-size=4096 food-purpose-diagnostic-run.mjs 1 admission-active observation-pause-holdout 1800 shadow on active shadow physical active withheld multi active withheld
+replay node --max-old-space-size=4096 audit-food-purpose-diagnostic.mjs food-purpose-proof.json observation-pause-holdout-food-purpose-diagnostic-1.json "$phaseExtended/observation-pause-holdout-intervention-information-live-1.json"
+compareArchive food-purpose-proof.json "$foodPurpose/food-purpose-proof.json"
+# Same frozen single-source tentative transfer mechanism, candidate-only calibration.
+alternativeInquiry="$intInfo/alternative-source-inquiry"
+cp "$alternativeInquiry/"{audit-alternative-source-inquiry.mjs,tentative-body-transfer.mjs,body-relevance.mjs,peer-cue.mjs} .
+(cd "$alternativeInquiry";sha256sum -c alternative-source-freeze.sha256)
+replay node --max-old-space-size=4096 audit-alternative-source-inquiry.mjs alternative-source-opportunities.json "$phaseExtended/observation-pause-holdout-intervention-information-live-0.json" "$phaseExtended/observation-pause-holdout-intervention-information-live-1.json" "$compactLive/observation-pause-holdout-intervention-information-live-0.json" "$compactLive/observation-pause-holdout-intervention-information-live-1.json" "$compactLive/observation-pause-holdout-intervention-information-live-2.json" "$compactLive/observation-pause-holdout-intervention-information-live-3.json"
+compareArchive alternative-source-opportunities.json "$alternativeInquiry/alternative-source-opportunities.json"
+
+
 
 # Next frozen independent actual live sensory feature judgment sites.
 expertIndependent="$intInfo/expert-live-independent"
@@ -3439,7 +3455,25 @@ cp "$expertIndependent/"{select-expert-live-holdout.mjs,prior-contact-phase-pane
 node select-expert-live-holdout.mjs
 cmp observation-pause-holdout-panel.json "$expertIndependent/observation-pause-holdout-panel.json"
 cmp observation-pause-holdout-selection.json "$expertIndependent/observation-pause-holdout-selection.json"
-# EXPERT_INDEPENDENT_NATIVE_RESULTS_REPLAY
+# New independent native live reliability judgments.
+expertIndependentBase="$lab/expert-independent-native-v1/base"
+expertIndependentLive="$lab/expert-independent-native-v1/live"
+intStage "$expertIndependentBase" "$phaseLive"
+cp "$expertIndependentPanel/observation-pause-holdout-panel.json" "$expertIndependent/expert-independent-baseline-run.mjs" .
+node --check expert-independent-baseline-run.mjs
+for i in 0 1;do replay node --max-old-space-size=4096 expert-independent-baseline-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld;done
+intStage "$expertIndependentLive" "$expertLive"
+cp "$expertIndependentPanel/observation-pause-holdout-panel.json" "$expertIndependent/expert-independent-live-run.mjs" .
+node --check expert-independent-live-run.mjs
+for i in 0 1;do
+ replay node --max-old-space-size=4096 expert-independent-live-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-sensory-expert-live-replay.mjs "expert-independent-replay-$i.json" "$expertIndependentBase/observation-pause-holdout-intervention-information-live-$i.json"
+ compareArchive "expert-independent-replay-$i.json" "$expertIndependent/expert-independent-replay-$i.json"
+ replay node --max-old-space-size=4096 audit-sensory-expert-live-parity.mjs "expert-independent-proof-$i.json" "observation-pause-holdout-sensory-expert-live-$i.json" "$expertIndependentBase/observation-pause-holdout-intervention-information-live-$i.json" "expert-independent-replay-$i.json"
+ compareArchive "expert-independent-proof-$i.json" "$expertIndependent/expert-independent-proof-$i.json"
+done
+replay node --max-old-space-size=4096 audit-sensory-expert-judgment.mjs expert-independent-native-result.json "$expertIndependentBase/observation-pause-holdout-intervention-information-live-0.json" "$expertIndependentBase/observation-pause-holdout-intervention-information-live-1.json"
+compareArchive expert-independent-native-result.json "$expertIndependent/expert-independent-native-result.json"
 
 # First actual genuine context-disagreement, unchanged optional wait gate.
 expertChoice="$intInfo/expert-disagreement-choice"
