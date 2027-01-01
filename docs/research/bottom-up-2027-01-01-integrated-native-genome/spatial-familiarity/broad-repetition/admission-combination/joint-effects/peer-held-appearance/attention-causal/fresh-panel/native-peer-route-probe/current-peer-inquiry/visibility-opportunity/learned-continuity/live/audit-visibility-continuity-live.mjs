@@ -1,0 +1,16 @@
+// Compare actual online observer memory to independently replayed prior
+// own observations, and require exact full native ordinary behavior.
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';
+const [d,baseline,offline]=process.argv.slice(3,6).map(p=>JSON.parse(fs.readFileSync(p)));let checks=0;const eq=(x,y,m)=>{a.deepEqual(x,y,m);checks++},ok=(x,m)=>{a.ok(x,m);checks++},hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex'),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+eq(d.site,baseline.site);eq(d.plannedSeconds,900);eq(d.proofDiagnostics.length,0);eq(d.ecologyValidation.accepted,true);
+const fields=['decisions','rows','frames','menus','forecasts','contacts','bodySamples','chainReceipts','agencyOnsets','agencyOffers','accepted','socialPredictions','archiveForecasts','radialFull','radialPrefix','expressionObservations','expressionCalibrations','waterFeedback','waterEndpoints','menuBodies','stateHypotheses','admissionAccepted','motionReceipts','hypotheses','proposals','looseRecords','looseQueries','chainQueries','chainEnded','intentionEvents','agencyEnded','radialLearned','expressionWitnesses','metabolicReceipts','digestiveTransfers','authenticBodyFeedback','capacityOffers','preparedOffers','preparedEvents','recessFrames','recessTransitions','recessForecasts','noChangeObservations','bindingReports','contrastObservations','contrastCalibrations','goalSnapshots','sampleQueries','needQueries','locationFrames','noveltyQueries','noveltyDecisions','ownSelectionRecords','spatialQueries','spatialRoutes','jointChoices','peerAppearanceObserved','peerAppearanceSelections','appraisalEvents','peerRouteQueries','peerRouteCounts','moves'];
+const digests={};for(const f of fields){eq(d[f],baseline[f],f);digests[f]=hash(d[f]);}
+const prior=offline.results.find(x=>x.seed===d.site.ecologySeed);ok(prior);const arms=[];
+for(const r of prior.actors){const x=d.visibilityLive.find(z=>same(z.scope,r.scope));ok(x);eq(x.stats.rejected,0);for(const k of ['trainingStarts','trainingCensored','trainingReceived','trainingLosses','queries'])eq(x.stats[k],r.counts[k],k);eq(hash(x.training),r.trainingHash);eq(x.finalMemory,r.finalMemory);
+ const liveQueries=x.queries.filter(q=>q.prediction.reason==='own-observed-continuity-estimate');eq(liveQueries.length,r.counts.evaluated);eq(x.queries.filter(q=>q.prediction.reason==='no-earlier-complete-window').length,r.counts.noPrior);eq(r.counts.censored,0);
+ for(const y of r.evaluated){const z=liveQueries.find(q=>q.t===y.t);ok(z);eq(z.at,y.at);eq(z.features,y.features);eq(z.prediction.general.count,y.priorCounts.general);eq(z.prediction.distance.count,y.priorCounts.distance);eq(z.prediction.specific.count,y.priorCounts.specific);eq(z.prediction.general.p,y.scores.general);eq(z.prediction.distance.p,y.scores.distance);eq(z.prediction.specific.p,y.scores.specific);eq(z.prediction.authority,false);}
+ arms.push({actor:r.actor,scope:r.scope,stats:x.stats,trainingHash:r.trainingHash,predictionHash:hash(x.queries),finalMemory:x.finalMemory,brier:r.brier});
+}
+eq(d.visibilityLive.length,prior.actors.length);
+const result={checks,seed:d.site.ecologySeed,authority:false,ordinaryFields:fields.length,ordinaryHash:hash(digests),arms};
+fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

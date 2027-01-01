@@ -1,0 +1,95 @@
+{
+  "checks": 16,
+  "seed": 74229,
+  "authority": false,
+  "gate": {
+    "actor": "mira",
+    "at": 94.08333333332928,
+    "activePaidEndAt": 96.28333333332915,
+    "windowTicks": [
+      5777,
+      7577
+    ],
+    "arms": [
+      {
+        "arm": "active",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 28,
+          "events": [
+            {
+              "t": 7035,
+              "at": 117.24999999999463,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:528",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                }
+              ]
+            }
+          ]
+        },
+        "laterCount": 6
+      },
+      {
+        "arm": "withheld",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 0,
+          "events": [
+            {
+              "t": 7035,
+              "at": 117.24999999999463,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:528",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                }
+              ]
+            }
+          ]
+        },
+        "laterCount": 3
+      },
+      {
+        "arm": "evidence-withheld",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 0,
+          "events": [
+            {
+              "t": 7035,
+              "at": 117.24999999999463,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:528",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                }
+              ]
+            }
+          ]
+        },
+        "laterCount": 3
+      }
+    ],
+    "activeWitnessComparison": [
+      {
+        "at": 117.24999999999463,
+        "type": "visible-source-change",
+        "entity": "object:528",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "sameEntityTypeInControlWindow": true,
+        "sameEntityTypeLaterControl": 155.2500000000157
+      }
+    ]
+  }
+}

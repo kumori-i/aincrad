@@ -534,3 +534,18 @@ information-exposure model (186 pure guards) replayed five genuine
 complete exposure windows; three sparse prospective estimates
 underperformed neutral. Keep experimental, no default authority.
 Independent frozen74229/74230 holdouts in progress.
+
+### Jan1 21:21 UTC: independent voluntary approach replication and learned opportunity awareness
+74229 Mira's own prior uncertain perception caused an actual paid arrival
+in2.2s vs both controls timed out; 74230 a changed selected action did
+not change the actual physical timeout/displacement. Three gates in four
+habitats; fixed same-time 30s audit found no extra witnessed information
+in any gate (74227 missed two control-witnessed changes;74229 same source
+decrement at same tick;74230 none). More proximity alone is not learning.
+Information-yield model:12 additional prospective forecasts all group
+Brier worse than neutral, withheld from policy. New portable visibility
+continuity memory:731 earlier nonoverlapping own windows,408 predictive
+actual menus, overall general Brier .069193 vs .073529 persistence,
+later two-site .028845 vs .029520. Geometric range forecast worse;
+detailed context worse overall. Live private perception port
+preregistered to prove exact individual learning in the simulation.

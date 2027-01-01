@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {forecastRelativeVisibility as predict} from './relative-visibility-forecast.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},o={radius:100,maxGapSeconds:1,horizonSeconds:2},f=(t,x,y=0,edits={})=>({...s,entity:'entity',visible:true,t,at:t,observerPosition:{x:0,y:0},entityPosition:{x,y},...edits}),xs=[f(1,60),f(2,70),f(3,80)],go=(frames=xs,options=o)=>predict(s,frames,options);let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+eq(go().reason,'tentative-linear-range-boundary');eq(go().exitSeconds,2);eq(go().predictedRangeLoss,true);eq(go().authority,false);eq(go().entity,'entity');eq(go(xs,{...o,horizonSeconds:1}).predictedRangeLoss,false);
+eq(go([f(1,30),f(2,20),f(3,10)]).exitSeconds,11);eq(go([f(1,30),f(2,20),f(3,10)]).predictedRangeLoss,false);
+eq(go([f(1,50),f(2,50),f(3,50)]).reason,'stable-relative-position');
+eq(go([f(1,20),f(2,30),f(3,20)]).reason,'relative-motion-not-consistent');
+eq(go([f(1,20),f(2,20),f(3,30)]).reason,'relative-motion-not-consistent');
+eq(go([f(1,20),f(2,25),f(3,60)]).reason,'relative-motion-not-consistent');
+eq(go([f(1,20),f(2,30),f(4,40)]).reason,'uncertain-continuity');
+for(const edit of [{actor:'b'},{session:'x'},{scene:'x'},{epoch:1},{entity:'other'},{visible:false},{entityPosition:{x:101,y:0}}])eq(go([xs[0],xs[1],{...xs[2],...edit}]).reason,'unknown-or-foreign-frame');
+eq(go([xs[0],xs[1]]).reason,'invalid-scope-or-window');eq(go(xs,{...o,radius:0}).reason,'invalid-scope-or-window');
+const observer=[f(1,50,0,{observerPosition:{x:30,y:0}}),f(2,60,0,{observerPosition:{x:40,y:0}}),f(3,70,0,{observerPosition:{x:50,y:0}})];eq(go(observer).reason,'stable-relative-position');
+const tangent=[f(1,80,0),f(2,80,10),f(3,80,20)];eq(go(tangent).exitSeconds,4);eq(go(tangent).predictedRangeLoss,false);
+console.log(n+' relative visibility geometry/uncertainty safeguards passed');

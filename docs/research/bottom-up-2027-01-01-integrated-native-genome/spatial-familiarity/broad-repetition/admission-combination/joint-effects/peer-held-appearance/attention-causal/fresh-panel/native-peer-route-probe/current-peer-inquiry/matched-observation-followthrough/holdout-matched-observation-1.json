@@ -1,0 +1,47 @@
+{
+  "checks": 12,
+  "seed": 74230,
+  "authority": false,
+  "gate": {
+    "actor": "mira",
+    "at": 217.8666666667322,
+    "activePaidEndAt": 229.86666666674174,
+    "windowTicks": [
+      13792,
+      15592
+    ],
+    "arms": [
+      {
+        "arm": "active",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 73,
+          "events": []
+        },
+        "laterCount": 9
+      },
+      {
+        "arm": "withheld",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 73,
+          "events": []
+        },
+        "laterCount": 9
+      },
+      {
+        "arm": "evidence-withheld",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 73,
+          "events": []
+        },
+        "laterCount": 9
+      }
+    ],
+    "activeWitnessComparison": []
+  }
+}

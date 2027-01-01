@@ -1,0 +1,2150 @@
+{
+  "checks": 14911,
+  "seed": 74230,
+  "authority": "first optional native approach only; subsequent observation and care descriptive",
+  "gate": {
+    "actor": "mira",
+    "t": 13072,
+    "at": 217.8666666667322,
+    "choice": {
+      "reason": "eligible",
+      "authority": false,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -3200
+        }
+      },
+      "base": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 5920,
+            "y": -2960
+          }
+        },
+        "score": 5.567214479452914,
+        "origin": {
+          "objectId": "object:567",
+          "scene": "valley",
+          "position": {
+            "x": 5896.728128510981,
+            "y": -2963.171420817234
+          },
+          "observedAt": 216.9500000000648
+        }
+      },
+      "ordinaryScore": 4.905564635137694,
+      "score": 6.405564635137694,
+      "prior": {
+        "reason": "new-visible-peer-held-item",
+        "authority": false,
+        "observer": "mira",
+        "peer": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "begin": 4995,
+        "t": 5010,
+        "at": 83.49999999999655,
+        "target": "object:726",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "slot": 1,
+        "appearance": {
+          "shape": "long narrow blades",
+          "color": "green",
+          "texture": "fibrous"
+        },
+        "source": null,
+        "motor": null,
+        "provenance": "observed-not-experienced",
+        "uncertain": true,
+        "session": "capture-2"
+      },
+      "index": null,
+      "peer": {
+        "id": "aster",
+        "position": {
+          "x": 5901.567793003031,
+          "y": -3196.191640917971
+        }
+      },
+      "distance": 141.65304729345897
+    },
+    "prior": {
+      "reason": "new-visible-peer-held-item",
+      "authority": false,
+      "observer": "mira",
+      "peer": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "begin": 4995,
+      "t": 5010,
+      "at": 83.49999999999655,
+      "target": "object:726",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "slot": 1,
+      "appearance": {
+        "shape": "long narrow blades",
+        "color": "green",
+        "texture": "fibrous"
+      },
+      "source": null,
+      "motor": null,
+      "provenance": "observed-not-experienced",
+      "uncertain": true,
+      "session": "capture-2"
+    },
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "easy breathing",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "none"
+    },
+    "without": {
+      "reason": "no-own-observation",
+      "authority": false
+    },
+    "existingOption": false
+  },
+  "prefixFields": 59,
+  "prefixHash": "45e0235c1fc39c0c1d29d824b54f040f04632288f5611ffaa2ee4a438f271a96",
+  "originalControlHash": "f9764d5071be343894e9cc2bb6f0f5faae43535d42ada8d2cb828cdb50777e5f",
+  "arms": [
+    {
+      "arm": "active",
+      "counts": {
+        "no-own-observation": 14,
+        "no-social-near-tie": 8,
+        "ambiguous-native-option": 1,
+        "protected-or-unknown-incumbent": 4,
+        "eligible": 1,
+        "scope-body-or-priority": 101
+      },
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -3200
+        }
+      },
+      "paid": {
+        "admitted": true,
+        "reason": "paid-completion",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 5920,
+            "y": -3200
+          }
+        },
+        "receipt": {
+          "event": 170,
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 77
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.00000000000955,
+            "distance": 141.8203545922104
+          },
+          "endAt": 229.86666666674174,
+          "endPosition": {
+            "x": 5901.625888317713,
+            "y": -3196.199907024628
+          }
+        },
+        "moved": true,
+        "remaining": 0.05868044058584712,
+        "progress": 141.59436685287312,
+        "arrived": false
+      },
+      "next120": {
+        "frames": 480,
+        "visible": 412,
+        "near": 232,
+        "bothGrips": 412,
+        "firstNearAt": 218.50000000006602,
+        "newAppearances": [],
+        "bodyFeedback": [
+          {
+            "at": 245.88333333342115,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 252.10000000009276,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 282.583333333405,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 283.25000000007105,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 322.23333333336893,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          }
+        ],
+        "physicalContacts": 16
+      },
+      "remaining": {
+        "frames": 2729,
+        "visible": 2350,
+        "near": 969,
+        "bothGrips": 2350,
+        "firstNearAt": 218.50000000006602,
+        "newAppearances": [],
+        "bodyFeedback": [
+          {
+            "at": 245.88333333342115,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 252.10000000009276,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 282.583333333405,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 283.25000000007105,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 322.23333333336893,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 344.900000000015,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 345.1333333333481,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 349.06666666667786,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 351.116666666676,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 354.60000000000616,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 355.8666666666717,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 385.46666666664476,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 395.6999999999688,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 399.63333333329854,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 443.61666666659187,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 446.88333333325556,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 447.5499999999216,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 450.11666666658596,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 450.8166666665853,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 450.8166666665853,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 452.59999999991703,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 453.3333333332497,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 454.0499999999157,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 457.26666666657945,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 458.81666666657804,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 459.5499999999107,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 499.2499999998746,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 503.18333333320436,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 552.5833333331594,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 611.1833333331061,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 612.3333333331051,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 616.2666666664348,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 617.3999999997671,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 636.8333333330828,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 640.7333333330793,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 646.9499999997403,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 654.8666666663997,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 655.8333333330655,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 659.6999999997287,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 662.649999999726,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 663.6333333330584,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 665.5833333330567,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 666.5833333330557,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 668.4999999997207,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 669.5166666663864,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 672.4333333330504,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 682.4333333330413,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 686.3666666663711,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 823.916666666246,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 824.8666666662451,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 827.8499999995757,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 833.483333332904,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 844.0166666662277,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 854.4999999995515,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 866.4499999995406,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 870.1333333328706,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 872.0833333328688,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 874.899999999533,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 877.716666666197,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 880.5166666661945,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 882.116666666193,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 884.9166666661905,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 884.9499999995238,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 886.0499999995228,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          }
+        ],
+        "physicalContacts": 71
+      },
+      "finalBodies": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 6127.444983566468,
+            "y": -2134.5385728357523
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 5042.459248637372,
+            "y": -3359.9204498917143
+          }
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "counts": {
+        "no-own-observation": 14,
+        "no-social-near-tie": 8,
+        "ambiguous-native-option": 1,
+        "protected-or-unknown-incumbent": 4,
+        "eligible": 1,
+        "scope-body-or-priority": 101
+      },
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "paid": {
+        "admitted": true,
+        "reason": "paid-completion",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 5920,
+            "y": -2960
+          }
+        },
+        "receipt": {
+          "event": 170,
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 77
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.00000000000955,
+            "distance": 141.8203545922104
+          },
+          "endAt": 229.86666666674174,
+          "endPosition": {
+            "x": 5901.625888317713,
+            "y": -3196.199907024628
+          }
+        },
+        "moved": true,
+        "remaining": 0.05868044058584712,
+        "progress": 141.59436685287312,
+        "arrived": false
+      },
+      "next120": {
+        "frames": 480,
+        "visible": 412,
+        "near": 232,
+        "bothGrips": 412,
+        "firstNearAt": 218.50000000006602,
+        "newAppearances": [],
+        "bodyFeedback": [
+          {
+            "at": 245.88333333342115,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 252.10000000009276,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 282.583333333405,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 283.25000000007105,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 322.23333333336893,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          }
+        ],
+        "physicalContacts": 16
+      },
+      "remaining": {
+        "frames": 2729,
+        "visible": 2350,
+        "near": 969,
+        "bothGrips": 2350,
+        "firstNearAt": 218.50000000006602,
+        "newAppearances": [],
+        "bodyFeedback": [
+          {
+            "at": 245.88333333342115,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 252.10000000009276,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 282.583333333405,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 283.25000000007105,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 322.23333333336893,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 344.900000000015,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 345.1333333333481,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 349.06666666667786,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 351.116666666676,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 354.60000000000616,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 355.8666666666717,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 385.46666666664476,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 395.6999999999688,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 399.63333333329854,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 443.61666666659187,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 446.88333333325556,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 447.5499999999216,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 450.11666666658596,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 450.8166666665853,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 450.8166666665853,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 452.59999999991703,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 453.3333333332497,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 454.0499999999157,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 457.26666666657945,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 458.81666666657804,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 459.5499999999107,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 499.2499999998746,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 503.18333333320436,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 552.5833333331594,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 611.1833333331061,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 612.3333333331051,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 616.2666666664348,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 617.3999999997671,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 636.8333333330828,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 640.7333333330793,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 646.9499999997403,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 654.8666666663997,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 655.8333333330655,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 659.6999999997287,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 662.649999999726,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 663.6333333330584,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 665.5833333330567,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 666.5833333330557,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 668.4999999997207,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 669.5166666663864,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 672.4333333330504,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 682.4333333330413,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 686.3666666663711,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 823.916666666246,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 824.8666666662451,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 827.8499999995757,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 833.483333332904,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 844.0166666662277,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 854.4999999995515,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 866.4499999995406,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 870.1333333328706,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 872.0833333328688,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 874.899999999533,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 877.716666666197,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 880.5166666661945,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 882.116666666193,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 884.9166666661905,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 884.9499999995238,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 886.0499999995228,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          }
+        ],
+        "physicalContacts": 71
+      },
+      "finalBodies": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 6127.444983566468,
+            "y": -2134.5385728357523
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 5042.459248637372,
+            "y": -3359.9204498917143
+          }
+        }
+      ]
+    },
+    {
+      "arm": "evidence-withheld",
+      "counts": {
+        "no-own-observation": 14,
+        "no-social-near-tie": 8,
+        "ambiguous-native-option": 1,
+        "protected-or-unknown-incumbent": 4,
+        "eligible": 1,
+        "scope-body-or-priority": 101
+      },
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "paid": {
+        "admitted": true,
+        "reason": "paid-completion",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 5920,
+            "y": -2960
+          }
+        },
+        "receipt": {
+          "event": 170,
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 77
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.00000000000955,
+            "distance": 141.8203545922104
+          },
+          "endAt": 229.86666666674174,
+          "endPosition": {
+            "x": 5901.625888317713,
+            "y": -3196.199907024628
+          }
+        },
+        "moved": true,
+        "remaining": 0.05868044058584712,
+        "progress": 141.59436685287312,
+        "arrived": false
+      },
+      "next120": {
+        "frames": 480,
+        "visible": 412,
+        "near": 232,
+        "bothGrips": 412,
+        "firstNearAt": 218.50000000006602,
+        "newAppearances": [],
+        "bodyFeedback": [
+          {
+            "at": 245.88333333342115,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 252.10000000009276,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 282.583333333405,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 283.25000000007105,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 322.23333333336893,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          }
+        ],
+        "physicalContacts": 16
+      },
+      "remaining": {
+        "frames": 2729,
+        "visible": 2350,
+        "near": 969,
+        "bothGrips": 2350,
+        "firstNearAt": 218.50000000006602,
+        "newAppearances": [],
+        "bodyFeedback": [
+          {
+            "at": 245.88333333342115,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 252.10000000009276,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 282.583333333405,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 283.25000000007105,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 322.23333333336893,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 344.900000000015,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 345.1333333333481,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 349.06666666667786,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 351.116666666676,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 354.60000000000616,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 355.8666666666717,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 385.46666666664476,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 395.6999999999688,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 399.63333333329854,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 443.61666666659187,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 446.88333333325556,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 447.5499999999216,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 450.11666666658596,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 450.8166666665853,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 450.8166666665853,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 452.59999999991703,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 453.3333333332497,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 454.0499999999157,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 457.26666666657945,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 458.81666666657804,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 459.5499999999107,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 499.2499999998746,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 503.18333333320436,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 552.5833333331594,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 611.1833333331061,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 612.3333333331051,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 616.2666666664348,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 617.3999999997671,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 636.8333333330828,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 640.7333333330793,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 646.9499999997403,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 654.8666666663997,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 655.8333333330655,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 659.6999999997287,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 662.649999999726,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 663.6333333330584,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 665.5833333330567,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 666.5833333330557,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 668.4999999997207,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 669.5166666663864,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 672.4333333330504,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 682.4333333330413,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 686.3666666663711,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 823.916666666246,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 824.8666666662451,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 827.8499999995757,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 833.483333332904,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 844.0166666662277,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 854.4999999995515,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 866.4499999995406,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 870.1333333328706,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 872.0833333328688,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 874.899999999533,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 877.716666666197,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 880.5166666661945,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          {
+            "at": 882.116666666193,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 884.9166666661905,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 884.9499999995238,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          {
+            "at": 886.0499999995228,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          }
+        ],
+        "physicalContacts": 71
+      },
+      "finalBodies": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 6127.444983566468,
+            "y": -2134.5385728357523
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 5042.459248637372,
+            "y": -3359.9204498917143
+          }
+        }
+      ]
+    }
+  ]
+}

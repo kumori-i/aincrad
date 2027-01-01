@@ -1,0 +1,6 @@
+import a from 'node:assert/strict';import {createNativeVisibilityContinuityPort as make} from './native-visibility-continuity-port.mjs';
+const s={actor:'a',session:'capture',epoch:0,scene:'v'},p=make(s),f=(t,visible=true)=>({...s,t,at:t/60,position:{x:0,y:0},peer:visible?{id:'entity',position:{x:200,y:0}}:null,awake:true}),q=(t,prior)=>({scope:s,t,at:t/60,position:{x:0,y:0},peer:{id:'entity',position:{x:200,y:0}},prior:{t:prior,peer:{id:'entity',position:{x:200,y:0}},position:{x:0,y:0}}});let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+p.frame(f(15));eq(p.query(q(16,15)).prediction.reason,'no-earlier-complete-window');for(let t=30;t<=300;t+=15)p.frame(f(t,t!==150));eq(p.query(q(301,300)).prediction.reason,'no-earlier-complete-window');p.frame(f(315));eq(p.query(q(316,315)).prediction.general.p,2/3);for(let t=330;t<=615;t+=15)p.frame(f(t));
+eq(p.query(q(616,615)).prediction.general.p,.5);const out=p.finish();eq(out.stats.trainingStarts,3);eq(out.stats.trainingReceived,2);eq(out.stats.trainingCensored,1);eq(out.stats.trainingLosses,1);eq(out.stats.rejected,0);eq(out.training[0].loss,true);eq(out.training[1].loss,false);eq(out.finalMemory.total,{count:2,loss:1});
+const z=make(s);z.frame(f(15));z.frame({...f(30),scene:'other'});eq(z.finish().stats.rejected,1);
+console.log(n+' live observational window and chronology safeguards passed');

@@ -1,0 +1,97 @@
+{
+  "checks": 28,
+  "seed": 74227,
+  "authority": false,
+  "gate": {
+    "actor": "aster",
+    "at": 86.31666666666305,
+    "activePaidEndAt": 89.61666666666287,
+    "windowTicks": [
+      5377,
+      7177
+    ],
+    "arms": [
+      {
+        "arm": "active",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 120,
+          "events": []
+        },
+        "laterCount": 9
+      },
+      {
+        "arm": "withheld",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 0,
+          "events": [
+            {
+              "t": 5910,
+              "at": 98.4999999999957,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:258",
+                  "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]"
+                }
+              ]
+            },
+            {
+              "t": 7110,
+              "at": 118.49999999999456,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:257",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                }
+              ]
+            }
+          ]
+        },
+        "laterCount": 10
+      },
+      {
+        "arm": "evidence-withheld",
+        "window": {
+          "frames": 120,
+          "visible": 120,
+          "near": 0,
+          "events": [
+            {
+              "t": 5910,
+              "at": 98.4999999999957,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:258",
+                  "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]"
+                }
+              ]
+            },
+            {
+              "t": 7110,
+              "at": 118.49999999999456,
+              "uncertain": true,
+              "types": [
+                {
+                  "type": "visible-source-change",
+                  "entity": "object:257",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                }
+              ]
+            }
+          ]
+        },
+        "laterCount": 10
+      }
+    ],
+    "activeWitnessComparison": []
+  }
+}

@@ -1,0 +1,1500 @@
+{
+  "checks": 3304,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74227,
+      "arm": "withheld",
+      "counts": {
+        "1": {
+          "queries": 136,
+          "labels": 136,
+          "censored": 0,
+          "abstain": 14,
+          "byReason": {
+            "relative-motion-not-consistent": 11,
+            "stable-relative-position": 108,
+            "tentative-linear-range-boundary": 14,
+            "unknown-or-foreign-frame": 3
+          },
+          "evaluated": 122,
+          "losses": 5,
+          "truePositive": 1,
+          "falsePositive": 2,
+          "trueNegative": 115,
+          "falseNegative": 4,
+          "baselineCorrect": 117,
+          "safeNearRouteLosses": 7,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 0
+        },
+        "3": {
+          "queries": 136,
+          "labels": 136,
+          "censored": 0,
+          "abstain": 14,
+          "byReason": {
+            "relative-motion-not-consistent": 11,
+            "stable-relative-position": 108,
+            "tentative-linear-range-boundary": 14,
+            "unknown-or-foreign-frame": 3
+          },
+          "evaluated": 122,
+          "losses": 10,
+          "truePositive": 3,
+          "falsePositive": 4,
+          "trueNegative": 108,
+          "falseNegative": 7,
+          "baselineCorrect": 112,
+          "safeNearRouteLosses": 11,
+          "safeNearRouteLossWithPrediction": 1,
+          "noPriorAppearanceSafeNearLoss": 1
+        },
+        "5": {
+          "queries": 136,
+          "labels": 136,
+          "censored": 0,
+          "abstain": 14,
+          "byReason": {
+            "relative-motion-not-consistent": 11,
+            "stable-relative-position": 108,
+            "tentative-linear-range-boundary": 14,
+            "unknown-or-foreign-frame": 3
+          },
+          "evaluated": 122,
+          "losses": 13,
+          "truePositive": 5,
+          "falsePositive": 7,
+          "trueNegative": 102,
+          "falseNegative": 8,
+          "baselineCorrect": 109,
+          "safeNearRouteLosses": 14,
+          "safeNearRouteLossWithPrediction": 3,
+          "noPriorAppearanceSafeNearLoss": 1
+        }
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 3279,
+          "at": 54.64999999999818,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.7789108566800906,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 3279,
+          "at": 54.64999999999818,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.7789108566800906,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 3319,
+          "at": 55.31666666666481,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 3.7497908584284008,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 3578,
+          "at": 59.63333333333123,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.6005976378689601,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 3578,
+          "at": 59.63333333333123,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.6005976378689601,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 15296,
+          "at": 254.93333333342835,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.8980302435518674,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 15296,
+          "at": 254.93333333342835,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.8980302435518674,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 16451,
+          "at": 274.18333333341263,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 21212,
+          "at": 353.53333333334047,
+          "horizon": 1,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 21212,
+          "at": 353.53333333334047,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 21212,
+          "at": 353.53333333334047,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 23245,
+          "at": 387.416666666643,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 3.053746978518198,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 28013,
+          "at": 466.8833333332374,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.549657468738225,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 28013,
+          "at": 466.8833333332374,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.549657468738225,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 28678,
+          "at": 477.9666666665606,
+          "horizon": 5,
+          "priorAppearance": 2,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 3.9017109629007805,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 31214,
+          "at": 520.2333333331889,
+          "horizon": 3,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 31214,
+          "at": 520.2333333331889,
+          "horizon": 5,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 31311,
+          "at": 521.849999999854,
+          "horizon": 1,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.10978257270556899,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 31311,
+          "at": 521.849999999854,
+          "horizon": 3,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.10978257270556899,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 31311,
+          "at": 521.849999999854,
+          "horizon": 5,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.10978257270556899,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 36929,
+          "at": 615.4833333331022,
+          "horizon": 5,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 36977,
+          "at": 616.2833333331015,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 37137,
+          "at": 618.9499999997657,
+          "horizon": 1,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.545420922348084,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 37137,
+          "at": 618.9499999997657,
+          "horizon": 3,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.545420922348084,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 37137,
+          "at": 618.9499999997657,
+          "horizon": 5,
+          "priorAppearance": 3,
+          "safe": true,
+          "nearRoute": false,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.545420922348084,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37182,
+          "at": 619.699999999765,
+          "horizon": 1,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37182,
+          "at": 619.699999999765,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37182,
+          "at": 619.699999999765,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37514,
+          "at": 625.2333333330934,
+          "horizon": 1,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": 4.251451605198626,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37514,
+          "at": 625.2333333330934,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": 4.251451605198626,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37514,
+          "at": 625.2333333330934,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 4.251451605198626,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37968,
+          "at": 632.7999999997531,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": false,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": 11.527542375871345,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 37968,
+          "at": 632.7999999997531,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": false,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": 11.527542375871345,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 42741,
+          "at": 712.3499999996808,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": 3.770095383771576,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 42741,
+          "at": 712.3499999996808,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 3.770095383771576,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 44979,
+          "at": 749.6499999996469,
+          "horizon": 1,
+          "priorAppearance": 4,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 44979,
+          "at": 749.6499999996469,
+          "horizon": 3,
+          "priorAppearance": 4,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 44979,
+          "at": 749.6499999996469,
+          "horizon": 5,
+          "priorAppearance": 4,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 45102,
+          "at": 751.699999999645,
+          "horizon": 1,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.3840034357653667,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 45102,
+          "at": 751.699999999645,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.3840034357653667,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 45102,
+          "at": 751.699999999645,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.3840034357653667,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        }
+      ]
+    },
+    {
+      "seed": 74228,
+      "arm": "withheld",
+      "counts": {
+        "1": {
+          "queries": 5,
+          "labels": 5,
+          "censored": 0,
+          "abstain": 4,
+          "byReason": {
+            "tentative-linear-range-boundary": 1,
+            "relative-motion-not-consistent": 4
+          },
+          "evaluated": 1,
+          "losses": 0,
+          "truePositive": 0,
+          "falsePositive": 0,
+          "trueNegative": 1,
+          "falseNegative": 0,
+          "baselineCorrect": 1,
+          "safeNearRouteLosses": 0,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 0
+        },
+        "3": {
+          "queries": 5,
+          "labels": 5,
+          "censored": 0,
+          "abstain": 4,
+          "byReason": {
+            "tentative-linear-range-boundary": 1,
+            "relative-motion-not-consistent": 4
+          },
+          "evaluated": 1,
+          "losses": 0,
+          "truePositive": 0,
+          "falsePositive": 1,
+          "trueNegative": 0,
+          "falseNegative": 0,
+          "baselineCorrect": 1,
+          "safeNearRouteLosses": 1,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 1
+        },
+        "5": {
+          "queries": 5,
+          "labels": 5,
+          "censored": 0,
+          "abstain": 4,
+          "byReason": {
+            "tentative-linear-range-boundary": 1,
+            "relative-motion-not-consistent": 4
+          },
+          "evaluated": 1,
+          "losses": 0,
+          "truePositive": 0,
+          "falsePositive": 1,
+          "trueNegative": 0,
+          "falseNegative": 0,
+          "baselineCorrect": 1,
+          "safeNearRouteLosses": 2,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 2
+        }
+      },
+      "records": [
+        {
+          "actor": "mira",
+          "t": 2943,
+          "at": 49.0499999999985,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.733907023090209,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 2943,
+          "at": 49.0499999999985,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.733907023090209,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        }
+      ]
+    },
+    {
+      "seed": 74229,
+      "arm": "read-only-baseline",
+      "counts": {
+        "1": {
+          "queries": 142,
+          "labels": 142,
+          "censored": 0,
+          "abstain": 16,
+          "byReason": {
+            "tentative-linear-range-boundary": 12,
+            "stable-relative-position": 114,
+            "relative-motion-not-consistent": 16
+          },
+          "evaluated": 126,
+          "losses": 0,
+          "truePositive": 0,
+          "falsePositive": 1,
+          "trueNegative": 125,
+          "falseNegative": 0,
+          "baselineCorrect": 126,
+          "safeNearRouteLosses": 0,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 0
+        },
+        "3": {
+          "queries": 142,
+          "labels": 142,
+          "censored": 0,
+          "abstain": 16,
+          "byReason": {
+            "tentative-linear-range-boundary": 12,
+            "stable-relative-position": 114,
+            "relative-motion-not-consistent": 16
+          },
+          "evaluated": 126,
+          "losses": 2,
+          "truePositive": 0,
+          "falsePositive": 4,
+          "trueNegative": 120,
+          "falseNegative": 2,
+          "baselineCorrect": 124,
+          "safeNearRouteLosses": 3,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 0
+        },
+        "5": {
+          "queries": 142,
+          "labels": 142,
+          "censored": 0,
+          "abstain": 16,
+          "byReason": {
+            "tentative-linear-range-boundary": 12,
+            "stable-relative-position": 114,
+            "relative-motion-not-consistent": 16
+          },
+          "evaluated": 126,
+          "losses": 4,
+          "truePositive": 1,
+          "falsePositive": 5,
+          "trueNegative": 117,
+          "falseNegative": 3,
+          "baselineCorrect": 122,
+          "safeNearRouteLosses": 6,
+          "safeNearRouteLossWithPrediction": 1,
+          "noPriorAppearanceSafeNearLoss": 0
+        }
+      },
+      "records": [
+        {
+          "actor": "mira",
+          "t": 2593,
+          "at": 43.216666666665496,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.5524885286418089,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 2593,
+          "at": 43.216666666665496,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.5524885286418089,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 2633,
+          "at": 43.883333333332125,
+          "horizon": 1,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.890351869618482,
+            "horizon": 1
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 2633,
+          "at": 43.883333333332125,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.890351869618482,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 2633,
+          "at": 43.883333333332125,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 0.890351869618482,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 8568,
+          "at": 142.80000000000578,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.2644709730721093,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 8568,
+          "at": 142.80000000000578,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.2644709730721093,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 12130,
+          "at": 202.1666666667197,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 3.6460803016345875,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 27795,
+          "at": 463.24999999990735,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.03844369217179,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 27795,
+          "at": 463.24999999990735,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": true,
+            "exitSeconds": 2.03844369217179,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "mira",
+          "t": 28276,
+          "at": 471.2666666665667,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 28386,
+          "at": 473.0999999998984,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 28386,
+          "at": 473.0999999998984,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 28426,
+          "at": 473.76666666656445,
+          "horizon": 3,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "mira",
+          "t": 28426,
+          "at": 473.76666666656445,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "stable-relative-position",
+            "authority": false,
+            "entity": "aster",
+            "predictedRangeLoss": false,
+            "exitSeconds": null,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 36384,
+          "at": 606.3999999997772,
+          "horizon": 5,
+          "priorAppearance": 1,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 4.567164598322469,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        }
+      ]
+    },
+    {
+      "seed": 74230,
+      "arm": "read-only-baseline",
+      "counts": {
+        "1": {
+          "queries": 129,
+          "labels": 129,
+          "censored": 0,
+          "abstain": 21,
+          "byReason": {
+            "relative-motion-not-consistent": 20,
+            "stable-relative-position": 101,
+            "tentative-linear-range-boundary": 7,
+            "unknown-or-foreign-frame": 1
+          },
+          "evaluated": 108,
+          "losses": 0,
+          "truePositive": 0,
+          "falsePositive": 0,
+          "trueNegative": 108,
+          "falseNegative": 0,
+          "baselineCorrect": 108,
+          "safeNearRouteLosses": 0,
+          "safeNearRouteLossWithPrediction": 0,
+          "noPriorAppearanceSafeNearLoss": 0
+        },
+        "3": {
+          "queries": 129,
+          "labels": 129,
+          "censored": 0,
+          "abstain": 21,
+          "byReason": {
+            "relative-motion-not-consistent": 20,
+            "stable-relative-position": 101,
+            "tentative-linear-range-boundary": 7,
+            "unknown-or-foreign-frame": 1
+          },
+          "evaluated": 108,
+          "losses": 2,
+          "truePositive": 2,
+          "falsePositive": 2,
+          "trueNegative": 104,
+          "falseNegative": 0,
+          "baselineCorrect": 106,
+          "safeNearRouteLosses": 1,
+          "safeNearRouteLossWithPrediction": 1,
+          "noPriorAppearanceSafeNearLoss": 1
+        },
+        "5": {
+          "queries": 129,
+          "labels": 129,
+          "censored": 0,
+          "abstain": 21,
+          "byReason": {
+            "relative-motion-not-consistent": 20,
+            "stable-relative-position": 101,
+            "tentative-linear-range-boundary": 7,
+            "unknown-or-foreign-frame": 1
+          },
+          "evaluated": 108,
+          "losses": 2,
+          "truePositive": 2,
+          "falsePositive": 2,
+          "trueNegative": 104,
+          "falseNegative": 0,
+          "baselineCorrect": 106,
+          "safeNearRouteLosses": 1,
+          "safeNearRouteLossWithPrediction": 1,
+          "noPriorAppearanceSafeNearLoss": 1
+        }
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 18081,
+          "at": 301.3500000000546,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.7840849266563608,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 18081,
+          "at": 301.3500000000546,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.7840849266563608,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 19154,
+          "at": 319.23333333337166,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.893334270182962,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 19154,
+          "at": 319.23333333337166,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.893334270182962,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 19194,
+          "at": 319.9000000000377,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": false,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.2317877814179514,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 19194,
+          "at": 319.9000000000377,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": false,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.2317877814179514,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": true
+        },
+        {
+          "actor": "aster",
+          "t": 34120,
+          "at": 568.6666666664781,
+          "horizon": 3,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.6142890265113339,
+            "horizon": 3
+          },
+          "actualVisibilityLoss": false
+        },
+        {
+          "actor": "aster",
+          "t": 34120,
+          "at": 568.6666666664781,
+          "horizon": 5,
+          "priorAppearance": 0,
+          "safe": true,
+          "nearRoute": true,
+          "prediction": {
+            "reason": "tentative-linear-range-boundary",
+            "authority": false,
+            "entity": "mira",
+            "predictedRangeLoss": true,
+            "exitSeconds": 1.6142890265113339,
+            "horizon": 5
+          },
+          "actualVisibilityLoss": false
+        }
+      ]
+    }
+  ]
+}
