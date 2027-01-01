@@ -87,10 +87,20 @@ final output; new targeted guards passed after reconnect.
     Second site: 31 verified sustained fruit relief chains, no
     animal nutrition. No added need-curiosity gate.
 
-**Next**: [matched learned technique retrieval](food-memory-choice/PROTOCOL.md)
-will test native dependence at a real later food-plan decision,
-with the exact own learned record stored but one availability
-choice withheld. Preserve actual bodily learning and priorities.
+15. [Exact learned technique retrieval shadow](food-memory-choice/SELECTION-RESULT.md)
+    reproduced 48 fields and selected Aster’s first real
+    post-learning carcass plan at 435.1333s. [Matched result](food-memory-choice/RESULT.md):
+    removing only that technique from one candidate decision
+    changed the actual first choice to exploration, delayed
+    later acquisition/sample by 2.8667s; ordinary confirmed
+    relief, withheld feedback unobserved by horizon.
+16. [Tentative single-source transfer](tentative-transfer/DEVELOPMENT-RESULT.md)
+    found zero eligible optional gates in both independent sites.
+
+**Next**: [extend ordinary seed 74194 to 960s](seeded-long/PROTOCOL.md) without
+changing anything in the environment or taught capabilities.
+Look for natural new-source transfer opportunities and body
+learning retention.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

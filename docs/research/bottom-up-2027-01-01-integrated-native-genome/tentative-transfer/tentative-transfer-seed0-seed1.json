@@ -1,0 +1,32 @@
+{
+  "checks": 1116,
+  "results": {
+    "seed0": {
+      "cutoff": -1,
+      "counts": {
+        "no-current-need": 67,
+        "existing-priority": 16,
+        "incumbent-not-physical": 110,
+        "incumbent-not-visible-stationary": 22,
+        "already-tried-new-source": 57,
+        "no-single-source-support": 17
+      },
+      "gates": [],
+      "chains": 32
+    },
+    "seed1": {
+      "cutoff": -1,
+      "counts": {
+        "no-current-need": 68,
+        "existing-priority": 12,
+        "already-tried-new-source": 52,
+        "incumbent-not-physical": 98,
+        "no-single-source-support": 10,
+        "incumbent-not-visible-stationary": 27,
+        "no-supported-near-tie": 2
+      },
+      "gates": [],
+      "chains": 64
+    }
+  }
+}

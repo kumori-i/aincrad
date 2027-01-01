@@ -1,0 +1,545 @@
+{
+  "checks": 251,
+  "selection": {
+    "t": 26108,
+    "actor": "aster",
+    "epoch": 0,
+    "kind": "ordinary",
+    "techniqueId": "technique:aster:116",
+    "sourceTarget": "object:729",
+    "probe": {
+      "t": 26108,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 435.13333333326625,
+      "kind": "ordinary",
+      "candidates": [
+        {
+          "id": "technique:aster:116",
+          "sourceId": "object:729",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            104,
+            105,
+            118
+          ],
+          "at": 384.116666666646,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 2,
+          "failures": 0
+        }
+      ],
+      "runBefore": null,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "session": "capture-1",
+      "returnedIds": [
+        "technique:aster:116"
+      ],
+      "decision": {
+        "t": 26108,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 435.13333333326625,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 6240,
+            "y": -720
+          }
+        },
+        "need": "food"
+      },
+      "runAfter": {
+        "techniqueId": "technique:aster:116",
+        "cursor": 0,
+        "materialId": null,
+        "awaiting": false,
+        "startedAt": 435.13333333326625
+      },
+      "storedTechniqueIds": [
+        "technique:aster:90",
+        "technique:aster:116",
+        "technique:aster:133"
+      ]
+    },
+    "support": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 251,
+        "sampledAt": 349.8166666666772,
+        "ingestionId": "ingestion:17",
+        "feedbackId": "feedback:25",
+        "recognitionEvent": 278,
+        "recognizedAt": 384.116666666646,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 281,
+        "sampledAt": 389.9166666666407,
+        "ingestionId": "ingestion:26",
+        "feedbackId": "feedback:39",
+        "recognitionEvent": 323,
+        "recognizedAt": 424.2166666666095,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ]
+  },
+  "prior": {
+    "decisions": "321e1863028ffa01cdcc4797a850515136e62150846e52168ad504087dfe1515",
+    "rows": "3302f03b21bcc2febf91ab98235ff81bb983d886e947492f561580eabfe26b5d",
+    "contacts": "915080788247e7ac6776d1a0701cddab615cc436fd1882c500465eada19cbe56",
+    "bodySamples": "38a6a1c427325e10fe6791198f659eed116a94065fb72afe5009edd5f712c90a",
+    "frames": "dced77985c615afcd0af2a760835a9410a7f04b93d85e8a0d4c4903351637a48",
+    "chainReceipts": "ade69d864b01b45dc8090b7da6eb4cc91927b99688a036af9472451b7463d7e8",
+    "proposals": "4cf0a762d43bc7dcc4a1bd18cf7f576415a6f303fb1b41f8e9b301323fdcface"
+  },
+  "first": {
+    "shadow": {
+      "t": 26108,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 435.13333333326625,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6240,
+          "y": -720
+        }
+      },
+      "need": "food"
+    },
+    "withheld": {
+      "t": 26108,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 435.13333333326625,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6400,
+          "y": -640
+        }
+      },
+      "need": "understanding"
+    },
+    "index": 307
+  },
+  "gate": {
+    "shadow": {
+      "decision": {
+        "t": 26108,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 435.13333333326625,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 6240,
+            "y": -720
+          }
+        },
+        "need": "food"
+      },
+      "physical": "unknown",
+      "completion": null,
+      "probes": [
+        {
+          "t": 26108,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 435.13333333326625,
+          "kind": "ordinary",
+          "candidates": [
+            {
+              "id": "technique:aster:116",
+              "sourceId": "object:729",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                104,
+                105,
+                118
+              ],
+              "at": 384.116666666646,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            }
+          ],
+          "runBefore": null,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "session": "capture-1",
+          "returnedIds": [
+            "technique:aster:116"
+          ],
+          "decision": {
+            "t": 26108,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 435.13333333326625,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 6240,
+                "y": -720
+              }
+            },
+            "need": "food"
+          },
+          "runAfter": {
+            "techniqueId": "technique:aster:116",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 435.13333333326625
+          },
+          "storedTechniqueIds": [
+            "technique:aster:90",
+            "technique:aster:116",
+            "technique:aster:133"
+          ]
+        }
+      ]
+    },
+    "withheld": {
+      "decision": {
+        "t": 26108,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 435.13333333326625,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 6400,
+            "y": -640
+          }
+        },
+        "need": "understanding"
+      },
+      "physical": "unknown",
+      "completion": null,
+      "probes": [
+        {
+          "t": 26108,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 435.13333333326625,
+          "kind": "ordinary",
+          "candidates": [
+            {
+              "id": "technique:aster:116",
+              "sourceId": "object:729",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                104,
+                105,
+                118
+              ],
+              "at": 384.116666666646,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            }
+          ],
+          "runBefore": null,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "session": "capture-1",
+          "returnedIds": [],
+          "decision": {
+            "t": 26108,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 435.13333333326625,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 6400,
+                "y": -640
+              }
+            },
+            "need": "understanding"
+          },
+          "runAfter": null,
+          "storedTechniqueIds": [
+            "technique:aster:90",
+            "technique:aster:116",
+            "technique:aster:133"
+          ]
+        }
+      ]
+    }
+  },
+  "later": {
+    "shadow": [
+      {
+        "decision": {
+          "t": 26246,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 437.43333333326416,
+          "action": {
+            "type": "pull",
+            "targetId": "object:729"
+          },
+          "need": "food"
+        },
+        "physical": "material-detached",
+        "output": "object:737",
+        "sample": {
+          "t": 26542,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 442.366666666593,
+          "action": {
+            "type": "sample",
+            "targetId": "object:737"
+          },
+          "need": "food"
+        },
+        "feedback": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:729",
+            "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "firstMotor": "pull",
+            "firstEvent": 335,
+            "acquiredAt": 441.69999999992694,
+            "outputTarget": "object:737",
+            "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+            "secondMotor": "sample",
+            "secondEvent": 337,
+            "sampledAt": 444.8833333332574,
+            "ingestionId": "ingestion:44",
+            "feedbackId": "feedback:49",
+            "recognitionEvent": 368,
+            "recognizedAt": 479.1833333332262,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          }
+        ]
+      }
+    ],
+    "withheld": [
+      {
+        "decision": {
+          "t": 26418,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 440.2999999999282,
+          "action": {
+            "type": "pull",
+            "targetId": "object:729"
+          },
+          "need": "food"
+        },
+        "physical": "material-detached",
+        "output": "object:737",
+        "sample": {
+          "t": 26714,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 445.23333333325706,
+          "action": {
+            "type": "sample",
+            "targetId": "object:737"
+          },
+          "need": "food"
+        },
+        "feedback": []
+      }
+    ]
+  },
+  "final": {
+    "shadow": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ],
+    "withheld": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "dry mouth",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "full",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  }
+}

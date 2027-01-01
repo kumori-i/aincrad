@@ -676,6 +676,36 @@ cp "$foodMemory/food-memory-run.mjs" fresh/
 patch --batch fresh/source/src/discovery.js <discovery-filter.patch
 patch --batch fresh/source/src/controller.js <controller-filter.patch
 sha256sum -c freeze.sha256
-# Actual matched post-learning technique retrieval test preregistered.
+(cd fresh;replay node food-memory-run.mjs 0 food-memory-shadow seeded 480 shadow)
+replay node select-food-memory.mjs
+replay cmp food-selection.json "$foodMemory/food-selection.json"
+replay cmp food-shadow-results.json "$foodMemory/food-shadow-results.json"
+cp "$foodMemory/selection-freeze.sha256" .
+if [ "$prepare_only" = 1 ];then cp "$foodMemory/"{food-selection.json,food-shadow-results.json} .;fi
+sha256sum -c selection-freeze.sha256
+(cd fresh;replay node food-memory-run.mjs 0 food-memory-withheld seeded 480 shadow)
+replay node audit-food-memory.mjs
+replay cmp food-memory-results.json "$foodMemory/food-memory-results.json"
+
+seededLong="$integrated/seeded-long"
+mkdir "$lab/native-seeded-long"
+cd "$lab/native-seeded-long"
+mkdir fresh
+cp ../native-seeded-habitat/fresh/*.mjs ../native-seeded-habitat/fresh/seeded-panel.json fresh/
+ln -s ../../native-mixed-opportunity/fresh/source fresh/source
+cp "$seededLong/"{PROTOCOL.md,audit-seeded-long.mjs,freeze.sha256} .
+cp "$seededLong/seeded-long-run.mjs" fresh/
+sha256sum -c freeze.sha256
+# Natural longer seeded run preregistered.
+
+tentative="$integrated/tentative-transfer"
+mkdir "$lab/native-tentative-transfer"
+cd "$lab/native-tentative-transfer"
+cp "$tentative/"{PROTOCOL.md,tentative-transfer.mjs,audit-tentative-transfer.mjs,freeze.sha256} .
+ln -s ../native-mixed-opportunity/fresh/peer-cue.mjs .
+ln -s ../native-mixed-opportunity/fresh/body-relevance.mjs .
+sha256sum -c freeze.sha256
+replay node audit-tentative-transfer.mjs seed0 seed1
+replay cmp tentative-transfer-seed0-seed1.json "$tentative/tentative-transfer-seed0-seed1.json"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
