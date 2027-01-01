@@ -86,3 +86,5 @@ export {deriveOwnOutputRelevance} from './experimental/derive-output-relevance.m
 export {formLearnedOutputGoal,queryLearnedOutputGoal,LEARNED_OUTPUT_GOAL_RULES} from './experimental/learned-output-goal.mjs';
 
 export {createOwnPoseContrast,OWN_POSE_CONTRAST_RULES} from './experimental/own-pose-contrast.mjs';
+
+export {formPreparedInquiryGoal,queryPreparedInquiryGoal,PREPARED_INQUIRY_RULES} from './experimental/prepared-inquiry-goal.mjs';

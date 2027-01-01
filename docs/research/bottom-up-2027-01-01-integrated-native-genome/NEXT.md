@@ -757,3 +757,18 @@ Do not claim offered catch is executable. Social failure diagnostic:
 one actual delay274.18 outside own learned range, other source not
 witnessed despite in-range; no action rank from guessed source. All
 61-module npm test suite passed.
+
+Prepared inquiry calibration 74201: 182 checks,37 exact preparation-only
+prefix and37 exact pre-inquiry fields. At856.0833 Aster retained own
+reason after actual release; chose grasp original source based on eight
+distinct prior general own successes (pChange .588 vs pull .45 seven).
+Actual paid nondetachment at858.0833. Next no supported near-tie, goal
+retired; ordinary rejected catch then endogenous pull detached at863.5333
+(27.25s earlier than prep-only pull,10.35s earlier than ordinary pull).
+Both controls' first strike physical result was earlier; no conservative
+postgate body benefit. One active continuation only; not multi-step
+intention after failure. New portable experimental prepared-inquiry
+module, 48 unit guards. Next test principled dormant intention when
+temporary lack of supported option or own no-work refusal, preserve
+body protection and no near-tie retuning. Fresh sparse holdout sites
+selected statically before calibration outcomes; run outcomes pending.

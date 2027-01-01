@@ -1,0 +1,1134 @@
+{
+  "seed": 74201,
+  "seconds": 1139.999999999292,
+  "preparedShadowPrefixFields": 37,
+  "preparedShadowPrefixHash": "d8d11cdacc3995d31ca82d5eabfb0c33a90c9e5f313a60288ce6404bf0c64777",
+  "checks": 182,
+  "preInquiryFields": 37,
+  "preInquiryHash": "b10e82842708f05035dd9d2e3a199ea495e570b07538f2162df8216caba491ca",
+  "gate": {
+    "t": 51365,
+    "at": 856.0833333328834,
+    "actor": "aster",
+    "target": "object:588"
+  },
+  "replayShadow": {
+    "replay": [
+      {
+        "t": 51365,
+        "phase": "formation",
+        "reason": "formed"
+      },
+      {
+        "t": 51365,
+        "phase": "query",
+        "reason": "eligible",
+        "options": [
+          {
+            "motor": "grasp",
+            "pChange": 0.5882352941176471,
+            "support": 8
+          },
+          {
+            "motor": "pull",
+            "pChange": 0.45,
+            "support": 7
+          }
+        ],
+        "attempts": []
+      },
+      {
+        "t": 51405,
+        "phase": "query",
+        "reason": "intervening-other-decision",
+        "attempts": []
+      }
+    ],
+    "goal": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:588",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "need": "hunger",
+      "formedAt": 856.0833333328834,
+      "formedTick": 51365,
+      "preparedEvent": 463,
+      "preparedTick": 51325,
+      "preparedAt": 855.4166666662173,
+      "released": "object:740",
+      "inventory": [
+        "object:739",
+        "object:738",
+        "object:741"
+      ],
+      "motors": [
+        "grasp",
+        "pull",
+        "catch"
+      ],
+      "paths": [
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "grasp"
+        },
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "pull"
+        },
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "catch"
+        }
+      ],
+      "authority": false
+    },
+    "offers": [
+      {
+        "t": 51365,
+        "actor": "aster",
+        "choice": {
+          "type": "grasp",
+          "targetId": "object:588"
+        },
+        "base": {
+          "type": "catch",
+          "targetId": "object:740"
+        },
+        "actual": {
+          "type": "catch",
+          "targetId": "object:740"
+        },
+        "attempts": [],
+        "forecast": {
+          "probabilities": [
+            0.058823529411764705,
+            0.5294117647058824,
+            0.4117647058823529
+          ],
+          "count": 14,
+          "events": [
+            23,
+            55,
+            109,
+            197,
+            156,
+            177,
+            226,
+            254,
+            328,
+            364,
+            376,
+            383,
+            422,
+            445
+          ],
+          "specificCount": 0,
+          "otherCount": 14,
+          "specificEvents": [],
+          "otherEvents": [
+            23,
+            55,
+            109,
+            197,
+            156,
+            177,
+            226,
+            254,
+            328,
+            364,
+            376,
+            383,
+            422,
+            445
+          ]
+        },
+        "support": [
+          {
+            "target": "object:720",
+            "event": 55,
+            "at": 79.0499999999968,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:728",
+            "event": 197,
+            "at": 300.0166666667225,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:726",
+            "event": 156,
+            "at": 236.41666666674695,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:731",
+            "event": 226,
+            "at": 341.600000000018,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:732",
+            "event": 254,
+            "at": 380.1833333333162,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:739",
+            "event": 376,
+            "at": 685.7166666663717,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:741",
+            "event": 422,
+            "at": 743.7166666663189,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:740",
+            "event": 445,
+            "at": 770.4833333329613,
+            "effect": "custody-acquired"
+          }
+        ]
+      }
+    ]
+  },
+  "replayActive": {
+    "replay": [
+      {
+        "t": 51365,
+        "phase": "formation",
+        "reason": "formed"
+      },
+      {
+        "t": 51365,
+        "phase": "query",
+        "reason": "eligible",
+        "options": [
+          {
+            "motor": "grasp",
+            "pChange": 0.5882352941176471,
+            "support": 8
+          },
+          {
+            "motor": "pull",
+            "pChange": 0.45,
+            "support": 7
+          }
+        ],
+        "attempts": []
+      },
+      {
+        "t": 51525,
+        "phase": "query",
+        "reason": "no-supported-near-tie",
+        "attempts": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 51365,
+            "at": 858.0833333328816,
+            "target": "object:588",
+            "motor": "grasp",
+            "event": 465,
+            "effect": "observed-nondetachment"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:588",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "need": "hunger",
+      "formedAt": 856.0833333328834,
+      "formedTick": 51365,
+      "preparedEvent": 463,
+      "preparedTick": 51325,
+      "preparedAt": 855.4166666662173,
+      "released": "object:740",
+      "inventory": [
+        "object:739",
+        "object:738",
+        "object:741"
+      ],
+      "motors": [
+        "grasp",
+        "pull",
+        "catch"
+      ],
+      "paths": [
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "grasp"
+        },
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "pull"
+        },
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "catch"
+        }
+      ],
+      "authority": false
+    },
+    "offers": [
+      {
+        "t": 51365,
+        "actor": "aster",
+        "choice": {
+          "type": "grasp",
+          "targetId": "object:588"
+        },
+        "base": {
+          "type": "catch",
+          "targetId": "object:740"
+        },
+        "actual": {
+          "type": "grasp",
+          "targetId": "object:588"
+        },
+        "attempts": [],
+        "forecast": {
+          "probabilities": [
+            0.058823529411764705,
+            0.5294117647058824,
+            0.4117647058823529
+          ],
+          "count": 14,
+          "events": [
+            23,
+            55,
+            109,
+            197,
+            156,
+            177,
+            226,
+            254,
+            328,
+            364,
+            376,
+            383,
+            422,
+            445
+          ],
+          "specificCount": 0,
+          "otherCount": 14,
+          "specificEvents": [],
+          "otherEvents": [
+            23,
+            55,
+            109,
+            197,
+            156,
+            177,
+            226,
+            254,
+            328,
+            364,
+            376,
+            383,
+            422,
+            445
+          ]
+        },
+        "support": [
+          {
+            "target": "object:720",
+            "event": 55,
+            "at": 79.0499999999968,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:728",
+            "event": 197,
+            "at": 300.0166666667225,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:726",
+            "event": 156,
+            "at": 236.41666666674695,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:731",
+            "event": 226,
+            "at": 341.600000000018,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:732",
+            "event": 254,
+            "at": 380.1833333333162,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:739",
+            "event": 376,
+            "at": 685.7166666663717,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:741",
+            "event": 422,
+            "at": 743.7166666663189,
+            "effect": "custody-acquired"
+          },
+          {
+            "target": "object:740",
+            "event": 445,
+            "at": 770.4833333329613,
+            "effect": "custody-acquired"
+          }
+        ]
+      }
+    ]
+  },
+  "offerReceipts": [
+    {
+      "t": 51365,
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:588"
+      },
+      "receipt": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 199,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "grasp",
+        "at": 858.0833333328816,
+        "event": 465,
+        "startedAt": 856.0833333328834,
+        "paid": 1.99241309060578,
+        "effect": "observed-nondetachment"
+      },
+      "paid": 1.99241309060578
+    }
+  ],
+  "actualActive": {
+    "steps": [
+      {
+        "t": 51365,
+        "endTick": 51485,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 199,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "grasp",
+          "at": 858.0833333328816,
+          "event": 465,
+          "startedAt": 856.0833333328834,
+          "paid": 1.99241309060578,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 51565,
+        "endTick": 51812,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 201,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 863.5333333328766,
+          "event": 471,
+          "startedAt": 859.4166666662137,
+          "paid": 4.114693984353425,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 51852,
+        "endTick": 52017,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 202,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 866.9499999995402,
+          "event": 473,
+          "startedAt": 864.1999999995427,
+          "paid": 2.742149581441964,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 55654,
+        "endTick": 55897,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 225,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 931.616666666148,
+          "event": 526,
+          "startedAt": 927.5666666661517,
+          "paid": 4.048137073356095,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 57270,
+        "endTick": 57510,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 234,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 958.4999999994569,
+          "event": 546,
+          "startedAt": 954.4999999994606,
+          "paid": 3.98482618121156,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 58291,
+        "endTick": 58448,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 240,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 974.133333332776,
+          "event": 560,
+          "startedAt": 971.5166666661117,
+          "paid": 2.601634288267174,
+          "effect": "material-detached"
+        }
+      }
+    ],
+    "firstPhysical": {
+      "t": 51565,
+      "endTick": 51812,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 201,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "at": 863.5333333328766,
+        "event": 471,
+        "startedAt": 859.4166666662137,
+        "paid": 4.114693984353425,
+        "effect": "material-detached"
+      }
+    },
+    "firstOpened": {
+      "t": 51565,
+      "endTick": 51812,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 201,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "at": 863.5333333328766,
+        "event": 471,
+        "startedAt": 859.4166666662137,
+        "paid": 4.114693984353425,
+        "effect": "material-detached"
+      }
+    },
+    "ownOut": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:743",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 473,
+        "started": 864.1999999995427,
+        "at": 866.9499999995402,
+        "paid": 2.742149581441964
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:748",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 560,
+        "started": 971.5166666661117,
+        "at": 974.133333332776,
+        "paid": 2.601634288267174
+      }
+    ],
+    "verifiedBody": [],
+    "finalBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "warm",
+      "energy": "low",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "drowsy",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "uncomfortable",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    }
+  },
+  "actualShadow": {
+    "steps": [
+      {
+        "t": 51405,
+        "endTick": 51570,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 200,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 859.499999999547,
+          "event": 467,
+          "startedAt": 856.7499999995495,
+          "paid": 2.742149581441964,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 53042,
+        "endTick": 53160,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 208,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "grasp",
+          "at": 885.9999999995229,
+          "event": 486,
+          "startedAt": 884.033333332858,
+          "paid": 1.9623014988561431,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 53200,
+        "endTick": 53447,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 209,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 890.7833333328518,
+          "event": 488,
+          "startedAt": 886.6666666661889,
+          "paid": 4.114693984353425,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 55696,
+        "endTick": 55855,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 225,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 930.9166666661487,
+          "event": 526,
+          "startedAt": 928.2666666661511,
+          "paid": 2.643874535094892,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 57904,
+        "endTick": 58147,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 239,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 969.1166666661139,
+          "event": 559,
+          "startedAt": 965.0666666661176,
+          "paid": 4.048137073356095,
+          "effect": "material-detached"
+        }
+      }
+    ],
+    "firstPhysical": {
+      "t": 51405,
+      "endTick": 51570,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 200,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "strike",
+        "at": 859.499999999547,
+        "event": 467,
+        "startedAt": 856.7499999995495,
+        "paid": 2.742149581441964,
+        "effect": "material-detached"
+      }
+    },
+    "firstOpened": {
+      "t": 53200,
+      "endTick": 53447,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 209,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "at": 890.7833333328518,
+        "event": 488,
+        "startedAt": 886.6666666661889,
+        "paid": 4.114693984353425,
+        "effect": "material-detached"
+      }
+    },
+    "ownOut": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:742",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 467,
+        "started": 856.7499999995495,
+        "at": 859.499999999547,
+        "paid": 2.742149581441964
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:745",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 526,
+        "started": 928.2666666661511,
+        "at": 930.9166666661487,
+        "paid": 2.643874535094892
+      }
+    ],
+    "verifiedBody": [],
+    "finalBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "warm",
+      "energy": "low",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "drowsy",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "uncomfortable",
+      "activity": "walking",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    }
+  },
+  "actualOrdinary": {
+    "steps": [
+      {
+        "t": 51267,
+        "endTick": 51432,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 198,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 857.199999999549,
+          "event": 463,
+          "startedAt": 854.4499999995516,
+          "paid": 2.742149581441964,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 52186,
+        "endTick": 52433,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 203,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 873.8833333328672,
+          "event": 476,
+          "startedAt": 869.7666666662043,
+          "paid": 4.114693984353425,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 54277,
+        "endTick": 54436,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 215,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 907.2666666661702,
+          "event": 502,
+          "startedAt": 904.6166666661726,
+          "paid": 2.643874535094892,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 55301,
+        "endTick": 55419,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 221,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "grasp",
+          "at": 923.6499999994886,
+          "event": 515,
+          "startedAt": 921.6833333328237,
+          "paid": 1.9623014988561431,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 55459,
+        "endTick": 55702,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 222,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 928.366666666151,
+          "event": 518,
+          "startedAt": 924.3166666661547,
+          "paid": 4.048137073356095,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 57425,
+        "endTick": 57665,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "sequence": 234,
+          "scene": "valley",
+          "target": "object:588",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 961.0833333327879,
+          "event": 548,
+          "startedAt": 957.0833333327915,
+          "paid": 3.98482618121156,
+          "effect": "material-detached"
+        }
+      }
+    ],
+    "firstPhysical": {
+      "t": 51267,
+      "endTick": 51432,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 198,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "strike",
+        "at": 857.199999999549,
+        "event": 463,
+        "startedAt": 854.4499999995516,
+        "paid": 2.742149581441964,
+        "effect": "material-detached"
+      }
+    },
+    "firstOpened": {
+      "t": 52186,
+      "endTick": 52433,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 203,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "at": 873.8833333328672,
+        "event": 476,
+        "startedAt": 869.7666666662043,
+        "paid": 4.114693984353425,
+        "effect": "material-detached"
+      }
+    },
+    "ownOut": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:742",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 463,
+        "started": 854.4499999995516,
+        "at": 857.199999999549,
+        "paid": 2.742149581441964
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:744",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 502,
+        "started": 904.6166666661726,
+        "at": 907.2666666661702,
+        "paid": 2.643874535094892
+      }
+    ],
+    "verifiedBody": [],
+    "finalBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "drowsy",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "settled",
+      "activity": "resting",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    }
+  },
+  "result": "observed-newly-available-positive"
+}

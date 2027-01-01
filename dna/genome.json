@@ -1392,6 +1392,31 @@
       "capabilities": [
         "own-pose-contrast"
       ]
+    },
+    {
+      "id": "prepared-inquiry-goal",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/prepared-inquiry-goal.mjs"
+      ],
+      "factory": "formPreparedInquiryGoal",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "maxSeconds": 60,
+        "maxAttempts": 2,
+        "minDistinct": 2,
+        "nearTie": 1.5
+      },
+      "capabilities": [
+        "prepared-inquiry-goal"
+      ]
     }
   ],
   "experimentalRuntime": {

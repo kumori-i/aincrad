@@ -208,3 +208,16 @@ and its first successful pull was 16.9s later than control; no conservative
 post-gate source-to-body benefit. Preparation is not enough: retain the
 agent's reason to act across consecutive decisions. No promotion to default
 or extra genome module. Full 61-module npm tests exited zero.
+
+[Prepared inquiry goal](../docs/research/bottom-up-2027-01-01-integrated-native-genome/prepared-inquiry-goal/RESULT.md):
+one actual native post-preparation goal-derived choice: 182 checks, 37
+exact preparation-only prefix and 37 exact pre-choice fields, exact
+portable replay. Aster selected grasp on original unfamiliar source
+rather than catch on released object, based on eight distinct personal
+motor successes. Paid visible failure; no remaining supported near-tie,
+goal retired; ordinary pull detached material 27.25s earlier than
+preparation-only and 10.35s earlier than ordinary pull, but first actual
+physical result was later than both controls. No target-to-body proof.
+62nd experimental genome module, 48 safeguards. Next preserve a
+still-valid purpose over temporary unavailability/no-work refusal rather
+than erasing it, without forced follow-through.

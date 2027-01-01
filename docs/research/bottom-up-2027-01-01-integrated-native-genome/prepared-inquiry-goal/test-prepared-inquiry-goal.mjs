@@ -1,0 +1,30 @@
+import a from 'node:assert/strict';import {formPreparedInquiryGoal,queryPreparedInquiryGoal,PREPARED_INQUIRY_RULES as R} from './prepared-inquiry-goal.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},target='u',cue='unknown',released='item',held=['a','b','c',released],action={type:'release',targetId:released},path=(openedMotor)=>({index:2,target:released,motor:'release',after:3,transitionTargets:2,readinessMatched:2,openedMotor});
+const offer={scope:s,t:100,actual:action,offer:{reason:'eligible',authority:false,index:2,target:{id:target,cue},choice:{action},held:held.map(id=>({id})),paths:[path('grasp'),path('pull'),path('catch')]}};
+const proof={...s,motor:'release',released,verified:true,event:7,completedTick:160,startedAt:10,completedAt:11,paid:1,before:held},obs={...s,t:170,at:11.2,target,cue,need:'hunger',needActive:true,present:true,inventory:held.slice(0,3),baseCue:'released-cue'};
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++;},ok=x=>{a.ok(x);checks++;};
+const form=(o=offer,p=proof,v=obs,scope=s)=>formPreparedInquiryGoal(scope,o,p,v);
+const g=form();ok(g);eq(g.motors,['grasp','pull','catch']);eq(g.authority,false);eq(g.preparedEvent,7);
+for(const p of [{...proof,verified:false},{...proof,actor:'B'},{...proof,epoch:1},{...proof,completedTick:99},{...proof,paid:0},{...proof,paid:2},{...proof,released:'other'},{...proof,event:0},{...proof,before:['a','b',released,'d']}])eq(form(offer,p),null);
+for(const o of [{...obs,needActive:false},{...obs,present:false},{...obs,cue:'changed'},{...obs,target:'other'},{...obs,inventory:held},{...obs,inventory:['a','c','d']},{...obs,t:160},{...obs,at:71.1},{...obs,scene:'other'}])eq(form(offer,proof,o),null);
+eq(form({...offer,actual:{type:'release',targetId:'other'}}),null);eq(form({...offer,offer:{...offer.offer,paths:[{...path('grasp'),transitionTargets:1}]}}),null);
+const menu={selected:0,sequence:-1,freeHand:-1,choices:[{action:{type:'catch',targetId:released},score:10},{action:{type:'grasp',targetId:target},score:9.9},{action:{type:'pull',targetId:target},score:9.7},{action:{type:'catch',targetId:target},score:9.6}]};
+const record=(sequence,motor,effect,t,id,extra={})=>({...s,sequence,event:sequence,target:id,cue:'other',motor,at:t,paid:1,effect,...extra}),physical=[record(1,'grasp','custody-acquired',1,'x'),record(2,'grasp','custody-acquired',2,'y'),record(3,'pull','material-detached',3,'z'),record(4,'pull','material-detached',4,'q'),record(5,'pull','observed-nondetachment',5,'r')];
+// Reconstruct independent distinct-target categorical predictions exactly.
+function model(rs){return {predict(q){const m=rs.filter(x=>x.actor===q.actor&&x.session===q.session&&x.epoch===q.epoch&&x.scene===q.scene&&x.target!==q.target&&x.motor===q.motor&&x.at<q.at&&x.sequence<q.sequence),dist=x=>[...new Map(x.map(r=>[r.target,r])).values()],sp=dist(m.filter(r=>r.cue===q.cue)),ot=dist(m.filter(r=>r.cue!==q.cue&&!sp.some(x=>x.target===r.target))),labels=['material-detached','custody-acquired','observed-nondetachment'],prior=labels.map(k=>(1+ot.filter(x=>x.effect===k).length)/(3+ot.length));const p=sp.length?labels.map((k,i)=>(sp.filter(x=>x.effect===k).length+3*prior[i])/(sp.length+3)):prior;return {hierarchical:{probabilities:p,specificCount:sp.length,otherCount:ot.length,specificEvents:sp.map(x=>x.event),otherEvents:ot.map(x=>x.event)}};}};}
+const query=(o=obs,m=menu,attempts=[],rs=physical,g0=g,md=model(rs),scope=s)=>queryPreparedInquiryGoal(scope,g0,o,m,attempts,rs,md);
+let q=query();eq(q.reason,'eligible');eq(q.choice.action.type,'grasp');eq(q.options.map(x=>x.choice.action.type),['grasp','pull']);eq(q.authority,false);
+eq(query({...obs,needActive:false}).reason,'purpose-or-state-changed');eq(query({...obs,present:false}).reason,'purpose-or-state-changed');eq(query({...obs,inventory:held}).reason,'purpose-or-state-changed');eq(query({...obs,at:72,t:400}).reason,'scope-or-expired');eq(query({...obs,actor:'B'}).reason,'scope-or-expired');eq(query(obs,{...menu,sequence:0}).reason,'protected-menu');eq(query(obs,{...menu,freeHand:0}).reason,'protected-menu');
+eq(query(obs,menu,[],[]).reason,'no-supported-near-tie');eq(query(obs,menu,[],physical.filter(x=>x.motor!=='grasp'&&x.motor!=='pull')).reason,'no-supported-near-tie');
+eq(query(obs,{...menu,choices:menu.choices.map((c,i)=>({...c,score:i===0?10:7}))}).reason,'no-supported-near-tie');
+eq(query(obs,menu,[],physical.map(x=>({...x,actor:'B'}))).reason,'no-supported-near-tie');
+eq(query(obs,menu,[],physical,g,{predict:()=>({hierarchical:{probabilities:[1,0,0],specificCount:0,otherCount:0,specificEvents:[],otherEvents:[]}})}).reason,'no-supported-near-tie');
+const fail=record(6,'grasp','observed-nondetachment',13,target,{cue}),attempt={...s,t:170,at:13,target,motor:'grasp',event:6,effect:'observed-nondetachment'},later={...obs,t:280,at:13.5};
+q=query(later,menu,[attempt],[...physical,fail]);eq(q.reason,'eligible');eq(q.choice.action.type,'pull');
+eq(query(later,menu,[attempt],physical).reason,'attempt-proof-missing');
+eq(query(later,menu,[{...attempt,actor:'B'}],[...physical,fail]).reason,'interruption-or-unverified-result');
+eq(query(later,menu,[{...attempt,effect:'custody-acquired'}],[...physical,fail]).reason,'physical-purpose-achieved');
+eq(query({...later,t:450,at:16},menu,[attempt,{...attempt,t:290,at:15,motor:'pull',event:7}],[...physical,fail]).reason,'attempt-budget');
+eq(query(obs,{...menu,choices:[menu.choices[1],menu.choices[2]]}).reason,'native-already-supported');
+const knownBase=[...physical,record(6,'catch','custody-acquired',6,'x',{cue:'released-cue'})];eq(query(obs,menu,[],knownBase).reason,'preserve-known-incumbent');
+console.log(checks+' prepared inquiry goal safeguards passed');

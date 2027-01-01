@@ -1545,4 +1545,21 @@ replay node capacity-run.mjs 0 admission-withheld resource-gradient 1440 shadow 
 replay node audit-capacity-causal.mjs resource-gradient-capacity-shadow-0.json resource-gradient-capacity-active-0.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" capacity-causal-results.json
 replay cmp capacity-causal-results.json "$capacity/capacity-causal-results.json"
 
+prepared="$integrated/prepared-inquiry-goal"
+(cd "$prepared";sha256sum -c prepared-freeze.sha256;sha256sum -c results.sha256)
+mkdir -p "$lab/prepared-inquiry-v1/fresh"
+cd "$lab/prepared-inquiry-v1/fresh"
+cp "$lab/capacity-v1/fresh/"*.mjs "$lab/capacity-v1/fresh/"*panel.json .
+cp -aL "$lab/capacity-v1/fresh/source" source
+sha256sum -c "$prepared/prepared-host-before.sha256"
+patch --batch --fuzz=0 -p0 < "$prepared/prepared-host.patch"
+sha256sum -c "$prepared/prepared-host-after.sha256"
+cp "$prepared/"*.mjs .
+cmp prepared-inquiry-goal.mjs "$repo/dna/experimental/prepared-inquiry-goal.mjs"
+node test-prepared-inquiry-goal.mjs
+replay node prepared-inquiry-run.mjs 0 admission-withheld resource-gradient 1140 shadow on active shadow
+replay node prepared-inquiry-run.mjs 0 admission-withheld resource-gradient 1140 shadow on active active
+replay node audit-prepared-inquiry.mjs resource-gradient-prepared-shadow-0.json resource-gradient-prepared-active-0.json "$lab/capacity-v1/fresh/resource-gradient-capacity-active-0.json" "$lab/capacity-v1/fresh/resource-gradient-capacity-shadow-0.json" prepared-inquiry-results.json
+replay cmp prepared-inquiry-results.json "$prepared/prepared-inquiry-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
