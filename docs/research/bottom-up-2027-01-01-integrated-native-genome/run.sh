@@ -978,6 +978,15 @@ replay cmp active-results.json "$compositionLive/active-results.json"
 cmp fresh/composition.mjs "$repo/dna/experimental/material-composition.mjs"
 node "$repo/dna/tests/material-composition.mjs"
 
+localContext="$integrated/local-material-context"
+mkdir "$lab/native-local-material-context"
+cd "$lab/native-local-material-context"
+ln -s ../native-repeated-source/fresh/peer-cue.mjs peer-cue.mjs
+cp "$localContext/"{PROTOCOL.md,audit-context.mjs,freeze.sha256} .
+sha256sum -c freeze.sha256
+replay node audit-context.mjs
+replay cmp ordinary-context-results.json "$localContext/ordinary-context-results.json"
+
 mature="$integrated/mature-ecology"
 mkdir "$lab/native-mature-ecology"
 cd "$lab/native-mature-ecology"

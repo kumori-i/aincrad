@@ -30,8 +30,8 @@ experimental numerical regulation, not evidence of subjective
 emotion. No world labels or other actors' acquired memory should
 be copied into an individual.
 
-The previous 50-module research package and 60 capability records passed
-the full test suite with exact historical parity ([verification](verification-50-2027-01-01.txt)). A clean source-only reconstruction of 39 lab directories passed 1,761 checksum checks (January 1 04:02 UTC) after restoring the originally frozen compact directed-social audit; both compact result files reproduced exactly.
+The current 51-module research package and 61 capability records passed
+the full test suite with exact historical parity ([verification](verification-51-2027-01-01.txt)). A clean source-only reconstruction of 39 lab directories passed 1,761 checksum checks (January 1 04:02 UTC) after restoring the originally frozen compact directed-social audit; both compact result files reproduced exactly.
 This is a structured experience/association architecture, not a
 trained neural network or completed general intelligence.
 
@@ -39,7 +39,7 @@ trained neural network or completed general intelligence.
 
 The current genome is 51 modules and 61 capability records; the
 new tentative source helper, interrupted lineage and pending episode memory passed
-targeted tests, full 50-module regression and actual adapter checks. New module51 is targeted-tested; full newer suite pending. [Cross-path material composition](../docs/research/bottom-up-2027-01-01-integrated-native-genome/composition-live/RESULT.md) caused an earlier sample and genuine body relief by 23.65s on one previously unlearned source path, using separate prior material experience and actual acquisition. The outstanding distinction is extending transfer across
+targeted tests, full 51-module regression and actual adapter checks. [Cross-path material composition](../docs/research/bottom-up-2027-01-01-integrated-native-genome/composition-live/RESULT.md) caused an earlier sample and genuine body relief by 23.65s on one previously unlearned source path, using separate prior material experience and actual acquisition. The outstanding distinction is extending transfer across
 different appearances and composing longer useful plans without
 being told the plan. [Interrupted material ancestry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/material-lineage/RESULT.md)
 retained actual earlier source proof through five sampled-visible

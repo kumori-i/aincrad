@@ -202,6 +202,11 @@ raw parity hashes and all then-new portable module guards. New
     path, five intervening same-object attempts avoided. Genome
     module51 portable exact helper; both ultimately learned.
 
+35. [Ordinary local material context](local-material-context/RESULT.md):
+    51 current held-material odor observations with actual own body
+    feedback across four independent ordinary lives; zero matching
+    visual/differing odor prior contrasts. No sensory value label.
+
 **Next**: [natural environmental maturity](mature-ecology/PROTOCOL.md),
 a fixed independently seeded aged world before human decisions
 to expose natural bodily consequence diversity. No learned food

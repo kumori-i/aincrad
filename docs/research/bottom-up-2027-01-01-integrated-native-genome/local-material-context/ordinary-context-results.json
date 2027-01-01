@@ -1,0 +1,147 @@
+{
+  "checks": 55,
+  "results": [
+    {
+      "file": "../native-seeded-long/fresh/seeded-long-0.json",
+      "counts": {
+        "sample-completions": 81,
+        "no-exact-sample-menu": 50,
+        "no-qualified-later-feedback": 11,
+        "unqualified-sample": 6
+      },
+      "qualified": 14,
+      "contextCounts": {
+        "[\"[\\\"long narrow blades\\\",\\\"green\\\",\\\"fibrous\\\"]\",\"fresh green\"]": {
+          "samples": 9,
+          "outcomes": {
+            "water relief": 9
+          }
+        },
+        "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"sweet\"]": {
+          "samples": 2,
+          "outcomes": {
+            "sustained": 2,
+            "water relief": 2
+          }
+        },
+        "[\"[\\\"irregular\\\",\\\"dark red\\\",\\\"soft and fibrous\\\"]\",\"strong\"]": {
+          "samples": 1,
+          "outcomes": {
+            "sustained": 1,
+            "water relief": 1
+          }
+        },
+        "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"faintly sweet\"]": {
+          "samples": 2,
+          "outcomes": {
+            "sustained": 2,
+            "water relief": 2
+          }
+        }
+      },
+      "contrasts": [],
+      "recordsHash": "caf71cf4588fadb420c14071360125a2d570e1bbb351454a1fb6b3eed68675c7"
+    },
+    {
+      "file": "../native-seeded-habitat/fresh/seeded-admission-withheld-1.json",
+      "counts": {
+        "sample-completions": 52,
+        "no-qualified-later-feedback": 8,
+        "no-exact-sample-menu": 32,
+        "unqualified-sample": 2
+      },
+      "qualified": 10,
+      "contextCounts": {
+        "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"sweet\"]": {
+          "samples": 3,
+          "outcomes": {
+            "sustained": 3,
+            "water relief": 3
+          }
+        },
+        "[\"[\\\"long narrow blades\\\",\\\"green\\\",\\\"fibrous\\\"]\",\"fresh green\"]": {
+          "samples": 5,
+          "outcomes": {
+            "water relief": 5
+          }
+        },
+        "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"faintly sweet\"]": {
+          "samples": 2,
+          "outcomes": {
+            "sustained": 2,
+            "water relief": 2
+          }
+        }
+      },
+      "contrasts": [],
+      "recordsHash": "9f3ad58f24f377f13bb4500ed54c0749471437acefe7daf7522865b93f5bd451"
+    },
+    {
+      "file": "../native-repeated-source/fresh/repeated-admission-withheld-0.json",
+      "counts": {
+        "sample-completions": 86,
+        "no-qualified-later-feedback": 16,
+        "no-exact-sample-menu": 55,
+        "unqualified-sample": 2
+      },
+      "qualified": 13,
+      "contextCounts": {
+        "[\"[\\\"long narrow blades\\\",\\\"green\\\",\\\"fibrous\\\"]\",\"fresh green\"]": {
+          "samples": 8,
+          "outcomes": {
+            "water relief": 8
+          }
+        },
+        "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"sweet\"]": {
+          "samples": 3,
+          "outcomes": {
+            "sustained": 3,
+            "water relief": 3
+          }
+        },
+        "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"faintly sweet\"]": {
+          "samples": 2,
+          "outcomes": {
+            "sustained": 2,
+            "water relief": 2
+          }
+        }
+      },
+      "contrasts": [],
+      "recordsHash": "a0a5d70cb581282846a982f90bce10a12ad02ee88d65c1bce60c6aaaacbe6bb1"
+    },
+    {
+      "file": "../native-repeated-source/fresh/repeated-admission-withheld-1.json",
+      "counts": {
+        "sample-completions": 54,
+        "no-qualified-later-feedback": 13,
+        "no-exact-sample-menu": 27
+      },
+      "qualified": 14,
+      "contextCounts": {
+        "[\"[\\\"long narrow blades\\\",\\\"green\\\",\\\"fibrous\\\"]\",\"fresh green\"]": {
+          "samples": 8,
+          "outcomes": {
+            "water relief": 8
+          }
+        },
+        "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"sweet\"]": {
+          "samples": 1,
+          "outcomes": {
+            "sustained": 1,
+            "water relief": 1
+          }
+        },
+        "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"faintly sweet\"]": {
+          "samples": 5,
+          "outcomes": {
+            "sustained": 5,
+            "water relief": 5
+          }
+        }
+      },
+      "contrasts": [],
+      "recordsHash": "22301ea1c6cd55066ab13c47857515a4838092a14e89af3f68ac5897889a1bee"
+    }
+  ]
+}
