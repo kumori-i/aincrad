@@ -1,0 +1,325 @@
+{
+  "checks": 18,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74201,
+      "passiveCandidateCount": 6,
+      "eligible": 5,
+      "gates": [
+        {
+          "actor": "aster",
+          "t": 51267,
+          "at": 854.4499999995516,
+          "target": {
+            "id": "object:588",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]"
+          },
+          "reason": "eligible",
+          "choice": {
+            "type": "release",
+            "targetId": "object:740"
+          },
+          "paths": [
+            {
+              "index": 3,
+              "target": "object:740",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                51,
+                78,
+                133,
+                154,
+                192,
+                224,
+                238,
+                246,
+                372,
+                391,
+                420
+              ],
+              "transitionTargets": 9,
+              "readinessMatched": 2,
+              "openedMotor": "grasp"
+            },
+            {
+              "index": 3,
+              "target": "object:740",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                51,
+                78,
+                133,
+                154,
+                192,
+                224,
+                238,
+                246,
+                372,
+                391,
+                420
+              ],
+              "transitionTargets": 9,
+              "readinessMatched": 2,
+              "openedMotor": "pull"
+            },
+            {
+              "index": 3,
+              "target": "object:740",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                51,
+                78,
+                133,
+                154,
+                192,
+                224,
+                238,
+                246,
+                372,
+                391,
+                420
+              ],
+              "transitionTargets": 9,
+              "readinessMatched": 2,
+              "openedMotor": "catch"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 51583,
+          "at": 859.7166666662134,
+          "target": {
+            "id": "object:742",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]"
+          },
+          "reason": "eligible",
+          "choice": {
+            "type": "release",
+            "targetId": "object:739"
+          },
+          "paths": [
+            {
+              "index": 2,
+              "target": "object:739",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                420,
+                439
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "grasp"
+            },
+            {
+              "index": 2,
+              "target": "object:739",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                420,
+                439
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "pull"
+            },
+            {
+              "index": 2,
+              "target": "object:739",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                420,
+                439
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "catch"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 51786,
+          "at": 863.0999999995437,
+          "target": {
+            "id": "object:742",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]"
+          },
+          "reason": "eligible",
+          "choice": {
+            "type": "release",
+            "targetId": "object:739"
+          },
+          "paths": [
+            {
+              "index": 8,
+              "target": "object:739",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                420,
+                439
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "grasp"
+            },
+            {
+              "index": 8,
+              "target": "object:739",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                420,
+                439
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "pull"
+            },
+            {
+              "index": 8,
+              "target": "object:739",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                420,
+                439
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "catch"
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "t": 61191,
+          "at": 1019.8499999994011,
+          "target": {
+            "id": "object:654",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]"
+          },
+          "reason": "no-learned-preparation"
+        },
+        {
+          "actor": "mira",
+          "t": 68819,
+          "at": 1146.983333332619,
+          "target": {
+            "id": "object:752",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]"
+          },
+          "reason": "eligible",
+          "choice": {
+            "type": "release",
+            "targetId": "object:750"
+          },
+          "paths": [
+            {
+              "index": 3,
+              "target": "object:750",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                16,
+                101,
+                125,
+                167,
+                183,
+                232,
+                248,
+                271,
+                384,
+                518,
+                549,
+                632
+              ],
+              "transitionTargets": 10,
+              "readinessMatched": 3,
+              "openedMotor": "pull"
+            },
+            {
+              "index": 3,
+              "target": "object:750",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                16,
+                101,
+                125,
+                167,
+                183,
+                232,
+                248,
+                271,
+                384,
+                518,
+                549,
+                632
+              ],
+              "transitionTargets": 10,
+              "readinessMatched": 2,
+              "openedMotor": "catch"
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "t": 69380,
+          "at": 1156.3333333326104,
+          "target": {
+            "id": "object:751",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]"
+          },
+          "reason": "eligible",
+          "choice": {
+            "type": "release",
+            "targetId": "object:747"
+          },
+          "paths": [
+            {
+              "index": 7,
+              "target": "object:747",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                623,
+                632
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 3,
+              "openedMotor": "pull"
+            },
+            {
+              "index": 7,
+              "target": "object:747",
+              "motor": "release",
+              "after": 3,
+              "transitionEvents": [
+                623,
+                632
+              ],
+              "transitionTargets": 2,
+              "readinessMatched": 2,
+              "openedMotor": "catch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74202,
+      "passiveCandidateCount": 0,
+      "eligible": 0,
+      "gates": []
+    }
+  ]
+}

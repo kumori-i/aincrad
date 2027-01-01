@@ -738,3 +738,22 @@ occupied by cues whose personal earlier sampled effects did not resolve
 hunger, unknown exposed target, actual offered release. Next test
 first qualifying bounded capacity preparation, not food-specific cues,
 protected care/sequence preserved, no manufactured opportunity.
+
+Matched single-preparation trial 74201 (1440s x2) complete: first
+prospective gate 854.45s Aster, nine distinct prior transition targets,
+two prior contrast targets. Actual paid release at855.4167 followed by
+exact 4→3 occupied slots and new offers for grasp/pull/catch on same
+visible source. Shadow valid paid strike kept four occupied and none
+of those offered at next menu. 193 checks,37 exact shadow prefix and37
+exact pre-choice fields. But he immediately tried catching released
+material (fish_unavailable) and only later pulled the initial source
+at890.7833 vs control873.8833; no certified downstream own body relief,
+both content at end. Good causality for preparation, negative evidence
+for isolated preparation as a complete goal. Next retain *reason*
+for preparation over the next bounded natural decision using prior own
+motor and availability evidence, not prescribed action/target or food;
+compare three matched arms (ordinary, preparation only, bounded goal).
+Do not claim offered catch is executable. Social failure diagnostic:
+one actual delay274.18 outside own learned range, other source not
+witnessed despite in-range; no action rank from guessed source. All
+61-module npm test suite passed.

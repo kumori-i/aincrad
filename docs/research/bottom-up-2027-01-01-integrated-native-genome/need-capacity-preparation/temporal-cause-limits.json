@@ -1,0 +1,111 @@
+{
+  "seed": 74202,
+  "results": [
+    {
+      "at": 290.75000000006423,
+      "actor": "aster",
+      "peer": "mira",
+      "guessCorrect": true,
+      "actualEffect": "sustained",
+      "actualDelay": 33.1666666666365,
+      "actualOffset": 33.1666666666365,
+      "priorRanges": {
+        "sustained": {
+          "distinctTargets": 2,
+          "n": 2,
+          "low": 33.16666666667075,
+          "high": 45.48333333336953
+        },
+        "water relief": {
+          "distinctTargets": 2,
+          "n": 2,
+          "low": 39.38333333333176,
+          "high": 49.41666666670599
+        }
+      },
+      "proposedRange": [
+        29.234166666668735,
+        49.415833333371545
+      ],
+      "inside": true,
+      "actualSourceVisibleWitness": true,
+      "coverage": {
+        "expected": 81,
+        "visible": 81,
+        "complete": true
+      },
+      "diagnostic": null
+    },
+    {
+      "at": 333.0000000000258,
+      "actor": "aster",
+      "peer": "mira",
+      "guessCorrect": false,
+      "actualEffect": "water relief",
+      "actualDelay": 274.1833333333614,
+      "actualOffset": 274.41666666669454,
+      "priorRanges": {
+        "sustained": {
+          "distinctTargets": 4,
+          "n": 4,
+          "low": 33.16666666667075,
+          "high": 45.48333333336953
+        },
+        "water relief": {
+          "distinctTargets": 4,
+          "n": 4,
+          "low": 39.38333333333176,
+          "high": 49.41666666670599
+        }
+      },
+      "proposedRange": [
+        28.618333333341553,
+        50.031666666698726
+      ],
+      "inside": false,
+      "actualSourceVisibleWitness": true,
+      "coverage": {
+        "expected": 86,
+        "visible": 86,
+        "complete": true
+      },
+      "diagnostic": "outside-personal-observed-delay-range"
+    },
+    {
+      "at": 1328.99999999912,
+      "actor": "mira",
+      "peer": "aster",
+      "guessCorrect": false,
+      "actualEffect": "sustained",
+      "actualDelay": 198.94999999981906,
+      "actualOffset": 198.9666666664857,
+      "priorRanges": {
+        "sustained": {
+          "distinctTargets": 10,
+          "n": 21,
+          "low": 33.1666666666365,
+          "high": 198.94999999981917
+        },
+        "water relief": {
+          "distinctTargets": 13,
+          "n": 18,
+          "low": 39.383333333297514,
+          "high": 274.1833333333614
+        }
+      },
+      "proposedRange": [
+        21.560833333313724,
+        285.7891666666842
+      ],
+      "inside": true,
+      "actualSourceVisibleWitness": false,
+      "coverage": {
+        "expected": 1057,
+        "visible": 168,
+        "complete": false
+      },
+      "diagnostic": "in-range-unseen-actual-source"
+    }
+  ],
+  "conclusion": "Temporal uniqueness is not causal identity. A broad visible body-relief category permits unobserved effect delays, and source visibility can be incomplete. No timing retuning or action authority."
+}

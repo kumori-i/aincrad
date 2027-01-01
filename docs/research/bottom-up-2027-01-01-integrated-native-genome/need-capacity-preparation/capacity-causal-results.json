@@ -1,0 +1,1350 @@
+{
+  "checks": 193,
+  "shadowPrefixFields": 37,
+  "shadowPrefixHash": "f754cd5ee7f8d2810f91449a5f85b2ff642a6fabea3fe393fab2372a8ad9c9cf",
+  "seed": 74201,
+  "seconds": 1439.999999999019,
+  "preChoiceFields": 37,
+  "preChoiceHash": "bbdcd992385b1f41a12760cdd7fb3911425887ef8a08969bfb98fe41c0fb4c5c",
+  "gate": {
+    "t": 51267,
+    "at": 854.4499999995516,
+    "actor": "aster",
+    "source": "object:588",
+    "body": {
+      "hunger": "hungry",
+      "thirst": "quenched",
+      "thermal": "hot",
+      "energy": "low",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "uncomfortable",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "none"
+    },
+    "choice": {
+      "type": "release",
+      "targetId": "object:740"
+    },
+    "control": {
+      "type": "strike",
+      "targetId": "object:588"
+    },
+    "offer": {
+      "reason": "eligible",
+      "index": 3,
+      "choice": {
+        "index": 3,
+        "action": {
+          "type": "release",
+          "targetId": "object:740"
+        },
+        "score": 4.19067880990915,
+        "origin": null
+      },
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:588"
+        },
+        "score": 9.579234468284994,
+        "origin": null
+      },
+      "target": {
+        "id": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]"
+      },
+      "held": [
+        {
+          "id": "object:739",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "evidence": [
+            {
+              "target": "object:720",
+              "at": 283.70000000007065,
+              "recognitionEvent": 186,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:728",
+              "at": 481.7833333332238,
+              "recognitionEvent": 290,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:732",
+              "at": 582.9499999997985,
+              "recognitionEvent": 344,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:720",
+              "at": 624.4333333330941,
+              "recognitionEvent": 346,
+              "effect": "water relief"
+            }
+          ]
+        },
+        {
+          "id": "object:738",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "evidence": [
+            {
+              "target": "object:720",
+              "at": 283.70000000007065,
+              "recognitionEvent": 186,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:728",
+              "at": 481.7833333332238,
+              "recognitionEvent": 290,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:732",
+              "at": 582.9499999997985,
+              "recognitionEvent": 344,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:720",
+              "at": 624.4333333330941,
+              "recognitionEvent": 346,
+              "effect": "water relief"
+            }
+          ]
+        },
+        {
+          "id": "object:741",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "evidence": [
+            {
+              "target": "object:720",
+              "at": 283.70000000007065,
+              "recognitionEvent": 186,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:728",
+              "at": 481.7833333332238,
+              "recognitionEvent": 290,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:732",
+              "at": 582.9499999997985,
+              "recognitionEvent": 344,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:720",
+              "at": 624.4333333330941,
+              "recognitionEvent": 346,
+              "effect": "water relief"
+            }
+          ]
+        },
+        {
+          "id": "object:740",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "evidence": [
+            {
+              "target": "object:720",
+              "at": 283.70000000007065,
+              "recognitionEvent": 186,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:728",
+              "at": 481.7833333332238,
+              "recognitionEvent": 290,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:732",
+              "at": 582.9499999997985,
+              "recognitionEvent": 344,
+              "effect": "water relief"
+            },
+            {
+              "target": "object:720",
+              "at": 624.4333333330941,
+              "recognitionEvent": 346,
+              "effect": "water relief"
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "grasp"
+        },
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "pull"
+        },
+        {
+          "index": 3,
+          "target": "object:740",
+          "motor": "release",
+          "after": 3,
+          "transitionEvents": [
+            51,
+            78,
+            133,
+            154,
+            192,
+            224,
+            238,
+            246,
+            372,
+            391,
+            420
+          ],
+          "transitionTargets": 9,
+          "readinessMatched": 2,
+          "openedMotor": "catch"
+        }
+      ],
+      "authority": false
+    }
+  },
+  "release": {
+    "token": {
+      "session": "capture-1",
+      "actor": "aster",
+      "epoch": 0,
+      "sequence": 198
+    },
+    "t": 51325,
+    "result": {
+      "ok": true,
+      "code": "object_released",
+      "durationSeconds": 0.9563582834907743
+    },
+    "at": 855.4166666662173,
+    "event": 463
+  },
+  "control": {
+    "token": {
+      "session": "capture-1",
+      "actor": "aster",
+      "epoch": 0,
+      "sequence": 198
+    },
+    "t": 51432,
+    "result": {
+      "ok": true,
+      "code": "piece_displaced",
+      "durationSeconds": 2.742149581441964,
+      "resultObjectId": "object:742"
+    },
+    "at": 857.199999999549,
+    "event": 463
+  },
+  "exactCapacity": true,
+  "actualOpened": [
+    "grasp",
+    "pull",
+    "catch"
+  ],
+  "controlBlocked": true,
+  "activeAfter": {
+    "next": {
+      "t": 51365,
+      "at": 856.0833333328834,
+      "inventory": [
+        "object:739",
+        "object:738",
+        "object:741"
+      ],
+      "visible": true,
+      "opened": [
+        "grasp",
+        "pull",
+        "catch"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:740"
+      },
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 199
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "catch",
+          "targetId": "object:740"
+        },
+        "result": {
+          "ok": false,
+          "code": "fish_unavailable"
+        },
+        "eventId": 465,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -7039.997416161908,
+            "y": 3362.5422079890373
+          },
+          "at": 856.0833333328834,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 596
+      }
+    },
+    "intervening": [],
+    "steps": [
+      {
+        "t": 51405,
+        "at": 856.7499999995495,
+        "action": {
+          "type": "strike",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 200
+          },
+          "t": 51570,
+          "result": {
+            "ok": true,
+            "code": "piece_displaced",
+            "durationSeconds": 2.742149581441964,
+            "resultObjectId": "object:742"
+          },
+          "at": 859.499999999547,
+          "event": 467
+        }
+      },
+      {
+        "t": 53042,
+        "at": 884.033333332858,
+        "action": {
+          "type": "grasp",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 208
+          },
+          "t": 53160,
+          "result": {
+            "ok": false,
+            "code": "object_still_attached",
+            "durationSeconds": 1.9623014988561431
+          },
+          "at": 885.9999999995229,
+          "event": 486
+        }
+      },
+      {
+        "t": 53200,
+        "at": 886.6666666661889,
+        "action": {
+          "type": "pull",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 209
+          },
+          "t": 53447,
+          "result": {
+            "ok": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.114693984353425,
+            "materialId": "object:743"
+          },
+          "at": 890.7833333328518,
+          "event": 488
+        }
+      },
+      {
+        "t": 54234,
+        "at": 903.8999999995066,
+        "action": {
+          "type": "catch",
+          "targetId": "object:588"
+        },
+        "paid": null
+      },
+      {
+        "t": 54626,
+        "at": 910.433333332834,
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 218
+          },
+          "t": 54696,
+          "result": {
+            "ok": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.161920858799662
+          },
+          "at": 911.5999999994996,
+          "event": 509
+        }
+      },
+      {
+        "t": 55696,
+        "at": 928.2666666661511,
+        "action": {
+          "type": "strike",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 225
+          },
+          "t": 55855,
+          "result": {
+            "ok": true,
+            "code": "piece_displaced",
+            "durationSeconds": 2.643874535094892,
+            "resultObjectId": "object:745"
+          },
+          "at": 930.9166666661487,
+          "event": 526
+        }
+      },
+      {
+        "t": 57904,
+        "at": 965.0666666661176,
+        "action": {
+          "type": "pull",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 239
+          },
+          "t": 58147,
+          "result": {
+            "ok": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.048137073356095,
+            "materialId": "object:747"
+          },
+          "at": 969.1166666661139,
+          "event": 559
+        }
+      }
+    ],
+    "origins": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:742",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 467,
+        "started": 856.7499999995495,
+        "at": 859.499999999547,
+        "paid": 2.742149581441964
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:745",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 526,
+        "started": 928.2666666661511,
+        "at": 930.9166666661487,
+        "paid": 2.643874535094892
+      }
+    ],
+    "actualBody": [],
+    "allBody": [
+      {
+        "t": 51749,
+        "feedback": {
+          "id": "feedback:36",
+          "ingestionId": "ingestion:15",
+          "at": 862.4833333328776,
+          "objectId": "object:728",
+          "actionId": 211,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 53648,
+        "feedback": {
+          "id": "feedback:37",
+          "ingestionId": "ingestion:17",
+          "at": 894.1333333328488,
+          "objectId": "object:731",
+          "actionId": 232,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 55423,
+        "feedback": {
+          "id": "feedback:43",
+          "ingestionId": "ingestion:18",
+          "at": 923.7166666661552,
+          "objectId": "object:732",
+          "actionId": 256,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 55783,
+        "feedback": {
+          "id": "feedback:44",
+          "ingestionId": "ingestion:28",
+          "at": 929.7166666661498,
+          "objectId": "object:738",
+          "actionId": 351,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 56687,
+        "feedback": {
+          "id": "feedback:45",
+          "ingestionId": "ingestion:38",
+          "at": 944.7833333328027,
+          "objectId": "object:743",
+          "actionId": 495,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 56923,
+        "feedback": {
+          "id": "feedback:46",
+          "ingestionId": "ingestion:38",
+          "at": 948.7166666661325,
+          "objectId": "object:743",
+          "actionId": 495,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 57549,
+        "feedback": {
+          "id": "feedback:49",
+          "ingestionId": "ingestion:30",
+          "at": 959.1499999994563,
+          "objectId": "object:739",
+          "actionId": 378,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 57966,
+        "feedback": {
+          "id": "feedback:51",
+          "ingestionId": "ingestion:42",
+          "at": 966.09999999945,
+          "objectId": "object:742",
+          "actionId": 515,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 58202,
+        "feedback": {
+          "id": "feedback:52",
+          "ingestionId": "ingestion:42",
+          "at": 970.0333333327798,
+          "objectId": "object:742",
+          "actionId": 515,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 58963,
+        "feedback": {
+          "id": "feedback:55",
+          "ingestionId": "ingestion:31",
+          "at": 982.7166666661016,
+          "objectId": "object:740",
+          "actionId": 393,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59654,
+        "feedback": {
+          "id": "feedback:56",
+          "ingestionId": "ingestion:47",
+          "at": 994.2333333327578,
+          "objectId": "object:743",
+          "actionId": 542,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59890,
+        "feedback": {
+          "id": "feedback:58",
+          "ingestionId": "ingestion:47",
+          "at": 998.1666666660875,
+          "objectId": "object:743",
+          "actionId": 542,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 60191,
+        "feedback": {
+          "id": "feedback:61",
+          "ingestionId": "ingestion:48",
+          "at": 1003.1833333327496,
+          "objectId": "object:745",
+          "actionId": 548,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 60427,
+        "feedback": {
+          "id": "feedback:63",
+          "ingestionId": "ingestion:48",
+          "at": 1007.1166666660794,
+          "objectId": "object:745",
+          "actionId": 548,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 61025,
+        "feedback": {
+          "id": "feedback:65",
+          "ingestionId": "ingestion:34",
+          "at": 1017.083333332737,
+          "objectId": "object:741",
+          "actionId": 424,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 61060,
+        "feedback": {
+          "id": "feedback:66",
+          "ingestionId": "ingestion:53",
+          "at": 1017.6666666660698,
+          "objectId": "object:742",
+          "actionId": 562,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 61243,
+        "feedback": {
+          "id": "feedback:67",
+          "ingestionId": "ingestion:54",
+          "at": 1020.716666666067,
+          "objectId": "object:747",
+          "actionId": 564,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 61296,
+        "feedback": {
+          "id": "feedback:68",
+          "ingestionId": "ingestion:53",
+          "at": 1021.5999999993995,
+          "objectId": "object:742",
+          "actionId": 562,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 61479,
+        "feedback": {
+          "id": "feedback:70",
+          "ingestionId": "ingestion:54",
+          "at": 1024.6499999993969,
+          "objectId": "object:747",
+          "actionId": 564,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      }
+    ],
+    "last": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "tired",
+      "sleepiness": "drowsy",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "uncomfortable",
+      "activity": "walking",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    }
+  },
+  "controlAfter": {
+    "next": {
+      "t": 51472,
+      "at": 857.8666666662151,
+      "inventory": [
+        "object:739",
+        "object:738",
+        "object:741",
+        "object:740"
+      ],
+      "visible": true,
+      "opened": [],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:742"
+      },
+      "receipt": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 199
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:742"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.1800019333559761
+        },
+        "eventId": 465,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -7039.997416161908,
+            "y": 3362.5422079890373
+          },
+          "at": 859.0499999995474,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 597
+      }
+    },
+    "intervening": [],
+    "steps": [
+      {
+        "t": 52186,
+        "at": 869.7666666662043,
+        "action": {
+          "type": "pull",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 203
+          },
+          "t": 52433,
+          "result": {
+            "ok": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.114693984353425,
+            "materialId": "object:743"
+          },
+          "at": 873.8833333328672,
+          "event": 476
+        }
+      },
+      {
+        "t": 52882,
+        "at": 881.3666666661937,
+        "action": {
+          "type": "catch",
+          "targetId": "object:588"
+        },
+        "paid": null
+      },
+      {
+        "t": 54167,
+        "at": 902.7833333328409,
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 214
+          },
+          "t": 54237,
+          "result": {
+            "ok": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.161920858799662
+          },
+          "at": 903.9499999995065,
+          "event": 500
+        }
+      },
+      {
+        "t": 54277,
+        "at": 904.6166666661726,
+        "action": {
+          "type": "strike",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 215
+          },
+          "t": 54436,
+          "result": {
+            "ok": true,
+            "code": "piece_displaced",
+            "durationSeconds": 2.643874535094892,
+            "resultObjectId": "object:744"
+          },
+          "at": 907.2666666661702,
+          "event": 502
+        }
+      },
+      {
+        "t": 55301,
+        "at": 921.6833333328237,
+        "action": {
+          "type": "grasp",
+          "targetId": "object:588"
+        },
+        "paid": {
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 221
+          },
+          "t": 55419,
+          "result": {
+            "ok": false,
+            "code": "object_still_attached",
+            "durationSeconds": 1.9623014988561431
+          },
+          "at": 923.6499999994886,
+          "event": 515
+        }
+      }
+    ],
+    "origins": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:742",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 463,
+        "started": 854.4499999995516,
+        "at": 857.199999999549,
+        "paid": 2.742149581441964
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:588",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:744",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 502,
+        "started": 904.6166666661726,
+        "at": 907.2666666661702,
+        "paid": 2.643874535094892
+      }
+    ],
+    "actualBody": [],
+    "allBody": [
+      {
+        "t": 51749,
+        "feedback": {
+          "id": "feedback:36",
+          "ingestionId": "ingestion:15",
+          "at": 862.4833333328776,
+          "objectId": "object:728",
+          "actionId": 211,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 53648,
+        "feedback": {
+          "id": "feedback:38",
+          "ingestionId": "ingestion:17",
+          "at": 894.1333333328488,
+          "objectId": "object:731",
+          "actionId": 232,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 55423,
+        "feedback": {
+          "id": "feedback:41",
+          "ingestionId": "ingestion:18",
+          "at": 923.7166666661552,
+          "objectId": "object:732",
+          "actionId": 256,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 55783,
+        "feedback": {
+          "id": "feedback:42",
+          "ingestionId": "ingestion:28",
+          "at": 929.7166666661498,
+          "objectId": "object:738",
+          "actionId": 351,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 56856,
+        "feedback": {
+          "id": "feedback:44",
+          "ingestionId": "ingestion:39",
+          "at": 947.5999999994668,
+          "objectId": "object:743",
+          "actionId": 498,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 57092,
+        "feedback": {
+          "id": "feedback:46",
+          "ingestionId": "ingestion:39",
+          "at": 951.5333333327966,
+          "objectId": "object:743",
+          "actionId": 498,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 57549,
+        "feedback": {
+          "id": "feedback:49",
+          "ingestionId": "ingestion:30",
+          "at": 959.1499999994563,
+          "objectId": "object:739",
+          "actionId": 378,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 58963,
+        "feedback": {
+          "id": "feedback:51",
+          "ingestionId": "ingestion:31",
+          "at": 982.7166666661016,
+          "objectId": "object:740",
+          "actionId": 393,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59185,
+        "feedback": {
+          "id": "feedback:52",
+          "ingestionId": "ingestion:43",
+          "at": 986.4166666660982,
+          "objectId": "object:746",
+          "actionId": 530,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59421,
+        "feedback": {
+          "id": "feedback:53",
+          "ingestionId": "ingestion:43",
+          "at": 990.349999999428,
+          "objectId": "object:746",
+          "actionId": 530,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59738,
+        "feedback": {
+          "id": "feedback:54",
+          "ingestionId": "ingestion:45",
+          "at": 995.6333333327565,
+          "objectId": "object:743",
+          "actionId": 539,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59927,
+        "feedback": {
+          "id": "feedback:55",
+          "ingestionId": "ingestion:47",
+          "at": 998.7833333327536,
+          "objectId": "object:742",
+          "actionId": 542,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 59974,
+        "feedback": {
+          "id": "feedback:56",
+          "ingestionId": "ingestion:45",
+          "at": 999.5666666660862,
+          "objectId": "object:743",
+          "actionId": 539,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 60163,
+        "feedback": {
+          "id": "feedback:57",
+          "ingestionId": "ingestion:47",
+          "at": 1002.7166666660834,
+          "objectId": "object:742",
+          "actionId": 542,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 60580,
+        "feedback": {
+          "id": "feedback:58",
+          "ingestionId": "ingestion:50",
+          "at": 1009.666666666077,
+          "objectId": "object:748",
+          "actionId": 550,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 60816,
+        "feedback": {
+          "id": "feedback:59",
+          "ingestionId": "ingestion:50",
+          "at": 1013.5999999994068,
+          "objectId": "object:748",
+          "actionId": 550,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      {
+        "t": 61025,
+        "feedback": {
+          "id": "feedback:60",
+          "ingestionId": "ingestion:34",
+          "at": 1017.083333332737,
+          "objectId": "object:741",
+          "actionId": 424,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      }
+    ],
+    "last": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "drowsy",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "settled",
+      "activity": "resting",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    }
+  },
+  "result": "causal-capacity-and-new-offer"
+}

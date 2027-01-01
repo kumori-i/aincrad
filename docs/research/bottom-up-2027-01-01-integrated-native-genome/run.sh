@@ -1525,4 +1525,24 @@ replay cmp pose-contrast-live.json "$gradient/pose-contrast-live.json"
 replay node audit-need-capacity.mjs need-capacity-gradient.json resource-gradient-residue-on-0.json resource-gradient-residue-on-1.json
 replay cmp need-capacity-gradient.json "$gradient/need-capacity-gradient.json"
 
+capacity="$integrated/need-capacity-preparation"
+(cd "$capacity";sha256sum -c capacity-freeze.sha256;sha256sum -c results.sha256)
+mkdir -p "$lab/capacity-v1/fresh"
+cd "$lab/capacity-v1/fresh"
+cp "$lab/native-residue-v1/fresh/"*.mjs "$lab/native-residue-v1/fresh/"*panel.json .
+cp -aL "$lab/native-residue-v1/fresh/source" source
+sha256sum -c "$capacity/capacity-host-before.sha256"
+patch --batch --fuzz=0 source/src/discovery.js < "$capacity/capacity-host.patch"
+sha256sum -c "$capacity/capacity-host-after.sha256"
+cp "$capacity/"*.mjs .
+node test-capacity-preparation.mjs
+replay node audit-capacity-prospective.mjs "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/need-capacity-gradient.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" capacity-prospective.json
+replay cmp capacity-prospective.json "$capacity/capacity-prospective.json"
+replay node audit-temporal-cause-limits.mjs "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" "$lab/native-residue-v1/fresh/pose-contrast-gradient.json" temporal-cause-limits.json
+replay cmp temporal-cause-limits.json "$capacity/temporal-cause-limits.json"
+replay node capacity-run.mjs 0 admission-withheld resource-gradient 1440 shadow on shadow
+replay node capacity-run.mjs 0 admission-withheld resource-gradient 1440 shadow on active
+replay node audit-capacity-causal.mjs resource-gradient-capacity-shadow-0.json resource-gradient-capacity-active-0.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" capacity-causal-results.json
+replay cmp capacity-causal-results.json "$capacity/capacity-causal-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

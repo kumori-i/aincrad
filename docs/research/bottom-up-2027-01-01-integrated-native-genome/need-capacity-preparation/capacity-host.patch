@@ -1,0 +1,12 @@
+--- ../../native-residue-v1/fresh/source/src/discovery.js	2027-01-01 03:59:45.521387330 -0600
++++ source/src/discovery.js	2027-01-01 04:35:17.233023689 -0600
+@@ -736,7 +736,8 @@
+       const index=chooseLateOptional(choices,choices.indexOf(sequence),choices.indexOf(freeHand));
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+       if(candidate&&candidate!==sequence&&candidate!==freeHand&&(contact(candidate)||
+-        (candidate.action.type==='sample'&&contact(selected)&&npc.inventory.items.includes(candidate.action.targetId))))selected=candidate;
++        (candidate.action.type==='sample'&&contact(selected)&&npc.inventory.items.includes(candidate.action.targetId))||
++        (candidate.action.type==='release'&&selected===choices[0]&&contact(selected)&&npc.inventory.items.length===DISCOVERY_RULES.capacity&&npc.inventory.items.includes(candidate.action.targetId))))selected=candidate;
+     }
+     // Separate opt-in route attention experiment. Only already admitted
+     // optional observed-object routes can be exchanged; no new route supplied.

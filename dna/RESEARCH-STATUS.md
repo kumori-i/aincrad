@@ -195,3 +195,16 @@ hypotheses and is not promoted. No novel social benefit or feelings claim.
 Six need-specific full-capacity opportunities in sparse, none moderate;
 no causal effect or genuine long goal resumption. Next test bounded
 capacity release based on own mismatched body evidence.
+
+[Need-specific capacity preparation](../docs/research/bottom-up-2027-01-01-integrated-native-genome/need-capacity-preparation/RESULT.md):
+native opt-in composition of existing learned readiness and state-transition
+modules. Five of six native passive candidates in sparse habitat supported
+by actual own evidence. Single first matched release: 193 checks, 37
+exact ordinary shadow prefix and 37 exact pre-choice fields; actual paid
+release, observed 4→3 capacity, three newly offered operations on the
+same visible source, none in matched control. However ordinary policy
+then attempted a rejected catch on the released item before other contact,
+and its first successful pull was 16.9s later than control; no conservative
+post-gate source-to-body benefit. Preparation is not enough: retain the
+agent's reason to act across consecutive decisions. No promotion to default
+or extra genome module. Full 61-module npm tests exited zero.
