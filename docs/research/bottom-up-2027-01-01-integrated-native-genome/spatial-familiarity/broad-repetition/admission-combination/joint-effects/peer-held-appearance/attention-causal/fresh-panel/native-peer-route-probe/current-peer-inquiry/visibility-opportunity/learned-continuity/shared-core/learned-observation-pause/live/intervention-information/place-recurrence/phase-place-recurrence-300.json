@@ -1,0 +1,682 @@
+{
+  "checks": 14869,
+  "authority": false,
+  "analysisOnly": true,
+  "config": {
+    "cellSize": 200,
+    "cadenceTicks": 15,
+    "windowTicks": 300
+  },
+  "out": [
+    {
+      "seed": 74235,
+      "seconds": 900,
+      "arm": "ordinary-baseline",
+      "actors": [
+        {
+          "actor": "aster",
+          "counts": {
+            "menu-unavailable-or-currently-visible": 174,
+            "own-observed-place-entries": 24,
+            "completed-exposure": 13,
+            "witnessed-exposure": 12,
+            "optional-absent-peer-menus": 9,
+            "existing-distinct-cell-move-options": 44,
+            "same-scope-absent-entry": 10,
+            "noncomparable-menu": 2,
+            "completed-absent-entry": 1,
+            "actual-reappearance-in-cell": 1
+          },
+          "entryScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "moveScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "slotStats": [
+            {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "stats": {
+                "completed": 13,
+                "witnessed": 12,
+                "short-visit": 11
+              },
+              "retained": 13
+            }
+          ],
+          "completedHash": "214a01a299bfefadfcf73744d3c080d9372dd04818209af5aedb13ad5038540f",
+          "entryForecasts": [],
+          "menuForecasts": [],
+          "scoredMoves": []
+        },
+        {
+          "actor": "mira",
+          "counts": {
+            "menu-unavailable-or-currently-visible": 146,
+            "own-observed-place-entries": 33,
+            "completed-exposure": 19,
+            "witnessed-exposure": 18,
+            "same-scope-absent-entry": 8,
+            "completed-absent-entry": 1,
+            "actual-reappearance-in-cell": 1,
+            "supported-absent-entry": 1
+          },
+          "entryScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "moveScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "slotStats": [
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "stats": {
+                "completed": 19,
+                "witnessed": 18,
+                "short-visit": 13
+              },
+              "retained": 19
+            }
+          ],
+          "completedHash": "87850bda3ac7f5c2c8d9ca938e0c048f570e1fbd17b38b1abcc6b9d3aefd6c62",
+          "entryForecasts": [],
+          "menuForecasts": [],
+          "scoredMoves": []
+        }
+      ]
+    },
+    {
+      "seed": 74236,
+      "seconds": 900,
+      "arm": "ordinary-baseline",
+      "actors": [
+        {
+          "actor": "aster",
+          "counts": {
+            "menu-unavailable-or-currently-visible": 153,
+            "own-observed-place-entries": 60,
+            "completed-exposure": 23,
+            "witnessed-exposure": 15,
+            "optional-absent-peer-menus": 37,
+            "existing-distinct-cell-move-options": 134,
+            "same-scope-absent-entry": 33,
+            "completed-absent-entry": 8,
+            "supported-absent-entry": 2,
+            "supported-existing-move-options": 1
+          },
+          "entryScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "moveScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "slotStats": [
+            {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "stats": {
+                "completed": 23,
+                "witnessed": 15,
+                "short-visit": 37
+              },
+              "retained": 23
+            }
+          ],
+          "completedHash": "74e4731482e651a2782096c32d26156ee9cb1cf662ccadba800ca7ffb975fa9f",
+          "entryForecasts": [],
+          "menuForecasts": [
+            {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 50282,
+              "bodySafe": false,
+              "rankClear": true,
+              "actual": {
+                "type": "pull",
+                "targetId": "object:754"
+              },
+              "base": {
+                "type": "pull",
+                "targetId": "object:754"
+              },
+              "candidates": [
+                {
+                  "index": 12,
+                  "action": {
+                    "type": "move",
+                    "target": {
+                      "x": -6960,
+                      "y": 7440
+                    }
+                  },
+                  "score": 3.4749964207876474,
+                  "forecast": {
+                    "reason": "own-place-sensory-estimate",
+                    "authority": false,
+                    "uncertain": true,
+                    "cell": "[-35,37]",
+                    "general": {
+                      "p": 0.14285714285714285,
+                      "count": 5
+                    },
+                    "conditioned": {
+                      "p": 0.125,
+                      "count": 1,
+                      "witnessed": 0
+                    },
+                    "other": {
+                      "p": 0.16666666666666666,
+                      "count": 4
+                    },
+                    "historyLimit": 64
+                  },
+                  "selected": false
+                }
+              ]
+            }
+          ],
+          "scoredMoves": []
+        },
+        {
+          "actor": "mira",
+          "counts": {
+            "menu-unavailable-or-currently-visible": 166,
+            "own-observed-place-entries": 55,
+            "completed-exposure": 32,
+            "witnessed-exposure": 16,
+            "same-scope-absent-entry": 28,
+            "optional-absent-peer-menus": 27,
+            "existing-distinct-cell-move-options": 135,
+            "completed-absent-entry": 16,
+            "supported-existing-move-options": 4,
+            "supported-absent-entry": 7
+          },
+          "entryScores": {
+            "n": 5,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": 0.006614660065209515,
+              "general": 0.009643822267198891,
+              "noWitness": 0
+            }
+          },
+          "moveScores": {
+            "n": 0,
+            "witnessed": 0,
+            "brier": {
+              "conditioned": null,
+              "general": null,
+              "noWitness": null
+            }
+          },
+          "slotStats": [
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "stats": {
+                "completed": 32,
+                "witnessed": 16,
+                "short-visit": 23
+              },
+              "retained": 32
+            }
+          ],
+          "completedHash": "0cebe22cc2b4642082da22268ff73a9cea805887c4d8f8105a5b59b8d0d098bb",
+          "entryForecasts": [
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 43545,
+              "cell": "[-38,38]",
+              "forecast": {
+                "reason": "own-place-sensory-estimate",
+                "authority": false,
+                "uncertain": true,
+                "cell": "[-38,38]",
+                "general": {
+                  "p": 0.14285714285714285,
+                  "count": 5
+                },
+                "conditioned": {
+                  "p": 0.125,
+                  "count": 1,
+                  "witnessed": 0
+                },
+                "other": {
+                  "p": 0.16666666666666666,
+                  "count": 4
+                },
+                "historyLimit": 64
+              },
+              "result": false,
+              "recognizedTick": 43845
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 47985,
+              "cell": "[-38,38]",
+              "forecast": {
+                "reason": "own-place-sensory-estimate",
+                "authority": false,
+                "uncertain": true,
+                "cell": "[-38,38]",
+                "general": {
+                  "p": 0.1,
+                  "count": 8
+                },
+                "conditioned": {
+                  "p": 0.075,
+                  "count": 2,
+                  "witnessed": 0
+                },
+                "other": {
+                  "p": 0.125,
+                  "count": 6
+                },
+                "historyLimit": 64
+              },
+              "result": false,
+              "recognizedTick": 48285
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 49005,
+              "cell": "[-36,38]",
+              "forecast": {
+                "reason": "own-place-sensory-estimate",
+                "authority": false,
+                "uncertain": true,
+                "cell": "[-36,38]",
+                "general": {
+                  "p": 0.09090909090909091,
+                  "count": 9
+                },
+                "conditioned": {
+                  "p": 0.07500000000000001,
+                  "count": 1,
+                  "witnessed": 0
+                },
+                "other": {
+                  "p": 0.1,
+                  "count": 8
+                },
+                "historyLimit": 64
+              },
+              "result": false,
+              "recognizedTick": 49305
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 50805,
+              "cell": "[-35,38]",
+              "forecast": {
+                "reason": "own-place-sensory-estimate",
+                "authority": false,
+                "uncertain": true,
+                "cell": "[-35,38]",
+                "general": {
+                  "p": 0.07142857142857142,
+                  "count": 12
+                },
+                "conditioned": {
+                  "p": 0.057692307692307696,
+                  "count": 1,
+                  "witnessed": 0
+                },
+                "other": {
+                  "p": 0.07692307692307693,
+                  "count": 11
+                },
+                "historyLimit": 64
+              },
+              "result": false,
+              "recognizedTick": 51105
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 51255,
+              "cell": "[-35,37]",
+              "forecast": {
+                "reason": "own-place-sensory-estimate",
+                "authority": false,
+                "uncertain": true,
+                "cell": "[-35,37]",
+                "general": {
+                  "p": 0.06666666666666667,
+                  "count": 13
+                },
+                "conditioned": {
+                  "p": 0.05357142857142857,
+                  "count": 1,
+                  "witnessed": 0
+                },
+                "other": {
+                  "p": 0.07142857142857142,
+                  "count": 12
+                },
+                "historyLimit": 64
+              },
+              "result": false,
+              "recognizedTick": 51555
+            }
+          ],
+          "menuForecasts": [
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 29904,
+              "bodySafe": true,
+              "rankClear": false,
+              "actual": {
+                "type": "move",
+                "target": {
+                  "x": -8240,
+                  "y": 7760
+                }
+              },
+              "base": {
+                "type": "move",
+                "target": {
+                  "x": -7360,
+                  "y": 7280
+                }
+              },
+              "candidates": [
+                {
+                  "index": 0,
+                  "action": {
+                    "type": "move",
+                    "target": {
+                      "x": -7360,
+                      "y": 7280
+                    }
+                  },
+                  "score": 2.9712129968684167,
+                  "forecast": {
+                    "reason": "own-place-sensory-estimate",
+                    "authority": false,
+                    "uncertain": true,
+                    "cell": "[-37,36]",
+                    "general": {
+                      "p": 0.3333333333333333,
+                      "count": 1
+                    },
+                    "conditioned": {
+                      "p": 0.3333333333333333,
+                      "count": 1,
+                      "witnessed": 0
+                    },
+                    "other": {
+                      "p": 0.5,
+                      "count": 0
+                    },
+                    "historyLimit": 64
+                  },
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 40285,
+              "bodySafe": false,
+              "rankClear": true,
+              "actual": {
+                "type": "inspect_object",
+                "targetId": "object:748"
+              },
+              "base": {
+                "type": "inspect_object",
+                "targetId": "object:748"
+              },
+              "candidates": [
+                {
+                  "index": 5,
+                  "action": {
+                    "type": "move",
+                    "target": {
+                      "x": -7600,
+                      "y": 7680
+                    }
+                  },
+                  "score": 1.1261513965605952,
+                  "forecast": {
+                    "reason": "own-place-sensory-estimate",
+                    "authority": false,
+                    "uncertain": true,
+                    "cell": "[-38,38]",
+                    "general": {
+                      "p": 0.2,
+                      "count": 3
+                    },
+                    "conditioned": {
+                      "p": 0.1875,
+                      "count": 1,
+                      "witnessed": 0
+                    },
+                    "other": {
+                      "p": 0.25,
+                      "count": 2
+                    },
+                    "historyLimit": 64
+                  },
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 40392,
+              "bodySafe": false,
+              "rankClear": true,
+              "actual": {
+                "type": "move",
+                "target": {
+                  "x": -7840,
+                  "y": 8000
+                }
+              },
+              "base": {
+                "type": "move",
+                "target": {
+                  "x": -7840,
+                  "y": 8000
+                }
+              },
+              "candidates": [
+                {
+                  "index": 5,
+                  "action": {
+                    "type": "move",
+                    "target": {
+                      "x": -7600,
+                      "y": 7680
+                    }
+                  },
+                  "score": 1.5706357663898922,
+                  "forecast": {
+                    "reason": "own-place-sensory-estimate",
+                    "authority": false,
+                    "uncertain": true,
+                    "cell": "[-38,38]",
+                    "general": {
+                      "p": 0.2,
+                      "count": 3
+                    },
+                    "conditioned": {
+                      "p": 0.1875,
+                      "count": 1,
+                      "witnessed": 0
+                    },
+                    "other": {
+                      "p": 0.25,
+                      "count": 2
+                    },
+                    "historyLimit": 64
+                  },
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "t": 40592,
+              "bodySafe": false,
+              "rankClear": true,
+              "actual": {
+                "type": "move",
+                "target": {
+                  "x": -7120,
+                  "y": 7920
+                }
+              },
+              "base": {
+                "type": "move",
+                "target": {
+                  "x": -7120,
+                  "y": 7920
+                }
+              },
+              "candidates": [
+                {
+                  "index": 5,
+                  "action": {
+                    "type": "move",
+                    "target": {
+                      "x": -7600,
+                      "y": 7680
+                    }
+                  },
+                  "score": 1.6586795188922516,
+                  "forecast": {
+                    "reason": "own-place-sensory-estimate",
+                    "authority": false,
+                    "uncertain": true,
+                    "cell": "[-38,38]",
+                    "general": {
+                      "p": 0.16666666666666666,
+                      "count": 4
+                    },
+                    "conditioned": {
+                      "p": 0.15000000000000002,
+                      "count": 1,
+                      "witnessed": 0
+                    },
+                    "other": {
+                      "p": 0.2,
+                      "count": 3
+                    },
+                    "historyLimit": 64
+                  },
+                  "selected": false
+                }
+              ]
+            }
+          ],
+          "scoredMoves": []
+        }
+      ]
+    }
+  ]
+}

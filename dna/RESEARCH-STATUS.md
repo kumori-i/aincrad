@@ -662,3 +662,15 @@ declined and Mira had zero optional menus. Longer life alone is not
 enough; improve natural social re-encounter and sustainable bodily care
 rather than force repeats. Fresh phase holdout remains frozen, no rank
 or default change.
+
+### Jan1 23:16 UTC: independent contact phase forecast and place exposure
+Fresh74235/74236 exact independent native ordinary parity; 184 paired2s
+supported episodes,3 observed (all sustained contact). Phase pooled
+.01954 Brier vs original pose .01927 and no-witness .01630. Passive5s
+373 queries,29 observed: existing pose Brier .06651, AUC .721 vs
+phase .06756/.664 and no-witness .07775/.5. Temporal clue reproduced
+descriptively, but not better than existing predictive context and
+zero eligible unchanged pause gates; do not promote. Own place exposure
+diagnostic captured actual distinct personally witnessed reappearances
+but zero safe unmodified native positive encounter alternatives.
+Longer lives and exact live place memory investigation underway.

@@ -3320,6 +3320,41 @@ cp "$contactPhase/"{select-contact-phase-holdout.mjs,previous-empirical-informat
 node select-contact-phase-holdout.mjs
 cmp observation-pause-holdout-panel.json "$contactPhase/observation-pause-holdout-panel.json"
 cmp observation-pause-holdout-selection.json "$contactPhase/observation-pause-holdout-selection.json"
+# Fresh independent temporal contact phase, same native source and frozen panel.
+phaseRaw="$lab/contact-phase-independent-v1/raw"
+phaseLive="$lab/contact-phase-independent-v1/instrumented"
+intStage "$phaseRaw" "$lab/observation-pause-holdout-v1/baseline"
+cp "$phasePanel/observation-pause-holdout-panel.json" "$contactPhase/contact-phase-baseline-run.mjs" .
+node --check contact-phase-baseline-run.mjs
+for i in 0 1;do replay node --max-old-space-size=4096 contact-phase-baseline-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld;done
+intStage "$phaseLive" "$lab/observation-pause-holdout-v1/baseline"
+cp "$phasePanel/observation-pause-holdout-panel.json" .
+intOverlay "$intInfo"
+intOverlay "$intNative"
+intOverlay "$contactPhase"
+intOverlay "$intInfo/place-recurrence"
+intOverlay "$intInfo/passive-contact-phase"
+node --check contact-phase-instrumented-run.mjs
+node test-own-place-sensory-recurrence.mjs
+for i in 0 1;do
+ replay node --max-old-space-size=4096 contact-phase-instrumented-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-own-intervention-information.mjs "phase-holdout-replay-$i.json" "$phaseRaw/observation-pause-holdout-dual-observed-window-live-$i.json"
+ compareArchive "phase-holdout-replay-$i.json" "$contactPhase/phase-holdout-replay-$i.json"
+ replay node --max-old-space-size=4096 audit-intervention-information-live.mjs "phase-holdout-live-proof-$i.json" "observation-pause-holdout-intervention-information-live-$i.json" "$phaseRaw/observation-pause-holdout-dual-observed-window-live-$i.json" "phase-holdout-replay-$i.json"
+ compareArchive "phase-holdout-live-proof-$i.json" "$contactPhase/phase-holdout-live-proof-$i.json"
+done
+replay node --max-old-space-size=4096 audit-contact-phase-calibration.mjs phase-holdout-descriptor.json observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive phase-holdout-descriptor.json "$contactPhase/phase-holdout-descriptor.json"
+replay node --max-old-space-size=4096 audit-pooled-contact-phase.mjs phase-holdout-pooled.json phase-holdout-descriptor.json observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive phase-holdout-pooled.json "$contactPhase/phase-holdout-pooled.json"
+replay node --max-old-space-size=4096 audit-passive-contact-phase.mjs passive-phase-holdout.json observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive passive-phase-holdout.json "$intInfo/passive-contact-phase/passive-phase-holdout.json"
+for h in 300 120;do
+ replay node --max-old-space-size=4096 audit-place-sensory-recurrence.mjs "phase-place-recurrence-$h.json" "$h" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+ compareArchive "phase-place-recurrence-$h.json" "$intInfo/place-recurrence/phase-place-recurrence-$h.json"
+done
+# CONTACT_PHASE_LONG_AND_WORLD_REPLAY
+
 # No second actual pause in earlier shorter lives. Extended natural recurrence.
 extCal="$lab/extended-pause-life-v1/calibration"
 extPositive="$lab/extended-pause-life-v1/positive"

@@ -1,0 +1,1709 @@
+{
+  "checks": 966,
+  "analysisOnly": true,
+  "postHoc": true,
+  "authority": false,
+  "tot": {
+    "evaluated": 184,
+    "witnessed": 3,
+    "old": 3.936452383409978,
+    "pooledPhase": 3.595883311769898,
+    "pooledBase": 3.5448432398718217,
+    "noWitness": 3,
+    "phasePairs": 105,
+    "phaseOrder": 48,
+    "baseOrder": 46,
+    "oldOrder": 15
+  },
+  "brier": {
+    "old": 0.021393762953315097,
+    "pooledPhase": 0.019542844085705967,
+    "pooledBase": 0.019265452390607726,
+    "noWitness": 0.016304347826086956
+  },
+  "withinActorPhaseAUC": 0.45714285714285713,
+  "withinActorBaseAUC": 0.4380952380952381,
+  "withinActorOldAUC": 0.14285714285714285,
+  "out": [
+    {
+      "seed": 74235,
+      "actor": "mira",
+      "rows": [
+        {
+          "t": 6397,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.3,
+          "pooledBase": 0.3,
+          "old": 0.25
+        },
+        {
+          "t": 6912,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 0,
+          "pooledPhase": 0.16666666666666666,
+          "pooledBase": 0.16666666666666666,
+          "old": 0.15000000000000002
+        },
+        {
+          "t": 7365,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 0,
+          "pooledPhase": 0.14285714285714285,
+          "pooledBase": 0.14285714285714285,
+          "old": 0.12000000000000002
+        },
+        {
+          "t": 8001,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.10714285714285714,
+          "pooledBase": 0.10714285714285714,
+          "old": 0.10714285714285714
+        },
+        {
+          "t": 8498,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.075,
+          "pooledBase": 0.075,
+          "old": 0.08333333333333333
+        },
+        {
+          "t": 8734,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.061224489795918366,
+          "pooledBase": 0.061224489795918366,
+          "old": 0.0625
+        },
+        {
+          "t": 8986,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 0,
+          "pooledPhase": 0.08333333333333333,
+          "pooledBase": 0.05555555555555555,
+          "old": 0.05
+        },
+        {
+          "t": 9234,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.0625,
+          "pooledBase": 0.047619047619047616,
+          "old": 0.04
+        },
+        {
+          "t": 9754,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.05,
+          "pooledBase": 0.041666666666666664,
+          "old": 0.046875
+        },
+        {
+          "t": 10069,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.041666666666666664,
+          "pooledBase": 0.037037037037037035,
+          "old": 0.041666666666666664
+        },
+        {
+          "t": 10255,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 5,
+          "pooledPhase": 0.03409090909090909,
+          "pooledBase": 0.03409090909090909,
+          "old": 0.04285714285714286
+        },
+        {
+          "t": 10487,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 2,
+          "pooledPhase": 0.04,
+          "pooledBase": 0.04,
+          "old": 0.03125
+        },
+        {
+          "t": 10958,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.030612244897959183,
+          "pooledBase": 0.02727272727272727,
+          "old": 0.020833333333333332
+        },
+        {
+          "t": 11303,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 5,
+          "pooledPhase": 0.026785714285714284,
+          "pooledBase": 0.024793388429752063,
+          "old": 0.025
+        },
+        {
+          "t": 11593,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.023809523809523808,
+          "pooledBase": 0.023809523809523808,
+          "old": 0.02
+        },
+        {
+          "t": 11773,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 7,
+          "pooledPhase": 0.02142857142857143,
+          "pooledBase": 0.02142857142857143,
+          "old": 0.01607142857142857
+        },
+        {
+          "t": 12491,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 9,
+          "pooledPhase": 0.017857142857142856,
+          "pooledBase": 0.017857142857142856,
+          "old": 0.012500000000000002
+        },
+        {
+          "t": 12722,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 10,
+          "pooledPhase": 0.016483516483516484,
+          "pooledBase": 0.016483516483516484,
+          "old": 0.010714285714285716
+        },
+        {
+          "t": 13647,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 11,
+          "pooledPhase": 0.015306122448979591,
+          "pooledBase": 0.015306122448979591,
+          "old": 0.020454545454545454
+        },
+        {
+          "t": 13872,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 12,
+          "pooledPhase": 0.014285714285714285,
+          "pooledBase": 0.014285714285714285,
+          "old": 0.019565217391304346
+        },
+        {
+          "t": 14187,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 13,
+          "pooledPhase": 0.013392857142857142,
+          "pooledBase": 0.013392857142857142,
+          "old": 0.015652173913043476
+        },
+        {
+          "t": 14580,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 14,
+          "pooledPhase": 0.012605042016806721,
+          "pooledBase": 0.012605042016806721,
+          "old": 0.011363636363636362
+        },
+        {
+          "t": 14902,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 15,
+          "pooledPhase": 0.011904761904761904,
+          "pooledBase": 0.011904761904761904,
+          "old": 0.012500000000000002
+        },
+        {
+          "t": 15842,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 16,
+          "pooledPhase": 0.011278195488721804,
+          "pooledBase": 0.011278195488721804,
+          "old": 0.013846153846153847
+        },
+        {
+          "t": 17481,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 17,
+          "pooledPhase": 0.010714285714285714,
+          "pooledBase": 0.010714285714285714,
+          "old": 0.006696428571428571
+        },
+        {
+          "t": 17782,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 18,
+          "pooledPhase": 0.01020408163265306,
+          "pooledBase": 0.01020408163265306,
+          "old": 0.009890109890109891
+        },
+        {
+          "t": 18301,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 19,
+          "pooledPhase": 0.00974025974025974,
+          "pooledBase": 0.00974025974025974,
+          "old": 0.008241758241758242
+        },
+        {
+          "t": 18514,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.011904761904761904,
+          "pooledBase": 0.01,
+          "old": 0.008333333333333333
+        },
+        {
+          "t": 18929,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 7,
+          "pooledPhase": 0.010714285714285714,
+          "pooledBase": 0.00923076923076923,
+          "old": 0.006944444444444444
+        },
+        {
+          "t": 19461,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 20,
+          "pooledPhase": 0.008152173913043478,
+          "pooledBase": 0.008152173913043478,
+          "old": 0.006696428571428571
+        },
+        {
+          "t": 20885,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 3,
+          "pooledPhase": 0.014705882352941175,
+          "pooledBase": 0.014705882352941175,
+          "old": 0.006656804733727811
+        },
+        {
+          "t": 21099,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 8,
+          "pooledPhase": 0.009090909090909092,
+          "pooledBase": 0.007936507936507936,
+          "old": 0.004495504495504496
+        },
+        {
+          "t": 21311,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 21,
+          "pooledPhase": 0.006944444444444444,
+          "pooledBase": 0.006944444444444444,
+          "old": 0.008823529411764706
+        },
+        {
+          "t": 22284,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 22,
+          "pooledPhase": 0.006666666666666666,
+          "pooledBase": 0.006666666666666666,
+          "old": 0.019230769230769232
+        },
+        {
+          "t": 49061,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 23,
+          "pooledPhase": 0.00641025641025641,
+          "pooledBase": 0.00641025641025641,
+          "old": 0.005208333333333333
+        },
+        {
+          "t": 50172,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 24,
+          "pooledPhase": 0.006172839506172839,
+          "pooledBase": 0.006172839506172839,
+          "old": 0.0034482758620689655
+        },
+        {
+          "t": 50494,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 25,
+          "pooledPhase": 0.005952380952380952,
+          "pooledBase": 0.005952380952380952,
+          "old": 0.003103448275862069
+        },
+        {
+          "t": 50702,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 26,
+          "pooledPhase": 0.005747126436781609,
+          "pooledBase": 0.005747126436781609,
+          "old": 0.0028213166144200625
+        },
+        {
+          "t": 51882,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 27,
+          "pooledPhase": 0.005555555555555555,
+          "pooledBase": 0.005555555555555555,
+          "old": 0.006593406593406593
+        },
+        {
+          "t": 52315,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 28,
+          "pooledPhase": 0.005376344086021505,
+          "pooledBase": 0.005376344086021505,
+          "old": 0.0057692307692307696
+        },
+        {
+          "t": 52494,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 29,
+          "pooledPhase": 0.005208333333333333,
+          "pooledBase": 0.005208333333333333,
+          "old": 0.0042293233082706765
+        },
+        {
+          "t": 52897,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 30,
+          "pooledPhase": 0.00505050505050505,
+          "pooledBase": 0.00505050505050505,
+          "old": 0.005000000000000001
+        },
+        {
+          "t": 53075,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 31,
+          "pooledPhase": 0.004901960784313725,
+          "pooledBase": 0.004901960784313725,
+          "old": 0.0038461538461538464
+        },
+        {
+          "t": 53347,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 32,
+          "pooledPhase": 0.0047619047619047615,
+          "pooledBase": 0.0047619047619047615,
+          "old": 0.004390243902439026
+        },
+        {
+          "t": 53524,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 33,
+          "pooledPhase": 0.004629629629629629,
+          "pooledBase": 0.004629629629629629,
+          "old": 0.012244897959183673
+        },
+        {
+          "t": 53698,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 34,
+          "pooledPhase": 0.0045045045045045045,
+          "pooledBase": 0.0045045045045045045,
+          "old": 0.01020408163265306
+        }
+      ]
+    },
+    {
+      "seed": 74235,
+      "actor": "aster",
+      "rows": [
+        {
+          "t": 6679,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 0,
+          "pooledPhase": 0.25,
+          "pooledBase": 0.25,
+          "old": 0.25
+        },
+        {
+          "t": 7719,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.15000000000000002,
+          "pooledBase": 0.15000000000000002,
+          "old": 0.15000000000000002
+        },
+        {
+          "t": 7971,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.125,
+          "pooledBase": 0.125,
+          "old": 0.11250000000000002
+        },
+        {
+          "t": 8157,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 0,
+          "pooledPhase": 0.125,
+          "pooledBase": 0.125,
+          "old": 0.1
+        },
+        {
+          "t": 8444,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.08571428571428573,
+          "pooledBase": 0.08571428571428573,
+          "old": 0.075
+        },
+        {
+          "t": 9047,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 0,
+          "pooledPhase": 0.09090909090909091,
+          "pooledBase": 0.06666666666666667,
+          "old": 0.07500000000000001
+        },
+        {
+          "t": 9357,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.06000000000000001,
+          "pooledBase": 0.05555555555555555,
+          "old": 0.046875
+        },
+        {
+          "t": 9685,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.047619047619047616,
+          "pooledBase": 0.047619047619047616,
+          "old": 0.05113636363636363
+        },
+        {
+          "t": 9995,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.04545454545454545,
+          "pooledBase": 0.042857142857142864,
+          "old": 0.03333333333333333
+        },
+        {
+          "t": 10175,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.03896103896103896,
+          "pooledBase": 0.037500000000000006,
+          "old": 0.05357142857142857
+        },
+        {
+          "t": 10407,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 7,
+          "pooledPhase": 0.03333333333333333,
+          "pooledBase": 0.03333333333333333,
+          "old": 0.03461538461538462
+        },
+        {
+          "t": 10886,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 8,
+          "pooledPhase": 0.0303030303030303,
+          "pooledBase": 0.0303030303030303,
+          "old": 0.027692307692307693
+        },
+        {
+          "t": 11126,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 5,
+          "pooledPhase": 0.028846153846153848,
+          "pooledBase": 0.027777777777777776,
+          "old": 0.024725274725274728
+        },
+        {
+          "t": 16087,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 10,
+          "pooledPhase": 0.02307692307692308,
+          "pooledBase": 0.02307692307692308,
+          "old": 0.017857142857142856
+        },
+        {
+          "t": 16563,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 11,
+          "pooledPhase": 0.021428571428571432,
+          "pooledBase": 0.021428571428571432,
+          "old": 0.015306122448979591
+        },
+        {
+          "t": 16789,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 12,
+          "pooledPhase": 0.020000000000000004,
+          "pooledBase": 0.020000000000000004,
+          "old": 0.013392857142857142
+        },
+        {
+          "t": 17013,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 13,
+          "pooledPhase": 0.018750000000000003,
+          "pooledBase": 0.018750000000000003,
+          "old": 0.011904761904761904
+        },
+        {
+          "t": 17234,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 14,
+          "pooledPhase": 0.017647058823529415,
+          "pooledBase": 0.017647058823529415,
+          "old": 0.03260869565217391
+        },
+        {
+          "t": 17528,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.03125,
+          "pooledBase": 0.016666666666666666,
+          "old": 0.01090909090909091
+        },
+        {
+          "t": 17868,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.01666666666666667,
+          "pooledBase": 0.01515151515151515,
+          "old": 0.009090909090909092
+        },
+        {
+          "t": 18084,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 15,
+          "pooledPhase": 0.013888888888888888,
+          "pooledBase": 0.013888888888888888,
+          "old": 0.024
+        },
+        {
+          "t": 18377,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 7,
+          "pooledPhase": 0.014285714285714285,
+          "pooledBase": 0.013157894736842105,
+          "old": 0.007305194805194805
+        },
+        {
+          "t": 18591,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 1,
+          "pooledPhase": 0.026785714285714284,
+          "pooledBase": 0.026785714285714284,
+          "old": 0.02222222222222222
+        },
+        {
+          "t": 18821,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 16,
+          "pooledPhase": 0.011278195488721804,
+          "pooledBase": 0.011278195488721804,
+          "old": 0.016666666666666666
+        },
+        {
+          "t": 19251,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 17,
+          "pooledPhase": 0.010714285714285714,
+          "pooledBase": 0.010714285714285714,
+          "old": 0.01607142857142857
+        },
+        {
+          "t": 20650,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 18,
+          "pooledPhase": 0.01020408163265306,
+          "pooledBase": 0.01020408163265306,
+          "old": 0.013392857142857142
+        },
+        {
+          "t": 20956,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 8,
+          "pooledPhase": 0.010909090909090908,
+          "pooledBase": 0.010033444816053512,
+          "old": 0.009259259259259259
+        },
+        {
+          "t": 21134,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.01875,
+          "pooledBase": 0.009316770186335404,
+          "old": 0.0125
+        },
+        {
+          "t": 21473,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 19,
+          "pooledPhase": 0.008522727272727272,
+          "pooledBase": 0.008522727272727272,
+          "old": 0.004545454545454545
+        },
+        {
+          "t": 21685,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.015151515151515152,
+          "pooledBase": 0.008333333333333333,
+          "old": 0.004261363636363636
+        },
+        {
+          "t": 21999,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 20,
+          "pooledPhase": 0.007672634271099744,
+          "pooledBase": 0.007672634271099744,
+          "old": 0.010044642857142858
+        },
+        {
+          "t": 27283,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 21,
+          "pooledPhase": 0.007352941176470587,
+          "pooledBase": 0.007352941176470587,
+          "old": 0.0087890625
+        },
+        {
+          "t": 27699,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 22,
+          "pooledPhase": 0.007058823529411764,
+          "pooledBase": 0.007058823529411764,
+          "old": 0.00340909090909091
+        },
+        {
+          "t": 27907,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 23,
+          "pooledPhase": 0.006787330316742081,
+          "pooledBase": 0.006787330316742081,
+          "old": 0.0031250000000000006
+        },
+        {
+          "t": 29270,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 24,
+          "pooledPhase": 0.0065359477124183,
+          "pooledBase": 0.0065359477124183,
+          "old": 0.008333333333333333
+        },
+        {
+          "t": 29483,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 25,
+          "pooledPhase": 0.006302521008403361,
+          "pooledBase": 0.006302521008403361,
+          "old": 0.0027692307692307695
+        },
+        {
+          "t": 30850,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 26,
+          "pooledPhase": 0.006085192697768762,
+          "pooledBase": 0.006085192697768762,
+          "old": 0.005952380952380952
+        },
+        {
+          "t": 31431,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 27,
+          "pooledPhase": 0.00588235294117647,
+          "pooledBase": 0.00588235294117647,
+          "old": 0.006756756756756757
+        },
+        {
+          "t": 31718,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 28,
+          "pooledPhase": 0.0056925996204933585,
+          "pooledBase": 0.0056925996204933585,
+          "old": 0.0023809523809523803
+        },
+        {
+          "t": 31921,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 29,
+          "pooledPhase": 0.005514705882352941,
+          "pooledBase": 0.005514705882352941,
+          "old": 0.006250000000000001
+        },
+        {
+          "t": 32122,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 30,
+          "pooledPhase": 0.0053475935828877,
+          "pooledBase": 0.0053475935828877,
+          "old": 0.0057692307692307696
+        },
+        {
+          "t": 32449,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 31,
+          "pooledPhase": 0.005190311418685121,
+          "pooledBase": 0.005190311418685121,
+          "old": 0.0020689655172413794
+        },
+        {
+          "t": 32651,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 32,
+          "pooledPhase": 0.0050420168067226885,
+          "pooledBase": 0.0050420168067226885,
+          "old": 0.004479840716774515
+        },
+        {
+          "t": 32927,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 33,
+          "pooledPhase": 0.004901960784313725,
+          "pooledBase": 0.004901960784313725,
+          "old": 0.0049833887043189366
+        },
+        {
+          "t": 33224,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 34,
+          "pooledPhase": 0.0047694753577106515,
+          "pooledBase": 0.0047694753577106515,
+          "old": 0.003826530612244898
+        },
+        {
+          "t": 33437,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 35,
+          "pooledPhase": 0.0046439628482972135,
+          "pooledBase": 0.0046439628482972135,
+          "old": 0.004756871035940803
+        },
+        {
+          "t": 33724,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 36,
+          "pooledPhase": 0.004524886877828054,
+          "pooledBase": 0.004524886877828054,
+          "old": 0.0033222591362126242
+        },
+        {
+          "t": 34007,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 37,
+          "pooledPhase": 0.004411764705882353,
+          "pooledBase": 0.004411764705882353,
+          "old": 0.004076086956521739
+        },
+        {
+          "t": 34243,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 38,
+          "pooledPhase": 0.00430416068866571,
+          "pooledBase": 0.00430416068866571,
+          "old": 0.0016071428571428573
+        },
+        {
+          "t": 34693,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 39,
+          "pooledPhase": 0.004201680672268907,
+          "pooledBase": 0.004201680672268907,
+          "old": 0.0028571428571428567
+        },
+        {
+          "t": 34861,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 40,
+          "pooledPhase": 0.004103967168262654,
+          "pooledBase": 0.004103967168262654,
+          "old": 0.003989361702127659
+        },
+        {
+          "t": 35245,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 41,
+          "pooledPhase": 0.004010695187165775,
+          "pooledBase": 0.004010695187165775,
+          "old": 0.0025409373235460195
+        },
+        {
+          "t": 35522,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 42,
+          "pooledPhase": 0.00392156862745098,
+          "pooledBase": 0.00392156862745098,
+          "old": 0.003605769230769231
+        },
+        {
+          "t": 36114,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 43,
+          "pooledPhase": 0.003836317135549872,
+          "pooledBase": 0.003836317135549872,
+          "old": 0.0013574660633484165
+        },
+        {
+          "t": 36409,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 44,
+          "pooledPhase": 0.003754693366708385,
+          "pooledBase": 0.003754693366708385,
+          "old": 0.003279883381924198
+        },
+        {
+          "t": 42073,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 45,
+          "pooledPhase": 0.0036764705882352936,
+          "pooledBase": 0.0036764705882352936,
+          "old": 0.002186588921282799
+        },
+        {
+          "t": 42237,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 46,
+          "pooledPhase": 0.0036014405762304917,
+          "pooledBase": 0.0036014405762304917,
+          "old": 0.0030864197530864196
+        },
+        {
+          "t": 42423,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 47,
+          "pooledPhase": 0.003529411764705882,
+          "pooledBase": 0.003529411764705882,
+          "old": 0.0027777777777777775
+        },
+        {
+          "t": 42742,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 48,
+          "pooledPhase": 0.003460207612456747,
+          "pooledBase": 0.003460207612456747,
+          "old": 0.0011627906976744186
+        },
+        {
+          "t": 43090,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 49,
+          "pooledPhase": 0.0033936651583710404,
+          "pooledBase": 0.0033936651583710404,
+          "old": 0.001101591187270502
+        },
+        {
+          "t": 43287,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 49,
+          "pooledPhase": 0.0033936651583710404,
+          "pooledBase": 0.0033936651583710404,
+          "old": 0.0020215633423180594
+        },
+        {
+          "t": 43449,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 49,
+          "pooledPhase": 0.0033936651583710404,
+          "pooledBase": 0.0033936651583710404,
+          "old": 0.0026785714285714286
+        },
+        {
+          "t": 43742,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 50,
+          "pooledPhase": 0.003537735849056604,
+          "pooledBase": 0.003537735849056604,
+          "old": 0.0010714285714285715
+        },
+        {
+          "t": 44046,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 50,
+          "pooledPhase": 0.003537735849056604,
+          "pooledBase": 0.003537735849056604,
+          "old": 0.0021770682148040637
+        },
+        {
+          "t": 44315,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 51,
+          "pooledPhase": 0.003703703703703704,
+          "pooledBase": 0.003703703703703704,
+          "old": 0.0011627906976744186
+        },
+        {
+          "t": 44509,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 51,
+          "pooledPhase": 0.003703703703703704,
+          "pooledBase": 0.003703703703703704,
+          "old": 0.0024793388429752063
+        },
+        {
+          "t": 45294,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 52,
+          "pooledPhase": 0.003896103896103896,
+          "pooledBase": 0.003896103896103896,
+          "old": 0.0023148148148148147
+        }
+      ]
+    },
+    {
+      "seed": 74236,
+      "actor": "mira",
+      "rows": [
+        {
+          "t": 3921,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.1875,
+          "pooledBase": 0.1875,
+          "old": 0.1875
+        },
+        {
+          "t": 4343,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 0,
+          "pooledPhase": 0.16666666666666666,
+          "pooledBase": 0.15,
+          "old": 0.15000000000000002
+        },
+        {
+          "t": 4805,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.125,
+          "pooledBase": 0.125,
+          "old": 0.125
+        },
+        {
+          "t": 5317,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.1,
+          "pooledBase": 0.10714285714285714,
+          "old": 0.09375
+        },
+        {
+          "t": 6067,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.07142857142857142,
+          "pooledBase": 0.07500000000000001,
+          "old": 0.075
+        },
+        {
+          "t": 6257,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.06666666666666667,
+          "pooledBase": 0.06666666666666667,
+          "old": 0.0625
+        },
+        {
+          "t": 6573,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.05555555555555555,
+          "pooledBase": 0.05555555555555555,
+          "old": 0.06818181818181818
+        },
+        {
+          "t": 6810,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.047619047619047616,
+          "pooledBase": 0.047619047619047616,
+          "old": 0.04500000000000001
+        },
+        {
+          "t": 7071,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.042857142857142864,
+          "pooledBase": 0.041666666666666664,
+          "old": 0.04090909090909091
+        },
+        {
+          "t": 7536,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 5,
+          "pooledPhase": 0.037500000000000006,
+          "pooledBase": 0.037500000000000006,
+          "old": 0.041666666666666664
+        },
+        {
+          "t": 7722,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 1,
+          "pooledPhase": 0.05,
+          "pooledBase": 0.05,
+          "old": 0.03571428571428571
+        },
+        {
+          "t": 7905,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 2,
+          "pooledPhase": 0.04,
+          "pooledBase": 0.04,
+          "old": 0.03296703296703297
+        },
+        {
+          "t": 8397,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.0375,
+          "pooledBase": 0.02727272727272727,
+          "old": 0.023076923076923078
+        },
+        {
+          "t": 8649,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.025641025641025644,
+          "pooledBase": 0.025641025641025644,
+          "old": 0.019780219780219783
+        },
+        {
+          "t": 8897,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 7,
+          "pooledPhase": 0.023076923076923078,
+          "pooledBase": 0.023076923076923078,
+          "old": 0.016483516483516484
+        },
+        {
+          "t": 9376,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 8,
+          "pooledPhase": 0.02097902097902098,
+          "pooledBase": 0.02097902097902098,
+          "old": 0.020089285714285712
+        },
+        {
+          "t": 9556,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 5,
+          "pooledPhase": 0.022058823529411763,
+          "pooledBase": 0.01948051948051948,
+          "old": 0.015625
+        },
+        {
+          "t": 10178,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 9,
+          "pooledPhase": 0.017857142857142856,
+          "pooledBase": 0.017857142857142856,
+          "old": 0.012244897959183673
+        },
+        {
+          "t": 10524,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.018518518518518517,
+          "pooledBase": 0.016666666666666666,
+          "old": 0.012605042016806721
+        },
+        {
+          "t": 10704,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 7,
+          "pooledPhase": 0.016666666666666666,
+          "pooledBase": 0.015384615384615385,
+          "old": 0.02608695652173913
+        },
+        {
+          "t": 10936,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 8,
+          "pooledPhase": 0.01515151515151515,
+          "pooledBase": 0.014285714285714287,
+          "old": 0.00980392156862745
+        },
+        {
+          "t": 11469,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 3,
+          "pooledPhase": 0.02,
+          "pooledBase": 0.02,
+          "old": 0.010416666666666666
+        },
+        {
+          "t": 11703,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 11,
+          "pooledPhase": 0.011904761904761904,
+          "pooledBase": 0.011904761904761904,
+          "old": 0.026785714285714284
+        },
+        {
+          "t": 13547,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 12,
+          "pooledPhase": 0.01111111111111111,
+          "pooledBase": 0.01111111111111111,
+          "old": 0.016666666666666663
+        },
+        {
+          "t": 13815,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 13,
+          "pooledPhase": 0.010416666666666666,
+          "pooledBase": 0.010416666666666666,
+          "old": 0.008695652173913044
+        },
+        {
+          "t": 14421,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 9,
+          "pooledPhase": 0.010869565217391304,
+          "pooledBase": 0.010000000000000002,
+          "old": 0.006122448979591836
+        },
+        {
+          "t": 14680,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 14,
+          "pooledPhase": 0.009287925696594427,
+          "pooledBase": 0.009287925696594427,
+          "old": 0.012413793103448275
+        },
+        {
+          "t": 14905,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 15,
+          "pooledPhase": 0.008771929824561403,
+          "pooledBase": 0.008771929824561403,
+          "old": 0.010344827586206896
+        },
+        {
+          "t": 15166,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 16,
+          "pooledPhase": 0.008310249307479223,
+          "pooledBase": 0.008310249307479223,
+          "old": 0.006410256410256411
+        },
+        {
+          "t": 15448,
+          "witnessed": true,
+          "phase": "sustained-contact",
+          "priorPhase": 10,
+          "pooledPhase": 0.008875739644970414,
+          "pooledBase": 0.008152173913043478,
+          "old": 0.005408653846153846
+        },
+        {
+          "t": 15728,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 17,
+          "pooledPhase": 0.015000000000000003,
+          "pooledBase": 0.015000000000000003,
+          "old": 0.047802197802197806
+        },
+        {
+          "t": 15941,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 18,
+          "pooledPhase": 0.014285714285714287,
+          "pooledBase": 0.014285714285714287,
+          "old": 0.021176470588235293
+        },
+        {
+          "t": 16247,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 11,
+          "pooledPhase": 0.07908163265306123,
+          "pooledBase": 0.06588235294117648,
+          "old": 0.01764705882352941
+        },
+        {
+          "t": 16553,
+          "witnessed": true,
+          "phase": "sustained-contact",
+          "priorPhase": 12,
+          "pooledPhase": 0.07380952380952381,
+          "pooledBase": 0.06222222222222223,
+          "old": 0.01654411764705882
+        },
+        {
+          "t": 16891,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 4,
+          "pooledPhase": 0.03474903474903475,
+          "pooledBase": 0.03474903474903475,
+          "old": 0.046153846153846156
+        },
+        {
+          "t": 17686,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.038461538461538464,
+          "pooledBase": 0.11133603238866396,
+          "old": 0.11851851851851852
+        },
+        {
+          "t": 17859,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 19,
+          "pooledPhase": 0.017045454545454544,
+          "pooledBase": 0.017045454545454544,
+          "old": 0.08333333333333334
+        },
+        {
+          "t": 29538,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 20,
+          "pooledPhase": 0.016304347826086956,
+          "pooledBase": 0.016304347826086956,
+          "old": 0.03292682926829268
+        },
+        {
+          "t": 30483,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.0313588850174216,
+          "pooledBase": 0.10535714285714286,
+          "old": 0.0313588850174216
+        }
+      ]
+    },
+    {
+      "seed": 74236,
+      "actor": "aster",
+      "rows": [
+        {
+          "t": 3583,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.25,
+          "pooledBase": 0.25,
+          "old": 0.25
+        },
+        {
+          "t": 3853,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.2,
+          "pooledBase": 0.2,
+          "old": 0.2
+        },
+        {
+          "t": 4118,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.15000000000000002,
+          "pooledBase": 0.15000000000000002,
+          "old": 0.15000000000000002
+        },
+        {
+          "t": 4774,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.125,
+          "pooledBase": 0.125,
+          "old": 0.125
+        },
+        {
+          "t": 5493,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 0,
+          "pooledPhase": 0.2222222222222222,
+          "pooledBase": 0.2222222222222222,
+          "old": 0.34375
+        },
+        {
+          "t": 5855,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.14285714285714285,
+          "pooledBase": 0.14285714285714285,
+          "old": 0.275
+        },
+        {
+          "t": 6857,
+          "witnessed": false,
+          "phase": "contact-onset-unknown",
+          "priorPhase": 1,
+          "pooledPhase": 0.3181818181818182,
+          "pooledBase": 0.19642857142857142,
+          "old": 0.3
+        },
+        {
+          "t": 7173,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 1,
+          "pooledPhase": 0.125,
+          "pooledBase": 0.125,
+          "old": 0.10909090909090909
+        },
+        {
+          "t": 7363,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 5,
+          "pooledPhase": 0.08333333333333333,
+          "pooledBase": 0.08333333333333333,
+          "old": 0.0909090909090909
+        },
+        {
+          "t": 7590,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 1,
+          "pooledPhase": 0.10714285714285714,
+          "pooledBase": 0.1625,
+          "old": 0.07792207792207792
+        },
+        {
+          "t": 7846,
+          "witnessed": false,
+          "phase": "sustained-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.08571428571428572,
+          "pooledBase": 0.14444444444444446,
+          "old": 0.05844155844155844
+        },
+        {
+          "t": 8098,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 2,
+          "pooledPhase": 0.08,
+          "pooledBase": 0.08,
+          "old": 0.09375
+        },
+        {
+          "t": 8339,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 6,
+          "pooledPhase": 0.05555555555555555,
+          "pooledBase": 0.05555555555555555,
+          "old": 0.05357142857142857
+        },
+        {
+          "t": 9429,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 2,
+          "pooledPhase": 0.06666666666666667,
+          "pooledBase": 0.12307692307692308,
+          "old": 0.04
+        },
+        {
+          "t": 9737,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 8,
+          "pooledPhase": 0.04195804195804196,
+          "pooledBase": 0.04195804195804196,
+          "old": 0.03428571428571429
+        },
+        {
+          "t": 9985,
+          "witnessed": true,
+          "phase": "sustained-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.05263157894736842,
+          "pooledBase": 0.11038961038961038,
+          "old": 0.03125
+        },
+        {
+          "t": 10268,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 3,
+          "pooledPhase": 0.075,
+          "pooledBase": 0.075,
+          "old": 0.11458333333333334
+        },
+        {
+          "t": 10445,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 9,
+          "pooledPhase": 0.05000000000000001,
+          "pooledBase": 0.05000000000000001,
+          "old": 0.1625
+        },
+        {
+          "t": 10838,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 10,
+          "pooledPhase": 0.04615384615384616,
+          "pooledBase": 0.04615384615384616,
+          "old": 0.13
+        },
+        {
+          "t": 11280,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 11,
+          "pooledPhase": 0.042857142857142864,
+          "pooledBase": 0.042857142857142864,
+          "old": 0.10833333333333334
+        },
+        {
+          "t": 14052,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 4,
+          "pooledPhase": 0.05590062111801242,
+          "pooledBase": 0.05590062111801242,
+          "old": 0.045
+        },
+        {
+          "t": 14292,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 12,
+          "pooledPhase": 0.0375,
+          "pooledBase": 0.0375,
+          "old": 0.028124999999999997
+        },
+        {
+          "t": 15190,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 3,
+          "pooledPhase": 0.05769230769230769,
+          "pooledBase": 0.17916666666666667,
+          "old": 0.22045454545454546
+        },
+        {
+          "t": 15761,
+          "witnessed": false,
+          "phase": "recent-contact",
+          "priorPhase": 4,
+          "pooledPhase": 0.04945054945054945,
+          "pooledBase": 0.16538461538461538,
+          "old": 0.1595547309833024
+        },
+        {
+          "t": 16153,
+          "witnessed": false,
+          "phase": "phase-unavailable",
+          "priorPhase": 5,
+          "pooledPhase": 0.04326923076923077,
+          "pooledBase": 0.04326923076923077,
+          "old": 0.07636363636363636
+        },
+        {
+          "t": 16747,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 13,
+          "pooledPhase": 0.029605263157894735,
+          "pooledBase": 0.029605263157894735,
+          "old": 0.021739130434782608
+        },
+        {
+          "t": 16982,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 14,
+          "pooledPhase": 0.02786377708978328,
+          "pooledBase": 0.02786377708978328,
+          "old": 0.019565217391304346
+        },
+        {
+          "t": 17656,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 15,
+          "pooledPhase": 0.02631578947368421,
+          "pooledBase": 0.02631578947368421,
+          "old": 0.017786561264822132
+        },
+        {
+          "t": 29480,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 16,
+          "pooledPhase": 0.02493074792243767,
+          "pooledBase": 0.02493074792243767,
+          "old": 0.0661764705882353
+        },
+        {
+          "t": 31231,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 17,
+          "pooledPhase": 0.023684210526315787,
+          "pooledBase": 0.023684210526315787,
+          "old": 0.052941176470588235
+        },
+        {
+          "t": 42897,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 18,
+          "pooledPhase": 0.022556390977443608,
+          "pooledBase": 0.022556390977443608,
+          "old": 0.05142857142857142
+        },
+        {
+          "t": 43285,
+          "witnessed": false,
+          "phase": "no-contact",
+          "priorPhase": 19,
+          "pooledPhase": 0.021531100478468897,
+          "pooledBase": 0.021531100478468897,
+          "old": 0.04285714285714285
+        }
+      ]
+    }
+  ]
+}
