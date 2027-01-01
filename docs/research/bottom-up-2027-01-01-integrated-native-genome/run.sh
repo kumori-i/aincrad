@@ -370,3 +370,15 @@ node guards-context-attention.mjs
 (cd fresh;node context-live-run.mjs 3 unified-shadow fresh 240 shadow)
 node audit-live-context.mjs
 cmp live-context-results.json "$contextLive/live-context-results.json"
+cp "$contextLive/"{CAUSAL-PROTOCOL.md,audit-context-causal.mjs,causal-freeze.sha256} .
+cp "$contextLive/context-causal-run.mjs" fresh/
+sha256sum -c causal-freeze.sha256
+# The next matched active context test is preregistered; no result yet.
+
+delayed="$integrated/delayed-opportunities"
+mkdir "$lab/native-delayed-opportunity"
+cd "$lab/native-delayed-opportunity"
+cp "$delayed/"{PROTOCOL.md,audit-delayed-opportunities.mjs,freeze.sha256} .
+sha256sum -c freeze.sha256
+node audit-delayed-opportunities.mjs
+cmp delayed-opportunities-results.json "$delayed/delayed-opportunities-results.json"

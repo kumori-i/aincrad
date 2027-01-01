@@ -1,0 +1,110 @@
+{
+  "checks": 3547,
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "menus": 296,
+        "ordinary:inquiry:not-motor": 183,
+        "extended:inquiry:not-motor": 183,
+        "ordinary:attention:not-optional-object-route": 256,
+        "extended:attention:not-optional-object-route": 256,
+        "ordinary:attention:no-retained-peer-state": 13,
+        "extended:attention:no-retained-peer-state": 13,
+        "ordinary:inquiry:no-matching-peer-state": 34,
+        "extended:inquiry:no-matching-peer-state": 34,
+        "ordinary:inquiry:not-feasible": 52,
+        "extended:inquiry:not-feasible": 52,
+        "immediate-visible-memory": 25,
+        "ordinary:inquiry:already-tried-target": 1,
+        "extended:inquiry:already-tried-target": 1,
+        "lifetime-priority-or-proven-success": 16,
+        "ordinary:attention:incumbent-already-relevant": 1,
+        "extended:attention:incumbent-already-relevant": 1,
+        "ordinary:inquiry:priority-or-scope": 10,
+        "extended:inquiry:priority-or-scope": 10,
+        "ordinary:attention:priority-or-scope": 10,
+        "extended:attention:priority-or-scope": 10
+      },
+      "ordinaryEligible": [],
+      "extendedOnly": []
+    },
+    {
+      "i": 1,
+      "counts": {
+        "menus": 432,
+        "ordinary:inquiry:not-motor": 241,
+        "extended:inquiry:not-motor": 241,
+        "ordinary:attention:not-optional-object-route": 353,
+        "extended:attention:not-optional-object-route": 353,
+        "ordinary:attention:no-retained-peer-state": 31,
+        "extended:attention:no-retained-peer-state": 26,
+        "ordinary:inquiry:no-matching-peer-state": 73,
+        "extended:inquiry:no-matching-peer-state": 72,
+        "ordinary:inquiry:not-feasible": 70,
+        "extended:inquiry:not-feasible": 70,
+        "lifetime-priority-or-proven-success": 47,
+        "immediate-visible-memory": 18,
+        "ordinary:inquiry:already-tried-target": 1,
+        "extended:inquiry:already-tried-target": 1,
+        "additional-delayed-visible-memory": 32,
+        "extended:attention:no-qualifying-route": 6,
+        "ordinary:attention:no-qualifying-route": 1,
+        "extended:inquiry:already-own-custody": 1
+      },
+      "ordinaryEligible": [],
+      "extendedOnly": []
+    },
+    {
+      "i": 2,
+      "counts": {
+        "menus": 255,
+        "ordinary:inquiry:not-motor": 147,
+        "extended:inquiry:not-motor": 147,
+        "ordinary:attention:not-optional-object-route": 211,
+        "extended:attention:not-optional-object-route": 211,
+        "ordinary:attention:no-retained-peer-state": 26,
+        "extended:attention:no-retained-peer-state": 25,
+        "ordinary:inquiry:no-matching-peer-state": 54,
+        "extended:inquiry:no-matching-peer-state": 53,
+        "ordinary:inquiry:not-feasible": 38,
+        "extended:inquiry:not-feasible": 38,
+        "ordinary:inquiry:priority-or-scope": 1,
+        "extended:inquiry:priority-or-scope": 1,
+        "ordinary:attention:priority-or-scope": 1,
+        "extended:attention:priority-or-scope": 1,
+        "lifetime-priority-or-proven-success": 15,
+        "immediate-visible-memory": 38,
+        "ordinary:attention:no-qualifying-route": 2,
+        "extended:attention:no-qualifying-route": 3,
+        "additional-delayed-visible-memory": 9,
+        "extended:inquiry:already-own-custody": 1
+      },
+      "ordinaryEligible": [],
+      "extendedOnly": []
+    },
+    {
+      "i": 3,
+      "counts": {
+        "menus": 182,
+        "ordinary:inquiry:not-motor": 104,
+        "extended:inquiry:not-motor": 104,
+        "ordinary:attention:not-optional-object-route": 156,
+        "extended:attention:not-optional-object-route": 156,
+        "ordinary:attention:no-retained-peer-state": 10,
+        "extended:attention:no-retained-peer-state": 10,
+        "ordinary:inquiry:no-matching-peer-state": 42,
+        "extended:inquiry:no-matching-peer-state": 42,
+        "ordinary:inquiry:not-feasible": 20,
+        "extended:inquiry:not-feasible": 20,
+        "lifetime-priority-or-proven-success": 9,
+        "ordinary:inquiry:priority-or-scope": 7,
+        "extended:inquiry:priority-or-scope": 7,
+        "ordinary:attention:priority-or-scope": 7,
+        "extended:attention:priority-or-scope": 7
+      },
+      "ordinaryEligible": [],
+      "extendedOnly": []
+    }
+  ]
+}
