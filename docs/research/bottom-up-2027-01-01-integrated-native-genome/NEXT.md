@@ -1110,3 +1110,9 @@ matched same social gate, two prior-rich panels excluded. Passive
 negative exact-source no-visible-change alternative, known own
 success on distinct cue, existing own-only proposals veto,21 guards.
 No actual behavioral result before frozen publication.
+Shadow concept-level social consolidation frozen before any completed
+choice-panel output. Repeated tentative bindings on distinct sources
+can retain a cue/motor association beyond prior single-observation60s
+gate, with bounded immutable private memory, separate own concept
+confirmation/counterevidence surviving recent receipts and conservative
+overflow. 393 guards. No action authority or empirical claim.

@@ -1962,6 +1962,14 @@ cp "$freshChoice/"{social-choice-holdout-run.mjs,audit-social-choice-holdout.mjs
 sha256sum -c fresh-choice-run-freeze.sha256
 node --check social-choice-holdout-run.mjs
 
+socialConsolidation="$integrated/social-consolidation"
+for dest in "$lab/social-choice-v1/fresh" "$lab/social-choice-holdout-v1/fresh";do
+ cd "$dest"
+ cp "$socialConsolidation/"*.mjs "$socialConsolidation/consolidation-freeze.sha256" .
+ sha256sum -c consolidation-freeze.sha256
+ node test-social-association-memory.mjs
+done
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"
