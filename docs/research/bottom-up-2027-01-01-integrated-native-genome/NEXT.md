@@ -884,3 +884,20 @@ world change claimed. Next actual host test uses the same ordinary agents
 and natural movement, comparing a physical variant against a withheld
 variant and recording actual own sensory changes without prescribing an
 interpretation or shelter action.
+
+## Jan 1 12:28 UTC: actual sensory association and one future prediction
+
+[Native matched thermal recess trial](thermal-recess/live/RESULT.md):
+Mira naturally crossed a physically effective rock recess twice and stored
+two own reversible sensory associations with the observed visual feature.
+Her earlier memory predicted the later sensed ambient conditions before
+current feedback; matched shadow had no association or forecast.
+Real brief thermal strain relief in both crossings, no independent
+shelter-seeking action yet. Promote this portable no-authority learner as
+65th optional DNA module. Next learn when to revisit and remain at a useful
+feature while preserving existing care priorities.
+
+[Purpose progress diagnostic](purpose-progress/RESULT.md) found 11/20
+later ordinary route attempts still improved distance after earlier own
+purpose stagnation signals. Do not suppress legitimate local progress.
+A native perceived competing-option audit is in progress.

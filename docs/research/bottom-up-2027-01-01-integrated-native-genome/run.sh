@@ -1724,4 +1724,34 @@ sha256sum -c thermal-host-freeze.sha256
 replay node audit-thermal-host-envelope.mjs thermal-host-envelope.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-1.json"
 replay cmp thermal-host-envelope.json "$thermal/thermal-host-envelope.json"
 
+thermalLive="$thermal/live"
+mkdir -p "$lab/thermal-recess-v1/live"
+cd "$lab/thermal-recess-v1/live"
+cp "$lab/prepared-inquiry-v1/fresh/"*.mjs "$lab/prepared-inquiry-v1/fresh/"*panel.json .
+cp -aL "$lab/prepared-inquiry-v1/fresh/source" source
+cp "$thermalLive/"*.mjs "$thermalLive/"*.patch "$thermalLive/"*.sha256 .
+cp "$thermalLive/source/src/"* source/src/
+sha256sum -c thermal-recess-live-freeze.sha256
+sha256sum -c thermal-recess-audit-freeze.sha256
+sha256sum -c thermal-recess-before.sha256
+patch --batch --fuzz=0 -p0 < thermal-recess-host.patch
+sha256sum -c thermal-recess-after.sha256
+cmp own-local-transition.mjs "$repo/dna/experimental/own-local-transition.mjs"
+node test-own-local-transition.mjs
+(cd "$thermalLive";sha256sum -c results.sha256)
+replay node thermal-recess-run.mjs 1 admission-withheld prepared-holdout 3300 shadow on active shadow physical
+replay node thermal-recess-run.mjs 1 admission-withheld prepared-holdout 3300 shadow on active shadow shadow
+replay node audit-thermal-recess-live.mjs prepared-holdout-recess-physical-1.json prepared-holdout-recess-shadow-1.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-1.json" thermal-recess-live-results.json
+replay cmp thermal-recess-live-results.json "$thermalLive/thermal-recess-live-results.json"
+
+purposeProgress="$integrated/purpose-progress"
+mkdir -p "$lab/purpose-progress-v1"
+cd "$lab/purpose-progress-v1"
+cp "$purposeProgress/"*.mjs "$purposeProgress/"*.sha256 .
+sha256sum -c purpose-progress-freeze.sha256
+node test-own-purpose-progress.mjs
+(cd "$purposeProgress";sha256sum -c results.sha256)
+replay node audit-own-purpose-progress.mjs "$lab/route-choice-v1/fresh/prepared-holdout-route-choice-shadow-0.json" purpose-progress-audit.json
+replay cmp purpose-progress-audit.json "$purposeProgress/purpose-progress-audit.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

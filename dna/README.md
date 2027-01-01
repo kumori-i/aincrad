@@ -225,3 +225,5 @@ because of digestive record saturation, not physiology at physical
 capacity. No completed goal advantage, no action dispatch in the portable
 functions, and no normal-game activation. Separate actual body physics
 from accounting resources before further learning tests.
+
+[Own local sensory transition](experimental/own-local-transition.mjs) learns a bounded reversible association between a personally observed feature and the agent's own local ambient sensation. Native Mira encountered a new opt-in physical rock recess twice without an instructed shelter action, remembered two reversible transitions and correctly forecast the second visit's conditions before its feedback; withheld shadow had no records. The host's roof geometry and climate are not DNA, and learned associations are private individual memory. This does not grant action authority or prove shelter-seeking. [Evidence](../docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-recess/live/RESULT.md).

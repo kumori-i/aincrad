@@ -300,3 +300,19 @@ primitive available. A research-only natural rock recess host prototype
 passed physical relief and local geometry checks; no artificial learned
 temperature labels, agent movement instruction, default/save changes or
 claim of autonomous shelter use. Genome remains 64 modules.
+
+### Jan 1: firsthand environment association (65th module)
+
+[Native thermal recess matched study](../docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-recess/live/RESULT.md):
+Mira naturally crossed one rock recess twice, recorded two private reversible
+local ambient sensations, and forecast the second one from her earlier
+experience. Two short actual protected periods reduced cold strain versus
+matched ordinary exposure. Shadow contained the same visual feature but
+no thermal effect and no memory record. Action choice remains unchanged; no
+known warmth-seeking skill or generalization proven. The portable learner is
+an experimental opt-in module, the physical roof is a research host only.
+
+[Purpose progress study](../docs/research/bottom-up-2027-01-01-integrated-native-genome/purpose-progress/RESULT.md):
+20 own prospectively flagged purpose stagnation signals, 11 next attempts
+still made meaningful progress. Preserve this as a diagnostic and require a
+genuine competing opportunity rather than force abandonment.

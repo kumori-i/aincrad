@@ -1464,6 +1464,31 @@
       "capabilities": [
         "consolidating-own-body-associations"
       ]
+    },
+    {
+      "id": "own-local-sensory-transition",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-local-transition.mjs"
+      ],
+      "factory": "createOwnLocalTransition",
+      "requires": [
+        "senses",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "maxGap": 0.35,
+        "episodeSeconds": 12,
+        "limit": 64,
+        "defaultNearRadius": 40,
+        "defaultVisionRadius": 400
+      },
+      "capabilities": [
+        "own-local-sensory-transition"
+      ]
     }
   ],
   "experimentalRuntime": {

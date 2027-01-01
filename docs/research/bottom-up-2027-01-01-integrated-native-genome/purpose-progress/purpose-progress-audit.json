@@ -1,0 +1,2470 @@
+{
+  "checks": 211,
+  "out": [
+    {
+      "actor": "aster",
+      "queries": 55,
+      "reasons": {
+        "insufficient-paid-purpose-work": 25,
+        "same-waypoint-only": 1,
+        "reconsider-purpose": 15,
+        "purpose-still-progressing": 14
+      },
+      "signals": [
+        {
+          "actor": "aster",
+          "t": 45778,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 762.9666666663014,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -6882.800767264679,
+              "y": -4283.969781774592
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 2811.1872888728267,
+            "netClosing": -1600.9656554055005,
+            "paidClosing": 189.00206259300512,
+            "remainingFromBest": 1735.1130261186388,
+            "paid": 48.06666666662295,
+            "distinctWaypoints": 2,
+            "attempts": 4,
+            "lastClosing": 18.576616197144176,
+            "evidence": [
+              {
+                "event": 492,
+                "endedAt": 648.5666666664055,
+                "paid": 12.016666666655738,
+                "closing": 20.993507829605733,
+                "waypoint": {
+                  "x": -9040,
+                  "y": -5520
+                }
+              },
+              {
+                "event": 494,
+                "endedAt": 661.2499999997273,
+                "paid": 12.016666666655738,
+                "closing": 18.544729596253546,
+                "waypoint": {
+                  "x": -9040,
+                  "y": -5520
+                }
+              },
+              {
+                "event": 497,
+                "endedAt": 673.9333333330491,
+                "paid": 12.016666666655738,
+                "closing": 130.88720897000167,
+                "waypoint": {
+                  "x": -9040,
+                  "y": -5520
+                }
+              },
+              {
+                "event": 500,
+                "endedAt": 686.6166666663709,
+                "paid": 12.016666666655738,
+                "closing": 18.576616197144176,
+                "waypoint": {
+                  "x": -9120,
+                  "y": -5600
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 45600,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "resting",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 542,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 827.7236192503908
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 48061,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 801.0166666662668,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -7988.220804614381,
+              "y": -4530.63445317823
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 1772.1993532631614,
+            "netClosing": -561.9777197958351,
+            "paidClosing": 1264.6941842737908,
+            "remainingFromBest": 696.1250905089735,
+            "paid": 84.11666666659016,
+            "distinctWaypoints": 5,
+            "attempts": 7,
+            "lastClosing": 18.50726477007447,
+            "evidence": [
+              {
+                "event": 492,
+                "endedAt": 648.5666666664055,
+                "paid": 12.016666666655738,
+                "closing": 20.993507829605733,
+                "waypoint": {
+                  "x": -9040,
+                  "y": -5520
+                }
+              },
+              {
+                "event": 494,
+                "endedAt": 661.2499999997273,
+                "paid": 12.016666666655738,
+                "closing": 18.544729596253546,
+                "waypoint": {
+                  "x": -9040,
+                  "y": -5520
+                }
+              },
+              {
+                "event": 497,
+                "endedAt": 673.9333333330491,
+                "paid": 12.016666666655738,
+                "closing": 130.88720897000167,
+                "waypoint": {
+                  "x": -9040,
+                  "y": -5520
+                }
+              },
+              {
+                "event": 500,
+                "endedAt": 686.6166666663709,
+                "paid": 12.016666666655738,
+                "closing": 18.576616197144176,
+                "waypoint": {
+                  "x": -9120,
+                  "y": -5600
+                }
+              },
+              {
+                "event": 542,
+                "endedAt": 774.9833333329572,
+                "paid": 12.016666666655738,
+                "closing": 827.7236192503908,
+                "waypoint": {
+                  "x": -7680,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 545,
+                "endedAt": 787.666666666279,
+                "paid": 12.016666666655738,
+                "closing": 229.46123766032042,
+                "waypoint": {
+                  "x": -8320,
+                  "y": -5200
+                }
+              },
+              {
+                "event": 548,
+                "endedAt": 800.3499999996008,
+                "paid": 12.016666666655738,
+                "closing": 18.50726477007447,
+                "waypoint": {
+                  "x": -8640,
+                  "y": -5120
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 48000,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 550,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 131.05845662644674
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 54925,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 915.4166666661628,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -6868.227977987786,
+              "y": -4210.633144160929
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 2861.897439615606,
+            "netClosing": -50.710150742779206,
+            "paidClosing": 1269.3779696941187,
+            "remainingFromBest": 1220.7565429788913,
+            "paid": 72.09999999993443,
+            "distinctWaypoints": 5,
+            "attempts": 6,
+            "lastClosing": 17.98948155804146,
+            "evidence": [
+              {
+                "event": 542,
+                "endedAt": 774.9833333329572,
+                "paid": 12.016666666655738,
+                "closing": 827.7236192503908,
+                "waypoint": {
+                  "x": -7680,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 545,
+                "endedAt": 787.666666666279,
+                "paid": 12.016666666655738,
+                "closing": 229.46123766032042,
+                "waypoint": {
+                  "x": -8320,
+                  "y": -5200
+                }
+              },
+              {
+                "event": 548,
+                "endedAt": 800.3499999996008,
+                "paid": 12.016666666655738,
+                "closing": 18.50726477007447,
+                "waypoint": {
+                  "x": -8640,
+                  "y": -5120
+                }
+              },
+              {
+                "event": 550,
+                "endedAt": 813.0333333329226,
+                "paid": 12.016666666655738,
+                "closing": 131.05845662644674,
+                "waypoint": {
+                  "x": -8640,
+                  "y": -5120
+                }
+              },
+              {
+                "event": 562,
+                "endedAt": 902.0666666661749,
+                "paid": 12.016666666655738,
+                "closing": 44.63790982884484,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4800
+                }
+              },
+              {
+                "event": 565,
+                "endedAt": 914.7499999994967,
+                "paid": 12.016666666655738,
+                "closing": 17.98948155804146,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 54600,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 567,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 822.5346612846947
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 61749,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1029.1499999993928,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -6807.046810899087,
+              "y": -4208.187415637
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 2915.2268734388463,
+            "netClosing": -26.54267077292161,
+            "paidClosing": 1189.107359493363,
+            "remainingFromBest": 1161.4267991691456,
+            "paid": 60.08333333327869,
+            "distinctWaypoints": 4,
+            "attempts": 5,
+            "lastClosing": 18.400762048565184,
+            "evidence": [
+              {
+                "event": 562,
+                "endedAt": 902.0666666661749,
+                "paid": 12.016666666655738,
+                "closing": 44.63790982884484,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4800
+                }
+              },
+              {
+                "event": 565,
+                "endedAt": 914.7499999994967,
+                "paid": 12.016666666655738,
+                "closing": 17.98948155804146,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 567,
+                "endedAt": 927.4333333328185,
+                "paid": 12.016666666655738,
+                "closing": 822.5346612846947,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 569,
+                "endedAt": 940.1166666661403,
+                "paid": 12.016666666655738,
+                "closing": 285.5445447732168,
+                "waypoint": {
+                  "x": -8320,
+                  "y": -5120
+                }
+              },
+              {
+                "event": 571,
+                "endedAt": 952.7999999994621,
+                "paid": 12.016666666655738,
+                "closing": 18.400762048565184,
+                "waypoint": {
+                  "x": -8640,
+                  "y": -5120
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 61200,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "resting",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 581,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 71.21204191937477
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 70337,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1172.283333332596,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -6788.278886234569,
+              "y": -4130.620852072006
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 2972.2149721045303,
+            "netClosing": -56.98809866568399,
+            "paidClosing": 1065.7942243205243,
+            "remainingFromBest": 991.9546204906337,
+            "paid": 60.08333333327869,
+            "distinctWaypoints": 3,
+            "attempts": 5,
+            "lastClosing": -18.047634656840273,
+            "evidence": [
+              {
+                "event": 581,
+                "endedAt": 1041.1666666660485,
+                "paid": 12.016666666655738,
+                "closing": 71.21204191937477,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 584,
+                "endedAt": 1053.8499999993703,
+                "paid": 12.016666666655738,
+                "closing": 17.968266018511713,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 587,
+                "endedAt": 1066.533333332692,
+                "paid": 12.016666666655738,
+                "closing": 822.5346116620876,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 602,
+                "endedAt": 1083.2499999993436,
+                "paid": 12.016666666655738,
+                "closing": 172.1269393773905,
+                "waypoint": {
+                  "x": -8400,
+                  "y": -4800
+                }
+              },
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 70200,
+            "body": {
+              "hunger": "peckish",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 617,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 17.93876243361501
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 71098,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1184.9666666659177,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -6788.2338455587815,
+              "y": -4130.633677462471
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 2972.2460631136873,
+            "netClosing": -57.01918967484107,
+            "paidClosing": 1083.7329867541393,
+            "remainingFromBest": 991.9857114997908,
+            "paid": 72.09999999993443,
+            "distinctWaypoints": 4,
+            "attempts": 6,
+            "lastClosing": 17.93876243361501,
+            "evidence": [
+              {
+                "event": 581,
+                "endedAt": 1041.1666666660485,
+                "paid": 12.016666666655738,
+                "closing": 71.21204191937477,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 584,
+                "endedAt": 1053.8499999993703,
+                "paid": 12.016666666655738,
+                "closing": 17.968266018511713,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 587,
+                "endedAt": 1066.533333332692,
+                "paid": 12.016666666655738,
+                "closing": 822.5346116620876,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 602,
+                "endedAt": 1083.2499999993436,
+                "paid": 12.016666666655738,
+                "closing": 172.1269393773905,
+                "waypoint": {
+                  "x": -8400,
+                  "y": -4800
+                }
+              },
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 70800,
+            "body": {
+              "hunger": "peckish",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 619,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 127.8733620824787
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 77161,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1286.0166666658258,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5621.308440455576,
+              "y": -3822.649193237544
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4138.193039840944,
+            "netClosing": -1202.01051278069,
+            "paidClosing": 145.96051566032247,
+            "remainingFromBest": 1294.209727659052,
+            "paid": 48.06666666662295,
+            "distinctWaypoints": 3,
+            "attempts": 4,
+            "lastClosing": 18.196025801069027,
+            "evidence": [
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 76800,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "resting",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 657,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 46.38761697261907
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 78833,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1313.8833333324671,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5565.556270408794,
+              "y": -3707.5571205627016
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4241.364830973778,
+            "netClosing": -1305.1823039135243,
+            "paidClosing": 144.82663104307858,
+            "remainingFromBest": 1397.3815187918863,
+            "paid": 72.09999999993443,
+            "distinctWaypoints": 5,
+            "attempts": 6,
+            "lastClosing": -47.521501589862964,
+            "evidence": [
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 78600,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 666,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 18.631918294599927
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 79594,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1326.566666665789,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5566.203020204465,
+              "y": -3708.2593651289258
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4240.461667895354,
+            "netClosing": -1304.2791408351004,
+            "paidClosing": 163.4585493376785,
+            "remainingFromBest": 1396.4783557134624,
+            "paid": 84.11666666659016,
+            "distinctWaypoints": 6,
+            "attempts": 7,
+            "lastClosing": 18.631918294599927,
+            "evidence": [
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 79200,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 668,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 17.83046164020834
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 80435,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1340.5833333324429,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5540.086214458305,
+              "y": -3681.9979435685536
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4275.947196993228,
+            "netClosing": -1339.7646699329744,
+            "paidClosing": 181.28901097788685,
+            "remainingFromBest": 1431.9638848113364,
+            "paid": 96.1333333332459,
+            "distinctWaypoints": 6,
+            "attempts": 8,
+            "lastClosing": 17.83046164020834,
+            "evidence": [
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 668,
+                "endedAt": 1338.5833333324447,
+                "paid": 12.016666666655738,
+                "closing": 17.83046164020834,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 80400,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 677,
+            "code": "ROUTE_BLOCKED",
+            "paid": 1.833333333331666,
+            "actualClosing": -48.87494118870109
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 80585,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1343.0833333324406,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5491.013664932398,
+              "y": -3632.653180222169
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4342.693564207069,
+            "netClosing": -1406.5110371468154,
+            "paidClosing": 181.28901097788685,
+            "remainingFromBest": 1498.7102520251774,
+            "paid": 96.1333333332459,
+            "distinctWaypoints": 6,
+            "attempts": 8,
+            "lastClosing": 17.83046164020834,
+            "evidence": [
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 668,
+                "endedAt": 1338.5833333324447,
+                "paid": 12.016666666655738,
+                "closing": 17.83046164020834,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 80400,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 680,
+            "code": "ROUTE_BLOCKED",
+            "paid": 1.833333333331666,
+            "actualClosing": -49.17801500086807
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 80735,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1345.5833333324383,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5441.668901586013,
+              "y": -3583.308416875784
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4409.765760974812,
+            "netClosing": -1473.5832339145581,
+            "paidClosing": 181.28901097788685,
+            "remainingFromBest": 1565.7824487929201,
+            "paid": 96.1333333332459,
+            "distinctWaypoints": 6,
+            "attempts": 8,
+            "lastClosing": 17.83046164020834,
+            "evidence": [
+              {
+                "event": 615,
+                "endedAt": 1171.6166666659299,
+                "paid": 12.016666666655738,
+                "closing": -18.047634656840273,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 668,
+                "endedAt": 1338.5833333324447,
+                "paid": 12.016666666655738,
+                "closing": 17.83046164020834,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 80400,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 686,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": -31.852048704591652
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 81496,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1358.26666666576,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5404.993686915917,
+              "y": -3547.241870666336
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4459.3730210940075,
+            "netClosing": -1487.1580489894773,
+            "paidClosing": 167.48459693013547,
+            "remainingFromBest": 1615.3897089121156,
+            "paid": 96.1333333332459,
+            "distinctWaypoints": 6,
+            "attempts": 8,
+            "lastClosing": -31.852048704591652,
+            "evidence": [
+              {
+                "event": 617,
+                "endedAt": 1184.2999999992517,
+                "paid": 12.016666666655738,
+                "closing": 17.93876243361501,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 668,
+                "endedAt": 1338.5833333324447,
+                "paid": 12.016666666655738,
+                "closing": 17.83046164020834,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 686,
+                "endedAt": 1357.599999999094,
+                "paid": 12.016666666655738,
+                "closing": -31.852048704591652,
+                "waypoint": {
+                  "x": -6320,
+                  "y": -3600
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 81000,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 688,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 15.937209922221882
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 82257,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1370.949999999082,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5403.695219606939,
+              "y": -3545.725806406162
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4461.247074947648,
+            "netClosing": -1489.0010118339605,
+            "paidClosing": 165.48304441874234,
+            "remainingFromBest": 1617.263762765756,
+            "paid": 96.1333333332459,
+            "distinctWaypoints": 7,
+            "attempts": 8,
+            "lastClosing": 15.937209922221882,
+            "evidence": [
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 668,
+                "endedAt": 1338.5833333324447,
+                "paid": 12.016666666655738,
+                "closing": 17.83046164020834,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 686,
+                "endedAt": 1357.599999999094,
+                "paid": 12.016666666655738,
+                "closing": -31.852048704591652,
+                "waypoint": {
+                  "x": -6320,
+                  "y": -3600
+                }
+              },
+              {
+                "event": 688,
+                "endedAt": 1370.2833333324159,
+                "paid": 12.016666666655738,
+                "closing": 15.937209922221882,
+                "waypoint": {
+                  "x": -6240,
+                  "y": -3600
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 82200,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 690,
+            "code": "ACTION_TIMEOUT",
+            "paid": 5.08333333332871,
+            "actualClosing": 12.587140547947456
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 82602,
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+            "at": 1376.6999999990767,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5399.811126147201,
+              "y": -3542.1064883373438
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4466.40534847294,
+            "netClosing": -1494.1592853592529,
+            "paidClosing": 165.48304441874234,
+            "remainingFromBest": 1622.4220362910482,
+            "paid": 96.1333333332459,
+            "distinctWaypoints": 7,
+            "attempts": 8,
+            "lastClosing": 15.937209922221882,
+            "evidence": [
+              {
+                "event": 619,
+                "endedAt": 1196.9833333325735,
+                "paid": 12.016666666655738,
+                "closing": 127.8733620824787,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 622,
+                "endedAt": 1209.6666666658953,
+                "paid": 12.016666666655738,
+                "closing": 18.196025801069027,
+                "waypoint": {
+                  "x": -7600,
+                  "y": -4720
+                }
+              },
+              {
+                "event": 657,
+                "endedAt": 1298.0333333324816,
+                "paid": 12.016666666655738,
+                "closing": 46.38761697261907,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 663,
+                "endedAt": 1313.216666665801,
+                "paid": 12.016666666655738,
+                "closing": -47.521501589862964,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 666,
+                "endedAt": 1325.8999999991229,
+                "paid": 12.016666666655738,
+                "closing": 18.631918294599927,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 668,
+                "endedAt": 1338.5833333324447,
+                "paid": 12.016666666655738,
+                "closing": 17.83046164020834,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -3760
+                }
+              },
+              {
+                "event": 686,
+                "endedAt": 1357.599999999094,
+                "paid": 12.016666666655738,
+                "closing": -31.852048704591652,
+                "waypoint": {
+                  "x": -6320,
+                  "y": -3600
+                }
+              },
+              {
+                "event": 688,
+                "endedAt": 1370.2833333324159,
+                "paid": 12.016666666655738,
+                "closing": 15.937209922221882,
+                "waypoint": {
+                  "x": -6240,
+                  "y": -3600
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 82200,
+            "body": {
+              "hunger": "hungry",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 693,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 22.505076939841274
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "queries": 36,
+      "reasons": {
+        "insufficient-paid-purpose-work": 20,
+        "reconsider-purpose": 5,
+        "purpose-still-progressing": 11
+      },
+      "signals": [
+        {
+          "actor": "mira",
+          "t": 58550,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:mira:48\"]",
+            "at": 975.8333333327745,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -6788.2098088648245,
+              "y": -4130.639470108835
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 2972.2632207699144,
+            "netClosing": -943.8174182046589,
+            "paidClosing": 72.11601853892876,
+            "remainingFromBest": 992.0441090091626,
+            "paid": 36.04999999996721,
+            "distinctWaypoints": 2,
+            "attempts": 3,
+            "lastClosing": 18.183971833962005,
+            "evidence": [
+              {
+                "event": 606,
+                "endedAt": 871.7999999995358,
+                "paid": 12.016666666655738,
+                "closing": 48.22669080450373,
+                "waypoint": {
+                  "x": -8480,
+                  "y": -4880
+                }
+              },
+              {
+                "event": 645,
+                "endedAt": 962.4833333327866,
+                "paid": 12.016666666655738,
+                "closing": 5.705355900463019,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 647,
+                "endedAt": 975.1666666661084,
+                "paid": 12.016666666655738,
+                "closing": 18.183971833962005,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 58200,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 649,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 127.89049780064397
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 64613,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:mira:48\"]",
+            "at": 1076.8833333326827,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5621.308437319624,
+              "y": -3822.649189565047
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4138.19304431562,
+            "netClosing": -1177.8654787945038,
+            "paidClosing": 169.97586570822114,
+            "remainingFromBest": 1294.209732100775,
+            "paid": 48.06666666662295,
+            "distinctWaypoints": 2,
+            "attempts": 4,
+            "lastClosing": 18.19604017315214,
+            "evidence": [
+              {
+                "event": 645,
+                "endedAt": 962.4833333327866,
+                "paid": 12.016666666655738,
+                "closing": 5.705355900463019,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 647,
+                "endedAt": 975.1666666661084,
+                "paid": 12.016666666655738,
+                "closing": 18.183971833962005,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 649,
+                "endedAt": 987.8499999994302,
+                "paid": 12.016666666655738,
+                "closing": 127.89049780064397,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 652,
+                "endedAt": 1000.533333332752,
+                "paid": 12.016666666655738,
+                "closing": 18.19604017315214,
+                "waypoint": {
+                  "x": -7680,
+                  "y": -4560
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 64200,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "resting",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 691,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 53.66524501613003
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 66135,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:mira:48\"]",
+            "at": 1102.2499999993263,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5668.237769582922,
+              "y": -3810.6313597668027
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4102.194000616146,
+            "netClosing": -1141.8664350950298,
+            "paidClosing": 241.17500550693785,
+            "remainingFromBest": 1258.210688401301,
+            "paid": 72.09999999993443,
+            "distinctWaypoints": 4,
+            "attempts": 6,
+            "lastClosing": 17.533894782586685,
+            "evidence": [
+              {
+                "event": 645,
+                "endedAt": 962.4833333327866,
+                "paid": 12.016666666655738,
+                "closing": 5.705355900463019,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 647,
+                "endedAt": 975.1666666661084,
+                "paid": 12.016666666655738,
+                "closing": 18.183971833962005,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 649,
+                "endedAt": 987.8499999994302,
+                "paid": 12.016666666655738,
+                "closing": 127.89049780064397,
+                "waypoint": {
+                  "x": -7520,
+                  "y": -4640
+                }
+              },
+              {
+                "event": 652,
+                "endedAt": 1000.533333332752,
+                "paid": 12.016666666655738,
+                "closing": 18.19604017315214,
+                "waypoint": {
+                  "x": -7680,
+                  "y": -4560
+                }
+              },
+              {
+                "event": 691,
+                "endedAt": 1088.8999999993384,
+                "paid": 12.016666666655738,
+                "closing": 53.66524501613003,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 693,
+                "endedAt": 1101.5833333326602,
+                "paid": 12.016666666655738,
+                "closing": 17.533894782586685,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -4160
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 66000,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 696,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 823.2166662786954
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 73039,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:mira:48\"]",
+            "at": 1217.3166666658883,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5587.889723889089,
+              "y": -3730.7159170612535
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4210.7074954267055,
+            "netClosing": -72.51445111108569,
+            "paidClosing": 991.3111339115544,
+            "remainingFromBest": 1034.9536369455031,
+            "paid": 60.08333333327869,
+            "distinctWaypoints": 4,
+            "attempts": 5,
+            "lastClosing": -6.328148022105779,
+            "evidence": [
+              {
+                "event": 691,
+                "endedAt": 1088.8999999993384,
+                "paid": 12.016666666655738,
+                "closing": 53.66524501613003,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 693,
+                "endedAt": 1101.5833333326602,
+                "paid": 12.016666666655738,
+                "closing": 17.533894782586685,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -4160
+                }
+              },
+              {
+                "event": 696,
+                "endedAt": 1114.266666665982,
+                "paid": 12.016666666655738,
+                "closing": 823.2166662786954,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -4160
+                }
+              },
+              {
+                "event": 699,
+                "endedAt": 1126.9499999993038,
+                "paid": 12.016666666655738,
+                "closing": 103.22347585624811,
+                "waypoint": {
+                  "x": -7200,
+                  "y": -4560
+                }
+              },
+              {
+                "event": 718,
+                "endedAt": 1216.6499999992222,
+                "paid": 12.016666666655738,
+                "closing": -6.328148022105779,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4160
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 72600,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 722,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 17.868244299379512
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 73800,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "purpose": "[\"learned-procedure\",\"object:134\",\"technique:mira:48\"]",
+            "at": 1229.99999999921,
+            "goal": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "position": {
+              "x": -5588.209775429413,
+              "y": -3730.6394816737675
+            }
+          },
+          "signal": {
+            "reason": "reconsider-purpose",
+            "authority": false,
+            "distance": 4210.4619985460995,
+            "netClosing": -72.26895423047972,
+            "paidClosing": 1009.1793782109339,
+            "remainingFromBest": 1034.7081400648972,
+            "paid": 72.09999999993443,
+            "distinctWaypoints": 5,
+            "attempts": 6,
+            "lastClosing": 17.868244299379512,
+            "evidence": [
+              {
+                "event": 691,
+                "endedAt": 1088.8999999993384,
+                "paid": 12.016666666655738,
+                "closing": 53.66524501613003,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4240
+                }
+              },
+              {
+                "event": 693,
+                "endedAt": 1101.5833333326602,
+                "paid": 12.016666666655738,
+                "closing": 17.533894782586685,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -4160
+                }
+              },
+              {
+                "event": 696,
+                "endedAt": 1114.266666665982,
+                "paid": 12.016666666655738,
+                "closing": 823.2166662786954,
+                "waypoint": {
+                  "x": -6480,
+                  "y": -4160
+                }
+              },
+              {
+                "event": 699,
+                "endedAt": 1126.9499999993038,
+                "paid": 12.016666666655738,
+                "closing": 103.22347585624811,
+                "waypoint": {
+                  "x": -7200,
+                  "y": -4560
+                }
+              },
+              {
+                "event": 718,
+                "endedAt": 1216.6499999992222,
+                "paid": 12.016666666655738,
+                "closing": -6.328148022105779,
+                "waypoint": {
+                  "x": -6400,
+                  "y": -4160
+                }
+              },
+              {
+                "event": 722,
+                "endedAt": 1229.333333332544,
+                "paid": 12.016666666655738,
+                "closing": 17.868244299379512,
+                "waypoint": {
+                  "x": -6320,
+                  "y": -4240
+                }
+              }
+            ],
+            "requiresGenuineAlternative": true,
+            "guaranteedBenefit": false
+          },
+          "earlierBodySnapshot": {
+            "t": 73200,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "postChoiceOnly": {
+            "event": 725,
+            "code": "ACTION_TIMEOUT",
+            "paid": 12.016666666655738,
+            "actualClosing": 125.4198991903827
+          }
+        }
+      ]
+    }
+  ],
+  "policyChanged": false,
+  "scope": "Retrospective filter using only earlier own paid purpose receipts; body snapshots and later outcome are diagnostics, neither part of query nor authority."
+}

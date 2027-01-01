@@ -1,0 +1,729 @@
+{
+  "checks": 132,
+  "seed": 74204,
+  "horizon": 3300,
+  "shadowEarlierFields": 40,
+  "prefixFields": 40,
+  "prefixHash": "01708b31ad28a88b7e953c2eee0dfc8826261dd234de491bf00f4bf6e218ac40",
+  "out": [
+    {
+      "arm": "physical",
+      "firstClimate": {
+        "actor": "mira",
+        "at": 3109.133333345311,
+        "epoch": 0,
+        "scene": "valley",
+        "position": {
+          "x": 3250.0741232974556,
+          "y": -2880.000917135182
+        },
+        "base": {
+          "hour": 4.727555555635405,
+          "weather": "rainy",
+          "airTemperature": 4.485807068358908,
+          "temperature": 4.485807068358908,
+          "feltTemperature": 1.957057068358674,
+          "wind": 1.8,
+          "sheltered": false,
+          "shade": false,
+          "raining": true,
+          "rain": true,
+          "rainfall": 1
+        },
+        "actual": {
+          "hour": 4.727555555635405,
+          "weather": "rainy",
+          "airTemperature": 18,
+          "temperature": 18,
+          "feltTemperature": 18,
+          "wind": 0,
+          "sheltered": true,
+          "shade": true,
+          "raining": false,
+          "rain": false,
+          "rainfall": 0
+        }
+      },
+      "visibleActorFeaturePairs": 10,
+      "visibleFrames": 2170,
+      "episodes": [
+        {
+          "roof": "recess:structure:33:-29",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "firstAt": 3109.133333345311,
+          "lastAt": 3109.550000011983,
+          "entry": {
+            "x": 3250.0741232974556,
+            "y": -2880.000917135182
+          },
+          "exit": {
+            "x": 3310.074123284528,
+            "y": -2880.000045031593
+          },
+          "ticks": 26,
+          "seconds": 0.4333333333333333,
+          "before": {
+            "hot": 0,
+            "cold": 62.01152389058873,
+            "wetness": 18.291666666674455
+          },
+          "after": {
+            "hot": 0,
+            "cold": 61.97685722392202,
+            "wetness": 17.389000000007755
+          },
+          "firstClimate": {
+            "hour": 4.727555555635405,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          },
+          "firstOutsideClimate": {
+            "hour": 4.727555555635405,
+            "weather": "rainy",
+            "airTemperature": 4.485807068358908,
+            "temperature": 4.485807068358908,
+            "feltTemperature": 1.957057068358674,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "lastClimate": {
+            "hour": 4.7303333334132205,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          }
+        },
+        {
+          "roof": "recess:structure:33:-29",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "firstAt": 3112.283333345351,
+          "lastAt": 3112.700000012023,
+          "entry": {
+            "x": 3311.324123284511,
+            "y": -2880.0000000000027
+          },
+          "exit": {
+            "x": 3280.827645054139,
+            "y": -2850.0041084585428
+          },
+          "ticks": 26,
+          "seconds": 0.4333333333333333,
+          "before": {
+            "hot": 0,
+            "cold": 62.236085428247186,
+            "wetness": 12.375111111118796
+          },
+          "after": {
+            "hot": 0,
+            "cold": 62.20141876158048,
+            "wetness": 11.47244444445214
+          },
+          "firstClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          },
+          "firstOutsideClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 4.504619240246553,
+            "temperature": 4.504619240246553,
+            "feltTemperature": 2.153365906912989,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "lastClimate": {
+            "hour": 4.751333333413488,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          }
+        }
+      ],
+      "positiveThermalEpisodes": 2,
+      "wetnessReliefEpisodes": 2,
+      "transitions": [
+        {
+          "t": 186585,
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 3109.7500000119853,
+          "cue": {
+            "id": "recess:structure:33:-29",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "before": {
+            "at": 3109.0000000119758,
+            "position": {
+              "x": 3232.5741233056747,
+              "y": -2880.001453455835
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          },
+          "inside": {
+            "at": 3109.250000011979,
+            "position": {
+              "x": 3270.0741232880623,
+              "y": -2880.000304197294
+            },
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "after": {
+            "at": 3109.7500000119853,
+            "position": {
+              "x": 3342.574123284516,
+              "y": -2880.000015717601
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          }
+        },
+        {
+          "t": 186765,
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 3112.7500000120235,
+          "cue": {
+            "id": "recess:structure:33:-29",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "before": {
+            "at": 3112.000000012014,
+            "position": {
+              "x": 3351.324123284511,
+              "y": -2880.0000000000027
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          },
+          "inside": {
+            "at": 3112.5000000120203,
+            "position": {
+              "x": 3281.282750098647,
+              "y": -2877.5003423715452
+            },
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "after": {
+            "at": 3112.7500000120235,
+            "position": {
+              "x": 3280.6621523106814,
+              "y": -2840.0054779447237
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "t": 186735,
+          "actor": "mira",
+          "cue": "recess:structure:33:-29",
+          "beforeAt": 3112.000000012014,
+          "query": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 3112.250000012017,
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ],
+            "context": [
+              "rainy",
+              "night"
+            ],
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          },
+          "estimate": {
+            "expected": [
+              "comfortable",
+              "calm",
+              "none"
+            ],
+            "support": 1,
+            "distinctFeatures": 1,
+            "authority": false
+          },
+          "actual": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "confirmed": true
+        }
+      ],
+      "individualMemory": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 3109.7500000119853,
+          "cue": {
+            "id": "recess:structure:33:-29",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "before": {
+            "at": 3109.0000000119758,
+            "position": {
+              "x": 3232.5741233056747,
+              "y": -2880.001453455835
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          },
+          "inside": {
+            "at": 3109.250000011979,
+            "position": {
+              "x": 3270.0741232880623,
+              "y": -2880.000304197294
+            },
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "after": {
+            "at": 3109.7500000119853,
+            "position": {
+              "x": 3342.574123284516,
+              "y": -2880.000015717601
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 3112.7500000120235,
+          "cue": {
+            "id": "recess:structure:33:-29",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "before": {
+            "at": 3112.000000012014,
+            "position": {
+              "x": 3351.324123284511,
+              "y": -2880.0000000000027
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          },
+          "inside": {
+            "at": 3112.5000000120203,
+            "position": {
+              "x": 3281.282750098647,
+              "y": -2877.5003423715452
+            },
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "after": {
+            "at": 3112.7500000120235,
+            "position": {
+              "x": 3280.6621523106814,
+              "y": -2840.0054779447237
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          }
+        }
+      ],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "energy": 581.7353269503801
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "energy": 517.0145446475427
+        }
+      ]
+    },
+    {
+      "arm": "shadow",
+      "firstClimate": {
+        "actor": "mira",
+        "at": 3109.133333345311,
+        "epoch": 0,
+        "scene": "valley",
+        "position": {
+          "x": 3250.0741232974556,
+          "y": -2880.000917135182
+        },
+        "base": {
+          "hour": 4.727555555635405,
+          "weather": "rainy",
+          "airTemperature": 4.485807068358908,
+          "temperature": 4.485807068358908,
+          "feltTemperature": 1.957057068358674,
+          "wind": 1.8,
+          "sheltered": false,
+          "shade": false,
+          "raining": true,
+          "rain": true,
+          "rainfall": 1
+        },
+        "actual": {
+          "hour": 4.727555555635405,
+          "weather": "rainy",
+          "airTemperature": 4.485807068358908,
+          "temperature": 4.485807068358908,
+          "feltTemperature": 1.957057068358674,
+          "wind": 1.8,
+          "sheltered": false,
+          "shade": false,
+          "raining": true,
+          "rain": true,
+          "rainfall": 1
+        }
+      },
+      "visibleActorFeaturePairs": 10,
+      "visibleFrames": 2170,
+      "episodes": [
+        {
+          "roof": "recess:structure:33:-29",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "firstAt": 3109.133333345311,
+          "lastAt": 3109.550000011983,
+          "entry": {
+            "x": 3250.0741232974556,
+            "y": -2880.000917135182
+          },
+          "exit": {
+            "x": 3310.074123284528,
+            "y": -2880.000045031593
+          },
+          "ticks": 26,
+          "seconds": 0.4333333333333333,
+          "before": {
+            "hot": 0,
+            "cold": 62.01152389058873,
+            "wetness": 18.291666666674455
+          },
+          "after": {
+            "hot": 0,
+            "cold": 62.05322564742256,
+            "wetness": 17.530555555563268
+          },
+          "firstClimate": {
+            "hour": 4.727555555635405,
+            "weather": "rainy",
+            "airTemperature": 4.485807068358908,
+            "temperature": 4.485807068358908,
+            "feltTemperature": 1.957057068358674,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "firstOutsideClimate": {
+            "hour": 4.727555555635405,
+            "weather": "rainy",
+            "airTemperature": 4.485807068358908,
+            "temperature": 4.485807068358908,
+            "feltTemperature": 1.957057068358674,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "lastClimate": {
+            "hour": 4.7303333334132205,
+            "weather": "rainy",
+            "airTemperature": 4.490078403988307,
+            "temperature": 4.490078403988307,
+            "feltTemperature": 1.984245070654742,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          }
+        },
+        {
+          "roof": "recess:structure:33:-29",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "firstAt": 3112.283333345351,
+          "lastAt": 3112.700000012023,
+          "entry": {
+            "x": 3311.324123284511,
+            "y": -2880.0000000000027
+          },
+          "exit": {
+            "x": 3280.827645054139,
+            "y": -2850.0041084585428
+          },
+          "ticks": 26,
+          "seconds": 0.4333333333333333,
+          "before": {
+            "hot": 0,
+            "cold": 62.312546145969904,
+            "wetness": 12.516666666674292
+          },
+          "after": {
+            "hot": 0,
+            "cold": 62.35358794771326,
+            "wetness": 11.755555555563195
+          },
+          "firstClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 4.504619240246553,
+            "temperature": 4.504619240246553,
+            "feltTemperature": 2.149119240246324,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "firstOutsideClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 4.504619240246553,
+            "temperature": 4.504619240246553,
+            "feltTemperature": 2.149119240246324,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "lastClimate": {
+            "hour": 4.751333333413488,
+            "weather": "rainy",
+            "airTemperature": 4.506237894080586,
+            "temperature": 4.506237894080586,
+            "feltTemperature": 2.173654560747023,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          }
+        }
+      ],
+      "positiveThermalEpisodes": 0,
+      "wetnessReliefEpisodes": 2,
+      "transitions": [],
+      "forecasts": [],
+      "individualMemory": [],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "energy": 581.7353269503801
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "energy": 517.0145446475427
+        }
+      ]
+    }
+  ],
+  "policyChanged": false,
+  "physicalWorldVariant": true,
+  "learningScope": "Firsthand reversible sensory association only; no preference, no rank, no claim of warmth-seeking or subjective emotion."
+}

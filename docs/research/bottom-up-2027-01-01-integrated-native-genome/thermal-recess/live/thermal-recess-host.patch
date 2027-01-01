@@ -1,0 +1,33 @@
+--- source/src/ozark-agent-world.js
++++ source/src/ozark-agent-world.js
+@@ -1,3 +1,4 @@
++import {researchRecessClimate} from './research-recess-runtime.js';
+ import {bindChangeMemory} from './change-memory.js';
+ // The walking pilot can lend its physical world to one fresh discovery actor.
+ // This binding deliberately lives outside actor data and therefore cannot be
+@@ -68,7 +69,7 @@
+   });
+   // The persistent world has its own local canopy climate. Only the unsaved
+   // pilot lacks that ecology and still needs the legacy shade removed.
+-  if (ozarkPersistentWorldAgent(npc) && environment?.ecology?.ozarkEcologyVersion === 1) return sensed;
++  if (ozarkPersistentWorldAgent(npc) && environment?.ecology?.ozarkEcologyVersion === 1) return researchRecessClimate(npc,environment,sensed);
+   if (!sensed.shade) return sensed;
+   const shadeCooling = sensed.hour >= 7 && sensed.hour <= 19 ? ENV_RULES.shadeCooling : 0;
+   return { ...sensed, shade: false, feltTemperature: sensed.feltTemperature + shadeCooling };
+--- source/src/npc.js
++++ source/src/npc.js
+@@ -1,3 +1,4 @@
++import {beginResearchRecessTick,finishResearchRecessTick} from './research-recess-runtime.js';
+ import {observeChangeMemory,finishChangeMemory,interruptChangeMemory} from './change-memory.js';
+ import {observeConnectedSequence,retireConnectedSequence,noteConnectedSequenceRequest,interruptConnectedSequence} from './connected-sequence.js';
+ import {observeMotorRecallSource,retireMotorRecallHistory} from './motor-recall.js';
+@@ -452,7 +453,9 @@
+   }
+   const previousSignals=bodySignals(npc),previousRisk=bodyRisk(npc);
+   npc.sensation=ozark?ozarkAgentSensation(npc,environment):environmentConditions(environment,{position:npc.position,scene:npc.scene,wetness:npc.thermal.wetness});
++  const recessWitness=beginResearchRecessTick(npc,environment,dt);
+   const result=tickPhysiology(npc,dt,npc.sensation,{activity:npc.active?.request.type==='rest'?'resting':'awake'});
++  finishResearchRecessTick(npc,recessWitness);
+   if(result.damage>0)npc.stats.injuries+=result.damage;
+   const risk=(previousRisk+bodyRisk(npc))*.5*dt;npc.riskCost+=risk;npc.bodyFeedback.cost+=risk;learningCostTick(npc,dt,risk,{thermalRelief:0});updateFeelings(npc);
+   const signals=bodySignals(npc);

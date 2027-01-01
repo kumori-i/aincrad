@@ -93,3 +93,5 @@ export {recognizeVisibleNoChange,VISIBLE_NO_CHANGE_RULES} from './experimental/p
 export {createNativePeerNoChangePort as createPeerVisibleNoChangeMemory} from './experimental/native-peer-no-change-port.mjs';
 
 export {createConsolidatingBodyChain,BODY_CHAIN_ARCHIVE_RULES} from './experimental/consolidating-body-chain.mjs';
+
+export {createOwnLocalTransition} from './experimental/own-local-transition.mjs';
