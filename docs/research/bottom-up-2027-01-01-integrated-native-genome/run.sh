@@ -1033,5 +1033,23 @@ replay node select-mature.mjs
 replay cmp mature-selection-results.json "$repair/mature-selection-results.json"
 replay cmp mature-panel.json "$repair/mature-panel.json"
 # Frozen panel is empty. No live actor test is implied or executed.
+episode="$integrated/interoceptive-episode"
+mkdir "$lab/native-interoceptive-episode"
+cd "$lab/native-interoceptive-episode"
+mkdir fresh
+cp ../native-repeated-source/fresh/*.mjs ../native-repeated-source/fresh/repeated-panel.json fresh/
+ln -s ../../native-repeated-source/fresh/source fresh/source
+cp ../native-repeated-source/{audit-repeated.mjs,repeated-panel.json} .
+(cd "$episode";sha256sum -c freeze.sha256)
+cp "$episode/"{episode-run.mjs,audit-episode.mjs,verify-parity.mjs} fresh/
+(cd fresh;replay node episode-run.mjs 0 admission-withheld repeated 960 shadow)
+(cd fresh;replay node audit-episode.mjs)
+replay cmp fresh/episode-results.json "$episode/episode-results.json"
+if [ "$prepare_only" != 1 ];then
+ ln -s repeated-interoceptive-0.json fresh/repeated-admission-withheld-0.json
+ node audit-repeated.mjs
+ (cd fresh;node verify-parity.mjs ../repeated-results.json "$integrated/repeated-source/repeated-results.json" episode-results.json)
+ cmp fresh/episode-parity-results.json "$episode/episode-parity-results.json"
+fi
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

@@ -1,0 +1,2260 @@
+{
+  "counts": {
+    "tokens": 495,
+    "qualified": 425,
+    "unchanged": 329,
+    "unqualified-completion": 68,
+    "changed": 96,
+    "incomplete-capture": 2
+  },
+  "verbs": {
+    "inspect_object": {
+      "qualified": 94,
+      "changed": 5,
+      "changes": {
+        "[\"relief\",\"none\",\"easing\"]": 3,
+        "[\"wetness\",\"wet\",\"soaked\"]": 1,
+        "[\"relief\",\"easing\",\"none\"]": 1
+      }
+    },
+    "grasp": {
+      "qualified": 41,
+      "changed": 4,
+      "changes": {
+        "[\"thirst\",\"quenched\",\"dry mouth\"]": 1,
+        "[\"wetness\",\"wet\",\"damp\"]": 1,
+        "[\"energy\",\"steady\",\"waning\"]": 1,
+        "[\"relief\",\"easing\",\"none\"]": 1,
+        "[\"relief\",\"none\",\"easing\"]": 1
+      }
+    },
+    "pull": {
+      "qualified": 52,
+      "changed": 7,
+      "changes": {
+        "[\"relief\",\"none\",\"easing\"]": 1,
+        "[\"wetness\",\"soaked\",\"wet\"]": 1,
+        "[\"thirst\",\"quenched\",\"dry mouth\"]": 1,
+        "[\"stamina\",\"easy breathing\",\"breathing hard\"]": 2,
+        "[\"relief\",\"easing\",\"none\"]": 1,
+        "[\"thermal\",\"warm\",\"hot\"]": 1,
+        "[\"stamina\",\"breathing hard\",\"winded\"]": 1
+      }
+    },
+    "strike": {
+      "qualified": 61,
+      "changed": 9,
+      "changes": {
+        "[\"thirst\",\"quenched\",\"dry mouth\"]": 2,
+        "[\"relief\",\"easing\",\"none\"]": 3,
+        "[\"relief\",\"none\",\"easing\"]": 2,
+        "[\"wetness\",\"wet\",\"damp\"]": 1,
+        "[\"wetness\",\"damp\",\"dry\"]": 1,
+        "[\"stamina\",\"easy breathing\",\"breathing hard\"]": 1,
+        "[\"stamina\",\"breathing hard\",\"winded\"]": 1
+      }
+    },
+    "sample": {
+      "qualified": 86,
+      "changed": 6,
+      "changes": {
+        "[\"digestion\",\"empty\",\"settled\"]": 2,
+        "[\"thermal\",\"cool\",\"comfortable\"]": 1,
+        "[\"wetness\",\"damp\",\"dry\"]": 1,
+        "[\"stamina\",\"breathing hard\",\"easy breathing\"]": 1,
+        "[\"relief\",\"easing\",\"none\"]": 1
+      }
+    },
+    "move": {
+      "qualified": 60,
+      "changed": 60,
+      "changes": {
+        "[\"activity\",\"walking\",\"awake\"]": 60,
+        "[\"thermal\",\"comfortable\",\"cool\"]": 1,
+        "[\"wetness\",\"dry\",\"wet\"]": 3,
+        "[\"wetness\",\"dry\",\"soaked\"]": 1,
+        "[\"stamina\",\"breathing hard\",\"winded\"]": 4,
+        "[\"relief\",\"none\",\"easing\"]": 2,
+        "[\"thirst\",\"quenched\",\"dry mouth\"]": 1,
+        "[\"relief\",\"easing\",\"none\"]": 1,
+        "[\"energy\",\"waning\",\"low\"]": 1,
+        "[\"thermal\",\"hot\",\"warm\"]": 1,
+        "[\"thermal\",\"warm\",\"comfortable\"]": 1,
+        "[\"wetness\",\"dry\",\"damp\"]": 1
+      }
+    },
+    "release": {
+      "qualified": 26,
+      "changed": 0,
+      "changes": {}
+    },
+    "rest": {
+      "qualified": 5,
+      "changed": 5,
+      "changes": {
+        "[\"stamina\",\"winded\",\"breathing hard\"]": 5,
+        "[\"activity\",\"resting\",\"awake\"]": 5,
+        "[\"relief\",\"easing\",\"none\"]": 2
+      }
+    }
+  },
+  "episodesHash": "76963c02c2b65ef8a62a7b5627c541a28ceaf0462fcc3f00603c6137a61ea61d",
+  "changed": [
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 6
+      },
+      "scene": "valley",
+      "at": 18.38333333333357,
+      "ended": 21.883333333333372,
+      "verb": "sample",
+      "outcome": "SWALLOWED",
+      "changes": [
+        {
+          "dimension": "digestion",
+          "from": "empty",
+          "to": "settled"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 8
+      },
+      "scene": "valley",
+      "at": 23.21666666666663,
+      "ended": 25.799999999999816,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 10
+      },
+      "scene": "valley",
+      "at": 27.683333333333042,
+      "ended": 31.183333333332843,
+      "verb": "sample",
+      "outcome": "SWALLOWED",
+      "changes": [
+        {
+          "dimension": "digestion",
+          "from": "empty",
+          "to": "settled"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 15
+      },
+      "scene": "valley",
+      "at": 44.433333333332094,
+      "ended": 46.93333333333195,
+      "verb": "grasp",
+      "outcome": "object_held",
+      "changes": [
+        {
+          "dimension": "thirst",
+          "from": "quenched",
+          "to": "dry mouth"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 15
+      },
+      "scene": "valley",
+      "at": 46.099999999998666,
+      "ended": 50.01666666666511,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "thirst",
+          "from": "quenched",
+          "to": "dry mouth"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 16
+      },
+      "scene": "valley",
+      "at": 47.59999999999858,
+      "ended": 52.39999999999831,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "thermal",
+          "from": "comfortable",
+          "to": "cool"
+        },
+        {
+          "dimension": "wetness",
+          "from": "dry",
+          "to": "wet"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 16
+      },
+      "scene": "valley",
+      "at": 50.68333333333174,
+      "ended": 52.916666666664945,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 19
+      },
+      "scene": "valley",
+      "at": 54.399999999998194,
+      "ended": 57.83333333333133,
+      "verb": "sample",
+      "outcome": "SWALLOWED",
+      "changes": [
+        {
+          "dimension": "thermal",
+          "from": "cool",
+          "to": "comfortable"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 20
+      },
+      "scene": "valley",
+      "at": 58.49999999999796,
+      "ended": 59.08333333333126,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 21
+      },
+      "scene": "valley",
+      "at": 59.74999999999789,
+      "ended": 62.19999999999775,
+      "verb": "grasp",
+      "outcome": "object_resists_grasp",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "wet",
+          "to": "damp"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 22
+      },
+      "scene": "valley",
+      "at": 62.86666666666438,
+      "ended": 65.06666666666426,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 23
+      },
+      "scene": "valley",
+      "at": 64.71666666666428,
+      "ended": 66.36666666666419,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 24
+      },
+      "scene": "valley",
+      "at": 68.09999999999742,
+      "ended": 69.766666666664,
+      "verb": "inspect_object",
+      "outcome": "OBJECT_OBSERVED",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 40
+      },
+      "scene": "valley",
+      "at": 113.46666666666151,
+      "ended": 117.08333333332797,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 38
+      },
+      "scene": "valley",
+      "at": 113.63333333332817,
+      "ended": 116.08333333332803,
+      "verb": "grasp",
+      "outcome": "object_held",
+      "changes": [
+        {
+          "dimension": "energy",
+          "from": "steady",
+          "to": "waning"
+        },
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 41
+      },
+      "scene": "valley",
+      "at": 123.84999999999425,
+      "ended": 126.04999999999413,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 49
+      },
+      "scene": "valley",
+      "at": 139.85000000000343,
+      "ended": 144.3666666666737,
+      "verb": "pull",
+      "outcome": "nothing_detached",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 49
+      },
+      "scene": "valley",
+      "at": 149.5833333333445,
+      "ended": 150.6833333333454,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 52
+      },
+      "scene": "valley",
+      "at": 157.6500000000176,
+      "ended": 158.2333333333514,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 56
+      },
+      "scene": "valley",
+      "at": 163.83333333335585,
+      "ended": 167.25000000002524,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 62
+      },
+      "scene": "valley",
+      "at": 176.71666666669944,
+      "ended": 178.95000000003455,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 62
+      },
+      "scene": "valley",
+      "at": 177.71666666670023,
+      "ended": 181.58333333336998,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "dry",
+          "to": "wet"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 63
+      },
+      "scene": "valley",
+      "at": 182.2333333333705,
+      "ended": 183.70000000003833,
+      "verb": "inspect_object",
+      "outcome": "OBJECT_OBSERVED",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "wet",
+          "to": "soaked"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 65
+      },
+      "scene": "valley",
+      "at": 188.300000000042,
+      "ended": 191.7000000000447,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 67
+      },
+      "scene": "valley",
+      "at": 189.9500000000433,
+      "ended": 193.30000000004597,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 68
+      },
+      "scene": "valley",
+      "at": 193.9500000000465,
+      "ended": 195.6000000000478,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 69
+      },
+      "scene": "valley",
+      "at": 198.30000000004995,
+      "ended": 202.9000000000536,
+      "verb": "pull",
+      "outcome": "piece_detached",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "soaked",
+          "to": "wet"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 73
+      },
+      "scene": "valley",
+      "at": 211.5333333333938,
+      "ended": 214.73333333339636,
+      "verb": "strike",
+      "outcome": "object_recoiled",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 74
+      },
+      "scene": "valley",
+      "at": 215.38333333339688,
+      "ended": 218.53333333339938,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "wet",
+          "to": "damp"
+        },
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 78
+      },
+      "scene": "valley",
+      "at": 230.45000000007553,
+      "ended": 233.43333333341124,
+      "verb": "sample",
+      "outcome": "SWALLOWED",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "damp",
+          "to": "dry"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 82
+      },
+      "scene": "valley",
+      "at": 233.41666666674456,
+      "ended": 236.93333333341403,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "dry",
+          "to": "wet"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 79
+      },
+      "scene": "valley",
+      "at": 234.08333333341176,
+      "ended": 237.38333333341438,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 83
+      },
+      "scene": "valley",
+      "at": 237.58333333341454,
+      "ended": 239.80000000008297,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 81
+      },
+      "scene": "valley",
+      "at": 238.68333333341542,
+      "ended": 243.20000000008568,
+      "verb": "pull",
+      "outcome": "piece_detached",
+      "changes": [
+        {
+          "dimension": "thirst",
+          "from": "quenched",
+          "to": "dry mouth"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 85
+      },
+      "scene": "valley",
+      "at": 244.30000000008656,
+      "ended": 245.40000000008743,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 86
+      },
+      "scene": "valley",
+      "at": 251.86666666675924,
+      "ended": 253.51666666676056,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 88
+      },
+      "scene": "valley",
+      "at": 251.86666666675924,
+      "ended": 253.51666666676056,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 90
+      },
+      "scene": "valley",
+      "at": 256.16666666676235,
+      "ended": 259.26666666675953,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "thirst",
+          "from": "quenched",
+          "to": "dry mouth"
+        },
+        {
+          "dimension": "wetness",
+          "from": "damp",
+          "to": "dry"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 92
+      },
+      "scene": "valley",
+      "at": 260.60000000009165,
+      "ended": 263.90000000008865,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 93
+      },
+      "scene": "valley",
+      "at": 271.05000000008215,
+      "ended": 275.4000000000782,
+      "verb": "pull",
+      "outcome": "piece_detached",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "easy breathing",
+          "to": "breathing hard"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 95
+      },
+      "scene": "valley",
+      "at": 278.0500000000758,
+      "ended": 280.9333333334065,
+      "verb": "sample",
+      "outcome": "SWALLOWED",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "easy breathing"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 96
+      },
+      "scene": "valley",
+      "at": 281.60000000007255,
+      "ended": 284.70000000006974,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "easy breathing",
+          "to": "breathing hard"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 98
+      },
+      "scene": "valley",
+      "at": 282.43333333340513,
+      "ended": 285.18333333340263,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 100
+      },
+      "scene": "valley",
+      "at": 286.51666666673475,
+      "ended": 287.10000000006755,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 101
+      },
+      "scene": "valley",
+      "at": 287.7666666667336,
+      "ended": 292.11666666672966,
+      "verb": "pull",
+      "outcome": "piece_detached",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "easy breathing",
+          "to": "breathing hard"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 101
+      },
+      "scene": "valley",
+      "at": 296.5333333333923,
+      "ended": 298.2166666667241,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 104
+      },
+      "scene": "valley",
+      "at": 298.20000000005746,
+      "ended": 299.85000000005596,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 109
+      },
+      "scene": "valley",
+      "at": 311.8000000000451,
+      "ended": 313.4833333333769,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 112
+      },
+      "scene": "valley",
+      "at": 319.7000000000379,
+      "ended": 323.0000000000349,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 124
+      },
+      "scene": "valley",
+      "at": 355.76666666667177,
+      "ended": 359.06666666666877,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 136
+      },
+      "scene": "valley",
+      "at": 391.049999999973,
+      "ended": 392.26666666663857,
+      "verb": "inspect_object",
+      "outcome": "OBJECT_OBSERVED",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 139
+      },
+      "scene": "valley",
+      "at": 399.66666666663184,
+      "ended": 400.86666666663075,
+      "verb": "inspect_object",
+      "outcome": "OBJECT_OBSERVED",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 155
+      },
+      "scene": "valley",
+      "at": 441.7499999999269,
+      "ended": 448.3499999999209,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 156
+      },
+      "scene": "valley",
+      "at": 449.01666666658696,
+      "ended": 452.3999999999172,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 166
+      },
+      "scene": "valley",
+      "at": 467.26666666657036,
+      "ended": 471.3166666665667,
+      "verb": "pull",
+      "outcome": "piece_detached",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 178
+      },
+      "scene": "valley",
+      "at": 496.58333333321036,
+      "ended": 498.78333333320836,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 179
+      },
+      "scene": "valley",
+      "at": 499.4499999998744,
+      "ended": 511.46666666653016,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "dry",
+          "to": "soaked"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 181
+      },
+      "scene": "valley",
+      "at": 515.1333333331935,
+      "ended": 527.1499999998492,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "winded"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 182
+      },
+      "scene": "valley",
+      "at": 527.8166666665153,
+      "ended": 602.8333333331137,
+      "verb": "rest",
+      "outcome": "RESTED",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "winded",
+          "to": "breathing hard"
+        },
+        {
+          "dimension": "activity",
+          "from": "resting",
+          "to": "awake"
+        },
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 200
+      },
+      "scene": "valley",
+      "at": 556.5333333331558,
+      "ended": 560.5333333331522,
+      "verb": "pull",
+      "outcome": "nothing_detached",
+      "changes": [
+        {
+          "dimension": "thermal",
+          "from": "warm",
+          "to": "hot"
+        },
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "winded"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 201
+      },
+      "scene": "valley",
+      "at": 561.1999999998183,
+      "ended": 636.2166666664167,
+      "verb": "rest",
+      "outcome": "RESTED",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "winded",
+          "to": "breathing hard"
+        },
+        {
+          "dimension": "activity",
+          "from": "resting",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 187
+      },
+      "scene": "valley",
+      "at": 615.3333333331024,
+      "ended": 627.3499999997581,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        },
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 188
+      },
+      "scene": "valley",
+      "at": 628.0166666664242,
+      "ended": 640.0333333330799,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 202
+      },
+      "scene": "valley",
+      "at": 636.8833333330828,
+      "ended": 639.166666666414,
+      "verb": "sample",
+      "outcome": "SWALLOWED",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 189
+      },
+      "scene": "valley",
+      "at": 640.699999999746,
+      "ended": 652.7166666664017,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "thirst",
+          "from": "quenched",
+          "to": "dry mouth"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 205
+      },
+      "scene": "valley",
+      "at": 643.4333333330768,
+      "ended": 646.7666666664071,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 190
+      },
+      "scene": "valley",
+      "at": 653.3833333330678,
+      "ended": 656.4499999997316,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 193
+      },
+      "scene": "valley",
+      "at": 658.4499999997298,
+      "ended": 670.4666666663855,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "winded"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 211
+      },
+      "scene": "valley",
+      "at": 660.2166666663949,
+      "ended": 662.216666666393,
+      "verb": "grasp",
+      "outcome": "object_held",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 194
+      },
+      "scene": "valley",
+      "at": 671.1333333330516,
+      "ended": 746.14999999965,
+      "verb": "rest",
+      "outcome": "RESTED",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "winded",
+          "to": "breathing hard"
+        },
+        {
+          "dimension": "activity",
+          "from": "resting",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 217
+      },
+      "scene": "valley",
+      "at": 674.416666666382,
+      "ended": 676.0666666663805,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 219
+      },
+      "scene": "valley",
+      "at": 678.4999999997116,
+      "ended": 685.0999999997056,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 220
+      },
+      "scene": "valley",
+      "at": 685.7666666663716,
+      "ended": 688.5166666663691,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 226
+      },
+      "scene": "valley",
+      "at": 699.7666666663589,
+      "ended": 703.0999999996892,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 240
+      },
+      "scene": "valley",
+      "at": 736.4166666663256,
+      "ended": 739.1666666663231,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 241
+      },
+      "scene": "valley",
+      "at": 739.8333333329891,
+      "ended": 744.0166666663187,
+      "verb": "move",
+      "outcome": "ROUTE_BLOCKED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 195
+      },
+      "scene": "valley",
+      "at": 746.8166666663161,
+      "ended": 758.8333333329718,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        },
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 196
+      },
+      "scene": "valley",
+      "at": 759.4999999996379,
+      "ended": 771.5166666662936,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 197
+      },
+      "scene": "valley",
+      "at": 772.1833333329597,
+      "ended": 784.1999999996154,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 255
+      },
+      "scene": "valley",
+      "at": 779.2166666662866,
+      "ended": 787.3999999996125,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 198
+      },
+      "scene": "valley",
+      "at": 784.8666666662815,
+      "ended": 796.8833333329372,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "winded"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 256
+      },
+      "scene": "valley",
+      "at": 788.0666666662786,
+      "ended": 788.6499999996114,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 199
+      },
+      "scene": "valley",
+      "at": 797.5499999996033,
+      "ended": 872.5666666662017,
+      "verb": "rest",
+      "outcome": "RESTED",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "winded",
+          "to": "breathing hard"
+        },
+        {
+          "dimension": "activity",
+          "from": "resting",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 266
+      },
+      "scene": "valley",
+      "at": 813.1333333329225,
+      "ended": 815.6666666662535,
+      "verb": "strike",
+      "outcome": "object_struck",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "winded"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 267
+      },
+      "scene": "valley",
+      "at": 816.3333333329196,
+      "ended": 891.349999999518,
+      "verb": "rest",
+      "outcome": "RESTED",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "winded",
+          "to": "breathing hard"
+        },
+        {
+          "dimension": "activity",
+          "from": "resting",
+          "to": "awake"
+        },
+        {
+          "dimension": "relief",
+          "from": "easing",
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 200
+      },
+      "scene": "valley",
+      "at": 873.2333333328678,
+      "ended": 885.2499999995235,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        },
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 201
+      },
+      "scene": "valley",
+      "at": 885.9166666661896,
+      "ended": 897.9333333328453,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 202
+      },
+      "scene": "valley",
+      "at": 898.5999999995114,
+      "ended": 910.6166666661671,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "energy",
+          "from": "waning",
+          "to": "low"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 274
+      },
+      "scene": "valley",
+      "at": 910.1333333328342,
+      "ended": 913.4333333328312,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "thermal",
+          "from": "hot",
+          "to": "warm"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 203
+      },
+      "scene": "valley",
+      "at": 911.2833333328332,
+      "ended": 923.2999999994889,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "thermal",
+          "from": "warm",
+          "to": "comfortable"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 204
+      },
+      "scene": "valley",
+      "at": 923.966666666155,
+      "ended": 935.9833333328107,
+      "verb": "move",
+      "outcome": "ACTION_TIMEOUT",
+      "changes": [
+        {
+          "dimension": "stamina",
+          "from": "breathing hard",
+          "to": "winded"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 283
+      },
+      "scene": "valley",
+      "at": 932.5166666661472,
+      "ended": 933.5666666661463,
+      "verb": "inspect_object",
+      "outcome": "OBJECT_OBSERVED",
+      "changes": [
+        {
+          "dimension": "relief",
+          "from": "none",
+          "to": "easing"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 284
+      },
+      "scene": "valley",
+      "at": 934.2333333328123,
+      "ended": 938.4166666661419,
+      "verb": "move",
+      "outcome": "ROUTE_BLOCKED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 285
+      },
+      "scene": "valley",
+      "at": 939.0833333328079,
+      "ended": 939.1833333328078,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 286
+      },
+      "scene": "valley",
+      "at": 939.8499999994739,
+      "ended": 945.9499999994683,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "wetness",
+          "from": "dry",
+          "to": "damp"
+        },
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 289
+      },
+      "scene": "valley",
+      "at": 951.0499999994637,
+      "ended": 953.333333332795,
+      "verb": "move",
+      "outcome": "ARRIVED",
+      "changes": [
+        {
+          "dimension": "activity",
+          "from": "walking",
+          "to": "awake"
+        }
+      ]
+    }
+  ]
+}

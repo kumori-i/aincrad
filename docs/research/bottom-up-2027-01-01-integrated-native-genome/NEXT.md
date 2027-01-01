@@ -252,3 +252,9 @@ detritus, all 54 other material records exact. The natural contrast remains
 (488 dry candidate points, 4 local, 39 pair candidates). No actors added.
 Stop this gate instead of tuning. Pivot to naturally observed bodily consequence
 and judgment, with existing genome and actual native experiences.
+Own interoceptive episode pilot completed: 425 qualified paid action/body
+observations, 52 changes other than activity alone, exact 10-field parity
+with original ordinary life. No causal attribution/ranking. Next evaluate
+actor-local predictive learning prospectively vs context/time-only,
+using previous own experience, with warranted abstention; no forced body
+actions. 51 genome modules remain unchanged.
