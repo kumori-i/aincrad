@@ -1,0 +1,18 @@
+--- ../native-integrated-genome/native/native-social-anticipation-port.mjs	2026-12-31 17:26:32.779313185 -0600
++++ native/native-social-anticipation-port.mjs	2026-12-31 17:59:33.962469310 -0600
+@@ -1,12 +1,13 @@
+ import {anticipatePeerEffect} from './peer-anticipation.mjs';
+-import {createDelayedSocialMemory} from './delayed-refusal-memory.mjs';
++import {createDelayedSocialMemory} from './delayed-social-memory.mjs';
++import {immediateOwnRefusal} from './refusal-proof.mjs'
+ import {outcomes} from './native-prediction-port.mjs';
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ export function createNativeSocialAnticipationPort(scope,model){
+  if(!scope||typeof scope.actor!=='string'||typeof scope.session!=='string'||!Number.isSafeInteger(scope.epoch)||!model||typeof model.predict!=='function'||typeof model.inspect!=='function')throw new TypeError('invalid private social anticipation port');
+  const s=Object.freeze({actor:scope.actor,session:scope.session,epoch:scope.epoch});let scene=null,memory=null,closed=false,decisions=[],rows=new Map(),active=new Map(),seen=new Map(),lastDecision=-Infinity;
+  const stats={predicted:0,registered:0,observed:0,contradictions:0,frames:0,scopeRejected:0};
+- function bind(x){if(scene===x)return;memory?.close();if(scene!==null){active.clear();seen.clear();}scene=x;memory=createDelayedSocialMemory({...s,scene});}
++ function bind(x){if(scene===x)return;memory?.close();if(scene!==null){active.clear();seen.clear();}scene=x;memory=createDelayedSocialMemory({...s,scene},{attestRefusal:immediateOwnRefusal});}
+  function noteDecision(d){if(closed||d?.actor!==s.actor||d.epoch!==s.epoch||!Number.isSafeInteger(d.t)||d.t<=lastDecision){stats.scopeRejected++;return false;}lastDecision=d.t;decisions.push(structuredClone(d));return true;}
+  function capture(x){
+   const r=x?.row,t=r?.token;
