@@ -1833,4 +1833,25 @@ replay node purpose-inquiry-run.mjs 0 admission-withheld prepared-holdout 1440 s
 replay node audit-purpose-inquiry.mjs prepared-holdout-purpose-inquiry-active-0.json prepared-holdout-purpose-inquiry-withheld-0.json "$lab/purpose-opportunity-v1/fresh/prepared-holdout-purpose-opportunity-0.json" purpose-inquiry-results.json
 replay cmp purpose-inquiry-results.json "$purposeInquiry/purpose-inquiry-results.json"
 
+socialThermal="$integrated/thermal-social-opportunities"
+mkdir -p "$lab/thermal-social-audit-v1"
+cd "$lab/thermal-social-audit-v1"
+cp "$socialThermal/"*.mjs "$socialThermal/"*.sha256 .
+sha256sum -c thermal-social-freeze.sha256
+(cd "$socialThermal";sha256sum -c results.sha256)
+replay node audit-thermal-social-opportunities.mjs "$lab/thermal-holdout-v1/fresh/resource-gradient-thermal-holdout-active-0.json" "$lab/thermal-holdout-v1/fresh/resource-gradient-thermal-holdout-withheld-0.json" "$lab/thermal-holdout-v1/fresh/resource-gradient-thermal-holdout-active-1.json" "$lab/thermal-holdout-v1/fresh/resource-gradient-thermal-holdout-withheld-1.json" thermal-social-opportunities.json
+replay cmp thermal-social-opportunities.json "$socialThermal/thermal-social-opportunities.json"
+
+richSocial="$integrated/rich-social-panel"
+mkdir -p "$lab/rich-social-panel-v1"
+cd "$lab/rich-social-panel-v1"
+cp "$lab/prepared-inquiry-v1/fresh/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json} .
+cp -aL "$lab/prepared-inquiry-v1/fresh/source" source
+cp "$richSocial/"*.mjs "$richSocial/"*.sha256 .
+sha256sum -c rich-social-freeze.sha256
+(cd "$richSocial";sha256sum -c results.sha256)
+node select-rich-social.mjs
+cmp rich-social-panel.json "$richSocial/rich-social-panel.json"
+cmp rich-social-selection.json "$richSocial/rich-social-selection.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

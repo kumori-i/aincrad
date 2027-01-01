@@ -986,3 +986,21 @@ occurred after the observer's own same-feature learning in both cases.
 Thus not a new social-acquisition opportunity. Seek earlier firsthand
 novel event visibility in a fresh naturally richer habitat, not imported
 peer warmth labels. Live adaptive ambient experiment underway.
+
+## Jan 1 13:34 UTC: more natural co-visible opportunities
+
+[Fresh richer shared-resource panel](rich-social-panel/RESULT.md): two
+ordinary seeded habitats, 74205 and 74206, static upper density
+quantile with shared water and plant visibility and no behavioral
+result used. Seven/six shared stationary sources, eight/six shared
+visible water points, three/two shared mobile observations at start.
+No relocated resource or learned semantics. **Next hourly cycle use
+these exact frozen panel starts** for broader ordinary autonomous
+inquiry and social discovery. First audit real local opportunities
+and actual paid action/food-learning sequences; do not add a special
+hunting action or direct instruction, and don't reuse knowledge from
+earlier lives. The [thermal social diagnostic](thermal-social-opportunities/RESULT.md)
+found no peer private thermal warning at 10-second simultaneous
+visible body sample positions (paired46/128 per arm). This is a
+nonopportunity, not proof of a missing social learning mechanism.
+Keep private peer signals off the observer port.

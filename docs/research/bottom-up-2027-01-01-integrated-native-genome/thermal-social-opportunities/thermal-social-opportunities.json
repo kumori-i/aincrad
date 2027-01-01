@@ -1,0 +1,66 @@
+{
+  "checks": 6456,
+  "out": [
+    {
+      "seed": 74201,
+      "arm": "active",
+      "counts": {
+        "bodySamples": 720,
+        "visiblePeerSamples": 46,
+        "peerWarningObservedPositions": 0,
+        "observerPreviouslyExperiencedSameMode": 0,
+        "observerNotCurrentlyWarned": 0,
+        "observerCalibratedAndNotCurrentlyWarned": 0,
+        "strictContinuousPeerConditionTransitions": 0
+      },
+      "candidates": [],
+      "transitions": []
+    },
+    {
+      "seed": 74201,
+      "arm": "withheld",
+      "counts": {
+        "bodySamples": 720,
+        "visiblePeerSamples": 46,
+        "peerWarningObservedPositions": 0,
+        "observerPreviouslyExperiencedSameMode": 0,
+        "observerNotCurrentlyWarned": 0,
+        "observerCalibratedAndNotCurrentlyWarned": 0,
+        "strictContinuousPeerConditionTransitions": 0
+      },
+      "candidates": [],
+      "transitions": []
+    },
+    {
+      "seed": 74202,
+      "arm": "active",
+      "counts": {
+        "bodySamples": 720,
+        "visiblePeerSamples": 128,
+        "peerWarningObservedPositions": 0,
+        "observerPreviouslyExperiencedSameMode": 0,
+        "observerNotCurrentlyWarned": 0,
+        "observerCalibratedAndNotCurrentlyWarned": 0,
+        "strictContinuousPeerConditionTransitions": 0
+      },
+      "candidates": [],
+      "transitions": []
+    },
+    {
+      "seed": 74202,
+      "arm": "withheld",
+      "counts": {
+        "bodySamples": 720,
+        "visiblePeerSamples": 128,
+        "peerWarningObservedPositions": 0,
+        "observerPreviouslyExperiencedSameMode": 0,
+        "observerNotCurrentlyWarned": 0,
+        "observerCalibratedAndNotCurrentlyWarned": 0,
+        "strictContinuousPeerConditionTransitions": 0
+      },
+      "candidates": [],
+      "transitions": []
+    }
+  ],
+  "scope": "Diagnostic joint state alignment only. Existing observer can see the body, not its private thermal category. No numeric reflex was projected, no inference, causal learning, or policy enabled."
+}
