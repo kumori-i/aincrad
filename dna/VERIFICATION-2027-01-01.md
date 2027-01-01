@@ -61,3 +61,30 @@ allowed in that fixture. The continued-life forecast test
 is separate. No save or default change.
 
 [Continued-life diagnostic](../docs/research/bottom-up-2027-01-01-integrated-native-genome/lifetime-continuation/RESULT.md): 132 validation checks, 123 post-recovery ordinary decisions, seven scored historical forecasts (four improve, three equal). The portable package code is unchanged from the second full regression.
+
+## 44-module genome, admission, reach, and adaptive sensing
+
+The later full suite's transcript reached every expected
+portable guard, manifest/export check, historical parity and
+the final exact travel-holdout hash, with 44 modules,
+54 capability records and five ports. The cloud executor
+detached just after the final expected output, so the terminal
+exit code could not be recovered; no error appears in the
+[complete recorded transcript](verification-44-2027-01-01.txt).
+After reconnecting, the manifest and new admission-memory,
+reach-envelope and adaptive-cadence unit suites all returned
+exit zero. Earlier 40- and 41-module full suites had confirmed
+zero exits. The two historical parity cohorts reproduced the
+same frozen hashes, not new independent trials.
+
+Native results:
+* [Code-blind motor admission](../docs/research/bottom-up-2027-01-01-integrated-native-genome/admission-learning/CAUSAL-RESULT.md)
+  and [independent fresh habitat replication](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/ADMISSION-HOLDOUT-RESULT.md).
+* [New directly observed motion-aware custody](../docs/research/bottom-up-2027-01-01-integrated-native-genome/motion-custody/RESULT.md)
+  verified both historical-choice replays while preserving the earlier
+  strict unknown label; no new choice or scored predictive benefit.
+* [Two independent natural animal habitats](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/HABITAT-RESULT.md)
+  produced real animal interactions and no verified edible animal output.
+* [Adaptive live sensing](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/ADAPTIVE-LIVE-RESULT.md)
+  made 43.75% fewer actual additional local sensor calls with original
+  behavior exactly reproduced.

@@ -3,8 +3,9 @@
 The genome now has 44 modules, 54 tracked capabilities and
 five host interfaces; native/default and saved games remain
 unchanged. The full 41-module suite passed, later module
-guards passed and the current full 44-module suite is
-under verification.
+guards passed and the full 44-module transcript reached both exact raw parity
+hashes and all expected checks. The terminal detached after the
+final output; new targeted guards passed after reconnect.
 
 1. [Context attention](context-live/CAUSAL-RESULT.md):
    both active variants detached material, ordinary did not;
