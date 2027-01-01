@@ -1,0 +1,681 @@
+{
+  "checks": 6876,
+  "sites": [
+    {
+      "i": 0,
+      "status": "observed",
+      "all": {
+        "n": 994,
+        "meanSquaredError": {
+          "still": 664.7158667626779,
+          "velocity": 966.3405948925141,
+          "mix": 632.4014326812631
+        },
+        "learnedWeightCount": 982
+      },
+      "moving": {
+        "n": 180,
+        "meanSquaredError": {
+          "still": 3486.1273442487754,
+          "velocity": 5151.766120699093,
+          "mix": 3307.679858265852
+        },
+        "learnedWeightCount": 178
+      },
+      "initialAnimal": {
+        "n": 342,
+        "meanSquaredError": {
+          "still": 1931.9519636318767,
+          "velocity": 2808.6039512373072,
+          "mix": 1838.0322341671801
+        },
+        "learnedWeightCount": 338
+      },
+      "movingAnimal": {
+        "n": 180,
+        "meanSquaredError": {
+          "still": 3486.1273442487754,
+          "velocity": 5151.766120699093,
+          "mix": 3307.679858265852
+        },
+        "learnedWeightCount": 178
+      },
+      "examples": [
+        {
+          "id": "object:537",
+          "at": 3.1499999999999937,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 0,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 0.016666666666666666,
+              "position": {
+                "x": -8589.44192258943,
+                "y": -5243.050361964
+              }
+            },
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -8508.433276245487,
+                "y": -5225.344979064306
+              }
+            }
+          ],
+          "actual": {
+            "x": -8497.498753036143,
+            "y": -5189.474570616898
+          },
+          "errors": {
+            "still": 1406.2499999995855,
+            "velocity": 1086.4029284570518,
+            "mix": 1120.7625240146338
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 189
+        },
+        {
+          "id": "object:537",
+          "at": 4.9166666666666545,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 0,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 0.016666666666666666,
+              "position": {
+                "x": -8589.44192258943,
+                "y": -5243.050361964
+              }
+            },
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -8508.433276245487,
+                "y": -5225.344979064306
+              }
+            }
+          ],
+          "actual": {
+            "x": -8460.984929186361,
+            "y": -5124.035339986098
+          },
+          "errors": {
+            "still": 12514.988608800108,
+            "velocity": 8083.749923292451,
+            "mix": 8626.543672549178
+          },
+          "actor": "mira",
+          "epoch": 0,
+          "t": 295
+        },
+        {
+          "id": "object:537",
+          "at": 6.3166666666666496,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 1,
+          "weight": 0.5641579635678706,
+          "prior": [
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -8508.433276245487,
+                "y": -5225.344979064306
+              }
+            },
+            {
+              "at": 3.1499999999999937,
+              "position": {
+                "x": -8497.498753036143,
+                "y": -5189.474570616898
+              }
+            }
+          ],
+          "actual": {
+            "x": -8460.984929186361,
+            "y": -5124.035339986098
+          },
+          "errors": {
+            "still": 5615.552237683947,
+            "velocity": 11251.432599870846,
+            "mix": 993.5524407252219
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 379
+        },
+        {
+          "id": "object:537",
+          "at": 8.066666666666647,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 1,
+          "weight": 0.6075609236605398,
+          "prior": [
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -8508.433276245487,
+                "y": -5225.344979064306
+              }
+            },
+            {
+              "at": 4.9166666666666545,
+              "position": {
+                "x": -8460.984929186361,
+                "y": -5124.035339986098
+              }
+            }
+          ],
+          "actual": {
+            "x": -8346.186155053583,
+            "y": -5040.830753842696
+          },
+          "errors": {
+            "still": 20101.761697683305,
+            "velocity": 5147.502495123613,
+            "mix": 6015.672678807667
+          },
+          "actor": "mira",
+          "epoch": 0,
+          "t": 484
+        },
+        {
+          "id": "object:537",
+          "at": 11.96666666666684,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 2,
+          "weight": 0.3627031829082719,
+          "prior": [
+            {
+              "at": 3.1499999999999937,
+              "position": {
+                "x": -8497.498753036143,
+                "y": -5189.474570616898
+              }
+            },
+            {
+              "at": 6.3166666666666496,
+              "position": {
+                "x": -8460.984929186361,
+                "y": -5124.035339986098
+              }
+            }
+          ],
+          "actual": {
+            "x": -8214.75133328282,
+            "y": -5235.793720693031
+          },
+          "errors": {
+            "still": 73120.91940982404,
+            "velocity": 85011.3123299386,
+            "mix": 73301.43655578424
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 718
+        },
+        {
+          "id": "object:537",
+          "at": 17.53333333333362,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 3,
+          "weight": 0.45152897352799815,
+          "prior": [
+            {
+              "at": 6.3166666666666496,
+              "position": {
+                "x": -8460.984929186361,
+                "y": -5124.035339986098
+              }
+            },
+            {
+              "at": 11.96666666666684,
+              "position": {
+                "x": -8214.75133328282,
+                "y": -5235.793720693031
+              }
+            }
+          ],
+          "actual": {
+            "x": -8270.299416300519,
+            "y": -5216.08072497328
+          },
+          "errors": {
+            "still": 3474.1917271880484,
+            "velocity": 105747.38902701173,
+            "mix": 32075.299762207254
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 1052
+        },
+        {
+          "id": "object:537",
+          "at": 22.20000000000002,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 4,
+          "weight": 0.29163931199906046,
+          "prior": [
+            {
+              "at": 11.96666666666684,
+              "position": {
+                "x": -8214.75133328282,
+                "y": -5235.793720693031
+              }
+            },
+            {
+              "at": 17.53333333333362,
+              "position": {
+                "x": -8270.299416300519,
+                "y": -5216.08072497328
+              }
+            }
+          ],
+          "actual": {
+            "x": -8439.279782391373,
+            "y": -5145.7012430093155
+          },
+          "errors": {
+            "still": 33507.63560571524,
+            "velocity": 17885.18180707995,
+            "mix": 28447.111199867588
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 1332
+        },
+        {
+          "id": "object:537",
+          "at": 24.633333333333216,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "moving",
+          "history": 5,
+          "weight": 0.34641342139734616,
+          "prior": [
+            {
+              "at": 17.53333333333362,
+              "position": {
+                "x": -8270.299416300519,
+                "y": -5216.08072497328
+              }
+            },
+            {
+              "at": 22.20000000000002,
+              "position": {
+                "x": -8439.279782391373,
+                "y": -5145.7012430093155
+              }
+            }
+          ],
+          "actual": {
+            "x": -8514.490173381333,
+            "y": -5156.205975561897
+          },
+          "errors": {
+            "still": 5766.95231886387,
+            "velocity": 2394.516584318567,
+            "mix": 2536.0181178513285
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 1478
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "observed",
+      "all": {
+        "n": 2444,
+        "meanSquaredError": {
+          "still": 27.193123783716004,
+          "velocity": 70.38712496231874,
+          "mix": 35.31680917229739
+        },
+        "learnedWeightCount": 2430
+      },
+      "moving": {
+        "n": 134,
+        "meanSquaredError": {
+          "still": 431.62834195434436,
+          "velocity": 1219.4353485252775,
+          "mix": 579.7946635192169
+        },
+        "learnedWeightCount": 130
+      },
+      "initialAnimal": {
+        "n": 532,
+        "meanSquaredError": {
+          "still": 124.92480174323667,
+          "velocity": 323.3573936238853,
+          "mix": 162.24489025769702
+        },
+        "learnedWeightCount": 528
+      },
+      "movingAnimal": {
+        "n": 134,
+        "meanSquaredError": {
+          "still": 431.62834195434436,
+          "velocity": 1219.4353485252775,
+          "mix": 579.7946635192169
+        },
+        "learnedWeightCount": 130
+      },
+      "examples": [
+        {
+          "id": "object:611",
+          "at": 4.9166666666666545,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "still",
+          "motion": "still",
+          "history": 0,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 0.016666666666666666,
+              "position": {
+                "x": -6794.851117678218,
+                "y": -4349.111354251786
+              }
+            },
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -6758.396311684564,
+                "y": -4340.319476183663
+              }
+            }
+          ],
+          "actual": {
+            "x": -6766.346936516657,
+            "y": -4402.992152138636
+          },
+          "errors": {
+            "still": 3991.0767465777167,
+            "velocity": 7018.549165248382,
+            "mix": 5162.68794449969
+          },
+          "actor": "mira",
+          "epoch": 0,
+          "t": 295
+        },
+        {
+          "id": "object:610",
+          "at": 4.9166666666666545,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "still",
+          "history": 0,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 0.016666666666666666,
+              "position": {
+                "x": -6759.8528137423855,
+                "y": -4235.1471862576145
+              }
+            },
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -6722.562415131419,
+                "y": -4231.187871741755
+              }
+            }
+          ],
+          "actual": {
+            "x": -6697.493304202366,
+            "y": -4203.298990852996
+          },
+          "errors": {
+            "still": 1406.2500000005239,
+            "velocity": 712.4842810069109,
+            "mix": 717.2421290902096
+          },
+          "actor": "mira",
+          "epoch": 0,
+          "t": 295
+        },
+        {
+          "id": "object:611",
+          "at": 9.450000000000049,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "moving",
+          "motion": "still",
+          "history": 0,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 1.183333333333334,
+              "position": {
+                "x": -6758.396311684564,
+                "y": -4340.319476183663
+              }
+            },
+            {
+              "at": 3.7999999999999914,
+              "position": {
+                "x": -6748.513080317407,
+                "y": -4370.004221420509
+              }
+            }
+          ],
+          "actual": {
+            "x": -6766.346936516657,
+            "y": -4402.992152138636
+          },
+          "errors": {
+            "still": 1406.249999999475,
+            "velocity": 2502.3431100070616,
+            "mix": 813.3593820224197
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 567
+        },
+        {
+          "id": "object:610",
+          "at": 9.450000000000049,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "still",
+          "motion": "still",
+          "history": 0,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 1.183333333333334,
+              "position": {
+                "x": -6759.8528137423855,
+                "y": -4235.1471862576145
+              }
+            },
+            {
+              "at": 3.7999999999999914,
+              "position": {
+                "x": -6697.493304202366,
+                "y": -4203.298990852996
+              }
+            }
+          ],
+          "actual": {
+            "x": -6697.493304202366,
+            "y": -4203.298990852996
+          },
+          "errors": {
+            "still": 0,
+            "velocity": 22859.324901896303,
+            "mix": 5714.831225474076
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 567
+        },
+        {
+          "id": "object:611",
+          "at": 10.566666666666771,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "still",
+          "motion": "still",
+          "history": 1,
+          "weight": 0.36250793428781825,
+          "prior": [
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -6758.396311684564,
+                "y": -4340.319476183663
+              }
+            },
+            {
+              "at": 4.9166666666666545,
+              "position": {
+                "x": -6766.346936516657,
+                "y": -4402.992152138636
+              }
+            }
+          ],
+          "actual": {
+            "x": -6766.346936516657,
+            "y": -4402.992152138636
+          },
+          "errors": {
+            "still": 0,
+            "velocity": 21517.101275730987,
+            "mix": 2827.6053649525784
+          },
+          "actor": "mira",
+          "epoch": 0,
+          "t": 634
+        },
+        {
+          "id": "object:610",
+          "at": 10.566666666666771,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "still",
+          "motion": "still",
+          "history": 1,
+          "weight": 0.36250793428781825,
+          "prior": [
+            {
+              "at": 2.4833333333333294,
+              "position": {
+                "x": -6722.562415131419,
+                "y": -4231.187871741755
+              }
+            },
+            {
+              "at": 4.9166666666666545,
+              "position": {
+                "x": -6697.493304202366,
+                "y": -4203.298990852996
+              }
+            }
+          ],
+          "actual": {
+            "x": -6697.493304202366,
+            "y": -4203.298990852996
+          },
+          "errors": {
+            "still": 0,
+            "velocity": 7581.518870804405,
+            "mix": 996.302576209729
+          },
+          "actor": "mira",
+          "epoch": 0,
+          "t": 634
+        },
+        {
+          "id": "object:611",
+          "at": 11.90000000000017,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "still",
+          "motion": "still",
+          "history": 1,
+          "weight": 0,
+          "prior": [
+            {
+              "at": 3.7999999999999914,
+              "position": {
+                "x": -6748.513080317407,
+                "y": -4370.004221420509
+              }
+            },
+            {
+              "at": 9.450000000000049,
+              "position": {
+                "x": -6766.346936516657,
+                "y": -4402.992152138636
+              }
+            }
+          ],
+          "actual": {
+            "x": -6766.346936516657,
+            "y": -4402.992152138636
+          },
+          "errors": {
+            "still": 0,
+            "velocity": 264.42213564092026,
+            "mix": 0
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 714
+        },
+        {
+          "id": "object:610",
+          "at": 133.3166666666649,
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "priorMotion": "still",
+          "motion": "still",
+          "history": 16,
+          "weight": 0.5,
+          "prior": [
+            {
+              "at": 128.64999999999452,
+              "position": {
+                "x": -6697.493304202366,
+                "y": -4203.298990852996
+              }
+            },
+            {
+              "at": 132.66666666666438,
+              "position": {
+                "x": -6673.851674931424,
+                "y": -4174.190171477854
+              }
+            }
+          ],
+          "actual": {
+            "x": -6673.851674931424,
+            "y": -4174.190171477854
+          },
+          "errors": {
+            "still": 0,
+            "velocity": 36.82626418276442,
+            "mix": 9.206566045688962
+          },
+          "actor": "aster",
+          "epoch": 0,
+          "t": 7999
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "checks": 165,
+  "sites": [
+    {
+      "i": 0,
+      "status": "observed",
+      "counts": {
+        "still->still": 53,
+        "motor:inspect_object:still->still": 19,
+        "motor:grasp:still->still": 11,
+        "unqualified": 86,
+        "motor:strike:still->still": 14,
+        "moving->moving": 12,
+        "motor:inspect_object:moving->moving": 4,
+        "motor:pull:still->still": 9,
+        "still->moving": 3,
+        "motor:strike:still->moving": 3,
+        "motor:strike:moving->moving": 4,
+        "motor:grasp:moving->moving": 2,
+        "motor:pull:moving->moving": 2,
+        "moving->still": 1,
+        "motor:inspect_object:moving->still": 1
+      },
+      "animal": {
+        "inspect_object:still->still": 2,
+        "grasp:still->still": 2,
+        "inspect_object:moving->moving": 4,
+        "pull:still->still": 2,
+        "strike:still->moving": 3,
+        "strike:moving->moving": 4,
+        "grasp:moving->moving": 2,
+        "pull:moving->moving": 2,
+        "inspect_object:moving->still": 1
+      },
+      "motionTransitions": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:536",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "strike",
+          "at": 35.083333333332625,
+          "started": 31.166666666666178,
+          "event": 23,
+          "before": "still",
+          "after": "moving",
+          "positionChanged": false,
+          "oldOutcome": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:536",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "inspect_object",
+          "at": 158.95000000001863,
+          "started": 157.41666666668408,
+          "event": 113,
+          "before": "moving",
+          "after": "still",
+          "positionChanged": true,
+          "oldOutcome": "unknown"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:536",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "strike",
+          "at": 272.80000000008056,
+          "started": 269.6500000000834,
+          "event": 208,
+          "before": "still",
+          "after": "moving",
+          "positionChanged": false,
+          "oldOutcome": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:536",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "strike",
+          "at": 283.80000000007055,
+          "started": 280.7000000000734,
+          "event": 215,
+          "before": "still",
+          "after": "moving",
+          "positionChanged": false,
+          "oldOutcome": "observed-nondetachment"
+        }
+      ],
+      "scores": 26,
+      "scoreMean": {
+        "general": 0.06415615248948583,
+        "specific": 0.10089743589743592
+      }
+    },
+    {
+      "i": 1,
+      "status": "observed",
+      "counts": {
+        "still->still": 78,
+        "motor:inspect_object:still->still": 27,
+        "unqualified": 80,
+        "motor:strike:still->still": 27,
+        "motor:grasp:still->still": 10,
+        "motor:pull:still->still": 14,
+        "moving->moving": 15,
+        "motor:inspect_object:moving->moving": 6,
+        "motor:strike:moving->moving": 5,
+        "motor:pull:moving->moving": 2,
+        "motor:grasp:moving->moving": 2,
+        "still->moving": 3,
+        "motor:strike:still->moving": 3
+      },
+      "animal": {
+        "inspect_object:still->still": 3,
+        "inspect_object:moving->moving": 6,
+        "strike:moving->moving": 5,
+        "pull:moving->moving": 2,
+        "grasp:moving->moving": 2,
+        "strike:still->moving": 3,
+        "grasp:still->still": 2,
+        "pull:still->still": 2
+      },
+      "motionTransitions": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:611",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "strike",
+          "at": 233.20000000007772,
+          "started": 229.95000000007514,
+          "event": 167,
+          "before": "still",
+          "after": "moving",
+          "positionChanged": false,
+          "oldOutcome": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:611",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "strike",
+          "at": 275.58333333341136,
+          "started": 272.4833333334142,
+          "event": 229,
+          "before": "still",
+          "after": "moving",
+          "positionChanged": false,
+          "oldOutcome": "observed-nondetachment"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:611",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "motor": "strike",
+          "at": 287.75000000006696,
+          "started": 284.6833333334031,
+          "event": 243,
+          "before": "still",
+          "after": "moving",
+          "positionChanged": false,
+          "oldOutcome": "unknown"
+        }
+      ],
+      "scores": 54,
+      "scoreMean": {
+        "general": 0.027616403440883733,
+        "specific": 0.06737092676576803
+      }
+    }
+  ],
+  "passive": null
+}

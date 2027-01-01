@@ -505,3 +505,13 @@ sha256sum -c motion-freeze.sha256;sha256sum -c local-sense-freeze.sha256;sha256s
 (cd fresh;node mixed-run.mjs 0 admission-withheld habitat 480 shadow)
 node audit-habitat.mjs;cmp habitat-results.json "$mixed/partial/habitat-site0-partial.json"
 node audit-habitat-social.mjs;cmp habitat-social-validation-results.json "$mixed/partial/site0-social-results.json"
+(cd fresh;node mixed-run.mjs 1 admission-withheld habitat 480 shadow)
+node audit-habitat.mjs;cmp habitat-results.json "$mixed/habitat-results.json"
+node audit-habitat-social.mjs;cmp habitat-social-validation-results.json "$mixed/habitat-social-validation-results.json"
+node audit-habitat-delayed.mjs;cmp habitat-delayed-opportunities-results.json "$mixed/habitat-delayed-opportunities-results.json"
+node audit-motion-continuity.mjs;cmp habitat-motion-results.json "$mixed/habitat-motion-results.json"
+node audit-motion-effects.mjs;cmp motion-effects-results.json "$mixed/motion-effects-ordinary.json"
+cp "$mixed/"{ADMISSION-HOLDOUT-PROTOCOL.md,admission-holdout-freeze.sha256,audit-habitat-admission-active.mjs} .
+cp "$mixed/habitat-admission-active-run.mjs" fresh/
+sha256sum -c admission-holdout-freeze.sha256
+# Fresh holdout active result pending.

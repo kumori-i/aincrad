@@ -1,0 +1,62 @@
+{
+  "checks": 1726,
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "menus": 260,
+        "ordinary:inquiry:not-motor": 147,
+        "extended:inquiry:not-motor": 147,
+        "ordinary:attention:not-optional-object-route": 227,
+        "extended:attention:not-optional-object-route": 227,
+        "ordinary:inquiry:no-matching-peer-state": 41,
+        "extended:inquiry:no-matching-peer-state": 41,
+        "ordinary:inquiry:not-feasible": 48,
+        "extended:inquiry:not-feasible": 48,
+        "immediate-visible-memory": 63,
+        "ordinary:attention:no-retained-peer-state": 10,
+        "extended:attention:no-retained-peer-state": 10,
+        "lifetime-priority-or-proven-success": 20,
+        "ordinary:inquiry:already-tried-target": 1,
+        "extended:inquiry:already-tried-target": 1,
+        "ordinary:attention:no-qualifying-route": 3,
+        "extended:attention:no-qualifying-route": 3,
+        "ordinary:inquiry:already-own-custody": 3,
+        "extended:inquiry:already-own-custody": 3
+      },
+      "ordinaryEligible": [],
+      "extendedOnly": []
+    },
+    {
+      "i": 1,
+      "counts": {
+        "menus": 303,
+        "ordinary:inquiry:not-motor": 168,
+        "extended:inquiry:not-motor": 168,
+        "ordinary:attention:not-optional-object-route": 268,
+        "extended:attention:not-optional-object-route": 268,
+        "ordinary:attention:no-retained-peer-state": 3,
+        "extended:attention:no-retained-peer-state": 2,
+        "ordinary:inquiry:no-matching-peer-state": 46,
+        "extended:inquiry:no-matching-peer-state": 44,
+        "ordinary:inquiry:not-feasible": 52,
+        "extended:inquiry:not-feasible": 52,
+        "immediate-visible-memory": 163,
+        "ordinary:attention:no-qualifying-route": 8,
+        "extended:attention:no-qualifying-route": 9,
+        "lifetime-priority-or-proven-success": 21,
+        "ordinary:inquiry:no-better-own-evidence": 2,
+        "extended:inquiry:no-better-own-evidence": 2,
+        "additional-delayed-visible-memory": 37,
+        "extended:inquiry:already-own-custody": 13,
+        "ordinary:inquiry:already-own-custody": 11,
+        "ordinary:inquiry:priority-or-scope": 3,
+        "extended:inquiry:priority-or-scope": 3,
+        "ordinary:attention:priority-or-scope": 3,
+        "extended:attention:priority-or-scope": 3
+      },
+      "ordinaryEligible": [],
+      "extendedOnly": []
+    }
+  ]
+}
