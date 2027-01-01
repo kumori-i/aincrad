@@ -866,7 +866,14 @@ cp "$partial/partial-source-inquiry.mjs" fresh/
 cp "$partialLive/"{PROTOCOL.md,select-partial.mjs,audit-partial-live.mjs,freeze.sha256} .
 cp "$partialLive/partial-run.mjs" fresh/
 sha256sum -c freeze.sha256
-# Actual partial-source shadow in progress.
+(cd fresh;replay node partial-run.mjs 1 partial-shadow repeated 960 shadow)
+replay node select-partial.mjs repeated 1
+replay cmp partial-selection.json "$partialLive/partial-selection.json"
+replay cmp partial-shadow-results.json "$partialLive/partial-shadow-results.json"
+cp "$partialLive/selection-freeze.sha256" .
+if [ "$prepare_only" = 1 ];then cp "$partialLive/"{partial-selection.json,partial-shadow-results.json} .;fi
+sha256sum -c selection-freeze.sha256
+# Selected active matched transfer pending.
 
 repeatedExtension="$integrated/repeated-extension"
 mkdir "$lab/native-repeated-extension"

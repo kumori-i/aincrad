@@ -162,8 +162,11 @@ raw parity hashes and all new portable module guards.
     27800 in independent seed74197, prior two own sustained
     ingestions from the different same-looking source.
 
-**Next**: [actual matched transfer shadow](partial-live/PROTOCOL.md)
-then first actual eligibility trial, plus stored ancestry and
+29. [Exact actual source-inquiry shadow](partial-live/SELECTION-RESULT.md)
+    reproduced all 48 fields, one eligible native choice in
+    repeated seed1 at tick 27800. Active matched trial running.
+
+**Next**: complete first actual eligibility trial, plus stored ancestry and
 delayed feedback preservation. The next extended ordinary
 source life is frozen separately. No learned food label.
 Retain the successful archive mechanism. Do not promote
