@@ -1312,3 +1312,18 @@ checks and labs; final selection and compact results additionally
 saved with deterministic replay. Focus next hour fresh need replication
 74219/74220, actual native motion/goal opportunities, independent
 decision judgment. No production/main/save changes.
+
+## Jan1 17:11 UTC: fresh need judgment and beginnings of social contingency
+Full clean source-only reconstruction of a4b6973 completed exit0.
+Four frozen independent 3600s matched runs74219/74220 active/
+withheld underway, same previous native ranks and physiology.
+Separately two observer-only native1439.999s lives74217/74218
+with exact existing neutral hand/peer visible pose and actual
+funded-motor diagnostics. Previous ordinary neutral motor research
+had zero paid exposure. Probe natural social opportunity without
+supplied gesture meaning/transaction, new motor, forced signal
+or body priority change. Private temporal contingency learner
+52 guards predicts observable peer pose following own personally
+sensed neutral/contact motor onset vs quiet, strict unknown/gap
+censoring and earlier within-distance prior. No policy activation.
+See gesture-contingency/PROTOCOL.md. No completed data yet.

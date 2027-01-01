@@ -2363,6 +2363,17 @@ cp -aL "$lab/need-judgment-v1/fresh/source" source
 cp "$diverseNeed/"{diverse-need-run.mjs,diverse-need-run-freeze.sha256,diverse-need-panel.json} .
 sha256sum -c diverse-need-run-freeze.sha256
 node --check diverse-need-run.mjs
+gestureProbe="$integrated/gesture-contingency"
+mkdir -p "$lab/gesture-probe-v1/fresh"
+cd "$lab/gesture-probe-v1/fresh"
+cp "$lab/third-mobile-v1/fresh/"*.mjs "$lab/third-mobile-v1/fresh/third-mobile-panel.json" .
+cp -aL "$lab/third-mobile-v1/fresh/source" source
+cp "$gestureProbe/"{gesture-probe-run.mjs,gesture-probe-freeze.sha256,social-contingency-memory.mjs,test-social-contingency-memory.mjs,audit-gesture-contingency.mjs,social-contingency-freeze.sha256} .
+sha256sum -c gesture-probe-freeze.sha256
+sha256sum -c social-contingency-freeze.sha256
+node --check gesture-probe-run.mjs
+node --check audit-gesture-contingency.mjs
+node test-social-contingency-memory.mjs
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
