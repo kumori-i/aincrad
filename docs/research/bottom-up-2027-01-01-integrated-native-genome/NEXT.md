@@ -50,7 +50,12 @@ final output; new targeted guards passed after reconnect.
    retained endpoints better than uniform but underpredicted
    rare losses; no defer gate and no authority.
 
-**Next**: evaluate the frozen diagnostics on later observations.
+8. [Diversity-preserving association retention](retention-diversity/DEVELOPMENT-RESULT.md) matches recent
+   memory, with 318 eviction/isolation guards. Both original
+   trajectories had no use of archive evidence; native benefit
+   remains unverified.
+
+**Next**: evaluate both frozen diagnostics on later observations.
 Do not learn from hidden refusal labels or relabel absent outcomes
 as failure. In parallel, the fixed
 [natural lifetime extension](natural-life/PROTOCOL.md) tests

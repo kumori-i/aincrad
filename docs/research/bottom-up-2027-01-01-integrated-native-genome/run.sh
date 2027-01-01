@@ -590,4 +590,14 @@ replay cmp endpoint-reach-active-withheld.json "$reachJudgment/endpoint-reach-ac
 replay node audit-passive-reach.mjs active withheld
 replay cmp passive-reach-active-withheld.json "$reachJudgment/passive-reach-active-withheld.json"
 
+retentionDiversity="$integrated/retention-diversity"
+mkdir "$lab/native-retention-diversity"
+cd "$lab/native-retention-diversity"
+cp "$retentionDiversity/"{PROTOCOL.md,retention-diversity.mjs,audit-retention-diversity.mjs,guards-retention-diversity.mjs,freeze.sha256} .
+for f in general-specific.mjs outcome-predictor.mjs consolidating-predictor.mjs native-prediction-port.mjs; do ln -s "../native-adaptive-use/fresh/$f" .;done
+sha256sum -c freeze.sha256
+node guards-retention-diversity.mjs
+replay node audit-retention-diversity.mjs active withheld
+replay cmp retention-diversity-active-withheld.json "$retentionDiversity/retention-diversity-active-withheld.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

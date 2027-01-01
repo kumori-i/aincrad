@@ -1,0 +1,551 @@
+{
+  "checks": 5000,
+  "results": {
+    "active": {
+      "cutoff": -1,
+      "counts": {
+        "unqualified-start": 44,
+        "unknown-outcome": 8,
+        "material-detached": 12,
+        "observed-nondetachment": 61,
+        "custody-acquired": 19
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "8": {
+            "fifo": {
+              "recent": 51,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 51,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "16": {
+            "fifo": {
+              "recent": 51,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 51,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "128": {
+            "fifo": {
+              "recent": 51,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 51,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          }
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "8": {
+            "fifo": {
+              "recent": 41,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 41,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "16": {
+            "fifo": {
+              "recent": 41,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 41,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "128": {
+            "fifo": {
+              "recent": 41,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 41,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "8": {
+          "all": {
+            "n": 92,
+            "archiveFifo": 0,
+            "archiveDiverse": 0,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.09758094519508978,
+            "fifo": 0.09758094519508978,
+            "diverse": 0.09758094519508978
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 12,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.19032952233828185,
+              "fifo": 0.19032952233828185,
+              "diverse": 0.19032952233828185
+            },
+            "custody-acquired": {
+              "n": 19,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.10755422867324717,
+              "fifo": 0.10755422867324717,
+              "diverse": 0.10755422867324717
+            },
+            "observed-nondetachment": {
+              "n": 61,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.07622889090323248,
+              "fifo": 0.07622889090323248,
+              "diverse": 0.07622889090323248
+            }
+          },
+          "changed": []
+        },
+        "16": {
+          "all": {
+            "n": 92,
+            "archiveFifo": 0,
+            "archiveDiverse": 0,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.09758094519508978,
+            "fifo": 0.09758094519508978,
+            "diverse": 0.09758094519508978
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 12,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.19032952233828185,
+              "fifo": 0.19032952233828185,
+              "diverse": 0.19032952233828185
+            },
+            "custody-acquired": {
+              "n": 19,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.10755422867324717,
+              "fifo": 0.10755422867324717,
+              "diverse": 0.10755422867324717
+            },
+            "observed-nondetachment": {
+              "n": 61,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.07622889090323248,
+              "fifo": 0.07622889090323248,
+              "diverse": 0.07622889090323248
+            }
+          },
+          "changed": []
+        },
+        "128": {
+          "all": {
+            "n": 92,
+            "archiveFifo": 0,
+            "archiveDiverse": 0,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.09758094519508978,
+            "fifo": 0.09758094519508978,
+            "diverse": 0.09758094519508978
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 12,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.19032952233828185,
+              "fifo": 0.19032952233828185,
+              "diverse": 0.19032952233828185
+            },
+            "custody-acquired": {
+              "n": 19,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.10755422867324717,
+              "fifo": 0.10755422867324717,
+              "diverse": 0.10755422867324717
+            },
+            "observed-nondetachment": {
+              "n": 61,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.07622889090323248,
+              "fifo": 0.07622889090323248,
+              "diverse": 0.07622889090323248
+            }
+          },
+          "changed": []
+        }
+      }
+    },
+    "withheld": {
+      "cutoff": -1,
+      "counts": {
+        "unqualified-start": 56,
+        "material-detached": 12,
+        "observed-nondetachment": 75,
+        "custody-acquired": 21,
+        "unknown-outcome": 12
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "8": {
+            "fifo": {
+              "recent": 58,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 58,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "16": {
+            "fifo": {
+              "recent": 58,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 58,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "128": {
+            "fifo": {
+              "recent": 58,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 58,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          }
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "8": {
+            "fifo": {
+              "recent": 50,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 50,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "16": {
+            "fifo": {
+              "recent": 50,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 50,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "128": {
+            "fifo": {
+              "recent": 50,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 50,
+              "archived": 0,
+              "evictions": 0,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "8": {
+          "all": {
+            "n": 108,
+            "archiveFifo": 0,
+            "archiveDiverse": 0,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.09056099030549544,
+            "fifo": 0.09056099030549544,
+            "diverse": 0.09056099030549544
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 12,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.19298981294566728,
+              "fifo": 0.19298981294566728,
+              "diverse": 0.19298981294566728
+            },
+            "custody-acquired": {
+              "n": 21,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.09772516279238148,
+              "fifo": 0.09772516279238148,
+              "diverse": 0.09772516279238148
+            },
+            "observed-nondetachment": {
+              "n": 75,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.0721664103867399,
+              "fifo": 0.0721664103867399,
+              "diverse": 0.0721664103867399
+            }
+          },
+          "changed": []
+        },
+        "16": {
+          "all": {
+            "n": 108,
+            "archiveFifo": 0,
+            "archiveDiverse": 0,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.09056099030549544,
+            "fifo": 0.09056099030549544,
+            "diverse": 0.09056099030549544
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 12,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.19298981294566728,
+              "fifo": 0.19298981294566728,
+              "diverse": 0.19298981294566728
+            },
+            "custody-acquired": {
+              "n": 21,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.09772516279238148,
+              "fifo": 0.09772516279238148,
+              "diverse": 0.09772516279238148
+            },
+            "observed-nondetachment": {
+              "n": 75,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.0721664103867399,
+              "fifo": 0.0721664103867399,
+              "diverse": 0.0721664103867399
+            }
+          },
+          "changed": []
+        },
+        "128": {
+          "all": {
+            "n": 108,
+            "archiveFifo": 0,
+            "archiveDiverse": 0,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.09056099030549544,
+            "fifo": 0.09056099030549544,
+            "diverse": 0.09056099030549544
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 12,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.19298981294566728,
+              "fifo": 0.19298981294566728,
+              "diverse": 0.19298981294566728
+            },
+            "custody-acquired": {
+              "n": 21,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.09772516279238148,
+              "fifo": 0.09772516279238148,
+              "diverse": 0.09772516279238148
+            },
+            "observed-nondetachment": {
+              "n": 75,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.0721664103867399,
+              "fifo": 0.0721664103867399,
+              "diverse": 0.0721664103867399
+            }
+          },
+          "changed": []
+        }
+      }
+    }
+  }
+}
