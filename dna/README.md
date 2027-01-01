@@ -42,6 +42,8 @@ The current research package uses structured associations and individual private
 
 [Private admission memory](experimental/admission-memory.mjs) distinguishes whether a motor can begin from its actual physical consequence. A [native audit](../docs/research/bottom-up-2027-01-01-integrated-native-genome/admission-learning/RESULT.md) recovered 92 exact no-work refusals without importing their result-code meanings and identified 23 existing optional alternatives. The [matched first gate](../docs/research/bottom-up-2027-01-01-integrated-native-genome/admission-learning/CAUSAL-RESULT.md) replaced a zero-work refusal with admitted grasp and an exact paid nondetachment, giving the individual evaluable physical feedback.
 
+[Movement-aware reach proof](experimental/reach-envelope.mjs) combines fresh local observations and a conservative host speed bound instead of assuming the body must remain stationary. In [new actual matched native sensing replays](../docs/research/bottom-up-2027-01-01-integrated-native-genome/motion-custody/RESULT.md), both historical-choice grasp outcomes qualified with the additional observations; the original old trace remains unknown. No new predictor or choice authority is enabled.
+
 These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs

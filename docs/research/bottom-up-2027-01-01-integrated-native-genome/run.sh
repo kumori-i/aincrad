@@ -455,3 +455,21 @@ sha256sum -c causal-freeze.sha256
 (cd fresh;node admission-live-run.mjs 1 admission-active fresh 420 shadow)
 node audit-admission-causal.mjs
 cmp admission-causal-results.json "$admission/admission-causal-results.json"
+
+motionCustody="$integrated/motion-custody"
+mkdir "$lab/native-motion-custody"
+cd "$lab/native-motion-custody"
+mkdir fresh
+cp ../native-lifetime-continuation/fresh/*.mjs ../native-lifetime-continuation/fresh/fresh-panel.json fresh/
+cp -aL ../native-lifetime-continuation/fresh/source fresh/source
+cp "$repo/dna/experimental/reach-envelope.mjs" fresh/
+cp "$motionCustody/"{native-motion-custody.mjs,motion-custody-run.mjs} fresh/
+cp "$motionCustody/"{PROTOCOL.md,MATCHED-ADDENDUM.md,PREDICTION-PROTOCOL.md,freeze.sha256,prediction-freeze.sha256,guards-motion-custody.mjs,audit-motion-custody.mjs,audit-motion-predictor.mjs} .
+sha256sum -c freeze.sha256;sha256sum -c prediction-freeze.sha256
+node guards-motion-custody.mjs
+(cd fresh;node motion-custody-run.mjs 3 history-active fresh 480 shadow)
+(cd fresh;node motion-custody-run.mjs 3 history-withheld fresh 480 shadow)
+node audit-motion-custody.mjs
+cmp motion-custody-results.json "$motionCustody/motion-custody-results.json"
+node audit-motion-predictor.mjs
+cmp motion-prediction-results.json "$motionCustody/motion-prediction-results.json"

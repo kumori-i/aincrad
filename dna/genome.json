@@ -963,6 +963,23 @@
       "capabilities": [
         "own-context-admission"
       ]
+    },
+    {
+      "id": "relative-reach-proof",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/reach-envelope.mjs"
+      ],
+      "factory": "attestReachEnvelope",
+      "requires": [
+        "body",
+        "senses",
+        "action"
+      ],
+      "capabilities": [
+        "motion-custody-observation"
+      ]
     }
   ],
   "experimentalRuntime": {

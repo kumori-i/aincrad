@@ -1,0 +1,165 @@
+{
+  "checks": 268,
+  "arms": [
+    {
+      "mode": "history-active",
+      "status": "observed",
+      "fields": 52,
+      "behaviorHash": "d292af4f91ad9d2623056b541cf897ed5c386bb906f9e2db8e7002832020cf4f",
+      "counts": {
+        "old:observed-nondetachment": 9,
+        "new:not-same-object-custody": 10,
+        "old:custody-acquired": 14,
+        "new:motion-observed-custody": 15,
+        "new:uncertain-between-samples": 2,
+        "old:ambiguous-observed-change": 1,
+        "old:observation-or-position": 3,
+        "new-qualified-old-unknown": 2,
+        "qualified-with-body-motion": 2
+      },
+      "examples": [
+        {
+          "t": 16830,
+          "endTick": 16966,
+          "old": "observation-or-position",
+          "proof": {
+            "ok": true,
+            "kind": "change",
+            "effect": "motion-observed-custody",
+            "actor": "mira",
+            "token": {
+              "session": "capture-2",
+              "actor": "mira",
+              "epoch": 3,
+              "sequence": 82
+            },
+            "eventId": 189,
+            "request": {
+              "type": "grasp",
+              "targetId": "object:728"
+            },
+            "clock": {
+              "startedAt": 280.50000000007356,
+              "endedAt": 282.76666666673816,
+              "wallSeconds": 2.266666666664605,
+              "paidSeconds": 2.2511508809553304,
+              "exactClockEquality": false
+            },
+            "reach": {
+              "ok": true,
+              "observations": 11,
+              "maxObserved": 2.264209649520126,
+              "reachUpperBound": 71.13190198373752,
+              "reach": 80,
+              "maxRelativeSpeed": 551
+            },
+            "displacement": 1.5260911635477896,
+            "source": {
+              "id": "object:728",
+              "scene": "valley",
+              "position": {
+                "x": 2731.217083448461,
+                "y": -2761.1085809766173
+              },
+              "appearance": {
+                "shape": "round",
+                "color": "red-green",
+                "texture": "smooth",
+                "smell": "sweet"
+              },
+              "motion": "still",
+              "count": 2
+            },
+            "inventoryBefore": [],
+            "inventoryAfter": [
+              "object:728"
+            ]
+          },
+          "sampleCount": 10
+        }
+      ]
+    },
+    {
+      "mode": "history-withheld",
+      "status": "observed",
+      "fields": 52,
+      "behaviorHash": "e155f2ddc4024e9de3e2c37ef9d41e0a89b7f244d2971f267cf135aae918cbfa",
+      "counts": {
+        "old:observed-nondetachment": 9,
+        "new:not-same-object-custody": 10,
+        "old:custody-acquired": 14,
+        "new:motion-observed-custody": 15,
+        "new:uncertain-between-samples": 2,
+        "old:ambiguous-observed-change": 1,
+        "old:observation-or-position": 3,
+        "new-qualified-old-unknown": 2,
+        "qualified-with-body-motion": 2
+      },
+      "examples": [
+        {
+          "t": 17141,
+          "endTick": 17277,
+          "old": "observation-or-position",
+          "proof": {
+            "ok": true,
+            "kind": "change",
+            "effect": "motion-observed-custody",
+            "actor": "mira",
+            "token": {
+              "session": "capture-2",
+              "actor": "mira",
+              "epoch": 3,
+              "sequence": 83
+            },
+            "eventId": 193,
+            "request": {
+              "type": "grasp",
+              "targetId": "object:728"
+            },
+            "clock": {
+              "startedAt": 285.6833333334022,
+              "endedAt": 287.9500000000668,
+              "wallSeconds": 2.266666666664605,
+              "paidSeconds": 2.2511508809553304,
+              "exactClockEquality": false
+            },
+            "reach": {
+              "ok": true,
+              "observations": 11,
+              "maxObserved": 3.2934445565902024,
+              "reachUpperBound": 72.15433438273851,
+              "reach": 80,
+              "maxRelativeSpeed": 551
+            },
+            "displacement": 0.23822548014504719,
+            "source": {
+              "id": "object:728",
+              "scene": "valley",
+              "position": {
+                "x": 2731.217083448461,
+                "y": -2761.1085809766173
+              },
+              "appearance": {
+                "shape": "round",
+                "color": "red-green",
+                "texture": "smooth",
+                "smell": "sweet"
+              },
+              "motion": "still",
+              "count": 2
+            },
+            "inventoryBefore": [],
+            "inventoryAfter": [
+              "object:728"
+            ]
+          },
+          "sampleCount": 9
+        }
+      ]
+    }
+  ],
+  "selectedComparison": {
+    "bothQualified": true,
+    "observedDifferenceSeconds": 5.183333333333334
+  }
+}

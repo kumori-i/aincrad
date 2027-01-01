@@ -52,3 +52,5 @@ export {createContextAppraisal,CONTEXT_APPRAISAL_RULES} from "./experimental/con
 export {createLifetimeHistory,LIFETIME_HISTORY_RULES} from "./experimental/lifetime-history.mjs";
 
 export {createAdmissionMemory,ADMISSION_RULES} from "./experimental/admission-memory.mjs";
+
+export {attestReachEnvelope} from "./experimental/reach-envelope.mjs";
