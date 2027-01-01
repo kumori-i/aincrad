@@ -39,15 +39,19 @@ final output; new targeted guards passed after reconnect.
    and 44% fewer samples; the existing simple motion
    prediction mixture was not consistently better.
 
-**Next actual matched test**: [adaptive extra observations
-into personal object memory](adaptive-memory-use/PROTOCOL.md).
-Both arms take genuine adaptive local samples; only the
-active arm supplies genuinely additional observed objects
-to the existing private discovery memory. Preserve base
-body/cognition/social schedule, no new native action or
-rank. First verify withheld baseline, then active.
-Follow with independent unfamiliar holdouts if a meaningful
-change occurs; record all nulls and body tradeoffs.
+6. [Adaptive observations into private discovery memory](adaptive-memory-use/RESULT.md)
+   changed an actual native choice at 3.8s; Aster attempted a
+   moving body while control pulled grass. His five-second paid
+   work ended out of reach, while control detached material.
+   Awareness alone did not establish better judgment.
+
+**Next**: distinguish continued reach from start admission and
+physical consequence using only firsthand observable geometry
+and exact paid work. Do not learn from hidden refusal labels or
+relabel absent outcomes as failure. In parallel, the fixed
+[natural lifetime extension](natural-life/PROTOCOL.md) tests
+an unchanged ordinary trajectory through 1920 seconds, with
+the full 480-second prefix required to match. All ranks withheld.
 
 Other important directions: actual old motion-qualified
 receipt integration when sufficient independent future

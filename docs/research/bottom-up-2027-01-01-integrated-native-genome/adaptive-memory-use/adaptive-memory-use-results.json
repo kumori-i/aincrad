@@ -1,0 +1,378 @@
+{
+  "checks": 64,
+  "withheldExactFields": 48,
+  "withheldHash": "6e737f2570934f34b2891c4cc9b3443a9060f89311cc5daac9f38393ad4f754e",
+  "stats": {
+    "active": {
+      "allSamples": 1827,
+      "extra": 1808,
+      "applied": 1808,
+      "distinctOwnExtraTargets": 36,
+      "extraNewTargets": 3,
+      "decisions": 274,
+      "contacts": 144
+    },
+    "withheld": {
+      "allSamples": 2160,
+      "extra": 2136,
+      "applied": 0,
+      "distinctOwnExtraTargets": 40,
+      "extraNewTargets": 5,
+      "decisions": 337,
+      "contacts": 176
+    }
+  },
+  "first": {
+    "index": 4,
+    "t": 228,
+    "active": {
+      "decision": {
+        "t": 228,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 3.7999999999999914,
+        "action": {
+          "type": "pull",
+          "targetId": "object:611"
+        },
+        "need": "understanding"
+      },
+      "menu": {
+        "actual": {
+          "type": "pull",
+          "targetId": "object:611"
+        },
+        "position": {
+          "x": -6720.094555189699,
+          "y": -4317.4374446365155
+        },
+        "object": {
+          "id": "object:611",
+          "scene": "valley",
+          "position": {
+            "x": -6748.513080317407,
+            "y": -4370.004221420509
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur",
+            "sound": "soft rustling"
+          },
+          "motion": "moving",
+          "count": 1
+        }
+      },
+      "extraTargetObservations": [
+        {
+          "t": 180,
+          "applied": true,
+          "prior": 2.749999999999995,
+          "object": {
+            "id": "object:611",
+            "scene": "valley",
+            "position": {
+              "x": -6758.396311684564,
+              "y": -4340.319476183663
+            },
+            "appearance": {
+              "shape": "small furry body with long ears",
+              "color": "brown-grey",
+              "texture": "fur",
+              "sound": "soft rustling"
+            },
+            "motion": "still",
+            "count": 1
+          }
+        },
+        {
+          "t": 195,
+          "applied": true,
+          "prior": 3.049999999999994,
+          "object": {
+            "id": "object:611",
+            "scene": "valley",
+            "position": {
+              "x": -6785.790863892344,
+              "y": -4365.9278441389915
+            },
+            "appearance": {
+              "shape": "small furry body with long ears",
+              "color": "brown-grey",
+              "texture": "fur",
+              "sound": "soft rustling"
+            },
+            "motion": "moving",
+            "count": 1
+          }
+        },
+        {
+          "t": 210,
+          "applied": true,
+          "prior": 3.2499999999999933,
+          "object": {
+            "id": "object:611",
+            "scene": "valley",
+            "position": {
+              "x": -6785.790863892344,
+              "y": -4365.9278441389915
+            },
+            "appearance": {
+              "shape": "small furry body with long ears",
+              "color": "brown-grey",
+              "texture": "fur",
+              "sound": "soft rustling"
+            },
+            "motion": "moving",
+            "count": 1
+          }
+        },
+        {
+          "t": 225,
+          "applied": true,
+          "prior": 3.4999999999999925,
+          "object": {
+            "id": "object:611",
+            "scene": "valley",
+            "position": {
+              "x": -6748.513080317407,
+              "y": -4370.004221420509
+            },
+            "appearance": {
+              "shape": "small furry body with long ears",
+              "color": "brown-grey",
+              "texture": "fur",
+              "sound": "soft rustling"
+            },
+            "motion": "moving",
+            "count": 1
+          }
+        }
+      ],
+      "nativeDispatch": {
+        "ok": true,
+        "code": "ACTION_STARTED"
+      },
+      "physical": "unknown",
+      "proof": null,
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 3
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "pull",
+          "targetId": "object:611"
+        },
+        "result": {
+          "ok": false,
+          "code": "OUT_OF_REACH",
+          "durationSeconds": 4.999999999999988
+        },
+        "eventId": 10,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -6720.094555189699,
+            "y": -4317.4374446365155
+          },
+          "at": 8.800000000000017,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 9
+      }
+    },
+    "withheld": {
+      "decision": {
+        "t": 228,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 3.7999999999999914,
+        "action": {
+          "type": "pull",
+          "targetId": "object:608"
+        },
+        "need": "understanding"
+      },
+      "menu": {
+        "actual": {
+          "type": "pull",
+          "targetId": "object:608"
+        },
+        "position": {
+          "x": -6720.094555189699,
+          "y": -4317.4374446365155
+        },
+        "object": {
+          "id": "object:608",
+          "scene": "valley",
+          "position": {
+            "x": -6674.294736331816,
+            "y": -4318.197548221615
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "yellow-green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 43
+        }
+      },
+      "extraTargetObservations": [
+        {
+          "t": 180,
+          "applied": false,
+          "prior": 2.033333333333331,
+          "object": {
+            "id": "object:608",
+            "scene": "valley",
+            "position": {
+              "x": -6674.294736331816,
+              "y": -4318.197548221615
+            },
+            "appearance": {
+              "shape": "tuft of narrow blades",
+              "color": "yellow-green",
+              "texture": "fibrous",
+              "details": "dense blades"
+            },
+            "motion": "still",
+            "count": 43
+          }
+        },
+        {
+          "t": 195,
+          "applied": false,
+          "prior": 3.049999999999994,
+          "object": {
+            "id": "object:608",
+            "scene": "valley",
+            "position": {
+              "x": -6674.294736331816,
+              "y": -4318.197548221615
+            },
+            "appearance": {
+              "shape": "tuft of narrow blades",
+              "color": "yellow-green",
+              "texture": "fibrous",
+              "details": "dense blades"
+            },
+            "motion": "still",
+            "count": 43
+          }
+        },
+        {
+          "t": 210,
+          "applied": false,
+          "prior": 3.049999999999994,
+          "object": {
+            "id": "object:608",
+            "scene": "valley",
+            "position": {
+              "x": -6674.294736331816,
+              "y": -4318.197548221615
+            },
+            "appearance": {
+              "shape": "tuft of narrow blades",
+              "color": "yellow-green",
+              "texture": "fibrous",
+              "details": "dense blades"
+            },
+            "motion": "still",
+            "count": 43
+          }
+        },
+        {
+          "t": 225,
+          "applied": false,
+          "prior": 3.049999999999994,
+          "object": {
+            "id": "object:608",
+            "scene": "valley",
+            "position": {
+              "x": -6674.294736331816,
+              "y": -4318.197548221615
+            },
+            "appearance": {
+              "shape": "tuft of narrow blades",
+              "color": "yellow-green",
+              "texture": "fibrous",
+              "details": "dense blades"
+            },
+            "motion": "still",
+            "count": 43
+          }
+        }
+      ],
+      "nativeDispatch": {
+        "ok": true,
+        "code": "ACTION_STARTED"
+      },
+      "physical": "material-detached",
+      "proof": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 3,
+        "scene": "valley",
+        "target": "object:608",
+        "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 8.800000000000017,
+        "event": 10,
+        "startedAt": 3.7999999999999914,
+        "paid": 4.999999999999988,
+        "effect": "material-detached"
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 3
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "pull",
+          "targetId": "object:608"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_detached",
+          "durationSeconds": 4.999999999999988,
+          "materialId": "object:721"
+        },
+        "eventId": 10,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -6720.094555189699,
+            "y": -4317.4374446365155
+          },
+          "at": 8.800000000000017,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 9
+      }
+    },
+    "prior": {
+      "decisions": "c878501e254fdae0809adffdb231728d999a537070c0b11479e871cbf38059b5",
+      "rows": "99ac28f428a2fcfff3987f3ff6fceeff528fec5103776ca7020aee0d1d4899ab",
+      "contacts": "60983a3cdeb3076e06f77c88adbcc8fab37303ee859b1e83c02810213e8bcba8",
+      "bodySamples": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "frames": "6881c7bfb20f890bba6465a3aa2f36e4b8e4573ebd72a752544cc86624ac6851"
+    }
+  },
+  "firstDecisionIndex": 4
+}

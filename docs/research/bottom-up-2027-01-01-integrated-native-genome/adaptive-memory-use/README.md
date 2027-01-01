@@ -1,4 +1,4 @@
-# Adaptive observations into personal object memory — queued comparison
+# Adaptive observations into personal object memory — matched comparison
 
 The existing experimentally verified attention cadence
 currently schedules a private extra sensing stream only;
@@ -10,8 +10,7 @@ supplied, and original bodily/cognition/social cadence
 remains. Both arms call the same experimental perception
 port; only use of additional observations is withheld.
 
-[Protocol](PROTOCOL.md) and source patch/runner are frozen
-before execution. This task is queued for the next bounded
-cycle; there is no result yet. Run withheld first and verify
-against the ordinary habitat-1 control; if exact, run active
-and interpret first actual divergence without retuning.
+[Protocol](PROTOCOL.md) and source patch/runner were frozen
+before execution. [Result](RESULT.md): additional observations
+changed an actual choice; the moving target went out of reach.
+No advantage was established.

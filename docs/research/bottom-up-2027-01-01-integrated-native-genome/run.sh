@@ -559,6 +559,21 @@ cp "$adaptiveUse/"{PROTOCOL.md,extra-sense-controller.patch,freeze.sha256,audit-
 cp "$adaptiveUse/adaptive-memory-use-run.mjs" fresh/
 patch --batch fresh/source/src/controller.js <extra-sense-controller.patch
 sha256sum -c freeze.sha256
-# Next actual adaptive memory-use matched comparison is preregistered.
+(cd fresh;replay node adaptive-memory-use-run.mjs 1 attention-memory-withheld habitat 480 shadow)
+(cd fresh;replay node adaptive-memory-use-run.mjs 1 attention-memory-active habitat 480 shadow)
+replay node audit-adaptive-memory-use.mjs
+replay cmp adaptive-memory-use-results.json "$adaptiveUse/adaptive-memory-use-results.json"
+
+natural="$integrated/natural-life"
+mkdir "$lab/native-natural-life"
+cd "$lab/native-natural-life"
+mkdir fresh
+cp ../native-mixed-opportunity/fresh/*.mjs ../native-mixed-opportunity/fresh/habitat-panel.json fresh/
+cp -aL ../native-mixed-opportunity/fresh/source fresh/source
+cp ../native-lifetime-boundary/fresh/{lifetime-boundary-port,lifetime-history}.mjs fresh/
+cp "$natural/"{PROTOCOL.md,audit-natural-life.mjs,freeze.sha256} .
+cp "$natural/natural-life-run.mjs" fresh/
+sha256sum -c freeze.sha256
+# Natural life extension preregistered; result pending.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
