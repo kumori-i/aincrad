@@ -729,6 +729,13 @@ cp "$ambient/"{ambient-run.mjs,ambient-change.mjs} fresh/
 patch --batch fresh/source/src/discovery.js <discovery-ambient.patch
 patch --batch fresh/source/src/controller.js <controller-ambient.patch
 sha256sum -c live-freeze.sha256
-# Frozen ambient actual shadow verification in progress.
+(cd fresh;replay node ambient-run.mjs 0 ambient-shadow seeded 480 shadow)
+replay node select-ambient.mjs
+replay cmp ambient-selection.json "$ambient/ambient-selection.json"
+replay cmp ambient-shadow-results.json "$ambient/ambient-shadow-results.json"
+cp "$ambient/selection-freeze.sha256" .
+if [ "$prepare_only" = 1 ];then cp "$ambient/"{ambient-selection.json,ambient-shadow-results.json} .;fi
+sha256sum -c selection-freeze.sha256
+# First actual matched ambient route inquiry pending.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

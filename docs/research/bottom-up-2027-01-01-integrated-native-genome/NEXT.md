@@ -107,8 +107,12 @@ final output; new targeted guards passed after reconnect.
     body, before own contacts; five/three distinct inquiry
     alternatives in the two 480s sites. No causal attribution.
 
-**Next**: verify the [actual ambient curiosity shadow](ambient-change/LIVE-PROTOCOL.md),
-then try the first qualifying singleton-mobile-object alternative
+19. [Actual ambient shadow](ambient-change/SELECTION-RESULT.md)
+    exactly reproduced 48 ordinary fields, 25 visible changes
+    and five inquiry offers. First singleton mobile-object gate
+    selected at Aster's tick 16368.
+
+**Next**: finish the matched first-gate ambient route trial
 against exact ordinary control. Test observation-driven inquiry
 without supplying another agent’s action or food meaning.
 Retain the successful archive mechanism. Do not promote

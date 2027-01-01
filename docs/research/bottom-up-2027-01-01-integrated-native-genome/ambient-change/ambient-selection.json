@@ -1,0 +1,72 @@
+{
+  "t": 16368,
+  "actor": "aster",
+  "at": 272.80000000008056,
+  "scope": {
+    "actor": "aster",
+    "epoch": 0,
+    "scene": "valley"
+  },
+  "proposal": {
+    "reason": "eligible",
+    "index": 3,
+    "gap": 0.8602293902487785,
+    "choice": {
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6240,
+          "y": -720
+        }
+      },
+      "score": 4.910912853706085,
+      "origin": {
+        "objectId": "object:729",
+        "scene": "valley",
+        "position": {
+          "x": 6257.403254035782,
+          "y": -729.0092718759735
+        },
+        "observedAt": 272.21666666674776
+      }
+    },
+    "base": {
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6160,
+          "y": -800
+        }
+      },
+      "score": 5.771142243954864,
+      "origin": {
+        "objectId": "object:586",
+        "scene": "valley",
+        "position": {
+          "x": 6187.786341679225,
+          "y": -761.1875429580725
+        },
+        "observedAt": 272.21666666674776
+      }
+    },
+    "prior": [
+      {
+        "actor": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "t": 15855,
+        "at": 264.25000000008833,
+        "source": "object:729",
+        "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "before": 8,
+        "after": 7,
+        "nearby": [
+          "object:683"
+        ],
+        "provenance": "ambient-observed-change",
+        "cause": "unknown"
+      }
+    ],
+    "uncertain": true
+  }
+}
