@@ -316,11 +316,17 @@ cp -aL native/source fresh/source
 cp "$integrated/"{integrated-fresh-run.mjs,fresh-panel.json} fresh/
 cp "$integrated/"{FRESH-PROTOCOL.md,audit-integrated-fresh.mjs,fresh-freeze.sha256} .
 sha256sum -c fresh-freeze.sha256
+cp "$integrated/"{APPRAISAL-CHOICE-PROTOCOL.md,audit-appraisal-choice.mjs,appraisal-choice-freeze.sha256,FRESH-SOCIAL-VALIDATION.md,audit-fresh-social.mjs,social-validation-freeze.sha256} .
+sha256sum -c appraisal-choice-freeze.sha256;sha256sum -c social-validation-freeze.sha256
 for i in 0 1 2 3;do
  seconds=480; if [ "$i" -lt 2 ];then seconds=900;fi
  (cd fresh;node integrated-fresh-run.mjs "$i" unified-shadow fresh "$seconds" shadow)
  node audit-integrated-fresh.mjs
+ node audit-appraisal-choice.mjs
+ node audit-fresh-social.mjs
+ if [ "$i" -eq 0 ];then
+   cmp integrated-fresh-results.json "$integrated/partial/site0-integrated-results.json"
+   cmp appraisal-choice-results.json "$integrated/partial/site0-appraisal-choice-results.json"
+   cmp fresh-social-validation-results.json "$integrated/partial/site0-social-validation-results.json"
+ fi
 done
-cp "$integrated/"{APPRAISAL-CHOICE-PROTOCOL.md,audit-appraisal-choice.mjs,appraisal-choice-freeze.sha256} .
-sha256sum -c appraisal-choice-freeze.sha256
-node audit-appraisal-choice.mjs

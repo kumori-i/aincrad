@@ -1,0 +1,86 @@
+{
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "full-observed": 10,
+        "full:all:abstained": 8,
+        "full:directed:abstained": 8,
+        "full:all:correct": 2,
+        "full:directed:correct": 2,
+        "prefix-episode": 11,
+        "prefix:all:abstained": 70,
+        "first-prefix:all:abstained": 8,
+        "prefix:directed:abstained": 72,
+        "first-prefix:directed:abstained": 9,
+        "prefix:all:correct": 10,
+        "first-prefix:all:correct": 3,
+        "prefix:directed:correct": 8,
+        "first-prefix:directed:correct": 2,
+        "anticipation": 3,
+        "candidate-covered": 3,
+        "outcome-unqualified": 1,
+        "outcome:correct": 2
+      },
+      "metrics": {
+        "uniform": {
+          "n": 2,
+          "brier": 0.22222222222222224
+        },
+        "general": {
+          "n": 2,
+          "brier": 0.08666666666666667
+        },
+        "hierarchical": {
+          "n": 2,
+          "brier": 0.044217687074829926
+        }
+      },
+      "errors": [],
+      "anticipation": [
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "t": 24660,
+          "motor": "grasp",
+          "candidates": [
+            "object:733"
+          ],
+          "tentative": "custody-acquired",
+          "actual": "custody-acquired",
+          "actualMotor": "grasp",
+          "target": "object:733",
+          "status": "correct"
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "t": 27225,
+          "motor": "grasp",
+          "candidates": [
+            "object:734"
+          ],
+          "tentative": "custody-acquired",
+          "actual": "custody-acquired",
+          "actualMotor": "grasp",
+          "target": "object:734",
+          "status": "correct"
+        }
+      ],
+      "observed": []
+    },
+    {
+      "i": 1,
+      "status": "pending"
+    },
+    {
+      "i": 2,
+      "status": "pending"
+    },
+    {
+      "i": 3,
+      "status": "pending"
+    }
+  ],
+  "checks": 23
+}
