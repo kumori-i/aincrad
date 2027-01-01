@@ -1531,3 +1531,19 @@ peer-visit opportunity. Ambient-axis transfer had 15 insufficient-
 prior axes (matched repeated branches included), no scored forecast.
 Corrected 74219 triplet still underway. Results separately retained in
 spatial-familiarity/repetition/original-site1.
+
+## Jan1 18:44 UTC: learn when to investigate a known location again
+Original site74220 had four extra visible unvisited route possibilities
+declined by warm/high incumbent or hot/low-energy body conditions.
+Aster's later ordinary visit to different location produced two
+tentative same-identity wind predictions at changed ambient baseline,
+but no corresponding route in actual native optional menus and no
+later matching observation. New actor-private context-revisit
+candidate mechanism (90 guards) distinguishes familiar place from
+unresolved current sensory context, with prior own reversible
+observation and separate attested context-specific attempt. No actual
+decision or learned benefit; exact read-only audit found same two
+opportunities, one known location/context. Next native shadow route
+exposure for known places with changed observed context, retain body
+priorities. See contextual-revisit/PROTOCOL.md and ambient-axis-transfer/
+OPPORTUNITY.md.

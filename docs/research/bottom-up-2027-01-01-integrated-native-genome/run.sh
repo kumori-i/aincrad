@@ -2464,6 +2464,21 @@ for arm in multi single withheld;do
 done
 replay node --max-old-space-size=6144 audit-spatial-repetition.mjs spatial-repetition-result-1.json diverse-need-spatial-repetition-multi-1.json diverse-need-spatial-repetition-single-1.json diverse-need-spatial-repetition-withheld-1.json "$noveltyCausal/spatial-novelty-result-1.json"
 replay cmp spatial-repetition-result-1.json "$spatialRepetition/original-site1/spatial-repetition-result-1.json"
+cp "$spatialRepetition/original-site1/audit-repetition-opportunity-diagnostic.mjs" .
+cp "$ambientAxis/audit-ambient-axis-opportunity.mjs" .
+(cd "$spatialRepetition/original-site1";sha256sum -c opportunity-freeze.sha256)
+(cd "$ambientAxis";sha256sum -c opportunity-freeze.sha256)
+replay node audit-repetition-opportunity-diagnostic.mjs repetition-opportunity-1.json diverse-need-spatial-repetition-multi-1.json diverse-need-spatial-repetition-single-1.json diverse-need-spatial-repetition-withheld-1.json
+replay cmp repetition-opportunity-1.json "$spatialRepetition/original-site1/repetition-opportunity-1.json"
+replay node audit-ambient-axis-opportunity.mjs ambient-axis-opportunity-1.json diverse-need-spatial-repetition-multi-1.json diverse-need-spatial-repetition-single-1.json diverse-need-spatial-repetition-withheld-1.json
+replay cmp ambient-axis-opportunity-1.json "$ambientAxis/ambient-axis-opportunity-1.json"
+contextRevisit="$integrated/contextual-revisit"
+cp "$contextRevisit/"*.mjs "$contextRevisit/contextual-revisit-freeze.sha256" .
+sha256sum -c contextual-revisit-freeze.sha256
+(cd "$contextRevisit";sha256sum -c contextual-revisit-audit-freeze.sha256)
+node test-own-context-revisit-inquiry.mjs
+replay node audit-context-revisit-opportunity.mjs contextual-revisit-1.json diverse-need-spatial-repetition-multi-1.json diverse-need-spatial-repetition-single-1.json diverse-need-spatial-repetition-withheld-1.json
+replay cmp contextual-revisit-1.json "$contextRevisit/contextual-revisit-1.json"
 cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
 cmp spatial-novelty-arbitration.mjs "$repo/dna/experimental/spatial-novelty-arbitration.mjs"
 recoveryProtection="$spatialRepetition/recovery-protection"

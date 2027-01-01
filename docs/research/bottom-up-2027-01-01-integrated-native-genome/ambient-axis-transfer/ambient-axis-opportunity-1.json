@@ -1,0 +1,343 @@
+{
+  "checks": 132,
+  "authority": false,
+  "interpretation": "own prior-only tentative changed sensory axes at actual current menus; later natural matching observations scored without action authority",
+  "out": [
+    {
+      "seed": 74220,
+      "arm": "multi",
+      "counts": {
+        "current-visible-location": 6,
+        "no-new-changed-axis": 4,
+        "tentative-changed-axis": 2
+      },
+      "distinctForecastLocations": 1,
+      "distinctNativeRouteLocations": 0,
+      "forecasts": [
+        {
+          "actor": "aster",
+          "t": 42753,
+          "at": 712.5499999996806,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 712.5499999996806,
+            "cue": {
+              "id": "recess:structure:137:-9",
+              "appearance": [
+                "low arch",
+                "rough stone",
+                "gray"
+              ]
+            },
+            "context": [
+              "clear",
+              "afternoon"
+            ],
+            "ambient": [
+              "warm",
+              "breezy",
+              "none"
+            ]
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "prediction": [
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                707.9999999996847
+              ],
+              "authority": false
+            }
+          ],
+          "plannedNear": null,
+          "nativeMoves": [],
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 13840,
+              "y": -800
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 43179,
+          "at": 719.6499999996742,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 719.6499999996742,
+            "cue": {
+              "id": "recess:structure:137:-9",
+              "appearance": [
+                "low arch",
+                "rough stone",
+                "gray"
+              ]
+            },
+            "context": [
+              "clear",
+              "afternoon"
+            ],
+            "ambient": [
+              "warm",
+              "breezy",
+              "none"
+            ]
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "prediction": [
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                707.9999999996847
+              ],
+              "authority": false
+            }
+          ],
+          "plannedNear": null,
+          "nativeMoves": [],
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 13680,
+              "y": -1440
+            }
+          }
+        }
+      ],
+      "scored": []
+    },
+    {
+      "seed": 74220,
+      "arm": "single",
+      "counts": {
+        "current-visible-location": 6,
+        "no-new-changed-axis": 4,
+        "tentative-changed-axis": 2
+      },
+      "distinctForecastLocations": 1,
+      "distinctNativeRouteLocations": 0,
+      "forecasts": [
+        {
+          "actor": "aster",
+          "t": 42753,
+          "at": 712.5499999996806,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 712.5499999996806,
+            "cue": {
+              "id": "recess:structure:137:-9",
+              "appearance": [
+                "low arch",
+                "rough stone",
+                "gray"
+              ]
+            },
+            "context": [
+              "clear",
+              "afternoon"
+            ],
+            "ambient": [
+              "warm",
+              "breezy",
+              "none"
+            ]
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "prediction": [
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                707.9999999996847
+              ],
+              "authority": false
+            }
+          ],
+          "plannedNear": null,
+          "nativeMoves": [],
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 13840,
+              "y": -800
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 43179,
+          "at": 719.6499999996742,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "query": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 719.6499999996742,
+            "cue": {
+              "id": "recess:structure:137:-9",
+              "appearance": [
+                "low arch",
+                "rough stone",
+                "gray"
+              ]
+            },
+            "context": [
+              "clear",
+              "afternoon"
+            ],
+            "ambient": [
+              "warm",
+              "breezy",
+              "none"
+            ]
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "prediction": [
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                707.9999999996847
+              ],
+              "authority": false
+            }
+          ],
+          "plannedNear": null,
+          "nativeMoves": [],
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 13680,
+              "y": -1440
+            }
+          }
+        }
+      ],
+      "scored": []
+    },
+    {
+      "seed": 74220,
+      "arm": "withheld",
+      "counts": {
+        "current-visible-location": 1,
+        "no-new-changed-axis": 1
+      },
+      "distinctForecastLocations": 0,
+      "distinctNativeRouteLocations": 0,
+      "forecasts": [],
+      "scored": []
+    }
+  ]
+}
