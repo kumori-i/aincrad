@@ -1,0 +1,29 @@
+{
+  "checks": 1116,
+  "results": {
+    "seed0": {
+      "counts": {
+        "no-current-need": 67,
+        "existing-priority": 16,
+        "incumbent-not-visible-stationary": 132,
+        "insufficient-distinct-nonrelief": 72,
+        "no-near-untested-alternative": 1,
+        "mixed-or-relevant-evidence": 1
+      },
+      "gates": [],
+      "chains": 32
+    },
+    "seed1": {
+      "counts": {
+        "no-current-need": 68,
+        "existing-priority": 12,
+        "insufficient-distinct-nonrelief": 50,
+        "incumbent-not-visible-stationary": 125,
+        "mixed-or-relevant-evidence": 11,
+        "no-near-untested-alternative": 3
+      },
+      "gates": [],
+      "chains": 64
+    }
+  }
+}

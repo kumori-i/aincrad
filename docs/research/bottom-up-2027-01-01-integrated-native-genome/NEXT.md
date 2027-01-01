@@ -79,9 +79,18 @@ final output; new targeted guards passed after reconnect.
     found 33 later ordinary menus with recognized nonrelief
     but no eligible different-context near-tie. No gate.
 
-**Next**: run the frozen ordinary seed panel, then the frozen
-need-inquiry diagnostic on it if appropriate. No resource or
-behavior staging; actual matched choice only after eligible gate.
+14. [Independent seeded ordinary runs](seeded-habitat/RESULT.md)
+    both ended content with hunger; 96 cross-linked body chains.
+    First site: both learned a pull→sample technique from
+    actual carcass-derived sustained bodily relief; Aster later
+    reused it and received relief again. No hunting claim.
+    Second site: 31 verified sustained fruit relief chains, no
+    animal nutrition. No added need-curiosity gate.
+
+**Next**: [matched learned technique retrieval](food-memory-choice/PROTOCOL.md)
+will test native dependence at a real later food-plan decision,
+with the exact own learned record stored but one availability
+choice withheld. Preserve actual bodily learning and priorities.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

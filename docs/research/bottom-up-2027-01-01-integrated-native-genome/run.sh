@@ -644,7 +644,14 @@ cmp seeded-panel.json "$seeded/seeded-panel.json"
 cmp seeded-summary.json "$seeded/seeded-summary.json"
 cmp seeded-animal-identities.json "$seeded/seeded-animal-identities.json"
 cp seeded-panel.json fresh/
-# Frozen ordinary seed panel, behavioral results pending.
+(cd fresh;replay node seeded-run.mjs 0 admission-withheld seeded 480 shadow)
+(cd fresh;replay node seeded-run.mjs 1 admission-withheld seeded 480 shadow)
+replay node audit-seeded.mjs
+replay cmp seeded-results.json "$seeded/seeded-results.json"
+cp "$seeded/"{FOOD-DISCOVERY-PROTOCOL.md,audit-food-discovery.mjs,food-freeze.sha256} .
+sha256sum -c food-freeze.sha256
+replay node audit-food-discovery.mjs
+replay cmp food-discovery-results.json "$seeded/food-discovery-results.json"
 
 needCuriosity="$integrated/need-curiosity"
 mkdir "$lab/native-need-curiosity"
@@ -655,5 +662,20 @@ ln -s ../native-mixed-opportunity/fresh/body-relevance.mjs .
 sha256sum -c freeze.sha256
 replay node audit-need-inquiry.mjs natural
 replay cmp need-inquiry-natural.json "$needCuriosity/need-inquiry-natural.json"
+replay node audit-need-inquiry.mjs seed0 seed1
+replay cmp need-inquiry-seed0-seed1.json "$needCuriosity/need-inquiry-seed0-seed1.json"
+
+foodMemory="$integrated/food-memory-choice"
+mkdir "$lab/native-food-memory-choice"
+cd "$lab/native-food-memory-choice"
+mkdir fresh
+cp ../native-seeded-habitat/fresh/*.mjs ../native-seeded-habitat/fresh/seeded-panel.json fresh/
+cp -aL ../native-seeded-habitat/fresh/source fresh/source
+cp "$foodMemory/"{PROTOCOL.md,discovery-filter.patch,controller-filter.patch,freeze.sha256,select-food-memory.mjs,audit-food-memory.mjs} .
+cp "$foodMemory/food-memory-run.mjs" fresh/
+patch --batch fresh/source/src/discovery.js <discovery-filter.patch
+patch --batch fresh/source/src/controller.js <controller-filter.patch
+sha256sum -c freeze.sha256
+# Actual matched post-learning technique retrieval test preregistered.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

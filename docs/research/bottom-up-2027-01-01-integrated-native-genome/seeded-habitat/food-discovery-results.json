@@ -1,0 +1,5048 @@
+{
+  "checks": 288,
+  "results": [
+    {
+      "i": 0,
+      "status": "observed",
+      "counts": {
+        "sustained": 15,
+        "water relief": 17,
+        "carcass:sustained": 7,
+        "carcass:water relief": 2
+      },
+      "links": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 190,
+          "sampledAt": 253.43333333342716,
+          "ingestionId": "ingestion:10",
+          "feedbackId": "feedback:12",
+          "recognitionEvent": 213,
+          "recognizedAt": 298.9166666667235,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 15020,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 250.3333333334247,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:585",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 18,
+          "acquiredAt": 28.63333333333299,
+          "outputTarget": "object:716",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 20,
+          "sampledAt": 32.79999999999942,
+          "ingestionId": "ingestion:1",
+          "feedbackId": "feedback:11",
+          "recognitionEvent": 217,
+          "recognizedAt": 302.8166666667199,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 1418,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 23.633333333333272,
+            "action": {
+              "type": "pull",
+              "targetId": "object:585"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 1758,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 29.299999999999617,
+            "action": {
+              "type": "sample",
+              "targetId": "object:716"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.999999999999988,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 190,
+          "sampledAt": 253.43333333342716,
+          "ingestionId": "ingestion:10",
+          "feedbackId": "feedback:14",
+          "recognitionEvent": 219,
+          "recognizedAt": 306.8500000000496,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 15020,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 250.3333333334247,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:580",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 43,
+          "acquiredAt": 52.64999999999829,
+          "outputTarget": "object:717",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 51,
+          "sampledAt": 64.71666666666428,
+          "ingestionId": "ingestion:3",
+          "feedbackId": "feedback:15",
+          "recognitionEvent": 239,
+          "recognizedAt": 334.73333333335756,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 2859,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 47.64999999999858,
+            "action": {
+              "type": "pull",
+              "targetId": "object:580"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 3673,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 61.21666666666447,
+            "action": {
+              "type": "sample",
+              "targetId": "object:717"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.999999999999988,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 216,
+          "sampledAt": 304.18333333338535,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:16",
+          "recognitionEvent": 250,
+          "recognizedAt": 349.6666666666773,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 18068,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 301.1333333333881,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 216,
+          "sampledAt": 304.18333333338535,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:19",
+          "recognitionEvent": 254,
+          "recognizedAt": 353.60000000000707,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 18068,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 301.1333333333881,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:719",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 69,
+          "acquiredAt": 87.13333333332967,
+          "outputTarget": "object:719",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 71,
+          "sampledAt": 91.23333333332944,
+          "ingestionId": "ingestion:4",
+          "feedbackId": "feedback:22",
+          "recognitionEvent": 261,
+          "recognizedAt": 361.2500000000001,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5078,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 84.63333333332982,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:719"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 5268,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 87.7999999999963,
+            "action": {
+              "type": "sample",
+              "targetId": "object:719"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.499999999999996,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 232,
+          "acquiredAt": 325.53333333336593,
+          "outputTarget": "object:731",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 234,
+          "sampledAt": 329.2500000000292,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:15",
+          "recognitionEvent": 270,
+          "recognizedAt": 363.549999999998,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 19271,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 321.1833333333699,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 19572,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 326.200000000032,
+            "action": {
+              "type": "sample",
+              "targetId": "object:731"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.335548201867105,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:581",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 68,
+          "acquiredAt": 94.38333333332926,
+          "outputTarget": "object:721",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 72,
+          "sampledAt": 100.6833333333289,
+          "ingestionId": "ingestion:4",
+          "feedbackId": "feedback:18",
+          "recognitionEvent": 275,
+          "recognizedAt": 370.6999999999915,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5381,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 89.68333333332953,
+            "action": {
+              "type": "pull",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 5835,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 97.24999999999577,
+            "action": {
+              "type": "sample",
+              "targetId": "object:721"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.686592946956381,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 248,
+          "acquiredAt": 346.1666666666805,
+          "outputTarget": "object:732",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 251,
+          "sampledAt": 349.8166666666772,
+          "ingestionId": "ingestion:17",
+          "feedbackId": "feedback:25",
+          "recognitionEvent": 278,
+          "recognizedAt": 384.116666666646,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 20504,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 341.7333333333512,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 20810,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 346.83333333334656,
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:720",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 76,
+          "acquiredAt": 109.11666666666176,
+          "outputTarget": "object:720",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 89,
+          "sampledAt": 127.11666666666073,
+          "ingestionId": "ingestion:6",
+          "feedbackId": "feedback:21",
+          "recognitionEvent": 299,
+          "recognizedAt": 397.1333333333008,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 6397,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 106.6166666666619,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:720"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 7430,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 123.83333333332759,
+            "action": {
+              "type": "sample",
+              "targetId": "object:720"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.499999999999996,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 253,
+          "sampledAt": 353.4166666666739,
+          "ingestionId": "ingestion:18",
+          "feedbackId": "feedback:28",
+          "recognitionEvent": 292,
+          "recognizedAt": 398.89999999996587,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21029,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 350.48333333334324,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 256,
+          "sampledAt": 356.9666666666707,
+          "ingestionId": "ingestion:20",
+          "feedbackId": "feedback:29",
+          "recognitionEvent": 300,
+          "recognizedAt": 402.44999999996264,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21245,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 354.08333333333997,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 253,
+          "sampledAt": 353.4166666666739,
+          "ingestionId": "ingestion:18",
+          "feedbackId": "feedback:30",
+          "recognitionEvent": 301,
+          "recognizedAt": 402.8333333332956,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21029,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 350.48333333334324,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 266,
+          "acquiredAt": 361.016666666667,
+          "outputTarget": "object:733",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 274,
+          "sampledAt": 370.03333333332546,
+          "ingestionId": "ingestion:17",
+          "feedbackId": "feedback:23",
+          "recognitionEvent": 305,
+          "recognizedAt": 404.33333333329426,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 21405,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 356.7500000000042,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 22029,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 367.14999999999475,
+            "action": {
+              "type": "sample",
+              "targetId": "object:733"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 259,
+          "sampledAt": 360.48333333333414,
+          "ingestionId": "ingestion:21",
+          "feedbackId": "feedback:31",
+          "recognitionEvent": 304,
+          "recognizedAt": 405.9666666666261,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21458,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 357.63333333333674,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 256,
+          "sampledAt": 356.9666666666707,
+          "ingestionId": "ingestion:20",
+          "feedbackId": "feedback:32",
+          "recognitionEvent": 305,
+          "recognizedAt": 406.3833333332924,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21245,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 354.08333333333997,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:718",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 103,
+          "acquiredAt": 129.14999999999492,
+          "outputTarget": "object:718",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 109,
+          "sampledAt": 138.00000000000196,
+          "ingestionId": "ingestion:6",
+          "feedbackId": "feedback:33",
+          "recognitionEvent": 308,
+          "recognizedAt": 408.01666666662425,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 7605,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 126.74999999999409,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:718"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 8083,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 134.71666666666601,
+            "action": {
+              "type": "sample",
+              "targetId": "object:718"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.3929420952904543,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 262,
+          "sampledAt": 363.94999999999766,
+          "ingestionId": "ingestion:23",
+          "feedbackId": "feedback:34",
+          "recognitionEvent": 310,
+          "recognizedAt": 409.4333333332896,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21669,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 361.1500000000002,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 259,
+          "sampledAt": 360.48333333333414,
+          "ingestionId": "ingestion:21",
+          "feedbackId": "feedback:35",
+          "recognitionEvent": 312,
+          "recognizedAt": 409.89999999995587,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21458,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 357.63333333333674,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 188,
+          "acquiredAt": 249.68333333342417,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 262,
+          "sampledAt": 363.94999999999766,
+          "ingestionId": "ingestion:23",
+          "feedbackId": "feedback:36",
+          "recognitionEvent": 315,
+          "recognizedAt": 413.3666666666194,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14843,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 247.38333333342234,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:727"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21669,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 361.1500000000002,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2960720972127295,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:587",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 268,
+          "acquiredAt": 371.9499999999904,
+          "outputTarget": "object:734",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 270,
+          "sampledAt": 375.36666666665394,
+          "ingestionId": "ingestion:24",
+          "feedbackId": "feedback:38",
+          "recognitionEvent": 322,
+          "recognizedAt": 420.8499999999459,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 22056,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 367.59999999999434,
+            "action": {
+              "type": "pull",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 22357,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 372.61666666665644,
+            "action": {
+              "type": "sample",
+              "targetId": "object:734"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.335548201867105,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 248,
+          "acquiredAt": 346.1666666666805,
+          "outputTarget": "object:732",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 281,
+          "sampledAt": 389.9166666666407,
+          "ingestionId": "ingestion:26",
+          "feedbackId": "feedback:39",
+          "recognitionEvent": 323,
+          "recognizedAt": 424.2166666666095,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 20504,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 341.7333333333512,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23232,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 387.1999999999765,
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:587",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 268,
+          "acquiredAt": 371.9499999999904,
+          "outputTarget": "object:734",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 270,
+          "sampledAt": 375.36666666665394,
+          "ingestionId": "ingestion:24",
+          "feedbackId": "feedback:40",
+          "recognitionEvent": 325,
+          "recognizedAt": 424.78333333327566,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 22056,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 367.59999999999434,
+            "action": {
+              "type": "pull",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 22357,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 372.61666666665644,
+            "action": {
+              "type": "sample",
+              "targetId": "object:734"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.335548201867105,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:587",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 293,
+          "acquiredAt": 391.09999999997297,
+          "outputTarget": "object:735",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 297,
+          "sampledAt": 396.39999999996814,
+          "ingestionId": "ingestion:20",
+          "feedbackId": "feedback:30",
+          "recognitionEvent": 342,
+          "recognizedAt": 441.8833333332601,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 23214,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 386.8999999999768,
+            "action": {
+              "type": "pull",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23616,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 393.5999999999707,
+            "action": {
+              "type": "sample",
+              "targetId": "object:735"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.1846633411489895,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:587",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 293,
+          "acquiredAt": 391.09999999997297,
+          "outputTarget": "object:735",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 297,
+          "sampledAt": 396.39999999996814,
+          "ingestionId": "ingestion:20",
+          "feedbackId": "feedback:32",
+          "recognitionEvent": 346,
+          "recognizedAt": 445.81666666658987,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 23214,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 386.8999999999768,
+            "action": {
+              "type": "pull",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23616,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 393.5999999999707,
+            "action": {
+              "type": "sample",
+              "targetId": "object:735"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.1846633411489895,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 266,
+          "acquiredAt": 361.016666666667,
+          "outputTarget": "object:733",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 310,
+          "sampledAt": 411.83333333328744,
+          "ingestionId": "ingestion:26",
+          "feedbackId": "feedback:33",
+          "recognitionEvent": 347,
+          "recognizedAt": 446.13333333325625,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 21405,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 356.7500000000042,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 24549,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 409.14999999995655,
+            "action": {
+              "type": "sample",
+              "targetId": "object:733"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 232,
+          "acquiredAt": 325.53333333336593,
+          "outputTarget": "object:731",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 234,
+          "sampledAt": 329.2500000000292,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:34",
+          "recognitionEvent": 350,
+          "recognizedAt": 449.26666666658673,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 19271,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 321.1833333333699,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 19572,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 326.200000000032,
+            "action": {
+              "type": "sample",
+              "targetId": "object:731"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.335548201867105,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 248,
+          "acquiredAt": 346.1666666666805,
+          "outputTarget": "object:732",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 327,
+          "sampledAt": 428.01666666660606,
+          "ingestionId": "ingestion:41",
+          "feedbackId": "feedback:45",
+          "recognitionEvent": 353,
+          "recognizedAt": 462.31666666657486,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 20504,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 341.7333333333512,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 25525,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 425.4166666666084,
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:723",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 139,
+          "acquiredAt": 182.95000000003773,
+          "outputTarget": "object:723",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 145,
+          "sampledAt": 196.13333333338156,
+          "ingestionId": "ingestion:7",
+          "feedbackId": "feedback:46",
+          "recognitionEvent": 355,
+          "recognizedAt": 466.1499999999047,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 10836,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 180.60000000003586,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:723"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 11575,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 192.91666666671233,
+            "action": {
+              "type": "sample",
+              "targetId": "object:723"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.3432964734781905,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 248,
+          "acquiredAt": 346.1666666666805,
+          "outputTarget": "object:732",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 251,
+          "sampledAt": 349.8166666666772,
+          "ingestionId": "ingestion:17",
+          "feedbackId": "feedback:47",
+          "recognitionEvent": 361,
+          "recognizedAt": 469.8333333332347,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 20504,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 341.7333333333512,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 20810,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 346.83333333334656,
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "firstMotor": "pull",
+          "firstEvent": 335,
+          "acquiredAt": 441.69999999992694,
+          "outputTarget": "object:737",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 337,
+          "sampledAt": 444.8833333332574,
+          "ingestionId": "ingestion:44",
+          "feedbackId": "feedback:49",
+          "recognitionEvent": 368,
+          "recognizedAt": 479.1833333332262,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 26246,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 437.43333333326416,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 26542,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 442.366666666593,
+            "action": {
+              "type": "sample",
+              "targetId": "object:737"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        }
+      ],
+      "unknown": [],
+      "actors": [
+        {
+          "actor": "aster",
+          "first": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:729",
+            "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "firstMotor": "pull",
+            "firstEvent": 248,
+            "acquiredAt": 346.1666666666805,
+            "outputTarget": "object:732",
+            "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+            "secondMotor": "sample",
+            "secondEvent": 251,
+            "sampledAt": 349.8166666666772,
+            "ingestionId": "ingestion:17",
+            "feedbackId": "feedback:25",
+            "recognitionEvent": 278,
+            "recognizedAt": 384.116666666646,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none",
+            "acqDecision": {
+              "t": 20504,
+              "actor": "aster",
+              "epoch": 0,
+              "at": 341.7333333333512,
+              "action": {
+                "type": "pull",
+                "targetId": "object:729"
+              },
+              "need": "understanding"
+            },
+            "sampleDecision": {
+              "t": 20810,
+              "actor": "aster",
+              "epoch": 0,
+              "at": 346.83333333334656,
+              "action": {
+                "type": "sample",
+                "targetId": "object:732"
+              },
+              "need": "understanding"
+            },
+            "paidAcquisition": 4.416840996533865,
+            "physical": "material-detached"
+          },
+          "technique": {
+            "id": "technique:aster:116",
+            "sourceId": "object:729",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "evidence": [
+              104,
+              105,
+              118,
+              135,
+              138,
+              139
+            ],
+            "at": 384.116666666646,
+            "effect": "sustained",
+            "confidence": "supported",
+            "successes": 4,
+            "failures": 0
+          },
+          "later": [
+            {
+              "decision": {
+                "t": 26246,
+                "actor": "aster",
+                "epoch": 0,
+                "at": 437.43333333326416,
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:729"
+                },
+                "need": "food"
+              },
+              "physical": "material-detached",
+              "output": "object:737",
+              "sample": {
+                "t": 26542,
+                "actor": "aster",
+                "epoch": 0,
+                "at": 442.366666666593,
+                "action": {
+                  "type": "sample",
+                  "targetId": "object:737"
+                },
+                "need": "food"
+              },
+              "confirmedLaterRelief": [
+                {
+                  "ingestion": "ingestion:44",
+                  "recognized": 479.1833333332262,
+                  "feedbackId": "feedback:49"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "first": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:729",
+            "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "firstMotor": "pull",
+            "firstEvent": 232,
+            "acquiredAt": 325.53333333336593,
+            "outputTarget": "object:731",
+            "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+            "secondMotor": "sample",
+            "secondEvent": 234,
+            "sampledAt": 329.2500000000292,
+            "ingestionId": "ingestion:13",
+            "feedbackId": "feedback:15",
+            "recognitionEvent": 270,
+            "recognizedAt": 363.549999999998,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none",
+            "acqDecision": {
+              "t": 19271,
+              "actor": "mira",
+              "epoch": 0,
+              "at": 321.1833333333699,
+              "action": {
+                "type": "pull",
+                "targetId": "object:729"
+              },
+              "need": "understanding"
+            },
+            "sampleDecision": {
+              "t": 19572,
+              "actor": "mira",
+              "epoch": 0,
+              "at": 326.200000000032,
+              "action": {
+                "type": "sample",
+                "targetId": "object:731"
+              },
+              "need": "understanding"
+            },
+            "paidAcquisition": 4.335548201867105,
+            "physical": "material-detached"
+          },
+          "technique": {
+            "id": "technique:mira:117",
+            "sourceId": "object:729",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "evidence": [
+              99,
+              100,
+              118,
+              115,
+              119,
+              132,
+              134
+            ],
+            "at": 363.549999999998,
+            "effect": "sustained",
+            "confidence": "supported",
+            "successes": 5,
+            "failures": 0
+          },
+          "later": [
+            {
+              "decision": {
+                "t": 27259,
+                "actor": "mira",
+                "epoch": 0,
+                "at": 454.31666666658214,
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:729"
+                },
+                "need": "food"
+              },
+              "physical": "material-detached",
+              "output": "object:739",
+              "sample": {
+                "t": 27542,
+                "actor": "mira",
+                "epoch": 0,
+                "at": 459.0333333332445,
+                "action": {
+                  "type": "sample",
+                  "targetId": "object:739"
+                },
+                "need": "food"
+              },
+              "confirmedLaterRelief": []
+            }
+          ]
+        }
+      ],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "observed",
+      "counts": {
+        "sustained": 31,
+        "water relief": 33
+      },
+      "links": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 13,
+          "acquiredAt": 15.96666666666704,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 17,
+          "sampledAt": 22.566666666666666,
+          "ingestionId": "ingestion:1",
+          "feedbackId": "feedback:3",
+          "recognitionEvent": 55,
+          "recognizedAt": 68.04999999999742,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 658,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 10.966666666666791,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 1144,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 19.066666666666865,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.999999999999988,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 13,
+          "acquiredAt": 15.96666666666704,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 17,
+          "sampledAt": 22.566666666666666,
+          "ingestionId": "ingestion:1",
+          "feedbackId": "feedback:5",
+          "recognitionEvent": 60,
+          "recognizedAt": 71.98333333333053,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 658,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 10.966666666666791,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 1144,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 19.066666666666865,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.999999999999988,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 90,
+          "sampledAt": 123.36666666666095,
+          "ingestionId": "ingestion:7",
+          "feedbackId": "feedback:10",
+          "recognitionEvent": 125,
+          "recognizedAt": 168.8500000000265,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 7200,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 119.99999999999447,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 90,
+          "sampledAt": 123.36666666666095,
+          "ingestionId": "ingestion:7",
+          "feedbackId": "feedback:11",
+          "recognitionEvent": 128,
+          "recognizedAt": 172.78333333336298,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 7200,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 119.99999999999447,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 129,
+          "sampledAt": 174.0000000000306,
+          "ingestionId": "ingestion:12",
+          "feedbackId": "feedback:17",
+          "recognitionEvent": 161,
+          "recognizedAt": 219.48333333340014,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10250,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 170.83333333336142,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 131,
+          "sampledAt": 177.7500000000336,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:18",
+          "recognitionEvent": 165,
+          "recognizedAt": 223.23333333340312,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10479,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 174.65000000003113,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 129,
+          "sampledAt": 174.0000000000306,
+          "ingestionId": "ingestion:12",
+          "feedbackId": "feedback:19",
+          "recognitionEvent": 166,
+          "recognizedAt": 223.4166666667366,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10250,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 170.83333333336142,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 133,
+          "sampledAt": 181.45000000003654,
+          "ingestionId": "ingestion:14",
+          "feedbackId": "feedback:20",
+          "recognitionEvent": 168,
+          "recognizedAt": 226.93333333340607,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10704,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 178.4000000000341,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 131,
+          "sampledAt": 177.7500000000336,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:21",
+          "recognitionEvent": 170,
+          "recognizedAt": 227.1666666667396,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10479,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 174.65000000003113,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:721",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 126,
+          "acquiredAt": 170.1833333333609,
+          "outputTarget": "object:721",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 141,
+          "sampledAt": 195.95000000004808,
+          "ingestionId": "ingestion:16",
+          "feedbackId": "feedback:22",
+          "recognitionEvent": 172,
+          "recognizedAt": 229.11666666674114,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 10070,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 167.83333333335904,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:721"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 11581,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 193.0166666667124,
+            "action": {
+              "type": "sample",
+              "targetId": "object:721"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.3432964734781905,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 135,
+          "sampledAt": 185.08333333337276,
+          "ingestionId": "ingestion:15",
+          "feedbackId": "feedback:23",
+          "recognitionEvent": 175,
+          "recognizedAt": 230.5666666667423,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10926,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 182.10000000003706,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 133,
+          "sampledAt": 181.45000000003654,
+          "ingestionId": "ingestion:14",
+          "feedbackId": "feedback:24",
+          "recognitionEvent": 176,
+          "recognizedAt": 230.86666666674253,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10704,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 178.4000000000341,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 151,
+          "acquiredAt": 192.55000000004537,
+          "outputTarget": "object:722",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 155,
+          "sampledAt": 198.13333333338315,
+          "ingestionId": "ingestion:8",
+          "feedbackId": "feedback:11",
+          "recognitionEvent": 178,
+          "recognizedAt": 231.3000000000762,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 11277,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 187.9500000000417,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 11698,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 194.96666666671396,
+            "action": {
+              "type": "sample",
+              "targetId": "object:722"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.592144194425459,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 135,
+          "sampledAt": 185.08333333337276,
+          "ingestionId": "ingestion:15",
+          "feedbackId": "feedback:26",
+          "recognitionEvent": 181,
+          "recognizedAt": 234.50000000007876,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5656,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 94.2666666666626,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:714"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 10926,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 182.10000000003706,
+            "action": {
+              "type": "sample",
+              "targetId": "object:714"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:721",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 126,
+          "acquiredAt": 170.1833333333609,
+          "outputTarget": "object:721",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 141,
+          "sampledAt": 195.95000000004808,
+          "ingestionId": "ingestion:16",
+          "feedbackId": "feedback:27",
+          "recognitionEvent": 182,
+          "recognizedAt": 235.33333333341275,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 10070,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 167.83333333335904,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:721"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 11581,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 193.0166666667124,
+            "action": {
+              "type": "sample",
+              "targetId": "object:721"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.3432964734781905,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 151,
+          "acquiredAt": 192.55000000004537,
+          "outputTarget": "object:722",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 155,
+          "sampledAt": 198.13333333338315,
+          "ingestionId": "ingestion:8",
+          "feedbackId": "feedback:12",
+          "recognitionEvent": 181,
+          "recognizedAt": 237.51666666674782,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 11277,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 187.9500000000417,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 11698,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 194.96666666671396,
+            "action": {
+              "type": "sample",
+              "targetId": "object:722"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.592144194425459,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 179,
+          "acquiredAt": 234.58333333341216,
+          "outputTarget": "object:724",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 184,
+          "sampledAt": 241.80000000008457,
+          "ingestionId": "ingestion:14",
+          "feedbackId": "feedback:16",
+          "recognitionEvent": 221,
+          "recognizedAt": 274.96666666674525,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 13804,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 230.0666666667419,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 14332,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 238.8666666667489,
+            "action": {
+              "type": "sample",
+              "targetId": "object:724"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.502301761910661,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 179,
+          "acquiredAt": 234.58333333341216,
+          "outputTarget": "object:724",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 184,
+          "sampledAt": 241.80000000008457,
+          "ingestionId": "ingestion:14",
+          "feedbackId": "feedback:19",
+          "recognitionEvent": 230,
+          "recognizedAt": 281.18333333340627,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 13804,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 230.0666666667419,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 14332,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 238.8666666667489,
+            "action": {
+              "type": "sample",
+              "targetId": "object:724"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.502301761910661,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 185,
+          "sampledAt": 241.98333333341805,
+          "ingestionId": "ingestion:28",
+          "feedbackId": "feedback:35",
+          "recognitionEvent": 221,
+          "recognizedAt": 287.4666666667339,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 14348,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 239.13333333341578,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 185,
+          "sampledAt": 241.98333333341805,
+          "ingestionId": "ingestion:28",
+          "feedbackId": "feedback:36",
+          "recognitionEvent": 226,
+          "recognizedAt": 291.40000000006364,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 14348,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 239.13333333341578,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 233,
+          "sampledAt": 286.65000000006796,
+          "ingestionId": "ingestion:20",
+          "feedbackId": "feedback:23",
+          "recognitionEvent": 266,
+          "recognizedAt": 332.13333333335993,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 17028,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 283.80000000007055,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 233,
+          "sampledAt": 286.65000000006796,
+          "ingestionId": "ingestion:20",
+          "feedbackId": "feedback:24",
+          "recognitionEvent": 269,
+          "recognizedAt": 336.0666666666897,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 17028,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 283.80000000007055,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 227,
+          "sampledAt": 291.70000000006337,
+          "ingestionId": "ingestion:37",
+          "feedbackId": "feedback:39",
+          "recognitionEvent": 272,
+          "recognizedAt": 337.18333333335534,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 17344,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 289.06666666673243,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 227,
+          "sampledAt": 291.70000000006337,
+          "ingestionId": "ingestion:37",
+          "feedbackId": "feedback:42",
+          "recognitionEvent": 277,
+          "recognizedAt": 342.4500000000172,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 17344,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 289.06666666673243,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:715",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 38,
+          "acquiredAt": 48.24999999999854,
+          "outputTarget": "object:715",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 68,
+          "sampledAt": 82.93333333332991,
+          "ingestionId": "ingestion:4",
+          "feedbackId": "feedback:26",
+          "recognitionEvent": 286,
+          "recognizedAt": 352.95000000000766,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 2745,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 45.749999999998685,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:715"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 4770,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 79.49999999999677,
+            "action": {
+              "type": "sample",
+              "targetId": "object:715"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.499999999999996,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:730",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 250,
+          "acquiredAt": 309.7666666667136,
+          "outputTarget": "object:730",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 252,
+          "sampledAt": 313.2333333333771,
+          "ingestionId": "ingestion:22",
+          "feedbackId": "feedback:27",
+          "recognitionEvent": 289,
+          "recognizedAt": 358.7166666666691,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 18453,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 307.55000000004895,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 18626,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 310.43333333337966,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.2084204982669324,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:730",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 250,
+          "acquiredAt": 309.7666666667136,
+          "outputTarget": "object:730",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 252,
+          "sampledAt": 313.2333333333771,
+          "ingestionId": "ingestion:22",
+          "feedbackId": "feedback:29",
+          "recognitionEvent": 292,
+          "recognizedAt": 362.64999999999884,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 18453,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 307.55000000004895,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 18626,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 310.43333333337966,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.2084204982669324,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:717",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 76,
+          "acquiredAt": 92.74999999999602,
+          "outputTarget": "object:717",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 78,
+          "sampledAt": 96.78333333332913,
+          "ingestionId": "ingestion:5",
+          "feedbackId": "feedback:31",
+          "recognitionEvent": 298,
+          "recognizedAt": 366.79999999999507,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 5418,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 90.29999999999616,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:717"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 5605,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 93.41666666666265,
+            "action": {
+              "type": "sample",
+              "targetId": "object:717"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.4451331025633034,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 273,
+          "acquiredAt": 338.3666666666876,
+          "outputTarget": "object:731",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 275,
+          "sampledAt": 341.6333333333513,
+          "ingestionId": "ingestion:40",
+          "feedbackId": "feedback:48",
+          "recognitionEvent": 301,
+          "recognizedAt": 374.7999999999878,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 20046,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 334.1000000000248,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20342,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 339.03333333335365,
+            "action": {
+              "type": "sample",
+              "targetId": "object:731"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 270,
+          "sampledAt": 336.483333333356,
+          "ingestionId": "ingestion:25",
+          "feedbackId": "feedback:33",
+          "recognitionEvent": 311,
+          "recognizedAt": 381.96666666664794,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 20024,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 333.7333333333585,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 273,
+          "acquiredAt": 338.3666666666876,
+          "outputTarget": "object:731",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 275,
+          "sampledAt": 341.6333333333513,
+          "ingestionId": "ingestion:40",
+          "feedbackId": "feedback:50",
+          "recognitionEvent": 306,
+          "recognizedAt": 383.4499999999799,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 20046,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 334.1000000000248,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20342,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 339.03333333335365,
+            "action": {
+              "type": "sample",
+              "targetId": "object:731"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 270,
+          "sampledAt": 336.483333333356,
+          "ingestionId": "ingestion:25",
+          "feedbackId": "feedback:35",
+          "recognitionEvent": 314,
+          "recognizedAt": 385.8999999999777,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 20024,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 333.7333333333585,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 278,
+          "sampledAt": 344.8666666666817,
+          "ingestionId": "ingestion:43",
+          "feedbackId": "feedback:52",
+          "recognitionEvent": 318,
+          "recognizedAt": 390.34999999997365,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20538,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 342.30000000001735,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:716",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 96,
+          "acquiredAt": 118.8166666666612,
+          "outputTarget": "object:716",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 98,
+          "sampledAt": 122.76666666666098,
+          "ingestionId": "ingestion:6",
+          "feedbackId": "feedback:39",
+          "recognitionEvent": 320,
+          "recognizedAt": 392.78333333330477,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 6985,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 116.41666666666134,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:716"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 7169,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 119.48333333332783,
+            "action": {
+              "type": "sample",
+              "targetId": "object:716"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.3929420952904543,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 287,
+          "acquiredAt": 356.60000000000434,
+          "outputTarget": "object:732",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 290,
+          "sampledAt": 359.9833333333346,
+          "ingestionId": "ingestion:28",
+          "feedbackId": "feedback:40",
+          "recognitionEvent": 322,
+          "recognizedAt": 393.1499999999711,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 21140,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 352.33333333334156,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 21436,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 357.2666666666704,
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 280,
+          "sampledAt": 348.0833333333454,
+          "ingestionId": "ingestion:44",
+          "feedbackId": "feedback:53",
+          "recognitionEvent": 321,
+          "recognizedAt": 393.5666666666374,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20732,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 345.53333333334774,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 278,
+          "sampledAt": 344.8666666666817,
+          "ingestionId": "ingestion:43",
+          "feedbackId": "feedback:54",
+          "recognitionEvent": 326,
+          "recognizedAt": 396.01666666663516,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20538,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 342.30000000001735,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 282,
+          "sampledAt": 351.26666666667586,
+          "ingestionId": "ingestion:45",
+          "feedbackId": "feedback:55",
+          "recognitionEvent": 328,
+          "recognizedAt": 396.7499999999678,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20925,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 348.7500000000115,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 287,
+          "acquiredAt": 356.60000000000434,
+          "outputTarget": "object:732",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 290,
+          "sampledAt": 359.9833333333346,
+          "ingestionId": "ingestion:28",
+          "feedbackId": "feedback:43",
+          "recognitionEvent": 326,
+          "recognizedAt": 399.3666666666321,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 21140,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 352.33333333334156,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 21436,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 357.2666666666704,
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.2582201035801885,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 284,
+          "sampledAt": 354.416666666673,
+          "ingestionId": "ingestion:46",
+          "feedbackId": "feedback:56",
+          "recognitionEvent": 331,
+          "recognizedAt": 399.89999999996496,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 21116,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 351.9333333333419,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 280,
+          "sampledAt": 348.0833333333454,
+          "ingestionId": "ingestion:44",
+          "feedbackId": "feedback:57",
+          "recognitionEvent": 332,
+          "recognizedAt": 400.18333333329804,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20732,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 345.53333333334774,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 282,
+          "sampledAt": 351.26666666667586,
+          "ingestionId": "ingestion:45",
+          "feedbackId": "feedback:58",
+          "recognitionEvent": 336,
+          "recognizedAt": 404.51666666662743,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 20925,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 348.7500000000115,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 183,
+          "acquiredAt": 238.48333333341526,
+          "outputTarget": "object:725",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 284,
+          "sampledAt": 354.416666666673,
+          "ingestionId": "ingestion:46",
+          "feedbackId": "feedback:59",
+          "recognitionEvent": 337,
+          "recognizedAt": 404.51666666662743,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 14043,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 234.0500000000784,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 21116,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 351.9333333333419,
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.416840996533865,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:730",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 250,
+          "acquiredAt": 309.7666666667136,
+          "outputTarget": "object:730",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 293,
+          "sampledAt": 363.33333333333155,
+          "ingestionId": "ingestion:30",
+          "feedbackId": "feedback:44",
+          "recognitionEvent": 336,
+          "recognizedAt": 408.8166666666235,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 18453,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 307.55000000004895,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21639,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 360.65000000000066,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2084204982669324,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 288,
+          "acquiredAt": 362.1499999999993,
+          "outputTarget": "object:733",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 291,
+          "sampledAt": 365.2666666666631,
+          "ingestionId": "ingestion:47",
+          "feedbackId": "feedback:61",
+          "recognitionEvent": 342,
+          "recognizedAt": 410.7499999999551,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 21477,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 357.9500000000031,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 21769,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 362.81666666666536,
+            "action": {
+              "type": "sample",
+              "targetId": "object:733"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.1846633411489895,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:730",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 250,
+          "acquiredAt": 309.7666666667136,
+          "outputTarget": "object:730",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 293,
+          "sampledAt": 363.33333333333155,
+          "ingestionId": "ingestion:30",
+          "feedbackId": "feedback:46",
+          "recognitionEvent": 339,
+          "recognizedAt": 412.7499999999533,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 18453,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 307.55000000004895,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 21639,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 360.65000000000066,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2084204982669324,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:719",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 102,
+          "acquiredAt": 139.36666666666972,
+          "outputTarget": "object:719",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 104,
+          "sampledAt": 143.23333333333946,
+          "ingestionId": "ingestion:9",
+          "feedbackId": "feedback:62",
+          "recognitionEvent": 346,
+          "recognizedAt": 413.2499999999528,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 8218,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 136.9666666666678,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:719"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 8401,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 140.01666666667023,
+            "action": {
+              "type": "sample",
+              "targetId": "object:719"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 2.3929420952904543,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 288,
+          "acquiredAt": 362.1499999999993,
+          "outputTarget": "object:733",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 291,
+          "sampledAt": 365.2666666666631,
+          "ingestionId": "ingestion:47",
+          "feedbackId": "feedback:63",
+          "recognitionEvent": 347,
+          "recognizedAt": 414.68333333328485,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 21477,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 357.9500000000031,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "sampleDecision": {
+            "t": 21769,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 362.81666666666536,
+            "action": {
+              "type": "sample",
+              "targetId": "object:733"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.1846633411489895,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:503",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 108,
+          "acquiredAt": 139.06666666666948,
+          "outputTarget": "object:720",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 112,
+          "sampledAt": 145.1166666666743,
+          "ingestionId": "ingestion:7",
+          "feedbackId": "feedback:47",
+          "recognitionEvent": 342,
+          "recognizedAt": 415.13333333328444,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 8062,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 134.36666666666574,
+            "action": {
+              "type": "pull",
+              "targetId": "object:503"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 8514,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 141.90000000000506,
+            "action": {
+              "type": "sample",
+              "targetId": "object:720"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.686592946956381,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 309,
+          "acquiredAt": 379.54999999998347,
+          "outputTarget": "object:734",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 312,
+          "sampledAt": 382.81666666664717,
+          "ingestionId": "ingestion:34",
+          "feedbackId": "feedback:48",
+          "recognitionEvent": 353,
+          "recognizedAt": 428.29999999993913,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 22521,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 375.3499999999873,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 22813,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 380.21666666664953,
+            "action": {
+              "type": "sample",
+              "targetId": "object:734"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.1846633411489895,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 315,
+          "sampledAt": 386.04999999997756,
+          "ingestionId": "ingestion:36",
+          "feedbackId": "feedback:49",
+          "recognitionEvent": 356,
+          "recognizedAt": 431.5333333332695,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23009,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 383.4833333333132,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:721",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 126,
+          "acquiredAt": 170.1833333333609,
+          "outputTarget": "object:721",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 177,
+          "sampledAt": 232.75000000007736,
+          "ingestionId": "ingestion:25",
+          "feedbackId": "feedback:64",
+          "recognitionEvent": 357,
+          "recognizedAt": 431.69999999993604,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 10070,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 167.83333333335904,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:721"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 13792,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 229.86666666674174,
+            "action": {
+              "type": "sample",
+              "targetId": "object:721"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.3432964734781905,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:507",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 309,
+          "acquiredAt": 379.54999999998347,
+          "outputTarget": "object:734",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 312,
+          "sampledAt": 382.81666666664717,
+          "ingestionId": "ingestion:34",
+          "feedbackId": "feedback:50",
+          "recognitionEvent": 357,
+          "recognizedAt": 432.2333333332689,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 22521,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 375.3499999999873,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 22813,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 380.21666666664953,
+            "action": {
+              "type": "sample",
+              "targetId": "object:734"
+            },
+            "need": "understanding"
+          },
+          "paidAcquisition": 4.1846633411489895,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 317,
+          "sampledAt": 389.2666666666413,
+          "ingestionId": "ingestion:37",
+          "feedbackId": "feedback:51",
+          "recognitionEvent": 360,
+          "recognizedAt": 434.74999999993327,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23203,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 386.7166666666436,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 315,
+          "sampledAt": 386.04999999997756,
+          "ingestionId": "ingestion:36",
+          "feedbackId": "feedback:52",
+          "recognitionEvent": 361,
+          "recognizedAt": 435.4666666665993,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23009,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 383.4833333333132,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 151,
+          "acquiredAt": 192.55000000004537,
+          "outputTarget": "object:722",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 182,
+          "sampledAt": 238.21666666674838,
+          "ingestionId": "ingestion:13",
+          "feedbackId": "feedback:53",
+          "recognitionEvent": 364,
+          "recognizedAt": 437.16666666659773,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 11277,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 187.9500000000417,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 14114,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 235.23333333341267,
+            "action": {
+              "type": "sample",
+              "targetId": "object:722"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.592144194425459,
+          "physical": "material-detached"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 319,
+          "sampledAt": 392.44999999997174,
+          "ingestionId": "ingestion:38",
+          "feedbackId": "feedback:54",
+          "recognitionEvent": 365,
+          "recognizedAt": 437.9333333332637,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23396,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 389.93333333330736,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 317,
+          "sampledAt": 389.2666666666413,
+          "ingestionId": "ingestion:37",
+          "feedbackId": "feedback:55",
+          "recognitionEvent": 366,
+          "recognizedAt": 438.683333333263,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23203,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 386.7166666666436,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 323,
+          "sampledAt": 395.5999999999689,
+          "ingestionId": "ingestion:41",
+          "feedbackId": "feedback:56",
+          "recognitionEvent": 369,
+          "recognizedAt": 441.08333333326084,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23587,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 393.1166666666378,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 319,
+          "sampledAt": 392.44999999997174,
+          "ingestionId": "ingestion:38",
+          "feedbackId": "feedback:57",
+          "recognitionEvent": 370,
+          "recognizedAt": 441.86666666659346,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23396,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 389.93333333330736,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:726",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 231,
+          "acquiredAt": 283.1333333334045,
+          "outputTarget": "object:726",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 323,
+          "sampledAt": 395.5999999999689,
+          "ingestionId": "ingestion:41",
+          "feedbackId": "feedback:58",
+          "recognitionEvent": 373,
+          "recognizedAt": 445.0166666665906,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 16852,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 280.8666666667399,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:726"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 23587,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 393.1166666666378,
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2511508809553304,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:730",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 250,
+          "acquiredAt": 309.7666666667136,
+          "outputTarget": "object:730",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 337,
+          "sampledAt": 410.86666666662165,
+          "ingestionId": "ingestion:45",
+          "feedbackId": "feedback:59",
+          "recognitionEvent": 380,
+          "recognizedAt": 456.3499999999136,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 18453,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 307.55000000004895,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 24506,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 408.43333333329053,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2084204982669324,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:730",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 250,
+          "acquiredAt": 309.7666666667136,
+          "outputTarget": "object:730",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 337,
+          "sampledAt": 410.86666666662165,
+          "ingestionId": "ingestion:45",
+          "feedbackId": "feedback:60",
+          "recognitionEvent": 385,
+          "recognizedAt": 460.2833333332434,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "acqDecision": {
+            "t": 18453,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 307.55000000004895,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:730"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 24506,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 408.43333333329053,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 2.2084204982669324,
+          "physical": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:506",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 179,
+          "acquiredAt": 234.58333333341216,
+          "outputTarget": "object:724",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 224,
+          "sampledAt": 278.8666666667417,
+          "ingestionId": "ingestion:17",
+          "feedbackId": "feedback:61",
+          "recognitionEvent": 402,
+          "recognizedAt": 477.81666666656076,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none",
+          "acqDecision": {
+            "t": 13804,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 230.0666666667419,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "sampleDecision": {
+            "t": 16559,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 275.983333333411,
+            "action": {
+              "type": "sample",
+              "targetId": "object:724"
+            },
+            "need": "food"
+          },
+          "paidAcquisition": 4.502301761910661,
+          "physical": "material-detached"
+        }
+      ],
+      "unknown": [],
+      "actors": [
+        {
+          "actor": "aster",
+          "first": null
+        },
+        {
+          "actor": "mira",
+          "first": null
+        }
+      ],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    }
+  ]
+}

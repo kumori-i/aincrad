@@ -1,0 +1,41 @@
+--- ../native-seeded-habitat/fresh/source/src/discovery.js	2026-12-31 20:06:26.966788179 -0600
++++ fresh/source/src/discovery.js	2026-12-31 20:42:08.181988632 -0600
+@@ -513,7 +513,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null,filterLearnedTechniques=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -529,6 +529,12 @@
+     survivalObserve(finishSurvivalDecision,survivalScope,action,result,need);
+     return result;
+   };
++  const availableTechniques=(candidates,kind)=>{
++    if(typeof filterLearnedTechniques!=='function')return candidates;
++    const selected=filterLearnedTechniques(candidates,kind);
++    if(!Array.isArray(selected)||new Set(selected).size!==selected.length||selected.some(t=>!candidates.includes(t)))throw new Error('Invalid research technique subset');
++    return selected;
++  };
+   const escape=contactEscape(npc);if(escape)return wrap(escape.action,'A contact I actually experienced hurt; I can move away through terrain I observed.','safety');
+   const thirsty=['thirsty','parched','desperate thirst'].includes(body.thirst)||
+     ozarkPersistentWorldAgent(npc)&&body.thirst==='dry mouth';
+@@ -581,7 +587,7 @@
+     const reason=depletedAfterRefusal?'Rest was refused while I felt depleted; I can try an observed route and operation sequence that previously brought bodily relief.':'My hunger is urgent; I can test a nearby operation sequence that previously brought relief before resting.';
+     if(d.run){const action=learnedStep(npc);if(action)return wrap(action,reason,'food');}
+     if(!d.run&&npc.inventory.items.length<=DISCOVERY_RULES.capacity){
+-      const candidates=d.techniques.filter(t=>t.confidence!=='revised'&&t.failures<=t.successes+2&&!recentlyFailed(npc,t.steps[0].type,t.sourceId)&&!availabilityBlocked(npc,t.steps[0].type,t.sourceId)&&d.observations[t.sourceId]?.scene===npc.scene&&!sourceTrialPending(npc,t)&&(depletedAfterRefusal||distance(npc.position,d.observations[t.sourceId].position)<=DISCOVERY_RULES.reach));
++      const candidates=availableTechniques(d.techniques.filter(t=>t.confidence!=='revised'&&t.failures<=t.successes+2&&!recentlyFailed(npc,t.steps[0].type,t.sourceId)&&!availabilityBlocked(npc,t.steps[0].type,t.sourceId)&&d.observations[t.sourceId]?.scene===npc.scene&&!sourceTrialPending(npc,t)&&(depletedAfterRefusal||distance(npc.position,d.observations[t.sourceId].position)<=DISCOVERY_RULES.reach)),'urgent');
+       const release=capacityRelease(npc,candidates);
+       if(release)return wrap(release,'I can set down a held material to make room for a nearby method that previously brought relief; this does not establish the released material’s value or safety.','food');
+       survivalObserve(noteSurvivalDecision,survivalScope,'food:urgent-candidates',candidates.length);
+@@ -615,6 +621,7 @@
+   if(hungry&&(trialHunger||energyFoodNeed)&&!d.run){const unfinished=unfinishedHeldTrial(npc,body);if(unfinished)return wrap(unfinished,'I already hold the result of a learned operation sequence; I can cautiously test its first portion before acquiring more.','food');}
+   if(hungry&&!d.run&&npc.inventory.items.length<=DISCOVERY_RULES.capacity){
+     let candidates=d.techniques.filter(t=>t.confidence!=='revised'&&t.failures<=t.successes+2&&!recentlyFailed(npc,t.steps[0].type,t.sourceId)&&!availabilityBlocked(npc,t.steps[0].type,t.sourceId)&&d.observations[t.sourceId]?.scene===npc.scene&&!sourceTrialPending(npc,t)).sort((a,b)=>a.failures-b.failures||distance(d.observations[a.sourceId].position,npc.position)-distance(d.observations[b.sourceId].position,npc.position));
++    candidates=availableTechniques(candidates,'ordinary');
+     let procedureRoutes;
+     candidates=orderProcedureCandidates(npc,candidates,t=>{
+       const point=d.observations[t.sourceId].position;
