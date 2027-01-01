@@ -1,0 +1,6094 @@
+{
+  "authority": false,
+  "out": [
+    {
+      "seed": 74213,
+      "arm": "active",
+      "seconds": 3600.0000000182276,
+      "auditHashes": {
+        "mobile-visible-signal-audit": {
+          "sha": "3dcf3f3799927bf0f217dd8d49c1cf458845361d27f08575df1b1cb3e1fff51b"
+        },
+        "audit-mobile-admission": {
+          "sha": "5f8a7f0cd6d477f10d06f5c41f30ba76e578292e5c71a2536ee7b222c74df490",
+          "checks": 1668
+        },
+        "audit-social-lifetime": {
+          "sha": "aeee12a85520da38f4fd43f1d0ed00d0ee0fa67d8b421de3497a4db40a4c8f01",
+          "checks": 76
+        },
+        "audit-goal-interruptions": {
+          "sha": "799dd9080f1b8a9d599efacd43b2e88b63cd2be0bcb5858ff52b7abbcc252bbe",
+          "checks": 66
+        },
+        "audit-compound-own-procedures": {
+          "sha": "2184700121edcc71f0bf54f789e07e5348c73a80c0a267270144a3aa8a49484e",
+          "checks": 130
+        },
+        "audit-deferred-own-goal": {
+          "sha": "342c7b67abb1b0aa9642bf69fc87306e14059261ad8e62cbb46c63915ae5db0d",
+          "checks": 4
+        },
+        "audit-natural-nourishment-reuse": {
+          "sha": "1d0580ef1d39b06ee50e291d43c926531fe7656d434990527048a4e3a36382ee",
+          "checks": 104
+        },
+        "audit-body-route-opportunity": {
+          "sha": "71b2923db8de24d61bc7c00785fae5ecbcb743b8e4fb6e575118e2edd11707a5",
+          "checks": 1226
+        }
+      },
+      "nourishment": {
+        "seed": 74213,
+        "seconds": 3600.0000000182276,
+        "verifiedSustainedChains": 52,
+        "rejections": {},
+        "paths": 3,
+        "distinctDiscoveredAndReused": 6,
+        "lateDistinct": 2
+      },
+      "nativeGoalCounts": {
+        "run-identities": 23,
+        "run-paid-sample": 5,
+        "interruptions": 5,
+        "interrupt-need:rest": 3,
+        "interrupt-need:water": 2,
+        "same-run-resumed": 4,
+        "resumed-paid": 4
+      },
+      "actualCareInterruptions": 3,
+      "paidSuccessfulCareInterruptions": 1,
+      "paidCareResumedSustained": 0,
+      "allSustainedResumptions": [],
+      "compoundCounts": {
+        "food-run-identities": 23,
+        "prior-own-procedure-confirmed": 20,
+        "no-exact-prior-own-chain": 3,
+        "actual-two-action-body-procedure": 2,
+        "actual-travel-acquire-sample": 2,
+        "actual-travel-acquire-sample-sustained": 2
+      },
+      "differentSourceRepeats": [
+        {
+          "actor": "aster",
+          "first": "[\"aster\",0,\"technique:aster:20\",364.53333333333046]",
+          "second": "[\"aster\",0,\"technique:aster:300\",1361.5499999990905]",
+          "firstSource": "object:662",
+          "secondSource": "object:539",
+          "firstEffect": "sustained",
+          "secondEffect": "sustained"
+        }
+      ],
+      "compoundSequences": [
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:20\",364.53333333333046]",
+          "source": "object:662",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:744",
+          "priorOwnEvidence": [
+            {
+              "source": "object:662",
+              "output": "object:739",
+              "event": 240,
+              "at": 299.75000000005605
+            }
+          ],
+          "travel": [
+            {
+              "t": 21872,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 800,
+                  "y": -1440
+                }
+              },
+              "start": {
+                "x": 799.9977425493671,
+                "y": -1597.541353560448
+              },
+              "end": {
+                "x": 799.9999977220539,
+                "y": -1442.541353592264
+              },
+              "at": 365.63333333332946,
+              "paid": 1.0999999999989996,
+              "event": 292
+            }
+          ],
+          "acquisition": {
+            "t": 21978,
+            "action": {
+              "type": "pull",
+              "targetId": "object:662"
+            },
+            "event": 295,
+            "at": 370.4999999999917
+          },
+          "sample": {
+            "t": 22270,
+            "action": {
+              "type": "sample",
+              "targetId": "object:744"
+            },
+            "event": 298,
+            "at": 373.5999999999889
+          },
+          "feedback": {
+            "id": "feedback:74",
+            "at": 419.08333333328085,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:300\",1361.5499999990905]",
+          "source": "object:539",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:767",
+          "priorOwnEvidence": [
+            {
+              "source": "object:539",
+              "output": "object:761",
+              "event": 844,
+              "at": 1226.1999999992136
+            }
+          ],
+          "travel": [
+            {
+              "t": 81693,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 1600,
+                  "y": -3200
+                }
+              },
+              "start": {
+                "x": 1786.2346129999207,
+                "y": -3209.548357474476
+              },
+              "end": {
+                "x": 1600.0703014798673,
+                "y": -3197.695539479086
+              },
+              "at": 1364.6166666657543,
+              "paid": 3.0666666666638775,
+              "event": 880
+            }
+          ],
+          "acquisition": {
+            "t": 81917,
+            "action": {
+              "type": "pull",
+              "targetId": "object:539"
+            },
+            "event": 882,
+            "at": 1369.0499999990836
+          },
+          "sample": {
+            "t": 82183,
+            "action": {
+              "type": "sample",
+              "targetId": "object:767"
+            },
+            "event": 884,
+            "at": 1371.6999999990812
+          },
+          "feedback": {
+            "id": "feedback:195",
+            "at": 1417.1833333323732,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        }
+      ],
+      "deferredCounts": {
+        "formation-insufficient": 1,
+        "formed": 4,
+        "retired": 4
+      },
+      "deferredOpportunityCount": 0,
+      "socialCounts": {
+        "no-visible-prior-peer-sample": 159,
+        "no-native-held-novel-sample": 202,
+        "not-optional-contact": 32,
+        "eligible": 2,
+        "preserve-known-base": 58,
+        "priority-or-scope": 1,
+        "body-veto": 304
+      },
+      "socialGates": [
+        {
+          "actor": "aster",
+          "t": 3824,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "target": "object:732",
+          "observation": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "sourceTarget": "object:729",
+            "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "t": 2339,
+            "at": 38.9833333333324,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:732"
+            },
+            "score": 10.363965454511344,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "score": 9.146569240372628,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.4231863435886245,
+              "ingestionId": "ingestion:3"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 3824,
+            "at": 63.733333333331,
+            "target": "object:732",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:3",
+            "sampledAt": 67.16666666666414,
+            "portion": {
+              "energyKcal": 0,
+              "waterMl": 9.333333333333332,
+              "massGrams": 30,
+              "digestHours": 4,
+              "toxicity": 0.015,
+              "objectId": "object:732"
+            },
+            "feedback": [
+              {
+                "t": 20301,
+                "feedback": {
+                  "id": "feedback:50",
+                  "ingestionId": "ingestion:3",
+                  "at": 338.35000000002094,
+                  "objectId": "object:732",
+                  "actionId": 43,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": null
+        },
+        {
+          "actor": "mira",
+          "t": 16257,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "target": "object:726",
+          "observation": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "aster",
+            "sourceTarget": "object:739",
+            "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "t": 15256,
+            "at": 254.26666666676115,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:737"
+            },
+            "score": 8.876187725458294,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "score": 8.816780247259885,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.034883741306974,
+              "ingestionId": "ingestion:12"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 16257,
+            "at": 270.95000000008224,
+            "target": "object:726",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:12",
+            "sampledAt": 274.00000000007947,
+            "portion": {
+              "energyKcal": 15.833333333333332,
+              "waterMl": 25.5,
+              "massGrams": 30,
+              "digestHours": 2,
+              "toxicity": 0,
+              "objectId": "object:726"
+            },
+            "feedback": [
+              {
+                "t": 19169,
+                "feedback": {
+                  "id": "feedback:16",
+                  "ingestionId": "ingestion:12",
+                  "at": 319.48333333337143,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 19405,
+                "feedback": {
+                  "id": "feedback:18",
+                  "ingestionId": "ingestion:12",
+                  "at": 323.4166666667012,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": {
+            "t": 16257,
+            "at": 270.95000000008224,
+            "target": "object:726",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:12",
+            "sampledAt": 274.00000000007947,
+            "portion": {
+              "energyKcal": 15.833333333333332,
+              "waterMl": 25.5,
+              "massGrams": 30,
+              "digestHours": 2,
+              "toxicity": 0,
+              "objectId": "object:726"
+            },
+            "feedback": [
+              {
+                "t": 19169,
+                "feedback": {
+                  "id": "feedback:16",
+                  "ingestionId": "ingestion:12",
+                  "at": 319.48333333337143,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 19405,
+                "feedback": {
+                  "id": "feedback:18",
+                  "ingestionId": "ingestion:12",
+                  "at": 323.4166666667012,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "repeatedSocial": [],
+      "mobileCounts": {
+        "no-visible-mobile-signal": 667,
+        "no-two-distinct-refusals": 31,
+        "verified-mobile-admitted": 31,
+        "priority": 522,
+        "verified-mobile-no-work-refused": 6,
+        "already-attempted-same-source": 4,
+        "eligible": 1,
+        "no-admitted-near-tie": 1
+      },
+      "mobileOffers": [
+        {
+          "t": 48745,
+          "s": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 812.4166666662564,
+          "r": {
+            "reason": "eligible",
+            "authority": false,
+            "index": 2,
+            "gap": 0.29852318903431296,
+            "choice": {
+              "action": {
+                "type": "strike",
+                "targetId": "object:696"
+              },
+              "score": 9.430279062595218,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 1,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:697",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "strike",
+                  "sequence": 228,
+                  "at": 789.049999999611,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:696"
+              },
+              "score": 9.728802251629531,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:694",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 229,
+                  "at": 792.4666666662746,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:697",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 233,
+                  "at": 804.3666666662638,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            },
+            "target": "object:696",
+            "motion": "moving",
+            "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        }
+      ],
+      "bodyRouteCounts": {
+        "no-present-need": 61,
+        "priority-or-scope": 526,
+        "incumbent-not-current-object-route": 616,
+        "no-native-known-body-opportunity": 23
+      },
+      "bodyRouteOffers": [],
+      "visibleMobileSummary": {
+        "actors": {
+          "aster": {
+            "counts": {
+              "menu-views": 422,
+              "contact-views": 271,
+              "frame-views": 2143,
+              "frame-mobile-views": 788,
+              "menu-mobile-views": 284,
+              "contact-mobile-views": 188,
+              "frame-mobile-within-reach-views": 335,
+              "menu-mobile-within-reach-views": 88,
+              "menu-mobile-native-options": 89,
+              "candidate:strike": 232,
+              "candidate:pull": 94,
+              "candidate:inspect_object": 233,
+              "candidate:grasp": 105,
+              "candidate:catch": 107,
+              "contact-mobile-within-reach-views": 58,
+              "mobile-contact:inspect_object": 13,
+              "mobile-result:OBJECT_OBSERVED": 13,
+              "actual-mobile-target-decision:inspect_object": 13,
+              "verified-mobile-decision:OBJECT_OBSERVED": 13,
+              "mobile-contact:strike": 12,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 13,
+              "verified-mobile-decision:object_recoiled": 1,
+              "actual-mobile-target-decision:catch": 9,
+              "verified-mobile-decision:fish_unavailable": 2,
+              "mobile-contact:pull": 8,
+              "mobile-result:object_resists_pull": 8,
+              "actual-mobile-target-decision:pull": 8,
+              "verified-mobile-decision:object_resists_pull": 8,
+              "mobile-contact:grasp": 8,
+              "mobile-result:object_resists_grasp": 8,
+              "actual-mobile-target-decision:grasp": 8,
+              "verified-mobile-decision:object_resists_grasp": 8,
+              "mobile-result:object_struck": 11,
+              "verified-mobile-decision:object_struck": 11,
+              "verified-mobile-decision:SHORE_REQUIRED": 7,
+              "verified-mobile-decision:OUT_OF_REACH": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 1291,
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 1226
+            },
+            "uniqueMobile": 14,
+            "uniqueNear": 10,
+            "uniqueNativeMenuTargets": 10
+          },
+          "mira": {
+            "counts": {
+              "menu-views": 804,
+              "contact-views": 436,
+              "frame-views": 2143,
+              "frame-mobile-views": 851,
+              "menu-mobile-views": 94,
+              "contact-mobile-views": 54,
+              "frame-mobile-within-reach-views": 403,
+              "menu-mobile-within-reach-views": 40,
+              "menu-mobile-native-options": 40,
+              "candidate:inspect_object": 40,
+              "candidate:strike": 40,
+              "candidate:pull": 10,
+              "candidate:catch": 10,
+              "candidate:grasp": 10,
+              "contact-mobile-within-reach-views": 28,
+              "mobile-contact:pull": 2,
+              "mobile-result:object_resists_pull": 2,
+              "actual-mobile-target-decision:pull": 2,
+              "verified-mobile-decision:object_resists_pull": 2,
+              "mobile-contact:grasp": 2,
+              "mobile-result:object_resists_grasp": 2,
+              "actual-mobile-target-decision:grasp": 2,
+              "verified-mobile-decision:object_resists_grasp": 2,
+              "mobile-contact:strike": 5,
+              "mobile-result:object_recoiled": 2,
+              "actual-mobile-target-decision:strike": 5,
+              "verified-mobile-decision:object_recoiled": 2,
+              "mobile-contact:inspect_object": 5,
+              "mobile-result:OBJECT_OBSERVED": 5,
+              "actual-mobile-target-decision:inspect_object": 5,
+              "verified-mobile-decision:OBJECT_OBSERVED": 5,
+              "mobile-result:object_struck": 3,
+              "verified-mobile-decision:object_struck": 3,
+              "actual-mobile-target-decision:catch": 1,
+              "verified-mobile-decision:SHORE_REQUIRED": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 1252,
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 19
+            },
+            "uniqueMobile": 3,
+            "uniqueNear": 3,
+            "uniqueNativeMenuTargets": 3
+          }
+        },
+        "actual": 66,
+        "contacts": 55
+      }
+    },
+    {
+      "seed": 74213,
+      "arm": "withheld",
+      "seconds": 3600.0000000182276,
+      "auditHashes": {
+        "mobile-visible-signal-audit": {
+          "sha": "bd0d8722da9b023ca5562d2fc02878c21d2dc3f902c6e837eb108e4e26c9fa27"
+        },
+        "audit-mobile-admission": {
+          "sha": "14fd0d9538efe68e1aa55220869fb5fd0b1f0afd1f2f1d14aa6228b93b7a3345",
+          "checks": 1833
+        },
+        "audit-social-lifetime": {
+          "sha": "ce5d1dce81d5b4e9e3828232d3517945d472d21a41ce89b98a516d54de9973ba",
+          "checks": 71
+        },
+        "audit-goal-interruptions": {
+          "sha": "c14d541e077cc5f2bc3395f3cccd7fa298237d8fc6ab108eef028616a8dcbe9f",
+          "checks": 18
+        },
+        "audit-compound-own-procedures": {
+          "sha": "d460c019b4e4db63afc4c48690f194d39157684cf27d3e32509078936f6b9ef9",
+          "checks": 76
+        },
+        "audit-deferred-own-goal": {
+          "sha": "c4f055f4a0ee5ed18f5aaacd05bb5552f771718e30e476833564373e8bbb0d6e",
+          "checks": 1
+        },
+        "audit-natural-nourishment-reuse": {
+          "sha": "3c52a1734bd8cdbe7f91cd87d141c47637fa76073588482a53bd271ff05c67f2",
+          "checks": 76
+        },
+        "audit-body-route-opportunity": {
+          "sha": "d0cf4c7425b7e3755caa0686defe67d79131a1f99608ac941a496cfdc5a3c499",
+          "checks": 1303
+        }
+      },
+      "nourishment": {
+        "seed": 74213,
+        "seconds": 3600.0000000182276,
+        "verifiedSustainedChains": 38,
+        "rejections": {},
+        "paths": 2,
+        "distinctDiscoveredAndReused": 4,
+        "lateDistinct": 0
+      },
+      "nativeGoalCounts": {
+        "run-identities": 12,
+        "run-paid-sample": 2,
+        "interruptions": 1,
+        "interrupt-need:water": 1,
+        "same-run-resumed": 1,
+        "resumed-paid": 1
+      },
+      "actualCareInterruptions": 1,
+      "paidSuccessfulCareInterruptions": 0,
+      "paidCareResumedSustained": 0,
+      "allSustainedResumptions": [],
+      "compoundCounts": {
+        "food-run-identities": 12,
+        "prior-own-procedure-confirmed": 9,
+        "no-exact-prior-own-chain": 3,
+        "actual-two-action-body-procedure": 1,
+        "actual-travel-acquire-sample": 1,
+        "actual-travel-acquire-sample-sustained": 1
+      },
+      "differentSourceRepeats": [],
+      "compoundSequences": [
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:20\",364.53333333333046]",
+          "source": "object:662",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:744",
+          "priorOwnEvidence": [
+            {
+              "source": "object:662",
+              "output": "object:739",
+              "event": 240,
+              "at": 299.75000000005605
+            }
+          ],
+          "travel": [
+            {
+              "t": 21872,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 800,
+                  "y": -1440
+                }
+              },
+              "start": {
+                "x": 799.9977425493671,
+                "y": -1597.541353560448
+              },
+              "end": {
+                "x": 799.9999977220539,
+                "y": -1442.541353592264
+              },
+              "at": 365.63333333332946,
+              "paid": 1.0999999999989996,
+              "event": 292
+            }
+          ],
+          "acquisition": {
+            "t": 21978,
+            "action": {
+              "type": "pull",
+              "targetId": "object:662"
+            },
+            "event": 295,
+            "at": 370.4999999999917
+          },
+          "sample": {
+            "t": 22270,
+            "action": {
+              "type": "sample",
+              "targetId": "object:744"
+            },
+            "event": 298,
+            "at": 373.5999999999889
+          },
+          "feedback": {
+            "id": "feedback:74",
+            "at": 419.08333333328085,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        }
+      ],
+      "deferredCounts": {
+        "formation-insufficient": 1,
+        "formed": 1,
+        "retired": 1
+      },
+      "deferredOpportunityCount": 0,
+      "socialCounts": {
+        "no-visible-prior-peer-sample": 174,
+        "no-native-held-novel-sample": 202,
+        "not-optional-contact": 27,
+        "eligible": 2,
+        "preserve-known-base": 59,
+        "body-veto": 396
+      },
+      "socialGates": [
+        {
+          "actor": "aster",
+          "t": 3824,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "target": "object:732",
+          "observation": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "sourceTarget": "object:729",
+            "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "t": 2339,
+            "at": 38.9833333333324,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:732"
+            },
+            "score": 10.363965454511344,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:732"
+            },
+            "score": 9.146569240372628,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.4231863435886245,
+              "ingestionId": "ingestion:3"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 3824,
+            "at": 63.733333333331,
+            "target": "object:732",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:3",
+            "sampledAt": 67.16666666666414,
+            "portion": {
+              "energyKcal": 0,
+              "waterMl": 9.333333333333332,
+              "massGrams": 30,
+              "digestHours": 4,
+              "toxicity": 0.015,
+              "objectId": "object:732"
+            },
+            "feedback": [
+              {
+                "t": 20301,
+                "feedback": {
+                  "id": "feedback:50",
+                  "ingestionId": "ingestion:3",
+                  "at": 338.35000000002094,
+                  "objectId": "object:732",
+                  "actionId": 43,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": null
+        },
+        {
+          "actor": "mira",
+          "t": 16257,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "target": "object:726",
+          "observation": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "aster",
+            "sourceTarget": "object:739",
+            "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "t": 15256,
+            "at": 254.26666666676115,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:737"
+            },
+            "score": 8.876187725458294,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:726"
+            },
+            "score": 8.816780247259885,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.034883741306974,
+              "ingestionId": "ingestion:12"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 16257,
+            "at": 270.95000000008224,
+            "target": "object:726",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:12",
+            "sampledAt": 274.00000000007947,
+            "portion": {
+              "energyKcal": 15.833333333333332,
+              "waterMl": 25.5,
+              "massGrams": 30,
+              "digestHours": 2,
+              "toxicity": 0,
+              "objectId": "object:726"
+            },
+            "feedback": [
+              {
+                "t": 19169,
+                "feedback": {
+                  "id": "feedback:16",
+                  "ingestionId": "ingestion:12",
+                  "at": 319.48333333337143,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 19405,
+                "feedback": {
+                  "id": "feedback:18",
+                  "ingestionId": "ingestion:12",
+                  "at": 323.4166666667012,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": {
+            "t": 16257,
+            "at": 270.95000000008224,
+            "target": "object:726",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:12",
+            "sampledAt": 274.00000000007947,
+            "portion": {
+              "energyKcal": 15.833333333333332,
+              "waterMl": 25.5,
+              "massGrams": 30,
+              "digestHours": 2,
+              "toxicity": 0,
+              "objectId": "object:726"
+            },
+            "feedback": [
+              {
+                "t": 19169,
+                "feedback": {
+                  "id": "feedback:16",
+                  "ingestionId": "ingestion:12",
+                  "at": 319.48333333337143,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 19405,
+                "feedback": {
+                  "id": "feedback:18",
+                  "ingestionId": "ingestion:12",
+                  "at": 323.4166666667012,
+                  "objectId": "object:726",
+                  "actionId": 197,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "repeatedSocial": [],
+      "mobileCounts": {
+        "no-visible-mobile-signal": 649,
+        "no-two-distinct-refusals": 38,
+        "verified-mobile-admitted": 66,
+        "priority": 579,
+        "verified-mobile-no-work-refused": 9,
+        "already-attempted-same-source": 34,
+        "eligible": 2,
+        "no-admitted-near-tie": 1
+      },
+      "mobileOffers": [
+        {
+          "t": 48745,
+          "s": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 812.4166666662564,
+          "r": {
+            "reason": "eligible",
+            "authority": false,
+            "index": 2,
+            "gap": 0.29852318903431296,
+            "choice": {
+              "action": {
+                "type": "strike",
+                "targetId": "object:696"
+              },
+              "score": 9.430279062595218,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 1,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:697",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "strike",
+                  "sequence": 228,
+                  "at": 789.049999999611,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:696"
+              },
+              "score": 9.728802251629531,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:694",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 229,
+                  "at": 792.4666666662746,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:697",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 233,
+                  "at": 804.3666666662638,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            },
+            "target": "object:696",
+            "motion": "moving",
+            "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "t": 86911,
+          "s": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 1448.516666665678,
+          "r": {
+            "reason": "eligible",
+            "authority": false,
+            "index": 1,
+            "gap": 0.06043552700430155,
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:706"
+              },
+              "score": 9.749623265117407,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:695",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "pull",
+                  "sequence": 227,
+                  "at": 784.3333333329487,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:694",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "pull",
+                  "sequence": 231,
+                  "at": 794.933333332939,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:696",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "pull",
+                  "sequence": 232,
+                  "at": 799.6499999996014,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:697",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "pull",
+                  "sequence": 234,
+                  "at": 805.0333333329298,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:706"
+              },
+              "score": 9.810058792121708,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 4,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:694",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 229,
+                  "at": 792.4666666662746,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:697",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 233,
+                  "at": 804.3666666662638,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:696",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 236,
+                  "at": 812.4166666662564,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:695",
+                  "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+                  "motion": "moving",
+                  "motor": "catch",
+                  "sequence": 239,
+                  "at": 819.8333333329164,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            },
+            "target": "object:706",
+            "motion": "moving",
+            "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ],
+      "bodyRouteCounts": {
+        "no-present-need": 61,
+        "priority-or-scope": 582,
+        "incumbent-not-current-object-route": 639,
+        "no-native-known-body-opportunity": 21
+      },
+      "bodyRouteOffers": [],
+      "visibleMobileSummary": {
+        "actors": {
+          "aster": {
+            "counts": {
+              "menu-views": 499,
+              "contact-views": 390,
+              "frame-views": 2143,
+              "frame-mobile-views": 788,
+              "menu-mobile-views": 369,
+              "contact-mobile-views": 314,
+              "frame-mobile-within-reach-views": 335,
+              "menu-mobile-within-reach-views": 264,
+              "menu-mobile-native-options": 264,
+              "candidate:strike": 327,
+              "candidate:pull": 250,
+              "candidate:inspect_object": 327,
+              "candidate:grasp": 255,
+              "candidate:catch": 256,
+              "contact-mobile-within-reach-views": 245,
+              "mobile-contact:inspect_object": 109,
+              "mobile-result:OBJECT_OBSERVED": 109,
+              "actual-mobile-target-decision:inspect_object": 109,
+              "verified-mobile-decision:OBJECT_OBSERVED": 109,
+              "mobile-contact:strike": 111,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 111,
+              "verified-mobile-decision:object_recoiled": 1,
+              "actual-mobile-target-decision:catch": 8,
+              "verified-mobile-decision:fish_unavailable": 1,
+              "mobile-contact:pull": 7,
+              "mobile-result:object_resists_pull": 7,
+              "actual-mobile-target-decision:pull": 7,
+              "verified-mobile-decision:object_resists_pull": 7,
+              "mobile-contact:grasp": 8,
+              "mobile-result:object_resists_grasp": 7,
+              "actual-mobile-target-decision:grasp": 8,
+              "verified-mobile-decision:object_resists_grasp": 7,
+              "mobile-result:object_struck": 110,
+              "verified-mobile-decision:object_struck": 110,
+              "verified-mobile-decision:SHORE_REQUIRED": 7,
+              "mobile-result:OUT_OF_REACH": 1,
+              "verified-mobile-decision:OUT_OF_REACH": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 1569,
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 1095
+            },
+            "uniqueMobile": 9,
+            "uniqueNear": 8,
+            "uniqueNativeMenuTargets": 8
+          },
+          "mira": {
+            "counts": {
+              "menu-views": 804,
+              "contact-views": 436,
+              "frame-views": 2143,
+              "frame-mobile-views": 851,
+              "menu-mobile-views": 94,
+              "contact-mobile-views": 54,
+              "frame-mobile-within-reach-views": 403,
+              "menu-mobile-within-reach-views": 40,
+              "menu-mobile-native-options": 40,
+              "candidate:inspect_object": 40,
+              "candidate:strike": 40,
+              "candidate:pull": 10,
+              "candidate:catch": 10,
+              "candidate:grasp": 10,
+              "contact-mobile-within-reach-views": 28,
+              "mobile-contact:pull": 2,
+              "mobile-result:object_resists_pull": 2,
+              "actual-mobile-target-decision:pull": 2,
+              "verified-mobile-decision:object_resists_pull": 2,
+              "mobile-contact:grasp": 2,
+              "mobile-result:object_resists_grasp": 2,
+              "actual-mobile-target-decision:grasp": 2,
+              "verified-mobile-decision:object_resists_grasp": 2,
+              "mobile-contact:strike": 5,
+              "mobile-result:object_recoiled": 2,
+              "actual-mobile-target-decision:strike": 5,
+              "verified-mobile-decision:object_recoiled": 2,
+              "mobile-contact:inspect_object": 5,
+              "mobile-result:OBJECT_OBSERVED": 5,
+              "actual-mobile-target-decision:inspect_object": 5,
+              "verified-mobile-decision:OBJECT_OBSERVED": 5,
+              "mobile-result:object_struck": 3,
+              "verified-mobile-decision:object_struck": 3,
+              "actual-mobile-target-decision:catch": 1,
+              "verified-mobile-decision:SHORE_REQUIRED": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 1252,
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 19
+            },
+            "uniqueMobile": 3,
+            "uniqueNear": 3,
+            "uniqueNativeMenuTargets": 3
+          }
+        },
+        "actual": 258,
+        "contacts": 249
+      }
+    },
+    {
+      "seed": 74214,
+      "arm": "active",
+      "seconds": 3600.0000000182276,
+      "auditHashes": {
+        "mobile-visible-signal-audit": {
+          "sha": "dee6ec3d4cbcb672b86da083f907ea9c691e2ec66cb5e0c4f12e2693198ccfd0"
+        },
+        "audit-mobile-admission": {
+          "sha": "1b88122332017dc4a4199fc1cd4487e3c3f6b99720124befa4819cedae542aed",
+          "checks": 821
+        },
+        "audit-social-lifetime": {
+          "sha": "7bf3bc2d20da8a2c241405fae24281f32b56aa2e933db4a93b28f6f5daf6f706",
+          "checks": 39
+        },
+        "audit-goal-interruptions": {
+          "sha": "28c352ac47643c392548224cc29b4aeffab817c5af5184651c1792ecfa220430",
+          "checks": 33
+        },
+        "audit-compound-own-procedures": {
+          "sha": "33ddc5ba6a6480bb6c77c23804e4510fd2ce8e7ac24bcb6b529f803df55e22fe",
+          "checks": 62
+        },
+        "audit-deferred-own-goal": {
+          "sha": "fa8cfe1a6cae3cb2be5234a13d53871d36b419b23bbe6e224e6105a62cb8340f",
+          "checks": 4
+        },
+        "audit-natural-nourishment-reuse": {
+          "sha": "c8380e4c5bb7ca93bd3ac1418394324e316fd12c72042c45ea2fa53240620c2e",
+          "checks": 130
+        },
+        "audit-body-route-opportunity": {
+          "sha": "40ebd2a1b62c527cf5d73dd3907375059b56c1f3c55f21d67945cd37b08e33e9",
+          "checks": 571
+        }
+      },
+      "nourishment": {
+        "seed": 74214,
+        "seconds": 3600.0000000182276,
+        "verifiedSustainedChains": 65,
+        "rejections": {},
+        "paths": 1,
+        "distinctDiscoveredAndReused": 8,
+        "lateDistinct": 3
+      },
+      "nativeGoalCounts": {
+        "run-identities": 12,
+        "run-paid-sample": 6,
+        "interruptions": 1,
+        "interrupt-need:rest": 1,
+        "same-run-resumed": 1,
+        "resumed-paid": 1,
+        "resumed-successful-paid": 1,
+        "resumed-goal-paid-sample": 1,
+        "resumed-goal-sustained": 1
+      },
+      "actualCareInterruptions": 0,
+      "paidSuccessfulCareInterruptions": 0,
+      "paidCareResumedSustained": 0,
+      "allSustainedResumptions": [
+        {
+          "actor": "aster",
+          "key": "[0,\"technique:aster:265\",3523.416666683919]",
+          "previous": {
+            "t": 211405,
+            "at": 3523.416666683919,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 9760,
+                "y": -1280
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:265",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 3523.416666683919
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "dangerously cold",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "urgent",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 562
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "ARRIVED",
+                "durationSeconds": 2.950000000037562,
+                "distance": 339.4923668897881
+              },
+              "event": 1537,
+              "endTick": 211582,
+              "endAt": 3526.3666666839567,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 211621,
+            "at": 3527.016666683965,
+            "run": {
+              "techniqueId": "technique:aster:265",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 3523.416666683919
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "dangerously cold",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "urgent",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "gap": 0.6500000000082764,
+          "disrupted": [
+            {
+              "t": 211621,
+              "at": 3527.016666683965,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "waning",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:aster:265",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 3523.416666683919
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 563
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": false,
+                  "code": "UNSAFE_TO_REST"
+                },
+                "event": 1539,
+                "endTick": 211621,
+                "endAt": 3527.016666683965,
+                "paid": false
+              }
+            }
+          ],
+          "resume": {
+            "t": 211660,
+            "at": 3527.6666666839733,
+            "need": "food",
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "run": {
+              "techniqueId": "technique:aster:265",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": true,
+              "startedAt": 3523.416666683919,
+              "expectedType": "pull",
+              "expectedId": "object:250"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "dangerously cold",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "urgent",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 564
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "piece_detached",
+                "durationSeconds": 3.664781734416348,
+                "materialId": "object:764"
+              },
+              "event": 1541,
+              "endTick": 211880,
+              "endAt": 3531.3333333506866,
+              "paid": true
+            }
+          },
+          "firstSample": {
+            "t": 211919,
+            "at": 3531.983333350695,
+            "action": {
+              "type": "sample",
+              "targetId": "object:764"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 565
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "SWALLOWED",
+                "durationSeconds": 1.9346023758406874,
+                "ingestionId": "ingestion:309"
+              },
+              "event": 1543,
+              "endTick": 212036,
+              "endAt": 3533.9333333507197,
+              "paid": true
+            }
+          },
+          "feedback": [
+            {
+              "t": 214765,
+              "effect": "sustained",
+              "hunger": "easing",
+              "energy": "easing",
+              "thirst": "unchanged"
+            },
+            {
+              "t": 215001,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "energy": "unchanged",
+              "thirst": "easing"
+            }
+          ]
+        }
+      ],
+      "compoundCounts": {
+        "food-run-identities": 12,
+        "prior-own-procedure-confirmed": 11,
+        "actual-two-action-body-procedure": 4,
+        "actual-travel-acquire-sample": 3,
+        "actual-travel-acquire-sample-sustained": 3,
+        "no-exact-prior-own-chain": 1
+      },
+      "differentSourceRepeats": [
+        {
+          "actor": "aster",
+          "first": "[\"aster\",0,\"technique:aster:160\",1171.6833333325965]",
+          "second": "[\"aster\",0,\"technique:aster:265\",3274.7333333474194]",
+          "firstSource": "object:239",
+          "secondSource": "object:250",
+          "firstEffect": "sustained",
+          "secondEffect": "sustained"
+        },
+        {
+          "actor": "aster",
+          "first": "[\"aster\",0,\"technique:aster:160\",1171.6833333325965]",
+          "second": "[\"aster\",0,\"technique:aster:265\",3523.416666683919]",
+          "firstSource": "object:239",
+          "secondSource": "object:250",
+          "firstEffect": "sustained",
+          "secondEffect": "sustained"
+        }
+      ],
+      "compoundSequences": [
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:160\",1171.6833333325965]",
+          "source": "object:239",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:751",
+          "priorOwnEvidence": [
+            {
+              "source": "object:239",
+              "output": "object:748",
+              "event": 576,
+              "at": 965.4999999994506
+            },
+            {
+              "source": "object:239",
+              "output": "object:748",
+              "event": 626,
+              "at": 1014.9833333327389
+            }
+          ],
+          "travel": [
+            {
+              "t": 70301,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 7360,
+                  "y": -1840
+                }
+              },
+              "start": {
+                "x": 8181.373621583838,
+                "y": -2009.172275733864
+              },
+              "end": {
+                "x": 7360.002701028958,
+                "y": -1842.5458604823048
+              },
+              "at": 1178.6166666659235,
+              "paid": 6.9333333333270275,
+              "event": 723
+            },
+            {
+              "t": 70757,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 7120,
+                  "y": -1840
+                }
+              },
+              "start": {
+                "x": 7360.002701028958,
+                "y": -1842.5458604823048
+              },
+              "end": {
+                "x": 7122.541949937853,
+                "y": -1840.000076714085
+              },
+              "at": 1180.9499999992547,
+              "paid": 1.6666666666651508,
+              "event": 726
+            }
+          ],
+          "acquisition": {
+            "t": 70897,
+            "action": {
+              "type": "pull",
+              "targetId": "object:239"
+            },
+            "event": 728,
+            "at": 1185.7333333325837
+          },
+          "sample": {
+            "t": 71184,
+            "action": {
+              "type": "sample",
+              "targetId": "object:751"
+            },
+            "event": 730,
+            "at": 1188.5666666659145
+          },
+          "feedback": {
+            "id": "feedback:112",
+            "at": 1234.0499999992064,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:265\",3274.7333333474194]",
+          "source": "object:250",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:762",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1189,
+              "at": 3090.6166666784084
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1248,
+              "at": 3146.416666679119
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1305,
+              "at": 3193.450000013051
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1308,
+              "at": 3196.083333346418
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1312,
+              "at": 3198.716666679785
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1316,
+              "at": 3201.3500000131517
+            },
+            {
+              "source": "object:250",
+              "output": "object:760",
+              "event": 1339,
+              "at": 3214.4333333466516
+            }
+          ],
+          "travel": [
+            {
+              "t": 196484,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1280
+                }
+              },
+              "start": {
+                "x": 9360.012372625672,
+                "y": -1119.358819831006
+              },
+              "end": {
+                "x": 9759.999921193365,
+                "y": -1277.458538242682
+              },
+              "at": 3279.6500000141486,
+              "paid": 4.91666666672927,
+              "event": 1379
+            }
+          ],
+          "acquisition": {
+            "t": 196818,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 1381,
+            "at": 3284.0666666808715
+          },
+          "sample": {
+            "t": 197083,
+            "action": {
+              "type": "sample",
+              "targetId": "object:762"
+            },
+            "event": 1383,
+            "at": 3286.6666666809047
+          },
+          "feedback": {
+            "id": "feedback:273",
+            "at": 3332.150000014817,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:265\",3409.0000000157956]",
+          "source": "object:250",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:763",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1189,
+              "at": 3090.6166666784084
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1248,
+              "at": 3146.416666679119
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1305,
+              "at": 3193.450000013051
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1308,
+              "at": 3196.083333346418
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1312,
+              "at": 3198.716666679785
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1316,
+              "at": 3201.3500000131517
+            },
+            {
+              "source": "object:250",
+              "output": "object:760",
+              "event": 1339,
+              "at": 3214.4333333466516
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1419,
+              "at": 3332.150000014817
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1448,
+              "at": 3383.800000015475
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 204540,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 1468,
+            "at": 3412.7166666825096
+          },
+          "sample": {
+            "t": 204802,
+            "action": {
+              "type": "sample",
+              "targetId": "object:763"
+            },
+            "event": 1470,
+            "at": 3415.3166666825427
+          },
+          "feedback": {
+            "id": "feedback:300",
+            "at": 3460.800000016455,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:265\",3523.416666683919]",
+          "source": "object:250",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:764",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1189,
+              "at": 3090.6166666784084
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1248,
+              "at": 3146.416666679119
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1305,
+              "at": 3193.450000013051
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1308,
+              "at": 3196.083333346418
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1312,
+              "at": 3198.716666679785
+            },
+            {
+              "source": "object:250",
+              "output": "object:758",
+              "event": 1316,
+              "at": 3201.3500000131517
+            },
+            {
+              "source": "object:250",
+              "output": "object:760",
+              "event": 1339,
+              "at": 3214.4333333466516
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1419,
+              "at": 3332.150000014817
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1448,
+              "at": 3383.800000015475
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1482,
+              "at": 3446.0333333496005
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1486,
+              "at": 3448.6333333496336
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1493,
+              "at": 3451.2333333496667
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 1495,
+              "at": 3453.8333333497
+            },
+            {
+              "source": "object:250",
+              "output": "object:763",
+              "event": 1498,
+              "at": 3460.800000016455
+            },
+            {
+              "source": "object:250",
+              "output": "object:763",
+              "event": 1525,
+              "at": 3511.9500000171065
+            }
+          ],
+          "travel": [
+            {
+              "t": 211405,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1280
+                }
+              },
+              "start": {
+                "x": 10073.818059911822,
+                "y": -1299.190589944564
+              },
+              "end": {
+                "x": 9762.71682027219,
+                "y": -1279.9999935813148
+              },
+              "at": 3526.3666666839567,
+              "paid": 2.950000000037562,
+              "event": 1537
+            }
+          ],
+          "acquisition": {
+            "t": 211660,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 1541,
+            "at": 3531.3333333506866
+          },
+          "sample": {
+            "t": 211919,
+            "action": {
+              "type": "sample",
+              "targetId": "object:764"
+            },
+            "event": 1543,
+            "at": 3533.9333333507197
+          },
+          "feedback": {
+            "id": "feedback:319",
+            "at": 3579.416666684632,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        }
+      ],
+      "deferredCounts": {
+        "formed": 4,
+        "retired": 4
+      },
+      "deferredOpportunityCount": 0,
+      "socialCounts": {
+        "no-visible-prior-peer-sample": 88,
+        "eligible": 1,
+        "no-native-held-novel-sample": 79,
+        "not-optional-contact": 26,
+        "preserve-known-base": 30,
+        "body-veto": 100
+      },
+      "socialGates": [
+        {
+          "actor": "aster",
+          "t": 1390,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "target": "object:725",
+          "observation": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "sourceTarget": "object:726",
+            "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "t": 1312,
+            "at": 21.85000000000004,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:726"
+            },
+            "score": 9.993390726856887,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:725"
+            },
+            "score": 9.646553962957114,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.4999999999999925,
+              "ingestionId": "ingestion:1"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 1390,
+            "at": 23.166666666666632,
+            "target": "object:725",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:1",
+            "sampledAt": 26.666666666666433,
+            "portion": {
+              "energyKcal": 0,
+              "waterMl": 9.333333333333332,
+              "massGrams": 30,
+              "digestHours": 4,
+              "toxicity": 0.015,
+              "objectId": "object:725"
+            },
+            "feedback": [
+              {
+                "t": 17801,
+                "feedback": {
+                  "id": "feedback:12",
+                  "ingestionId": "ingestion:1",
+                  "at": 296.68333333339217,
+                  "objectId": "object:725",
+                  "actionId": 15,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": null
+        }
+      ],
+      "repeatedSocial": [],
+      "mobileCounts": {
+        "no-visible-mobile-signal": 377,
+        "no-two-distinct-refusals": 4,
+        "verified-mobile-admitted": 6,
+        "priority": 188,
+        "already-attempted-same-source": 2
+      },
+      "mobileOffers": [],
+      "bodyRouteCounts": {
+        "no-present-need": 63,
+        "priority-or-scope": 188,
+        "incumbent-not-current-object-route": 307,
+        "no-native-known-body-opportunity": 13
+      },
+      "bodyRouteOffers": [],
+      "visibleMobileSummary": {
+        "actors": {
+          "aster": {
+            "counts": {
+              "menu-views": 370,
+              "contact-views": 198,
+              "frame-views": 1191,
+              "frame-mobile-views": 298,
+              "menu-mobile-views": 25,
+              "contact-mobile-views": 12,
+              "frame-mobile-within-reach-views": 173,
+              "menu-mobile-within-reach-views": 12,
+              "menu-mobile-native-options": 13,
+              "candidate:pull": 3,
+              "candidate:inspect_object": 13,
+              "candidate:catch": 12,
+              "candidate:strike": 13,
+              "candidate:grasp": 10,
+              "contact-mobile-within-reach-views": 8,
+              "mobile-contact:pull": 1,
+              "mobile-result:object_resists_pull": 1,
+              "actual-mobile-target-decision:pull": 1,
+              "verified-mobile-decision:object_resists_pull": 1,
+              "mobile-contact:inspect_object": 2,
+              "mobile-result:OBJECT_OBSERVED": 2,
+              "actual-mobile-target-decision:inspect_object": 2,
+              "verified-mobile-decision:OBJECT_OBSERVED": 2,
+              "mobile-contact:grasp": 1,
+              "mobile-result:object_resists_grasp": 1,
+              "actual-mobile-target-decision:grasp": 1,
+              "verified-mobile-decision:object_resists_grasp": 1,
+              "mobile-contact:strike": 1,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 1,
+              "verified-mobile-decision:object_recoiled": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 344
+            },
+            "uniqueMobile": 2,
+            "uniqueNear": 2,
+            "uniqueNativeMenuTargets": 2
+          },
+          "mira": {
+            "counts": {
+              "menu-views": 201,
+              "contact-views": 116,
+              "frame-views": 1191,
+              "frame-mobile-views": 271,
+              "menu-mobile-views": 108,
+              "contact-mobile-views": 60,
+              "frame-mobile-within-reach-views": 16,
+              "menu-mobile-native-options": 67,
+              "candidate:inspect_object": 187,
+              "candidate:strike": 187,
+              "candidate:pull": 144,
+              "candidate:catch": 146,
+              "candidate:grasp": 152,
+              "menu-mobile-within-reach-views": 67,
+              "near-mobile-without-native-option": 1,
+              "contact-mobile-within-reach-views": 43,
+              "mobile-contact:inspect_object": 11,
+              "mobile-result:OBJECT_OBSERVED": 11,
+              "actual-mobile-target-decision:inspect_object": 11,
+              "verified-mobile-decision:OBJECT_OBSERVED": 11,
+              "mobile-contact:strike": 11,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 11,
+              "verified-mobile-decision:object_recoiled": 1,
+              "mobile-contact:pull": 4,
+              "mobile-result:object_resists_pull": 4,
+              "actual-mobile-target-decision:pull": 4,
+              "verified-mobile-decision:object_resists_pull": 4,
+              "actual-mobile-target-decision:catch": 4,
+              "verified-mobile-decision:SHORE_REQUIRED": 4,
+              "mobile-contact:grasp": 4,
+              "mobile-result:object_resists_grasp": 4,
+              "actual-mobile-target-decision:grasp": 4,
+              "verified-mobile-decision:object_resists_grasp": 4,
+              "mobile-result:object_struck": 10,
+              "verified-mobile-decision:object_struck": 10
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 384,
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 283
+            },
+            "uniqueMobile": 6,
+            "uniqueNear": 5,
+            "uniqueNativeMenuTargets": 5
+          }
+        },
+        "actual": 39,
+        "contacts": 35
+      }
+    },
+    {
+      "seed": 74211,
+      "arm": "withheld",
+      "seconds": 3600.0000000182276,
+      "auditHashes": {
+        "mobile-visible-signal-audit": {
+          "sha": "9a312a9a14b31fdf605110d6bdae708a56a62159368ed66036a5015a145c1731"
+        },
+        "audit-mobile-admission": {
+          "sha": "66c634a28d6802deca8079e755f054c67ed94e38f5f078444a1f7b87e3987ef0",
+          "checks": 781
+        },
+        "audit-social-lifetime": {
+          "sha": "872587727af4f9cbec8574702e7ae8d1d5e5e98725a0e099f7f6278a1fe8040e",
+          "checks": 32
+        },
+        "audit-goal-interruptions": {
+          "sha": "cf7a30ddd010145c12b951fa0b7823a43eef4bb23c22f27679d1e46a5434ddb9",
+          "checks": 438
+        },
+        "audit-compound-own-procedures": {
+          "sha": "5f48c38a4e300b5de199f3a8f8f4a1b2f8dc33816dafd694d2e7fcf2c6470eb4",
+          "checks": 758
+        },
+        "audit-deferred-own-goal": {
+          "sha": "5d73177c39d0033bf31005542ae485316aee8d8da7ebd430292dcba23d268068",
+          "checks": 11
+        },
+        "audit-natural-nourishment-reuse": {
+          "sha": "ea3741db97c189f03d8377378960b56ba757edc6a268b8acf79fcc22f3923880",
+          "checks": 184
+        },
+        "audit-body-route-opportunity": {
+          "sha": "c985263cab71e9fd89e7eaf6c4035396ad85ec77e8dcf958b343f8dbbfcd3bd1",
+          "checks": 423
+        }
+      },
+      "nourishment": {
+        "seed": 74211,
+        "seconds": 3600.0000000182276,
+        "verifiedSustainedChains": 92,
+        "rejections": {},
+        "paths": 4,
+        "distinctDiscoveredAndReused": 18,
+        "lateDistinct": 0
+      },
+      "nativeGoalCounts": {
+        "run-identities": 61,
+        "run-paid-sample": 16,
+        "interruptions": 22,
+        "interrupt-need:rest": 11,
+        "same-run-resumed": 12,
+        "resumed-paid": 12,
+        "resumed-successful-paid": 3,
+        "resumed-goal-paid-sample": 2,
+        "resumed-goal-sustained": 2,
+        "interrupt-need:water": 11
+      },
+      "actualCareInterruptions": 22,
+      "paidSuccessfulCareInterruptions": 19,
+      "paidCareResumedSustained": 2,
+      "allSustainedResumptions": [
+        {
+          "actor": "aster",
+          "key": "[0,\"technique:aster:159\",578.7833333331356]",
+          "previous": {
+            "t": 34727,
+            "at": 578.7833333331356,
+            "action": {
+              "type": "pull",
+              "targetId": "object:661"
+            },
+            "run": {
+              "techniqueId": "technique:aster:159",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": true,
+              "startedAt": 578.7833333331356,
+              "expectedType": "pull",
+              "expectedId": "object:661"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 209
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "piece_detached",
+                "durationSeconds": 4.048137073356095,
+                "materialId": "object:754"
+              },
+              "event": 484,
+              "endTick": 34970,
+              "endAt": 582.8333333331319,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 35010,
+            "at": 583.499999999798,
+            "run": {
+              "techniqueId": "technique:aster:159",
+              "cursor": 1,
+              "materialId": "object:754",
+              "awaiting": false,
+              "startedAt": 578.7833333331356,
+              "expectedType": "pull",
+              "expectedId": "object:661"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "gap": 75.6833333332645,
+          "disrupted": [
+            {
+              "t": 35010,
+              "at": 583.499999999798,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "hot",
+                "energy": "waning",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:aster:159",
+                "cursor": 1,
+                "materialId": "object:754",
+                "awaiting": false,
+                "startedAt": 578.7833333331356,
+                "expectedType": "pull",
+                "expectedId": "object:661"
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 210
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 490,
+                "endTick": 39511,
+                "endAt": 658.5166666663964,
+                "paid": true
+              }
+            }
+          ],
+          "resume": {
+            "t": 39551,
+            "at": 659.1833333330625,
+            "need": "food",
+            "action": {
+              "type": "sample",
+              "targetId": "object:754"
+            },
+            "run": {
+              "techniqueId": "technique:aster:159",
+              "cursor": 1,
+              "materialId": "object:754",
+              "awaiting": true,
+              "startedAt": 578.7833333331356,
+              "expectedType": "sample",
+              "expectedId": "object:754"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 211
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "SWALLOWED",
+                "durationSeconds": 2.127757473150792,
+                "ingestionId": "ingestion:104"
+              },
+              "event": 492,
+              "endTick": 39679,
+              "endAt": 661.3166666663939,
+              "paid": true
+            }
+          },
+          "firstSample": {
+            "t": 39551,
+            "at": 659.1833333330625,
+            "action": {
+              "type": "sample",
+              "targetId": "object:754"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 211
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "SWALLOWED",
+                "durationSeconds": 2.127757473150792,
+                "ingestionId": "ingestion:104"
+              },
+              "event": 492,
+              "endTick": 39679,
+              "endAt": 661.3166666663939,
+              "paid": true
+            }
+          },
+          "feedback": [
+            {
+              "t": 41669,
+              "effect": "sustained",
+              "hunger": "easing",
+              "energy": "easing",
+              "thirst": "unchanged"
+            },
+            {
+              "t": 42042,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "energy": "unchanged",
+              "thirst": "easing"
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "key": "[0,\"technique:mira:158\",842.899999999562]",
+          "previous": {
+            "t": 50883,
+            "at": 848.0499999995574,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "run": {
+              "techniqueId": "technique:mira:158",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": true,
+              "startedAt": 842.899999999562,
+              "expectedType": "pull",
+              "expectedId": "object:250"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-2",
+                "actor": "mira",
+                "epoch": 0,
+                "sequence": 280
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "piece_detached",
+                "durationSeconds": 3.760990169263749,
+                "materialId": "object:765"
+              },
+              "event": 689,
+              "endTick": 51109,
+              "endAt": 851.8166666662206,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 51149,
+            "at": 852.4833333328867,
+            "run": {
+              "techniqueId": "technique:mira:158",
+              "cursor": 1,
+              "materialId": "object:765",
+              "awaiting": false,
+              "startedAt": 842.899999999562,
+              "expectedType": "pull",
+              "expectedId": "object:250"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "gap": 75.6833333332645,
+          "disrupted": [
+            {
+              "t": 51149,
+              "at": 852.4833333328867,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "hot",
+                "energy": "waning",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:mira:158",
+                "cursor": 1,
+                "materialId": "object:765",
+                "awaiting": false,
+                "startedAt": 842.899999999562,
+                "expectedType": "pull",
+                "expectedId": "object:250"
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 281
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 695,
+                "endTick": 55650,
+                "endAt": 927.4999999994851,
+                "paid": true
+              }
+            }
+          ],
+          "resume": {
+            "t": 55690,
+            "at": 928.1666666661512,
+            "need": "food",
+            "action": {
+              "type": "sample",
+              "targetId": "object:765"
+            },
+            "run": {
+              "techniqueId": "technique:mira:158",
+              "cursor": 1,
+              "materialId": "object:765",
+              "awaiting": true,
+              "startedAt": 842.899999999562,
+              "expectedType": "sample",
+              "expectedId": "object:765"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-2",
+                "actor": "mira",
+                "epoch": 0,
+                "sequence": 282
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "SWALLOWED",
+                "durationSeconds": 1.9892004712659268,
+                "ingestionId": "ingestion:175"
+              },
+              "event": 697,
+              "endTick": 55810,
+              "endAt": 930.1666666661494,
+              "paid": true
+            }
+          },
+          "firstSample": {
+            "t": 55690,
+            "at": 928.1666666661512,
+            "action": {
+              "type": "sample",
+              "targetId": "object:765"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-2",
+                "actor": "mira",
+                "epoch": 0,
+                "sequence": 282
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "SWALLOWED",
+                "durationSeconds": 1.9892004712659268,
+                "ingestionId": "ingestion:175"
+              },
+              "event": 697,
+              "endTick": 55810,
+              "endAt": 930.1666666661494,
+              "paid": true
+            }
+          },
+          "feedback": [
+            {
+              "t": 57800,
+              "effect": "sustained",
+              "hunger": "easing",
+              "energy": "easing",
+              "thirst": "unchanged"
+            },
+            {
+              "t": 58173,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "energy": "unchanged",
+              "thirst": "easing"
+            }
+          ]
+        }
+      ],
+      "compoundCounts": {
+        "food-run-identities": 61,
+        "prior-own-procedure-confirmed": 59,
+        "no-exact-prior-own-chain": 2,
+        "actual-two-action-body-procedure": 12,
+        "actual-travel-acquire-sample": 8,
+        "actual-travel-acquire-sample-sustained": 8
+      },
+      "differentSourceRepeats": [
+        {
+          "actor": "mira",
+          "first": "[\"mira\",0,\"technique:mira:158\",501.6666666665391]",
+          "second": "[\"mira\",0,\"technique:mira:236\",930.8333333328154]",
+          "firstSource": "object:250",
+          "secondSource": "object:661",
+          "firstEffect": "sustained",
+          "secondEffect": "sustained"
+        },
+        {
+          "actor": "aster",
+          "first": "[\"aster\",0,\"technique:aster:203\",712.7833333330137]",
+          "second": "[\"aster\",0,\"technique:aster:159\",909.4499999995015]",
+          "firstSource": "object:250",
+          "secondSource": "object:661",
+          "firstEffect": "sustained",
+          "secondEffect": "sustained"
+        },
+        {
+          "actor": "mira",
+          "first": "[\"mira\",0,\"technique:mira:158\",748.399999999648]",
+          "second": "[\"mira\",0,\"technique:mira:236\",930.8333333328154]",
+          "firstSource": "object:250",
+          "secondSource": "object:661",
+          "firstEffect": "sustained",
+          "secondEffect": "sustained"
+        }
+      ],
+      "compoundSequences": [
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:66\",355.8166666666717]",
+          "source": "object:662",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:740",
+          "priorOwnEvidence": [
+            {
+              "source": "object:662",
+              "output": "object:728",
+              "event": 148,
+              "at": 197.933333333383
+            },
+            {
+              "source": "object:662",
+              "output": "object:728",
+              "event": 189,
+              "at": 249.8166666667576
+            },
+            {
+              "source": "object:662",
+              "output": "object:733",
+              "event": 221,
+              "at": 291.5166666667302
+            },
+            {
+              "source": "object:662",
+              "output": "object:733",
+              "event": 271,
+              "at": 342.98333333335006
+            }
+          ],
+          "travel": [
+            {
+              "t": 21349,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1360
+                }
+              },
+              "start": {
+                "x": 9600.080425990349,
+                "y": -1437.4635441958167
+              },
+              "end": {
+                "x": 9759.92211354146,
+                "y": -1362.5342488920455
+              },
+              "at": 357.4666666666702,
+              "paid": 1.6499999999984993,
+              "event": 281
+            }
+          ],
+          "acquisition": {
+            "t": 21488,
+            "action": {
+              "type": "pull",
+              "targetId": "object:662"
+            },
+            "event": 283,
+            "at": 362.5666666666656
+          },
+          "sample": {
+            "t": 21794,
+            "action": {
+              "type": "sample",
+              "targetId": "object:740"
+            },
+            "event": 285,
+            "at": 365.7833333333293
+          },
+          "feedback": {
+            "id": "feedback:58",
+            "at": 411.2666666666213,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:66\",385.0999999999784]",
+          "source": "object:662",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:741",
+          "priorOwnEvidence": [
+            {
+              "source": "object:662",
+              "output": "object:735",
+              "event": 257,
+              "at": 322.8666666667017
+            },
+            {
+              "source": "object:662",
+              "output": "object:735",
+              "event": 303,
+              "at": 372.8666666666562
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 23106,
+            "action": {
+              "type": "pull",
+              "targetId": "object:662"
+            },
+            "event": 317,
+            "at": 389.3666666666412
+          },
+          "sample": {
+            "t": 23402,
+            "action": {
+              "type": "sample",
+              "targetId": "object:741"
+            },
+            "event": 321,
+            "at": 392.41666666663843
+          },
+          "feedback": {
+            "id": "feedback:79",
+            "at": 437.8999999999304,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:158\",501.6666666665391]",
+          "source": "object:250",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:750",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:745",
+              "event": 389,
+              "at": 453.9166666665825
+            }
+          ],
+          "travel": [
+            {
+              "t": 30100,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1280
+                }
+              },
+              "start": {
+                "x": 10029.013558677989,
+                "y": -1329.5887192611533
+              },
+              "end": {
+                "x": 9760.078927619865,
+                "y": -1282.5372517899402
+              },
+              "at": 504.683333333203,
+              "paid": 3.016666666663923,
+              "event": 436
+            }
+          ],
+          "acquisition": {
+            "t": 30321,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 439,
+            "at": 509.466666666532
+          },
+          "sample": {
+            "t": 30608,
+            "action": {
+              "type": "sample",
+              "targetId": "object:750"
+            },
+            "event": 441,
+            "at": 512.2833333331961
+          },
+          "feedback": {
+            "id": "feedback:107",
+            "at": 545.4499999998326,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:159\",578.7833333331356]",
+          "source": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:754",
+          "priorOwnEvidence": [
+            {
+              "source": "object:661",
+              "output": "object:746",
+              "event": 380,
+              "at": 468.46666666656927
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 34727,
+            "action": {
+              "type": "pull",
+              "targetId": "object:661"
+            },
+            "event": 484,
+            "at": 582.8333333331319
+          },
+          "sample": {
+            "t": 39551,
+            "action": {
+              "type": "sample",
+              "targetId": "object:754"
+            },
+            "event": 492,
+            "at": 661.3166666663939
+          },
+          "feedback": {
+            "id": "feedback:110",
+            "at": 694.4833333330304,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:158\",599.183333333117]",
+          "source": "object:250",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:755",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:745",
+              "event": 389,
+              "at": 453.9166666665825
+            },
+            {
+              "source": "object:250",
+              "output": "object:750",
+              "event": 467,
+              "at": 545.4499999998326
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 35951,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 518,
+            "at": 603.2333333331134
+          },
+          "sample": {
+            "t": 36234,
+            "action": {
+              "type": "sample",
+              "targetId": "object:755"
+            },
+            "event": 521,
+            "at": 605.9333333331109
+          },
+          "feedback": {
+            "id": "feedback:141",
+            "at": 639.0999999997474,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:203\",712.7833333330137]",
+          "source": "object:250",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:759",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:752",
+              "event": 483,
+              "at": 581.2499999998
+            }
+          ],
+          "travel": [
+            {
+              "t": 43189,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9757.771887721392,
+                  "y": -887.4964610084725
+                },
+                "duration": 0.75
+              },
+              "start": {
+                "x": 9759.985824998992,
+                "y": -901.2399728573384
+              },
+              "end": {
+                "x": 9757.997833447997,
+                "y": -888.8990697464158
+              },
+              "at": 719.9333333330072,
+              "paid": 0.11666666666656056,
+              "event": 544
+            },
+            {
+              "t": 43464,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9789.934778739196,
+                  "y": -959.0659599574249
+                },
+                "duration": 0.75
+              },
+              "start": {
+                "x": 9776.191467329701,
+                "y": -959.9999999336087
+              },
+              "end": {
+                "x": 9788.66269819224,
+                "y": -959.1524146733504
+              },
+              "at": 724.5166666663364,
+              "paid": 0.11666666666656056,
+              "event": 550
+            },
+            {
+              "t": 43511,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1280
+                }
+              },
+              "start": {
+                "x": 9788.66269819224,
+                "y": -959.1524146733504
+              },
+              "end": {
+                "x": 9760.000081832512,
+                "y": -1277.3832471207259
+              },
+              "at": 728.266666666333,
+              "paid": 3.083333333330529,
+              "event": 553
+            }
+          ],
+          "acquisition": {
+            "t": 43736,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 556,
+            "at": 732.8666666663288
+          },
+          "sample": {
+            "t": 44012,
+            "action": {
+              "type": "sample",
+              "targetId": "object:759"
+            },
+            "event": 558,
+            "at": 735.633333332993
+          },
+          "feedback": {
+            "id": "feedback:122",
+            "at": 768.7999999996294,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:159\",744.0166666663187]",
+          "source": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:760",
+          "priorOwnEvidence": [
+            {
+              "source": "object:661",
+              "output": "object:746",
+              "event": 380,
+              "at": 468.46666666656927
+            },
+            {
+              "source": "object:661",
+              "output": "object:746",
+              "event": 506,
+              "at": 673.9333333330491
+            },
+            {
+              "source": "object:661",
+              "output": "object:754",
+              "event": 523,
+              "at": 694.4833333330304
+            }
+          ],
+          "travel": [
+            {
+              "t": 44641,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9520,
+                  "y": -1520
+                }
+              },
+              "start": {
+                "x": 9760.000081832512,
+                "y": -1277.3832471207259
+              },
+              "end": {
+                "x": 9520.00007634322,
+                "y": -1517.4608025501911
+              },
+              "at": 747.3166666663157,
+              "paid": 3.2999999999969987,
+              "event": 569
+            }
+          ],
+          "acquisition": {
+            "t": 44879,
+            "action": {
+              "type": "pull",
+              "targetId": "object:661"
+            },
+            "event": 571,
+            "at": 751.8666666663115
+          },
+          "sample": {
+            "t": 45152,
+            "action": {
+              "type": "sample",
+              "targetId": "object:760"
+            },
+            "event": 573,
+            "at": 754.616666666309
+          },
+          "feedback": {
+            "id": "feedback:126",
+            "at": 787.7833333329455,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:158\",748.399999999648]",
+          "source": "object:250",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:761",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:745",
+              "event": 389,
+              "at": 453.9166666665825
+            },
+            {
+              "source": "object:250",
+              "output": "object:750",
+              "event": 467,
+              "at": 545.4499999998326
+            },
+            {
+              "source": "object:250",
+              "output": "object:755",
+              "event": 559,
+              "at": 639.0999999997474
+            },
+            {
+              "source": "object:250",
+              "output": "object:745",
+              "event": 571,
+              "at": 655.1166666663995
+            }
+          ],
+          "travel": [
+            {
+              "t": 44904,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1280
+                }
+              },
+              "start": {
+                "x": 9520.00007624497,
+                "y": -1517.4610370030864
+              },
+              "end": {
+                "x": 9759.99992375496,
+                "y": -1282.53896306156
+              },
+              "at": 751.699999999645,
+              "paid": 3.2999999999969987,
+              "event": 604
+            }
+          ],
+          "acquisition": {
+            "t": 45142,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 609,
+            "at": 756.2999999996408
+          },
+          "sample": {
+            "t": 45418,
+            "action": {
+              "type": "sample",
+              "targetId": "object:761"
+            },
+            "event": 611,
+            "at": 758.9833333329717
+          },
+          "feedback": {
+            "id": "feedback:167",
+            "at": 792.1499999996082,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:158\",842.899999999562]",
+          "source": "object:250",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:765",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:745",
+              "event": 389,
+              "at": 453.9166666665825
+            },
+            {
+              "source": "object:250",
+              "output": "object:750",
+              "event": 467,
+              "at": 545.4499999998326
+            },
+            {
+              "source": "object:250",
+              "output": "object:755",
+              "event": 559,
+              "at": 639.0999999997474
+            },
+            {
+              "source": "object:250",
+              "output": "object:745",
+              "event": 571,
+              "at": 655.1166666663995
+            },
+            {
+              "source": "object:250",
+              "output": "object:761",
+              "event": 654,
+              "at": 792.1499999996082
+            },
+            {
+              "source": "object:250",
+              "output": "object:755",
+              "event": 683,
+              "at": 842.566666666229
+            }
+          ],
+          "travel": [
+            {
+              "t": 50574,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9760,
+                  "y": -1280
+                }
+              },
+              "start": {
+                "x": 9630.730028464153,
+                "y": -1638.872259569093
+              },
+              "end": {
+                "x": 9760.000000169546,
+                "y": -1281.1309073910866
+              },
+              "at": 847.3833333328913,
+              "paid": 4.483333333329256,
+              "event": 685
+            }
+          ],
+          "acquisition": {
+            "t": 50883,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 689,
+            "at": 851.8166666662206
+          },
+          "sample": {
+            "t": 55690,
+            "action": {
+              "type": "sample",
+              "targetId": "object:765"
+            },
+            "event": 697,
+            "at": 930.1666666661494
+          },
+          "feedback": {
+            "id": "feedback:179",
+            "at": 963.3333333327859,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:203\",902.299999999508]",
+          "source": "object:250",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:766",
+          "priorOwnEvidence": [
+            {
+              "source": "object:250",
+              "output": "object:752",
+              "event": 483,
+              "at": 581.2499999998
+            },
+            {
+              "source": "object:250",
+              "output": "object:759",
+              "event": 584,
+              "at": 768.7999999996294
+            },
+            {
+              "source": "object:250",
+              "output": "object:762",
+              "event": 612,
+              "at": 807.9499999995938
+            },
+            {
+              "source": "object:250",
+              "output": "object:752",
+              "event": 634,
+              "at": 863.0666666662104
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 54138,
+            "action": {
+              "type": "pull",
+              "targetId": "object:250"
+            },
+            "event": 638,
+            "at": 906.0666666661713
+          },
+          "sample": {
+            "t": 54404,
+            "action": {
+              "type": "sample",
+              "targetId": "object:766"
+            },
+            "event": 640,
+            "at": 908.7833333328355
+          },
+          "feedback": {
+            "id": "feedback:139",
+            "at": 941.949999999472,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:159\",909.4499999995015]",
+          "source": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:767",
+          "priorOwnEvidence": [
+            {
+              "source": "object:661",
+              "output": "object:746",
+              "event": 380,
+              "at": 468.46666666656927
+            },
+            {
+              "source": "object:661",
+              "output": "object:746",
+              "event": 506,
+              "at": 673.9333333330491
+            },
+            {
+              "source": "object:661",
+              "output": "object:754",
+              "event": 523,
+              "at": 694.4833333330304
+            },
+            {
+              "source": "object:661",
+              "output": "object:760",
+              "event": 597,
+              "at": 787.7833333329455
+            },
+            {
+              "source": "object:661",
+              "output": "object:754",
+              "event": 635,
+              "at": 896.3499999995134
+            }
+          ],
+          "travel": [
+            {
+              "t": 54567,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9520,
+                  "y": -1520
+                }
+              },
+              "start": {
+                "x": 9759.999923744295,
+                "y": -1282.5389727416452
+              },
+              "end": {
+                "x": 9520.000076245053,
+                "y": -1517.4610369298764
+              },
+              "at": 912.7499999994985,
+              "paid": 3.2999999999969987,
+              "event": 642
+            }
+          ],
+          "acquisition": {
+            "t": 54805,
+            "action": {
+              "type": "pull",
+              "targetId": "object:661"
+            },
+            "event": 645,
+            "at": 917.1333333328279
+          },
+          "sample": {
+            "t": 55068,
+            "action": {
+              "type": "sample",
+              "targetId": "object:767"
+            },
+            "event": 648,
+            "at": 919.8333333328254
+          },
+          "feedback": {
+            "id": "feedback:142",
+            "at": 952.9999999994619,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:236\",930.8333333328154]",
+          "source": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:768",
+          "priorOwnEvidence": [
+            {
+              "source": "object:661",
+              "output": "object:763",
+              "event": 668,
+              "at": 807.749999999594
+            }
+          ],
+          "travel": [
+            {
+              "t": 55850,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 9520,
+                  "y": -1520
+                }
+              },
+              "start": {
+                "x": 9760.000000169546,
+                "y": -1281.1309073910866
+              },
+              "end": {
+                "x": 9520.000075228427,
+                "y": -1517.4619467754428
+              },
+              "at": 934.1333333328124,
+              "paid": 3.2999999999969987,
+              "event": 699
+            }
+          ],
+          "acquisition": {
+            "t": 56088,
+            "action": {
+              "type": "pull",
+              "targetId": "object:661"
+            },
+            "event": 701,
+            "at": 938.5166666661418
+          },
+          "sample": {
+            "t": 56351,
+            "action": {
+              "type": "sample",
+              "targetId": "object:768"
+            },
+            "event": 703,
+            "at": 941.183333332806
+          },
+          "feedback": {
+            "id": "feedback:182",
+            "at": 974.3499999994425,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        }
+      ],
+      "deferredCounts": {
+        "formation-insufficient": 2,
+        "formed": 11,
+        "retired": 11,
+        "suspended": 2
+      },
+      "deferredOpportunityCount": 0,
+      "socialCounts": {
+        "no-visible-prior-peer-sample": 27,
+        "no-native-held-novel-sample": 208,
+        "eligible": 1,
+        "not-optional-contact": 27,
+        "preserve-known-base": 36
+      },
+      "socialGates": [
+        {
+          "actor": "aster",
+          "t": 2286,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "target": "object:720",
+          "observation": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "sourceTarget": "object:721",
+            "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "t": 2020,
+            "at": 33.64999999999937,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "pull",
+              "targetId": "object:720"
+            },
+            "score": 8.644994692876935,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:720"
+            },
+            "score": 8.263296925928444,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.4999999999999925,
+              "ingestionId": "ingestion:1"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 2286,
+            "at": 38.09999999999912,
+            "target": "object:720",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:1",
+            "sampledAt": 41.59999999999892,
+            "portion": {
+              "energyKcal": 0,
+              "waterMl": 9.333333333333332,
+              "massGrams": 30,
+              "digestHours": 4,
+              "toxicity": 0.015,
+              "objectId": "object:720"
+            },
+            "feedback": [
+              {
+                "t": 18697,
+                "feedback": {
+                  "id": "feedback:31",
+                  "ingestionId": "ingestion:1",
+                  "at": 311.6166666667119,
+                  "objectId": "object:720",
+                  "actionId": 27,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": null
+        }
+      ],
+      "repeatedSocial": [],
+      "mobileCounts": {
+        "no-visible-mobile-signal": 397,
+        "no-two-distinct-refusals": 23,
+        "verified-mobile-admitted": 20,
+        "verified-mobile-no-work-refused": 3,
+        "priority": 3
+      },
+      "mobileOffers": [],
+      "bodyRouteCounts": {
+        "no-present-need": 77,
+        "priority-or-scope": 3,
+        "incumbent-not-current-object-route": 332,
+        "no-native-known-body-opportunity": 8,
+        "preserve-known-incumbent": 3
+      },
+      "bodyRouteOffers": [],
+      "visibleMobileSummary": {
+        "actors": {
+          "aster": {
+            "counts": {
+              "menu-views": 217,
+              "menu-mobile-views": 142,
+              "menu-mobile-within-reach-views": 38,
+              "menu-mobile-native-options": 37,
+              "candidate:inspect_object": 45,
+              "candidate:pull": 26,
+              "candidate:strike": 45,
+              "candidate:catch": 29,
+              "candidate:grasp": 24,
+              "contact-views": 145,
+              "contact-mobile-views": 93,
+              "contact-mobile-within-reach-views": 27,
+              "frame-views": 5852,
+              "frame-mobile-views": 2837,
+              "frame-mobile-within-reach-views": 540,
+              "mobile-contact:inspect_object": 4,
+              "mobile-result:OBJECT_OBSERVED": 4,
+              "actual-mobile-target-decision:inspect_object": 4,
+              "verified-mobile-decision:OBJECT_OBSERVED": 4,
+              "mobile-contact:strike": 2,
+              "mobile-result:OUT_OF_REACH": 1,
+              "actual-mobile-target-decision:strike": 2,
+              "verified-mobile-decision:OUT_OF_REACH": 1,
+              "mobile-contact:grasp": 1,
+              "mobile-result:object_resists_grasp": 1,
+              "actual-mobile-target-decision:grasp": 1,
+              "verified-mobile-decision:object_resists_grasp": 1,
+              "mobile-contact:pull": 1,
+              "mobile-result:object_resists_pull": 1,
+              "actual-mobile-target-decision:pull": 1,
+              "verified-mobile-decision:object_resists_pull": 1,
+              "actual-mobile-target-decision:catch": 1,
+              "verified-mobile-decision:fish_unavailable": 1,
+              "mobile-result:object_recoiled": 1,
+              "verified-mobile-decision:object_recoiled": 1,
+              "near-mobile-without-native-option": 2
+            },
+            "cues": {
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 3680,
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 2478
+            },
+            "uniqueMobile": 6,
+            "uniqueNear": 6,
+            "uniqueNativeMenuTargets": 6
+          },
+          "mira": {
+            "counts": {
+              "menu-views": 206,
+              "menu-mobile-views": 131,
+              "menu-mobile-within-reach-views": 58,
+              "menu-mobile-native-options": 59,
+              "candidate:inspect_object": 82,
+              "candidate:pull": 45,
+              "candidate:strike": 82,
+              "candidate:catch": 49,
+              "candidate:grasp": 47,
+              "contact-views": 137,
+              "contact-mobile-views": 90,
+              "contact-mobile-within-reach-views": 39,
+              "frame-views": 5852,
+              "frame-mobile-views": 2733,
+              "frame-mobile-within-reach-views": 705,
+              "mobile-contact:inspect_object": 5,
+              "mobile-result:OBJECT_OBSERVED": 5,
+              "actual-mobile-target-decision:inspect_object": 5,
+              "verified-mobile-decision:OBJECT_OBSERVED": 5,
+              "mobile-contact:grasp": 3,
+              "mobile-result:object_resists_grasp": 3,
+              "actual-mobile-target-decision:grasp": 3,
+              "verified-mobile-decision:object_resists_grasp": 3,
+              "actual-mobile-target-decision:catch": 2,
+              "verified-mobile-decision:fish_unavailable": 2,
+              "mobile-contact:pull": 3,
+              "mobile-result:object_resists_pull": 3,
+              "actual-mobile-target-decision:pull": 3,
+              "verified-mobile-decision:object_resists_pull": 3,
+              "mobile-contact:strike": 2,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 2,
+              "verified-mobile-decision:object_recoiled": 1,
+              "near-mobile-without-native-option": 1,
+              "mobile-result:object_struck": 1,
+              "verified-mobile-decision:object_struck": 1
+            },
+            "cues": {
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 3824,
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 2446
+            },
+            "uniqueMobile": 6,
+            "uniqueNear": 6,
+            "uniqueNativeMenuTargets": 6
+          }
+        },
+        "actual": 24,
+        "contacts": 21
+      }
+    },
+    {
+      "seed": 74212,
+      "arm": "withheld",
+      "seconds": 3600.0000000182276,
+      "auditHashes": {
+        "mobile-visible-signal-audit": {
+          "sha": "4622bf7b1b278f7bb0dea258241a96387c8fec8082c842132c090f0724fd40f8"
+        },
+        "audit-mobile-admission": {
+          "sha": "44819e836cbab68d9a8f5fd04969f9263befc83ff9291f2d6316e194bb612ffc",
+          "checks": 779
+        },
+        "audit-social-lifetime": {
+          "sha": "50c0232423e8034d401ca67a1260c16241f9fbf1c0b8a562eba80f873368d5b6",
+          "checks": 68
+        },
+        "audit-goal-interruptions": {
+          "sha": "c3f8504174d4ffa980e42e27cc799ddb6cdb7326d60a6e5c61897076daed2716",
+          "checks": 213
+        },
+        "audit-compound-own-procedures": {
+          "sha": "56d8c6e30967e187fc1a8f7680a417f2fb266f664b14acd8294b53fe1091e822",
+          "checks": 728
+        },
+        "audit-deferred-own-goal": {
+          "sha": "3d5789df7fcd85d11bd6b1212d77467ccc274eabfa115a3b08cdef199db66713",
+          "checks": 14
+        },
+        "audit-natural-nourishment-reuse": {
+          "sha": "43deb12dca8a7936999f59312b64a03b5710237cdbe3668a19e88d4bb1245e0a",
+          "checks": 174
+        },
+        "audit-body-route-opportunity": {
+          "sha": "d77dca3f81707d0d487f97da9816a186974d6072776b13e77df2ac5ed7df5a80",
+          "checks": 457
+        }
+      },
+      "nourishment": {
+        "seed": 74212,
+        "seconds": 3600.0000000182276,
+        "verifiedSustainedChains": 87,
+        "rejections": {},
+        "paths": 4,
+        "distinctDiscoveredAndReused": 9,
+        "lateDistinct": 0
+      },
+      "nativeGoalCounts": {
+        "run-identities": 59,
+        "run-paid-sample": 18,
+        "interruptions": 13,
+        "interrupt-need:water": 7,
+        "same-run-resumed": 8,
+        "resumed-paid": 8,
+        "resumed-goal-paid-sample": 1,
+        "resumed-goal-sustained": 1,
+        "interrupt-need:rest": 6
+      },
+      "actualCareInterruptions": 13,
+      "paidSuccessfulCareInterruptions": 6,
+      "paidCareResumedSustained": 0,
+      "allSustainedResumptions": [
+        {
+          "actor": "aster",
+          "key": "[0,\"technique:aster:112\",816.2499999995863]",
+          "previous": {
+            "t": 48975,
+            "at": 816.2499999995863,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 14480,
+                "y": -2480
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:112",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 816.2499999995863
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 217
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 164.17623945321697
+              },
+              "event": 546,
+              "endTick": 49696,
+              "endAt": 828.266666666242,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 49736,
+            "at": 828.9333333329081,
+            "run": {
+              "techniqueId": "technique:aster:112",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 816.2499999995863
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "gap": 0.6666666666660603,
+          "disrupted": [
+            {
+              "t": 49736,
+              "at": 828.9333333329081,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:aster:112",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 816.2499999995863
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 218
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:132"
+                },
+                "event": 548,
+                "endTick": 49736,
+                "endAt": 828.9333333329081,
+                "paid": false
+              }
+            }
+          ],
+          "resume": {
+            "t": 49776,
+            "at": 829.5999999995742,
+            "need": "food",
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 14480,
+                "y": -2480
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:112",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 816.2499999995863
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 219
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 90.24857757191062
+              },
+              "event": 552,
+              "endTick": 50497,
+              "endAt": 841.6166666662299,
+              "paid": true
+            }
+          },
+          "firstSample": {
+            "t": 52414,
+            "at": 873.5666666662008,
+            "action": {
+              "type": "sample",
+              "targetId": "object:750"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 233
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "SWALLOWED",
+                "durationSeconds": 2.0542838728326407,
+                "ingestionId": "ingestion:137"
+              },
+              "event": 584,
+              "endTick": 52538,
+              "endAt": 875.6333333328656,
+              "paid": true
+            }
+          },
+          "feedback": [
+            {
+              "t": 54528,
+              "effect": "sustained",
+              "hunger": "easing",
+              "energy": "easing",
+              "thirst": "unchanged"
+            },
+            {
+              "t": 54901,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "energy": "unchanged",
+              "thirst": "easing"
+            }
+          ]
+        }
+      ],
+      "compoundCounts": {
+        "food-run-identities": 59,
+        "prior-own-procedure-confirmed": 56,
+        "actual-two-action-body-procedure": 14,
+        "actual-travel-acquire-sample": 11,
+        "actual-travel-acquire-sample-sustained": 11,
+        "no-exact-prior-own-chain": 3
+      },
+      "differentSourceRepeats": [],
+      "compoundSequences": [
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:25\",246.8333333334219]",
+          "source": "object:574",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:727",
+          "priorOwnEvidence": [
+            {
+              "source": "object:574",
+              "output": "object:717",
+              "event": 59,
+              "at": 86.38333333332972
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 14810,
+            "action": {
+              "type": "pull",
+              "targetId": "object:574"
+            },
+            "event": 175,
+            "at": 251.35000000009217
+          },
+          "sample": {
+            "t": 15120,
+            "action": {
+              "type": "sample",
+              "targetId": "object:727"
+            },
+            "event": 177,
+            "at": 254.85000000009495
+          },
+          "feedback": {
+            "id": "feedback:30",
+            "at": 300.33333333338885,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:23\",259.9666666667589]",
+          "source": "object:574",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:730",
+          "priorOwnEvidence": [
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 84,
+              "at": 123.36666666666095
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 121,
+              "at": 172.48333333336274
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 154,
+              "at": 221.88333333340205
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 155,
+              "at": 225.46666666673823
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 162,
+              "at": 229.00000000007438
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 168,
+              "at": 232.50000000007716
+            }
+          ],
+          "travel": [
+            {
+              "t": 15598,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14720,
+                  "y": -2720
+                }
+              },
+              "start": {
+                "x": 14640.000016043903,
+                "y": -2718.8199143492257
+              },
+              "end": {
+                "x": 14717.491585645532,
+                "y": -2719.9629981952558
+              },
+              "at": 260.53333333342505,
+              "paid": 0.5666666666661513,
+              "event": 204
+            }
+          ],
+          "acquisition": {
+            "t": 15672,
+            "action": {
+              "type": "pull",
+              "targetId": "object:574"
+            },
+            "event": 207,
+            "at": 265.71666666675367
+          },
+          "sample": {
+            "t": 15983,
+            "action": {
+              "type": "sample",
+              "targetId": "object:730"
+            },
+            "event": 209,
+            "at": 268.9000000000841
+          },
+          "feedback": {
+            "id": "feedback:62",
+            "at": 314.3833333333761,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:23\",378.0333333333182]",
+          "source": "object:574",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:736",
+          "priorOwnEvidence": [
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 84,
+              "at": 123.36666666666095
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 121,
+              "at": 172.48333333336274
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 154,
+              "at": 221.88333333340205
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 155,
+              "at": 225.46666666673823
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 162,
+              "at": 229.00000000007438
+            },
+            {
+              "source": "object:574",
+              "output": "object:720",
+              "event": 168,
+              "at": 232.50000000007716
+            },
+            {
+              "source": "object:574",
+              "output": "object:730",
+              "event": 247,
+              "at": 314.3833333333761
+            },
+            {
+              "source": "object:574",
+              "output": "object:730",
+              "event": 285,
+              "at": 365.53333333332955
+            }
+          ],
+          "travel": [
+            {
+              "t": 23543,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14720,
+                  "y": -2720
+                }
+              },
+              "start": {
+                "x": 14711.14489698874,
+                "y": -2537.7359081088202
+              },
+              "end": {
+                "x": 14720.008922545074,
+                "y": -2717.388826539522
+              },
+              "at": 394.29999999997005,
+              "paid": 1.9166666666649235,
+              "event": 302
+            }
+          ],
+          "acquisition": {
+            "t": 23698,
+            "action": {
+              "type": "pull",
+              "targetId": "object:574"
+            },
+            "event": 305,
+            "at": 399.2333333332989
+          },
+          "sample": {
+            "t": 23994,
+            "action": {
+              "type": "sample",
+              "targetId": "object:736"
+            },
+            "event": 307,
+            "at": 402.1833333332962
+          },
+          "feedback": {
+            "id": "feedback:90",
+            "at": 447.6666666665882,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:25\",470.0999999999011]",
+          "source": "object:574",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "output": "object:739",
+          "priorOwnEvidence": [
+            {
+              "source": "object:574",
+              "output": "object:717",
+              "event": 59,
+              "at": 86.38333333332972
+            },
+            {
+              "source": "object:574",
+              "output": "object:727",
+              "event": 222,
+              "at": 300.33333333338885
+            },
+            {
+              "source": "object:574",
+              "output": "object:727",
+              "event": 265,
+              "at": 349.250000000011
+            },
+            {
+              "source": "object:574",
+              "output": "object:727",
+              "event": 313,
+              "at": 400.44999999996446
+            },
+            {
+              "source": "object:574",
+              "output": "object:727",
+              "event": 316,
+              "at": 403.71666666662816
+            },
+            {
+              "source": "object:574",
+              "output": "object:727",
+              "event": 320,
+              "at": 406.94999999995855
+            },
+            {
+              "source": "object:574",
+              "output": "object:727",
+              "event": 325,
+              "at": 410.1666666666223
+            }
+          ],
+          "travel": [
+            {
+              "t": 28206,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14720,
+                  "y": -2720
+                }
+              },
+              "start": {
+                "x": 14683.850004818925,
+                "y": -2523.2502670545277
+              },
+              "end": {
+                "x": 14720.001242580292,
+                "y": -2718.8374869699805
+              },
+              "at": 471.8333333332329,
+              "paid": 1.7333333333317569,
+              "event": 393
+            }
+          ],
+          "acquisition": {
+            "t": 28350,
+            "action": {
+              "type": "pull",
+              "targetId": "object:574"
+            },
+            "event": 395,
+            "at": 476.7666666665617
+          },
+          "sample": {
+            "t": 28646,
+            "action": {
+              "type": "sample",
+              "targetId": "object:739"
+            },
+            "event": 397,
+            "at": 479.74999999989234
+          },
+          "feedback": {
+            "id": "feedback:79",
+            "at": 525.2333333331843,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:112\",653.7666666664007]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:746",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:738",
+              "event": 399,
+              "at": 501.7999999998723
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 39226,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 482,
+            "at": 657.8833333330637
+          },
+          "sample": {
+            "t": 39513,
+            "action": {
+              "type": "sample",
+              "targetId": "object:746"
+            },
+            "event": 484,
+            "at": 660.6333333330612
+          },
+          "feedback": {
+            "id": "feedback:126",
+            "at": 693.7999999996977,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",688.5833333330357]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:749",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 41315,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 534,
+            "at": 692.5166666663655
+          },
+          "sample": {
+            "t": 41591,
+            "action": {
+              "type": "sample",
+              "targetId": "object:749"
+            },
+            "event": 536,
+            "at": 695.3333333330296
+          },
+          "feedback": {
+            "id": "feedback:106",
+            "at": 728.4999999996661,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "aster",
+          "run": "[\"aster\",0,\"technique:aster:112\",816.2499999995863]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:750",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:738",
+              "event": 399,
+              "at": 501.7999999998723
+            },
+            {
+              "source": "object:573",
+              "output": "object:746",
+              "event": 522,
+              "at": 693.7999999996977
+            }
+          ],
+          "travel": [
+            {
+              "t": 51854,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14107.56563643249,
+                "y": -2330.6989792362115
+              },
+              "end": {
+                "x": 14478.052799323152,
+                "y": -2479.999999979994
+              },
+              "at": 868.1833333328724,
+              "paid": 3.9499999999964075,
+              "event": 579
+            }
+          ],
+          "acquisition": {
+            "t": 52131,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 581,
+            "at": 872.8999999995348
+          },
+          "sample": {
+            "t": 52414,
+            "action": {
+              "type": "sample",
+              "targetId": "object:750"
+            },
+            "event": 584,
+            "at": 875.6333333328656
+          },
+          "feedback": {
+            "id": "feedback:139",
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",892.4666666661836]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:751",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            }
+          ],
+          "travel": [
+            {
+              "t": 53548,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14706.960602212748,
+                "y": -2546.3608688746635
+              },
+              "end": {
+                "x": 14480.079521631773,
+                "y": -2482.5381408143985
+              },
+              "at": 895.0499999995146,
+              "paid": 2.583333333330984,
+              "event": 672
+            }
+          ],
+          "acquisition": {
+            "t": 53743,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 674,
+            "at": 899.5999999995105
+          },
+          "sample": {
+            "t": 54016,
+            "action": {
+              "type": "sample",
+              "targetId": "object:751"
+            },
+            "event": 676,
+            "at": 902.349999999508
+          },
+          "feedback": {
+            "id": "feedback:123",
+            "at": 935.5166666661445,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",1040.2166666660494]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:753",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 696,
+              "at": 930.9999999994819
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 698,
+              "at": 935.5166666661445
+            }
+          ],
+          "travel": [
+            {
+              "t": 62413,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14982.073399431216,
+                "y": -2809.233450912218
+              },
+              "end": {
+                "x": 14480.000001733513,
+                "y": -2482.522450004513
+              },
+              "at": 1046.066666666044,
+              "paid": 5.8499999999946795,
+              "event": 731
+            }
+          ],
+          "acquisition": {
+            "t": 62804,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 734,
+            "at": 1050.5499999993733
+          },
+          "sample": {
+            "t": 63073,
+            "action": {
+              "type": "sample",
+              "targetId": "object:753"
+            },
+            "event": 736,
+            "at": 1053.2999999993708
+          },
+          "feedback": {
+            "id": "feedback:131",
+            "at": 1086.4666666660073,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",1191.3999999992452]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:754",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 696,
+              "at": 930.9999999994819
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 698,
+              "at": 935.5166666661445
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 753,
+              "at": 1086.4666666660073
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 767,
+              "at": 1145.7999999992867
+            }
+          ],
+          "travel": [
+            {
+              "t": 71484,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14982.377794292823,
+                "y": -2809.259307714559
+              },
+              "end": {
+                "x": 14480.000001992237,
+                "y": -2482.5290485551204
+              },
+              "at": 1197.24999999924,
+              "paid": 5.8499999999946795,
+              "event": 773
+            }
+          ],
+          "acquisition": {
+            "t": 71875,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 775,
+            "at": 1201.6833333325692
+          },
+          "sample": {
+            "t": 72141,
+            "action": {
+              "type": "sample",
+              "targetId": "object:754"
+            },
+            "event": 777,
+            "at": 1204.4166666659
+          },
+          "feedback": {
+            "id": "feedback:137",
+            "at": 1237.5833333325365,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",1352.6833333324319]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:756",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 696,
+              "at": 930.9999999994819
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 698,
+              "at": 935.5166666661445
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 753,
+              "at": 1086.4666666660073
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 767,
+              "at": 1145.7999999992867
+            },
+            {
+              "source": "object:573",
+              "output": "object:754",
+              "event": 804,
+              "at": 1237.5833333325365
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 836,
+              "at": 1287.8666666658241
+            }
+          ],
+          "travel": [
+            {
+              "t": 81261,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14322.498745921888,
+                "y": -3039.633581896476
+              },
+              "end": {
+                "x": 14479.999999997852,
+                "y": -2482.538657249595
+              },
+              "at": 1359.2833333324259,
+              "paid": 4.9333333333288465,
+              "event": 844
+            }
+          ],
+          "acquisition": {
+            "t": 81597,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 846,
+            "at": 1363.6666666657552
+          },
+          "sample": {
+            "t": 81860,
+            "action": {
+              "type": "sample",
+              "targetId": "object:756"
+            },
+            "event": 848,
+            "at": 1366.3666666657527
+          },
+          "feedback": {
+            "id": "feedback:149",
+            "at": 1399.5333333323892,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",1448.6333333323446]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:759",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 696,
+              "at": 930.9999999994819
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 698,
+              "at": 935.5166666661445
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 753,
+              "at": 1086.4666666660073
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 767,
+              "at": 1145.7999999992867
+            },
+            {
+              "source": "object:573",
+              "output": "object:754",
+              "event": 804,
+              "at": 1237.5833333325365
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 836,
+              "at": 1287.8666666658241
+            },
+            {
+              "source": "object:573",
+              "output": "object:756",
+              "event": 877,
+              "at": 1399.5333333323892
+            }
+          ],
+          "travel": [
+            {
+              "t": 87143,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14024.87844930634,
+                  "y": -2720.0018110716355
+                },
+                "duration": 0.75
+              },
+              "start": {
+                "x": 14037.378449299591,
+                "y": -2720.0000026066564
+              },
+              "end": {
+                "x": 14027.378449404248,
+                "y": -2720.0014493786257
+              },
+              "at": 1452.483333332341,
+              "paid": 0.09999999999990905,
+              "event": 917
+            },
+            {
+              "t": 87189,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14027.378449404248,
+                "y": -2720.0014493786257
+              },
+              "end": {
+                "x": 14479.997599018996,
+                "y": -2482.5367582126555
+              },
+              "at": 1458.2666666656692,
+              "paid": 5.116666666662013,
+              "event": 919
+            }
+          ],
+          "acquisition": {
+            "t": 87536,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 921,
+            "at": 1462.5166666656653
+          },
+          "sample": {
+            "t": 87791,
+            "action": {
+              "type": "sample",
+              "targetId": "object:759"
+            },
+            "event": 924,
+            "at": 1465.2166666656628
+          },
+          "feedback": {
+            "id": "feedback:156",
+            "at": 1498.3833333322993,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",1631.7166666655114]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:760",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 696,
+              "at": 930.9999999994819
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 698,
+              "at": 935.5166666661445
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 753,
+              "at": 1086.4666666660073
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 767,
+              "at": 1145.7999999992867
+            },
+            {
+              "source": "object:573",
+              "output": "object:754",
+              "event": 804,
+              "at": 1237.5833333325365
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 836,
+              "at": 1287.8666666658241
+            },
+            {
+              "source": "object:573",
+              "output": "object:756",
+              "event": 877,
+              "at": 1399.5333333323892
+            },
+            {
+              "source": "object:573",
+              "output": "object:759",
+              "event": 948,
+              "at": 1498.3833333322993
+            },
+            {
+              "source": "object:573",
+              "output": "object:756",
+              "event": 972,
+              "at": 1601.9499999988718
+            }
+          ],
+          "travel": [
+            {
+              "t": 97903,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 13839.999997735102,
+                  "y": -2882.5366666629884
+                },
+                "duration": 0.75
+              },
+              "start": {
+                "x": 13839.999999972768,
+                "y": -2868.7866666629884
+              },
+              "end": {
+                "x": 13839.999997938527,
+                "y": -2881.2866666629884
+              },
+              "at": 1631.833333332178,
+              "paid": 0.11666666666656056,
+              "event": 989
+            },
+            {
+              "t": 98110,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 13856.247896623203,
+                "y": -2880.7597479129677
+              },
+              "end": {
+                "x": 14479.999997696099,
+                "y": -2482.5378066918297
+              },
+              "at": 1643.5166666655007,
+              "paid": 8.349999999992406,
+              "event": 994
+            }
+          ],
+          "acquisition": {
+            "t": 98651,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 996,
+            "at": 1647.7333333321635
+          },
+          "sample": {
+            "t": 98904,
+            "action": {
+              "type": "sample",
+              "targetId": "object:760"
+            },
+            "event": 998,
+            "at": 1650.4166666654944
+          },
+          "feedback": {
+            "id": "feedback:163",
+            "at": 1683.583333332131,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        },
+        {
+          "actor": "mira",
+          "run": "[\"mira\",0,\"technique:mira:128\",2962.6000000101117]",
+          "source": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:762",
+          "priorOwnEvidence": [
+            {
+              "source": "object:573",
+              "output": "object:741",
+              "event": 437,
+              "at": 524.7166666665181
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 466,
+              "at": 550.833333333161
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 566,
+              "at": 728.4999999996661
+            },
+            {
+              "source": "object:573",
+              "output": "object:743",
+              "event": 634,
+              "at": 842.2499999995626
+            },
+            {
+              "source": "object:573",
+              "output": "object:749",
+              "event": 696,
+              "at": 930.9999999994819
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 698,
+              "at": 935.5166666661445
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 753,
+              "at": 1086.4666666660073
+            },
+            {
+              "source": "object:573",
+              "output": "object:751",
+              "event": 767,
+              "at": 1145.7999999992867
+            },
+            {
+              "source": "object:573",
+              "output": "object:754",
+              "event": 804,
+              "at": 1237.5833333325365
+            },
+            {
+              "source": "object:573",
+              "output": "object:753",
+              "event": 836,
+              "at": 1287.8666666658241
+            },
+            {
+              "source": "object:573",
+              "output": "object:756",
+              "event": 877,
+              "at": 1399.5333333323892
+            },
+            {
+              "source": "object:573",
+              "output": "object:759",
+              "event": 948,
+              "at": 1498.3833333322993
+            },
+            {
+              "source": "object:573",
+              "output": "object:756",
+              "event": 972,
+              "at": 1601.9499999988718
+            },
+            {
+              "source": "object:573",
+              "output": "object:760",
+              "event": 1022,
+              "at": 1683.583333332131
+            },
+            {
+              "source": "object:573",
+              "output": "object:759",
+              "event": 1091,
+              "at": 2949.5333333432786
+            }
+          ],
+          "travel": [
+            {
+              "t": 177756,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 14480,
+                  "y": -2480
+                }
+              },
+              "start": {
+                "x": 14892.288604631656,
+                "y": -2733.0718352719164
+              },
+              "end": {
+                "x": 14480.000038937207,
+                "y": -2482.178475519668
+              },
+              "at": 2971.5333333435588,
+              "paid": 8.93333333344708,
+              "event": 1119
+            }
+          ],
+          "acquisition": {
+            "t": 178331,
+            "action": {
+              "type": "pull",
+              "targetId": "object:573"
+            },
+            "event": 1121,
+            "at": 2975.6833333436116
+          },
+          "sample": {
+            "t": 178580,
+            "action": {
+              "type": "sample",
+              "targetId": "object:762"
+            },
+            "event": 1123,
+            "at": 2978.350000010312
+          },
+          "feedback": {
+            "id": "feedback:176",
+            "at": 3011.516666677401,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          }
+        }
+      ],
+      "deferredCounts": {
+        "formed": 14,
+        "retired": 14,
+        "formation-insufficient": 3,
+        "suspended": 1
+      },
+      "deferredOpportunityCount": 0,
+      "socialCounts": {
+        "no-visible-prior-peer-sample": 40,
+        "no-native-held-novel-sample": 185,
+        "eligible": 2,
+        "not-optional-contact": 28,
+        "preserve-known-base": 34,
+        "priority-or-scope": 1,
+        "body-veto": 6
+      },
+      "socialGates": [
+        {
+          "actor": "mira",
+          "t": 2244,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "target": "object:717",
+          "observation": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "aster",
+            "sourceTarget": "object:716",
+            "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "t": 1783,
+            "at": 29.699999999999594,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:716"
+            },
+            "score": 9.749590551946312,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:717"
+            },
+            "score": 9.367746419273317,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.4999999999999925,
+              "ingestionId": "ingestion:1"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 2244,
+            "at": 37.39999999999916,
+            "target": "object:717",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:1",
+            "sampledAt": 40.89999999999896,
+            "portion": {
+              "energyKcal": 15.833333333333332,
+              "waterMl": 25.5,
+              "massGrams": 30,
+              "digestHours": 2,
+              "toxicity": 0,
+              "objectId": "object:717"
+            },
+            "feedback": [
+              {
+                "t": 5183,
+                "feedback": {
+                  "id": "feedback:4",
+                  "ingestionId": "ingestion:1",
+                  "at": 86.38333333332972,
+                  "objectId": "object:717",
+                  "actionId": 27,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 5419,
+                "feedback": {
+                  "id": "feedback:6",
+                  "ingestionId": "ingestion:1",
+                  "at": 90.31666666666283,
+                  "objectId": "object:717",
+                  "actionId": 27,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": {
+            "t": 2244,
+            "at": 37.39999999999916,
+            "target": "object:717",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:1",
+            "sampledAt": 40.89999999999896,
+            "portion": {
+              "energyKcal": 15.833333333333332,
+              "waterMl": 25.5,
+              "massGrams": 30,
+              "digestHours": 2,
+              "toxicity": 0,
+              "objectId": "object:717"
+            },
+            "feedback": [
+              {
+                "t": 5183,
+                "feedback": {
+                  "id": "feedback:4",
+                  "ingestionId": "ingestion:1",
+                  "at": 86.38333333332972,
+                  "objectId": "object:717",
+                  "actionId": 27,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 5419,
+                "feedback": {
+                  "id": "feedback:6",
+                  "ingestionId": "ingestion:1",
+                  "at": 90.31666666666283,
+                  "objectId": "object:717",
+                  "actionId": 27,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 5977,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "target": "object:721",
+          "observation": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "sourceTarget": "object:719",
+            "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "t": 5213,
+            "at": 86.88333333332969,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:721"
+            },
+            "score": 9.874678242951632,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:721"
+            },
+            "score": 9.633719247765839,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.280615062869466,
+              "ingestionId": "ingestion:8"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 5977,
+            "at": 99.6166666666623,
+            "target": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:8",
+            "sampledAt": 102.89999999999544,
+            "portion": {
+              "energyKcal": 0,
+              "waterMl": 9.333333333333332,
+              "massGrams": 30,
+              "digestHours": 4,
+              "toxicity": 0.015,
+              "objectId": "object:721"
+            },
+            "feedback": [
+              {
+                "t": 22375,
+                "feedback": {
+                  "id": "feedback:71",
+                  "ingestionId": "ingestion:8",
+                  "at": 372.91666666665617,
+                  "objectId": "object:721",
+                  "actionId": 69,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": null
+        }
+      ],
+      "repeatedSocial": [],
+      "mobileCounts": {
+        "no-visible-mobile-signal": 427,
+        "priority": 21,
+        "no-two-distinct-refusals": 9,
+        "verified-mobile-admitted": 8,
+        "verified-mobile-no-work-refused": 1
+      },
+      "mobileOffers": [],
+      "bodyRouteCounts": {
+        "no-present-need": 67,
+        "priority-or-scope": 23,
+        "incumbent-not-current-object-route": 351,
+        "no-native-known-body-opportunity": 15,
+        "preserve-known-incumbent": 1
+      },
+      "bodyRouteOffers": [],
+      "visibleMobileSummary": {
+        "actors": {
+          "aster": {
+            "counts": {
+              "menu-views": 170,
+              "contact-views": 102,
+              "frame-views": 3944,
+              "frame-mobile-views": 853,
+              "frame-mobile-within-reach-views": 158,
+              "menu-mobile-views": 54,
+              "contact-mobile-views": 35,
+              "menu-mobile-within-reach-views": 14,
+              "menu-mobile-native-options": 14,
+              "candidate:inspect_object": 20,
+              "candidate:strike": 20,
+              "contact-mobile-within-reach-views": 10,
+              "mobile-contact:inspect_object": 3,
+              "mobile-result:OBJECT_OBSERVED": 3,
+              "actual-mobile-target-decision:inspect_object": 3,
+              "verified-mobile-decision:OBJECT_OBSERVED": 3,
+              "mobile-contact:strike": 1,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 1,
+              "verified-mobile-decision:object_recoiled": 1,
+              "candidate:grasp": 9,
+              "candidate:pull": 10,
+              "candidate:catch": 10,
+              "mobile-contact:grasp": 1,
+              "mobile-result:object_resists_grasp": 1,
+              "actual-mobile-target-decision:grasp": 1,
+              "verified-mobile-decision:object_resists_grasp": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 944,
+              "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]": 20
+            },
+            "uniqueMobile": 6,
+            "uniqueNear": 6,
+            "uniqueNativeMenuTargets": 5
+          },
+          "mira": {
+            "counts": {
+              "menu-views": 287,
+              "contact-views": 177,
+              "frame-views": 3944,
+              "frame-mobile-views": 826,
+              "menu-mobile-views": 53,
+              "contact-mobile-views": 32,
+              "frame-mobile-within-reach-views": 428,
+              "menu-mobile-within-reach-views": 31,
+              "menu-mobile-native-options": 30,
+              "candidate:grasp": 13,
+              "candidate:inspect_object": 30,
+              "candidate:pull": 13,
+              "candidate:strike": 30,
+              "candidate:catch": 25,
+              "contact-mobile-within-reach-views": 21,
+              "mobile-contact:inspect_object": 1,
+              "mobile-result:OBJECT_OBSERVED": 1,
+              "actual-mobile-target-decision:inspect_object": 1,
+              "verified-mobile-decision:OBJECT_OBSERVED": 1,
+              "mobile-contact:pull": 1,
+              "mobile-result:object_resists_pull": 1,
+              "actual-mobile-target-decision:pull": 1,
+              "verified-mobile-decision:object_resists_pull": 1,
+              "mobile-contact:grasp": 2,
+              "mobile-result:object_resists_grasp": 2,
+              "actual-mobile-target-decision:grasp": 2,
+              "verified-mobile-decision:object_resists_grasp": 2,
+              "mobile-contact:strike": 1,
+              "mobile-result:object_recoiled": 1,
+              "actual-mobile-target-decision:strike": 1,
+              "verified-mobile-decision:object_recoiled": 1,
+              "actual-mobile-target-decision:catch": 1,
+              "verified-mobile-decision:fish_unavailable": 1,
+              "near-mobile-without-native-option": 1
+            },
+            "cues": {
+              "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 911
+            },
+            "uniqueMobile": 2,
+            "uniqueNear": 2,
+            "uniqueNativeMenuTargets": 2
+          }
+        },
+        "actual": 11,
+        "contacts": 10
+      }
+    }
+  ]
+}

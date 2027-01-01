@@ -2203,6 +2203,7 @@ for dest in "$lab/need-judgment-v1/fresh" "$lab/need-judgment-extension-v1/fresh
  cp "$deferredGoal/"*.mjs "$deferredGoal/deferred-goal-freeze.sha256" .
  sha256sum -c deferred-goal-freeze.sha256
  node test-deferred-own-goal.mjs
+ cp "$needJudgment/compound-audit-freeze.sha256" .
  sha256sum -c compound-audit-freeze.sha256
  cp "$mobileRich/"{mobile-opportunity-audit.mjs,audit-social-lifetime.mjs,mobile-and-social-audit-freeze.sha256} .
  sha256sum -c mobile-and-social-audit-freeze.sha256
@@ -2211,7 +2212,55 @@ for dest in "$lab/need-judgment-v1/fresh" "$lab/need-judgment-extension-v1/fresh
  cp "$mobileRich/"{mobile-admission-opportunity.mjs,audit-mobile-admission.mjs,test-mobile-admission-opportunity.mjs,mobile-visible-signal-audit.mjs,mobile-admission-freeze.sha256} .
  sha256sum -c mobile-admission-freeze.sha256
  node test-mobile-admission-opportunity.mjs
+ cp "$needJudgment/body-route/"{body-route-opportunity.mjs,audit-body-route-opportunity.mjs,test-body-route-opportunity.mjs} .
+ node test-body-route-opportunity.mjs
 done
+(cd "$needJudgment/body-route";sha256sum -c body-route-freeze.sha256)
+(cd "$needJudgment/results";sha256sum -c results.sha256)
+cd "$lab/need-judgment-v1/fresh"
+cp "$needJudgment/results/"{compact-need-results.mjs,compact-long-life.mjs} .
+for i in 0 1;do
+ for arm in active withheld;do
+  replay node need-judgment-run.mjs "$i" admission-withheld need-judgment 3600 shadow on active shadow physical active "$arm"
+ done
+ replay node audit-need-judgment.mjs "need-judgment-pair-$i.json" "need-judgment-need-judgment-active-$i.json" "need-judgment-need-judgment-withheld-$i.json"
+ for arm in active withheld;do
+  if [ "$i" = 1 ] && [ "$arm" = withheld ];then continue;fi
+  for job in mobile-visible-signal-audit audit-mobile-admission audit-social-lifetime audit-goal-interruptions audit-compound-own-procedures audit-deferred-own-goal audit-natural-nourishment-reuse audit-body-route-opportunity;do
+   replay node "$job.mjs" "$job-$arm-$i.json" "need-judgment-need-judgment-$arm-$i.json"
+  done
+ done
+done
+replay node compact-need-results.mjs need-judgment-compact.json need-judgment-pair-0.json need-judgment-pair-1.json
+replay cmp need-judgment-compact.json "$needJudgment/results/need-judgment-compact.json"
+cd "$lab/need-judgment-extension-v1/fresh"
+for i in 0 1;do
+ replay node need-judgment-extension-run.mjs "$i" admission-withheld sample-holdout 3600 shadow on active shadow physical active withheld
+ for job in mobile-visible-signal-audit audit-mobile-admission audit-social-lifetime audit-goal-interruptions audit-compound-own-procedures audit-deferred-own-goal audit-natural-nourishment-reuse audit-body-route-opportunity;do
+  replay node "$job.mjs" "$job-$i.json" "sample-holdout-need-judgment-withheld-$i.json"
+ done
+done
+cd "$lab/need-judgment-v1/fresh"
+replay node compact-long-life.mjs long-life-compact.json ".|active-0" ".|withheld-0" ".|active-1" "$lab/need-judgment-extension-v1/fresh|0" "$lab/need-judgment-extension-v1/fresh|1"
+replay cmp long-life-compact.json "$needJudgment/results/long-life-compact.json"
+for kind in retained rest;do
+ mkdir -p "$lab/$kind-purpose-v1/fresh"
+ cd "$lab/$kind-purpose-v1/fresh"
+ cp "$lab/need-judgment-extension-v1/fresh/"*.mjs "$lab/need-judgment-extension-v1/fresh/sample-holdout-panel.json" .
+ cp -aL "$lab/need-judgment-extension-v1/fresh/source" source
+ cp "$needJudgment/purpose-ablation/"{"$kind-purpose-run.mjs","$kind-purpose-freeze.sha256",audit-purpose-ablation.mjs,audit-purpose-freeze.sha256} .
+ sha256sum -c "$kind-purpose-freeze.sha256"
+ sha256sum -c audit-purpose-freeze.sha256
+ node --check "$kind-purpose-run.mjs"
+done
+mkdir -p "$lab/mobile-admission-causal-v1/fresh"
+cd "$lab/mobile-admission-causal-v1/fresh"
+cp "$lab/need-judgment-v1/fresh/"*.mjs "$lab/need-judgment-v1/fresh/need-judgment-panel.json" .
+cp -aL "$lab/need-judgment-v1/fresh/source" source
+cp "$mobileRich/mobile-admission-causal/"{mobile-admission-causal-run.mjs,mobile-admission-causal-freeze.sha256,audit-mobile-admission-causal.mjs,audit-mobile-causal-freeze.sha256} .
+sha256sum -c mobile-admission-causal-freeze.sha256
+sha256sum -c audit-mobile-causal-freeze.sha256
+node --check mobile-admission-causal-run.mjs
 cd "$lab/mobile-rich-v1/fresh"
 cp "$mobileRich/repeat-inquiry/verify-mobile-repeat-prefix.mjs" .
 (cd "$mobileRich/results";sha256sum -c results.sha256)
@@ -2224,6 +2273,8 @@ for i in 0 1;do
  done
  replay node audit-mobile-admission.mjs "mobile-admission-$i.json" "mobile-rich-need-judgment-withheld-$i.json"
  replay cmp "mobile-admission-$i.json" "$mobileRich/results/mobile-admission-$i.json"
+ replay node audit-body-route-opportunity.mjs "body-route-$i.json" "mobile-rich-need-judgment-withheld-$i.json"
+ replay cmp "body-route-$i.json" "$needJudgment/body-route/body-route-$i.json"
 done
 for arm in multi single withheld;do
  replay node mobile-repeat-run.mjs 0 admission-withheld mobile-rich 480 shadow on active shadow physical active withheld "$arm"

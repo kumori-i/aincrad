@@ -1245,3 +1245,22 @@ zero genuine third distinct target near-ties in initial two sites.
 Further two fresh static sites74217/18 with >=3 initial shared
 mobile-visible bodies frozen and running. Long matched need judgment
 and previous site extensions remain underway.
+
+## Jan1 16:37 UTC: native body-conditioned judgment and retained goals
+[Fresh matched long result](need-judgment/results/RESULT.md):
+Aster low energy & quenched, actual own distinct prior water-relief
+vs energy-relief cues. Native optional alternative sample gave
+same sustained hunger/energy relief 26.5 sim sec earlier; control
+paid pull failed then sampled same target. 50 exact pre-choice
+fields, second fresh site no gate and entire native parity.
+Four longer primary lives296 verified sustained own chains,
+41 distinct discovered-and-reused targets,24 exact travel→acquire
+→sample→relief loops. Prior site74211 both agents retained same
+run through real paid rest and sampled same carried output,75.68s
+later; actual bodily relief. No new explicit deferred rank.
+Freeze two transient run-only ablations (74212 drink at cursor0,
+74211 paid held-output rest at cursor1); not erasing techniques or
+extending active timeout. Motion-context prior admission shadow
+found first genuine fish-like appearance gate in fresh74213;
+freeze one near-tied native choice calibration (960s) after all
+earlier ranks abstain. Body-route shadow16 guards, no gate.

@@ -1,0 +1,21 @@
+import a from 'node:assert/strict';import {bodyRouteOpportunity} from './body-route-opportunity.mjs';import {createBodyChainMemory} from './body-chain-memory.mjs';import {cue} from './peer-cue.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'v'},p=(id,x,y,shape)=>({id,scene:'v',position:{x,y},motion:'still',count:2,appearance:{shape,color:'c',texture:'t'}}),base=p('base',200,0,'different'),target=p('third',0,200,'similar'),route=(x,score,point)=>({action:{type:'move',target:point},score,origin:{objectId:x.id,scene:'v',position:x.position,observedAt:10}}),c=route(target,5,{x:0,y:120}),b=route(base,6,{x:120,y:0}),body={overall:'settled',thirst:'quenched',hunger:'content',energy:'waning',stamina:'easy breathing',fatigue:'fresh',sleepiness:'alert',sleep:'awake',pain:'none',thermal:'comfortable'},entry={view:{actor:'A',epoch:0,scene:'v',position:{x:0,y:0},objects:[base,target],inventory:[]},trace:{choices:[b,c],selected:0,sequence:-1,freeHand:-1},body,lifecycle:'AWAKE',need:'understanding',actualMatch:true,t:1200,at:20},r=(id,i,cueId=cue(target),pain='none')=>({...s,sourceCue:cueId,sourceTarget:id,outputCue:'output',outputTarget:'output'+i,firstMotor:'pull',secondMotor:'sample',firstEvent:i*3-2,secondEvent:i*3-1,recognitionEvent:i*3,ingestionId:'ing'+i,feedbackId:'f'+i,acquiredAt:i*3-2,sampledAt:i*3-1,recognizedAt:i*3,effect:pain==='none'?'sustained':'discomfort',hunger:'easing',thirst:'unchanged',energy:'easing',pain});
+const rows=[r('first',1),r('second',2)];let count=0;
+function test(e,rs,prev,want){const m=createBodyChainMemory(s.actor,s.session,s.epoch,(_,r)=>r);for(const r of rs)a.deepEqual(m.receive(r),r);const z=bodyRouteOpportunity(s,e,m,rs,prev);a.equal(z.reason,want);a.equal(z.authority,false);count++;return z;}
+const z=test(entry,rows,[],'eligible');a.equal(z.index,1);
+test({...entry,body:{...body,thirst:'dry mouth'}},rows,[],'priority-or-scope');
+test({...entry,body:{...body,energy:'steady'}},rows,[],'no-present-need');
+test({...entry,need:'food'},rows,[],'priority-or-scope');
+test({...entry,trace:{...entry.trace,selected:1}},rows,[],'priority-or-scope');
+test({...entry,trace:{...entry.trace,sequence:0}},rows,[],'priority-or-scope');
+test({...entry,trace:{...entry.trace,freeHand:1}},rows,[],'no-native-known-body-opportunity');
+test({...entry,trace:{...entry.trace,choices:[b,{...c,score:4.5}]}},rows,[],'no-native-known-body-opportunity');
+test({...entry,view:{...entry.view,objects:[base,{...target,motion:'moving'}]}},rows,[],'no-native-known-body-opportunity');
+test({...entry,view:{...entry.view,objects:[base]}},rows,[],'no-native-known-body-opportunity');
+test(entry,rows.slice(0,1),[],'no-native-known-body-opportunity');
+test(entry,[r('first',1),r('first',2)],[],'no-native-known-body-opportunity');
+test(entry,[...rows,r('third-adverse',3,cue(target),'aching')],[],'no-native-known-body-opportunity');
+test(entry,[...rows,r('base',3,cue(base))],[],'preserve-known-incumbent');
+test(entry,rows,[{actor:'A',epoch:0,t:100,action:{type:'grasp',targetId:'third'}}],'no-native-known-body-opportunity');
+test({...entry,trace:{...entry.trace,choices:[b,route(target,5,{x:0,y:-120})]}},rows,[],'no-native-known-body-opportunity');
+console.log(count+' body-conditioned route safeguards passed');
