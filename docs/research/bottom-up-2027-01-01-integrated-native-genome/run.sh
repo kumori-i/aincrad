@@ -841,4 +841,26 @@ cp "$repeated/"{AUDIT-PROTOCOL.md,audit-repeated.mjs,audit-freeze.sha256} .
 sha256sum -c audit-freeze.sha256
 # Frozen repeated-source ordinary 960-second runs in progress.
 
+lineage="$integrated/material-lineage"
+mkdir "$lab/native-material-lineage"
+cd "$lab/native-material-lineage"
+mkdir fresh
+cp ../native-directed-live/fresh/*.mjs ../native-directed-live/fresh/seeded-panel.json fresh/
+ln -s ../../native-directed-live/fresh/source fresh/source
+cp "$lineage/"{PROTOCOL.md,directed-selection.json,audit-lineage.mjs,freeze.sha256} .
+cp "$lineage/lineage-run.mjs" fresh/
+sha256sum -c freeze.sha256
+# Exact prior active replay with read-only interrupted-material capture preregistered.
+
+capsule="$integrated/pending-capsule"
+mkdir "$lab/native-pending-capsule"
+cd "$lab/native-pending-capsule"
+mkdir fresh
+cp ../native-seeded-long/fresh/*.mjs ../native-seeded-long/fresh/seeded-panel.json fresh/
+ln -s ../../native-seeded-long/fresh/source fresh/source
+cp "$capsule/"{PROTOCOL.md,audit-capsule.mjs,freeze.sha256} .
+cp "$capsule/"{capsule-run.mjs,pending-capsule.mjs} fresh/
+sha256sum -c freeze.sha256
+# Read-only sample-time episode capsule replay preregistered.
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

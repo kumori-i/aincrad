@@ -143,9 +143,19 @@ raw parity hashes and all new portable module guards.
     matching tree/blade or bramble/blade forms, 138/85 qualifying
     pairs, no seeded placements.
 
-**Next**: run two frozen 960s ordinary lives sequentially and
-check actual own new-source procedure transfer opportunities.
-No source placement or food type instruction.
+26. [Interrupted material ancestry](material-lineage/PROTOCOL.md)
+    and [pending delayed bodily episodes](pending-capsule/PROTOCOL.md)
+    are frozen read-only exact replays. The first directed
+    discovery piece was released and regrasped; original native
+    chain linked bodily feedback to latest loose acquisition.
+    Preserving a verified origin and sample-time capsule
+    may improve longer-lived procedural memory without assuming
+    missing continuity.
+
+**Next**: complete two frozen 960s ordinary repeated-source lives,
+then test exact stored ancestry and delayed feedback preservation
+on already verified ordinary/active traces. No new rank or
+source placement.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 
