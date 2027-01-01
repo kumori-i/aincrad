@@ -34,7 +34,15 @@ long="$repo/docs/research/bottom-up-2026-12-31-long-life"
 anchor="$repo/docs/research/bottom-up-2026-12-31-anchor-study"
 liveAgency="$repo/docs/research/bottom-up-2026-12-31-agency-live"
 for pkg in "$here" "$anchor" "$liveAgency" "$long" "$factory" "$enriched" "$unified" "$attention" "$boundary" "$holdout" "$intention" "$relevance" "$live" "$base" "$ret" "$typed" "$reg" "$pred" "$cur" "$peer" "$inq" "$life" "$sel" "$body";do (cd "$pkg";sha256sum -c MANIFEST.sha256);done
-lab="$(mktemp -d)";trap 'rm -rf "$lab"' EXIT
+prepare_only=${AINCRAD_PREPARE_ONLY:-0}
+replay() { if [ "$prepare_only" = 1 ];then return 0;fi; "$@"; }
+if [ "$prepare_only" = 1 ];then
+ lab="${AINCRAD_LAB_DIR:?Provide an unused directory for source-only preparation}"
+ mkdir "$lab"
+ lab="$(cd "$lab" && pwd)"
+else
+ lab="$(mktemp -d)";trap 'rm -rf "$lab"' EXIT
+fi
 mkdir "$lab"/{social,native-lifetime,native-selective-feature,native-body-live}
 cd "$lab/social";cp "$base/"* .;cp "$ret/"*.mjs .
 mkdir source
@@ -140,7 +148,7 @@ sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c route-p
 cmp panel.json "$here/panel.json"
 cmp geometry-summary.json "$here/geometry-summary.json"
 
-(cd shadow;node agency-causal-run.mjs 0 unified-shadow unified 1080 shadow)
+(cd shadow;replay node agency-causal-run.mjs 0 unified-shadow unified 1080 shadow)
 mkdir "$lab/native-local-contact"
 cd "$lab/native-local-contact"
 cp "$local/"{PROTOCOL.md,local-contact-pose.mjs,guards-local-contact.mjs,freeze.sha256,NATIVE-PROTOCOL.md,native-motor.patch,native-freeze.sha256,audit-local-native.mjs} .
@@ -152,19 +160,19 @@ cp -aL ../native-agency-fresh/shadow/source native/source
 cp "$local/"{local-contact-pose.mjs,local-contact-run.mjs} native/
 patch --batch native/motor-presentation.mjs < native-motor.patch
 sha256sum -c native-freeze.sha256
-(cd native;node local-contact-run.mjs 0 unified-shadow unified 240 shadow)
-node audit-local-native.mjs
+(cd native;replay node local-contact-run.mjs 0 unified-shadow unified 240 shadow)
+replay node audit-local-native.mjs
 mkdir radial
 cp "$local/radial/"{PROTOCOL.md,radial-memory.mjs,guards-radial.mjs,audit-radial.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,freeze.sha256,audit-freeze.sha256} radial/
 cd radial
 sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 cmp own-motion-calibration.mjs "$repo/dna/experimental/own-motion-calibration.mjs"
 node guards-radial.mjs
-node audit-radial.mjs
-cmp ../native-local-contact-results.json "$local/native-local-contact-results.json"
-cmp radial-results.json "$local/radial/radial-results.json"
+replay node audit-radial.mjs
+replay cmp ../native-local-contact-results.json "$local/native-local-contact-results.json"
+replay cmp radial-results.json "$local/radial/radial-results.json"
 cd "$lab/native-agency-fresh/shadow"
-node agency-causal-run.mjs 1 unified-shadow unified 1080 shadow
+replay node agency-causal-run.mjs 1 unified-shadow unified 1080 shadow
 cd "$lab/native-local-contact"
 mkdir holdout
 cp native/*.mjs native/unified-panel.json holdout/
@@ -172,28 +180,28 @@ cp -aL native/source holdout/source
 cp "$local/local-contact-holdout-run.mjs" holdout/
 cp "$local/"{HOLDOUT-PROTOCOL.md,holdout-freeze.sha256,audit-local-holdout.mjs} .
 sha256sum -c holdout-freeze.sha256
-(cd holdout;node local-contact-holdout-run.mjs 1 unified-shadow unified 1080 shadow)
-node audit-local-holdout.mjs
+(cd holdout;replay node local-contact-holdout-run.mjs 1 unified-shadow unified 1080 shadow)
+replay node audit-local-holdout.mjs
 cd radial
-node audit-radial.mjs ../holdout/unified-unified-shadow-1.json radial-holdout-results.json
+replay node audit-radial.mjs ../holdout/unified-unified-shadow-1.json radial-holdout-results.json
 cd "$lab/native-local-contact"
 mkdir access-forecast
 cp "$local/access-forecast/"{PROTOCOL.md,access-context-memory.mjs,guards-access-context.mjs,access-code-blind.mjs,peer-cue.mjs,freeze.sha256,audit-access-context.mjs,audit-freeze.sha256} access-forecast/
 cd access-forecast
 sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 node guards-access-context.mjs
-node audit-access-context.mjs
-cmp access-context-results.json "$local/access-forecast/access-context-results.json"
-node audit-access-context.mjs ../holdout/unified-unified-shadow-1.json access-context-holdout-results.json
+replay node audit-access-context.mjs
+replay cmp access-context-results.json "$local/access-forecast/access-context-results.json"
+replay node audit-access-context.mjs ../holdout/unified-unified-shadow-1.json access-context-holdout-results.json
 cd "$lab/native-local-contact"
 mkdir prefix
 cp "$local/prefix/"{PROTOCOL.md,prefix-memory.mjs,guards-prefix.mjs,audit-prefix.mjs,radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,freeze.sha256,audit-freeze.sha256} prefix/
 cd prefix
 sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 node guards-prefix.mjs
-node audit-prefix.mjs
-sha256sum -c "$local/prefix/expected.sha256"
-node audit-prefix.mjs ../holdout/unified-unified-shadow-1.json prefix-holdout-results.json
+replay node audit-prefix.mjs
+replay sha256sum -c "$local/prefix/expected.sha256"
+replay node audit-prefix.mjs ../holdout/unified-unified-shadow-1.json prefix-holdout-results.json
 cd "$lab/native-local-contact"
 mkdir live-radial
 cp native/*.mjs native/unified-panel.json live-radial/
@@ -204,34 +212,34 @@ cp "$local/live-radial/"{native-radial-port.mjs,live-radial-run.mjs} live-radial
 cp "$local/live-radial/"{LIVE-RADIAL-PROTOCOL.md,native-radial-port.patch,audit-live-radial.mjs,live-radial-freeze.sha256,audit-radial-port-replay.mjs,radial-port-replay-freeze.sha256} .
 patch --batch live-radial/native-genome-port.mjs < native-radial-port.patch
 sha256sum -c live-radial-freeze.sha256;sha256sum -c radial-port-replay-freeze.sha256
-node audit-radial-port-replay.mjs
-cmp radial-port-replay-results.json "$local/live-radial/radial-port-replay-results.json"
-(cd live-radial;node live-radial-run.mjs 0 unified-shadow unified 240 shadow)
-node audit-live-radial.mjs
+replay node audit-radial-port-replay.mjs
+replay cmp radial-port-replay-results.json "$local/live-radial/radial-port-replay-results.json"
+(cd live-radial;replay node live-radial-run.mjs 0 unified-shadow unified 240 shadow)
+replay node audit-live-radial.mjs
 cd "$lab/native-local-contact"
 mkdir prefix-general
 cp "$local/prefix-general/"{PROTOCOL.md,CONTEXT-PROTOCOL.md,FEATURE-PROTOCOL.md,prefix-general.mjs,prefix-memory.mjs,radial-memory.mjs,own-motion-calibration.mjs,own-motion-proof.mjs,guards-prefix-general.mjs,audit-prefix-general.mjs,freeze.sha256,native-general-prefix-port.mjs,replay-general-port.mjs,audit-access-motion-context.mjs,context-freeze.sha256,audit-access-feature.mjs,feature-freeze.sha256,outcome-predictor.mjs,general-specific.mjs,feature-predictor.mjs,selective-feature.mjs} prefix-general/
 cd prefix-general
 sha256sum -c freeze.sha256;sha256sum -c context-freeze.sha256;sha256sum -c feature-freeze.sha256
 node guards-prefix-general.mjs
-node audit-prefix-general.mjs
-node replay-general-port.mjs
-node audit-access-motion-context.mjs
-node audit-access-feature.mjs
-sha256sum -c "$local/prefix-general/expected.sha256"
-node audit-prefix-general.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json
-node replay-general-port.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json general-port-holdout-results.json
-node audit-access-motion-context.mjs ../holdout/unified-unified-shadow-1.json access-motion-context-holdout-results.json general-port-holdout-results.json
-node audit-access-feature.mjs ../holdout/unified-unified-shadow-1.json access-feature-holdout-results.json general-port-holdout-results.json
+replay node audit-prefix-general.mjs
+replay node replay-general-port.mjs
+replay node audit-access-motion-context.mjs
+replay node audit-access-feature.mjs
+replay sha256sum -c "$local/prefix-general/expected.sha256"
+replay node audit-prefix-general.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json
+replay node replay-general-port.mjs ../holdout/unified-unified-shadow-1.json prefix-general-holdout-results.json general-port-holdout-results.json
+replay node audit-access-motion-context.mjs ../holdout/unified-unified-shadow-1.json access-motion-context-holdout-results.json general-port-holdout-results.json
+replay node audit-access-feature.mjs ../holdout/unified-unified-shadow-1.json access-feature-holdout-results.json general-port-holdout-results.json
 cd "$lab/native-local-contact"
-cmp native-local-holdout-results.json "$local/native-local-holdout-results.json"
-(cd radial;sha256sum -c "$local/radial/holdout-expected.sha256")
-(cd prefix;sha256sum -c "$local/prefix/holdout-expected.sha256")
-(cd access-forecast;sha256sum -c "$local/access-forecast/holdout-expected.sha256")
-(cd prefix-general;sha256sum -c "$local/prefix-general/holdout-expected.sha256")
+replay cmp native-local-holdout-results.json "$local/native-local-holdout-results.json"
+(cd radial;replay sha256sum -c "$local/radial/holdout-expected.sha256")
+(cd prefix;replay sha256sum -c "$local/prefix/holdout-expected.sha256")
+(cd access-forecast;replay sha256sum -c "$local/access-forecast/holdout-expected.sha256")
+(cd prefix-general;replay sha256sum -c "$local/prefix-general/holdout-expected.sha256")
 cmp "$local/radial/radial-memory.mjs" "$repo/dna/experimental/radial-memory.mjs"
 cmp "$local/prefix/prefix-memory.mjs" "$repo/dna/experimental/prefix-memory.mjs"
-cmp "$lab/native-local-contact/live-radial-results.json" "$local/live-radial/live-radial-results.json"
+replay cmp "$lab/native-local-contact/live-radial-results.json" "$local/live-radial/live-radial-results.json"
 
 mkdir "$lab/native-peer-anticipation"
 cd "$lab/native-peer-anticipation"
@@ -240,24 +248,24 @@ sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256
 cmp general-specific.mjs "$repo/dna/experimental/general-specific.mjs"
 cmp outcome-predictor.mjs "$repo/dna/experimental/outcome-predictor.mjs"
 node guards-peer-anticipation.mjs
-node audit-peer-anticipation.mjs 0
-node audit-peer-anticipation.mjs 1
-sha256sum -c "$social/expected.sha256"
+replay node audit-peer-anticipation.mjs 0
+replay node audit-peer-anticipation.mjs 1
+replay sha256sum -c "$social/expected.sha256"
 mkdir delayed
 cp "$social/delayed/"{PROTOCOL.md,delayed-social-memory.mjs,guards-delayed-social.mjs,peer-cue.mjs,freeze.sha256,audit-delayed-social.mjs,audit-freeze.sha256,REFUSAL-PROTOCOL.md,refusal-proof.mjs,delayed-refusal-memory.mjs,audit-delayed-refusal.mjs,guards-refusal.mjs,refusal-freeze.sha256} delayed/
 cd delayed
 sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c refusal-freeze.sha256
 node guards-delayed-social.mjs;node guards-refusal.mjs
 for i in 0 1;do
- node audit-delayed-social.mjs "$i"
- node audit-delayed-refusal.mjs "$i"
- cmp "delayed-social-$i-results.json" "$social/delayed/delayed-social-$i-results.json"
- cmp "delayed-refusal-$i-results.json" "$social/delayed/delayed-refusal-$i-results.json"
+ replay node audit-delayed-social.mjs "$i"
+ replay node audit-delayed-refusal.mjs "$i"
+ replay cmp "delayed-social-$i-results.json" "$social/delayed/delayed-social-$i-results.json"
+ replay cmp "delayed-refusal-$i-results.json" "$social/delayed/delayed-refusal-$i-results.json"
 done
 cp "$social/delayed/"{INQUIRY-PROTOCOL.md,audit-delayed-inquiry.mjs,peer-inquiry.mjs,outcome-predictor.mjs,general-specific.mjs,inquiry-freeze.sha256} .
 sha256sum -c inquiry-freeze.sha256
-node audit-delayed-inquiry.mjs
-cmp delayed-inquiry-results.json "$social/delayed/delayed-inquiry-results.json"
+replay node audit-delayed-inquiry.mjs
+replay cmp delayed-inquiry-results.json "$social/delayed/delayed-inquiry-results.json"
 cd "$lab/native-peer-anticipation"
 mkdir live-social
 cp ../native-local-contact/live-radial/*.mjs ../native-local-contact/live-radial/unified-panel.json live-social/
@@ -267,10 +275,10 @@ cp "$social/live-social/"{live-social-run.mjs,native-social-anticipation-port.mj
 cp "$social/live-social/"{LIVE-SOCIAL-PROTOCOL.md,live-social-port.patch,audit-social-port-replay.mjs,audit-live-social.mjs,live-social-freeze.sha256} .
 patch --batch live-social/native-genome-port.mjs < live-social-port.patch
 sha256sum -c live-social-freeze.sha256
-node audit-social-port-replay.mjs
-cmp social-port-replay-results.json "$social/live-social/social-port-replay-results.json"
-(cd live-social;node live-social-run.mjs 0 unified-shadow unified 240 shadow)
-node audit-live-social.mjs
+replay node audit-social-port-replay.mjs
+replay cmp social-port-replay-results.json "$social/live-social/social-port-replay-results.json"
+(cd live-social;replay node live-social-run.mjs 0 unified-shadow unified 240 shadow)
+replay node audit-live-social.mjs
 
 mkdir "$lab/native-modular-genome"
 cd "$lab/native-modular-genome"
@@ -283,9 +291,9 @@ cp -aL ../native-peer-anticipation/live-social/source native/source
 cp modular-developmental-genome.mjs native/
 patch --batch native/native-genome-port.mjs < native-modular-port.patch
 sha256sum -c native-freeze.sha256
-(cd native;node live-social-run.mjs 0 unified-shadow unified 240 shadow)
-node audit-native-modular.mjs
-cmp native-modular-results.json "$assembly/native-modular-results.json"
+(cd native;replay node live-social-run.mjs 0 unified-shadow unified 240 shadow)
+replay node audit-native-modular.mjs
+replay cmp native-modular-results.json "$assembly/native-modular-results.json"
 cmp "$assembly/modular-developmental-genome.mjs" "$repo/dna/experimental/modular-developmental-genome.mjs"
 
 mkdir "$lab/native-integrated-genome"
@@ -306,10 +314,10 @@ cp "$integrated/"{PROTOCOL.md,audit-integrated.mjs,guards-integrated-appraisal.m
 patch --batch native/native-genome-port.mjs < integrated-genome.patch
 patch --batch native/native-appraisal-port.mjs < integrated-appraisal.patch
 sha256sum -c freeze.sha256
-node guards-integrated-appraisal.mjs
-(cd native;node integrated-genome-run.mjs 0 unified-shadow unified 240 shadow)
-node audit-integrated.mjs
-cmp integrated-results.json "$integrated/integrated-results.json"
+replay node guards-integrated-appraisal.mjs
+(cd native;replay node integrated-genome-run.mjs 0 unified-shadow unified 240 shadow)
+replay node audit-integrated.mjs
+replay cmp integrated-results.json "$integrated/integrated-results.json"
 mkdir fresh
 cp native/*.mjs native/unified-panel.json fresh/
 cp -aL native/source fresh/source
@@ -320,36 +328,36 @@ cp "$integrated/"{APPRAISAL-CHOICE-PROTOCOL.md,audit-appraisal-choice.mjs,apprai
 sha256sum -c appraisal-choice-freeze.sha256;sha256sum -c social-validation-freeze.sha256
 for i in 0 1 2 3;do
  seconds=480; if [ "$i" -lt 2 ];then seconds=900;fi
- (cd fresh;node integrated-fresh-run.mjs "$i" unified-shadow fresh "$seconds" shadow)
- node audit-integrated-fresh.mjs
- node audit-appraisal-choice.mjs
- node audit-fresh-social.mjs
+ (cd fresh;replay node integrated-fresh-run.mjs "$i" unified-shadow fresh "$seconds" shadow)
+ replay node audit-integrated-fresh.mjs
+ replay node audit-appraisal-choice.mjs
+ replay node audit-fresh-social.mjs
  if [ "$i" -eq 0 ];then
-   cmp integrated-fresh-results.json "$integrated/partial/site0-integrated-results.json"
-   cmp appraisal-choice-results.json "$integrated/partial/site0-appraisal-choice-results.json"
-   cmp fresh-social-validation-results.json "$integrated/partial/site0-social-validation-results.json"
+   replay cmp integrated-fresh-results.json "$integrated/partial/site0-integrated-results.json"
+   replay cmp appraisal-choice-results.json "$integrated/partial/site0-appraisal-choice-results.json"
+   replay cmp fresh-social-validation-results.json "$integrated/partial/site0-social-validation-results.json"
  fi
  if [ "$i" -eq 1 ];then
-   cmp integrated-fresh-results.json "$integrated/partial/site1-integrated-results.json"
-   cmp appraisal-choice-results.json "$integrated/partial/site1-appraisal-choice-results.json"
-   cmp fresh-social-validation-results.json "$integrated/partial/site1-social-validation-results.json"
+   replay cmp integrated-fresh-results.json "$integrated/partial/site1-integrated-results.json"
+   replay cmp appraisal-choice-results.json "$integrated/partial/site1-appraisal-choice-results.json"
+   replay cmp fresh-social-validation-results.json "$integrated/partial/site1-social-validation-results.json"
  fi
 done
 cp "$integrated/"{select-fresh-causal.mjs,audit-selected-causal.mjs,selected-freeze.sha256} .
 cp "$integrated/integrated-selected-run.mjs" fresh/
 sha256sum -c selected-freeze.sha256
-node select-fresh-causal.mjs
-cmp integrated-fresh-results.json "$integrated/integrated-fresh-results.json"
-cmp appraisal-choice-results.json "$integrated/appraisal-choice-results.json"
-cmp fresh-social-validation-results.json "$integrated/fresh-social-validation-results.json"
-cmp fresh-causal-selection.json "$integrated/fresh-causal-selection.json"
+replay node select-fresh-causal.mjs
+replay cmp integrated-fresh-results.json "$integrated/integrated-fresh-results.json"
+replay cmp appraisal-choice-results.json "$integrated/appraisal-choice-results.json"
+replay cmp fresh-social-validation-results.json "$integrated/fresh-social-validation-results.json"
+replay cmp fresh-causal-selection.json "$integrated/fresh-causal-selection.json"
 cp "$repo/dna/experimental/context-appraisal.mjs" fresh/
 cp "$integrated/audit-context-appraisal.mjs" .
-node audit-context-appraisal.mjs
-cmp context-appraisal-results.json "$integrated/context-appraisal-results.json"
-(cd fresh;node integrated-selected-run.mjs 0 selected-active fresh 300 active)
-node audit-selected-causal.mjs
-cmp fresh-selected-causal-results.json "$integrated/fresh-selected-causal-results.json"
+replay node audit-context-appraisal.mjs
+replay cmp context-appraisal-results.json "$integrated/context-appraisal-results.json"
+(cd fresh;replay node integrated-selected-run.mjs 0 selected-active fresh 300 active)
+replay node audit-selected-causal.mjs
+replay cmp fresh-selected-causal-results.json "$integrated/fresh-selected-causal-results.json"
 
 contextLive="$integrated/context-live"
 packageFirst="$repo/docs/research/bottom-up-2027-01-01-package-first-genome"
@@ -367,27 +375,27 @@ cp "$integrated/fresh-panel.json" fresh/
 patch --batch fresh/native-genome-port.mjs < context-genome-port.patch
 sha256sum -c freeze.sha256
 node guards-context-attention.mjs
-(cd fresh;node context-live-run.mjs 3 unified-shadow fresh 240 shadow)
-node audit-live-context.mjs
-cmp live-context-results.json "$contextLive/live-context-results.json"
+(cd fresh;replay node context-live-run.mjs 3 unified-shadow fresh 240 shadow)
+replay node audit-live-context.mjs
+replay cmp live-context-results.json "$contextLive/live-context-results.json"
 cp "$contextLive/"{CAUSAL-PROTOCOL.md,audit-context-causal.mjs,causal-freeze.sha256} .
 cp "$contextLive/context-causal-run.mjs" fresh/
 sha256sum -c causal-freeze.sha256
-(cd fresh;node context-causal-run.mjs 3 context-active fresh 240 shadow)
-(cd fresh;node context-causal-run.mjs 3 attention-active fresh 240 shadow)
-node audit-context-causal.mjs
-cmp context-causal-results.json "$contextLive/context-causal-results.json"
+(cd fresh;replay node context-causal-run.mjs 3 context-active fresh 240 shadow)
+(cd fresh;replay node context-causal-run.mjs 3 attention-active fresh 240 shadow)
+replay node audit-context-causal.mjs
+replay cmp context-causal-results.json "$contextLive/context-causal-results.json"
 cp "$contextLive/audit-context-retention.mjs" .
-node audit-context-retention.mjs
-cmp context-retention-results.json "$contextLive/context-retention-results.json"
+replay node audit-context-retention.mjs
+replay cmp context-retention-results.json "$contextLive/context-retention-results.json"
 
 delayed="$integrated/delayed-opportunities"
 mkdir "$lab/native-delayed-opportunity"
 cd "$lab/native-delayed-opportunity"
 cp "$delayed/"{PROTOCOL.md,audit-delayed-opportunities.mjs,freeze.sha256} .
 sha256sum -c freeze.sha256
-node audit-delayed-opportunities.mjs
-cmp delayed-opportunities-results.json "$delayed/delayed-opportunities-results.json"
+replay node audit-delayed-opportunities.mjs
+replay cmp delayed-opportunities-results.json "$delayed/delayed-opportunities-results.json"
 
 lifetimeBoundary="$integrated/lifetime-boundary"
 mkdir "$lab/native-lifetime-boundary"
@@ -399,9 +407,9 @@ cp "$repo/dna/experimental/lifetime-history.mjs" fresh/
 cp "$lifetimeBoundary/"{PROTOCOL.md,lifetime-boundary-port.mjs,freeze.sha256,audit-boundary.mjs} .
 cp "$lifetimeBoundary/"{lifetime-boundary-port.mjs,lifetime-boundary-run.mjs} fresh/
 sha256sum -c freeze.sha256
-(cd fresh;node lifetime-boundary-run.mjs 3 unified-shadow fresh 240 shadow)
-node audit-boundary.mjs
-cmp boundary-audit-results.json "$lifetimeBoundary/boundary-audit-results.json"
+(cd fresh;replay node lifetime-boundary-run.mjs 3 unified-shadow fresh 240 shadow)
+replay node audit-boundary.mjs
+replay cmp boundary-audit-results.json "$lifetimeBoundary/boundary-audit-results.json"
 
 lifetimeContinuation="$integrated/lifetime-continuation"
 mkdir "$lab/native-lifetime-continuation"
@@ -412,25 +420,25 @@ cp -aL ../native-lifetime-boundary/fresh/source fresh/source
 cp "$lifetimeContinuation/"{PROTOCOL.md,freeze.sha256,audit-continuation.mjs} .
 cp "$lifetimeContinuation/lifetime-continuation-run.mjs" fresh/
 sha256sum -c freeze.sha256
-(cd fresh;node lifetime-continuation-run.mjs 3 unified-shadow fresh 480 shadow)
-node audit-continuation.mjs
-cmp continuation-audit-results.json "$lifetimeContinuation/continuation-audit-results.json"
+(cd fresh;replay node lifetime-continuation-run.mjs 3 unified-shadow fresh 480 shadow)
+replay node audit-continuation.mjs
+replay cmp continuation-audit-results.json "$lifetimeContinuation/continuation-audit-results.json"
 cp "$lifetimeContinuation/"{OPTIONS-PROTOCOL.md,audit-history-options.mjs,options-freeze.sha256} .
 sha256sum -c options-freeze.sha256
-node audit-history-options.mjs
-cmp history-options-results.json "$lifetimeContinuation/history-options-results.json"
-cp "$lifetimeContinuation/"{CAUSAL-PROTOCOL.md,historical-option.mjs,audit-history-causal.mjs,audit-history-option-parity.mjs,history-causal-freeze.sha256} .
+replay node audit-history-options.mjs
+replay cmp history-options-results.json "$lifetimeContinuation/history-options-results.json"
+cp "$lifetimeContinuation/"{CAUSAL-PROTOCOL.md,historical-option.mjs,audit-history-causal.mjs,audit-history-option-parity.mjs,audit-history-physical-observation.mjs,history-causal-freeze.sha256} .
 cp "$lifetimeContinuation/"{historical-option.mjs,history-causal-run.mjs} fresh/
 sha256sum -c history-causal-freeze.sha256
-node audit-history-option-parity.mjs
-cmp history-option-parity-results.json "$lifetimeContinuation/history-option-parity-results.json"
-(cd fresh;node history-causal-run.mjs 3 history-active fresh 480 shadow)
-(cd fresh;node history-causal-run.mjs 3 history-withheld fresh 480 shadow)
-node audit-history-causal.mjs
-cmp history-causal-results.json "$lifetimeContinuation/history-causal-results.json"
+replay node audit-history-option-parity.mjs
+replay cmp history-option-parity-results.json "$lifetimeContinuation/history-option-parity-results.json"
+(cd fresh;replay node history-causal-run.mjs 3 history-active fresh 480 shadow)
+(cd fresh;replay node history-causal-run.mjs 3 history-withheld fresh 480 shadow)
+replay node audit-history-causal.mjs
+replay cmp history-causal-results.json "$lifetimeContinuation/history-causal-results.json"
 cp "$lifetimeContinuation/audit-history-physical-observation.mjs" .
-node audit-history-physical-observation.mjs
-cmp history-physical-observation-results.json "$lifetimeContinuation/history-physical-observation-results.json"
+replay node audit-history-physical-observation.mjs
+replay cmp history-physical-observation-results.json "$lifetimeContinuation/history-physical-observation-results.json"
 
 admission="$integrated/admission-learning"
 mkdir "$lab/native-admission-learning"
@@ -440,8 +448,8 @@ cp "$repo/dna/experimental/admission-memory.mjs" .
 cp ../native-integrated-genome/fresh/peer-cue.mjs .
 sha256sum -c freeze.sha256
 node guards-admission-port.mjs
-node audit-admission.mjs
-cmp admission-audit-results.json "$admission/admission-audit-results.json"
+replay node audit-admission.mjs
+replay cmp admission-audit-results.json "$admission/admission-audit-results.json"
 mkdir fresh
 cp ../native-integrated-genome/fresh/*.mjs ../native-integrated-genome/fresh/fresh-panel.json fresh/
 cp -aL ../native-integrated-genome/fresh/source fresh/source
@@ -451,10 +459,10 @@ cp admission-memory.mjs native-admission-port.mjs admission-opportunity.mjs fres
 patch --batch fresh/source/src/discovery.js <admission-discovery.patch
 patch --batch fresh/source/src/controller.js <admission-controller.patch
 sha256sum -c causal-freeze.sha256
-(cd fresh;node admission-live-run.mjs 1 admission-withheld fresh 420 shadow)
-(cd fresh;node admission-live-run.mjs 1 admission-active fresh 420 shadow)
-node audit-admission-causal.mjs
-cmp admission-causal-results.json "$admission/admission-causal-results.json"
+(cd fresh;replay node admission-live-run.mjs 1 admission-withheld fresh 420 shadow)
+(cd fresh;replay node admission-live-run.mjs 1 admission-active fresh 420 shadow)
+replay node audit-admission-causal.mjs
+replay cmp admission-causal-results.json "$admission/admission-causal-results.json"
 
 motionCustody="$integrated/motion-custody"
 mkdir "$lab/native-motion-custody"
@@ -467,12 +475,12 @@ cp "$motionCustody/"{native-motion-custody.mjs,motion-custody-run.mjs} fresh/
 cp "$motionCustody/"{PROTOCOL.md,MATCHED-ADDENDUM.md,PREDICTION-PROTOCOL.md,freeze.sha256,prediction-freeze.sha256,guards-motion-custody.mjs,audit-motion-custody.mjs,audit-motion-predictor.mjs} .
 sha256sum -c freeze.sha256;sha256sum -c prediction-freeze.sha256
 node guards-motion-custody.mjs
-(cd fresh;node motion-custody-run.mjs 3 history-active fresh 480 shadow)
-(cd fresh;node motion-custody-run.mjs 3 history-withheld fresh 480 shadow)
-node audit-motion-custody.mjs
-cmp motion-custody-results.json "$motionCustody/motion-custody-results.json"
-node audit-motion-predictor.mjs
-cmp motion-prediction-results.json "$motionCustody/motion-prediction-results.json"
+(cd fresh;replay node motion-custody-run.mjs 3 history-active fresh 480 shadow)
+(cd fresh;replay node motion-custody-run.mjs 3 history-withheld fresh 480 shadow)
+replay node audit-motion-custody.mjs
+replay cmp motion-custody-results.json "$motionCustody/motion-custody-results.json"
+replay node audit-motion-predictor.mjs
+replay cmp motion-prediction-results.json "$motionCustody/motion-prediction-results.json"
 
 mixed="$integrated/mixed-ecology"
 mkdir "$lab/native-mixed-opportunity"
@@ -502,43 +510,43 @@ sha256sum -c runner-freeze.sha256
 cp "$mixed/"{MOTION-PROTOCOL.md,motion-continuity.mjs,audit-motion-continuity.mjs,motion-freeze.sha256,LOCAL-SENSE-PROTOCOL.md,local-sense-freeze.sha256,audit-local-sense.mjs,MOTION-EFFECTS-PROTOCOL.md,audit-motion-effects.mjs,effects-freeze.sha256,audit-habitat-social.mjs,audit-habitat-delayed.mjs,social-freeze.sha256} .
 cp "$mixed/local-sense-run.mjs" fresh/
 sha256sum -c motion-freeze.sha256;sha256sum -c local-sense-freeze.sha256;sha256sum -c effects-freeze.sha256;sha256sum -c social-freeze.sha256
-(cd fresh;node mixed-run.mjs 0 admission-withheld habitat 480 shadow)
-node audit-habitat.mjs;cmp habitat-results.json "$mixed/partial/habitat-site0-partial.json"
-node audit-habitat-social.mjs;cmp habitat-social-validation-results.json "$mixed/partial/site0-social-results.json"
-(cd fresh;node mixed-run.mjs 1 admission-withheld habitat 480 shadow)
-node audit-habitat.mjs;cmp habitat-results.json "$mixed/habitat-results.json"
-node audit-habitat-social.mjs;cmp habitat-social-validation-results.json "$mixed/habitat-social-validation-results.json"
-node audit-habitat-delayed.mjs;cmp habitat-delayed-opportunities-results.json "$mixed/habitat-delayed-opportunities-results.json"
-node audit-motion-continuity.mjs;cmp habitat-motion-results.json "$mixed/habitat-motion-results.json"
-node audit-motion-effects.mjs;cmp motion-effects-results.json "$mixed/motion-effects-ordinary.json"
+(cd fresh;replay node mixed-run.mjs 0 admission-withheld habitat 480 shadow)
+replay node audit-habitat.mjs;replay cmp habitat-results.json "$mixed/partial/habitat-site0-partial.json"
+replay node audit-habitat-social.mjs;replay cmp habitat-social-validation-results.json "$mixed/partial/site0-social-results.json"
+(cd fresh;replay node mixed-run.mjs 1 admission-withheld habitat 480 shadow)
+replay node audit-habitat.mjs;replay cmp habitat-results.json "$mixed/habitat-results.json"
+replay node audit-habitat-social.mjs;replay cmp habitat-social-validation-results.json "$mixed/habitat-social-validation-results.json"
+replay node audit-habitat-delayed.mjs;replay cmp habitat-delayed-opportunities-results.json "$mixed/habitat-delayed-opportunities-results.json"
+replay node audit-motion-continuity.mjs;replay cmp habitat-motion-results.json "$mixed/habitat-motion-results.json"
+replay node audit-motion-effects.mjs;replay cmp motion-effects-results.json "$mixed/motion-effects-ordinary.json"
 cp "$mixed/"{ADMISSION-HOLDOUT-PROTOCOL.md,admission-holdout-freeze.sha256,audit-habitat-admission-active.mjs} .
 cp "$mixed/habitat-admission-active-run.mjs" fresh/
 sha256sum -c admission-holdout-freeze.sha256
-(cd fresh;node habitat-admission-active-run.mjs 0 admission-active habitat 480 shadow)
-node audit-habitat-admission-active.mjs
-cmp habitat-admission-active-results.json "$mixed/habitat-admission-active-results.json"
-(cd fresh;node local-sense-run.mjs 0 admission-withheld habitat 480 shadow)
-node audit-local-sense.mjs
-cmp local-sense-results.json "$mixed/local-sense-results.json"
-node audit-motion-effects.mjs
-cmp motion-effects-results.json "$mixed/motion-effects-results.json"
+(cd fresh;replay node habitat-admission-active-run.mjs 0 admission-active habitat 480 shadow)
+replay node audit-habitat-admission-active.mjs
+replay cmp habitat-admission-active-results.json "$mixed/habitat-admission-active-results.json"
+(cd fresh;replay node local-sense-run.mjs 0 admission-withheld habitat 480 shadow)
+replay node audit-local-sense.mjs
+replay cmp local-sense-results.json "$mixed/local-sense-results.json"
+replay node audit-motion-effects.mjs
+replay cmp motion-effects-results.json "$mixed/motion-effects-results.json"
 cp "$mixed/"{ADAPTIVE-SENSE-PROTOCOL.md,adaptive-cadence.mjs,audit-adaptive-sense.mjs,adaptive-freeze.sha256,guards-adaptive-cadence.mjs} .
 cp "$mixed/local-sense-site1-run.mjs" fresh/
 sha256sum -c adaptive-freeze.sha256
-node audit-adaptive-sense.mjs
-cmp adaptive-sense-results.json "$mixed/adaptive-site0-partial.json"
+replay node audit-adaptive-sense.mjs
+replay cmp adaptive-sense-results.json "$mixed/adaptive-site0-partial.json"
 node guards-adaptive-cadence.mjs
-(cd fresh;node local-sense-site1-run.mjs 1 admission-withheld habitat 480 shadow)
-node audit-adaptive-sense.mjs
-cmp adaptive-sense-results.json "$mixed/adaptive-sense-results.json"
+(cd fresh;replay node local-sense-site1-run.mjs 1 admission-withheld habitat 480 shadow)
+replay node audit-adaptive-sense.mjs
+replay cmp adaptive-sense-results.json "$mixed/adaptive-sense-results.json"
 cp "$mixed/"{ADAPTIVE-LIVE-PROTOCOL.md,adaptive-live-freeze.sha256,audit-adaptive-live.mjs} .
 cp "$mixed/adaptive-live-run.mjs" fresh/
 cp "$repo/dna/experimental/adaptive-cadence.mjs" fresh/
 cmp adaptive-cadence.mjs fresh/adaptive-cadence.mjs
 sha256sum -c adaptive-live-freeze.sha256
-(cd fresh;node adaptive-live-run.mjs 1 admission-withheld habitat 480 shadow)
-node audit-adaptive-live.mjs
-cmp adaptive-live-results.json "$mixed/adaptive-live-results.json"
+(cd fresh;replay node adaptive-live-run.mjs 1 admission-withheld habitat 480 shadow)
+replay node audit-adaptive-live.mjs
+replay cmp adaptive-live-results.json "$mixed/adaptive-live-results.json"
 
 adaptiveUse="$integrated/adaptive-memory-use"
 mkdir "$lab/native-adaptive-use"
@@ -552,3 +560,5 @@ cp "$adaptiveUse/adaptive-memory-use-run.mjs" fresh/
 patch --batch fresh/source/src/controller.js <extra-sense-controller.patch
 sha256sum -c freeze.sha256
 # Next actual adaptive memory-use matched comparison is preregistered.
+
+if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
