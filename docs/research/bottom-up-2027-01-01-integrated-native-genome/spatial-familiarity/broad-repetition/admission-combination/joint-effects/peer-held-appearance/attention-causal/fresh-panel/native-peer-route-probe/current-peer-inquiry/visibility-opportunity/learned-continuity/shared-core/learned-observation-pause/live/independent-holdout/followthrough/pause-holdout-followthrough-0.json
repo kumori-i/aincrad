@@ -1,0 +1,307 @@
+{
+  "checks": 13,
+  "seed": 74231,
+  "authority": false,
+  "gate": {
+    "actor": "aster",
+    "at": 329.4666666666957
+  },
+  "arms": [
+    {
+      "arm": "active",
+      "events": [
+        {
+          "at": 330.75000000002785,
+          "t": 19845,
+          "begin": 19830,
+          "types": [
+            {
+              "type": "visible-source-change",
+              "source": "object:609",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "events": []
+    },
+    {
+      "arm": "general-only",
+      "events": []
+    }
+  ],
+  "extra": [
+    {
+      "at": 330.75000000002785,
+      "observed": {
+        "type": "visible-source-change",
+        "source": "object:609",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      },
+      "arms": [
+        {
+          "arm": "active",
+          "priorOwn": [
+            {
+              "target": "object:611",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.785884190580909,
+              "at": 73.0666666666638
+            },
+            {
+              "target": "object:611",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.4451331025633034,
+              "at": 92.38333333332938
+            },
+            {
+              "target": "object:611",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.686592946956381,
+              "at": 97.74999999999574
+            },
+            {
+              "target": "object:608",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.3432964734781905,
+              "at": 157.80000000001772
+            },
+            {
+              "target": "object:608",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.592144194425459,
+              "at": 163.0500000000219
+            },
+            {
+              "target": "object:608",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 3.6018414095285287,
+              "at": 173.73333333336373
+            }
+          ],
+          "laterOwn": [
+            {
+              "t": 20333,
+              "target": "object:610",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 3.238509658684876,
+              "at": 342.13333333335083,
+              "event": 278
+            },
+            {
+              "t": 24471,
+              "target": "object:609",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.0923316705744948,
+              "at": 409.9499999999558,
+              "event": 340
+            },
+            {
+              "t": 24637,
+              "target": "object:609",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.416840996533865,
+              "at": 415.0499999999512,
+              "event": 345
+            }
+          ]
+        },
+        {
+          "arm": "withheld",
+          "priorOwn": [
+            {
+              "target": "object:611",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.785884190580909,
+              "at": 73.0666666666638
+            },
+            {
+              "target": "object:611",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.4451331025633034,
+              "at": 92.38333333332938
+            },
+            {
+              "target": "object:611",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.686592946956381,
+              "at": 97.74999999999574
+            },
+            {
+              "target": "object:608",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.3432964734781905,
+              "at": 157.80000000001772
+            },
+            {
+              "target": "object:608",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.592144194425459,
+              "at": 163.0500000000219
+            },
+            {
+              "target": "object:608",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 3.6018414095285287,
+              "at": 173.73333333336373
+            }
+          ],
+          "laterOwn": [
+            {
+              "t": 23433,
+              "target": "object:610",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.416840996533865,
+              "at": 394.98333333330277,
+              "event": 323
+            },
+            {
+              "t": 23968,
+              "target": "object:265",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 3.0938535468245374,
+              "at": 402.5666666666292,
+              "event": 330
+            },
+            {
+              "t": 24858,
+              "target": "object:610",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 2.9318253875330784,
+              "at": 417.23333333328253,
+              "event": 347
+            },
+            {
+              "t": 25923,
+              "target": "object:609",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 2.896133842218102,
+              "at": 434.9499999999331,
+              "event": 371
+            }
+          ]
+        },
+        {
+          "arm": "general-only",
+          "priorOwn": [
+            {
+              "target": "object:611",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.785884190580909,
+              "at": 73.0666666666638
+            },
+            {
+              "target": "object:611",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.4451331025633034,
+              "at": 92.38333333332938
+            },
+            {
+              "target": "object:611",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.686592946956381,
+              "at": 97.74999999999574
+            },
+            {
+              "target": "object:608",
+              "motor": "grasp",
+              "effect": "observed-nondetachment",
+              "paid": 2.3432964734781905,
+              "at": 157.80000000001772
+            },
+            {
+              "target": "object:608",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.592144194425459,
+              "at": 163.0500000000219
+            },
+            {
+              "target": "object:608",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 3.6018414095285287,
+              "at": 173.73333333336373
+            }
+          ],
+          "laterOwn": [
+            {
+              "t": 23433,
+              "target": "object:610",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "paid": 4.416840996533865,
+              "at": 394.98333333330277,
+              "event": 323
+            },
+            {
+              "t": 23968,
+              "target": "object:265",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 3.0938535468245374,
+              "at": 402.5666666666292,
+              "event": 330
+            },
+            {
+              "t": 24858,
+              "target": "object:610",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 2.9318253875330784,
+              "at": 417.23333333328253,
+              "event": 347
+            },
+            {
+              "t": 25923,
+              "target": "object:609",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "paid": 2.896133842218102,
+              "at": 434.9499999999331,
+              "event": 371
+            }
+          ]
+        }
+      ],
+      "authority": false
+    }
+  ],
+  "interpretation": "additional personally witnessed cue, later associations descriptive"
+}

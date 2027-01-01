@@ -21,8 +21,8 @@ function evidence(d){
 const arms=runs.map(d=>({arm:d.pauseArm,...evidence(d)}));eq(arms[1].events,arms[2].events);
 const extra=[];for(const e of arms[0].events)for(const c of e.types){const matching=arms[1].events.some(x=>x.types.some(y=>y.type===c.type&&y.cue===c.cue&&(c.source===null||y.source===c.source)));if(matching)continue;const results=[];
  for(const r of arms){
-  const earlier=r.contacts.map(c0=>({c:c0,r:attest(s.actor,c0)})).filter(x=>x.r&&x.r.at<e.at&&x.r.cue===c.cue).map(x=>({target:x.r.target,motor:x.r.motor,kind:x.r.kind,at:x.r.at}));
-  const later=r.contacts.filter(c0=>c0.t>e.t&&c0.t<=e.t+7200).map(c0=>({c:c0,r:attest(s.actor,c0)})).filter(x=>x.r&&(x.r.target===c.source||x.r.cue===c.cue)).map(x=>({t:x.c.t,target:x.r.target,cue:x.r.cue,motor:x.r.motor,kind:x.r.kind,at:x.r.at,event:x.r.event}));
+  const earlier=r.contacts.map(c0=>({c:c0,r:attest(s.actor,c0)})).filter(x=>x.r&&x.r.at<e.at&&x.r.cue===c.cue).map(x=>({target:x.r.target,motor:x.r.motor,effect:x.r.effect,paid:x.r.paid,at:x.r.at}));
+  const later=r.contacts.filter(c0=>c0.t>e.t&&c0.t<=e.t+7200).map(c0=>({c:c0,r:attest(s.actor,c0)})).filter(x=>x.r&&(x.r.target===c.source||x.r.cue===c.cue)).map(x=>({t:x.c.t,target:x.r.target,cue:x.r.cue,motor:x.r.motor,effect:x.r.effect,paid:x.r.paid,at:x.r.at,event:x.r.event}));
   results.push({arm:r.arm,priorOwn:earlier,laterOwn:later});
  }
  extra.push({at:e.at,observed:c,arms:results,authority:false});

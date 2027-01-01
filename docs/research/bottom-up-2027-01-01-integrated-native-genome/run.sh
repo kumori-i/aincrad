@@ -3114,7 +3114,27 @@ cp "$lab/learned-pause-live-v1/fresh/"*.mjs "$lab/observation-pause-holdout-pane
 cp -aL "$lab/learned-pause-live-v1/fresh/source" source
 node --check learned-pause-holdout-run.mjs
 node --check audit-learned-pause-holdout.mjs
-# PENDING_INDEPENDENT_OBSERVATION_PAUSE_REPLAY
+(cd "$learnedPauseHoldout";sha256sum -c results.sha256)
+cd "$lab/observation-pause-holdout-v1/baseline"
+for i in 0 1;do replay node dual-observed-window-holdout-baseline-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld;done
+cd "$lab/observation-pause-holdout-v1/active"
+for i in 0 1;do
+ for arm in active withheld general-only;do
+  replay node learned-pause-holdout-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld "$arm"
+ done
+ replay node --max-old-space-size=4096 audit-learned-pause-holdout.mjs "learned-pause-holdout-result-$i.json" "observation-pause-holdout-learned-pause-active-$i.json" "observation-pause-holdout-learned-pause-withheld-$i.json" "observation-pause-holdout-learned-pause-general-only-$i.json" "$lab/observation-pause-holdout-v1/baseline/observation-pause-holdout-dual-observed-window-live-$i.json"
+ compareArchive "learned-pause-holdout-result-$i.json" "$learnedPauseHoldout/learned-pause-holdout-result-$i.json"
+done
+pauseFollow="$learnedPauseHoldout/followthrough"
+(cd "$pauseFollow";sha256sum -c followthrough-v2-freeze.sha256;sha256sum -c results.sha256)
+cp "$pauseFollow/audit-pause-holdout-followthrough.mjs" .
+node --check audit-pause-holdout-followthrough.mjs
+for i in 0 1;do
+ replay node --max-old-space-size=4096 audit-pause-holdout-followthrough.mjs "pause-holdout-followthrough-$i.json" "learned-pause-holdout-result-$i.json" "observation-pause-holdout-learned-pause-active-$i.json" "observation-pause-holdout-learned-pause-withheld-$i.json" "observation-pause-holdout-learned-pause-general-only-$i.json"
+ compareArchive "pause-holdout-followthrough-$i.json" "$pauseFollow/pause-holdout-followthrough-$i.json"
+done
+# INTERVENTION_INFORMATION_REPLAY
+
 
 peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"
 mkdir -p "$lab/peer-current-route-witness-v1/fresh"

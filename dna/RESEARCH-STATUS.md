@@ -606,3 +606,18 @@ passive perceptual .275758 and uses no external reward. Sparse
 action-specific forecasts underperform no-witness in calibration;
 no rank authority. New independent holdouts and runtime assembly
 parity underway.
+
+### Jan1 22:18 UTC: independent causal information gain from a learned pause
+Frozen74231 and74232 all eight 900s arms complete. In fresh74231
+Aster's own earlier63 observed windows and17 contact-context windows
+supported.5625 conditioned vs.230769 general prediction, changing
+actual native move into a paid5.0167s wait at329.4667s. He witnessed
+a unique physical source count decrement at330.75s, both controls
+missed it despite seeing Mira in all20 samples. First independently
+verified additional observed information, not inferred peer motor
+or new skill; later actually pulled that source and detached a
+piece but already had earlier same-appearance private skills.
+Remaining-life witness count lower and no body efficiency claim.
+74232 no gate/full parity. 9847 matched checks and19 followthrough
+checks. Independent actual wait now offers a positive own action-
+specific exposure in a separate fresh life, next verify memory.
