@@ -1,0 +1,874 @@
+{
+  "checks": 4490,
+  "results": {
+    "natural": {
+      "cutoff": 28800,
+      "counts": {
+        "unqualified-start": 80,
+        "observed-nondetachment": 80,
+        "custody-acquired": 7,
+        "material-detached": 3,
+        "unknown-outcome": 1
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "8": {
+            "fifo": {
+              "recent": 64,
+              "archived": 8,
+              "evictions": 10,
+              "overwrites": 0,
+              "dropped": 2,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 64,
+              "archived": 8,
+              "evictions": 10,
+              "overwrites": 0,
+              "dropped": 2,
+              "nonFifo": 1
+            }
+          },
+          "16": {
+            "fifo": {
+              "recent": 64,
+              "archived": 10,
+              "evictions": 10,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 64,
+              "archived": 10,
+              "evictions": 10,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          },
+          "128": {
+            "fifo": {
+              "recent": 64,
+              "archived": 10,
+              "evictions": 10,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 64,
+              "archived": 10,
+              "evictions": 10,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          }
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "8": {
+            "fifo": {
+              "recent": 64,
+              "archived": 8,
+              "evictions": 41,
+              "overwrites": 0,
+              "dropped": 33,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 64,
+              "archived": 8,
+              "evictions": 41,
+              "overwrites": 0,
+              "dropped": 33,
+              "nonFifo": 21
+            }
+          },
+          "16": {
+            "fifo": {
+              "recent": 64,
+              "archived": 16,
+              "evictions": 41,
+              "overwrites": 0,
+              "dropped": 25,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 64,
+              "archived": 16,
+              "evictions": 41,
+              "overwrites": 0,
+              "dropped": 25,
+              "nonFifo": 22
+            }
+          },
+          "128": {
+            "fifo": {
+              "recent": 64,
+              "archived": 41,
+              "evictions": 41,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            },
+            "diverse": {
+              "recent": 64,
+              "archived": 41,
+              "evictions": 41,
+              "overwrites": 0,
+              "dropped": 0,
+              "nonFifo": 0
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "8": {
+          "all": {
+            "n": 90,
+            "archiveFifo": 63,
+            "archiveDiverse": 63,
+            "differ": 28,
+            "improved": 9,
+            "degraded": 16,
+            "baseline": 0.034151454784064644,
+            "fifo": 0.01390261458754722,
+            "diverse": 0.015084118894289565
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 3,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.13487150415721846,
+              "fifo": 0.13487150415721846,
+              "diverse": 0.13487150415721846
+            },
+            "custody-acquired": {
+              "n": 7,
+              "archiveFifo": 3,
+              "archiveDiverse": 3,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.028893022418291787,
+              "fifo": 0.02781257921114136,
+              "diverse": 0.02781257921114136
+            },
+            "observed-nondetachment": {
+              "n": 80,
+              "archiveFifo": 60,
+              "archiveDiverse": 60,
+              "differ": 28,
+              "improved": 9,
+              "degraded": 16,
+              "baseline": 0.0308345657645765,
+              "fifo": 0.008149159324120072,
+              "diverse": 0.009478351669205213
+            }
+          },
+          "changed": [
+            {
+              "t": 59012,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 1,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.0028124999999999977,
+              "fifo": 0.0022222222222222214,
+              "diverse": 0.0018365472910927434
+            },
+            {
+              "t": 64934,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 1,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.0028124999999999977,
+              "fifo": 0.0022222222222222214,
+              "diverse": 0.0018365472910927434
+            },
+            {
+              "t": 66899,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 1,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.003472222222222224,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.0022222222222222214
+            },
+            {
+              "t": 67077,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 1,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.003472222222222224,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.0022222222222222214
+            },
+            {
+              "t": 67356,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 1,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.003472222222222224,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.0022222222222222214
+            },
+            {
+              "t": 69435,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 2,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.00439453125,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 76357,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 2,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.00439453125,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 76675,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 2,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.00439453125,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 76953,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 2,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.00439453125,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 77231,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.005739795918367344,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.003472222222222218
+            },
+            {
+              "t": 77710,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.007496876301541027,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.003472222222222218
+            },
+            {
+              "t": 77886,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 2,
+              "differ": true,
+              "baseline": 0.007496876301541027,
+              "fifo": 0.003472222222222224,
+              "diverse": 0.00439453125
+            },
+            {
+              "t": 79862,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.010204081632653066,
+              "fifo": 0.003472222222222224,
+              "diverse": 0.00439453125
+            },
+            {
+              "t": 80390,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.013888888888888886,
+              "fifo": 0.00439453125,
+              "diverse": 0.005739795918367344
+            },
+            {
+              "t": 80565,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.013888888888888886,
+              "fifo": 0.00439453125,
+              "diverse": 0.005739795918367344
+            },
+            {
+              "t": 86983,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.028800000000000003,
+              "fifo": 0.007496876301541027,
+              "diverse": 0.010204081632653066
+            },
+            {
+              "t": 87433,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.045000000000000005,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.013888888888888886
+            },
+            {
+              "t": 87608,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.045000000000000005,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.013888888888888886
+            },
+            {
+              "t": 93728,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.0703125,
+              "fifo": 0.013888888888888886,
+              "diverse": 0.019999999999999993
+            },
+            {
+              "t": 93902,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.0703125,
+              "fifo": 0.013888888888888886,
+              "diverse": 0.019999999999999993
+            },
+            {
+              "t": 94076,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.0703125,
+              "fifo": 0.020000000000000014,
+              "diverse": 0.019999999999999993
+            },
+            {
+              "t": 94524,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.028800000000000003,
+              "diverse": 0.04500000000000001
+            },
+            {
+              "t": 100289,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.028800000000000003,
+              "diverse": 0.04500000000000001
+            },
+            {
+              "t": 100463,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.028800000000000003,
+              "diverse": 0.04500000000000001
+            },
+            {
+              "t": 101337,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.028800000000000003,
+              "diverse": 0.04500000000000001
+            },
+            {
+              "t": 101511,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.028800000000000003,
+              "diverse": 0.04500000000000001
+            },
+            {
+              "t": 101685,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.045000000000000005,
+              "diverse": 0.04500000000000001
+            },
+            {
+              "t": 102059,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 3,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.045000000000000005,
+              "diverse": 0.04500000000000001
+            }
+          ]
+        },
+        "16": {
+          "all": {
+            "n": 90,
+            "archiveFifo": 63,
+            "archiveDiverse": 63,
+            "differ": 26,
+            "improved": 6,
+            "degraded": 20,
+            "baseline": 0.034151454784064644,
+            "fifo": 0.010868586187045608,
+            "diverse": 0.011398532782173447
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 3,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.13487150415721846,
+              "fifo": 0.13487150415721846,
+              "diverse": 0.13487150415721846
+            },
+            "custody-acquired": {
+              "n": 7,
+              "archiveFifo": 3,
+              "archiveDiverse": 3,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.028893022418291787,
+              "fifo": 0.027475823258760405,
+              "diverse": 0.027475823258760405
+            },
+            "observed-nondetachment": {
+              "n": 80,
+              "archiveFifo": 60,
+              "archiveDiverse": 60,
+              "differ": 26,
+              "improved": 6,
+              "degraded": 20,
+              "baseline": 0.0308345657645765,
+              "fifo": 0.004765343519389089,
+              "diverse": 0.005361533438907913
+            }
+          },
+          "changed": [
+            {
+              "t": 69435,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 4,
+              "differ": true,
+              "baseline": 0.00439453125,
+              "fifo": 0.0022222222222222214,
+              "diverse": 0.0018365472910927434
+            },
+            {
+              "t": 76357,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 3,
+              "diverseEvidence": 4,
+              "differ": true,
+              "baseline": 0.00439453125,
+              "fifo": 0.0022222222222222214,
+              "diverse": 0.0018365472910927434
+            },
+            {
+              "t": 77886,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 4,
+              "diverseEvidence": 4,
+              "differ": true,
+              "baseline": 0.007496876301541027,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 79862,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 5,
+              "diverseEvidence": 5,
+              "differ": true,
+              "baseline": 0.010204081632653066,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 80038,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 5,
+              "diverseEvidence": 5,
+              "differ": true,
+              "baseline": 0.010204081632653066,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 80214,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 5,
+              "diverseEvidence": 5,
+              "differ": true,
+              "baseline": 0.010204081632653066,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.002743484224965701
+            },
+            {
+              "t": 80390,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 6,
+              "diverseEvidence": 5,
+              "differ": true,
+              "baseline": 0.013888888888888886,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.003472222222222218
+            },
+            {
+              "t": 80565,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 6,
+              "diverseEvidence": 5,
+              "differ": true,
+              "baseline": 0.013888888888888886,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.003472222222222218
+            },
+            {
+              "t": 80942,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 6,
+              "diverseEvidence": 5,
+              "differ": true,
+              "baseline": 0.013888888888888886,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.003472222222222218
+            },
+            {
+              "t": 81117,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.020000000000000014,
+              "fifo": 0.0028124999999999977,
+              "diverse": 0.003472222222222218
+            },
+            {
+              "t": 86983,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.028800000000000003,
+              "fifo": 0.003472222222222224,
+              "diverse": 0.004535147392290242
+            },
+            {
+              "t": 87258,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.028800000000000003,
+              "fifo": 0.003472222222222224,
+              "diverse": 0.004535147392290242
+            },
+            {
+              "t": 87433,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.045000000000000005,
+              "fifo": 0.00439453125,
+              "diverse": 0.005739795918367344
+            },
+            {
+              "t": 87608,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.045000000000000005,
+              "fifo": 0.00439453125,
+              "diverse": 0.005739795918367344
+            },
+            {
+              "t": 87783,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.045000000000000005,
+              "fifo": 0.00439453125,
+              "diverse": 0.005739795918367344
+            },
+            {
+              "t": 93728,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 8,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.0703125,
+              "fifo": 0.00439453125,
+              "diverse": 0.0078125
+            },
+            {
+              "t": 93902,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.0703125,
+              "fifo": 0.005739795918367344,
+              "diverse": 0.0078125
+            },
+            {
+              "t": 94076,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 6,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.0703125,
+              "fifo": 0.007496876301541027,
+              "diverse": 0.0078125
+            },
+            {
+              "t": 94350,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.125,
+              "fifo": 0.007496876301541027,
+              "diverse": 0.010204081632653066
+            },
+            {
+              "t": 94524,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            },
+            {
+              "t": 100289,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            },
+            {
+              "t": 100463,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            },
+            {
+              "t": 101337,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            },
+            {
+              "t": 101511,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            },
+            {
+              "t": 101685,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            },
+            {
+              "t": 102059,
+              "actor": "mira",
+              "effect": "observed-nondetachment",
+              "fifoEvidence": 7,
+              "diverseEvidence": 6,
+              "differ": true,
+              "baseline": 0.22222222222222224,
+              "fifo": 0.010204081632653066,
+              "diverse": 0.014693877551020416
+            }
+          ]
+        },
+        "128": {
+          "all": {
+            "n": 90,
+            "archiveFifo": 63,
+            "archiveDiverse": 63,
+            "differ": 0,
+            "improved": 0,
+            "degraded": 0,
+            "baseline": 0.034151454784064644,
+            "fifo": 0.00978612392043431,
+            "diverse": 0.00978612392043431
+          },
+          "byEffect": {
+            "material-detached": {
+              "n": 3,
+              "archiveFifo": 0,
+              "archiveDiverse": 0,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.13487150415721846,
+              "fifo": 0.13487150415721846,
+              "diverse": 0.13487150415721846
+            },
+            "custody-acquired": {
+              "n": 7,
+              "archiveFifo": 3,
+              "archiveDiverse": 3,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.028893022418291787,
+              "fifo": 0.027475823258760405,
+              "diverse": 0.027475823258760405
+            },
+            "observed-nondetachment": {
+              "n": 80,
+              "archiveFifo": 60,
+              "archiveDiverse": 60,
+              "differ": 0,
+              "improved": 0,
+              "degraded": 0,
+              "baseline": 0.0308345657645765,
+              "fifo": 0.003547573469451385,
+              "diverse": 0.003547573469451385
+            }
+          },
+          "changed": []
+        }
+      }
+    }
+  }
+}

@@ -574,7 +574,13 @@ cp ../native-lifetime-boundary/fresh/{lifetime-boundary-port,lifetime-history}.m
 cp "$natural/"{PROTOCOL.md,audit-natural-life.mjs,freeze.sha256} .
 cp "$natural/natural-life-run.mjs" fresh/
 sha256sum -c freeze.sha256
-# Natural life extension preregistered; result pending.
+cp "$natural/"{DEVELOPMENT-PROTOCOL.md,audit-life-development.mjs,development-freeze.sha256} .
+sha256sum -c development-freeze.sha256
+(cd fresh;replay node natural-life-run.mjs 1 admission-withheld habitat 1920 shadow)
+replay node audit-natural-life.mjs
+replay cmp natural-life-results.json "$natural/natural-life-results.json"
+replay node audit-life-development.mjs
+replay cmp life-development-results.json "$natural/life-development-results.json"
 
 reachJudgment="$integrated/reach-judgment"
 mkdir "$lab/native-reach-judgment"
@@ -589,6 +595,10 @@ replay node audit-endpoint-reach.mjs active withheld
 replay cmp endpoint-reach-active-withheld.json "$reachJudgment/endpoint-reach-active-withheld.json"
 replay node audit-passive-reach.mjs active withheld
 replay cmp passive-reach-active-withheld.json "$reachJudgment/passive-reach-active-withheld.json"
+replay node audit-endpoint-reach.mjs natural
+replay cmp endpoint-reach-natural.json "$reachJudgment/endpoint-reach-natural.json"
+replay node audit-passive-reach.mjs natural
+replay cmp passive-reach-natural.json "$reachJudgment/passive-reach-natural.json"
 
 retentionDiversity="$integrated/retention-diversity"
 mkdir "$lab/native-retention-diversity"
@@ -599,5 +609,22 @@ sha256sum -c freeze.sha256
 node guards-retention-diversity.mjs
 replay node audit-retention-diversity.mjs active withheld
 replay cmp retention-diversity-active-withheld.json "$retentionDiversity/retention-diversity-active-withheld.json"
+replay node audit-retention-diversity.mjs natural
+replay cmp retention-diversity-natural.json "$retentionDiversity/retention-diversity-natural.json"
+
+broad="$integrated/broad-habitat"
+mkdir "$lab/native-broad-habitat"
+cd "$lab/native-broad-habitat"
+cp "$broad/"{PROTOCOL.md,select-broad-habitat.mjs,audit-broad.mjs,prior-starts.json,old-habitat-panel.json,freeze.sha256} .
+ln -s ../native-adaptive-use/fresh/source .
+ln -s ../native-adaptive-use/fresh/peer-cue.mjs .
+mkdir fresh
+cp ../native-mixed-opportunity/fresh/*.mjs fresh/
+ln -s ../../native-mixed-opportunity/fresh/source fresh/source
+sha256sum -c freeze.sha256
+node select-broad-habitat.mjs >broad-selection.log
+cmp broad-panel.json "$broad/broad-panel.json"
+cmp broad-summary.json "$broad/broad-summary.json"
+cmp broad-animal-identities.json "$broad/broad-animal-identities.json"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

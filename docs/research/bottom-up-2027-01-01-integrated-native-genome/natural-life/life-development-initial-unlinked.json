@@ -1,0 +1,780 @@
+{
+  "checks": 0,
+  "windows": [
+    {
+      "start": 0,
+      "end": 480,
+      "counts": {
+        "decision:swim": 5,
+        "decision:inspect_object": 65,
+        "decision:move": 35,
+        "decision:pull": 44,
+        "decision:strike": 57,
+        "decision:grasp": 41,
+        "decision:release": 23,
+        "decision:sample": 24,
+        "decision:catch": 31,
+        "decision:fill_flask": 4,
+        "decision:drink": 6,
+        "decision:rest": 2,
+        "physical:unknown": 68,
+        "physical:material-detached": 12,
+        "physical:observed-nondetachment": 75,
+        "physical:custody-acquired": 21,
+        "body-chain:water relief": 3,
+        "withheld:admission-reuse": 9,
+        "withheld:persistence": 1,
+        "withheld:predictive-curiosity": 7,
+        "withheld:custody-reuse": 5,
+        "withheld:detach-reuse": 1
+      },
+      "byActor": {
+        "aster": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": -6547.223345696755,
+            "y": -3657.76573135206
+          }
+        },
+        "mira": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": -6705.915987892395,
+            "y": -4076.647394439236
+          }
+        }
+      }
+    },
+    {
+      "start": 480,
+      "end": 960,
+      "counts": {
+        "decision:swim": 3,
+        "decision:move": 104,
+        "decision:inspect_object": 42,
+        "decision:strike": 31,
+        "decision:grasp": 9,
+        "decision:sample": 9,
+        "decision:pull": 7,
+        "decision:rest": 4,
+        "decision:release": 6,
+        "decision:catch": 4,
+        "decision:drink": 2,
+        "physical:unknown": 43,
+        "physical:observed-nondetachment": 34,
+        "physical:custody-acquired": 7,
+        "physical:material-detached": 3,
+        "body-chain:water relief": 7,
+        "withheld:predictive-curiosity": 1,
+        "withheld:admission-reuse": 1
+      },
+      "byActor": {
+        "aster": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": -7274.975933483235,
+            "y": -3360.01517410091
+          }
+        },
+        "mira": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": -6874.828043721036,
+            "y": -4216.283661524444
+          }
+        }
+      }
+    },
+    {
+      "start": 960,
+      "end": 1440,
+      "counts": {
+        "decision:strike": 30,
+        "decision:move": 87,
+        "decision:inspect_object": 25,
+        "decision:fill_flask": 3,
+        "decision:drink": 5,
+        "decision:rest": 6,
+        "decision:swim": 23,
+        "decision:wait": 22,
+        "physical:observed-nondetachment": 30,
+        "physical:unknown": 25,
+        "body-chain:water relief": 3
+      },
+      "byActor": {
+        "aster": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "depleted",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "awake",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": -4057.7953008593977,
+            "y": -2658.137954477171
+          }
+        },
+        "mira": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "depleted",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "awake",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": -6874.844990399944,
+            "y": -4216.283661524444
+          }
+        }
+      }
+    },
+    {
+      "start": 1440,
+      "end": 1920,
+      "counts": {
+        "decision:move": 40,
+        "decision:swim": 11,
+        "decision:inspect_object": 13,
+        "decision:strike": 16,
+        "decision:rest": 5,
+        "decision:wait": 116,
+        "decision:fill_flask": 1,
+        "decision:drink": 2,
+        "decision:sleep": 7,
+        "physical:unknown": 13,
+        "physical:observed-nondetachment": 16
+      },
+      "byActor": {
+        "aster": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "cool",
+            "energy": "depleted",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "sleepy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "awake",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": -2369.0896935282117,
+            "y": -1369.7580429593877
+          }
+        },
+        "mira": {
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "cool",
+            "energy": "depleted",
+            "stamina": "breathing hard",
+            "fatigue": "tired",
+            "sleepiness": "sleepy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "awake",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": -6874.844990399944,
+            "y": -4216.283661524444
+          }
+        }
+      }
+    }
+  ],
+  "qualifiedSamples": 33,
+  "bodyChains": [],
+  "bodyChainUnlinked": [
+    {
+      "actor": "mira",
+      "event": 17,
+      "second": 23,
+      "feedback": "feedback:11",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "mira",
+      "event": 63,
+      "second": 79,
+      "feedback": "feedback:15",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 137,
+      "second": 141,
+      "feedback": "feedback:23",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 153,
+      "second": 155,
+      "feedback": "feedback:24",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "mira",
+      "event": 194,
+      "second": 198,
+      "feedback": "feedback:21",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 202,
+      "second": 204,
+      "feedback": "feedback:25",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 214,
+      "second": 222,
+      "feedback": "feedback:26",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 64,
+      "second": 66,
+      "feedback": "feedback:27",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "mira",
+      "event": 309,
+      "second": 313,
+      "feedback": "feedback:24",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "mira",
+      "event": 442,
+      "second": 444,
+      "feedback": "feedback:28",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 450,
+      "second": 452,
+      "feedback": "feedback:43",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "aster",
+      "event": 470,
+      "second": 479,
+      "feedback": "feedback:45",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    },
+    {
+      "actor": "mira",
+      "event": 536,
+      "second": 538,
+      "feedback": "feedback:35",
+      "acquisition": true,
+      "sample": true,
+      "feedbackMatch": false
+    }
+  ],
+  "actorStats": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "earlierSameEpochCertified": 58,
+      "earlierRetainedNativeExperiments": 51,
+      "finalObservationCount": 28,
+      "finalExperiments": 168,
+      "finalEffects": 20,
+      "finalTechniques": 0,
+      "finalArchive": {
+        "recent": 64,
+        "archived": 10,
+        "evictions": 10,
+        "overwrites": 0,
+        "dropped": 0
+      },
+      "bodyChains": 0,
+      "bodyReuse": [],
+      "physicalTransfers": [
+        {
+          "t": 4556,
+          "event": 60,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:725",
+          "prior": 21
+        },
+        {
+          "t": 5071,
+          "event": 64,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:722",
+          "prior": 21
+        },
+        {
+          "t": 5788,
+          "event": 74,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:727",
+          "prior": 21
+        },
+        {
+          "t": 9013,
+          "event": 113,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:609",
+          "prior": 10
+        },
+        {
+          "t": 10310,
+          "event": 125,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:609",
+          "prior": 10
+        },
+        {
+          "t": 11140,
+          "event": 135,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:726",
+          "prior": 21
+        },
+        {
+          "t": 11317,
+          "event": 137,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:729",
+          "prior": 21
+        },
+        {
+          "t": 12631,
+          "event": 153,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:728",
+          "prior": 21
+        },
+        {
+          "t": 15134,
+          "event": 184,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:607",
+          "prior": 10
+        },
+        {
+          "t": 16553,
+          "event": 202,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:732",
+          "prior": 21
+        },
+        {
+          "t": 17484,
+          "event": 214,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:607",
+          "prior": 10
+        },
+        {
+          "t": 20347,
+          "event": 254,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:729",
+          "prior": 21
+        },
+        {
+          "t": 21597,
+          "event": 268,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:734",
+          "prior": 21
+        },
+        {
+          "t": 23396,
+          "event": 300,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:730",
+          "prior": 21
+        },
+        {
+          "t": 24354,
+          "event": 314,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:723",
+          "prior": 21
+        },
+        {
+          "t": 35584,
+          "event": 424,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:139",
+          "prior": 10
+        },
+        {
+          "t": 41577,
+          "event": 450,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:737",
+          "prior": 21
+        },
+        {
+          "t": 42364,
+          "event": 460,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:139",
+          "prior": 10
+        },
+        {
+          "t": 43282,
+          "event": 470,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:139",
+          "prior": 10
+        },
+        {
+          "t": 46306,
+          "event": 514,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:739",
+          "prior": 21
+        },
+        {
+          "t": 46796,
+          "event": 523,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:739",
+          "prior": 21
+        },
+        {
+          "t": 47437,
+          "event": 532,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:740",
+          "prior": 21
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "earlierSameEpochCertified": 50,
+      "earlierRetainedNativeExperiments": 3,
+      "finalObservationCount": 24,
+      "finalExperiments": 168,
+      "finalEffects": 13,
+      "finalTechniques": 0,
+      "finalArchive": {
+        "recent": 64,
+        "archived": 41,
+        "evictions": 41,
+        "overwrites": 0,
+        "dropped": 0
+      },
+      "bodyChains": 0,
+      "bodyReuse": [],
+      "physicalTransfers": [
+        {
+          "t": 2665,
+          "event": 32,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:608",
+          "prior": 8
+        },
+        {
+          "t": 6776,
+          "event": 102,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:723",
+          "prior": 61
+        },
+        {
+          "t": 9956,
+          "event": 140,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:728",
+          "prior": 61
+        },
+        {
+          "t": 12322,
+          "event": 166,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:726",
+          "prior": 61
+        },
+        {
+          "t": 13716,
+          "event": 192,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:726",
+          "prior": 61
+        },
+        {
+          "t": 13893,
+          "event": 194,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:609",
+          "prior": 8
+        },
+        {
+          "t": 14656,
+          "event": 202,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:730",
+          "prior": 61
+        },
+        {
+          "t": 18478,
+          "event": 268,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:731",
+          "prior": 61
+        },
+        {
+          "t": 19660,
+          "event": 280,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:727",
+          "prior": 61
+        },
+        {
+          "t": 20963,
+          "event": 299,
+          "effect": "material-detached",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "motor": "pull",
+          "target": "object:608",
+          "prior": 8
+        },
+        {
+          "t": 21996,
+          "event": 309,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:735",
+          "prior": 61
+        },
+        {
+          "t": 34813,
+          "event": 442,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:724",
+          "prior": 102
+        },
+        {
+          "t": 37957,
+          "event": 494,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:724",
+          "prior": 102
+        },
+        {
+          "t": 44616,
+          "event": 536,
+          "effect": "custody-acquired",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "target": "object:725",
+          "prior": 61
+        }
+      ]
+    }
+  ]
+}

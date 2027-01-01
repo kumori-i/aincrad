@@ -1,0 +1,89 @@
+{
+  "checks": 806,
+  "results": {
+    "natural": {
+      "cutoff": 28800,
+      "counts": {
+        "within": 132,
+        "still:within": 132,
+        "scored": 132
+      },
+      "reasons": {
+        "geometry-or-held-start": 39
+      },
+      "all": {
+        "n": 132,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.009620447467835887,
+          "motion": 0.00041527727807168956,
+          "context": 0.0010735911459122413
+        },
+        "meanForecast": {
+          "uniform": 0.5,
+          "general": 0.09788828455495101,
+          "motion": 0.020238835379949065,
+          "context": 0.014575943168536729
+        }
+      },
+      "outside": {
+        "n": 0,
+        "score": {
+          "uniform": null,
+          "general": null,
+          "motion": null,
+          "context": null
+        },
+        "meanForecast": {
+          "uniform": null,
+          "general": null,
+          "motion": null,
+          "context": null
+        }
+      },
+      "within": {
+        "n": 132,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.009620447467835887,
+          "motion": 0.00041527727807168956,
+          "context": 0.0010735911459122413
+        },
+        "meanForecast": {
+          "uniform": 0.5,
+          "general": 0.09788828455495101,
+          "motion": 0.020238835379949065,
+          "context": 0.014575943168536729
+        }
+      },
+      "withPrior": {
+        "n": 132,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.009620447467835887,
+          "motion": 0.00041527727807168956,
+          "context": 0.0010735911459122413
+        },
+        "meanForecast": {
+          "uniform": 0.5,
+          "general": 0.09788828455495101,
+          "motion": 0.020238835379949065,
+          "context": 0.014575943168536729
+        }
+      },
+      "losses": [],
+      "stats": {
+        "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}": {
+          "records": 57,
+          "evictions": 0,
+          "lastSequence": 514
+        },
+        "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}": {
+          "records": 70,
+          "evictions": 0,
+          "lastSequence": 219
+        }
+      }
+    }
+  }
+}

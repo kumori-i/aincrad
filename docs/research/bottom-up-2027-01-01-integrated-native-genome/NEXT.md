@@ -55,12 +55,27 @@ final output; new targeted guards passed after reconnect.
    trajectories had no use of archive evidence; native benefit
    remains unverified.
 
-**Next**: evaluate both frozen diagnostics on later observations.
-Do not learn from hidden refusal labels or relabel absent outcomes
-as failure. In parallel, the fixed
-[natural lifetime extension](natural-life/PROTOCOL.md) tests
-an unchanged ordinary trajectory through 1920 seconds, with
-the full 480-second prefix required to match. All ranks withheld.
+9. [Natural 1920s life](natural-life/RESULT.md): first 480s
+   exactly reproduced on 26 fields; 633 later decisions,
+   171 contacts and 13 confirmed sampled bodily-feedback
+   chains across the full run. Both ended urgent with hunger.
+   Four carcasses existed globally but neither was seen in
+   later menus. No natural lifecycle transitions.
+10. [Retention temporal holdout](retention-diversity/NATURAL-RESULT.md)
+    existing archive reduced later prediction error by 71.34%
+    on 90 certified outcomes, mostly nondetachment. Diversity
+    eviction underperformed FIFO at both stress caps; retain
+    FIFO. [Endpoint reach](reach-judgment/NATURAL-RESULT.md)
+    had no additional moving endpoint losses or defer gate.
+11. [Broader habitat geometry](broad-habitat/SELECTION-RESULT.md)
+    found zero qualifying pairs with the predeclared two plant
+    forms, animal visibility and water outside reach criteria.
+
+**Next**: examine independently generated ecological world seeds,
+geometry only and no resource/behavior staging. This addresses
+the lack of opportunities while preserving agent independence.
+Retain the successful archive mechanism. Do not promote
+diversity or endpoint-rank proposals from unbalanced outcomes.
 
 Other important directions: actual old motion-qualified
 receipt integration when sufficient independent future
