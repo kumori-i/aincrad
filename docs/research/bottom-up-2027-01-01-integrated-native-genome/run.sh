@@ -1754,4 +1754,20 @@ node test-own-purpose-progress.mjs
 replay node audit-own-purpose-progress.mjs "$lab/route-choice-v1/fresh/prepared-holdout-route-choice-shadow-0.json" purpose-progress-audit.json
 replay cmp purpose-progress-audit.json "$purposeProgress/purpose-progress-audit.json"
 
+purposeOpportunity="$integrated/purpose-opportunity"
+mkdir -p "$lab/purpose-opportunity-v1/fresh"
+cd "$lab/purpose-opportunity-v1/fresh"
+cp "$lab/route-choice-v1/fresh/"*.mjs "$lab/route-choice-v1/fresh/"*panel.json .
+cp -aL "$lab/route-choice-v1/fresh/source" source
+cp "$purposeOpportunity/"*.mjs "$purposeOpportunity/"*.patch "$purposeOpportunity/"*.sha256 .
+sha256sum -c purpose-opportunity-freeze.sha256
+sha256sum -c purpose-opportunity-audit-freeze.sha256
+sha256sum -c purpose-opportunity-before.sha256
+patch --batch --fuzz=0 -p0 < purpose-opportunity-host.patch
+sha256sum -c purpose-opportunity-after.sha256
+(cd "$purposeOpportunity";sha256sum -c results.sha256)
+replay node purpose-opportunity-run.mjs 0 admission-withheld prepared-holdout 1440 shadow on active shadow shadow
+replay node audit-purpose-opportunity.mjs prepared-holdout-purpose-opportunity-0.json "$lab/route-choice-v1/fresh/prepared-holdout-route-choice-shadow-0.json" "$lab/purpose-progress-v1/purpose-progress-audit.json" purpose-opportunity-results.json
+replay cmp purpose-opportunity-results.json "$purposeOpportunity/purpose-opportunity-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

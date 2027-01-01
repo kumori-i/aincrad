@@ -901,3 +901,17 @@ feature while preserving existing care priorities.
 later ordinary route attempts still improved distance after earlier own
 purpose stagnation signals. Do not suppress legitimate local progress.
 A native perceived competing-option audit is in progress.
+
+## Jan 1 12:38 UTC: actual competing opportunities
+
+[Native prospectively sensed alternatives](purpose-opportunity/RESULT.md)
+exact 45 fields and 1,979 receipt/menu checks; twenty actual purpose signals,
+twelve safe, zero supported or unexplored within-reach options. Five had
+visible stationary features beyond reach, five moving features, two neither.
+Do not call that a valid alternative or tell either agent a food category.
+Next probe genuinely reachable **already visible** other opportunities under
+the native remembered-route budget or a richer naturally generated habitat,
+and compare independent bounded inquiry to preserving the incumbent.
+Concurrent long matched thermal-intention experiment is testing whether a
+learned sensory association can guide an actual return and sustained own
+physical relief; separate from this null.

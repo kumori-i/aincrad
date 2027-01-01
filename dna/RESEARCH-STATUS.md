@@ -316,3 +316,10 @@ an experimental opt-in module, the physical roof is a research host only.
 20 own prospectively flagged purpose stagnation signals, 11 next attempts
 still made meaningful progress. Preserve this as a diagnostic and require a
 genuine competing opportunity rather than force abandonment.
+
+[Native opportunity audit](../docs/research/bottom-up-2027-01-01-integrated-native-genome/purpose-opportunity/RESULT.md):
+12 safe stagnation signals but zero genuine within-reach competing options.
+Visible farther stationary and moving features provide possible future
+approach experiments, not known feasible or nourishing targets. No
+automatic source abandonment or gate relaxation. 45 exact earlier fields
+and 1,979 independent checks.

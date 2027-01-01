@@ -1,0 +1,2047 @@
+{
+  "checks": 1979,
+  "exactFields": 45,
+  "prefixHash": "dc63f3ea2197c23aac23bb950b44ae2d860aa38428ef677c5baec96adb545f65",
+  "actualSignals": 20,
+  "bodyEligible": 12,
+  "eligibleWithSupportedLocal": 0,
+  "eligibleWithUntriedLocal": 0,
+  "out": [
+    {
+      "actor": "aster",
+      "t": 45778,
+      "at": 762.9666666663014,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 492,
+          "endedAt": 648.5666666664055,
+          "paid": 12.016666666655738,
+          "closing": 20.993507829605733,
+          "waypoint": {
+            "x": -9040,
+            "y": -5520
+          }
+        },
+        {
+          "event": 494,
+          "endedAt": 661.2499999997273,
+          "paid": 12.016666666655738,
+          "closing": 18.544729596253546,
+          "waypoint": {
+            "x": -9040,
+            "y": -5520
+          }
+        },
+        {
+          "event": 497,
+          "endedAt": 673.9333333330491,
+          "paid": 12.016666666655738,
+          "closing": 130.88720897000167,
+          "waypoint": {
+            "x": -9040,
+            "y": -5520
+          }
+        },
+        {
+          "event": 500,
+          "endedAt": 686.6166666663709,
+          "paid": 12.016666666655738,
+          "closing": 18.576616197144176,
+          "waypoint": {
+            "x": -9120,
+            "y": -5600
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 542,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 827.7236192503908
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 48061,
+      "at": 801.0166666662668,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 492,
+          "endedAt": 648.5666666664055,
+          "paid": 12.016666666655738,
+          "closing": 20.993507829605733,
+          "waypoint": {
+            "x": -9040,
+            "y": -5520
+          }
+        },
+        {
+          "event": 494,
+          "endedAt": 661.2499999997273,
+          "paid": 12.016666666655738,
+          "closing": 18.544729596253546,
+          "waypoint": {
+            "x": -9040,
+            "y": -5520
+          }
+        },
+        {
+          "event": 497,
+          "endedAt": 673.9333333330491,
+          "paid": 12.016666666655738,
+          "closing": 130.88720897000167,
+          "waypoint": {
+            "x": -9040,
+            "y": -5520
+          }
+        },
+        {
+          "event": 500,
+          "endedAt": 686.6166666663709,
+          "paid": 12.016666666655738,
+          "closing": 18.576616197144176,
+          "waypoint": {
+            "x": -9120,
+            "y": -5600
+          }
+        },
+        {
+          "event": 542,
+          "endedAt": 774.9833333329572,
+          "paid": 12.016666666655738,
+          "closing": 827.7236192503908,
+          "waypoint": {
+            "x": -7680,
+            "y": -4640
+          }
+        },
+        {
+          "event": 545,
+          "endedAt": 787.666666666279,
+          "paid": 12.016666666655738,
+          "closing": 229.46123766032042,
+          "waypoint": {
+            "x": -8320,
+            "y": -5200
+          }
+        },
+        {
+          "event": 548,
+          "endedAt": 800.3499999996008,
+          "paid": 12.016666666655738,
+          "closing": 18.50726477007447,
+          "waypoint": {
+            "x": -8640,
+            "y": -5120
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 550,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 131.05845662644674
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 54925,
+      "at": 915.4166666661628,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 542,
+          "endedAt": 774.9833333329572,
+          "paid": 12.016666666655738,
+          "closing": 827.7236192503908,
+          "waypoint": {
+            "x": -7680,
+            "y": -4640
+          }
+        },
+        {
+          "event": 545,
+          "endedAt": 787.666666666279,
+          "paid": 12.016666666655738,
+          "closing": 229.46123766032042,
+          "waypoint": {
+            "x": -8320,
+            "y": -5200
+          }
+        },
+        {
+          "event": 548,
+          "endedAt": 800.3499999996008,
+          "paid": 12.016666666655738,
+          "closing": 18.50726477007447,
+          "waypoint": {
+            "x": -8640,
+            "y": -5120
+          }
+        },
+        {
+          "event": 550,
+          "endedAt": 813.0333333329226,
+          "paid": 12.016666666655738,
+          "closing": 131.05845662644674,
+          "waypoint": {
+            "x": -8640,
+            "y": -5120
+          }
+        },
+        {
+          "event": 562,
+          "endedAt": 902.0666666661749,
+          "paid": 12.016666666655738,
+          "closing": 44.63790982884484,
+          "waypoint": {
+            "x": -7520,
+            "y": -4800
+          }
+        },
+        {
+          "event": 565,
+          "endedAt": 914.7499999994967,
+          "paid": 12.016666666655738,
+          "closing": 17.98948155804146,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [
+        {
+          "id": "object:148",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "distance": 354.738391979911
+        },
+        {
+          "id": "object:598",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "distance": 376.4534601096261
+        }
+      ],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 567,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 822.5346612846947
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 58550,
+      "at": 975.8333333327745,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 606,
+          "endedAt": 871.7999999995358,
+          "paid": 12.016666666655738,
+          "closing": 48.22669080450373,
+          "waypoint": {
+            "x": -8480,
+            "y": -4880
+          }
+        },
+        {
+          "event": 645,
+          "endedAt": 962.4833333327866,
+          "paid": 12.016666666655738,
+          "closing": 5.705355900463019,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 647,
+          "endedAt": 975.1666666661084,
+          "paid": 12.016666666655738,
+          "closing": 18.183971833962005,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [
+        {
+          "id": "object:148",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "distance": 325.7718167982048
+        },
+        {
+          "id": "object:598",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "distance": 348.88031877223574
+        }
+      ],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 649,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 127.89049780064397
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 61749,
+      "at": 1029.1499999993928,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 562,
+          "endedAt": 902.0666666661749,
+          "paid": 12.016666666655738,
+          "closing": 44.63790982884484,
+          "waypoint": {
+            "x": -7520,
+            "y": -4800
+          }
+        },
+        {
+          "event": 565,
+          "endedAt": 914.7499999994967,
+          "paid": 12.016666666655738,
+          "closing": 17.98948155804146,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 567,
+          "endedAt": 927.4333333328185,
+          "paid": 12.016666666655738,
+          "closing": 822.5346612846947,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 569,
+          "endedAt": 940.1166666661403,
+          "paid": 12.016666666655738,
+          "closing": 285.5445447732168,
+          "waypoint": {
+            "x": -8320,
+            "y": -5120
+          }
+        },
+        {
+          "event": 571,
+          "endedAt": 952.7999999994621,
+          "paid": 12.016666666655738,
+          "closing": 18.400762048565184,
+          "waypoint": {
+            "x": -8640,
+            "y": -5120
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [
+        {
+          "id": "object:148",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "distance": 378.9383348394927
+        }
+      ],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 581,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 71.21204191937477
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 64613,
+      "at": 1076.8833333326827,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 645,
+          "endedAt": 962.4833333327866,
+          "paid": 12.016666666655738,
+          "closing": 5.705355900463019,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 647,
+          "endedAt": 975.1666666661084,
+          "paid": 12.016666666655738,
+          "closing": 18.183971833962005,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 649,
+          "endedAt": 987.8499999994302,
+          "paid": 12.016666666655738,
+          "closing": 127.89049780064397,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 652,
+          "endedAt": 1000.533333332752,
+          "paid": 12.016666666655738,
+          "closing": 18.19604017315214,
+          "waypoint": {
+            "x": -7680,
+            "y": -4560
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 129.62631503214521
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 691,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 53.66524501613003
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 66135,
+      "at": 1102.2499999993263,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 645,
+          "endedAt": 962.4833333327866,
+          "paid": 12.016666666655738,
+          "closing": 5.705355900463019,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 647,
+          "endedAt": 975.1666666661084,
+          "paid": 12.016666666655738,
+          "closing": 18.183971833962005,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 649,
+          "endedAt": 987.8499999994302,
+          "paid": 12.016666666655738,
+          "closing": 127.89049780064397,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 652,
+          "endedAt": 1000.533333332752,
+          "paid": 12.016666666655738,
+          "closing": 18.19604017315214,
+          "waypoint": {
+            "x": -7680,
+            "y": -4560
+          }
+        },
+        {
+          "event": 691,
+          "endedAt": 1088.8999999993384,
+          "paid": 12.016666666655738,
+          "closing": 53.66524501613003,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 693,
+          "endedAt": 1101.5833333326602,
+          "paid": 12.016666666655738,
+          "closing": 17.533894782586685,
+          "waypoint": {
+            "x": -6480,
+            "y": -4160
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 109.87008894756586
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 696,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 823.2166662786954
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 70337,
+      "at": 1172.283333332596,
+      "matched": true,
+      "body": {
+        "hunger": "peckish",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 581,
+          "endedAt": 1041.1666666660485,
+          "paid": 12.016666666655738,
+          "closing": 71.21204191937477,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 584,
+          "endedAt": 1053.8499999993703,
+          "paid": 12.016666666655738,
+          "closing": 17.968266018511713,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 587,
+          "endedAt": 1066.533333332692,
+          "paid": 12.016666666655738,
+          "closing": 822.5346116620876,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 602,
+          "endedAt": 1083.2499999993436,
+          "paid": 12.016666666655738,
+          "closing": 172.1269393773905,
+          "waypoint": {
+            "x": -8400,
+            "y": -4800
+          }
+        },
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [
+        {
+          "id": "object:148",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "distance": 325.71343327840725
+        },
+        {
+          "id": "object:598",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "distance": 348.8218287570906
+        }
+      ],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 617,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 17.93876243361501
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 71098,
+      "at": 1184.9666666659177,
+      "matched": true,
+      "body": {
+        "hunger": "peckish",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 581,
+          "endedAt": 1041.1666666660485,
+          "paid": 12.016666666655738,
+          "closing": 71.21204191937477,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 584,
+          "endedAt": 1053.8499999993703,
+          "paid": 12.016666666655738,
+          "closing": 17.968266018511713,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 587,
+          "endedAt": 1066.533333332692,
+          "paid": 12.016666666655738,
+          "closing": 822.5346116620876,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 602,
+          "endedAt": 1083.2499999993436,
+          "paid": 12.016666666655738,
+          "closing": 172.1269393773905,
+          "waypoint": {
+            "x": -8400,
+            "y": -4800
+          }
+        },
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [
+        {
+          "id": "object:148",
+          "cue": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]",
+          "distance": 325.7520289868916
+        },
+        {
+          "id": "object:598",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "distance": 348.8604928180381
+        }
+      ],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 619,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 127.8733620824787
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 73039,
+      "at": 1217.3166666658883,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 691,
+          "endedAt": 1088.8999999993384,
+          "paid": 12.016666666655738,
+          "closing": 53.66524501613003,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 693,
+          "endedAt": 1101.5833333326602,
+          "paid": 12.016666666655738,
+          "closing": 17.533894782586685,
+          "waypoint": {
+            "x": -6480,
+            "y": -4160
+          }
+        },
+        {
+          "event": 696,
+          "endedAt": 1114.266666665982,
+          "paid": 12.016666666655738,
+          "closing": 823.2166662786954,
+          "waypoint": {
+            "x": -6480,
+            "y": -4160
+          }
+        },
+        {
+          "event": 699,
+          "endedAt": 1126.9499999993038,
+          "paid": 12.016666666655738,
+          "closing": 103.22347585624811,
+          "waypoint": {
+            "x": -7200,
+            "y": -4560
+          }
+        },
+        {
+          "event": 718,
+          "endedAt": 1216.6499999992222,
+          "paid": 12.016666666655738,
+          "closing": -6.328148022105779,
+          "waypoint": {
+            "x": -6400,
+            "y": -4160
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 222.3936607542715
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 722,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 17.868244299379512
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 73800,
+      "at": 1229.99999999921,
+      "matched": true,
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 691,
+          "endedAt": 1088.8999999993384,
+          "paid": 12.016666666655738,
+          "closing": 53.66524501613003,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 693,
+          "endedAt": 1101.5833333326602,
+          "paid": 12.016666666655738,
+          "closing": 17.533894782586685,
+          "waypoint": {
+            "x": -6480,
+            "y": -4160
+          }
+        },
+        {
+          "event": 696,
+          "endedAt": 1114.266666665982,
+          "paid": 12.016666666655738,
+          "closing": 823.2166662786954,
+          "waypoint": {
+            "x": -6480,
+            "y": -4160
+          }
+        },
+        {
+          "event": 699,
+          "endedAt": 1126.9499999993038,
+          "paid": 12.016666666655738,
+          "closing": 103.22347585624811,
+          "waypoint": {
+            "x": -7200,
+            "y": -4560
+          }
+        },
+        {
+          "event": 718,
+          "endedAt": 1216.6499999992222,
+          "paid": 12.016666666655738,
+          "closing": -6.328148022105779,
+          "waypoint": {
+            "x": -6400,
+            "y": -4160
+          }
+        },
+        {
+          "event": 722,
+          "endedAt": 1229.333333332544,
+          "paid": 12.016666666655738,
+          "closing": 17.868244299379512,
+          "waypoint": {
+            "x": -6320,
+            "y": -4240
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 225.40381307257076
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 725,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 125.4198991903827
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 77161,
+      "at": 1286.0166666658258,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": true,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 128.9890697009323
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 657,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 46.38761697261907
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 78833,
+      "at": 1313.8833333324671,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 248.71732403089305
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 666,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 18.631918294599927
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 79594,
+      "at": 1326.566666665789,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 247.71713049554546
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 668,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 17.83046164020834
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 80435,
+      "at": 1340.5833333324429,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 668,
+          "endedAt": 1338.5833333324447,
+          "paid": 12.016666666655738,
+          "closing": 17.83046164020834,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 285.16020694968125
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 677,
+        "code": "ROUTE_BLOCKED",
+        "paid": 1.833333333331666,
+        "actualClosing": -48.87494118870109
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 80585,
+      "at": 1343.0833333324406,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 668,
+          "endedAt": 1338.5833333324447,
+          "paid": 12.016666666655738,
+          "closing": 17.83046164020834,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [
+        {
+          "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+          "distance": 352.2592497195381
+        }
+      ],
+      "postChoiceOnly": {
+        "event": 680,
+        "code": "ROUTE_BLOCKED",
+        "paid": 1.833333333331666,
+        "actualClosing": -49.17801500086807
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 80735,
+      "at": 1345.5833333324383,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 615,
+          "endedAt": 1171.6166666659299,
+          "paid": 12.016666666655738,
+          "closing": -18.047634656840273,
+          "waypoint": {
+            "x": -7520,
+            "y": -4720
+          }
+        },
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 668,
+          "endedAt": 1338.5833333324447,
+          "paid": 12.016666666655738,
+          "closing": 17.83046164020834,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 686,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": -31.852048704591652
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 81496,
+      "at": 1358.26666666576,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 617,
+          "endedAt": 1184.2999999992517,
+          "paid": 12.016666666655738,
+          "closing": 17.93876243361501,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 668,
+          "endedAt": 1338.5833333324447,
+          "paid": 12.016666666655738,
+          "closing": 17.83046164020834,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 686,
+          "endedAt": 1357.599999999094,
+          "paid": 12.016666666655738,
+          "closing": -31.852048704591652,
+          "waypoint": {
+            "x": -6320,
+            "y": -3600
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 688,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 15.937209922221882
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 82257,
+      "at": 1370.949999999082,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 668,
+          "endedAt": 1338.5833333324447,
+          "paid": 12.016666666655738,
+          "closing": 17.83046164020834,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 686,
+          "endedAt": 1357.599999999094,
+          "paid": 12.016666666655738,
+          "closing": -31.852048704591652,
+          "waypoint": {
+            "x": -6320,
+            "y": -3600
+          }
+        },
+        {
+          "event": 688,
+          "endedAt": 1370.2833333324159,
+          "paid": 12.016666666655738,
+          "closing": 15.937209922221882,
+          "waypoint": {
+            "x": -6240,
+            "y": -3600
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 690,
+        "code": "ACTION_TIMEOUT",
+        "paid": 5.08333333332871,
+        "actualClosing": 12.587140547947456
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 82602,
+      "at": 1376.6999999990767,
+      "matched": true,
+      "body": {
+        "hunger": "hungry",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "depleted",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "bodyEligible": false,
+      "actualPaidPurposeEvidence": [
+        {
+          "event": 619,
+          "endedAt": 1196.9833333325735,
+          "paid": 12.016666666655738,
+          "closing": 127.8733620824787,
+          "waypoint": {
+            "x": -7520,
+            "y": -4640
+          }
+        },
+        {
+          "event": 622,
+          "endedAt": 1209.6666666658953,
+          "paid": 12.016666666655738,
+          "closing": 18.196025801069027,
+          "waypoint": {
+            "x": -7600,
+            "y": -4720
+          }
+        },
+        {
+          "event": 657,
+          "endedAt": 1298.0333333324816,
+          "paid": 12.016666666655738,
+          "closing": 46.38761697261907,
+          "waypoint": {
+            "x": -6400,
+            "y": -4240
+          }
+        },
+        {
+          "event": 663,
+          "endedAt": 1313.216666665801,
+          "paid": 12.016666666655738,
+          "closing": -47.521501589862964,
+          "waypoint": {
+            "x": -6480,
+            "y": -3760
+          }
+        },
+        {
+          "event": 666,
+          "endedAt": 1325.8999999991229,
+          "paid": 12.016666666655738,
+          "closing": 18.631918294599927,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 668,
+          "endedAt": 1338.5833333324447,
+          "paid": 12.016666666655738,
+          "closing": 17.83046164020834,
+          "waypoint": {
+            "x": -6400,
+            "y": -3760
+          }
+        },
+        {
+          "event": 686,
+          "endedAt": 1357.599999999094,
+          "paid": 12.016666666655738,
+          "closing": -31.852048704591652,
+          "waypoint": {
+            "x": -6320,
+            "y": -3600
+          }
+        },
+        {
+          "event": 688,
+          "endedAt": 1370.2833333324159,
+          "paid": 12.016666666655738,
+          "closing": 15.937209922221882,
+          "waypoint": {
+            "x": -6240,
+            "y": -3600
+          }
+        }
+      ],
+      "localOptions": [],
+      "supported": 0,
+      "untried": 0,
+      "visibleCurrentObjects": [],
+      "movingObserved": [],
+      "postChoiceOnly": {
+        "event": 693,
+        "code": "ACTION_TIMEOUT",
+        "paid": 12.016666666655738,
+        "actualClosing": 22.505076939841274
+      }
+    }
+  ],
+  "policyChanged": false
+}

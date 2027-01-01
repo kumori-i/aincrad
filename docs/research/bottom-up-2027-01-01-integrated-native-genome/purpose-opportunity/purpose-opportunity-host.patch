@@ -1,0 +1,81 @@
+--- source/src/discovery.js
++++ source/src/discovery.js
+@@ -220,6 +220,36 @@
+ function discoveryRouteAnchor(npc,cells=rememberedCells(npc)){
+   return npc.navigationAnchor&&cells[npc.navigationAnchor]?.walkable&&distance(npc.position,tilePoint(npc.navigationAnchor))<160?npc.navigationAnchor:null;
+ }
++// Shared local primitive availability. With scoring disabled, the observer
++// consumes no random draws and cannot choose an action. Native optional
++// menus use this exact same enumeration and ordinary scores.
++function localPrimitiveObjects(npc){
++  const d=memory(npc);return Object.values(d.observations).filter(o=>(o.scene===npc.scene||npc.inventory.items.includes(o.id))&&o.observedAt<=npc.elapsed&&npc.elapsed-o.observedAt<8&&(npc.inventory.items.includes(o.id)||actorLineOfSight(npc,npc.position,o.position)));
++}
++function localPrimitiveChoices(npc,objects,body,foodLearning,scored=true){
++ const d=memory(npc),choices=[];
++  for(const object of objects){
++    const held=npc.inventory.items.includes(object.id),near=held||distance(npc.position,object.position)<=DISCOVERY_RULES.reach;
++    if(!near)continue;
++    const pending=ozarkPersistentWorldAgent(npc)&&held&&pendingSampleRetention(npc,object.id);
++    for(const type of discoveryPrimitives(npc)){
++      // Keep an unresolved personal trial intact; this supplies no food value
++      // and does not restrict explicit actions or earlier bodily care choices.
++      if(pending&&['release','strike','pull'].includes(type))continue;
++      if(['release','sample'].includes(type)&&!held)continue;
++      if(['grasp','catch'].includes(type)&&held)continue;
++      if(type==='pull'&&held&&!ozarkFiniteAquaticAgent(npc))continue;
++      if(['grasp','pull','catch'].includes(type)&&npc.inventory.items.length>=DISCOVERY_RULES.capacity)continue;
++      if(type==='catch'&&!recentDiscoveryAim(npc,object.id))continue;
++      const trial=d.trials?.[`${object.id}|${type}`]||{attempts:0,failures:0,lastAt:0,lastCode:''},failures=trial.failures;
++      if(recentlyFailed(npc,type,object.id)||availabilityBlocked(npc,type,object.id))continue;
++      if(type==='sample'&&!sampleEligible(npc,object.id,body,foodLearning))continue;
++      const novelty=8/(1+trial.attempts);
++      choices.push({action:{type,targetId:object.id},...(scored?{score:novelty-failures*3+(type==='inspect_object'&&!trial.attempts?1:0)+random(npc)*(trial.attempts?.2:2)}:{trial:structuredClone(trial)})});
++    }
++  }
++ return choices;
++}
+ const routeWitnesses=new WeakMap();
+ function routeTarget(npc,point,purpose=null){
+   const cells=rememberedCells(npc),edges=rememberedEdges(npc);
+@@ -235,6 +265,11 @@
+     if(purpose&&witness){
+       const path=routes.route(c,30);
+       witness({phase:'planned',selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose),path:structuredClone(path)});
++      const guide={selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose),path:structuredClone(path)};
++      if(witness({phase:'purpose-query',...guide})===true){
++        const local=localPrimitiveChoices(npc,localPrimitiveObjects(npc),b,true,false);
++        witness({phase:'purpose-options',...guide,local:structuredClone(local)});
++      }
+     }
+     if(witness?.({phase:'query',selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose)})===true){
+       // Observe alternatives from the same remembered-route index, with the
+@@ -698,28 +733,7 @@
+   if(handling)return wrap(handling,HANDLING_QUESTION);
+   const recall=handlingCuriosity&&motorRecallExperiment(npc,{body,local:id=>localMethodSource(npc,id),blocked:(type,id)=>recentlyFailed(npc,type,id)||availabilityBlocked(npc,type,id)});
+   if(recall)return wrap(recall,MOTOR_RECALL_REASON);
+-  const objects=Object.values(d.observations).filter(o=>(o.scene===npc.scene||npc.inventory.items.includes(o.id))&&o.observedAt<=npc.elapsed&&npc.elapsed-o.observedAt<8&&(npc.inventory.items.includes(o.id)||actorLineOfSight(npc,npc.position,o.position)));
+-  const choices=[];
+-  for(const object of objects){
+-    const held=npc.inventory.items.includes(object.id),near=held||distance(npc.position,object.position)<=DISCOVERY_RULES.reach;
+-    if(!near)continue;
+-    const pending=ozarkPersistentWorldAgent(npc)&&held&&pendingSampleRetention(npc,object.id);
+-    for(const type of discoveryPrimitives(npc)){
+-      // Keep an unresolved personal trial intact; this supplies no food value
+-      // and does not restrict explicit actions or earlier bodily care choices.
+-      if(pending&&['release','strike','pull'].includes(type))continue;
+-      if(['release','sample'].includes(type)&&!held)continue;
+-      if(['grasp','catch'].includes(type)&&held)continue;
+-      if(type==='pull'&&held&&!ozarkFiniteAquaticAgent(npc))continue;
+-      if(['grasp','pull','catch'].includes(type)&&npc.inventory.items.length>=DISCOVERY_RULES.capacity)continue;
+-      if(type==='catch'&&!recentDiscoveryAim(npc,object.id))continue;
+-      const trial=d.trials?.[`${object.id}|${type}`]||{attempts:0,failures:0,lastAt:0,lastCode:''},failures=trial.failures;
+-      if(recentlyFailed(npc,type,object.id)||availabilityBlocked(npc,type,object.id))continue;
+-      if(type==='sample'&&!sampleEligible(npc,object.id,body,foodLearning))continue;
+-      const novelty=8/(1+trial.attempts);
+-      choices.push({action:{type,targetId:object.id},score:novelty-failures*3+(type==='inspect_object'&&!trial.attempts?1:0)+random(npc)*(trial.attempts?.2:2)});
+-    }
+-  }
++  const objects=localPrimitiveObjects(npc),choices=localPrimitiveChoices(npc,objects,body,foodLearning);
+   // Only optional terrain curiosity yields to generic nearby body operations
+   // in the new feature. Safety escapes and bodily care already returned above;
+   // no target kind, food benefit or catch-specific score participates here.
