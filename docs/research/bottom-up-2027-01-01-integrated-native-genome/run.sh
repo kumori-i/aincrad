@@ -2551,6 +2551,25 @@ sha256sum -c generic-spatial-selection-freeze.sha256
 node select-generic-spatial.mjs
 cmp generic-spatial-panel.json "$genericSpatial/generic-spatial-panel.json"
 cmp generic-spatial-selection.json "$genericSpatial/generic-spatial-selection.json"
+contextHoldout="$contextRevisit/fresh-holdout"
+mkdir -p "$lab/context-holdout-panel"
+cd "$lab/context-holdout-panel"
+cp "$lab/generic-spatial-panel/"*.json "$lab/generic-spatial-panel/peer-cue.mjs" .
+cp -aL "$lab/generic-spatial-panel/source" source
+cp "$lab/spatial-repetition-recovery-v2/fresh/source/src/research-rock-recess.mjs" source/src/
+cp "$contextHoldout/"{select-context-holdout.mjs,context-holdout-selection-freeze.sha256} .
+sha256sum -c context-holdout-selection-freeze.sha256
+node select-context-holdout.mjs
+cmp context-holdout-panel.json "$contextHoldout/context-holdout-panel.json"
+cmp context-holdout-selection.json "$contextHoldout/context-holdout-selection.json"
+mkdir -p "$lab/context-fresh-holdout-v1/fresh"
+cd "$lab/context-fresh-holdout-v1/fresh"
+cp "$lab/context-route-v1/fresh/"*.mjs "$lab/context-holdout-panel/context-holdout-panel.json" .
+cp -aL "$lab/context-route-v1/fresh/source" source
+cp "$contextHoldout/"{context-holdout-run.mjs,audit-context-holdout.mjs,context-holdout-run-freeze.sha256} .
+sha256sum -c context-holdout-run-freeze.sha256
+node --check context-holdout-run.mjs
+node --check audit-context-holdout.mjs
 mkdir -p "$lab/generic-spatial-v1/fresh"
 cd "$lab/generic-spatial-v1/fresh"
 cp "$lab/spatial-novelty-v1/fresh/"*.mjs "$lab/generic-spatial-panel/generic-spatial-panel.json" .

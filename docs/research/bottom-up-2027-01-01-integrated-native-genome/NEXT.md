@@ -1584,3 +1584,12 @@ existing observed-map route; 31 new pure guards, no learned benefit
 label, prior priority and native recovery preserved. Source frozen
 before outcomes. See spatial-familiarity/broad-repetition and
 contextual-revisit/native-route protocols.
+
+## Jan1 19:06 UTC: independent changed-context holdout panel
+Fresh static seeds74223/24 restricted to visible-observation geometry:
+two shared appearance forms, >=1 shared structural cue, >=2 union cues,
+water and density band. Seed74223 zero eligible starts (retained null);
+74224 340 qualifying of4172 (2602 density), one deterministic selection.
+Fresh matched context-route trial prepared for when concurrent
+calibration results permit. No new world placements, no prior private
+knowledge. See contextual-revisit/fresh-holdout/PROTOCOL.md.
