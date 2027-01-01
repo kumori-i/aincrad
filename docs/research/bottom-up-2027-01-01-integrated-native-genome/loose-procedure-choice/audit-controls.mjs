@@ -22,7 +22,19 @@ const get=(j,actor,target,from)=>{
  const e=j.chainReceipts.map(x=>attestProcedure(x.record,origins,custodies,samples,j.rows)).filter(x=>x&&x.origin.actor===actor&&x.origin.output===origin.output&&x.feedback.effect==='sustained'&&x.feedback.hunger==='easing'&&x.feedback.energy==='easing').sort((a,b)=>a.feedback.recognizedAt-b.feedback.recognizedAt)[0];
  return {origin,path:e?{originAt:e.origin.at,custodyAt:e.custody.at,sampleAt:e.sample.at,reliefAt:e.feedback.recognizedAt,steps:[e.origin.motor,e.custody.motor,e.sample.motor],output:e.origin.output}:null};
 };
+function certifySupport(j,offer){
+ const origins=j.contacts.map(looseOrigin).filter(Boolean),custodies=j.contacts.map(ownCustody).filter(Boolean),groups=new Map();
+ for(const x of j.rows){const k=key(x.row.token);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x);}
+ const samples=[...groups.values()].map(sampleReceipt).filter(Boolean),proofs=j.chainReceipts.map(x=>attestProcedure(x.record,origins,custodies,samples,j.rows)).filter(Boolean);
+ return offer.gate.support.map(s=>{
+  const p=proofs.find(p=>p.origin.actor===offer.actor&&p.origin.session===offer.scope.session&&p.origin.epoch===offer.scope.epoch&&p.origin.scene===offer.scope.scene&&p.origin.source===s.source&&p.origin.output===s.output&&p.feedback.recognizedAt===s.at&&p.feedback.recognizedAt<offer.at&&key([p.origin.motor,p.custody.motor,p.sample.motor])===key(s.steps));
+  a.ok(p,'prior support must have conservative actual path proof');a.ok(s.need.every(n=>p.feedback[n]==='easing'));checks+=2;return {source:p.origin.source,output:p.origin.output,at:p.feedback.recognizedAt,steps:s.steps};
+ });
+}
+const support=certifySupport(shadow,gate);a.deepEqual(certifySupport(active,intervention),support);checks++;
+const contact=active.contacts.find(c=>c.actorId===intervention.actor&&c.t===intervention.t&&key(c.request)===key(intervention.actual));
+const selectedPhysical=contact?{request:contact.request,result:contact.completion.result,at:contact.end.elapsed,qualifiedLooseOrigin:looseOrigin(contact)}:null;
 const results={shadow:get(shadow,gate.actor,gate.gate.target,gate.at),withheld:get(withheld,gate.actor,gate.gate.target,gate.at),active:get(active,gate.actor,gate.gate.target,gate.at)};
 a.deepEqual(results.shadow,results.withheld);checks++;
-const final=j=>j.bodySamples.filter(b=>b.t===960*60).map(b=>({actor:b.actor,body:b.body,lifecycle:b.lifecycle})),out={checks,prefixFields:Object.keys(prefix).length+1,prefixHash:hash(prefix),gate,intervention,results,final:{shadow:final(shadow),active:final(active)}};
+const final=j=>j.bodySamples.filter(b=>b.t===960*60).map(b=>({actor:b.actor,body:b.body,lifecycle:b.lifecycle})),out={checks,prefixFields:Object.keys(prefix).length+1,prefixHash:hash(prefix),gate,intervention,support,selectedPhysical,results,final:{shadow:final(shadow),active:final(active)}};
 fs.writeFileSync(process.argv[6],JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify({checks,prefixFields:out.prefixFields,gate:gate.t,results,final:out.final},null,2));

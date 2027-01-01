@@ -25,5 +25,7 @@ for(const m of j.menus){
  if(options.length)expectedQueries.push({actor:m.view.actor,session,epoch:m.view.epoch,scene:m.view.scene,t:m.t,at:m.at,selected:m.trace.selected,options});
 }
 a.deepEqual(j.looseQueries,expectedQueries);checks++;
-const result={checks,records:out.length,conservative:conservative.length,withoutConservativeProof:unsupported,queries:expectedQueries.length,queryOptions:expectedQueries.reduce((n,q)=>n+q.options.length,0),recordHash:hash(out),queryHash:hash(expectedQueries)};
+const clean=new Set(conservative.map(({record:r})=>key([r.actor,r.session,r.epoch,r.origin.source,r.origin.output,r.feedback.recognizedAt]))),support={allConservative:0,mixed:0,ambiguousOnly:0};
+for(const q of expectedQueries)for(const o of q.options){const n=o.prior.filter(r=>clean.has(key([q.actor,q.session,q.epoch,r.source,r.output,r.at]))).length;support[n===o.prior.length?'allConservative':n===0?'ambiguousOnly':'mixed']++;}
+const result={checks,records:out.length,conservative:conservative.length,withoutConservativeProof:unsupported,queries:expectedQueries.length,queryOptions:expectedQueries.reduce((n,q)=>n+q.options.length,0),support,recordHash:hash(out),queryHash:hash(expectedQueries)};
 fs.writeFileSync(process.argv[3],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));

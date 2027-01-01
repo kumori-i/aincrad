@@ -17,3 +17,7 @@ one completed. This is natural temporal skill evidence, not
 proof memory caused his choice. First physical-only trajectory
 had rejected origin proof and is retained separately; no missing
 evidence reconstructed. Exact native final validation remains.
+The receipt repair did not change full ordinary 960s decisions,
+visible frames, body samples or native body-chain outputs versus
+the earlier physical-only run (six exact fields/digests). Retained
+experiment and provenance metadata differ as intended.

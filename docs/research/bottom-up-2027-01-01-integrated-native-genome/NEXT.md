@@ -438,3 +438,29 @@ forced later steps. Active proof must be actual full path timing vs
 controls; report partial/null. Second fixed 74200 live shadow
 procedure module underway, no rank. 53 genome modules unchanged pending
 actual live proof and regression.
+Second corrected live 74200 passed strict final ecology, 7 certified
+unheld origin releases, 5 clean own grasps, 2 clean sustained
+three-stage paths, one intervening custody conflict, one no own grasp.
+Across both 5 actual clean full chains, 16 origins, 11 grasps.
+First receipt repair exact full behavior/body sample parity against
+physical-only trajectory (six fields). Portable first/second 30
+strict records (15 sustained,15 water), 78 checks, 95 guards.
+Actual live 74200 17 endpoint-memory records, 14 conservative,
+3 unproven due intervening peer handling, 53 actual menu queries
+(15 clean-supported,38 ambiguous-only). This is NOT uninterrupted
+causality; preserve endpoint uncertainty and don't promote an
+ambiguous-only active gate. Second conservative audit no candidate.
+First site matched shadow run currently underway; then withheld and
+active if exact shadow and actual tentative gate confirmed. If active
+selection only detaches earlier but later nourishment not earlier,
+report partial effect. User notified five natural paths at 08:24.
+First matched shadow runner stopped due to unintended duplicate gate
+insertion in unrelated admission hook; original source preserved.
+Corrected only that duplicate, restored admission fallback, gate
+threshold and scenario unchanged. Shadow fixed run in progress.
+Independent causal audit now requires supporting earlier path to be
+conservatively certified from actual receipts (not ambiguous-only),
+and distinguishes actual selected contact from later unrelated
+success. Experimental own-loose-procedure module candidate prepared
+with scoped evidence and targeted guards; full genome promotion
+pending matched runs/regression.

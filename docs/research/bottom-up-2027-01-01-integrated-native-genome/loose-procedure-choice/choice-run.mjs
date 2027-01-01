@@ -107,15 +107,7 @@ const hooks={
   if(!sc||!model||sc.epoch!==n.epoch)return undefined;
   const recordScope={...sc,scene:v.scene},entry={t:tick,at:n.elapsed,view:v,records:memories.get(n.id).inspect(),trace:{choices:cs,selected:0,sequence,freeHand},body:bodySignals(n),lifecycle:n.lifecycle};
   const p=admissionOpportunity(entry,recordScope,model,decisions.filter(d=>d.actor===n.id&&d.epoch===n.epoch&&d.t<tick));
-  if(p.reason!=='eligible'){
-   if(procedureArm==='withheld')return undefined;
-   const scope0={actor:n.id,session:sc.session,epoch:n.epoch,scene:v.scene},k=JSON.stringify([scope0.actor,scope0.session,scope0.epoch,scope0.scene]),slot=looseScopes.get(k);
-   if(!slot)return undefined;
-   const gate=looseProcedureOpportunity({...entry,actualMatch:true,need:'understanding'},scope0,slot.model,owned,own,history,procedureUsed.has(k));
-   if(gate.reason!=='eligible-tentative')return undefined;
-   a.equal(procedurePending,null);procedureUsed.add(k);procedurePending={t:tick,actor:n.id,scope:scope0,at:n.elapsed,gate,arm:procedureArm};
-   return procedureArm==='active'?gate.index:undefined;
-  }
+  if(p.reason!=='eligible')return undefined;
   a.equal(proposal,null);proposal={t:tick,actor:n.id,epoch:n.epoch,scene:v.scene,at:n.elapsed,scope:sc,base:entry.trace.choices[0],proposal:{...p,kind:'admission-reuse',assemblyModule:'admission'},prior:chain.get(n.id).inspect(),priorOutcomes:learners.get(n.id).inspect()};
   return mode==='admission-active'?p.index:undefined;
  },

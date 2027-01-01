@@ -1301,6 +1301,7 @@ replay node audit-loose.mjs repeated-loose-0.json first-physical-only-results.js
 replay cmp first-physical-only-results.json "$loosePhysics/first-physical-only-results.json"
 replay node audit-prefix.mjs repeated-loose-0.json ../../native-interoceptive-episode/fresh/repeated-interoceptive-0.json first-physical-only-prefix.json
 replay cmp first-physical-only-prefix.json "$loosePhysics/first-physical-only-prefix.json"
+if [ "$prepare_only" != 1 ];then mv repeated-loose-0.json repeated-loose-physical-only-0.json;fi
 patch --batch source/src/discovery-result-object.js < "$loosePhysics/loose-type.patch"
 patch --batch source/src/action-provenance-observer.js < "$loosePhysics/loose-capture.patch"
 printf '%s  %s\n' 487aed368b55097921b5af100b2bb50acd294942b02ede97dbc719a9cbd51dde source/src/discovery-result-object.js | sha256sum -c
@@ -1323,6 +1324,23 @@ replay node audit-portable.mjs repeated-loose-0.json loose-corrected-results0.js
 replay cmp portable-loose0.json "$looseProcedure/portable-loose0.json"
 replay node audit-choice.mjs repeated-loose-0.json loose-choice0.json
 replay cmp loose-choice0.json "$looseChoice/loose-choice0.json"
-# Second independent native live procedure run, then matched choice calibration pending.
+(cd "$loosePhysics";sha256sum -c corrected1.sha256;sha256sum -c receipt-parity-freeze.sha256)
+cp "$loosePhysics/audit-receipt-parity.mjs" .
+replay node audit-receipt-parity.mjs repeated-loose-physical-only-0.json repeated-loose-0.json receipt-parity.json
+replay cmp receipt-parity.json "$loosePhysics/receipt-parity.json"
+(cd "$looseProcedure";sha256sum -c second-results.sha256)
+(cd "$looseChoice";sha256sum -c second-results.sha256)
+replay node loose-live-run.mjs 0 admission-withheld body-context 960 shadow
+replay node audit-loose.mjs body-context-loose-0.json loose-corrected-results1.json
+replay cmp loose-corrected-results1.json "$loosePhysics/loose-corrected-results1.json"
+replay node audit-prefix.mjs body-context-loose-0.json ../../native-body-context/fresh/body-context-body-cadence-0.json corrected-prefix1.json
+replay cmp corrected-prefix1.json "$loosePhysics/corrected-prefix1.json"
+replay node audit-portable.mjs body-context-loose-0.json loose-corrected-results1.json portable-loose1.json
+replay cmp portable-loose1.json "$looseProcedure/portable-loose1.json"
+replay node audit-live.mjs body-context-loose-0.json loose-live-audit1.json
+replay cmp loose-live-audit1.json "$looseProcedure/loose-live-audit1.json"
+replay node audit-choice.mjs body-context-loose-0.json loose-choice1.json
+replay cmp loose-choice1.json "$looseChoice/loose-choice1.json"
+# Matched native 74196 choice calibration underway.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
