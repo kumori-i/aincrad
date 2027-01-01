@@ -1666,4 +1666,22 @@ replay node audit-own-action-body.mjs own-action-body-long.json prepared-holdout
 replay node compact-diagnostic.mjs action own-action-body-long.json action-long-compact.json
 replay cmp action-long-compact.json "$diag/action-long-compact.json"
 
+routeStudy="$integrated/route-witness"
+(cd "$routeStudy";sha256sum -c route-witness-freeze.sha256;sha256sum -c results.sha256)
+mkdir -p "$lab/route-witness-v1/fresh"
+cd "$lab/route-witness-v1/fresh"
+cp "$lab/prepared-inquiry-v1/fresh/"*.mjs "$lab/prepared-inquiry-v1/fresh/"*panel.json .
+cp -aL "$lab/prepared-inquiry-v1/fresh/source" source
+sha256sum -c "$routeStudy/route-witness-before.sha256"
+patch --batch --fuzz=0 -p0 < "$routeStudy/route-witness-host.patch"
+sha256sum -c "$routeStudy/route-witness-after.sha256"
+cp "$routeStudy/"*.mjs .
+node test-own-route-reconsideration.mjs
+replay node audit-own-route-reconsideration.mjs route-reconsideration-day.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-1.json"
+replay node compact-route-reconsideration.mjs route-reconsideration-day.json route-reconsideration-summary.json
+replay cmp route-reconsideration-summary.json "$routeStudy/route-reconsideration-summary.json"
+replay node route-witness-run.mjs 0 admission-withheld prepared-holdout 1200 shadow on active shadow
+replay node audit-route-witness.mjs prepared-holdout-route-witness-0.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" route-reconsideration-day.json route-witness-results.json
+replay cmp route-witness-results.json "$routeStudy/route-witness-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

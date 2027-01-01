@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {createOwnRouteReconsideration,OWN_ROUTE_RECONSIDERATION_RULES as R} from './own-route-reconsideration.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},mk=()=>createOwnRouteReconsideration(s,{minimumClosing:20,localRadius:40},(_,x)=>x),m=mk(),target={x:1000,y:0},r=(i,more={})=>({...s,need:'food',motor:'move',event:i,startedAt:20*i,endedAt:20*i+12,paid:12,target,before:{x:0,y:0},after:{x:10,y:0},success:false,timedOut:true,...more}),q=(at=55,more={})=>({...s,need:'food',motor:'move',at,target,position:{x:10,y:0},...more});
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++;},ok=x=>{a.ok(x);checks++;};
+eq(m.query(q()).reason,'insufficient-local-paid-stalls');ok(m.receive(r(1)));eq(m.query(q()).reason,'insufficient-local-paid-stalls');ok(m.receive(r(2)));let p=m.query(q());eq(p.reason,'reconsider-route-purpose');eq(p.authority,false);eq(p.guaranteedAlternative,false);eq(p.evidence.map(x=>x.event),[1,2]);
+eq(m.query(q(52)).reason,'insufficient-local-paid-stalls');eq(m.query(q(120)).reason,'insufficient-local-paid-stalls');eq(m.query(q(55,{position:{x:100,y:0}})).reason,'insufficient-local-paid-stalls');eq(m.query(q(55,{target:{x:999,y:0}})).reason,'insufficient-local-paid-stalls');eq(m.query(q(55,{need:'water'})).reason,'insufficient-local-paid-stalls');eq(m.query(q(55,{actor:'B'})).reason,'scope-or-invalid');eq(m.query(q(55,{scene:'other'})).reason,'scope-or-invalid');
+eq(m.receive(r(2)),null);for(const x of [{actor:'B'},{session:'other'},{epoch:1},{scene:'else'},{paid:0},{paid:13},{success:true,timedOut:true},{before:null}])eq(m.receive(r(3,x)),null);
+ok(m.receive(r(3,{success:true,timedOut:false,after:target})));eq(m.query(q(75)).reason,'insufficient-local-paid-stalls');
+ok(m.receive(r(4,{after:{x:30,y:0}})));ok(m.receive(r(5,{paid:2})));eq(m.query(q(115)).reason,'insufficient-local-paid-stalls');
+ok(m.receive(r(6)));ok(m.receive(r(7)));eq(m.query(q(155)).reason,'reconsider-route-purpose');
+const clone=m.inspect();clone[0].target.x=2;eq(m.inspect()[0].target.x,1000);
+for(let i=8;i<=75;i++)ok(m.receive(r(i,{target:{x:2000+i,y:0}})));eq(m.inspect().length,R.limit);eq(m.query(q(2000)).reason,'insufficient-local-paid-stalls');
+m.close();eq(m.inspect(),[]);eq(m.receive(r(76)),null);eq(m.query(q()).reason,'scope-or-invalid');
+console.log(checks+' own route reconsideration safeguards passed');

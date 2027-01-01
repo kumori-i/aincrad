@@ -1,0 +1,125 @@
+{
+  "sha256": "86a239eb4294d28c3e5be50be9ec3179e64bb9d0a2c6e1285a6defd1030ac3ff",
+  "checks": 1629,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74203,
+      "seconds": 3600.0000000182276,
+      "counts": {
+        "insufficient-local-paid-stalls": 423,
+        "reconsider-route-purpose": 152,
+        "early-signal": 2,
+        "actual-following-timeout": 149,
+        "food-signal": 152,
+        "later-signal": 150
+      },
+      "signalCount": 152,
+      "first": {
+        "mira": {
+          "actor": "mira",
+          "t": 58550,
+          "at": 975.8333333327745,
+          "need": "food",
+          "target": {
+            "x": -7520,
+            "y": -4640
+          },
+          "evidence": [
+            {
+              "event": 645,
+              "endedAt": 962.4833333327866,
+              "progress": 5.24194939461745,
+              "paid": 12.016666666655738
+            },
+            {
+              "event": 647,
+              "endedAt": 975.1666666661084,
+              "progress": 18.31824625443528,
+              "paid": 12.016666666655738
+            }
+          ],
+          "actualLaterOutcome": {
+            "success": false,
+            "timedOut": true,
+            "event": 649
+          }
+        },
+        "aster": {
+          "actor": "aster",
+          "t": 83363,
+          "at": 1389.3833333323985,
+          "need": "food",
+          "target": {
+            "x": -6240,
+            "y": -3600
+          },
+          "evidence": [
+            {
+              "event": 688,
+              "endedAt": 1370.2833333324159,
+              "progress": 12.422420296280848,
+              "paid": 12.016666666655738
+            },
+            {
+              "event": 693,
+              "endedAt": 1388.7166666657324,
+              "progress": 17.570918231155133,
+              "paid": 12.016666666655738
+            }
+          ],
+          "actualLaterOutcome": {
+            "success": false,
+            "timedOut": true,
+            "event": 697
+          }
+        }
+      },
+      "signalsHash": "4b7a1ca0d1f6b363f38f4bfe056c43510cf874aec23500554dd179a1760335ee"
+    },
+    {
+      "seed": 74204,
+      "seconds": 3600.0000000182276,
+      "counts": {
+        "insufficient-local-paid-stalls": 237,
+        "reconsider-route-purpose": 4,
+        "later-signal": 4,
+        "food-signal": 4,
+        "actual-following-timeout": 1
+      },
+      "signalCount": 4,
+      "first": {
+        "mira": {
+          "actor": "mira",
+          "t": 189433,
+          "at": 3157.2166666792564,
+          "need": "food",
+          "target": {
+            "x": 2960,
+            "y": -2800
+          },
+          "evidence": [
+            {
+              "event": 1134,
+              "endedAt": 3143.916666679087,
+              "progress": 15.948080859437482,
+              "paid": 12.000000000152795
+            },
+            {
+              "event": 1138,
+              "endedAt": 3156.566666679248,
+              "progress": 16.21586813051556,
+              "paid": 12.000000000152795
+            }
+          ],
+          "actualLaterOutcome": {
+            "success": false,
+            "timedOut": false,
+            "event": 1140
+          }
+        }
+      },
+      "signalsHash": "f50a131cf46d641750bad09191f089ffd1353136cc6b2472e2fe1778422a64c4"
+    }
+  ]
+}

@@ -844,3 +844,22 @@ If genuine alternative exists, test real arrival/new nourishment with
 short post-gate horizon and honest controls. Longer-term thermoregulation
 after diagnosing actual sensed shelter access; not inferred from cold.
 Do not repeat depleted gate tests that lacked qualifying conditions.
+
+Route signal passive:156 genuine own paid local waypoint stall signals
+across full day,152 in74203 (150 late),4 in74204,149 following timeouts
+in74203. First earlier low-energy signal in74203 Mira975.8333, prior
+paid timeouts962.4833/975.1667s with5.24/18.32px closing. Live1200s
+observer-only repeat exact40 ordinary fields,142 checks, one actual
+signal identical to passive. Native chosen17-waypoint route timed out
+at index3 after paid430.25px;23 other known-map budget-admitted
+closing endpoints,3 paths diverged after common first waypoint before
+actual failed index. This post-choice index is for validation only.
+ACTUAL NEXT STEP: retain earlier own admitted path and failure index
+on paid receipts, choose first inherently safe actual remembered
+alternative whose prefix differs at/before the earlier stalled
+segment; if no such path, reconsider stale remembered source while
+preserving bodily need. No future current outcome, hidden geometry,
+force swim, or weakened urgency guards. Fixed first Mira gate before
+depleted crisis; prior long ordinary and exact1200 shadow controls.
+Test actual paid travel/arrival and nourishment; no retrospective
+gate retuning. Full64 npm and source-only preparation both exited0.

@@ -271,3 +271,15 @@ loss abstention. [Other body judgment diagnostics](../docs/research/bottom-up-20
 remain unpromoted: energy-only no opportunity; activity-context mixed
 and energy-risk worse; action-conditioned bodily forecasts did not
 improve supported late endpoints.
+
+[Route purpose reconsideration witness](../docs/research/bottom-up-2027-01-01-integrated-native-genome/route-witness/RESULT.md):
+156 passive genuine repeated paid local waypoint stall signals across
+full-day sites,149 following timeouts in failed74203 life. Live1200s
+observer-only exact40 ordinary fields/142 checks, first same signal
+Mira975.8333s while low energy but not urgent. The remembered-route
+index offered23 alternate closing endpoints; three differed before
+the independently observed failed index. No rank/arrival proof yet,
+no weakened body-safety guard. 106 pure safeguards. Next use **earlier**
+own paid attempted path/index to evaluate alternate route, not this
+choice's future failure. Full64 genome suite & source-only preparation
+exit0.
