@@ -3302,6 +3302,24 @@ compareArchive independent-empirical-memory-proof.json "$empirical/independent-e
 
 replay node --max-old-space-size=4096 describe-empirical-discrimination.mjs independent-discrimination.json independent-empirical-prior.json
 compareArchive independent-discrimination.json "$empirical/independent-discrimination.json"
+# Exploratory temporal contact phase context, known calibration only.
+contactPhase="$intInfo/contact-phase"
+cd "$empiricalLive"
+intOverlay "$contactPhase"
+node test-visible-contact-phase.mjs
+replay node --max-old-space-size=4096 audit-contact-phase-calibration.mjs contact-phase-calibration.json "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intBase/observation-pause-holdout-intervention-information-live-0.json" "$intBase/observation-pause-holdout-intervention-information-live-1.json" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive contact-phase-calibration.json "$contactPhase/contact-phase-calibration.json"
+replay node --max-old-space-size=4096 audit-pooled-contact-phase.mjs pooled-phase-calibration.json contact-phase-calibration.json "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intBase/observation-pause-holdout-intervention-information-live-0.json" "$intBase/observation-pause-holdout-intervention-information-live-1.json" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive pooled-phase-calibration.json "$contactPhase/pooled-phase-calibration.json"
+# Static next holdout sources selected, trajectories pending.
+phasePanel="$lab/contact-phase-next-panel"
+mkdir -p "$phasePanel";cd "$phasePanel"
+cp "$empiricalPanel/"*.json "$empiricalPanel/peer-cue.mjs" .
+cp -aL "$empiricalPanel/source" source
+cp "$contactPhase/"{select-contact-phase-holdout.mjs,previous-empirical-information-panel.json} .
+node select-contact-phase-holdout.mjs
+cmp observation-pause-holdout-panel.json "$contactPhase/observation-pause-holdout-panel.json"
+cmp observation-pause-holdout-selection.json "$contactPhase/observation-pause-holdout-selection.json"
 # EXTENDED_PAUSE_RECURRENCE_REPLAY
 
 peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"

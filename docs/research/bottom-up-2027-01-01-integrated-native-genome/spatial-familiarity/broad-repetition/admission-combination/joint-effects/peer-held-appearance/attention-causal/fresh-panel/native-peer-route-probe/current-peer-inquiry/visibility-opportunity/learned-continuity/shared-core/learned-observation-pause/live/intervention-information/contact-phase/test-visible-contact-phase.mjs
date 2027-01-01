@@ -1,0 +1,8 @@
+import a from 'node:assert/strict';import {deriveOwnVisibleContactPhase as derive} from './visible-contact-phase.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},q={...s,source:'b',t:61,cadence:15,horizon:60},r=(t,c,x={})=>({...s,t,source:'b',contact:c,awake:true,authority:false,provenance:'own-visible-contact-sample',...x});let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++},g=(h,x={},attest=(_,v)=>v)=>derive(s,{...q,...x},h,attest);
+eq(g([r(60,'no-contact')]).context,'no-contact');eq(g([r(45,'no-contact'),r(60,'contact')]).context,'recent-contact');
+let z=g([r(15,'no-contact'),r(30,'contact'),r(45,'contact'),r(60,'contact')]);eq(z.context,'sustained-contact');eq(z.elapsedLowerBoundTicks,30);eq(z.onsetObserved,true);eq(z.authority,false);
+eq(g([r(30,'contact'),r(45,'contact'),r(60,'contact')]).context,'contact-onset-unknown');eq(g([r(15,'no-contact'),r(45,'contact'),r(60,'contact')]).context,'contact-onset-unknown');eq(g([r(30,'no-contact'),r(45,'unknown'),r(60,'contact')]).context,'contact-onset-unknown');eq(g([r(30,'no-contact'),r(45,'contact',{source:'other'}),r(60,'contact')]).context,'contact-onset-unknown');
+eq(g([r(60,'unknown')]).reason,'no-current-confirmed-contact-state');eq(g([r(60,'contact',{awake:false})]).reason,'no-current-confirmed-contact-state');eq(g([r(30,'contact')]).reason,'no-current-confirmed-contact-state');
+for(const x of [{actor:'x'},{epoch:1},{scene:'x'},{session:'x'},{authority:true},{provenance:'private-motor-command'},{contact:'strike'},{t:61}])eq(g([r(60,'contact',x)]).reason,'invalid-foreign-or-future-sample');
+eq(g([r(60,'contact')],{},()=>null).reason,'unattested-own-samples');console.log(n+' private visible temporal contact phase guards passed');
