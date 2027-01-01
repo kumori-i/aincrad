@@ -30,14 +30,14 @@ experimental numerical regulation, not evidence of subjective
 emotion. No world labels or other actors' acquired memory should
 be copied into an individual.
 
-The current 51-module research package and 61 capability records passed
+The preceding 51-module research package and 61 capability records passed
 the full test suite with exact historical parity ([verification](verification-51-2027-01-01.txt)). A clean source-only reconstruction of 39 lab directories passed 1,761 checksum checks (January 1 04:02 UTC) after restoring the originally frozen compact directed-social audit; both compact result files reproduced exactly.
 This is a structured experience/association architecture, not a
 trained neural network or completed general intelligence.
 
 ## Next proof
 
-The current genome is 51 modules and 61 capability records; the
+The current genome adds an opt-in own-body forecast module (52 modules, 62 capability records), with [full 52-module regression](verification-52-2027-01-01.txt) passed. The
 new tentative source helper, interrupted lineage and pending episode memory passed
 targeted tests, full 51-module regression and actual adapter checks. [Cross-path material composition](../docs/research/bottom-up-2027-01-01-integrated-native-genome/composition-live/RESULT.md) caused an earlier sample and genuine body relief by 23.65s on one previously unlearned source path, using separate prior material experience and actual acquisition. The outstanding distinction is extending transfer across
 different appearances and composing longer useful plans without
@@ -51,3 +51,12 @@ starting blank in meaningfully different environments, constructing
 different useful skills without environment-specific instructions.
 Portable controlled workbenches and native Aincrad studies are
 progress toward that goal, not proof it has been achieved.
+
+[Own-body forecast](../docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-portable/RESULT.md):
+three ordinary habitats, six individual lives; prospective categorical
+Brier error 10.42–16.55% lower than persistence, 3.97–6.65% lower
+than the learned general state model. Portable exact prediction checks
+16,704; 297 guards; actual third native live shadow 383 checks.
+No decision influence and no unreliable directional speculation.
+Future work should test actual choice consequences with real feasible
+alternatives and preserve innate bodily care authority.

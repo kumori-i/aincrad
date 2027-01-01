@@ -11,3 +11,10 @@ were actually unchanged endpoints. Do not activate directional
 inference or decisions. These are sequential, overlapping forecasts,
 not independent trials or causal action evidence. Fixed live third
 habitat is underway. No genome promotion until the next check.
+
+Third fixed ordinary habitat (74194) live shadow: 192 actual forecasts,
+186 resolved horizons, 383 exact replay checks. Same-state loss 133.237
+versus persistence 153 (12.92% lower) and learned general 141.345
+(5.74% lower). Both actors improved over both baselines individually.
+Across three sites: 7,254 dimension endpoints, 487 changed; directional
+history expert only 17/50 correct. No directional activation.

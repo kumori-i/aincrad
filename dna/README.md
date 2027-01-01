@@ -148,3 +148,15 @@ or adverse material evidence; uncertain, no choice authority. In
 this led to a held-material sampling option and actual relief 23.65s
 earlier. Both agents ended at the same coarse hunger/energy states.
 The world still attests actual physical receipts and bodily effects.
+
+### Forecast one's own changing body
+
+The opt-in `createOwnBodyForecast` projects only host-attested
+qualitative sensations from an individual's own life. It learns a
+categorical forecast 30 simulated seconds ahead, including previously
+unseen values, from completed firsthand observations. In three fixed
+native habitats the simpler same-state history improved forecast
+accuracy over persistence and a learned general-rate model. See
+[portable verification](../docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-portable/RESULT.md).
+The port supplies probabilities, not a direction to act; no policy
+or production default is enabled.

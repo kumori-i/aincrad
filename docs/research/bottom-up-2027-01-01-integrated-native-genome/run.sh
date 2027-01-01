@@ -1082,6 +1082,53 @@ for i in 0 1;do
 done
 liveHorizon="$integrated/interoceptive-horizon-live"
 (cd "$liveHorizon";sha256sum -c freeze.sha256)
-# Fixed third-site live run pending.
+(cd "$liveHorizon";sha256sum -c results.sha256)
+distribution="$integrated/interoceptive-state-distribution"
+portable="$integrated/interoceptive-portable"
+(cd "$distribution";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+(cd "$portable";sha256sum -c freeze.sha256;sha256sum -c guards.sha256;sha256sum -c results.sha256)
+cp "$distribution/"{distribution.mjs,evaluate-distribution.mjs} .
+cp "$portable/"{own-body-forecast.mjs,verify-portable.mjs,test-own-body-forecast.mjs} .
+cmp own-body-forecast.mjs "$repo/dna/experimental/own-body-forecast.mjs"
+node test-own-body-forecast.mjs
+for i in 0 1;do
+ replay node evaluate-distribution.mjs repeated-interoceptive-$i.json distribution$i.json
+ replay cmp distribution$i.json "$distribution/distribution$i.json"
+ replay node verify-portable.mjs repeated-interoceptive-$i.json portable$i.json
+ replay cmp portable$i.json "$portable/portable$i.json"
+done
+mkdir "$lab/native-interoceptive-horizon-live"
+cd "$lab/native-interoceptive-horizon-live"
+mkdir fresh
+cp ../native-seeded-long/fresh/*.mjs ../native-seeded-long/fresh/seeded-panel.json fresh/
+ln -s ../../native-seeded-long/fresh/source fresh/source
+cp ../native-seeded-long/audit-seeded-long.mjs .
+cp "$liveHorizon/"{live-run.mjs,audit-live.mjs} fresh/
+cp "$horizon/horizon.mjs" fresh/
+cp "$horizon/evaluate.mjs" fresh/evaluate-horizon.mjs
+cp "$arbitration/"{mixture.mjs,evaluate-mixture.mjs} fresh/
+cp "$predBody/body-transition.mjs" fresh/
+cp "$distribution/"{distribution.mjs,evaluate-distribution.mjs} fresh/
+cp "$portable/"{own-body-forecast.mjs,verify-portable.mjs} fresh/
+(cd fresh;replay node live-run.mjs 0 admission-withheld seeded 960 shadow)
+if [ "$prepare_only" != 1 ];then
+ ln -s seeded-horizon-live-0.json fresh/seeded-long-0.json
+ node audit-seeded-long.mjs
+ cmp seeded-long-results.json "$integrated/seeded-long/seeded-long-results.json"
+fi
+cd fresh
+replay node audit-live.mjs seeded-horizon-live-0.json horizon-live-audit.json
+replay cmp horizon-live-audit.json "$liveHorizon/horizon-live-audit.json"
+replay node evaluate-horizon.mjs seeded-horizon-live-0.json horizon2.json
+replay cmp horizon2.json "$horizon/horizon2.json"
+replay node evaluate-mixture.mjs horizon seeded-horizon-live-0.json mixture-horizon2.json
+replay cmp mixture-horizon2.json "$arbitration/mixture-horizon2.json"
+replay node evaluate-distribution.mjs seeded-horizon-live-0.json distribution2.json
+replay cmp distribution2.json "$distribution/distribution2.json"
+replay node verify-portable.mjs seeded-horizon-live-0.json portable2.json
+replay cmp portable2.json "$portable/portable2.json"
+node "$repo/dna/tests/own-body-forecast.mjs"
+(cd "$integrated/interoceptive-long";sha256sum -c freeze.sha256)
+# Fourth long-life live-port adaptation comparison pending.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

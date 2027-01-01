@@ -1156,6 +1156,32 @@
       "capabilities": [
         "cross-path-material-composition"
       ]
+    },
+    {
+      "id": "own-body-forecast",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-body-forecast.mjs"
+      ],
+      "factory": "createOwnBodyForecast",
+      "requires": [
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "cadence": 10,
+        "horizon": 30,
+        "limit": 256,
+        "priorChange": 0.1,
+        "priorMass": 4,
+        "maxDimensions": 32,
+        "maxLabelLength": 128
+      },
+      "capabilities": [
+        "own-body-state-forecast"
+      ]
     }
   ],
   "experimentalRuntime": {

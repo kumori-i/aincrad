@@ -1,0 +1,375 @@
+{
+  "metrics": {
+    "n": 2418,
+    "changed": 153,
+    "unknown": 59,
+    "score": {
+      "persistence": 306,
+      "base": 287.40134429361467,
+      "learned": 274.12934939760936
+    },
+    "changedScore": {
+      "persistence": 306,
+      "base": 245.94378990253216,
+      "learned": 243.04260231475632
+    },
+    "unchangedScore": {
+      "persistence": 0,
+      "base": 41.457554391082994,
+      "learned": 31.08674708285325
+    },
+    "proposed": 0,
+    "correct": 0,
+    "wrong": 0
+  },
+  "byActor": {
+    "aster": {
+      "n": 1209,
+      "changed": 77,
+      "unknown": 28,
+      "score": {
+        "persistence": 154,
+        "base": 142.12829206501274,
+        "learned": 133.13311564033629
+      },
+      "changedScore": {
+        "persistence": 154,
+        "base": 123.4282449961244,
+        "learned": 118.99243987134233
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 18.70004706888819,
+        "learned": 14.14067576899421
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "mira": {
+      "n": 1209,
+      "changed": 76,
+      "unknown": 31,
+      "score": {
+        "persistence": 152,
+        "base": 145.2730522286027,
+        "learned": 140.99623375727276
+      },
+      "changedScore": {
+        "persistence": 152,
+        "base": 122.51554490640774,
+        "learned": 124.05016244341397
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 22.75750732219476,
+        "learned": 16.946071313858955
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  "byDimension": {
+    "hunger": {
+      "n": 186,
+      "changed": 4,
+      "unknown": 2,
+      "score": {
+        "persistence": 8,
+        "base": 8.565418243875047,
+        "learned": 8.20967674559685
+      },
+      "changedScore": {
+        "persistence": 8,
+        "base": 7.721634547919779,
+        "learned": 7.8174034716218825
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 0.8437836959552756,
+        "learned": 0.39227327397496586
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "thirst": {
+      "n": 186,
+      "changed": 4,
+      "unknown": 2,
+      "score": {
+        "persistence": 8,
+        "base": 8.710489142614323,
+        "learned": 8.400907250147112
+      },
+      "changedScore": {
+        "persistence": 8,
+        "base": 7.346821141261974,
+        "learned": 7.3701808214377555
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 1.3636680013523463,
+        "learned": 1.0307264287093643
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "thermal": {
+      "n": 186,
+      "changed": 35,
+      "unknown": 17,
+      "score": {
+        "persistence": 70,
+        "base": 64.03716326560358,
+        "learned": 65.29025902341915
+      },
+      "changedScore": {
+        "persistence": 70,
+        "base": 57.846478566451815,
+        "learned": 61.61563152608923
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 6.19068469915178,
+        "learned": 3.6746274973298934
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "energy": {
+      "n": 186,
+      "changed": 6,
+      "unknown": 6,
+      "score": {
+        "persistence": 12,
+        "base": 13.425726530923013,
+        "learned": 12.36373855341025
+      },
+      "changedScore": {
+        "persistence": 12,
+        "base": 11.053125844301602,
+        "learned": 11.611474328145754
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 2.372600686621422,
+        "learned": 0.7522642252644937
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "stamina": {
+      "n": 186,
+      "changed": 13,
+      "unknown": 8,
+      "score": {
+        "persistence": 26,
+        "base": 25.676674450183885,
+        "learned": 25.040469355142125
+      },
+      "changedScore": {
+        "persistence": 26,
+        "base": 24.291271281188155,
+        "learned": 24.580729776480215
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 1.3854031689957185,
+        "learned": 0.4597395786619221
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "fatigue": {
+      "n": 186,
+      "changed": 0,
+      "unknown": 0,
+      "score": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "changedScore": {
+        "persistence": 0,
+        "base": 0,
+        "learned": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "sleepiness": {
+      "n": 186,
+      "changed": 0,
+      "unknown": 0,
+      "score": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "changedScore": {
+        "persistence": 0,
+        "base": 0,
+        "learned": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "pain": {
+      "n": 186,
+      "changed": 0,
+      "unknown": 0,
+      "score": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "changedScore": {
+        "persistence": 0,
+        "base": 0,
+        "learned": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "wetness": {
+      "n": 186,
+      "changed": 45,
+      "unknown": 11,
+      "score": {
+        "persistence": 90,
+        "base": 78.8972201775165,
+        "learned": 69.44105468034108
+      },
+      "changedScore": {
+        "persistence": 90,
+        "base": 73.27340260753793,
+        "learned": 66.2807931013747
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 5.623817569978573,
+        "learned": 3.160261578966369
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "overall": {
+      "n": 186,
+      "changed": 0,
+      "unknown": 0,
+      "score": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "changedScore": {
+        "persistence": 0,
+        "base": 0,
+        "learned": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "digestion": {
+      "n": 186,
+      "changed": 8,
+      "unknown": 7,
+      "score": {
+        "persistence": 16,
+        "base": 18.735492942880775,
+        "learned": 15.627139399488147
+      },
+      "changedScore": {
+        "persistence": 16,
+        "base": 13.288780514864733,
+        "learned": 13.481768953922888
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 5.4467124280160375,
+        "learned": 2.1453704455652605
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "sleep": {
+      "n": 186,
+      "changed": 0,
+      "unknown": 0,
+      "score": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "changedScore": {
+        "persistence": 0,
+        "base": 0,
+        "learned": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 0.29480183713054897,
+        "learned": 0.19656598451425714
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    },
+    "relief": {
+      "n": 186,
+      "changed": 38,
+      "unknown": 6,
+      "score": {
+        "persistence": 76,
+        "base": 67.87915035436518,
+        "learned": 68.77327446749342
+      },
+      "changedScore": {
+        "persistence": 76,
+        "base": 51.122275399006156,
+        "learned": 50.28462033568385
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "base": 16.75687495535906,
+        "learned": 18.488654131809643
+      },
+      "proposed": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  "forecasts": []
+}

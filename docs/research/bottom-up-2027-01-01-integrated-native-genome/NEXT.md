@@ -267,3 +267,20 @@ each site. Detailed history directions unreliable (14/41); no rank.
 Expert mixture inconsistent, retain simpler state incumbent. Third
 fixed native habitat shadow predictor running; live/independent replay
 and original compact parity required. 51 modules unchanged.
+Third fixed rich native habitat shadow proved 192 actual body forecasts,
+186 later outcomes and 383 exact independent replay checks. Binary
+same-state Brier improved 12.92% vs persistence and 5.74% vs learned
+general; both actors individually. Portable categorical state version
+matched all three sites with 16,704 exact assertions, 297 guards:
+10.42–16.55% lower multiclass error vs persistence and 3.97–6.65% vs
+learned general model, every actor. Direction gate omitted, detail
+and expert-mixture nulls retained. Module 52 is experimental private
+forecast memory, no decision effect, no intent to activate unreliable
+directional judgment. Next: longer ordinary life in the fourth existing
+independent habitat (seed74195) with exact portable live forecasts and
+contradiction-aware attention opportunities; no forced action or
+retuned thresholds.
+Full 52-module DNA test suite exit 0 (Jan 1 06:21 UTC); module source
+verified byte-for-byte, original third seeded-long compact parity exact.
+Fourth long native portable shadow run started; frozen 720s adaptation
+comparison, no result yet.

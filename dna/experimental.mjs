@@ -70,3 +70,5 @@ export {createInterruptedLineageMemory,INTERRUPTED_LINEAGE_RULES} from './experi
 export {createPendingBodyEpisodeMemory,PENDING_BODY_RULES} from './experimental/pending-body-episode.mjs';
 
 export {composeMaterialHypothesis,COMPOSITION_RULES} from './experimental/material-composition.mjs';
+
+export {createOwnBodyForecast,OWN_BODY_FORECAST_RULES} from './experimental/own-body-forecast.mjs';
