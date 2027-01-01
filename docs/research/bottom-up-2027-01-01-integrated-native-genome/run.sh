@@ -2200,6 +2200,10 @@ for dest in "$lab/need-judgment-v1/fresh" "$lab/need-judgment-extension-v1/fresh
  sha256sum -c deferred-goal-freeze.sha256
  node test-deferred-own-goal.mjs
  sha256sum -c compound-audit-freeze.sha256
+ cp "$mobileRich/"{mobile-opportunity-audit.mjs,audit-social-lifetime.mjs,mobile-and-social-audit-freeze.sha256} .
+ sha256sum -c mobile-and-social-audit-freeze.sha256
+ node --check mobile-opportunity-audit.mjs
+ node --check audit-social-lifetime.mjs
 done
 
 adaptiveAmbient="$integrated/adaptive-ambient"
