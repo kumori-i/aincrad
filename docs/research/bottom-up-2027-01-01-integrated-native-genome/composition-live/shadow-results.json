@@ -1,0 +1,147 @@
+{
+  "checks": 54,
+  "exactFields": 48,
+  "ordinaryHash": "2c1dc4a8c0b4fe1599e8c904f0b8d371c07079d70b5ee0cdfdaf032f9df08505",
+  "offers": 1,
+  "selection": {
+    "t": 42507,
+    "at": 708.4499999996843,
+    "actor": "aster",
+    "mode": "held-continuation",
+    "target": "object:745",
+    "index": 4,
+    "gap": 0.9120180583558977,
+    "base": {
+      "type": "inspect_object",
+      "targetId": "object:745"
+    },
+    "choice": {
+      "type": "sample",
+      "targetId": "object:745"
+    },
+    "query": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 708.4499999996843,
+      "needs": [
+        "energy"
+      ],
+      "sourceTarget": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "heldTarget": "object:745",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "acquisitionEvent": 453
+    },
+    "hypothesis": {
+      "reason": "composed-material-hypothesis",
+      "uncertain": true,
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "link": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 37020,
+          "endTick": 37267,
+          "startedAt": 616.9999999997675,
+          "at": 621.1166666664304,
+          "event": 453,
+          "target": "object:584",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "outputTarget": "object:745",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "held": true
+        }
+      ],
+      "support": [
+        {
+          "need": "energy",
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "sourceTarget": "object:736",
+              "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstMotor": "grasp",
+              "firstEvent": 279,
+              "acquiredAt": 338.1833333333544,
+              "outputTarget": "object:736",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "secondMotor": "sample",
+              "secondEvent": 281,
+              "sampledAt": 341.4833333333514,
+              "ingestionId": "ingestion:34",
+              "feedbackId": "feedback:36",
+              "recognitionEvent": 310,
+              "recognizedAt": 374.6499999999879,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "sourceTarget": "object:736",
+              "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstMotor": "grasp",
+              "firstEvent": 279,
+              "acquiredAt": 338.1833333333544,
+              "outputTarget": "object:736",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "secondMotor": "sample",
+              "secondEvent": 315,
+              "sampledAt": 389.233333333308,
+              "ingestionId": "ingestion:39",
+              "feedbackId": "feedback:45",
+              "recognitionEvent": 430,
+              "recognizedAt": 588.183333333127,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "sourceTarget": "object:743",
+              "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstMotor": "grasp",
+              "firstEvent": 433,
+              "acquiredAt": 590.8499999997913,
+              "outputTarget": "object:743",
+              "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "secondMotor": "sample",
+              "secondEvent": 437,
+              "sampledAt": 596.7999999997859,
+              "ingestionId": "ingestion:46",
+              "feedbackId": "feedback:48",
+              "recognitionEvent": 456,
+              "recognizedAt": 629.9666666664224,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

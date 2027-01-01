@@ -31,3 +31,10 @@ retention is a descriptive corroboration count only, never
 selection evidence. Both unsuccessful audit versions retained.
 Eighteen helper guards passed. This is an opt-in research aid,
 not yet a genome behavior mechanism.
+
+Separate temporal extension audit of already used seed74196,
+same gate rules and no retuning: 260 physical records, 149
+live-certified feedbacks, 412 menus (39 after 960s); zero gates
+and zero new cross-path temporal associations. This is a
+longer interval, not an independent seed. Exact independent
+opportunity adapter parity retained. See [extension audit](extension-holdout-results.json).

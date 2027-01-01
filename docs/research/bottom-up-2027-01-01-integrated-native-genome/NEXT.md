@@ -186,7 +186,7 @@ raw parity hashes and all then-new portable module guards. New
     one actual eligible new held-material sample choice, combining
     earlier own relief on independently acquired similar materials
     and later own paid acquisition from a different source appearance.
-    Live matched test frozen in composition-live; not yet causal.
+    Live matched test below.
 
 33. [Extended ordinary repeated-source life](repeated-extension/RESULT.md)
     reproduced all 26 prefix fields. Aster's initially pending sample
@@ -195,8 +195,17 @@ raw parity hashes and all then-new portable module guards. New
     13 earlier prior-source receipts revalidated from exact prefix.
     Temporal transfer, no causal choice claim.
 
-**Next**: test the separately frozen composition gate in the actual native
-world. No learned food label.
+34. [Native composition matched result](composition-live/RESULT.md)
+    48 exact shadow fields, 27 active checks; actual sampling and
+    first hunger/energy relief 23.65s sooner through combining
+    firsthand material consequences with a different acquisition
+    path, five intervening same-object attempts avoided. Genome
+    module51 portable exact helper; both ultimately learned.
+
+**Next**: [natural environmental maturity](mature-ecology/PROTOCOL.md),
+a fixed independently seeded aged world before human decisions
+to expose natural bodily consequence diversity. No learned food
+label or prescribed adverse outcome.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

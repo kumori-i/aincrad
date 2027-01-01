@@ -20,7 +20,8 @@ function describe(r){
   const priorAcq=r.contacts.find(c=>c.actorId===s.actor&&c.completion.eventId===s.query.acquisitionEvent);
   samples.push({t:req[0].t,at:b.start.at,completion:c.end.at,event:c.eventId,result:c.result,priorAcquisition:priorAcq?.completion.result??null,chainFeedback:f,nativeFeedback:native});
  }
- return {gate,samples,final:r.bodySamples.filter(x=>x.t===r.seconds*60).map(x=>({actor:x.actor,body:x.body}))};
+ const beforeFirstSample=r.decisions.filter(d=>d.actor===s.actor&&d.t>=s.t&&d.t<(samples[0]?.t??Infinity)&&d.action.targetId===s.target);
+ return {gate,samples,beforeFirstSample,final:r.bodySamples.filter(x=>x.t===r.seconds*60).map(x=>({actor:x.actor,body:x.body}))};
 }
 const out={checks,selection:s,prior,first:{index:i,shadow:w.decisions[i],active:j.decisions[i]},shadow:describe(w),active:describe(j)};
 fs.writeFileSync('active-results.json',JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify({checks,first:out.first,shadow:{samples:out.shadow.samples,final:out.shadow.final},active:{samples:out.active.samples,final:out.active.final}},null,2));

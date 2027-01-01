@@ -136,3 +136,15 @@ raw continuity gaps, matching all 86 ordinary links. See
 [actual research result](../docs/research/bottom-up-2027-01-01-integrated-native-genome/pending-capsule/RESULT.md).
 It stores bounded individual evidence, not innate food knowledge or
 a decision policy.
+
+### Compose independently learned material effects
+
+The opt-in `composeMaterialHypothesis` combines an own paid physical
+acquisition link with earlier own bodily effects of matching material
+acquired using a different path. Requires distinct material/ingestion
+identities, earlier observations only, no direct known whole path
+or adverse material evidence; uncertain, no choice authority. In
+[one matched native gate](../docs/research/bottom-up-2027-01-01-integrated-native-genome/composition-live/RESULT.md)
+this led to a held-material sampling option and actual relief 23.65s
+earlier. Both agents ended at the same coarse hunger/energy states.
+The world still attests actual physical receipts and bodily effects.

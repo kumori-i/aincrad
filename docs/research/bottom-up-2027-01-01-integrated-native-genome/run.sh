@@ -953,6 +953,10 @@ sha256sum -c freeze.sha256
 node test-composition.mjs
 replay node audit-composition.mjs
 replay cmp results.json "$composition/results.json"
+cp "$composition/"{audit-extension-holdout.mjs,extension-holdout-freeze.sha256} .
+sha256sum -c extension-holdout-freeze.sha256
+replay node audit-extension-holdout.mjs
+replay cmp extension-holdout-results.json "$composition/extension-holdout-results.json"
 
 compositionLive="$integrated/composition-live"
 mkdir "$lab/native-composition-live"
@@ -965,6 +969,21 @@ cp "$compositionLive/"{PROTOCOL.md,composition-selection.json,composition-held-h
 cp "$compositionLive/composition-run.mjs" fresh/
 patch --batch fresh/source/src/discovery.js <composition-held-hook.patch
 sha256sum -c freeze.sha256
-# Native composition shadow and active preregistered.
+(cd fresh;replay node composition-run.mjs 1 composition-shadow repeated 960 shadow)
+replay node audit-shadow.mjs
+replay cmp shadow-results.json "$compositionLive/shadow-results.json"
+(cd fresh;replay node composition-run.mjs 1 composition-active repeated 960 shadow)
+replay node audit-active.mjs
+replay cmp active-results.json "$compositionLive/active-results.json"
+cmp fresh/composition.mjs "$repo/dna/experimental/material-composition.mjs"
+node "$repo/dna/tests/material-composition.mjs"
+
+mature="$integrated/mature-ecology"
+mkdir "$lab/native-mature-ecology"
+cd "$lab/native-mature-ecology"
+ln -s ../native-repeated-source/fresh/source source
+cp "$mature/"{PROTOCOL.md,mature-world.mjs,freeze.sha256} .
+sha256sum -c freeze.sha256
+# Fixed whole-world natural maturation pending, no agents.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

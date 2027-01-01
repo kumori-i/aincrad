@@ -1132,6 +1132,30 @@
       "capabilities": [
         "pending-body-capsule"
       ]
+    },
+    {
+      "id": "material-composition",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/material-composition.mjs"
+      ],
+      "factory": "composeMaterialHypothesis",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64,
+        "minimumDistinctMaterials": 2,
+        "minimumDistinctIngestions": 2
+      },
+      "capabilities": [
+        "cross-path-material-composition"
+      ]
     }
   ],
   "experimentalRuntime": {

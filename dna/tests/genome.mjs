@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {EXPERIENCE_RULES} from '../index.mjs';
-import {DEPENDENCY_RULES,PREDICTION_RULES,GENERAL_SPECIFIC_RULES,FEATURE_RULES,SELECTIVE_FEATURE_RULES,BODY_CHAIN_RULES,AMBIENT_CHANGE_RULES,DIRECTED_PREFIX_RULES,OBSERVED_MOTOR_RULES,TENTATIVE_TRANSFER_RULES,INTERRUPTED_LINEAGE_RULES,PENDING_BODY_RULES} from '../experimental.mjs';
+import {DEPENDENCY_RULES,PREDICTION_RULES,GENERAL_SPECIFIC_RULES,FEATURE_RULES,SELECTIVE_FEATURE_RULES,BODY_CHAIN_RULES,AMBIENT_CHANGE_RULES,DIRECTED_PREFIX_RULES,OBSERVED_MOTOR_RULES,TENTATIVE_TRANSFER_RULES,INTERRUPTED_LINEAGE_RULES,PENDING_BODY_RULES,COMPOSITION_RULES} from '../experimental.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url)));
 const g=read('genome.json'),p=read('package.json'),caps=read('capabilities.json');
 assert.equal(g.schema,1);assert.equal(g.genomeVersion,p.version);assert.equal(g.genomeVersion,caps.dnaVersion);
@@ -32,6 +32,7 @@ assert.deepEqual(byId('observed-motor-source-memory').parameters,OBSERVED_MOTOR_
 assert.deepEqual(byId('tentative-own-procedure-transfer').parameters,TENTATIVE_TRANSFER_RULES);
 assert.deepEqual(byId('interrupted-material-lineage').parameters,INTERRUPTED_LINEAGE_RULES);
 assert.deepEqual(byId('pending-body-episode').parameters,PENDING_BODY_RULES);
+assert.deepEqual(byId('material-composition').parameters,COMPOSITION_RULES);
 // Native research source has host-relative imports; keep exact configured values
 // checked against its immutable source without executing the native lab.
 const reg=readFileSync(new URL('../../docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs',import.meta.url),'utf8');
