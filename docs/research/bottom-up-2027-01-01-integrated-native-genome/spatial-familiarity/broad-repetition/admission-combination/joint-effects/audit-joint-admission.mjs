@@ -1,0 +1,29 @@
+// Three matched arms: ordinary no-work refusal, admission-only physical
+// trial, and a joint own-admission/own-effect rank. Later divergence 
+// is not treated as matched counterfactual.
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';import {createNativeAdmission,attestAdmission} from './native-admission-port.mjs';import {attest} from './native-prediction-port.mjs';import {classifyTypedOutcome} from './typed-outcome.mjs';import {jointAdmissionEffect} from './joint-admission-effect.mjs';
+const [joint,admission,withheld]=process.argv.slice(3,6).map(f=>JSON.parse(fs.readFileSync(f)));
+let checks=0;const eq=(x,y,m)=>{a.deepEqual(x,y,m);checks++},ok=(x,m)=>{a.ok(x,m);checks++},key=JSON.stringify,same=(x,y)=>key(x)===key(y),hash=x=>createHash('sha256').update(key(x)).digest('hex'),tick=(f,x)=>f==='bindingReports'?x.h.t:x.endTick??x.t??x.observedAt??x.q?.t;
+eq(joint.site,admission.site);eq(joint.site,withheld.site);eq(joint.plannedSeconds,360);eq(admission.plannedSeconds,720);eq(withheld.plannedSeconds,1800);for(const d of [joint,admission,withheld]){eq(d.proofDiagnostics.length,0);eq(d.ecologyValidation.accepted,true);}
+eq(joint.jointChoices.length,1);const j=joint.jointChoices[0],p=joint.proposals.find(q=>q.actor===j.actor&&q.t===j.t&&q.proposal.joint),a0=admission.proposals.find(q=>q.actor===j.actor&&q.t===j.t&&q.proposal.kind==='admission-reuse'),w0=withheld.proposals.find(q=>q.actor===j.actor&&q.t===j.t&&q.proposal.kind==='admission-reuse');ok(p&&a0&&w0);eq(p.proposal.joint,j.z);const {kind,assemblyModule,...original}=a0.proposal;eq(j.z.original,original);eq(a0.proposal,w0.proposal);eq(p.priorOutcomes,a0.priorOutcomes);eq(p.priorOutcomes,w0.priorOutcomes);
+eq(j.z.choice.action,p.actual);eq(a0.actual,j.z.original.choice.action);eq(w0.actual,p.base.action);
+const fields=['decisions','rows','frames','menus','forecasts','contacts','bodySamples','chainReceipts','agencyOnsets','agencyOffers','accepted','socialPredictions','archiveForecasts','radialFull','radialPrefix','expressionObservations','expressionCalibrations','waterFeedback','waterEndpoints','menuBodies','stateHypotheses','admissionAccepted','motionReceipts','hypotheses','proposals','looseRecords','looseQueries','chainQueries','chainEnded','intentionEvents','agencyEnded','radialLearned','expressionWitnesses','metabolicReceipts','digestiveTransfers','authenticBodyFeedback','capacityOffers','preparedOffers','preparedEvents','recessFrames','recessTransitions','recessForecasts','noChangeObservations','bindingReports','contrastObservations','contrastCalibrations','goalSnapshots','sampleQueries','needQueries','locationFrames','noveltyQueries','noveltyDecisions','ownSelectionRecords','spatialQueries','spatialRoutes'];
+const prefix={};for(const f of fields){const arr=[joint,admission,withheld].map(d=>d[f].filter(r=>tick(f,r)<j.t));eq(arr[0],arr[1],f);eq(arr[0],arr[2],f);prefix[f]=hash(arr[0]);}
+const ae=[joint,admission,withheld].map(d=>d.appraisalEvents.filter(x=>x.at<j.at));eq(ae[0],ae[1]);eq(ae[0],ae[2]);prefix.appraisalEvents=hash(ae[0]);
+const s=j.scope,model=createNativeAdmission(s);
+const menu=(d,actor,t)=>d.menus.find(m=>m.view.actor===actor&&m.t===t),body=(d,actor,t)=>d.menuBodies.find(b=>b.actor===actor&&b.t===t),rows=(d,actor,t)=>{const q=d.rows.find(x=>x.actorId===actor&&x.t===t&&x.row.kind==='request');ok(q);return d.rows.filter(x=>x.actorId===actor&&same(x.row.token,q.row.token)).map(x=>x.row);};
+for(const r of joint.admissionAccepted.filter(r=>r.actor===s.actor&&r.session===s.session&&r.epoch===s.epoch&&r.scene===s.scene&&r.t<j.t)){
+ const {t,...record}=r,m=menu(joint,r.actor,t),b=body(joint,r.actor,t);ok(m&&b);const e={...m,body:b.body,lifecycle:b.lifecycle},rr=rows(joint,r.actor,t);eq(attestAdmission(s,e,rr),record);eq(model.receive(e,rr),record);
+}
+const m=menu(joint,j.actor,j.t),b=body(joint,j.actor,j.t),e={...m,trace:{...m.trace,selected:0},body:b.body,lifecycle:b.lifecycle},hist=joint.decisions.filter(d=>d.actor===j.actor&&d.epoch===s.epoch&&d.t<j.t);
+const z=jointAdmissionEffect(e,s,model,hist,p.priorOutcomes,(_,r)=>{const c=joint.contacts.find(c=>c.actorId===r.actor&&c.completion.token.session===r.session&&c.completion.token.epoch===r.epoch&&c.completion.eventId===r.event&&c.endTick<j.t);return c?attest(r.actor,c):null;});
+eq(z,j.z);eq(z.authority,false);ok(z.prior.allNegative&&z.prior.distinct>=2&&z.alternativeEffects.allPositive&&z.alternativeEffects.distinct>=2);
+function outcome(d,name,prop){
+ const m=menu(d,j.actor,j.t),b=body(d,j.actor,j.t),rs=rows(d,j.actor,j.t),dis=rs.find(x=>x.kind==='dispatch-return'),end=rs.find(x=>x.kind==='completion');ok(m&&b&&dis&&end);eq(m.actual,prop.actual);eq(end.request,prop.actual);
+ const ownAdmission=attestAdmission(s,{...m,body:b.body,lifecycle:b.lifecycle},rs);ok(ownAdmission);
+ const contact=d.contacts.find(c=>c.actorId===j.actor&&same(c.completion.token,end.token)&&c.completion.eventId===end.eventId);
+ const o=contact?attest(j.actor,contact):null,t=contact?classifyTypedOutcome(j.actor,contact):null;
+ return {arm:name,action:prop.actual,admission:ownAdmission.effect,code:end.result.code,paid:ownAdmission.effect==='no-work-refused'?0:end.result.durationSeconds??null,eventId:end.eventId,typed:o&&t?.ok?t.effect:null};
+}
+const result={checks,seed:joint.site.ecologySeed,t:j.t,at:j.at,actor:j.actor,prefixFields:Object.keys(prefix).length,prefixHash:hash(prefix),prior:{original:z.original.choice.action,negativeDistinct:z.prior.distinct,alternative:z.choice.action,positiveDistinct:z.alternativeEffects.distinct},arms:[outcome(joint,'joint',p),outcome(admission,'admission-only',a0),outcome(withheld,'withheld',w0)],authority:'first one-time generic own-evidence dominance on top of exact near-tie admission; no target label or task reward'};
+fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

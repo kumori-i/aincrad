@@ -1,0 +1,33 @@
+{
+  "checks": 1488,
+  "seed": 74224,
+  "prefixFields": 56,
+  "prefixHash": "e89c56b3fd49d9397279fb3ce8e93639664e6e0b970a094460b6e5bfd037f533",
+  "correctedWithheldRequired": false,
+  "baseline": "original ordinary withheld with invalid candidate adapter; no behavioral effect",
+  "gateAudit": {
+    "called": 472,
+    "not-current-frame": 23,
+    "current-frame": 449,
+    "no-unresolved-model": 344,
+    "model-candidates": 105,
+    "current-candidates": 105,
+    "unresolved-model": 105,
+    "candidate-windows": 105,
+    "route-queries": 105
+  },
+  "authority": "one first generic changed-context inquiry, preserve native safety and earlier ranks, no learned benefit assumed",
+  "arms": [
+    {
+      "arm": "active",
+      "counts": {
+        "scope-body-or-ordinary-choice": 105,
+        "native-planner-route": 105,
+        "native-near-route": 105
+      },
+      "contexts": 30,
+      "distinctRoutes": 6,
+      "choice": null
+    }
+  ]
+}

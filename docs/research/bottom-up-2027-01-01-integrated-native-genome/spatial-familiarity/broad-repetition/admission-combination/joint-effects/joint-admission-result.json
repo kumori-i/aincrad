@@ -1,0 +1,60 @@
+{
+  "checks": 228,
+  "seed": 74221,
+  "t": 8878,
+  "at": 147.96666666667656,
+  "actor": "aster",
+  "prefixFields": 56,
+  "prefixHash": "c8f16bc3f98862ac4512b308d95213ddc530df9f7654927964959e6daf9826da",
+  "prior": {
+    "original": {
+      "type": "grasp",
+      "targetId": "object:313"
+    },
+    "negativeDistinct": 2,
+    "alternative": {
+      "type": "pull",
+      "targetId": "object:313"
+    },
+    "positiveDistinct": 3
+  },
+  "arms": [
+    {
+      "arm": "joint",
+      "action": {
+        "type": "pull",
+        "targetId": "object:313"
+      },
+      "admission": "admitted",
+      "code": "piece_detached",
+      "paid": 4.592144194425459,
+      "eventId": 117,
+      "typed": null
+    },
+    {
+      "arm": "admission-only",
+      "action": {
+        "type": "grasp",
+        "targetId": "object:313"
+      },
+      "admission": "admitted",
+      "code": "object_still_attached",
+      "paid": 2.3929420952904543,
+      "eventId": 117,
+      "typed": "observed-nondetachment"
+    },
+    {
+      "arm": "withheld",
+      "action": {
+        "type": "catch",
+        "targetId": "object:313"
+      },
+      "admission": "no-work-refused",
+      "code": "fish_unavailable",
+      "paid": 0,
+      "eventId": 117,
+      "typed": null
+    }
+  ],
+  "authority": "first one-time generic own-evidence dominance on top of exact near-tie admission; no target label or task reward"
+}

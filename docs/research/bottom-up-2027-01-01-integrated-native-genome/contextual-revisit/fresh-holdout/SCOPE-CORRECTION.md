@@ -11,3 +11,12 @@ trajectory. If no intervention happens, compare the 56 ordinary
 fields exactly against original withheld and independently validate
 the newly working adapter. Any genuine new intervention instead
 requires a separately corrected withheld arm before causal claims.
+
+Corrected actual active completed 1800 seconds. 1,488 direct checks,
+56 ordinary trace fields exactly reproduced the full original withheld
+ordinary trajectory. Actual live adapter returned 105 candidate
+windows, all with a real near planner route, across six distinct
+actor-location combinations; all were protected by ordinary or body
+constraints. Thirty actual own contextual experiences. No new choice.
+This is a valid independent null of the corrected active experiment,
+not evidence of failed learning or an action the agents refused.

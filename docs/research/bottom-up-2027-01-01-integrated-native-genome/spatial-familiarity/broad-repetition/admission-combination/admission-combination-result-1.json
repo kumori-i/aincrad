@@ -1,0 +1,225 @@
+{
+  "checks": 1307,
+  "seed": 74222,
+  "prefixFields": 56,
+  "prefixHash": "6bcb55bbb5bd67413ae1148233fff6a9c2a462f7584c42ac2633224ffdf05380",
+  "firstMatched": {
+    "active": {
+      "actor": "aster",
+      "t": 14548,
+      "at": 242.46666666675176,
+      "base": {
+        "type": "catch",
+        "targetId": "object:731"
+      },
+      "actual": {
+        "type": "pull",
+        "targetId": "object:731"
+      },
+      "proofs": 34,
+      "priorDenied": 2,
+      "priorAdmitted": 1,
+      "dispatch": true,
+      "code": "nothing_detached",
+      "paid": 4.502301761910661,
+      "ownResult": "observed-nondetachment"
+    },
+    "withheld": {
+      "actor": "aster",
+      "t": 14548,
+      "at": 242.46666666675176,
+      "base": {
+        "type": "catch",
+        "targetId": "object:731"
+      },
+      "actual": {
+        "type": "catch",
+        "targetId": "object:731"
+      },
+      "proofs": 34,
+      "priorDenied": 2,
+      "priorAdmitted": 1,
+      "dispatch": false,
+      "code": "fish_unavailable",
+      "paid": 0,
+      "ownResult": null
+    }
+  },
+  "descriptiveAfterDivergence": {
+    "active": {
+      "choices": [
+        {
+          "actor": "aster",
+          "t": 14548,
+          "at": 242.46666666675176,
+          "base": {
+            "type": "catch",
+            "targetId": "object:731"
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:731"
+          },
+          "proofs": 34,
+          "priorDenied": 2,
+          "priorAdmitted": 1,
+          "dispatch": true,
+          "code": "nothing_detached",
+          "paid": 4.502301761910661,
+          "ownResult": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "t": 19558,
+          "at": 325.96666666669887,
+          "base": {
+            "type": "catch",
+            "targetId": "object:731"
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:731"
+          },
+          "proofs": 40,
+          "priorDenied": 2,
+          "priorAdmitted": 2,
+          "dispatch": true,
+          "code": "object_held",
+          "paid": 2.2511508809553304,
+          "ownResult": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "t": 19704,
+          "at": 328.40000000003,
+          "base": {
+            "type": "catch",
+            "targetId": "object:739"
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "proofs": 30,
+          "priorDenied": 2,
+          "priorAdmitted": 3,
+          "dispatch": true,
+          "code": "object_held",
+          "paid": 2.1291100517900943,
+          "ownResult": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "t": 25439,
+          "at": 423.9833333332764,
+          "base": {
+            "type": "catch",
+            "targetId": "object:743"
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:743"
+          },
+          "proofs": 35,
+          "priorDenied": 2,
+          "priorAdmitted": 5,
+          "dispatch": true,
+          "code": "object_held",
+          "paid": 2.0240685366780475,
+          "ownResult": "custody-acquired"
+        },
+        {
+          "actor": "mira",
+          "t": 26561,
+          "at": 442.6833333332594,
+          "base": {
+            "type": "catch",
+            "targetId": "object:744"
+          },
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:744"
+          },
+          "proofs": 39,
+          "priorDenied": 2,
+          "priorAdmitted": 6,
+          "dispatch": true,
+          "code": "object_held",
+          "paid": 1.99241309060578,
+          "ownResult": "custody-acquired"
+        }
+      ],
+      "allSynchronousRefusals": 51,
+      "actualNoveltyDecisions": 0,
+      "acceptedAdmissions": 83
+    },
+    "withheld": {
+      "choices": [
+        {
+          "actor": "aster",
+          "t": 14548,
+          "at": 242.46666666675176,
+          "base": {
+            "type": "catch",
+            "targetId": "object:731"
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:731"
+          },
+          "proofs": 34,
+          "priorDenied": 2,
+          "priorAdmitted": 1,
+          "dispatch": false,
+          "code": "fish_unavailable",
+          "paid": 0,
+          "ownResult": null
+        },
+        {
+          "actor": "aster",
+          "t": 14587,
+          "at": 243.11666666675228,
+          "base": {
+            "type": "catch",
+            "targetId": "object:733"
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:733"
+          },
+          "proofs": 35,
+          "priorDenied": 3,
+          "priorAdmitted": 1,
+          "dispatch": false,
+          "code": "fish_unavailable",
+          "paid": 0,
+          "ownResult": null
+        },
+        {
+          "actor": "mira",
+          "t": 20290,
+          "at": 338.1666666666878,
+          "base": {
+            "type": "catch",
+            "targetId": "object:740"
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:740"
+          },
+          "proofs": 31,
+          "priorDenied": 2,
+          "priorAdmitted": 4,
+          "dispatch": false,
+          "code": "fish_unavailable",
+          "paid": 0,
+          "ownResult": null
+        }
+      ],
+      "allSynchronousRefusals": 54,
+      "actualNoveltyDecisions": 0,
+      "acceptedAdmissions": 80
+    }
+  },
+  "authority": "existing independently verified own admission learner, unchanged native priorities and spatial curiosity; only first matched gate is causal"
+}

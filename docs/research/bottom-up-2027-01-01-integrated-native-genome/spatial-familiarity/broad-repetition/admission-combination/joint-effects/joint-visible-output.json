@@ -1,0 +1,111 @@
+{
+  "checks": 26,
+  "seed": 74221,
+  "authority": false,
+  "strictTypedOutcome": {
+    "ok": false,
+    "reason": "no-proven-completed-contact"
+  },
+  "ownOutput": {
+    "ok": true,
+    "effect": "new-visible-owned-output",
+    "authority": false,
+    "actor": "aster",
+    "token": {
+      "session": "capture-1",
+      "actor": "aster",
+      "epoch": 0,
+      "sequence": 53
+    },
+    "eventId": 117,
+    "request": {
+      "type": "pull",
+      "targetId": "object:313"
+    },
+    "clock": {
+      "startedAt": 147.96666666667656,
+      "endedAt": 152.56666666668022,
+      "wallSeconds": 4.600000000003661,
+      "paidSeconds": 4.592144194425459,
+      "exactClockEquality": false
+    },
+    "sourceBefore": {
+      "id": "object:313",
+      "scene": "valley",
+      "position": {
+        "x": -2381.5686858196605,
+        "y": 4892.13038290192
+      },
+      "appearance": {
+        "shape": "tuft of narrow blades",
+        "color": "green",
+        "texture": "fibrous",
+        "details": "dense blades"
+      },
+      "motion": "still",
+      "count": 42
+    },
+    "sourceAfter": {
+      "id": "object:313",
+      "scene": "valley",
+      "position": {
+        "x": -2381.5686858196605,
+        "y": 4892.13038290192
+      },
+      "appearance": {
+        "shape": "tuft of narrow blades",
+        "color": "green",
+        "texture": "fibrous",
+        "details": "dense blades"
+      },
+      "motion": "still",
+      "count": 42
+    },
+    "output": {
+      "id": "object:737",
+      "scene": "valley",
+      "position": {
+        "x": -2381.5686858196605,
+        "y": 4892.13038290192
+      },
+      "appearance": {
+        "shape": "long narrow blades",
+        "color": "green",
+        "texture": "fibrous",
+        "smell": "fresh green"
+      },
+      "motion": "still",
+      "count": 1
+    },
+    "visibleCountDelta": 0,
+    "inventoryBefore": [
+      "object:731",
+      "object:733",
+      "object:728"
+    ],
+    "inventoryAfter": [
+      "object:731",
+      "object:733",
+      "object:728",
+      "object:737"
+    ]
+  },
+  "samples": [
+    {
+      "event": 127,
+      "at": 170.83333333336142,
+      "paid": 3.280615062869466,
+      "ingestion": "ingestion:6",
+      "massGrams": 30,
+      "bodily": []
+    },
+    {
+      "event": 212,
+      "at": 282.60000000007165,
+      "paid": 3.0917886975737057,
+      "ingestion": "ingestion:11",
+      "massGrams": 15,
+      "bodily": []
+    }
+  ]
+}

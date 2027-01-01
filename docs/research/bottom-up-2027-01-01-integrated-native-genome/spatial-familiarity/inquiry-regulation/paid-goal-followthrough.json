@@ -1,0 +1,94 @@
+{
+  "checks": 53,
+  "seed": 74221,
+  "authority": false,
+  "outcomes": [
+    {
+      "actor": "aster",
+      "target": {
+        "x": -2800,
+        "y": 4720
+      },
+      "failedAttempts": 2,
+      "paidFailedSeconds": 10.449999999999992,
+      "knownGoal": null,
+      "arrived": null,
+      "sameGoal": false,
+      "followups": []
+    },
+    {
+      "actor": "mira",
+      "target": {
+        "x": -2240,
+        "y": 4960
+      },
+      "failedAttempts": 4,
+      "paidFailedSeconds": 10.583333333333316,
+      "knownGoal": {
+        "techniqueId": "technique:mira:35",
+        "sourceId": "object:662",
+        "previousSuccesses": 8,
+        "need": "food"
+      },
+      "arrived": {
+        "startedAt": 318.71666666670546,
+        "endedAt": 322.6833333333685,
+        "paid": 3.7999999999999914,
+        "eventId": 267
+      },
+      "sameGoal": true,
+      "followups": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:662",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 269,
+          "acquiredAt": 327.7833333333639,
+          "outputTarget": "object:745",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 271,
+          "sampledAt": 331.0500000000276,
+          "ingestionId": "ingestion:39",
+          "feedbackId": "feedback:49",
+          "recognitionEvent": 313,
+          "recognizedAt": 376.53333333331955,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:662",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 269,
+          "acquiredAt": 327.7833333333639,
+          "outputTarget": "object:745",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 271,
+          "sampledAt": 331.0500000000276,
+          "ingestionId": "ingestion:39",
+          "feedbackId": "feedback:50",
+          "recognitionEvent": 316,
+          "recognizedAt": 380.4666666666493,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    }
+  ]
+}

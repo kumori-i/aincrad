@@ -26,3 +26,17 @@ Pure route regulation: 26 guards. Pure exact-payment observer: 29
 guards. Native engineering fixture: three exact paid and full behavior
 parity tests. No default, save, policy or genome promotion of the
 route-regulation prototype.
+
+## Follow-through matters more than a failed-attempt count
+Exact continuation and bodily proof audit: Mira's four blocked food
+moves concerned a personally remembered source with eight prior
+successful uses of the same technique. She did not abandon the goal;
+a fifth attempt actually paid 3.8 seconds and arrived at322.6833s,
+then she pulled and sampled its output, and personally experienced
+sustained hunger/energy relief at376.5333s (plus later water relief).
+The longer raw trajectory exactly matches the observer probe up to
+360s. Aster's two blocked optional moves toward one target had no
+same-target arrival within that probe. Do not equate repeated failed
+moves with wasted persistence. Regulate using attainable alternative
+route, progress, evidence and bodily need; never force abandonment
+merely from a fixed retry count.

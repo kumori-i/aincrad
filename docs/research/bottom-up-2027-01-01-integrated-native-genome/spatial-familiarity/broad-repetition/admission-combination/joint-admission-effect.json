@@ -1,0 +1,780 @@
+{
+  "checks": 2185,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74221,
+      "seconds": 720,
+      "proposals": 2,
+      "conflicts": 1,
+      "evaluated": [
+        {
+          "actor": "aster",
+          "t": 8878,
+          "at": 147.96666666667656,
+          "source": "object:313",
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:313"
+          },
+          "selected": {
+            "i": 5,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:313"
+            },
+            "gap": 0.7963229645974934,
+            "admissions": 3,
+            "positive": 0,
+            "negative": 2,
+            "distinct": 2
+          },
+          "options": [
+            {
+              "i": 5,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:313"
+              },
+              "gap": 0.7963229645974934,
+              "admissions": 3,
+              "positive": 0,
+              "negative": 2,
+              "distinct": 2
+            },
+            {
+              "i": 6,
+              "action": {
+                "type": "pull",
+                "targetId": "object:313"
+              },
+              "gap": 0.8114545168355107,
+              "admissions": 2,
+              "positive": 3,
+              "negative": 0,
+              "distinct": 3
+            }
+          ],
+          "reason": "separate-effects-strict-dominance",
+          "alternatives": [
+            {
+              "i": 6,
+              "action": {
+                "type": "pull",
+                "targetId": "object:313"
+              },
+              "gap": 0.8114545168355107,
+              "admissions": 2,
+              "positive": 3,
+              "negative": 0,
+              "distinct": 3
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 29545,
+          "at": 492.4166666665475,
+          "source": "object:750",
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:750"
+          },
+          "selected": {
+            "i": 4,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:750"
+            },
+            "gap": 1.0604001716710627,
+            "admissions": 3,
+            "positive": 3,
+            "negative": 0,
+            "distinct": 3
+          },
+          "options": [
+            {
+              "i": 1,
+              "action": {
+                "type": "pull",
+                "targetId": "object:750"
+              },
+              "gap": 0.07586393598467112,
+              "admissions": 2,
+              "positive": 0,
+              "negative": 3,
+              "distinct": 3
+            },
+            {
+              "i": 4,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:750"
+              },
+              "gap": 1.0604001716710627,
+              "admissions": 3,
+              "positive": 3,
+              "negative": 0,
+              "distinct": 3
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        }
+      ]
+    },
+    {
+      "seed": 74222,
+      "seconds": 720,
+      "proposals": 5,
+      "conflicts": 0,
+      "evaluated": [
+        {
+          "actor": "aster",
+          "t": 14548,
+          "at": 242.46666666675176,
+          "source": "object:731",
+          "actual": {
+            "type": "pull",
+            "targetId": "object:731"
+          },
+          "selected": {
+            "i": 4,
+            "action": {
+              "type": "pull",
+              "targetId": "object:731"
+            },
+            "gap": 1.2901375265792012,
+            "admissions": 1,
+            "positive": 0,
+            "negative": 1,
+            "distinct": 1
+          },
+          "options": [
+            {
+              "i": 4,
+              "action": {
+                "type": "pull",
+                "targetId": "object:731"
+              },
+              "gap": 1.2901375265792012,
+              "admissions": 1,
+              "positive": 0,
+              "negative": 1,
+              "distinct": 1
+            },
+            {
+              "i": 5,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:731"
+              },
+              "gap": 1.4360480909235775,
+              "admissions": 1,
+              "positive": 1,
+              "negative": 0,
+              "distinct": 1
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "aster",
+          "t": 19558,
+          "at": 325.96666666669887,
+          "source": "object:731",
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:731"
+          },
+          "selected": {
+            "i": 2,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:731"
+            },
+            "gap": 1.4397897799499333,
+            "admissions": 2,
+            "positive": 2,
+            "negative": 0,
+            "distinct": 2
+          },
+          "options": [
+            {
+              "i": 2,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:731"
+              },
+              "gap": 1.4397897799499333,
+              "admissions": 2,
+              "positive": 2,
+              "negative": 0,
+              "distinct": 2
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "mira",
+          "t": 19704,
+          "at": 328.40000000003,
+          "source": "object:739",
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "selected": {
+            "i": 1,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:739"
+            },
+            "gap": 0.1791890342719853,
+            "admissions": 3,
+            "positive": 3,
+            "negative": 0,
+            "distinct": 3
+          },
+          "options": [
+            {
+              "i": 1,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:739"
+              },
+              "gap": 0.1791890342719853,
+              "admissions": 3,
+              "positive": 3,
+              "negative": 0,
+              "distinct": 3
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "mira",
+          "t": 25439,
+          "at": 423.9833333332764,
+          "source": "object:743",
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:743"
+          },
+          "selected": {
+            "i": 3,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:743"
+            },
+            "gap": 0.31650374503806233,
+            "admissions": 5,
+            "positive": 5,
+            "negative": 0,
+            "distinct": 5
+          },
+          "options": [
+            {
+              "i": 1,
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:743"
+              },
+              "gap": 0.15126571245491505,
+              "admissions": 2,
+              "positive": 0,
+              "negative": 0,
+              "distinct": 0
+            },
+            {
+              "i": 2,
+              "action": {
+                "type": "pull",
+                "targetId": "object:743"
+              },
+              "gap": 0.15268920827656984,
+              "admissions": 4,
+              "positive": 0,
+              "negative": 3,
+              "distinct": 3
+            },
+            {
+              "i": 3,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:743"
+              },
+              "gap": 0.31650374503806233,
+              "admissions": 5,
+              "positive": 5,
+              "negative": 0,
+              "distinct": 5
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "mira",
+          "t": 26561,
+          "at": 442.6833333332594,
+          "source": "object:744",
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:744"
+          },
+          "selected": {
+            "i": 1,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:744"
+            },
+            "gap": 1.236656524706632,
+            "admissions": 6,
+            "positive": 6,
+            "negative": 0,
+            "distinct": 6
+          },
+          "options": [
+            {
+              "i": 1,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:744"
+              },
+              "gap": 1.236656524706632,
+              "admissions": 6,
+              "positive": 6,
+              "negative": 0,
+              "distinct": 6
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        }
+      ]
+    },
+    {
+      "seed": 74221,
+      "seconds": 1800,
+      "proposals": 5,
+      "conflicts": 3,
+      "evaluated": [
+        {
+          "actor": "aster",
+          "t": 8878,
+          "at": 147.96666666667656,
+          "source": "object:313",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:313"
+          },
+          "selected": {
+            "i": 5,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:313"
+            },
+            "gap": 0.7963229645974934,
+            "admissions": 3,
+            "positive": 0,
+            "negative": 2,
+            "distinct": 2
+          },
+          "options": [
+            {
+              "i": 5,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:313"
+              },
+              "gap": 0.7963229645974934,
+              "admissions": 3,
+              "positive": 0,
+              "negative": 2,
+              "distinct": 2
+            },
+            {
+              "i": 6,
+              "action": {
+                "type": "pull",
+                "targetId": "object:313"
+              },
+              "gap": 0.8114545168355107,
+              "admissions": 2,
+              "positive": 3,
+              "negative": 0,
+              "distinct": 3
+            }
+          ],
+          "reason": "separate-effects-strict-dominance",
+          "alternatives": [
+            {
+              "i": 6,
+              "action": {
+                "type": "pull",
+                "targetId": "object:313"
+              },
+              "gap": 0.8114545168355107,
+              "admissions": 2,
+              "positive": 3,
+              "negative": 0,
+              "distinct": 3
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 8917,
+          "at": 148.61666666667708,
+          "source": "object:659",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:659"
+          },
+          "selected": {
+            "i": 9,
+            "action": {
+              "type": "strike",
+              "targetId": "object:659"
+            },
+            "gap": 1.2031852412037551,
+            "admissions": 3,
+            "positive": 0,
+            "negative": 3,
+            "distinct": 3
+          },
+          "options": [
+            {
+              "i": 9,
+              "action": {
+                "type": "strike",
+                "targetId": "object:659"
+              },
+              "gap": 1.2031852412037551,
+              "admissions": 3,
+              "positive": 0,
+              "negative": 3,
+              "distinct": 3
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "aster",
+          "t": 31129,
+          "at": 518.8166666665235,
+          "source": "object:665",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:665"
+          },
+          "selected": {
+            "i": 5,
+            "action": {
+              "type": "strike",
+              "targetId": "object:665"
+            },
+            "gap": 1.1124528660438955,
+            "admissions": 4,
+            "positive": 0,
+            "negative": 5,
+            "distinct": 5
+          },
+          "options": [
+            {
+              "i": 3,
+              "action": {
+                "type": "pull",
+                "targetId": "object:665"
+              },
+              "gap": 0.827466526068747,
+              "admissions": 3,
+              "positive": 5,
+              "negative": 0,
+              "distinct": 5
+            },
+            {
+              "i": 5,
+              "action": {
+                "type": "strike",
+                "targetId": "object:665"
+              },
+              "gap": 1.1124528660438955,
+              "admissions": 4,
+              "positive": 0,
+              "negative": 5,
+              "distinct": 5
+            }
+          ],
+          "reason": "separate-effects-strict-dominance",
+          "alternatives": [
+            {
+              "i": 3,
+              "action": {
+                "type": "pull",
+                "targetId": "object:665"
+              },
+              "gap": 0.827466526068747,
+              "admissions": 3,
+              "positive": 5,
+              "negative": 0,
+              "distinct": 5
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 31169,
+          "at": 519.4833333331895,
+          "source": "object:668",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:668"
+          },
+          "selected": {
+            "i": 3,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:668"
+            },
+            "gap": 0.4794361502863467,
+            "admissions": 4,
+            "positive": 0,
+            "negative": 3,
+            "distinct": 3
+          },
+          "options": [
+            {
+              "i": 2,
+              "action": {
+                "type": "pull",
+                "targetId": "object:668"
+              },
+              "gap": 0.16268604341894388,
+              "admissions": 3,
+              "positive": 5,
+              "negative": 0,
+              "distinct": 5
+            },
+            {
+              "i": 3,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:668"
+              },
+              "gap": 0.4794361502863467,
+              "admissions": 4,
+              "positive": 0,
+              "negative": 3,
+              "distinct": 3
+            }
+          ],
+          "reason": "separate-effects-strict-dominance",
+          "alternatives": [
+            {
+              "i": 2,
+              "action": {
+                "type": "pull",
+                "targetId": "object:668"
+              },
+              "gap": 0.16268604341894388,
+              "admissions": 3,
+              "positive": 5,
+              "negative": 0,
+              "distinct": 5
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 42910,
+          "at": 715.1666666663449,
+          "source": "object:750",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:750"
+          },
+          "selected": {
+            "i": 7,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:750"
+            },
+            "gap": 1.211791839916259,
+            "admissions": 5,
+            "positive": 6,
+            "negative": 0,
+            "distinct": 6
+          },
+          "options": [
+            {
+              "i": 7,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:750"
+              },
+              "gap": 1.211791839916259,
+              "admissions": 5,
+              "positive": 6,
+              "negative": 0,
+              "distinct": 6
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        }
+      ]
+    },
+    {
+      "seed": 74222,
+      "seconds": 1800,
+      "proposals": 3,
+      "conflicts": 0,
+      "evaluated": [
+        {
+          "actor": "aster",
+          "t": 14548,
+          "at": 242.46666666675176,
+          "source": "object:731",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:731"
+          },
+          "selected": {
+            "i": 4,
+            "action": {
+              "type": "pull",
+              "targetId": "object:731"
+            },
+            "gap": 1.2901375265792012,
+            "admissions": 1,
+            "positive": 0,
+            "negative": 1,
+            "distinct": 1
+          },
+          "options": [
+            {
+              "i": 4,
+              "action": {
+                "type": "pull",
+                "targetId": "object:731"
+              },
+              "gap": 1.2901375265792012,
+              "admissions": 1,
+              "positive": 0,
+              "negative": 1,
+              "distinct": 1
+            },
+            {
+              "i": 5,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:731"
+              },
+              "gap": 1.4360480909235775,
+              "admissions": 1,
+              "positive": 1,
+              "negative": 0,
+              "distinct": 1
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "aster",
+          "t": 14587,
+          "at": 243.11666666675228,
+          "source": "object:733",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:733"
+          },
+          "selected": {
+            "i": 3,
+            "action": {
+              "type": "pull",
+              "targetId": "object:733"
+            },
+            "gap": 1.1172724114730954,
+            "admissions": 1,
+            "positive": 0,
+            "negative": 1,
+            "distinct": 1
+          },
+          "options": [
+            {
+              "i": 3,
+              "action": {
+                "type": "pull",
+                "targetId": "object:733"
+              },
+              "gap": 1.1172724114730954,
+              "admissions": 1,
+              "positive": 0,
+              "negative": 1,
+              "distinct": 1
+            },
+            {
+              "i": 4,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:733"
+              },
+              "gap": 1.1604939443059266,
+              "admissions": 1,
+              "positive": 1,
+              "negative": 0,
+              "distinct": 1
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        },
+        {
+          "actor": "mira",
+          "t": 20290,
+          "at": 338.1666666666878,
+          "source": "object:740",
+          "actual": {
+            "type": "catch",
+            "targetId": "object:740"
+          },
+          "selected": {
+            "i": 3,
+            "action": {
+              "type": "pull",
+              "targetId": "object:740"
+            },
+            "gap": 1.4502774709835649,
+            "admissions": 4,
+            "positive": 0,
+            "negative": 3,
+            "distinct": 3
+          },
+          "options": [
+            {
+              "i": 3,
+              "action": {
+                "type": "pull",
+                "targetId": "object:740"
+              },
+              "gap": 1.4502774709835649,
+              "admissions": 4,
+              "positive": 0,
+              "negative": 3,
+              "distinct": 3
+            }
+          ],
+          "reason": "no-strict-own-effect-conflict",
+          "alternatives": []
+        }
+      ]
+    }
+  ]
+}
