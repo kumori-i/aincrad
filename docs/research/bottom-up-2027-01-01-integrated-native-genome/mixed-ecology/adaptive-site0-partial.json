@@ -1,0 +1,112 @@
+{
+  "checks": 2819,
+  "sites": [
+    {
+      "i": 0,
+      "status": "observed",
+      "fields": 48,
+      "behaviorHash": "9dbb382191edf73f90f7299d59aa7a342d7b1f66c3368f92f89011693e014fda",
+      "common": 3255,
+      "commonMovingAnimal": 549,
+      "rates": {
+        "fast": {
+          "counts": {
+            "samples": 3840,
+            "animalVisible": 2392,
+            "fastSamples": 0
+          },
+          "all": {
+            "n": 15274,
+            "errors": {
+              "still": 17.599390754728944,
+              "velocity": 35.29084971709793,
+              "mix": 19.939037157414486
+            }
+          },
+          "movingAnimal": {
+            "n": 2225,
+            "errors": {
+              "still": 119.96361587080625,
+              "velocity": 240.55925412520506,
+              "mix": 135.90776085184606
+            }
+          },
+          "commonMovingAnimal": {
+            "n": 549,
+            "errors": {
+              "still": 0,
+              "velocity": 234.72116868474788,
+              "mix": 31.644662366171342
+            }
+          }
+        },
+        "base": {
+          "counts": {
+            "samples": 960,
+            "animalVisible": 600,
+            "fastSamples": 0
+          },
+          "all": {
+            "n": 3709,
+            "errors": {
+              "still": 89.32780183820451,
+              "velocity": 82.3485840937916,
+              "mix": 66.26433836070886
+            }
+          },
+          "movingAnimal": {
+            "n": 551,
+            "errors": {
+              "still": 597.0332086308669,
+              "velocity": 551.7303418084721,
+              "mix": 443.7760460637612
+            }
+          },
+          "commonMovingAnimal": {
+            "n": 549,
+            "errors": {
+              "still": 599.0846539243535,
+              "velocity": 543.0338072096135,
+              "mix": 438.2836388549563
+            }
+          }
+        },
+        "adaptive": {
+          "counts": {
+            "samples": 2770,
+            "animalVisible": 2260,
+            "fastSamples": 2413
+          },
+          "all": {
+            "n": 13218,
+            "errors": {
+              "still": 20.206095997746594,
+              "velocity": 39.73065373461229,
+              "mix": 22.810216813186717
+            }
+          },
+          "movingAnimal": {
+            "n": 2206,
+            "errors": {
+              "still": 120.21311324706643,
+              "velocity": 236.34255798446665,
+              "mix": 135.69871268799216
+            }
+          },
+          "commonMovingAnimal": {
+            "n": 549,
+            "errors": {
+              "still": 19.904072898768025,
+              "velocity": 249.50229076383673,
+              "mix": 51.16092241744303
+            }
+          }
+        }
+      }
+    },
+    {
+      "i": 1,
+      "status": "pending"
+    }
+  ]
+}

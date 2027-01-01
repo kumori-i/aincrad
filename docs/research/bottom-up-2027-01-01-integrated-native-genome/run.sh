@@ -515,3 +515,14 @@ cp "$mixed/"{ADMISSION-HOLDOUT-PROTOCOL.md,admission-holdout-freeze.sha256,audit
 cp "$mixed/habitat-admission-active-run.mjs" fresh/
 sha256sum -c admission-holdout-freeze.sha256
 # Fresh holdout active result pending.
+(cd fresh;node local-sense-run.mjs 0 admission-withheld habitat 480 shadow)
+node audit-local-sense.mjs
+cmp local-sense-results.json "$mixed/local-sense-results.json"
+node audit-motion-effects.mjs
+cmp motion-effects-results.json "$mixed/motion-effects-results.json"
+cp "$mixed/"{ADAPTIVE-SENSE-PROTOCOL.md,adaptive-cadence.mjs,audit-adaptive-sense.mjs,adaptive-freeze.sha256} .
+cp "$mixed/local-sense-site1-run.mjs" fresh/
+sha256sum -c adaptive-freeze.sha256
+node audit-adaptive-sense.mjs
+cmp adaptive-sense-results.json "$mixed/adaptive-site0-partial.json"
+# Independent cadence replication pending.

@@ -1,0 +1,212 @@
+{
+  "checks": 20818,
+  "fields": 48,
+  "behaviorHash": "9dbb382191edf73f90f7299d59aa7a342d7b1f66c3368f92f89011693e014fda",
+  "localFrames": 3840,
+  "commonForecasts": 1782,
+  "commonMoving": 288,
+  "commonMovingAnimal": 275,
+  "rates": {
+    "15": {
+      "animalSight": 2392,
+      "animalObjects": 4483,
+      "all": {
+        "n": 15274,
+        "meanSquaredError": {
+          "still": 17.599390754728944,
+          "velocity": 35.29084971709793,
+          "mix": 19.939037157414486
+        },
+        "learnedWeightCount": 15259
+      },
+      "moving": {
+        "n": 2343,
+        "meanSquaredError": {
+          "still": 114.73030063496795,
+          "velocity": 230.06079324752614,
+          "mix": 129.98243855840752
+        },
+        "learnedWeightCount": 2338
+      },
+      "animal": {
+        "n": 4424,
+        "meanSquaredError": {
+          "still": 60.33432308149727,
+          "velocity": 120.98651456342252,
+          "mix": 68.35324771594881
+        },
+        "learnedWeightCount": 4418
+      },
+      "movingAnimal": {
+        "n": 2225,
+        "meanSquaredError": {
+          "still": 119.96361587080625,
+          "velocity": 240.55925412520506,
+          "mix": 135.90776085184606
+        },
+        "learnedWeightCount": 2221
+      },
+      "common": {
+        "n": 1782,
+        "meanSquaredError": {
+          "still": 0,
+          "velocity": 33.46583411724295,
+          "mix": 4.705726223083078
+        },
+        "learnedWeightCount": 1782
+      },
+      "commonMoving": {
+        "n": 288,
+        "meanSquaredError": {
+          "still": 0,
+          "velocity": 207.06984860044076,
+          "mix": 29.11668100532654
+        },
+        "learnedWeightCount": 288
+      },
+      "commonAnimal": {
+        "n": 527,
+        "meanSquaredError": {
+          "still": 0,
+          "velocity": 112.66527388629056,
+          "mix": 15.85190027869282
+        },
+        "learnedWeightCount": 527
+      }
+    },
+    "60": {
+      "animalSight": 600,
+      "animalObjects": 1122,
+      "all": {
+        "n": 3709,
+        "meanSquaredError": {
+          "still": 89.32780183820451,
+          "velocity": 82.3485840937916,
+          "mix": 66.26433836070886
+        },
+        "learnedWeightCount": 3696
+      },
+      "moving": {
+        "n": 579,
+        "meanSquaredError": {
+          "still": 572.2224818962012,
+          "velocity": 527.5145050153247,
+          "mix": 424.48088252136296
+        },
+        "learnedWeightCount": 576
+      },
+      "animal": {
+        "n": 1082,
+        "meanSquaredError": {
+          "still": 304.034471308325,
+          "velocity": 280.96434227030323,
+          "mix": 225.98946523210023
+        },
+        "learnedWeightCount": 1078
+      },
+      "movingAnimal": {
+        "n": 551,
+        "meanSquaredError": {
+          "still": 597.0332086308669,
+          "velocity": 551.7303418084721,
+          "mix": 443.7760460637612
+        },
+        "learnedWeightCount": 549
+      },
+      "common": {
+        "n": 1782,
+        "meanSquaredError": {
+          "still": 87.99484835877506,
+          "velocity": 80.61887235395416,
+          "mix": 66.16541943962119
+        },
+        "learnedWeightCount": 1782
+      },
+      "commonMoving": {
+        "n": 288,
+        "meanSquaredError": {
+          "still": 544.4681242199207,
+          "velocity": 498.8292726900914,
+          "mix": 409.3985327826561
+        },
+        "learnedWeightCount": 288
+      },
+      "commonAnimal": {
+        "n": 527,
+        "meanSquaredError": {
+          "still": 296.0617180086223,
+          "velocity": 270.70300390818164,
+          "mix": 222.51792782845095
+        },
+        "learnedWeightCount": 527
+      }
+    },
+    "120": {
+      "animalSight": 298,
+      "animalObjects": 556,
+      "all": {
+        "n": 1786,
+        "meanSquaredError": {
+          "still": 249.9556538669122,
+          "velocity": 240.66171999602741,
+          "mix": 192.1850283450326
+        },
+        "learnedWeightCount": 1773
+      },
+      "moving": {
+        "n": 287,
+        "meanSquaredError": {
+          "still": 1555.4731630881713,
+          "velocity": 1497.6370449927003,
+          "mix": 1195.9667617568928
+        },
+        "learnedWeightCount": 284
+      },
+      "animal": {
+        "n": 527,
+        "meanSquaredError": {
+          "still": 840.92609438055,
+          "velocity": 813.7492195288222,
+          "mix": 649.2969796505233
+        },
+        "learnedWeightCount": 523
+      },
+      "movingAnimal": {
+        "n": 274,
+        "meanSquaredError": {
+          "still": 1617.401648680839,
+          "velocity": 1565.1307981448515,
+          "mix": 1248.8303221745466
+        },
+        "learnedWeightCount": 272
+      },
+      "common": {
+        "n": 1782,
+        "meanSquaredError": {
+          "still": 250.5167215523598,
+          "velocity": 241.20192587705105,
+          "mix": 192.61642010338284
+        },
+        "learnedWeightCount": 1769
+      },
+      "commonMoving": {
+        "n": 288,
+        "meanSquaredError": {
+          "still": 1550.0722146052262,
+          "velocity": 1492.4369163642534,
+          "mix": 1191.8140993896814
+        },
+        "learnedWeightCount": 285
+      },
+      "commonAnimal": {
+        "n": 527,
+        "meanSquaredError": {
+          "still": 840.92609438055,
+          "velocity": 813.7492195288222,
+          "mix": 649.2969796505233
+        },
+        "learnedWeightCount": 523
+      }
+    }
+  }
+}
