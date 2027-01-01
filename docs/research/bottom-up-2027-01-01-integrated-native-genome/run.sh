@@ -2334,6 +2334,35 @@ sha256sum -c third-social-repeat-freeze.sha256
 node --check third-social-repeat-run.mjs
 node --check audit-third-social-repeat.mjs
 node --check verify-third-social-prefix.mjs
+cp "$mobileRich/third-mobile/social-repeat/"{compact-third-social-repeat.mjs,audit-social-material-origin.mjs} .
+(cd "$mobileRich/third-mobile/social-repeat";sha256sum -c results.sha256)
+for arm in multi single three;do
+ replay node third-social-repeat-run.mjs 1 admission-withheld third-mobile 900 shadow on active shadow physical active withheld "$arm"
+done
+replay node verify-third-social-prefix.mjs "$lab/third-mobile-v1/fresh/third-mobile-need-judgment-withheld-1.json" third-mobile-social-persistence-multi-1.json third-social-prefix.json
+replay cmp third-social-prefix.json "$mobileRich/third-mobile/social-repeat/third-social-prefix.json"
+replay node audit-third-social-repeat.mjs third-social-repeat-result.json third-mobile-social-persistence-multi-1.json third-mobile-social-persistence-single-1.json third-mobile-social-persistence-three-1.json
+replay node compact-third-social-repeat.mjs third-social-repeat-result.json third-social-repeat-compact.json
+replay cmp third-social-repeat-compact.json "$mobileRich/third-mobile/social-repeat/third-social-repeat-compact.json"
+replay node audit-social-material-origin.mjs third-mobile-social-persistence-multi-1.json third-social-repeat-result.json third-social-origin.json
+replay cmp third-social-origin.json "$mobileRich/third-mobile/social-repeat/third-social-origin.json"
+diverseNeed="$needJudgment/diverse-need-holdout"
+mkdir -p "$lab/diverse-need-panel"
+cd "$lab/diverse-need-panel"
+cp "$lab/third-mobile-panel/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json,prior-rich-social-panel.json,prior-rich-holdout-panel.json,prior-social-choice-panel.json,prior-sample-holdout-panel.json,prior-need-judgment-panel.json,mobile-rich-panel.json,third-mobile-panel.json} .
+cp -aL "$lab/third-mobile-panel/source" source
+cp "$diverseNeed/"{select-diverse-need.mjs,diverse-need-selection-freeze.sha256} .
+sha256sum -c diverse-need-selection-freeze.sha256
+node select-diverse-need.mjs
+cmp diverse-need-panel.json "$diverseNeed/diverse-need-panel.json"
+cmp diverse-need-selection.json "$diverseNeed/diverse-need-selection.json"
+mkdir -p "$lab/diverse-need-v1/fresh"
+cd "$lab/diverse-need-v1/fresh"
+cp "$lab/need-judgment-v1/fresh/"*.mjs .
+cp -aL "$lab/need-judgment-v1/fresh/source" source
+cp "$diverseNeed/"{diverse-need-run.mjs,diverse-need-run-freeze.sha256,diverse-need-panel.json} .
+sha256sum -c diverse-need-run-freeze.sha256
+node --check diverse-need-run.mjs
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"

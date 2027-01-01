@@ -1284,3 +1284,31 @@ soft fibrous material actual sustained relief, no inherent food label.
 Freeze same earlier first-only and first-three matched 900s
 controls to isolate second and fourth gates. Both new need gates
 null, keep prototype experimental; mobile gate also null.
+
+## Jan1 16:48 UTC: next fresh decision-judgment experiment
+Frozen diversity panel seeds74219/74220 with eight/seven shared
+locally visible plants and all three visual appearance forms,
+no prior behavior or dietary value used. Run four 3600s matched
+active/withheld trajectories next hourly cycle, using
+diverse-need-holdout/PROTOCOL.md and audit-need-judgment.mjs.
+Earlier causal body-choice result needs independent replication;
+three subsequent fresh rich sites had no qualifying gate. Do not
+relax protections or infer negative effect from opportunity nulls.
+
+## Jan1 16:51 UTC: independent repeated social-learning confirmation
+[Matched independent richer site](mobile-rich-panel/third-mobile/social-repeat/RESULT.md)
+74218: exact original 50 fields/14630 records,345 checks,47 pre-gate
+fields each. Aster second unknown social cue actual purple-cluster
+same piece sample and sustained relief 6.7833s earlier than successful
+paid inspect; Mira second unknown cue same individually held
+carcass-derived piece sample and relief4.55s earlier than paid failed
+pull while first three earlier social choices held constant.
+Eight exact typed physical origin checks link both own and peer
+distinct outputs to the same visible source, including actual carcass.
+Confirmed same individual's repeated social cue learning on multiple
+independent natural habitats and both actors. No live hunting claim.
+Prior immutable 6b540c78 source-only reconstruction completed all
+checks and labs; final selection and compact results additionally
+saved with deterministic replay. Focus next hour fresh need replication
+74219/74220, actual native motion/goal opportunities, independent
+decision judgment. No production/main/save changes.

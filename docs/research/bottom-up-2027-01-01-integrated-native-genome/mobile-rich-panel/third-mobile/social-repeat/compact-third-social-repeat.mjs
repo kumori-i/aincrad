@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {createHash} from 'node:crypto';
+const raw=fs.readFileSync(process.argv[2]),d=JSON.parse(raw),hash=x=>createHash('sha256').update(x).digest('hex');
+const comparisons=d.comparisons.map(c=>{const a=c.active,q=a.q;return {index:c.index,actor:c.actor,priorSameActor:c.priorSameActor,prefix:c.prefix,counter:c.counter,active:{scope:q.scope,t:q.t,at:q.entry.at,body:q.entry.body,cue:q.sample.cue,target:q.sample.target,witness:q.sample.observation,base:q.sample.base.action,choice:q.sample.choice.action,gap:q.sample.gap,queryHash:hash(JSON.stringify(q)),priorOwnSamples:q.samples,priorOwnChains:q.chains.length,actual:a.p.actual,receipt:a.receipt,firstPaid:a.firstPaid,firstSustained:a.firstSustained,sameCueSamples:a.sameCueSamples}};});
+fs.writeFileSync(process.argv[3],JSON.stringify({checks:d.checks,fullAuditHash:hash(raw),seed:d.seed,scope:d.scope,comparisons,arms:d.arms},null,2)+'\n');

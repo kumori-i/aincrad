@@ -1,0 +1,114 @@
+{
+  "checks": 8,
+  "authority": false,
+  "out": [
+    {
+      "actor": "aster",
+      "t": 13411,
+      "at": 223.51666666673668,
+      "self": [
+        {
+          "actor": "aster",
+          "target": "object:723",
+          "source": "object:616",
+          "sourceAppearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "small purple clusters"
+          },
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "event": 148,
+          "at": 197.2500000000491,
+          "paid": 4.686592946956381
+        }
+      ],
+      "peer": [
+        {
+          "actor": "mira",
+          "target": "object:722",
+          "source": "object:616",
+          "sourceAppearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "small purple clusters"
+          },
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "event": 142,
+          "at": 192.00000000004493,
+          "paid": 4.502301761910661
+        }
+      ],
+      "sharedSource": true,
+      "witness": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "sourceTarget": "object:722",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "t": 11735,
+        "at": 195.58333333338112,
+        "provenance": "visible-peer-sample"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40748,
+      "at": 679.1333333330443,
+      "self": [
+        {
+          "actor": "mira",
+          "target": "object:746",
+          "source": "object:728",
+          "sourceAppearance": {
+            "shape": "still furry body",
+            "color": "brown and dark red",
+            "texture": "fur and exposed soft tissue",
+            "smell": "strong"
+          },
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "event": 448,
+          "at": 644.7999999997422,
+          "paid": 3.9246029977122863
+        }
+      ],
+      "peer": [
+        {
+          "actor": "aster",
+          "target": "object:747",
+          "source": "object:728",
+          "sourceAppearance": {
+            "shape": "still furry body",
+            "color": "brown and dark red",
+            "texture": "fur and exposed soft tissue",
+            "smell": "strong"
+          },
+          "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "event": 500,
+          "at": 660.1999999997282,
+          "paid": 3.9246029977122863
+        }
+      ],
+      "sharedSource": true,
+      "witness": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "aster",
+        "sourceTarget": "object:747",
+        "sourceCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "t": 39776,
+        "at": 662.9333333330591,
+        "provenance": "visible-peer-sample"
+      }
+    }
+  ]
+}
