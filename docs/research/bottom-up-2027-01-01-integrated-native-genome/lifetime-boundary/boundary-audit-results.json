@@ -1,0 +1,200 @@
+{
+  "checks": 793,
+  "fields": 48,
+  "ordinaryHash": "c767d9de2265b0db119a7f79a32d7add14faa8c0d5bbfc540c78ff2026e097eb",
+  "accepted": 57,
+  "outcomes": [
+    {
+      "actor": "aster",
+      "ownAccepted": 31,
+      "retained": 31,
+      "stages": [
+        {
+          "kind": "collapse",
+          "epoch": 1,
+          "state": "collapsed",
+          "time": 240.00000000008313,
+          "eventId": 188
+        },
+        {
+          "kind": "rescue",
+          "epoch": 2,
+          "state": "recovering",
+          "time": 240.00000000008313,
+          "eventId": 189
+        },
+        {
+          "kind": "recovery",
+          "epoch": 3,
+          "state": "awake",
+          "time": 247.5000000000891,
+          "eventId": 191
+        }
+      ],
+      "rescue": {
+        "ok": true,
+        "code": "RESCUED",
+        "provenance": "divine"
+      },
+      "oldReceiptRejected": true,
+      "queryCount": 22,
+      "firstQuery": {
+        "q": {
+          "actor": "aster",
+          "life": "fixture-body:aster",
+          "session": "capture-1",
+          "epoch": 3,
+          "scene": "valley",
+          "state": "awake",
+          "target": "object:654",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 247.5000000000891
+        },
+        "result": {
+          "reason": "historical-own-evidence",
+          "evidence": [
+            {
+              "actor": "aster",
+              "life": "fixture-body:aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:162",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "event": 15,
+              "at": 18.96666666666687
+            },
+            {
+              "actor": "aster",
+              "life": "fixture-body:aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:653",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "event": 73,
+              "at": 77.44999999999689
+            },
+            {
+              "actor": "aster",
+              "life": "fixture-body:aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:651",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "event": 97,
+              "at": 112.94999999999487
+            },
+            {
+              "actor": "aster",
+              "life": "fixture-body:aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:652",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "effect": "material-detached",
+              "event": 147,
+              "at": 191.56666666671126
+            }
+          ],
+          "provenance": "historical-only"
+        }
+      },
+      "historyHash": "656a8026f6d0992958092ec77a9402356fe532e42b36e7616b79d589ba7fb984"
+    },
+    {
+      "actor": "mira",
+      "ownAccepted": 26,
+      "retained": 19,
+      "stages": [
+        {
+          "kind": "collapse",
+          "epoch": 1,
+          "state": "collapsed",
+          "time": 240.00000000008313,
+          "eventId": 162
+        },
+        {
+          "kind": "rescue",
+          "epoch": 2,
+          "state": "recovering",
+          "time": 240.00000000008313,
+          "eventId": 163
+        },
+        {
+          "kind": "recovery",
+          "epoch": 3,
+          "state": "awake",
+          "time": 247.5000000000891,
+          "eventId": 165
+        }
+      ],
+      "rescue": {
+        "ok": true,
+        "code": "RESCUED",
+        "provenance": "divine"
+      },
+      "oldReceiptRejected": true,
+      "queryCount": 10,
+      "firstQuery": {
+        "q": {
+          "actor": "mira",
+          "life": "fixture-body:mira",
+          "session": "capture-2",
+          "epoch": 3,
+          "scene": "valley",
+          "state": "awake",
+          "target": "object:722",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 247.5000000000891
+        },
+        "result": {
+          "reason": "historical-own-evidence",
+          "evidence": [
+            {
+              "actor": "mira",
+              "life": "fixture-body:mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:721",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 11,
+              "at": 15.23333333333367
+            },
+            {
+              "actor": "mira",
+              "life": "fixture-body:mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:723",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 41,
+              "at": 56.266666666664754
+            }
+          ],
+          "provenance": "historical-only"
+        }
+      },
+      "historyHash": "327b98572575e0eef910c4cc01aef51d855d18e98cadeeb5f78058ca457460a8"
+    }
+  ],
+  "controlledBoundary": true,
+  "autonomousAfterBoundary": false
+}

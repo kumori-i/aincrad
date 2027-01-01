@@ -38,6 +38,8 @@ The current research package uses structured associations and individual private
 
 [Fresh integrated panel](../docs/research/bottom-up-2027-01-01-integrated-native-genome/FRESH-RESULTS.md): four unfamiliar ordinary Aincrad starts, 707 contacts, 53 optional proposals. The [first preregistered active comparison](../docs/research/bottom-up-2027-01-01-integrated-native-genome/SELECTED-RESULT.md) let Mira use her own conflicting learned expectations to acquire an object 5.25 simulated seconds earlier. [Context appraisal](../docs/research/bottom-up-2027-01-01-integrated-native-genome/CONTEXT-APPRAISAL.md) binds her existing numerical surprise to personally experienced contexts; read-only, not a new action priority. The [live native context adapter](../docs/research/bottom-up-2027-01-01-integrated-native-genome/context-live/RESULT.md) verified private attribution and one eligible optional gate with no changed choices.
 
+[Private lifetime history](experimental/lifetime-history.mjs) separates a continuing individual's historical factual associations from the body's retired action scope. An [actual native lifecycle boundary fixture](../docs/research/bottom-up-2027-01-01-integrated-native-genome/lifetime-boundary/RESULT.md) retained 50 distinct own associations across collapse, external rescue and recovery. Old action receipts remained invalid; subsequent choice influence and save/restart persistence are not established.
+
 These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs

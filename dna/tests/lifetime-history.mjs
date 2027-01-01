@@ -1,0 +1,28 @@
+import a from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createLifetimeHistory as make,LIFETIME_HISTORY_RULES as R} from '../experimental.mjs';
+a.deepEqual(JSON.parse(readFileSync(new URL('../genome.json',import.meta.url))).modules.find(m=>m.id==='lifetime-history').parameters,R);
+const s={actor:'a',life:'life-a',session:'s0',epoch:0,scene:'v',state:'awake'};
+let transition=null;const m=make(s,['change','none'],(_,x)=>x,(_,life,from,x)=>x===transition&&life===from.life?x:null);
+const r=(seq,scope=s,add={})=>({...scope,target:'t'+seq,cue:'round',motor:'pull',effect:'change',sequence:seq,event:seq,at:seq,...add});
+const q=(scope=s,at=10,add={})=>({...scope,target:'new',cue:'round',motor:'pull',at,...add});
+a.equal(m.receive(r(1,{...s,life:'other'})),null);a(m.receive(r(1)));a(m.receive(r(2)));a.equal(m.receive(r(1)),null);a.equal(m.historical(q()).reason,'current-experience-present');
+function tr(kind,from,to,at){transition={kind,from,to,at,continuity:true};return m.transition(transition);}
+const c={...s,session:'s1',epoch:1,state:'collapsed'};
+a.equal(m.transition({kind:'collapse',from:s,to:c,at:3,continuity:true}),false);
+a.equal(tr('collapse',s,{...c,life:'different-life'},3),false);a.equal(tr('collapse',s,c,3),true);
+a.equal(m.receive(r(1,c,{at:4})),null);a.equal(m.historical(q(c,4)),null);a.equal(tr('collapse',s,c,4),false);
+const rec={...c,session:'s2',epoch:2,state:'recovering'},awake={...rec,session:'s3',epoch:3,state:'awake'};
+a.equal(tr('recovery',c,rec,4),false);a.equal(tr('rescue',c,rec,4),true);a.equal(tr('recovery',rec,awake,5),true);
+a.equal(m.receive(r(3,s,{at:6})),null);a.equal(m.historical(q(s,6)),null);
+let z=m.historical(q(awake,6));a.equal(z.reason,'historical-own-evidence');a.equal(z.evidence.length,2);a(z.evidence.every(r=>r.epoch===0&&r.life===s.life));a.equal(z.provenance,'historical-only');
+z.evidence[0].cue='fake';a.equal(m.inspect()[0].cue,'round');
+a(m.receive(r(1,awake,{target:'new',effect:'none',at:7})));a.equal(m.historical(q(awake,8,{target:'another'})).reason,'current-experience-present');
+const cave={...awake,session:'s4',epoch:4,scene:'cave'};
+a.equal(tr('scene',awake,cave,9),true);a.equal(m.historical(q(cave,10)).reason,'no-matching-history');
+const back={...cave,session:'s5',epoch:5,scene:'v'};a.equal(tr('scene',cave,back,11),true);
+a.equal(m.historical(q(back,12)).reason,'historical-own-evidence');
+a.equal(m.historical(q({...back,life:'other'},12)),null);
+const other=make({...s,life:'other'},['change','none'],(_,x)=>x,()=>null);a.equal(other.historical(q({...s,life:'other'},10)).reason,'no-matching-history');
+for(let i=1;i<=160;i++)a(m.receive(r(i,back,{target:'other'+i,at:12+i})));
+a.equal(m.stats().records,R.recordLimit);a(m.stats().evictions>0);a.equal(m.receive(r(1,back,{at:200})),null);
+m.close();a.equal(m.scope(),null);a.equal(m.historical(q(back,200)),null);
+console.log('Lifetime history: attested continuity, scene/rescue/recovery transitions, retired receipt rejection, same-life evidence only, contradiction deferral, bounded capacity and cleanup');

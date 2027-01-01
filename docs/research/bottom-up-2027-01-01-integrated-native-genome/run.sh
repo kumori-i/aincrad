@@ -382,3 +382,17 @@ cp "$delayed/"{PROTOCOL.md,audit-delayed-opportunities.mjs,freeze.sha256} .
 sha256sum -c freeze.sha256
 node audit-delayed-opportunities.mjs
 cmp delayed-opportunities-results.json "$delayed/delayed-opportunities-results.json"
+
+lifetimeBoundary="$integrated/lifetime-boundary"
+mkdir "$lab/native-lifetime-boundary"
+cd "$lab/native-lifetime-boundary"
+mkdir fresh
+cp ../native-context-binding/fresh/*.mjs ../native-context-binding/fresh/fresh-panel.json fresh/
+cp -aL ../native-context-binding/fresh/source fresh/source
+cp "$repo/dna/experimental/lifetime-history.mjs" fresh/
+cp "$lifetimeBoundary/"{PROTOCOL.md,lifetime-boundary-port.mjs,freeze.sha256,audit-boundary.mjs} .
+cp "$lifetimeBoundary/"{lifetime-boundary-port.mjs,lifetime-boundary-run.mjs} fresh/
+sha256sum -c freeze.sha256
+(cd fresh;node lifetime-boundary-run.mjs 3 unified-shadow fresh 240 shadow)
+node audit-boundary.mjs
+cmp boundary-audit-results.json "$lifetimeBoundary/boundary-audit-results.json"

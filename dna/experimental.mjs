@@ -48,3 +48,5 @@ export {createDelayedSocialMemory,DELAYED_SOCIAL_RULES} from "./experimental/del
 export {createModularDevelopmentalGenome} from "./experimental/modular-developmental-genome.mjs";
 
 export {createContextAppraisal,CONTEXT_APPRAISAL_RULES} from "./experimental/context-appraisal.mjs";
+
+export {createLifetimeHistory,LIFETIME_HISTORY_RULES} from "./experimental/lifetime-history.mjs";

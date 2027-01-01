@@ -921,6 +921,26 @@
       "capabilities": [
         "context-bound-appraisal"
       ]
+    },
+    {
+      "id": "lifetime-history",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/lifetime-history.mjs"
+      ],
+      "factory": "createLifetimeHistory",
+      "requires": [
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "recordLimit": 128
+      },
+      "capabilities": [
+        "lifetime-memory-continuity"
+      ]
     }
   ],
   "experimentalRuntime": {
