@@ -1474,3 +1474,14 @@ near frames. 29 guards. This is observed location geometry, not peer
 intent, private action label or benefit. Frozen retrospective native
 audit across the ongoing long and fresh broad runs; compare actual own
 option availability, no policy change. See peer-spatial-interest.
+
+## Jan1 18:22 UTC: bounded lifetime spatial-memory consolidation
+Existing exact detail limit is 128 identities, conservative stop.
+Separate research variant preserves 128 detailed active records plus
+4 KiB compact retired/uncertain identity filter (false positives abstain,
+no fabricated novelty from old eviction). Synthetic 2,048 identities:
+1,919 additional available candidates vs old saturation, 1 suppressed,
+all 128 tested retired reentries withheld; 4,111 checks. Conservative
+75% filter fill stop after 11,489 presented identities in capacity
+fixture; not infinite memory or actual native learning. Frozen full
+broad-frame replay audit next; no policy activation.

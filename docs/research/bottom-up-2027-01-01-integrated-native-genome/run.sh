@@ -2477,6 +2477,16 @@ sha256sum -c peer-location-freeze.sha256
 sha256sum -c peer-location-audit-freeze.sha256
 node test-peer-visible-location-visit.mjs
 node --check audit-peer-visible-location-visit.mjs
+locationMemory="$integrated/location-memory-consolidation"
+cp "$locationMemory/"*.mjs "$locationMemory/"*.sha256 .
+sha256sum -c location-memory-freeze.sha256
+sha256sum -c location-memory-audit-freeze.sha256
+node test-consolidated-location-familiarity.mjs > synthetic-location-stress.json
+cmp synthetic-location-stress.json "$locationMemory/synthetic-stress-result.json"
+node test-location-archive-capacity.mjs > archive-capacity-replay.json
+cmp archive-capacity-replay.json "$locationMemory/archive-capacity-result.json"
+node --check audit-consolidated-location-familiarity.mjs
+cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"
