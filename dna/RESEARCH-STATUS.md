@@ -355,3 +355,11 @@ for future social observation.
 six actual paired earlier own bodily receipts, five prospective later
 same-feature forecasts; 109 guards and59 checks. Candidate memory
 separate from shared genome, no choice authority; live adapter pending.
+
+[Bounded purpose inquiry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/purpose-inquiry/RESULT.md):
+both agents made a real bounded alternative route attempt, but both
+physically blocked and did not reach the source. Previous individual
+learned procedure remained retained and resumed. 805 checks,47 exact
+fields. Not a decision-performance improvement; no automatic
+goal abandonment or widened gate. Alternate path is a possibility,
+not guaranteed actual access.

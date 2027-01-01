@@ -1,0 +1,91 @@
+--- source/src/discovery.js
++++ source/src/discovery.js
+@@ -250,7 +250,38 @@
+   }
+  return choices;
+ }
+-const routeWitnesses=new WeakMap();
++const routeWitnesses=new WeakMap(),purposeInquiryActions=new WeakSet();
++// Only presently observed and remembered stationary alternatives. Route
++// metrics come from the same native index, speed and bounded candidate
++// budget as the incumbent. These endpoints are not certified physical paths.
++function purposeRemoteOptions(npc,objects,choices,routes,speed,body){
++ const d=memory(npc),remote=[];
++ for(const o of objects){
++  if(o.motion!=='still'||!(o.count>0)||!freshMethodAppearance(npc,o.id)||npc.inventory.items.includes(o.id)||distance(npc.position,o.position)<=DISCOVERY_RULES.reach||availabilityBlocked(npc,'inspect_object',o.id))continue;
++  const sorted=[...choices].sort((a,b)=>distance(a,o.position)-distance(b,o.position));
++  let admitted=0;
++  for(const c of sorted){
++   if(admitted>=24)break;const route=routes.metrics(c,30);if(!route||!(route.returnedLength<speed*(NPC_RULES.maxActionSeconds-1)))continue;admitted++;
++   if(distance(c,o.position)>=distance(npc.position,o.position)-20)continue;
++   // A one-route inquiry requires a genuine endpoint within ordinary reach.
++   if(distance(c,o.position)<=DISCOVERY_RULES.reach){
++    const path=routes.route(c,30);if(!path)break;
++    const motors=[];
++    for(const type of discoveryPrimitives(npc)){
++     if(!['inspect_object','pull','grasp','strike'].includes(type))continue;
++     if(['pull','grasp'].includes(type)&&npc.inventory.items.length>=DISCOVERY_RULES.capacity)continue;
++     if(recentlyFailed(npc,type,o.id)||availabilityBlocked(npc,type,o.id))continue;
++     const trial=d.trials?.[`${o.id}|${type}`]||{attempts:0,failures:0,lastAt:0,lastCode:''};motors.push({action:{type,targetId:o.id},trial:structuredClone(trial)});
++    }
++    remote.push({object:structuredClone(o),action:{type:'move',target:{x:c.x,y:c.y}},length:route.returnedLength,path:structuredClone(path),motors});
++   }
++   // Native first closing endpoint only, not a fabricated improved route.
++   break;
++  }
++ }
++ return remote;
++}
++
+ function routeTarget(npc,point,purpose=null){
+   const cells=rememberedCells(npc),edges=rememberedEdges(npc);
+   const b=bodySignals(npc),slowed=['winded','exhausted'].includes(b.stamina)||b.fatigue==='exhausted'||b.energy==='depleted'||b.sleepiness==='groggy';
+@@ -270,6 +301,31 @@
+         const local=localPrimitiveChoices(npc,localPrimitiveObjects(npc),b,true,false);
+         witness({phase:'purpose-options',...guide,local:structuredClone(local)});
+       }
++      // Optional bounded inquiry at the exact point where an ordinary
++      // learned procedure would travel. Never substitute a food-run receipt
++      // or abandon its retained purpose. Withheld consumes no random draws.
++      if(purpose.kind==='learned-procedure'&&witness({phase:'inquiry-query',...guide,baseLength:route.returnedLength})===true){
++        const objects=localPrimitiveObjects(npc),local=localPrimitiveChoices(npc,objects,b,true,false),remote=purposeRemoteOptions(npc,objects,Object.values(cells).filter(c=>c.walkable&&distance(c,npc.position)>45&&distance(c,npc.position)<900),routes,speed,b);
++        const offer=witness({phase:'inquiry-options',...guide,baseLength:route.returnedLength,local:structuredClone(local),remote:structuredClone(remote)});
++        if(offer?.kind==='approach'&&Number.isInteger(offer.index)&&offer.index>=0&&offer.index<remote.length){
++          const candidate=remote[offer.index],action=structuredClone(candidate.action);
++          if(witness({phase:'inquiry-native',...guide,offer:structuredClone(offer),action:structuredClone(action),path:structuredClone(candidate.path)})===true){
++           purposeInquiryActions.add(action);return action;
++          }
++        }else if(offer?.kind==='contact'&&typeof offer.source?.id==='string'&&Array.isArray(offer.motors)){
++          const o=objects.find(x=>x.id===offer.source.id&&localMethodSource(npc,x.id)&&x.motion==='still');
++          if(o){
++            // This continuation exists only following an actual own arrived
++            // inquiry. Use the ordinary local novelty score, not a recipe.
++            const menu=localPrimitiveChoices(npc,[o],b,true,true).filter(c=>offer.motors.includes(c.action.type));
++            const picked=menu.sort((a,b)=>b.score-a.score)[0];
++            if(picked&&witness({phase:'inquiry-native',...guide,offer:structuredClone(offer),action:structuredClone(picked.action),menu:structuredClone(menu)})===true){
++              purposeInquiryActions.add(picked.action);return picked.action;
++            }
++          }
++        }
++      }
++
+     }
+     if(witness?.({phase:'query',selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose)})===true){
+       // Observe alternatives from the same remembered-route index, with the
+@@ -555,7 +611,7 @@
+   if(!npc.inventory.items.includes(id)&&!object){endFoodRun(npc,run,'unavailable');d.run=null;return survivalReturn(npc,'run:missing-or-expired',null);}
+   if(availabilityBlocked(npc,step.type,id)){endFoodRun(npc,run,'availability-blocked');d.run=null;return survivalReturn(npc,'run:availability-blocked',null);}
+   if(recentlyFailed(npc,step.type,id)||step.type==='sample'&&!sampleEligible(npc,id))return survivalReturn(npc,'run:eligibility-blocked',null);
+-  if(!npc.inventory.items.includes(id)&&object&&distance(npc.position,object.position)>DISCOVERY_RULES.reach){const move=routeTarget(npc,object.position,{kind:'learned-procedure',sourceId:technique.sourceId,techniqueId:technique.id});if(move){markNpcRunTravel(npc,move);markFoodRunChoice(npc,run,move,'travel');return survivalReturn(npc,'run:travel',move);}endFoodRun(npc,run,'no-route');d.run=null;return survivalReturn(npc,'run:route-missing',null);}
++  if(!npc.inventory.items.includes(id)&&object&&distance(npc.position,object.position)>DISCOVERY_RULES.reach){const move=routeTarget(npc,object.position,{kind:'learned-procedure',sourceId:technique.sourceId,techniqueId:technique.id});if(move){if(purposeInquiryActions.has(move))return survivalReturn(npc,'run:bounded-purpose-inquiry',move);markNpcRunTravel(npc,move);markFoodRunChoice(npc,run,move,'travel');return survivalReturn(npc,'run:travel',move);}endFoodRun(npc,run,'no-route');d.run=null;return survivalReturn(npc,'run:route-missing',null);}
+   run.awaiting=true;run.expectedType=step.type;run.expectedId=id;
+   const request={type:step.type,targetId:id};
+   markFoodRunChoice(npc,run,request,step.type==='sample'?'sample':'acquisition',
+@@ -583,6 +639,7 @@
+   // navigation, practice, novelty, failures, or experienced discomfort.
+   if(!foodLearning){endFoodRun(npc,d.run,'ablation');d.run=null;}
+   const wrap=(action,reason,need='understanding')=>{
++    if(purposeInquiryActions.has(action)){need='understanding';reason='I can briefly investigate a presently seen alternative after my intended purpose stopped making lasting progress.';}
+     const retreat=recoveryChoice(npc,action,need);
+     const result={action:retreat||action,reason:retreat?'My attempted walk did not make progress. I can cautiously retrace a short part of my own recent path before choosing another route.':reason,need,provider:'discovery-learner'};
+     survivalObserve(finishSurvivalDecision,survivalScope,action,result,need);

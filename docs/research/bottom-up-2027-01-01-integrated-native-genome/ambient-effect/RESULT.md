@@ -20,3 +20,10 @@ arms; withheld had zero thermal stays and zero records. No learning
 quality attributed to missing opportunities. Next attach the private
 effect memory in a live adaptive persistence trial, for outcome prediction
 only; physiology, cues and decisions remain separately assessed.
+
+Post-replay calibration: a previous own paid-delta baseline on the same
+five waits has mean absolute error 0.0 at recorded precision (the memory
+mean has only floating-point ~5.1e-12 error). The constant-rate same-feature
+evidence does **not** beat this simpler persistence baseline. In the
+forthcoming live adaptive trial, report both neutral and previous-paid
+comparators separately, and continue to withhold forecast-based choices.

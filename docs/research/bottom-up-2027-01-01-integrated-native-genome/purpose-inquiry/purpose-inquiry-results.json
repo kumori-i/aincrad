@@ -1,0 +1,787 @@
+{
+  "checks": 805,
+  "seed": 74203,
+  "horizon": 1440,
+  "withheldPriorExactFields": 47,
+  "prefixFields": 47,
+  "prefixHash": "141162d5f3c4aebc9728e20aee248df1f13268e5cdcfa7ce09aba3bea51aa341",
+  "first": {
+    "t": 54925,
+    "actor": "aster",
+    "query": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "purpose": "[\"learned-procedure\",\"object:134\",\"technique:aster:54\"]",
+      "goal": {
+        "x": -9294.789680574024,
+        "y": -5727.951587474705
+      },
+      "position": {
+        "x": -6868.227977987786,
+        "y": -4210.633144160929
+      },
+      "at": 915.4166666661628
+    },
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "low",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "empty",
+      "sleep": "awake",
+      "relief": "none"
+    },
+    "choice": {
+      "reason": "eligible",
+      "authority": false,
+      "kind": "approach",
+      "index": 1,
+      "source": {
+        "id": "object:148",
+        "position": {
+          "x": -6995.919980053326,
+          "y": -3879.673812289191
+        },
+        "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+      },
+      "action": {
+        "type": "move",
+        "target": {
+          "x": -6960,
+          "y": -3840
+        }
+      },
+      "path": [
+        {
+          "x": -6880,
+          "y": -4240
+        },
+        {
+          "x": -6880,
+          "y": -4160
+        },
+        {
+          "x": -6960,
+          "y": -4160
+        },
+        {
+          "x": -6960,
+          "y": -4080
+        },
+        {
+          "x": -6960,
+          "y": -4000
+        },
+        {
+          "x": -6960,
+          "y": -3920
+        },
+        {
+          "x": -6960,
+          "y": -3840
+        },
+        {
+          "x": -6960,
+          "y": -3840
+        }
+      ],
+      "length": 511.638469054757,
+      "mode": "unknown",
+      "motors": [
+        "inspect_object",
+        "grasp",
+        "pull",
+        "strike"
+      ]
+    },
+    "action": {
+      "type": "move",
+      "target": {
+        "x": -6960,
+        "y": -3840
+      }
+    },
+    "base": {
+      "type": "move",
+      "target": {
+        "x": -7600,
+        "y": -4720
+      }
+    },
+    "ordinaryAction": {
+      "type": "move",
+      "target": {
+        "x": -7600,
+        "y": -4720
+      }
+    }
+  },
+  "armed": [
+    {
+      "arm": "active",
+      "queries": 4,
+      "options": 4,
+      "counts": {
+        "no-cheaper-current-route-opportunity": 2,
+        "eligible": 2
+      },
+      "actualNativeOffers": 2,
+      "matched": 2,
+      "receipts": [
+        {
+          "actor": "aster",
+          "k": "[\"aster\",\"capture-1\",0,\"valley\"]",
+          "kind": "approach",
+          "at": 915.4166666661628,
+          "mode": "unknown",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -6960,
+              "y": -3840
+            }
+          },
+          "source": {
+            "id": "object:148",
+            "position": {
+              "x": -6995.919980053326,
+              "y": -3879.673812289191
+            },
+            "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+          },
+          "code": "ROUTE_BLOCKED",
+          "paid": 2.399999999997817,
+          "event": 567,
+          "arrived": false,
+          "featureDistance": 357.8366728517606,
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 2.399999999997817,
+            "distance": 50.20812106909584
+          },
+          "typed": null,
+          "retainedRun": {
+            "techniqueId": "technique:aster:54",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 890.0499999995192
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "mira",
+          "k": "[\"mira\",\"capture-2\",0,\"valley\"]",
+          "kind": "approach",
+          "at": 975.8333333327745,
+          "mode": "unknown",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -6960,
+              "y": -3840
+            }
+          },
+          "source": {
+            "id": "object:148",
+            "position": {
+              "x": -6995.919980053326,
+              "y": -3879.673812289191
+            },
+            "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+          },
+          "code": "ROUTE_BLOCKED",
+          "paid": 2.399999999997817,
+          "event": 649,
+          "arrived": false,
+          "featureDistance": 326.08671054440947,
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 2.399999999997817,
+            "distance": 50.207579662156036
+          },
+          "typed": null,
+          "retainedRun": {
+            "techniqueId": "technique:mira:48",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 950.4666666661309
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        }
+      ],
+      "resumed": [
+        {
+          "actor": "aster",
+          "firstAfter": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "need": "food",
+            "motor": "move",
+            "event": 569,
+            "startedAt": 918.4833333328266,
+            "endedAt": 919.4833333328257,
+            "paid": 0.9999999999990905,
+            "target": {
+              "x": -7600,
+              "y": -4720
+            },
+            "before": {
+              "x": -6874.889733512863,
+              "y": -4216.4211416920725
+            },
+            "after": {
+              "x": -6874.889733512863,
+              "y": -4216.4211416920725
+            },
+            "success": false,
+            "timedOut": false,
+            "purpose": {
+              "kind": "learned-procedure",
+              "sourceId": "object:134",
+              "techniqueId": "technique:aster:54"
+            },
+            "point": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "path": [
+              {
+                "x": -6880,
+                "y": -4240
+              },
+              {
+                "x": -6880,
+                "y": -4320
+              },
+              {
+                "x": -6960,
+                "y": -4320
+              },
+              {
+                "x": -7040,
+                "y": -4320
+              },
+              {
+                "x": -7120,
+                "y": -4320
+              },
+              {
+                "x": -7200,
+                "y": -4320
+              },
+              {
+                "x": -7280,
+                "y": -4320
+              },
+              {
+                "x": -7360,
+                "y": -4320
+              },
+              {
+                "x": -7440,
+                "y": -4320
+              },
+              {
+                "x": -7520,
+                "y": -4320
+              },
+              {
+                "x": -7600,
+                "y": -4320
+              },
+              {
+                "x": -7600,
+                "y": -4400
+              },
+              {
+                "x": -7600,
+                "y": -4480
+              },
+              {
+                "x": -7600,
+                "y": -4560
+              },
+              {
+                "x": -7600,
+                "y": -4640
+              },
+              {
+                "x": -7600,
+                "y": -4720
+              },
+              {
+                "x": -7600,
+                "y": -4720
+              }
+            ],
+            "index": 0,
+            "code": "ROUTE_BLOCKED",
+            "t": 55109,
+            "token": {
+              "session": "capture-1",
+              "actor": "aster",
+              "epoch": 0,
+              "sequence": 224
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "firstAfter": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "need": "food",
+            "motor": "move",
+            "event": 651,
+            "startedAt": 978.8999999994384,
+            "endedAt": 979.8999999994375,
+            "paid": 0.9999999999990905,
+            "target": {
+              "x": -7520,
+              "y": -4640
+            },
+            "before": {
+              "x": -6794.889105324037,
+              "y": -4136.421022983388
+            },
+            "after": {
+              "x": -6794.889105324037,
+              "y": -4136.421022983388
+            },
+            "success": false,
+            "timedOut": false,
+            "purpose": {
+              "kind": "learned-procedure",
+              "sourceId": "object:134",
+              "techniqueId": "technique:mira:48"
+            },
+            "point": {
+              "x": -9294.789680574024,
+              "y": -5727.951587474705
+            },
+            "path": [
+              {
+                "x": -6800,
+                "y": -4160
+              },
+              {
+                "x": -6800,
+                "y": -4240
+              },
+              {
+                "x": -6880,
+                "y": -4240
+              },
+              {
+                "x": -6960,
+                "y": -4240
+              },
+              {
+                "x": -7040,
+                "y": -4240
+              },
+              {
+                "x": -7120,
+                "y": -4240
+              },
+              {
+                "x": -7200,
+                "y": -4240
+              },
+              {
+                "x": -7280,
+                "y": -4240
+              },
+              {
+                "x": -7360,
+                "y": -4240
+              },
+              {
+                "x": -7440,
+                "y": -4240
+              },
+              {
+                "x": -7520,
+                "y": -4240
+              },
+              {
+                "x": -7520,
+                "y": -4320
+              },
+              {
+                "x": -7520,
+                "y": -4400
+              },
+              {
+                "x": -7520,
+                "y": -4480
+              },
+              {
+                "x": -7520,
+                "y": -4560
+              },
+              {
+                "x": -7520,
+                "y": -4640
+              },
+              {
+                "x": -7520,
+                "y": -4640
+              }
+            ],
+            "index": 0,
+            "code": "ROUTE_BLOCKED",
+            "t": 58734,
+            "token": {
+              "session": "capture-2",
+              "actor": "mira",
+              "epoch": 0,
+              "sequence": 253
+            }
+          }
+        }
+      ],
+      "eligibleRoutes": [
+        {
+          "actor": "aster",
+          "t": 54925,
+          "at": 915.4166666661628,
+          "choice": {
+            "reason": "eligible",
+            "authority": false,
+            "kind": "approach",
+            "index": 1,
+            "source": {
+              "id": "object:148",
+              "position": {
+                "x": -6995.919980053326,
+                "y": -3879.673812289191
+              },
+              "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -6960,
+                "y": -3840
+              }
+            },
+            "path": [
+              {
+                "x": -6880,
+                "y": -4240
+              },
+              {
+                "x": -6880,
+                "y": -4160
+              },
+              {
+                "x": -6960,
+                "y": -4160
+              },
+              {
+                "x": -6960,
+                "y": -4080
+              },
+              {
+                "x": -6960,
+                "y": -4000
+              },
+              {
+                "x": -6960,
+                "y": -3920
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              }
+            ],
+            "length": 511.638469054757,
+            "mode": "unknown",
+            "motors": [
+              "inspect_object",
+              "grasp",
+              "pull",
+              "strike"
+            ]
+          },
+          "baseLength": 1231.638469054757
+        },
+        {
+          "actor": "mira",
+          "t": 58550,
+          "at": 975.8333333327745,
+          "choice": {
+            "reason": "eligible",
+            "authority": false,
+            "kind": "approach",
+            "index": 0,
+            "source": {
+              "id": "object:148",
+              "position": {
+                "x": -6995.919980053326,
+                "y": -3879.673812289191
+              },
+              "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -6960,
+                "y": -3840
+              }
+            },
+            "path": [
+              {
+                "x": -6800,
+                "y": -4160
+              },
+              {
+                "x": -6800,
+                "y": -4080
+              },
+              {
+                "x": -6880,
+                "y": -4080
+              },
+              {
+                "x": -6960,
+                "y": -4080
+              },
+              {
+                "x": -6960,
+                "y": -4000
+              },
+              {
+                "x": -6960,
+                "y": -3920
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              }
+            ],
+            "length": 511.6393634969792,
+            "mode": "unknown",
+            "motors": [
+              "inspect_object",
+              "grasp",
+              "pull",
+              "strike"
+            ]
+          },
+          "baseLength": 1231.639363496979
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "queries": 4,
+      "options": 4,
+      "counts": {
+        "no-cheaper-current-route-opportunity": 2,
+        "eligible": 2
+      },
+      "actualNativeOffers": 2,
+      "matched": 0,
+      "receipts": [],
+      "resumed": [],
+      "eligibleRoutes": [
+        {
+          "actor": "aster",
+          "t": 54925,
+          "at": 915.4166666661628,
+          "choice": {
+            "reason": "eligible",
+            "authority": false,
+            "kind": "approach",
+            "index": 1,
+            "source": {
+              "id": "object:148",
+              "position": {
+                "x": -6995.919980053326,
+                "y": -3879.673812289191
+              },
+              "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -6960,
+                "y": -3840
+              }
+            },
+            "path": [
+              {
+                "x": -6880,
+                "y": -4240
+              },
+              {
+                "x": -6880,
+                "y": -4160
+              },
+              {
+                "x": -6960,
+                "y": -4160
+              },
+              {
+                "x": -6960,
+                "y": -4080
+              },
+              {
+                "x": -6960,
+                "y": -4000
+              },
+              {
+                "x": -6960,
+                "y": -3920
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              }
+            ],
+            "length": 511.638469054757,
+            "mode": "unknown",
+            "motors": [
+              "inspect_object",
+              "grasp",
+              "pull",
+              "strike"
+            ]
+          },
+          "baseLength": 1231.638469054757
+        },
+        {
+          "actor": "mira",
+          "t": 58550,
+          "at": 975.8333333327745,
+          "choice": {
+            "reason": "eligible",
+            "authority": false,
+            "kind": "approach",
+            "index": 0,
+            "source": {
+              "id": "object:148",
+              "position": {
+                "x": -6995.919980053326,
+                "y": -3879.673812289191
+              },
+              "appearance": "[\"tuft of narrow blades\",\"yellow-green\",\"fibrous\"]"
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -6960,
+                "y": -3840
+              }
+            },
+            "path": [
+              {
+                "x": -6800,
+                "y": -4160
+              },
+              {
+                "x": -6800,
+                "y": -4080
+              },
+              {
+                "x": -6880,
+                "y": -4080
+              },
+              {
+                "x": -6960,
+                "y": -4080
+              },
+              {
+                "x": -6960,
+                "y": -4000
+              },
+              {
+                "x": -6960,
+                "y": -3920
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              },
+              {
+                "x": -6960,
+                "y": -3840
+              }
+            ],
+            "length": 511.6393634969792,
+            "mode": "unknown",
+            "motors": [
+              "inspect_object",
+              "grasp",
+              "pull",
+              "strike"
+            ]
+          },
+          "baseLength": 1231.639363496979
+        }
+      ]
+    }
+  ],
+  "scope": "Bounded personally observed alternative to a stalled purpose; no assigned feature value, no fabricated original procurement progress, no task-specific reward. Paid ordinary contact may or may not provide information or relief."
+}

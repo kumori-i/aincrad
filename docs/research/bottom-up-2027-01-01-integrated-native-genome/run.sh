@@ -1815,4 +1815,22 @@ node test-own-ambient-effect.mjs
 replay node audit-own-ambient-effect.mjs "$lab/thermal-choice-v1/fresh/prepared-holdout-thermal-choice-active-1.json" "$lab/thermal-choice-v1/fresh/prepared-holdout-thermal-choice-withheld-1.json" ambient-effect-results.json
 replay cmp ambient-effect-results.json "$ambientEffect/ambient-effect-results.json"
 
+purposeInquiry="$integrated/purpose-inquiry"
+mkdir -p "$lab/purpose-inquiry-v1/fresh"
+cd "$lab/purpose-inquiry-v1/fresh"
+cp "$lab/purpose-opportunity-v1/fresh/"*.mjs "$lab/purpose-opportunity-v1/fresh/"*panel.json .
+cp -aL "$lab/purpose-opportunity-v1/fresh/source" source
+cp "$purposeInquiry/"*.mjs "$purposeInquiry/"*.patch "$purposeInquiry/"*.sha256 .
+sha256sum -c purpose-inquiry-freeze.sha256
+sha256sum -c purpose-inquiry-audit-freeze.sha256
+sha256sum -c purpose-inquiry-before.sha256
+patch --batch --fuzz=0 -p0 < purpose-inquiry-host.patch
+sha256sum -c purpose-inquiry-after.sha256
+node test-bounded-purpose-inquiry.mjs
+(cd "$purposeInquiry";sha256sum -c results.sha256)
+replay node purpose-inquiry-run.mjs 0 admission-withheld prepared-holdout 1440 shadow on active shadow shadow active
+replay node purpose-inquiry-run.mjs 0 admission-withheld prepared-holdout 1440 shadow on active shadow shadow withheld
+replay node audit-purpose-inquiry.mjs prepared-holdout-purpose-inquiry-active-0.json prepared-holdout-purpose-inquiry-withheld-0.json "$lab/purpose-opportunity-v1/fresh/prepared-holdout-purpose-opportunity-0.json" purpose-inquiry-results.json
+replay cmp purpose-inquiry-results.json "$purposeInquiry/purpose-inquiry-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

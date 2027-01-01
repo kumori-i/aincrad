@@ -966,3 +966,23 @@ Near-exact constant rate estimation in the simplified host is not
 generalized physics. Next test live memory, adaptive continued care based
 on paid easing and current body states, plus bounded opportunity
 substitution (alternative to a protracted spatial purpose).
+
+## Jan 1 13:29 UTC: both bounded alternative inquiries physically blocked
+
+[Native purpose inquiry](purpose-inquiry/RESULT.md): 805 checks,47 exact
+pre-choice/prior-withheld fields. Aster and Mira each independently
+selected a cheaper existing route to a currently seen untried alternative
+when their own bodily procedure purpose was not making lasting progress.
+Both paid attempts blocked after2.4s; no arrival/contact/body benefit.
+Original learned-run context remained intact and ordinary purpose
+resumed next decision. Controls' original paths made meaningful source
+closing, so the new policy is **not** a performance improvement. No
+forced retry or map truth. Prefer broader genuinely accessible natural
+opportunities rather than optimize one sparse route; consider prior own
+paid access failure as tentative context, not permanent semantic danger.
+
+The moderate thermal holdout's two brief co-visible peer-feature passages
+occurred after the observer's own same-feature learning in both cases.
+Thus not a new social-acquisition opportunity. Seek earlier firsthand
+novel event visibility in a fresh naturally richer habitat, not imported
+peer warmth labels. Live adaptive ambient experiment underway.
