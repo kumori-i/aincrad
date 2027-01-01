@@ -1417,6 +1417,30 @@
       "capabilities": [
         "prepared-inquiry-goal"
       ]
+    },
+    {
+      "id": "peer-visible-no-change-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/peer-visible-no-change.mjs",
+        "dna/experimental/native-peer-no-change-port.mjs"
+      ],
+      "factory": "createPeerVisibleNoChangeMemory",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "frameStep": 15,
+        "maxRadius": 24,
+        "minFrames": 3,
+        "limit": 64
+      },
+      "capabilities": [
+        "peer-visible-no-change-memory"
+      ]
     }
   ],
   "experimentalRuntime": {

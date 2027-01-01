@@ -772,3 +772,22 @@ module, 48 unit guards. Next test principled dormant intention when
 temporary lack of supported option or own no-work refusal, preserve
 body protection and no near-tie retuning. Fresh sparse holdout sites
 selected statically before calibration outcomes; run outcomes pending.
+
+Two static fresh sparse holdouts 74203/74204, 1440s each, zero genuine
+capacity/prepared-goal gates; 2326 body/ecology checks, 72 successful
+samples, all four depleted energy at final horizon (hunger mixed).
+Do not force a goal or tune the gate; extended both fixed lives to
+3600s (full simulated day) with same preparation-only policy, passive
+observer, exact original prefix expected. Currently running.
+
+Social no-change observation: strict complete motion/unique radius/
+continuous visible unchanged source, no own overlap. Three correct
+tentative records across four independent sites (6+23+16+4 complete
+episodes), one novel exact target, zero new cue/motor. No supported
+alternative at one later matching same-target strike, no policy.
+Actual live 960s 74202 observer 1 correct private record,21 abstentions
+(22 complete episodes); exact all 37 ordinary prefix fields and79
+checks, actual observation replay exact. 63rd experimental genome
+module,41 guards. Next social learning experiment requires a genuine
+informative alternative and distinct prior own support; no presumed
+peer intent or automatic assignment of fault.

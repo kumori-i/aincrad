@@ -1,0 +1,105 @@
+{
+  "checks": 20,
+  "results": [
+    {
+      "summary": {
+        "actualLive": false,
+        "seed": 74203,
+        "counts": {
+          "scope-or-no-complete-own-motion": 7,
+          "source-changed-or-not-visible": 4,
+          "ambiguous-contact-envelope": 4,
+          "visible-no-change": 1
+        },
+        "observations": 1,
+        "correct": 1,
+        "wrong": 0,
+        "uncertain": 0,
+        "newExactTarget": 0,
+        "newCueMotor": 0,
+        "matchingMenus": 0,
+        "supportedAlternativeMenus": 0
+      },
+      "records": [
+        {
+          "record": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "aster",
+            "source": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "begin": 14265,
+            "t": 14475,
+            "at": 241.25000000008413,
+            "ownMotionEvent": 157,
+            "ownMotionEnd": 11790,
+            "sourceCount": 1,
+            "sourcePosition": {
+              "x": -9280.078034941725,
+              "y": -5677.538954623835
+            },
+            "visibleFrames": 15,
+            "provenance": "observed-not-experienced",
+            "effect": "no-visible-change",
+            "uncertain": true
+          },
+          "validation": {
+            "target": "object:721",
+            "motor": "strike",
+            "effect": "observed-nondetachment",
+            "event": 195,
+            "correct": true
+          },
+          "priorOwnMatching": [
+            {
+              "target": "object:721",
+              "event": 35,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "target": "object:726",
+              "event": 110,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "target": "object:721",
+              "event": 153,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "target": "object:724",
+              "event": 159,
+              "effect": "observed-nondetachment"
+            }
+          ],
+          "priorSameTarget": 2,
+          "menus": []
+        }
+      ],
+      "allObservationsHash": "61873cf94580b0906c5b87c9260bc6b982c2c9c88d515973b5aa3b402440376e"
+    },
+    {
+      "summary": {
+        "actualLive": false,
+        "seed": 74204,
+        "counts": {
+          "scope-or-no-complete-own-motion": 4
+        },
+        "observations": 0,
+        "correct": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "newExactTarget": 0,
+        "newCueMotor": 0,
+        "matchingMenus": 0,
+        "supportedAlternativeMenus": 0
+      },
+      "records": [],
+      "allObservationsHash": "e0b40a7a1c4523fa98f10239060eb868148bc9c3f15213cdeb591ba86d21ec34"
+    }
+  ],
+  "authority": false
+}

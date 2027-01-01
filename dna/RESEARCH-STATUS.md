@@ -221,3 +221,16 @@ physical result was later than both controls. No target-to-body proof.
 62nd experimental genome module, 48 safeguards. Next preserve a
 still-valid purpose over temporary unavailability/no-work refusal rather
 than erasing it, without forced follow-through.
+
+[Fresh holdouts and peer visible no-change](../docs/research/bottom-up-2027-01-01-integrated-native-genome/prepared-holdout-social/RESULT.md):
+two static sparse 1440s fresh sites 74203/74204, zero real preparation
+or retained-goal candidates; 2326 body/ecology checks,72 swallowed
+samples, final energy depleted all four. New observer-only private
+no-visible-change memory: three independently validated strict negative
+physical observations across four sites,49 complete motion episodes;
+one novel exact target and no novel cue/motor. Actual live 960s
+moderate replay 1 exact retained record,21 abstentions,37 exact ordinary
+fields/79 checks. 63rd experimental genome module,41 safeguards.
+No causal social behavior or implied peer feelings. One later repeated
+strike with no qualified alternative; next find a genuine informative
+option. Fresh longer fixed lives ongoing.

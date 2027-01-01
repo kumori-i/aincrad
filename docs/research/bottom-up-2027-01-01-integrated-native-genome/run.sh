@@ -1562,4 +1562,31 @@ replay node prepared-inquiry-run.mjs 0 admission-withheld resource-gradient 1140
 replay node audit-prepared-inquiry.mjs resource-gradient-prepared-shadow-0.json resource-gradient-prepared-active-0.json "$lab/capacity-v1/fresh/resource-gradient-capacity-active-0.json" "$lab/capacity-v1/fresh/resource-gradient-capacity-shadow-0.json" prepared-inquiry-results.json
 replay cmp prepared-inquiry-results.json "$prepared/prepared-inquiry-results.json"
 
+holdoutSocial="$integrated/prepared-holdout-social"
+(cd "$holdoutSocial";sha256sum -c prepared-holdout-freeze.sha256;sha256sum -c peer-no-change-freeze.sha256;sha256sum -c results.sha256)
+cp "$holdoutSocial/"*.mjs "$holdoutSocial/gradient-prior-starts.json" .
+cmp peer-visible-no-change.mjs "$repo/dna/experimental/peer-visible-no-change.mjs"
+cmp native-peer-no-change-port.mjs "$repo/dna/experimental/native-peer-no-change-port.mjs"
+node test-peer-visible-no-change.mjs
+node select-prepared-holdouts.mjs
+cmp prepared-holdout-panel.json "$holdoutSocial/prepared-holdout-panel.json"
+cmp prepared-holdout-selection.json "$holdoutSocial/prepared-holdout-selection.json"
+replay node prepared-holdout-run.mjs 0 admission-withheld prepared-holdout 1440 shadow on active shadow
+replay node prepared-holdout-run.mjs 1 admission-withheld prepared-holdout 1440 shadow on active shadow
+replay node audit-prepared-holdout-life.mjs prepared-holdout-life.json prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay cmp prepared-holdout-life.json "$holdoutSocial/prepared-holdout-life.json"
+replay node audit-need-capacity.mjs prepared-holdout-capacity.json prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay cmp prepared-holdout-capacity.json "$holdoutSocial/prepared-holdout-capacity.json"
+replay node audit-capacity-prospective.mjs prepared-holdout-prepared-shadow-0.json prepared-holdout-capacity.json prepared-holdout-prepared-shadow-1.json prepared-holdout-prospective.json
+replay cmp prepared-holdout-prospective.json "$holdoutSocial/prepared-holdout-prospective.json"
+replay node audit-peer-visible-no-change.mjs peer-no-change-initial.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json"
+replay cmp peer-no-change-initial.json "$holdoutSocial/peer-no-change-initial.json"
+replay node peer-no-change-live-run.mjs 1 admission-withheld resource-gradient 960 shadow on
+replay node audit-no-change-live-prefix.mjs resource-gradient-no-change-live-1.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" peer-no-change-live-prefix.json
+replay cmp peer-no-change-live-prefix.json "$holdoutSocial/peer-no-change-live-prefix.json"
+replay node audit-peer-visible-no-change.mjs peer-no-change-live-results.json resource-gradient-no-change-live-1.json
+replay cmp peer-no-change-live-results.json "$holdoutSocial/peer-no-change-live-results.json"
+replay node audit-peer-visible-no-change.mjs peer-no-change-holdouts.json prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay cmp peer-no-change-holdouts.json "$holdoutSocial/peer-no-change-holdouts.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

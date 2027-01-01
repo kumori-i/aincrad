@@ -88,3 +88,6 @@ export {formLearnedOutputGoal,queryLearnedOutputGoal,LEARNED_OUTPUT_GOAL_RULES} 
 export {createOwnPoseContrast,OWN_POSE_CONTRAST_RULES} from './experimental/own-pose-contrast.mjs';
 
 export {formPreparedInquiryGoal,queryPreparedInquiryGoal,PREPARED_INQUIRY_RULES} from './experimental/prepared-inquiry-goal.mjs';
+
+export {recognizeVisibleNoChange,VISIBLE_NO_CHANGE_RULES} from './experimental/peer-visible-no-change.mjs';
+export {createNativePeerNoChangePort as createPeerVisibleNoChangeMemory} from './experimental/native-peer-no-change-port.mjs';

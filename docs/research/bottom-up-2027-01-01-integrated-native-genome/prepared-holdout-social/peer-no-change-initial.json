@@ -1,0 +1,162 @@
+{
+  "checks": 29,
+  "results": [
+    {
+      "summary": {
+        "actualLive": false,
+        "seed": 74201,
+        "counts": {
+          "visible-no-change": 1,
+          "scope-or-no-complete-own-motion": 1,
+          "ambiguous-contact-envelope": 1,
+          "source-changed-or-not-visible": 3
+        },
+        "observations": 1,
+        "correct": 1,
+        "wrong": 0,
+        "uncertain": 0,
+        "newExactTarget": 0,
+        "newCueMotor": 0,
+        "matchingMenus": 0,
+        "supportedAlternativeMenus": 0
+      },
+      "records": [
+        {
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "source": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "begin": 2445,
+            "t": 2700,
+            "at": 44.99999999999873,
+            "ownMotionEvent": 17,
+            "ownMotionEnd": 1530,
+            "sourceCount": 1,
+            "sourcePosition": {
+              "x": -7800,
+              "y": 3920
+            },
+            "visibleFrames": 18,
+            "provenance": "observed-not-experienced",
+            "effect": "no-visible-change",
+            "uncertain": true
+          },
+          "validation": {
+            "target": "object:721",
+            "motor": "strike",
+            "effect": "observed-nondetachment",
+            "event": 33,
+            "correct": true
+          },
+          "priorOwnMatching": [
+            {
+              "target": "object:721",
+              "event": 17,
+              "effect": "observed-nondetachment"
+            }
+          ],
+          "priorSameTarget": 1,
+          "menus": []
+        }
+      ],
+      "allObservationsHash": "816ac8260dda864ae5d35b17b97f5eb177abb0b935234c77c80b957e468e79d8"
+    },
+    {
+      "summary": {
+        "actualLive": false,
+        "seed": 74202,
+        "counts": {
+          "ambiguous-contact-envelope": 14,
+          "source-changed-or-not-visible": 4,
+          "scope-or-no-complete-own-motion": 4,
+          "visible-no-change": 1
+        },
+        "observations": 1,
+        "correct": 1,
+        "wrong": 0,
+        "uncertain": 0,
+        "newExactTarget": 1,
+        "newCueMotor": 0,
+        "matchingMenus": 1,
+        "supportedAlternativeMenus": 0
+      },
+      "records": [
+        {
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "mira",
+            "source": "object:730",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "begin": 12435,
+            "t": 12645,
+            "at": 210.75000000005986,
+            "ownMotionEvent": 131,
+            "ownMotionEnd": 11130,
+            "sourceCount": 1,
+            "sourcePosition": {
+              "x": 16079.919573608226,
+              "y": -2242.53645832056
+            },
+            "visibleFrames": 15,
+            "provenance": "observed-not-experienced",
+            "effect": "no-visible-change",
+            "uncertain": true
+          },
+          "validation": {
+            "target": "object:730",
+            "motor": "strike",
+            "effect": "observed-nondetachment",
+            "event": 144,
+            "correct": true
+          },
+          "priorOwnMatching": [
+            {
+              "target": "object:719",
+              "event": 41,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "target": "object:722",
+              "event": 43,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "target": "object:721",
+              "event": 56,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "target": "object:720",
+              "event": 74,
+              "effect": "observed-nondetachment"
+            }
+          ],
+          "priorSameTarget": 0,
+          "menus": [
+            {
+              "t": 12769,
+              "at": 212.81666666672817,
+              "actual": {
+                "type": "strike",
+                "targetId": "object:730"
+              },
+              "offeredAlternatives": [],
+              "occupied": 4
+            }
+          ]
+        }
+      ],
+      "allObservationsHash": "1eafc055ad18325ada92d16d0033b3301c8ee1f5265b17a565b60e93c0aa0a21"
+    }
+  ],
+  "authority": false
+}

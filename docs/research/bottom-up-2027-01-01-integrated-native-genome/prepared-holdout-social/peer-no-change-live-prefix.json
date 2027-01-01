@@ -1,0 +1,61 @@
+{
+  "checks": 79,
+  "seed": 74202,
+  "seconds": 959.9999999994556,
+  "prefixFields": 37,
+  "prefixHash": "189de463f1e0f211d74fb5a0379aad5cda8c5708ff5c33a26660a4cfe49adf09",
+  "observationCount": 22,
+  "stats": {
+    "aster": {
+      "stats": {
+        "counts": {
+          "ambiguous-contact-envelope": 6,
+          "source-changed-or-not-visible": 2,
+          "visible-no-change": 1,
+          "scope-or-no-complete-own-motion": 1
+        },
+        "retained": 1,
+        "frames": 128
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "source": "object:730",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "begin": 12435,
+          "t": 12645,
+          "at": 210.75000000005986,
+          "ownMotionEvent": 131,
+          "ownMotionEnd": 11130,
+          "sourceCount": 1,
+          "sourcePosition": {
+            "x": 16079.919573608226,
+            "y": -2242.53645832056
+          },
+          "visibleFrames": 15,
+          "provenance": "observed-not-experienced",
+          "effect": "no-visible-change",
+          "uncertain": true
+        }
+      ]
+    },
+    "mira": {
+      "stats": {
+        "counts": {
+          "scope-or-no-complete-own-motion": 3,
+          "ambiguous-contact-envelope": 8,
+          "source-changed-or-not-visible": 1
+        },
+        "retained": 0,
+        "frames": 128
+      },
+      "records": []
+    }
+  },
+  "policyChanged": false
+}

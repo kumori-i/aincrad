@@ -1,0 +1,173 @@
+{
+  "presets": [
+    {
+      "seed": 74203,
+      "band": "sparse",
+      "low": 0,
+      "high": 0.25
+    },
+    {
+      "seed": 74204,
+      "band": "sparse",
+      "low": 0,
+      "high": 0.25
+    }
+  ],
+  "excludedStarts": 94,
+  "summaries": [
+    {
+      "seed": 74203,
+      "band": "sparse",
+      "candidates": 6066,
+      "lowPlantCount": 1,
+      "highPlantCount": 3,
+      "qualified": 1523,
+      "selected": {
+        "mira": {
+          "x": -9240,
+          "y": -5680
+        },
+        "aster": {
+          "x": -9160,
+          "y": -5680
+        },
+        "ecologySeed": 74203,
+        "ecologyDigest": "f79e48524acfd8a92e11ea7a45aeaf818785c4b04b415ca497dfcb7576253604",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-117:-70",
+            "x": -9360,
+            "y": -5600,
+            "distance": 144.22205101855957
+          },
+          "aster": {
+            "id": "ozark-water:-116:-69",
+            "x": -9280,
+            "y": -5520,
+            "distance": 200
+          }
+        },
+        "unionPlantCount": 2,
+        "sharedSources": 2,
+        "forms": [
+          "[\"low tangled stems\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "hash": "0016764df73f2052c74290ecb3c64eb4590997806a19ab842d148bbff27cad45"
+      }
+    },
+    {
+      "seed": 74204,
+      "band": "sparse",
+      "candidates": 7647,
+      "lowPlantCount": 1,
+      "highPlantCount": 4,
+      "qualified": 2209,
+      "selected": {
+        "mira": {
+          "x": -5280,
+          "y": -2720
+        },
+        "aster": {
+          "x": -5360,
+          "y": -2720
+        },
+        "ecologySeed": 74204,
+        "ecologyDigest": "cdf8cc8ad4cd2d1ac4c7ed4db865f6171833ed600bc541e4fb4c66a57aad3d53",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-64:-36",
+            "x": -5120,
+            "y": -2880,
+            "distance": 226.27416997969522
+          },
+          "aster": {
+            "id": "ozark-water:-64:-36",
+            "x": -5120,
+            "y": -2880,
+            "distance": 288.44410203711914
+          }
+        },
+        "unionPlantCount": 1,
+        "sharedSources": 1,
+        "forms": [
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "hash": "0013f34dbf7b6c19f0c3197fa52049385c9919ff0946b44647768c835fe69d57"
+      }
+    }
+  ],
+  "panel": [
+    {
+      "mira": {
+        "x": -9240,
+        "y": -5680
+      },
+      "aster": {
+        "x": -9160,
+        "y": -5680
+      },
+      "ecologySeed": 74203,
+      "ecologyDigest": "f79e48524acfd8a92e11ea7a45aeaf818785c4b04b415ca497dfcb7576253604",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-117:-70",
+          "x": -9360,
+          "y": -5600,
+          "distance": 144.22205101855957
+        },
+        "aster": {
+          "id": "ozark-water:-116:-69",
+          "x": -9280,
+          "y": -5520,
+          "distance": 200
+        }
+      },
+      "unionPlantCount": 2,
+      "sharedSources": 2,
+      "forms": [
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "0016764df73f2052c74290ecb3c64eb4590997806a19ab842d148bbff27cad45",
+      "band": "sparse",
+      "seed": 76602,
+      "communication": 1492
+    },
+    {
+      "mira": {
+        "x": -5280,
+        "y": -2720
+      },
+      "aster": {
+        "x": -5360,
+        "y": -2720
+      },
+      "ecologySeed": 74204,
+      "ecologyDigest": "cdf8cc8ad4cd2d1ac4c7ed4db865f6171833ed600bc541e4fb4c66a57aad3d53",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-64:-36",
+          "x": -5120,
+          "y": -2880,
+          "distance": 226.27416997969522
+        },
+        "aster": {
+          "id": "ozark-water:-64:-36",
+          "x": -5120,
+          "y": -2880,
+          "distance": 288.44410203711914
+        }
+      },
+      "unionPlantCount": 1,
+      "sharedSources": 1,
+      "forms": [
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "0013f34dbf7b6c19f0c3197fa52049385c9919ff0946b44647768c835fe69d57",
+      "band": "sparse",
+      "seed": 76603,
+      "communication": 1493
+    }
+  ]
+}
