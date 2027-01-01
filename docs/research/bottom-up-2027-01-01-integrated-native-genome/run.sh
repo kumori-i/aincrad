@@ -431,3 +431,24 @@ cmp history-causal-results.json "$lifetimeContinuation/history-causal-results.js
 cp "$lifetimeContinuation/audit-history-physical-observation.mjs" .
 node audit-history-physical-observation.mjs
 cmp history-physical-observation-results.json "$lifetimeContinuation/history-physical-observation-results.json"
+
+admission="$integrated/admission-learning"
+mkdir "$lab/native-admission-learning"
+cd "$lab/native-admission-learning"
+cp "$admission/"{PROTOCOL.md,native-admission-port.mjs,admission-opportunity.mjs,audit-admission.mjs,guards-admission-port.mjs,freeze.sha256} .
+cp "$repo/dna/experimental/admission-memory.mjs" .
+cp ../native-integrated-genome/fresh/peer-cue.mjs .
+sha256sum -c freeze.sha256
+node guards-admission-port.mjs
+node audit-admission.mjs
+cmp admission-audit-results.json "$admission/admission-audit-results.json"
+mkdir fresh
+cp ../native-integrated-genome/fresh/*.mjs ../native-integrated-genome/fresh/fresh-panel.json fresh/
+cp -aL ../native-integrated-genome/fresh/source fresh/source
+cp "$admission/"{CAUSAL-PROTOCOL.md,admission-discovery.patch,admission-controller.patch,audit-admission-causal.mjs,causal-freeze.sha256} .
+cp "$admission/admission-live-run.mjs" fresh/
+cp admission-memory.mjs native-admission-port.mjs admission-opportunity.mjs fresh/
+patch --batch fresh/source/src/discovery.js <admission-discovery.patch
+patch --batch fresh/source/src/controller.js <admission-controller.patch
+sha256sum -c causal-freeze.sha256
+# Active admission protocol frozen; no active result yet.

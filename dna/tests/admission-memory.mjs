@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createAdmissionMemory as make,ADMISSION_RULES as R} from '../experimental/admission-memory.mjs';
+a.deepEqual(JSON.parse(readFileSync(new URL('../genome.json',import.meta.url))).modules.find(m=>m.id==='admission-memory').parameters,R);
+const s={actor:'a',session:'s',epoch:0,scene:'v'},m=make(s,(_,r)=>r),r=(sequence,target,effect,extra={})=>({...s,sequence,target,cue:'round',motion:'still',motor:'motor-x',effect,at:sequence,...extra});
+const q=(sequence,target,extra={})=>({...s,sequence,target,cue:'round',motion:'still',motor:'motor-x',at:sequence,...extra});
+a.equal(m.predict(q(1,'a')).defer,false);a(m.receive(r(1,'a','no-work-refused',{hiddenCode:'DO_NOT_IMPORT'})));a(!Object.hasOwn(m.inspect()[0],'hiddenCode'));
+a(m.receive(r(2,'a','no-work-refused')));a.equal(m.predict(q(3,'c')).defer,false);
+a(m.receive(r(3,'b','no-work-refused')));a.equal(m.predict(q(4,'c')).defer,true);a.equal(m.predict(q(4,'a')).defer,false);
+for(const extra of [{cue:'flat'},{motion:'moving'},{motor:'other'}])a.equal(m.predict(q(4,'c',extra)).defer,false);
+a.equal(m.predict(q(4,'c',{actor:'b'})),null);a.equal(m.receive(r(3,'c','admitted')),null);a.equal(m.receive(r(4,'c','physical-failure')),null);
+a(m.receive(r(4,'c','admitted')));a.equal(m.predict(q(5,'d')).defer,false);
+a(m.receive(r(5,'c','no-work-refused')));a.equal(m.predict(q(6,'d')).defer,false);a.equal(m.predict(q(6,'d')).admitted,1);
+for(let i=6;i<150;i++)a(m.receive(r(i,'n'+i,'no-work-refused')));
+a.equal(m.stats().records,R.recordLimit);a(m.stats().evictions>0);m.close();a.equal(m.predict(q(150,'x')),null);
+console.log('Own admission scope, distinct context, no hidden codes or physical-effect labels, positive revision, capacity and retirement passed');

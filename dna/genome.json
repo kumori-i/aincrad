@@ -941,6 +941,28 @@
       "capabilities": [
         "lifetime-memory-continuity"
       ]
+    },
+    {
+      "id": "admission-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/admission-memory.mjs"
+      ],
+      "factory": "createAdmissionMemory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "recordLimit": 128,
+        "minimumDeniedTargets": 2
+      },
+      "capabilities": [
+        "own-context-admission"
+      ]
     }
   ],
   "experimentalRuntime": {

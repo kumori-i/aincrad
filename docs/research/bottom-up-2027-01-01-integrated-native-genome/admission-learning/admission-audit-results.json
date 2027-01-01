@@ -1,0 +1,3416 @@
+{
+  "checks": 3495,
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "menu:no-two-distinct-refusals": 53,
+        "owned:admitted": 80,
+        "motor:inspect_object:admitted": 16,
+        "menu:no-feasible-stationary-contact": 225,
+        "owned:no-work-refused": 16,
+        "motor:catch:no-work-refused": 16,
+        "offline-code:fish_unavailable": 12,
+        "motor:strike:admitted": 22,
+        "motor:pull:admitted": 19,
+        "motor:grasp:admitted": 23,
+        "menu:already-attempted-same-source": 10,
+        "menu:preserve-own-success": 5,
+        "menu:priority": 3,
+        "offline-code:SHORE_REQUIRED": 4
+      },
+      "gates": []
+    },
+    {
+      "i": 1,
+      "counts": {
+        "menu:no-two-distinct-refusals": 108,
+        "owned:admitted": 140,
+        "motor:inspect_object:admitted": 24,
+        "menu:no-feasible-stationary-contact": 266,
+        "motor:strike:admitted": 36,
+        "owned:no-work-refused": 37,
+        "motor:catch:no-work-refused": 37,
+        "offline-code:fish_unavailable": 37,
+        "motor:grasp:admitted": 53,
+        "motor:pull:admitted": 27,
+        "menu:preserve-own-success": 9,
+        "menu:no-admitted-near-tie": 5,
+        "menu:priority": 8,
+        "menu:eligible": 14,
+        "eligible-unoccupied": 14,
+        "menu:already-attempted-same-source": 22
+      },
+      "gates": [
+        {
+          "i": 1,
+          "t": 16546,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:374"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:374"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 1.4390382305718958,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:374"
+              },
+              "score": 8.320973027963191,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 3,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 12,
+                  "at": 35.11666666666596,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 29,
+                  "at": 81.19999999999668,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:614",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 68,
+                  "at": 189.7833333333765,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:374"
+              },
+              "score": 9.760011258535087,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 3,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 9,
+                  "at": 28.916666666666305,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 28,
+                  "at": 80.53333333333005,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:614",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 74,
+                  "at": 210.08333333339266,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 18859,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:732"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:732"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.5761896842159331,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:732"
+              },
+              "score": 8.050811999943107,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 3,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 40,
+                  "at": 125.23333333332751,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 58,
+                  "at": 173.9166666666972,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 85,
+                  "at": 253.45000000009384,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:732"
+              },
+              "score": 8.62700168415904,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 54,
+                  "at": 166.80000000002488,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 90,
+                  "at": 269.23333333341714,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 20987,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:737"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:737"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 4,
+            "gap": 1.1966131837107241,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:737"
+              },
+              "score": 8.71568193146959,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 40,
+                  "at": 125.23333333332751,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 58,
+                  "at": 173.9166666666972,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 85,
+                  "at": 253.45000000009384,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 109,
+                  "at": 320.00000000003763,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:737"
+              },
+              "score": 9.912295115180314,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 3,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 54,
+                  "at": 166.80000000002488,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 90,
+                  "at": 269.23333333341714,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 107,
+                  "at": 314.31666666670947,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 25156,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:375"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:375"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.8560816780664027,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:375"
+              },
+              "score": 8.63726930739358,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 12,
+                  "at": 35.11666666666596,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 29,
+                  "at": 81.19999999999668,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:614",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 68,
+                  "at": 189.7833333333765,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:374",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 101,
+                  "at": 276.4333333334106,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:375"
+              },
+              "score": 9.493350985459983,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 4,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 9,
+                  "at": 28.916666666666305,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 28,
+                  "at": 80.53333333333005,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:614",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 74,
+                  "at": 210.08333333339266,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:374",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 100,
+                  "at": 275.7666666667445,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 26163,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:740"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:740"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.7937331893481314,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:740"
+              },
+              "score": 8.815032340120524,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 96,
+                  "at": 263.90000000008865,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:735",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 108,
+                  "at": 296.35000000005914,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:736",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 117,
+                  "at": 324.6833333333667,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 140,
+                  "at": 394.13333333330354,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:740"
+              },
+              "score": 9.608765529468656,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 23,
+                  "at": 68.53333333333073,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 95,
+                  "at": 263.2333333334226,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 27859,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:741"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:741"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.4720376702025533,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:741"
+              },
+              "score": 9.040336976293474,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 5,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 40,
+                  "at": 125.23333333332751,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 58,
+                  "at": 173.9166666666972,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 85,
+                  "at": 253.45000000009384,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 125,
+                  "at": 354.2166666666732,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 139,
+                  "at": 389.949999999974,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:741"
+              },
+              "score": 9.512374646496028,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 4,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 54,
+                  "at": 166.80000000002488,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 90,
+                  "at": 269.23333333341714,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 107,
+                  "at": 314.31666666670947,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 123,
+                  "at": 349.7833333333439,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 27899,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:739"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.15169544564560056,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:739"
+              },
+              "score": 9.836545775644481,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 5,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 40,
+                  "at": 125.23333333332751,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 58,
+                  "at": 173.9166666666972,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 85,
+                  "at": 253.45000000009384,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 125,
+                  "at": 354.2166666666732,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 139,
+                  "at": 389.949999999974,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:739"
+              },
+              "score": 9.988241221290082,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 5,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 54,
+                  "at": 166.80000000002488,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 90,
+                  "at": 269.23333333341714,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 107,
+                  "at": 314.31666666670947,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 123,
+                  "at": 349.7833333333439,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:741",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 164,
+                  "at": 464.31666666657304,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 28286,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:743"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:743"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.0088148252107203,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:743"
+              },
+              "score": 9.717490021605045,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 5,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 96,
+                  "at": 263.90000000008865,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:735",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 108,
+                  "at": 296.35000000005914,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:736",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 117,
+                  "at": 324.6833333333667,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 140,
+                  "at": 394.13333333330354,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 156,
+                  "at": 440.28333333326157,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:743"
+              },
+              "score": 9.726304846815765,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 3,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 23,
+                  "at": 68.53333333333073,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 95,
+                  "at": 263.2333333334226,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 154,
+                  "at": 436.0499999999321,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 31662,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:744"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:744"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.8796552615240216,
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:744"
+              },
+              "score": 8.756039084400982,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 3,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 56,
+                  "at": 168.10000000002591,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 89,
+                  "at": 264.1333333334218,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:741",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 163,
+                  "at": 459.53333333324406,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:744"
+              },
+              "score": 9.635694345925003,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 6,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:728",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 54,
+                  "at": 166.80000000002488,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:730",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 90,
+                  "at": 269.23333333341714,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:732",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 107,
+                  "at": 314.31666666670947,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 123,
+                  "at": 349.7833333333439,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:741",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 164,
+                  "at": 464.31666666657304,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:739",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 165,
+                  "at": 464.9833333332391,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 40075,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:739"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:739"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 1.0206452878192067,
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:739"
+              },
+              "score": 8.858750192914158,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 3,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 94,
+                  "at": 258.13333333342723,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:743",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 168,
+                  "at": 472.0999999998993,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 207,
+                  "at": 654.3833333330668,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:739"
+              },
+              "score": 9.879395480733365,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 4,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 23,
+                  "at": 68.53333333333073,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 95,
+                  "at": 263.2333333334226,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 154,
+                  "at": 436.0499999999321,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:743",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 167,
+                  "at": 471.43333333323324,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 41099,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:616"
+          },
+          "offer": {
+            "type": "strike",
+            "targetId": "object:616"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 1.335534909274429,
+            "choice": {
+              "action": {
+                "type": "strike",
+                "targetId": "object:616"
+              },
+              "score": 8.489055647980422,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 5,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "strike",
+                  "sequence": 39,
+                  "at": 112.86666666666154,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "strike",
+                  "sequence": 48,
+                  "at": 138.6333333333358,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:614",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "strike",
+                  "sequence": 73,
+                  "at": 206.01666666672276,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:374",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "strike",
+                  "sequence": 99,
+                  "at": 271.8500000000814,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:375",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "strike",
+                  "sequence": 158,
+                  "at": 446.19999999992285,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:616"
+              },
+              "score": 9.82459055725485,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 5,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 9,
+                  "at": 28.916666666666305,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 28,
+                  "at": 80.53333333333005,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:614",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 74,
+                  "at": 210.08333333339266,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:374",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 100,
+                  "at": 275.7666666667445,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:375",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 148,
+                  "at": 419.266666666614,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 42584,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:746"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:746"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.3340684571303427,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:746"
+              },
+              "score": 8.189975291024894,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 8,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 96,
+                  "at": 263.90000000008865,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:735",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 108,
+                  "at": 296.35000000005914,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:736",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 117,
+                  "at": 324.6833333333667,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 140,
+                  "at": 394.13333333330354,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:743",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 173,
+                  "at": 486.61666666655276,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 177,
+                  "at": 496.1166666665441,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 214,
+                  "at": 671.8999999997176,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:739",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 224,
+                  "at": 694.7333333330301,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:746"
+              },
+              "score": 8.524043748155236,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 6,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 23,
+                  "at": 68.53333333333073,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 95,
+                  "at": 263.2333333334226,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 154,
+                  "at": 436.0499999999321,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:743",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 167,
+                  "at": 471.43333333323324,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:739",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 212,
+                  "at": 667.9166666663879,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 221,
+                  "at": 688.9499999997021,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 51698,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:365"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:365"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.6145368376746774,
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:365"
+              },
+              "score": 9.214613701216877,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:615",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 5,
+                  "at": 10.966666666666791,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 21,
+                  "at": 59.766666666664555,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:374",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 120,
+                  "at": 341.0500000000185,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:616",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 184,
+                  "at": 511.9333333331964,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:365"
+              },
+              "score": 9.829150538891554,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 5,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:615",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 3,
+                  "at": 7.14999999999998,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:612",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 57,
+                  "at": 173.2666666666967,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:613",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 83,
+                  "at": 251.05000000009193,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:374",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 137,
+                  "at": 387.3499999999764,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:616",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 167,
+                  "at": 468.4166666665693,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 1,
+          "t": 52207,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:748"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:748"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.1424174872227013,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:748"
+              },
+              "score": 9.18332321383059,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 9,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 96,
+                  "at": 263.90000000008865,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:735",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 108,
+                  "at": 296.35000000005914,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:736",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 117,
+                  "at": 324.6833333333667,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 140,
+                  "at": 394.13333333330354,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:743",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 173,
+                  "at": 486.61666666655276,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 177,
+                  "at": 496.1166666665441,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:739",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 224,
+                  "at": 694.7333333330301,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 231,
+                  "at": 712.9499999996802,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:746",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 235,
+                  "at": 721.7666666663389,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:748"
+              },
+              "score": 9.325740701053292,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 7,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 23,
+                  "at": 68.53333333333073,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:729",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 95,
+                  "at": 263.2333333334226,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:740",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 154,
+                  "at": 436.0499999999321,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:743",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 167,
+                  "at": 471.43333333323324,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:739",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 212,
+                  "at": 667.9166666663879,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:737",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 221,
+                  "at": 688.9499999997021,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:746",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 229,
+                  "at": 709.7333333330165,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "counts": {
+        "menu:no-two-distinct-refusals": 79,
+        "owned:admitted": 70,
+        "motor:inspect_object:admitted": 13,
+        "menu:no-feasible-stationary-contact": 163,
+        "motor:strike:admitted": 13,
+        "motor:pull:admitted": 16,
+        "owned:no-work-refused": 23,
+        "motor:catch:no-work-refused": 23,
+        "offline-code:fish_unavailable": 23,
+        "motor:grasp:admitted": 28,
+        "menu:preserve-own-success": 4,
+        "menu:eligible": 6,
+        "eligible-unoccupied": 6,
+        "menu:no-admitted-near-tie": 1,
+        "menu:already-attempted-same-source": 2
+      },
+      "gates": [
+        {
+          "i": 2,
+          "t": 5796,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:721"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:721"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.0011614211834967136,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:721"
+              },
+              "score": 9.57466062484309,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 1,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 14,
+                  "at": 43.7499999999988,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:721"
+              },
+              "score": 9.575822046026587,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 13,
+                  "at": 43.08333333333217,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 31,
+                  "at": 95.93333333332917,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 2,
+          "t": 16526,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:731"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:731"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 3,
+            "gap": 0.8618760504759848,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:731"
+              },
+              "score": 9.046626328956336,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 3,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 14,
+                  "at": 43.7499999999988,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 34,
+                  "at": 101.61666666666218,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 35,
+                  "at": 104.73333333332867,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:731"
+              },
+              "score": 9.90850237943232,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 3,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 13,
+                  "at": 43.08333333333217,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 31,
+                  "at": 95.93333333332917,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 32,
+                  "at": 96.5999999999958,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 2,
+          "t": 20134,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:635"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:635"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.8004930787719786,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:635"
+              },
+              "score": 8.320580245461315,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 2,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:636",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 47,
+                  "at": 151.35000000001259,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:637",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 70,
+                  "at": 221.03333333340137,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:635"
+              },
+              "score": 9.121073324233294,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:636",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 40,
+                  "at": 128.86666666666136,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:637",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 68,
+                  "at": 215.21666666673008,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 2,
+          "t": 22157,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:739"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.0069877211935818195,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:739"
+              },
+              "score": 9.341702505014837,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 14,
+                  "at": 43.7499999999988,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 34,
+                  "at": 101.61666666666218,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:735",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 103,
+                  "at": 292.91666666672893,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 119,
+                  "at": 336.31666666668946,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:739"
+              },
+              "score": 9.348690226208419,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 4,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 13,
+                  "at": 43.08333333333217,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:723",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 31,
+                  "at": 95.93333333332917,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 32,
+                  "at": 96.5999999999958,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:731",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 95,
+                  "at": 275.4333333334115,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 2,
+          "t": 24377,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:276"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:276"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.5103525863960385,
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:276"
+              },
+              "score": 9.041518721263856,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 1,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:636",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 37,
+                  "at": 116.56666666666133,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:276"
+              },
+              "score": 9.551871307659894,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 3,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:636",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 40,
+                  "at": 128.86666666666136,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:637",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 68,
+                  "at": 215.21666666673008,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:635",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 112,
+                  "at": 335.56666666669014,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 2,
+          "t": 28013,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:275"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:275"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 1.2098195594735444,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:275"
+              },
+              "score": 8.597089786082506,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 4,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:636",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 47,
+                  "at": 151.35000000001259,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:637",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 70,
+                  "at": 221.03333333340137,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:635",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 113,
+                  "at": 336.2333333333562,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:276",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 140,
+                  "at": 403.26666666662857,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:275"
+              },
+              "score": 9.80690934555605,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 4,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:636",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 40,
+                  "at": 128.86666666666136,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:637",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 68,
+                  "at": 215.21666666673008,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:635",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 112,
+                  "at": 335.56666666669014,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:276",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 141,
+                  "at": 406.2833333332925,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "counts": {
+        "menu:no-two-distinct-refusals": 62,
+        "owned:admitted": 66,
+        "motor:inspect_object:admitted": 19,
+        "menu:no-feasible-stationary-contact": 101,
+        "owned:no-work-refused": 16,
+        "motor:catch:no-work-refused": 16,
+        "offline-code:fish_unavailable": 16,
+        "motor:pull:admitted": 11,
+        "motor:strike:admitted": 17,
+        "motor:grasp:admitted": 19,
+        "menu:preserve-own-success": 2,
+        "menu:eligible": 3,
+        "eligible-unoccupied": 3,
+        "menu:already-attempted-same-source": 12,
+        "menu:no-admitted-near-tie": 2
+      },
+      "gates": [
+        {
+          "i": 3,
+          "t": 8103,
+          "actor": "mira",
+          "base": {
+            "type": "catch",
+            "targetId": "object:723"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:723"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.11967619555070996,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:723"
+              },
+              "score": 9.086957816965878,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 1,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 33,
+                  "at": 111.04999999999498,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:723"
+              },
+              "score": 9.206634012516588,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:722",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 28,
+                  "at": 95.4833333333292,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 29,
+                  "at": 96.14999999999583,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 3,
+          "t": 13358,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:729"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:729"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 1.4327165866270661,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:729"
+              },
+              "score": 8.02191755361855,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 2,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:725",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 44,
+                  "at": 125.83333333332747,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:724",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "grasp",
+                  "sequence": 58,
+                  "at": 174.8333333333646,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:729"
+              },
+              "score": 9.454634140245616,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 2,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 8,
+                  "at": 24.216666666666573,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:724",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 57,
+                  "at": 174.1833333333641,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        },
+        {
+          "i": 3,
+          "t": 22532,
+          "actor": "aster",
+          "base": {
+            "type": "catch",
+            "targetId": "object:572"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:572"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 1.3673247741535306,
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:572"
+              },
+              "score": 8.555927857290953,
+              "origin": null
+            },
+            "admission": {
+              "admitted": 2,
+              "denied": 0,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:162",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 6,
+                  "at": 13.96666666666694,
+                  "effect": "admitted"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:653",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "pull",
+                  "sequence": 28,
+                  "at": 72.54999999999717,
+                  "effect": "admitted"
+                }
+              ],
+              "defer": false
+            },
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:572"
+              },
+              "score": 9.923252631444484,
+              "origin": null
+            },
+            "baseAdmission": {
+              "admitted": 0,
+              "denied": 3,
+              "evidence": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:653",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 26,
+                  "at": 68.71666666666405,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:651",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 42,
+                  "at": 120.81666666666109,
+                  "effect": "no-work-refused"
+                },
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:652",
+                  "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                  "motion": "still",
+                  "motor": "catch",
+                  "sequence": 70,
+                  "at": 208.60000000005815,
+                  "effect": "no-work-refused"
+                }
+              ],
+              "defer": true
+            }
+          },
+          "ordinaryAdmission": "no-work-refused"
+        }
+      ]
+    }
+  ]
+}

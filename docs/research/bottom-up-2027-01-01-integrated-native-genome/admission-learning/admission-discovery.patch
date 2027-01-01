@@ -1,0 +1,19 @@
+--- ../native-integrated-genome/fresh/source/src/discovery.js	2026-12-31 16:06:08.194425732 -0600
++++ fresh/source/src/discovery.js	2026-12-31 19:12:00.955629737 -0600
+@@ -515,3 +515,3 @@
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null}={}){
+   let survivalScope=null;
+@@ -755,2 +755,11 @@
+     }
++    // Separate opt-in admission memory after the protected existing ranks.
++    // The alternate motor must already be in the same object's native menu.
++    const admissionContact=c=>c&&typeof c.action.targetId==='string'&&['inspect_object','strike','grasp','pull','catch'].includes(c.action.type);
++    if(typeof chooseAdmissionOptional==='function'&&routeOrigins&&selected===choices[0]&&selected!==sequence&&selected!==freeHand&&admissionContact(selected)){
++      const menu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})));
++      const index=chooseAdmissionOptional(menu,choices.indexOf(sequence),choices.indexOf(freeHand));
++      const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&admissionContact(candidate)&&candidate.action.targetId===selected.action.targetId)selected=candidate;
++    }
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,

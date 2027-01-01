@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {attestAdmission,createNativeAdmission} from './native-admission-port.mjs';
+const scope={actor:'a',session:'s',epoch:0,scene:'v'},position={x:0,y:0},target={id:'object:1',scene:'v',position:{x:1,y:0},appearance:{shape:'round',color:'red',texture:'smooth'},motion:'still',count:1},action={type:'catch',targetId:target.id},token={actor:'a',session:'s',epoch:0,sequence:1};
+const menu={t:60,at:1,view:{actor:'a',epoch:0,scene:'v',position,objects:[target],inventory:[]},trace:{choices:[{action,score:2}],selected:0,sequence:-1,freeHand:-1},actual:action,actualMatch:true,need:'understanding',lifecycle:'AWAKE',body:{overall:'settled',thirst:'quenched',hunger:'content',stamina:'easy breathing',fatigue:'fresh',sleepiness:'alert',sleep:'awake',energy:'ready',pain:'none',thermal:'comfortable'}};
+const req={kind:'request',token,start:{at:1,scene:'v',position,epoch:0},recordSequence:1},completion={kind:'completion',token,link:'exact-active-or-synchronous-request',request:action,result:{ok:false,code:'arbitrary-no-work-code'},end:{at:1,scene:'v',position,epoch:0},eventId:4,recordSequence:2},dispatch={kind:'dispatch-return',token,threw:false,admitted:false,synchronousCompletion:true,result:{ok:false,code:'different-code',eventId:4},recordSequence:3};
+const rows=[req,completion,dispatch],z=attestAdmission(scope,menu,rows);a.equal(z.effect,'no-work-refused');a(!Object.hasOwn(z,'code'));
+for(const patch of [{result:{...completion.result,durationSeconds:.1}},{request:{...action,targetId:'object:9'}},{end:{...completion.end,position:{x:1,y:0}}},{token:{...token,actor:'b'}},{eventId:5}])a.equal(attestAdmission(scope,menu,[req,{...completion,...patch},dispatch]),null);
+a.equal(attestAdmission(scope,menu,[req,completion,{...dispatch,threw:true}]),null);
+a.equal(attestAdmission(scope,menu,[req,dispatch]),null);
+a.equal(attestAdmission(scope,{...menu,actualMatch:false},rows),null);
+a.equal(attestAdmission(scope,{...menu,body:{...menu.body,thirst:'desperate thirst'}},rows),null);
+const admitted={...dispatch,admitted:true,synchronousCompletion:false,normalizedRequest:action,result:{ok:true,code:'arbitrary-start'}};
+a.equal(attestAdmission(scope,menu,[req,admitted]).effect,'admitted');
+const model=createNativeAdmission(scope);a(model.receive(menu,rows));a.equal(model.receive(menu,rows),null);model.close();
+console.log('Exact owner, body, source, token, action, clock, admission and zero-work guards; refusal codes ignored.');

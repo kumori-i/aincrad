@@ -40,6 +40,8 @@ The current research package uses structured associations and individual private
 
 [Private lifetime history](experimental/lifetime-history.mjs) separates a continuing individual's historical factual associations from the body's retired action scope. An [actual native lifecycle boundary fixture](../docs/research/bottom-up-2027-01-01-integrated-native-genome/lifetime-boundary/RESULT.md) retained 50 distinct own associations across collapse, external rescue and recovery. Old action receipts remained invalid. [Actual autonomous continuation after the controlled recovery](../docs/research/bottom-up-2027-01-01-integrated-native-genome/lifetime-continuation/RESULT.md) showed lower diagnostic forecast error for historical own evidence on four of seven qualified outcomes and equal error on the other three. Subsequent choice influence and save/restart persistence are not established.
 
+[Private admission memory](experimental/admission-memory.mjs) distinguishes whether a motor can begin from its actual physical consequence. A [native audit](../docs/research/bottom-up-2027-01-01-integrated-native-genome/admission-learning/RESULT.md) recovered 92 exact no-work refusals without importing their result-code meanings and identified 23 existing optional alternatives. The matched effect of those alternatives remains to be tested.
+
 These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs
