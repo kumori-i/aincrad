@@ -230,3 +230,6 @@ The final fixed site-selection and 960s blank-agent entry audit are frozen.
 The restored 1200s checkpoint advanced to a full native world day (3600s),
 with no agent present. Four existing materials, no sensory contrast so far;
 not a final result. Continue the same frozen run from the 3600s checkpoint.
+The identical run reached 7200s (two world days): 628 plants, 41 animals,
+six natural materials, all fresh, no sensory contrast yet. Continue from
+the 7200s snapshot; the only selection gate is at the fixed 14400s horizon.
