@@ -696,7 +696,9 @@ ln -s ../../native-mixed-opportunity/fresh/source fresh/source
 cp "$seededLong/"{PROTOCOL.md,audit-seeded-long.mjs,freeze.sha256} .
 cp "$seededLong/seeded-long-run.mjs" fresh/
 sha256sum -c freeze.sha256
-# Natural longer seeded run preregistered.
+(cd fresh;replay node seeded-long-run.mjs 0 admission-withheld seeded 960 shadow)
+replay node audit-seeded-long.mjs
+replay cmp seeded-long-results.json "$seededLong/seeded-long-results.json"
 
 tentative="$integrated/tentative-transfer"
 mkdir "$lab/native-tentative-transfer"
@@ -707,5 +709,26 @@ ln -s ../native-mixed-opportunity/fresh/body-relevance.mjs .
 sha256sum -c freeze.sha256
 replay node audit-tentative-transfer.mjs seed0 seed1
 replay cmp tentative-transfer-seed0-seed1.json "$tentative/tentative-transfer-seed0-seed1.json"
+replay node audit-tentative-transfer.mjs long
+replay cmp tentative-transfer-long.json "$tentative/tentative-transfer-long.json"
+
+ambient="$integrated/ambient-change"
+mkdir "$lab/native-ambient-change"
+cd "$lab/native-ambient-change"
+cp "$ambient/"{PROTOCOL.md,LIVE-PROTOCOL.md,ambient-change.mjs,audit-ambient-change.mjs,freeze.sha256,live-freeze.sha256,discovery-ambient.patch,controller-ambient.patch,select-ambient.mjs,audit-ambient-live.mjs} .
+ln -s ../native-mixed-opportunity/fresh/peer-cue.mjs .
+sha256sum -c freeze.sha256
+replay node audit-ambient-change.mjs seed0 seed1
+replay cmp ambient-change-seed0-seed1.json "$ambient/ambient-change-seed0-seed1.json"
+replay node audit-ambient-change.mjs long
+replay cmp ambient-change-long.json "$ambient/ambient-change-long.json"
+mkdir fresh
+cp ../native-seeded-habitat/fresh/*.mjs ../native-seeded-habitat/fresh/seeded-panel.json fresh/
+cp -aL ../native-seeded-habitat/fresh/source fresh/source
+cp "$ambient/"{ambient-run.mjs,ambient-change.mjs} fresh/
+patch --batch fresh/source/src/discovery.js <discovery-ambient.patch
+patch --batch fresh/source/src/controller.js <controller-ambient.patch
+sha256sum -c live-freeze.sha256
+# Frozen ambient actual shadow verification in progress.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

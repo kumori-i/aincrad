@@ -1,0 +1,172 @@
+{
+  "checks": 246,
+  "results": {
+    "long": {
+      "cutoff": 28800,
+      "counts": {
+        "no-new-near-tie-source": 52,
+        "existing-priority": 8,
+        "no-recent-ambient-change": 99
+      },
+      "observations": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 30630,
+          "at": 510.4999999998644,
+          "source": "object:586",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 19,
+          "after": 18,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 42570,
+          "at": 709.4999999996834,
+          "source": "object:586",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 18,
+          "after": 17,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 53925,
+          "at": 898.7499999995113,
+          "source": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 40,
+          "after": 39,
+          "nearby": [
+            "object:588"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 55005,
+          "at": 916.7499999994949,
+          "source": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 39,
+          "after": 38,
+          "nearby": [
+            "object:588"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        }
+      ],
+      "associatedLaterContacts": [
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 30630,
+            "at": 510.4999999998644,
+            "source": "object:586",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 19,
+            "after": 18,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 36690,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 611.4999999997725,
+            "action": {
+              "type": "catch",
+              "targetId": "object:586"
+            },
+            "need": "understanding"
+          },
+          "delay": 100.99999999990814
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 42570,
+            "at": 709.4999999996834,
+            "source": "object:586",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 18,
+            "after": 17,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 53925,
+            "at": 898.7499999995113,
+            "source": "object:580",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 40,
+            "after": 39,
+            "nearby": [
+              "object:588"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 55005,
+            "at": 916.7499999994949,
+            "source": "object:580",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 39,
+            "after": 38,
+            "nearby": [
+              "object:588"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        }
+      ],
+      "gates": []
+    }
+  }
+}

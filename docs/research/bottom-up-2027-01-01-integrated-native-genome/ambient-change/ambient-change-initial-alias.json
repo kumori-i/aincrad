@@ -1,0 +1,2617 @@
+{
+  "checks": 704,
+  "results": {
+    "seed0": {
+      "cutoff": -1,
+      "counts": {
+        "no-recent-ambient-change": 35,
+        "no-new-near-tie-source": 214,
+        "existing-priority": 16,
+        "eligible": 7,
+        "already-chosen-observed-source": 17
+      },
+      "observations": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 1725,
+          "at": 28.74999999999965,
+          "source": "object:585",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 44,
+          "after": 43,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 3165,
+          "at": 52.74999999999829,
+          "source": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 40,
+          "after": 39,
+          "nearby": [
+            "aster",
+            "object:683"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 3240,
+          "at": 53.99999999999822,
+          "source": "object:584",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 47,
+          "after": 46,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 4455,
+          "at": 74.24999999999707,
+          "source": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 39,
+          "after": 38,
+          "nearby": [
+            "aster",
+            "object:683"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 4605,
+          "at": 76.74999999999693,
+          "source": "object:581",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 40,
+          "after": 39,
+          "nearby": [
+            "mira",
+            "object:588",
+            "object:589"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 5670,
+          "at": 94.49999999999592,
+          "source": "object:581",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 39,
+          "after": 38,
+          "nearby": [
+            "mira",
+            "object:589"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 6750,
+          "at": 112.4999999999949,
+          "source": "object:581",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 38,
+          "after": 37,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 8970,
+          "at": 149.5000000000111,
+          "source": "object:581",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 37,
+          "after": 36,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 10230,
+          "at": 170.50000000002782,
+          "source": "object:583",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 49,
+          "after": 48,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 12525,
+          "at": 208.75000000005826,
+          "source": "object:584",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 46,
+          "after": 45,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 12855,
+          "at": 214.25000000006264,
+          "source": "object:582",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 42,
+          "after": 41,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 15855,
+          "at": 264.25000000008833,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 8,
+          "after": 7,
+          "nearby": [
+            "object:683"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 15855,
+          "at": 264.25000000008833,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 8,
+          "after": 7,
+          "nearby": [
+            "object:683"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 16995,
+          "at": 283.25000000007105,
+          "source": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 39,
+          "after": 38,
+          "nearby": [
+            "object:588"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 18435,
+          "at": 307.2500000000492,
+          "source": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 38,
+          "after": 37,
+          "nearby": [
+            "object:588"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 19545,
+          "at": 325.7500000000324,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 6,
+          "after": 5,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 20775,
+          "at": 346.25000000001376,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 5,
+          "after": 4,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 21675,
+          "at": 361.2500000000001,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 4,
+          "after": 3,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 22320,
+          "at": 371.99999999999034,
+          "source": "object:587",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 5,
+          "after": 4,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 23475,
+          "at": 391.24999999997283,
+          "source": "object:587",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 4,
+          "after": 3,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 25335,
+          "at": 422.24999999994463,
+          "source": "object:587",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 3,
+          "after": 2,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 26505,
+          "at": 441.7499999999269,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 3,
+          "after": 2,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 27180,
+          "at": 452.99999999991667,
+          "source": "object:586",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 20,
+          "after": 19,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 27510,
+          "at": 458.49999999991167,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 2,
+          "after": 1,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 27960,
+          "at": 465.99999999990484,
+          "source": "object:586",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 19,
+          "after": 18,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        }
+      ],
+      "associatedLaterContacts": [
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1725,
+            "at": 28.74999999999965,
+            "source": "object:585",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 44,
+            "after": 43,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 18905,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 315.08333333337544,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:585"
+            },
+            "need": "understanding"
+          },
+          "delay": 286.3333333333758
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 3165,
+            "at": 52.74999999999829,
+            "source": "object:580",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 40,
+            "after": 39,
+            "nearby": [
+              "aster",
+              "object:683"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 14348,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 239.13333333341578,
+            "action": {
+              "type": "strike",
+              "targetId": "object:580"
+            },
+            "need": "understanding"
+          },
+          "delay": 186.38333333341748
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 3240,
+            "at": 53.99999999999822,
+            "source": "object:584",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 47,
+            "after": 46,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 12059,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 200.98333333338542,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:584"
+            },
+            "need": "understanding"
+          },
+          "delay": 146.9833333333872
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 4455,
+            "at": 74.24999999999707,
+            "source": "object:580",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 39,
+            "after": 38,
+            "nearby": [
+              "aster",
+              "object:683"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 14348,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 239.13333333341578,
+            "action": {
+              "type": "strike",
+              "targetId": "object:580"
+            },
+            "need": "understanding"
+          },
+          "delay": 164.8833333334187
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 4605,
+            "at": 76.74999999999693,
+            "source": "object:581",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 40,
+            "after": 39,
+            "nearby": [
+              "mira",
+              "object:588",
+              "object:589"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 5975,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 99.58333333332897,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          },
+          "delay": 22.833333333332035
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 5670,
+            "at": 94.49999999999592,
+            "source": "object:581",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 39,
+            "after": 38,
+            "nearby": [
+              "mira",
+              "object:589"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 5975,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 99.58333333332897,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          },
+          "delay": 5.083333333333044
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 6750,
+            "at": 112.4999999999949,
+            "source": "object:581",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 38,
+            "after": 37,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 8970,
+            "at": 149.5000000000111,
+            "source": "object:581",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 37,
+            "after": 36,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 10230,
+            "at": 170.50000000002782,
+            "source": "object:583",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 49,
+            "after": 48,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 15418,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 256.9666666667616,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:583"
+            },
+            "need": "understanding"
+          },
+          "delay": 86.4666666667338
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 12525,
+            "at": 208.75000000005826,
+            "source": "object:584",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 46,
+            "after": 45,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 12855,
+            "at": 214.25000000006264,
+            "source": "object:582",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 42,
+            "after": 41,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 15855,
+            "at": 264.25000000008833,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 8,
+            "after": 7,
+            "nearby": [
+              "object:683"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 19584,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 326.4000000000318,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "delay": 62.149999999943475
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 15855,
+            "at": 264.25000000008833,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 8,
+            "after": 7,
+            "nearby": [
+              "object:683"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 16776,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 279.6000000000744,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "delay": 15.34999999998604
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 16995,
+            "at": 283.25000000007105,
+            "source": "object:580",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 39,
+            "after": 38,
+            "nearby": [
+              "object:588"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 18435,
+            "at": 307.2500000000492,
+            "source": "object:580",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 38,
+            "after": 37,
+            "nearby": [
+              "object:588"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 19545,
+            "at": 325.7500000000324,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 6,
+            "after": 5,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 19584,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 326.4000000000318,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "delay": 0.6499999999994088
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 20775,
+            "at": 346.25000000001376,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 5,
+            "after": 4,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 21232,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 353.8666666666735,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "delay": 7.616666666659739
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 21675,
+            "at": 361.2500000000001,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 4,
+            "after": 3,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 26246,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 437.43333333326416,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "food"
+          },
+          "delay": 76.18333333326404
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 22320,
+            "at": 371.99999999999034,
+            "source": "object:587",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 5,
+            "after": 4,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 22795,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 379.9166666666498,
+            "action": {
+              "type": "strike",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "delay": 7.9166666666594665
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 23475,
+            "at": 391.24999999997283,
+            "source": "object:587",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 4,
+            "after": 3,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 24027,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 400.44999999996446,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "delay": 9.199999999991633
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 25335,
+            "at": 422.24999999994463,
+            "source": "object:587",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 3,
+            "after": 2,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 26505,
+            "at": 441.7499999999269,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 3,
+            "after": 2,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 27259,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 454.31666666658214,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "food"
+          },
+          "delay": 12.566666666655237
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 27180,
+            "at": 452.99999999991667,
+            "source": "object:586",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 20,
+            "after": 19,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 27510,
+            "at": 458.49999999991167,
+            "source": "object:729",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "before": 2,
+            "after": 1,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 27960,
+            "at": 465.99999999990484,
+            "source": "object:586",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 19,
+            "after": 18,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        }
+      ],
+      "gates": [
+        {
+          "t": 5842,
+          "actor": "aster",
+          "at": 97.36666666666243,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.06969862392358639,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6320,
+                  "y": -800
+                }
+              },
+              "score": 5.379624900502213,
+              "origin": {
+                "objectId": "object:581",
+                "scene": "valley",
+                "position": {
+                  "x": 6296.100226664004,
+                  "y": -770.9853675851201
+                },
+                "observedAt": 96.43333333332914
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6320,
+                  "y": -800
+                }
+              },
+              "score": 5.449323524425799,
+              "origin": {
+                "objectId": "object:720",
+                "scene": "valley",
+                "position": {
+                  "x": 6320.000002314235,
+                  "y": -797.5378509955524
+                },
+                "observedAt": 96.43333333332914
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 4605,
+                "at": 76.74999999999693,
+                "source": "object:581",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 40,
+                "after": 39,
+                "nearby": [
+                  "mira",
+                  "object:588",
+                  "object:589"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              },
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 5670,
+                "at": 94.49999999999592,
+                "source": "object:581",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 39,
+                "after": 38,
+                "nearby": [
+                  "mira",
+                  "object:589"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 11952,
+          "actor": "aster",
+          "at": 199.20000000005066,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 3,
+            "gap": 0.7455231523526846,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6480,
+                  "y": -880
+                }
+              },
+              "score": 5.1463166850782045,
+              "origin": {
+                "objectId": "object:583",
+                "scene": "valley",
+                "position": {
+                  "x": 6496.0261138093965,
+                  "y": -917.5823255651729
+                },
+                "observedAt": 198.95000000005047
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6320,
+                  "y": -640
+                }
+              },
+              "score": 5.891839837430889,
+              "origin": {
+                "objectId": "object:584",
+                "scene": "valley",
+                "position": {
+                  "x": 6322.57928872668,
+                  "y": -674.9879600307813
+                },
+                "observedAt": 198.95000000005047
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 10230,
+                "at": 170.50000000002782,
+                "source": "object:583",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 49,
+                "after": 48,
+                "nearby": [
+                  "mira"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 13312,
+          "actor": "aster",
+          "at": 221.86666666673537,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.12284320819512295,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6480,
+                  "y": -880
+                }
+              },
+              "score": 5.685362610079542,
+              "origin": {
+                "objectId": "object:583",
+                "scene": "valley",
+                "position": {
+                  "x": 6496.0261138093965,
+                  "y": -917.5823255651729
+                },
+                "observedAt": 220.95000000006797
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6400,
+                  "y": -640
+                }
+              },
+              "score": 5.808205818274665,
+              "origin": {
+                "objectId": "object:587",
+                "scene": "valley",
+                "position": {
+                  "x": 6427.648032703558,
+                  "y": -636.292337202003
+                },
+                "observedAt": 220.95000000006797
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 10230,
+                "at": 170.50000000002782,
+                "source": "object:583",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 49,
+                "after": 48,
+                "nearby": [
+                  "mira"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 16368,
+          "actor": "aster",
+          "at": 272.80000000008056,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 3,
+            "gap": 0.8602293902487785,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6240,
+                  "y": -720
+                }
+              },
+              "score": 4.910912853706085,
+              "origin": {
+                "objectId": "object:729",
+                "scene": "valley",
+                "position": {
+                  "x": 6257.403254035782,
+                  "y": -729.0092718759735
+                },
+                "observedAt": 272.21666666674776
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6160,
+                  "y": -800
+                }
+              },
+              "score": 5.771142243954864,
+              "origin": {
+                "objectId": "object:586",
+                "scene": "valley",
+                "position": {
+                  "x": 6187.786341679225,
+                  "y": -761.1875429580725
+                },
+                "observedAt": 272.21666666674776
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 15855,
+                "at": 264.25000000008833,
+                "source": "object:729",
+                "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                "before": 8,
+                "after": 7,
+                "nearby": [
+                  "object:683"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 17890,
+          "actor": "aster",
+          "at": 298.16666666672415,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.7545984903631204,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6240,
+                  "y": -720
+                }
+              },
+              "score": 4.98533019870802,
+              "origin": {
+                "objectId": "object:729",
+                "scene": "valley",
+                "position": {
+                  "x": 6257.403254035782,
+                  "y": -729.0092718759735
+                },
+                "observedAt": 297.6333333333913
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6160,
+                  "y": -800
+                }
+              },
+              "score": 5.7399286890711405,
+              "origin": {
+                "objectId": "object:586",
+                "scene": "valley",
+                "position": {
+                  "x": 6187.786341679225,
+                  "y": -761.1875429580725
+                },
+                "observedAt": 297.6333333333913
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 15855,
+                "at": 264.25000000008833,
+                "source": "object:729",
+                "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                "before": 8,
+                "after": 7,
+                "nearby": [
+                  "object:683"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 18642,
+          "actor": "aster",
+          "at": 310.7000000000461,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.21147360637011126,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6240,
+                  "y": -720
+                }
+              },
+              "score": 5.469868669790328,
+              "origin": {
+                "objectId": "object:729",
+                "scene": "valley",
+                "position": {
+                  "x": 6257.403254035782,
+                  "y": -729.0092718759735
+                },
+                "observedAt": 309.8333333333802
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6560,
+                  "y": -800
+                }
+              },
+              "score": 5.681342276160439,
+              "origin": {
+                "objectId": "object:585",
+                "scene": "valley",
+                "position": {
+                  "x": 6538.119441296423,
+                  "y": -771.4799474419165
+                },
+                "observedAt": 309.8333333333802
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 15855,
+                "at": 264.25000000008833,
+                "source": "object:729",
+                "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                "before": 8,
+                "after": 7,
+                "nearby": [
+                  "object:683"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 19252,
+          "actor": "aster",
+          "at": 320.8666666667035,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.29144753632922793,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6240,
+                  "y": -720
+                }
+              },
+              "score": 5.075786710995392,
+              "origin": {
+                "objectId": "object:729",
+                "scene": "valley",
+                "position": {
+                  "x": 6257.403254035782,
+                  "y": -729.0092718759735
+                },
+                "observedAt": 320.00000000003763
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 6240,
+                  "y": -720
+                }
+              },
+              "score": 5.36723424732462,
+              "origin": {
+                "objectId": "object:730",
+                "scene": "valley",
+                "position": {
+                  "x": 6240.080434619371,
+                  "y": -717.4635136828567
+                },
+                "observedAt": 320.00000000003763
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 15855,
+                "at": 264.25000000008833,
+                "source": "object:729",
+                "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                "before": 8,
+                "after": 7,
+                "nearby": [
+                  "object:683"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        }
+      ]
+    },
+    "seed1": {
+      "cutoff": -1,
+      "counts": {
+        "no-recent-ambient-change": 65,
+        "no-new-near-tie-source": 180,
+        "eligible": 3,
+        "existing-priority": 12,
+        "already-chosen-observed-source": 9
+      },
+      "observations": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 450,
+          "at": 7.499999999999979,
+          "source": "object:505",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 39,
+          "after": 38,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 960,
+          "at": 16.000000000000373,
+          "source": "object:507",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 8,
+          "after": 7,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 1125,
+          "at": 18.750000000000217,
+          "source": "object:505",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 39,
+          "after": 38,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 2745,
+          "at": 45.749999999998685,
+          "source": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 44,
+          "after": 43,
+          "nearby": [
+            "aster",
+            "object:508"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 4125,
+          "at": 68.74999999999739,
+          "source": "object:504",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 44,
+          "after": 43,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 6855,
+          "at": 114.2499999999948,
+          "source": "object:504",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 43,
+          "after": 42,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 8355,
+          "at": 139.25000000000296,
+          "source": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 44,
+          "after": 43,
+          "nearby": [
+            "mira",
+            "object:508"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 11565,
+          "at": 192.75000000004553,
+          "source": "object:506",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 17,
+          "after": 16,
+          "nearby": [
+            "mira",
+            "object:508"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 12975,
+          "at": 216.25000000006423,
+          "source": "object:506",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 16,
+          "after": 15,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 14085,
+          "at": 234.75000000007896,
+          "source": "object:506",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 15,
+          "after": 14,
+          "nearby": [
+            "mira",
+            "object:508"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 14310,
+          "at": 238.50000000008194,
+          "source": "object:507",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 7,
+          "after": 6,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 15525,
+          "at": 258.75000000009334,
+          "source": "object:507",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 6,
+          "after": 5,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 15735,
+          "at": 262.25000000009015,
+          "source": "object:505",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 38,
+          "after": 37,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 17625,
+          "at": 293.7500000000615,
+          "source": "object:507",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 5,
+          "after": 4,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 20310,
+          "at": 338.5000000000208,
+          "source": "object:506",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "before": 14,
+          "after": 13,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 21735,
+          "at": 362.2499999999992,
+          "source": "object:507",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 4,
+          "after": 3,
+          "nearby": [
+            "aster"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 22785,
+          "at": 379.7499999999833,
+          "source": "object:507",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "before": 3,
+          "after": 2,
+          "nearby": [
+            "mira"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        }
+      ],
+      "associatedLaterContacts": [
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 450,
+            "at": 7.499999999999979,
+            "source": "object:505",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 39,
+            "after": 38,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 15165,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 252.75000000009328,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:505"
+            },
+            "need": "understanding"
+          },
+          "delay": 245.2500000000933
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 960,
+            "at": 16.000000000000373,
+            "source": "object:507",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 8,
+            "after": 7,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 8883,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 148.05000000000996,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "delay": 132.0500000000096
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1125,
+            "at": 18.750000000000217,
+            "source": "object:505",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 39,
+            "after": 38,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 15165,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 252.75000000009328,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:505"
+            },
+            "need": "understanding"
+          },
+          "delay": 234.00000000009305
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 2745,
+            "at": 45.749999999998685,
+            "source": "object:503",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 44,
+            "after": 43,
+            "nearby": [
+              "aster",
+              "object:508"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 6132,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 102.19999999999548,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:503"
+            },
+            "need": "understanding"
+          },
+          "delay": 56.4499999999968
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 4125,
+            "at": 68.74999999999739,
+            "source": "object:504",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 44,
+            "after": 43,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 17239,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 287.316666666734,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:504"
+            },
+            "need": "understanding"
+          },
+          "delay": 218.56666666673664
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 6855,
+            "at": 114.2499999999948,
+            "source": "object:504",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 43,
+            "after": 42,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 17239,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 287.316666666734,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:504"
+            },
+            "need": "understanding"
+          },
+          "delay": 173.06666666673922
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 8355,
+            "at": 139.25000000000296,
+            "source": "object:503",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 44,
+            "after": 43,
+            "nearby": [
+              "mira",
+              "object:508"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 11565,
+            "at": 192.75000000004553,
+            "source": "object:506",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 17,
+            "after": 16,
+            "nearby": [
+              "mira",
+              "object:508"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 12523,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 208.7166666667249,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "delay": 15.966666666679373
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 12975,
+            "at": 216.25000000006423,
+            "source": "object:506",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 16,
+            "after": 15,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 13804,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 230.0666666667419,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "delay": 13.816666666677662
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 14085,
+            "at": 234.75000000007896,
+            "source": "object:506",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 15,
+            "after": 14,
+            "nearby": [
+              "mira",
+              "object:508"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 20046,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 334.1000000000248,
+            "action": {
+              "type": "pull",
+              "targetId": "object:506"
+            },
+            "need": "food"
+          },
+          "delay": 99.34999999994585
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 14310,
+            "at": 238.50000000008194,
+            "source": "object:507",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 7,
+            "after": 6,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 15035,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 250.5833333334249,
+            "action": {
+              "type": "grasp",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "delay": 12.08333333334295
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 15525,
+            "at": 258.75000000009334,
+            "source": "object:507",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 6,
+            "after": 5,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 21477,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 357.9500000000031,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "delay": 99.19999999990978
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 15735,
+            "at": 262.25000000009015,
+            "source": "object:505",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "before": 38,
+            "after": 37,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": null,
+          "delay": null
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 17625,
+            "at": 293.7500000000615,
+            "source": "object:507",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 5,
+            "after": 4,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 21477,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 357.9500000000031,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "food"
+          },
+          "delay": 64.19999999994161
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 20310,
+            "at": 338.5000000000208,
+            "source": "object:506",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "before": 14,
+            "after": 13,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 20819,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 346.9833333333464,
+            "action": {
+              "type": "strike",
+              "targetId": "object:506"
+            },
+            "need": "understanding"
+          },
+          "delay": 8.483333333325618
+        },
+        {
+          "r": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 21735,
+            "at": 362.2499999999992,
+            "source": "object:507",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 4,
+            "after": 3,
+            "nearby": [
+              "aster"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 22521,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 375.3499999999873,
+            "action": {
+              "type": "pull",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "delay": 13.099999999988086
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 22785,
+            "at": 379.7499999999833,
+            "source": "object:507",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+            "before": 3,
+            "after": 2,
+            "nearby": [
+              "mira"
+            ],
+            "provenance": "ambient-observed-change",
+            "cause": "unknown"
+          },
+          "nextOwnContact": {
+            "t": 24173,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 402.8833333332956,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:507"
+            },
+            "need": "understanding"
+          },
+          "delay": 23.133333333312294
+        }
+      ],
+      "gates": [
+        {
+          "t": 1394,
+          "actor": "aster",
+          "at": 23.233333333333295,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.02796715989599985,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -2240,
+                  "y": -640
+                }
+              },
+              "score": 5.803737620406065,
+              "origin": {
+                "objectId": "object:505",
+                "scene": "valley",
+                "position": {
+                  "x": -2278.035933929762,
+                  "y": -645.3088101719944
+                },
+                "observedAt": 23.233333333333295
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -2320,
+                  "y": -720
+                }
+              },
+              "score": 5.831704780302065,
+              "origin": {
+                "objectId": "object:503",
+                "scene": "valley",
+                "position": {
+                  "x": -2304.5149959924374,
+                  "y": -741.3062177263332
+                },
+                "observedAt": 23.233333333333295
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 450,
+                "at": 7.499999999999979,
+                "source": "object:505",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 39,
+                "after": 38,
+                "nearby": [
+                  "mira"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              },
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 1125,
+                "at": 18.750000000000217,
+                "source": "object:505",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 39,
+                "after": 38,
+                "nearby": [
+                  "mira"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 3399,
+          "actor": "aster",
+          "at": 56.649999999998066,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 3,
+            "gap": 0.662666488256554,
+            "choice": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -2240,
+                  "y": -640
+                }
+              },
+              "score": 5.033849820807771,
+              "origin": {
+                "objectId": "object:505",
+                "scene": "valley",
+                "position": {
+                  "x": -2278.035933929762,
+                  "y": -645.3088101719944
+                },
+                "observedAt": 55.76666666666478
+              }
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -2160,
+                  "y": -640
+                }
+              },
+              "score": 5.696516309064325,
+              "origin": {
+                "objectId": "object:509",
+                "scene": "valley",
+                "position": {
+                  "x": -2137.8808768305953,
+                  "y": -628.9188031625287
+                },
+                "observedAt": 55.76666666666478
+              }
+            },
+            "prior": [
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 450,
+                "at": 7.499999999999979,
+                "source": "object:505",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 39,
+                "after": 38,
+                "nearby": [
+                  "mira"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              },
+              {
+                "actor": "aster",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 1125,
+                "at": 18.750000000000217,
+                "source": "object:505",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 39,
+                "after": 38,
+                "nearby": [
+                  "mira"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        },
+        {
+          "t": 5994,
+          "actor": "mira",
+          "at": 99.89999999999561,
+          "scope": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 1,
+            "gap": 0.09081089962273836,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:503"
+              },
+              "score": 9.916534683667123,
+              "origin": null
+            },
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:716"
+              },
+              "score": 10.007345583289862,
+              "origin": null
+            },
+            "prior": [
+              {
+                "actor": "mira",
+                "epoch": 0,
+                "scene": "valley",
+                "t": 2745,
+                "at": 45.749999999998685,
+                "source": "object:503",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "before": 44,
+                "after": 43,
+                "nearby": [
+                  "aster",
+                  "object:508"
+                ],
+                "provenance": "ambient-observed-change",
+                "cause": "unknown"
+              }
+            ],
+            "uncertain": true
+          }
+        }
+      ]
+    }
+  }
+}

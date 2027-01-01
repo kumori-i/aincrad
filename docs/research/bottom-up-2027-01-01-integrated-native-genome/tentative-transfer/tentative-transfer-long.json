@@ -1,0 +1,18 @@
+{
+  "checks": 896,
+  "results": {
+    "long": {
+      "cutoff": 28800,
+      "counts": {
+        "incumbent-not-physical": 85,
+        "already-tried-new-source": 54,
+        "existing-priority": 8,
+        "no-single-source-support": 1,
+        "no-supported-near-tie": 1,
+        "incumbent-not-visible-stationary": 10
+      },
+      "gates": [],
+      "chains": 86
+    }
+  }
+}

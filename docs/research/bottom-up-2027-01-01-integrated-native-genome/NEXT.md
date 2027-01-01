@@ -97,10 +97,20 @@ final output; new targeted guards passed after reconnect.
 16. [Tentative single-source transfer](tentative-transfer/DEVELOPMENT-RESULT.md)
     found zero eligible optional gates in both independent sites.
 
-**Next**: [extend ordinary seed 74194 to 960s](seeded-long/PROTOCOL.md) without
-changing anything in the environment or taught capabilities.
-Look for natural new-source transfer opportunities and body
-learning retention.
+17. [Extended rich natural life](seeded-long/RESULT.md): both
+    still content, quenched, waning energy after 960s; native
+    technique counts grew from 3/2 to 8/6. All 116 later
+    visible carcass menus concerned the same original source.
+    No confirmed new-source transfer or tentative gate.
+18. [Ambient observation](ambient-change/DEVELOPMENT-RESULT.md):
+    both actually saw the source lose one count near a mobile
+    body, before own contacts; five/three distinct inquiry
+    alternatives in the two 480s sites. No causal attribution.
+
+**Next**: verify the [actual ambient curiosity shadow](ambient-change/LIVE-PROTOCOL.md),
+then try the first qualifying singleton-mobile-object alternative
+against exact ordinary control. Test observation-driven inquiry
+without supplying another agent’s action or food meaning.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

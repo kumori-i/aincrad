@@ -1,0 +1,2214 @@
+{
+  "checks": 83,
+  "prefixFields": 26,
+  "prefixHash": "b886f9872d40e28862d3ee898e4e4de97ce7b242c3c1cdce2d62421d1ef0f284",
+  "counts": {
+    "visible-carcass-menu": 116,
+    "decision:sample": 37,
+    "food:sample": 34,
+    "decision:move": 28,
+    "decision:fill_flask": 2,
+    "decision:drink": 3,
+    "decision:grasp": 33,
+    "decision:release": 24,
+    "decision:inspect_object": 33,
+    "decision:strike": 33,
+    "decision:pull": 21,
+    "decision:rest": 5,
+    "decision:catch": 13,
+    "food:move": 11,
+    "food:pull": 5,
+    "food:grasp": 6,
+    "physical:custody-acquired": 25,
+    "physical:unknown": 37,
+    "physical:observed-nondetachment": 35,
+    "physical:material-detached": 4,
+    "body:water relief": 29,
+    "body:sustained": 25,
+    "carcass:sustained": 4,
+    "carcass:water relief": 9
+  },
+  "ecologySummary": [
+    {
+      "t": 0,
+      "animals": 47,
+      "deaths": 0,
+      "births": 0,
+      "carcasses": 0,
+      "detachedFlesh": 0
+    },
+    {
+      "t": 3600,
+      "animals": 47,
+      "deaths": 0,
+      "births": 0,
+      "carcasses": 0,
+      "detachedFlesh": 0
+    },
+    {
+      "t": 7200,
+      "animals": 47,
+      "deaths": 0,
+      "births": 0,
+      "carcasses": 0,
+      "detachedFlesh": 0
+    },
+    {
+      "t": 10800,
+      "animals": 47,
+      "deaths": 0,
+      "births": 0,
+      "carcasses": 0,
+      "detachedFlesh": 0
+    },
+    {
+      "t": 14400,
+      "animals": 47,
+      "deaths": 0,
+      "births": 0,
+      "carcasses": 0,
+      "detachedFlesh": 0
+    },
+    {
+      "t": 18000,
+      "animals": 45,
+      "deaths": 2,
+      "births": 0,
+      "carcasses": 2,
+      "detachedFlesh": 0
+    },
+    {
+      "t": 21600,
+      "animals": 45,
+      "deaths": 2,
+      "births": 0,
+      "carcasses": 2,
+      "detachedFlesh": 2
+    },
+    {
+      "t": 25200,
+      "animals": 45,
+      "deaths": 2,
+      "births": 0,
+      "carcasses": 2,
+      "detachedFlesh": 2
+    },
+    {
+      "t": 28800,
+      "animals": 45,
+      "deaths": 2,
+      "births": 0,
+      "carcasses": 2,
+      "detachedFlesh": 2
+    },
+    {
+      "t": 32400,
+      "animals": 45,
+      "deaths": 2,
+      "births": 0,
+      "carcasses": 2,
+      "detachedFlesh": 2
+    },
+    {
+      "t": 36000,
+      "animals": 45,
+      "deaths": 2,
+      "births": 0,
+      "carcasses": 2,
+      "detachedFlesh": 2
+    },
+    {
+      "t": 39600,
+      "animals": 43,
+      "deaths": 4,
+      "births": 0,
+      "carcasses": 4,
+      "detachedFlesh": 2
+    },
+    {
+      "t": 43200,
+      "animals": 43,
+      "deaths": 4,
+      "births": 0,
+      "carcasses": 4,
+      "detachedFlesh": 1
+    },
+    {
+      "t": 46800,
+      "animals": 43,
+      "deaths": 4,
+      "births": 0,
+      "carcasses": 4,
+      "detachedFlesh": 1
+    },
+    {
+      "t": 50400,
+      "animals": 43,
+      "deaths": 4,
+      "births": 0,
+      "carcasses": 3,
+      "detachedFlesh": 1
+    },
+    {
+      "t": 54000,
+      "animals": 43,
+      "deaths": 4,
+      "births": 0,
+      "carcasses": 3,
+      "detachedFlesh": 1
+    },
+    {
+      "t": 57600,
+      "animals": 43,
+      "deaths": 4,
+      "births": 0,
+      "carcasses": 3,
+      "detachedFlesh": 1
+    }
+  ],
+  "lateCarcassMenus": [
+    {
+      "t": 29167,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 6240,
+          "y": -720
+        }
+      }
+    },
+    {
+      "t": 29279,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 29378,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 29447,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 29646,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 29757,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 29899,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 29965,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 29998,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 30105,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 30173,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 30272,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 30665,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 30771,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 30869,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 31072,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 31274,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 31314,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 31590,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 31754,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 31954,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 32051,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 32091,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 32253,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 35463,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 35573,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:738"
+      }
+    },
+    {
+      "t": 35671,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 35878,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:738"
+      }
+    },
+    {
+      "t": 36161,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 36444,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 36484,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:738"
+      }
+    },
+    {
+      "t": 36524,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:738"
+      }
+    },
+    {
+      "t": 36690,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:586"
+      }
+    },
+    {
+      "t": 36730,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 37013,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 37053,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 37217,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 37314,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 37363,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 37424,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:729"
+      }
+    },
+    {
+      "t": 37533,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:738"
+      }
+    },
+    {
+      "t": 37639,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 37642,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:586"
+      }
+    },
+    {
+      "t": 37750,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 37846,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 37886,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 37915,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 37994,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:734"
+      }
+    },
+    {
+      "t": 38021,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 38089,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:734"
+      }
+    },
+    {
+      "t": 38251,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:734"
+      }
+    },
+    {
+      "t": 38299,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 38339,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 38456,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 38499,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 38595,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 38659,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 38871,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 38911,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 38942,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 39069,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 39164,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 39204,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "pull",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 39244,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 39401,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 39441,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 39638,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 39647,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 39687,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:586"
+      }
+    },
+    {
+      "t": 39833,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 39889,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 39997,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:581"
+      }
+    },
+    {
+      "t": 40027,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 40122,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "catch",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 40162,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:581"
+      }
+    },
+    {
+      "t": 40268,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 40362,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:729"
+      }
+    },
+    {
+      "t": 40383,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:722"
+      }
+    },
+    {
+      "t": 40555,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 40582,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:718"
+      }
+    },
+    {
+      "t": 40648,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:739"
+      }
+    },
+    {
+      "t": 40740,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:718"
+      }
+    },
+    {
+      "t": 40803,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 40909,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 40938,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:718"
+      }
+    },
+    {
+      "t": 41033,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:581"
+      }
+    },
+    {
+      "t": 41140,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:737"
+      }
+    },
+    {
+      "t": 41247,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:718"
+      }
+    },
+    {
+      "t": 41353,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:722"
+      }
+    },
+    {
+      "t": 41429,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 41459,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -800
+        }
+      }
+    },
+    {
+      "t": 41522,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 41674,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 41824,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:736"
+      }
+    },
+    {
+      "t": 42016,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:581"
+      }
+    },
+    {
+      "t": 42207,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:740"
+      }
+    },
+    {
+      "t": 42299,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 42404,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 42553,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "release",
+        "targetId": "object:719"
+      }
+    },
+    {
+      "t": 42644,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:735"
+      }
+    },
+    {
+      "t": 42792,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 6240,
+          "y": -800
+        }
+      }
+    },
+    {
+      "t": 42867,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:744"
+      }
+    },
+    {
+      "t": 42907,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:744"
+      }
+    },
+    {
+      "t": 42947,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:718"
+      }
+    },
+    {
+      "t": 43052,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:722"
+      }
+    },
+    {
+      "t": 43157,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:722"
+      }
+    },
+    {
+      "t": 43347,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:741"
+      }
+    },
+    {
+      "t": 43536,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 6400,
+          "y": -640
+        }
+      }
+    },
+    {
+      "t": 43559,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:745"
+      }
+    },
+    {
+      "t": 43665,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:744"
+      }
+    },
+    {
+      "t": 43721,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:745"
+      }
+    },
+    {
+      "t": 43761,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:745"
+      }
+    },
+    {
+      "t": 43771,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:745"
+      }
+    },
+    {
+      "t": 43801,
+      "actor": "mira",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 6720,
+          "y": -1120
+        }
+      }
+    },
+    {
+      "t": 43876,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:744"
+      }
+    },
+    {
+      "t": 44160,
+      "actor": "aster",
+      "targets": [
+        "object:729"
+      ],
+      "actual": {
+        "type": "strike",
+        "targetId": "object:729"
+      }
+    }
+  ],
+  "newSources": [],
+  "repeatSources": [
+    {
+      "actor": "aster",
+      "source": "object:587",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "motor": "pull",
+      "firstEvent": 530,
+      "acquisition": {
+        "t": 43103,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 718.3833333330086,
+        "action": {
+          "type": "pull",
+          "targetId": "object:587"
+        },
+        "need": "food"
+      },
+      "feedback": 770.7999999996276,
+      "effect": "sustained",
+      "prior": [
+        {
+          "source": "object:587",
+          "first": 268,
+          "recognized": 420.8499999999459
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "source": "object:587",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "motor": "pull",
+      "firstEvent": 530,
+      "acquisition": {
+        "t": 43103,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 718.3833333330086,
+        "action": {
+          "type": "pull",
+          "targetId": "object:587"
+        },
+        "need": "food"
+      },
+      "feedback": 865.5999999995414,
+      "effect": "sustained",
+      "prior": [
+        {
+          "source": "object:587",
+          "first": 268,
+          "recognized": 420.8499999999459
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "source": "object:587",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "motor": "pull",
+      "firstEvent": 530,
+      "acquisition": {
+        "t": 43103,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 718.3833333330086,
+        "action": {
+          "type": "pull",
+          "targetId": "object:587"
+        },
+        "need": "food"
+      },
+      "feedback": 919.9666666661586,
+      "effect": "sustained",
+      "prior": [
+        {
+          "source": "object:587",
+          "first": 268,
+          "recognized": 420.8499999999459
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "source": "object:587",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "motor": "pull",
+      "firstEvent": 530,
+      "acquisition": {
+        "t": 43103,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 718.3833333330086,
+        "action": {
+          "type": "pull",
+          "targetId": "object:587"
+        },
+        "need": "food"
+      },
+      "feedback": 922.7999999994894,
+      "effect": "sustained",
+      "prior": [
+        {
+          "source": "object:587",
+          "first": 268,
+          "recognized": 420.8499999999459
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "source": "object:587",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "motor": "pull",
+      "firstEvent": 530,
+      "acquisition": {
+        "t": 43103,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 718.3833333330086,
+        "action": {
+          "type": "pull",
+          "targetId": "object:587"
+        },
+        "need": "food"
+      },
+      "feedback": 925.6166666661535,
+      "effect": "sustained",
+      "prior": [
+        {
+          "source": "object:587",
+          "first": 268,
+          "recognized": 420.8499999999459
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "source": "object:587",
+      "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "motor": "pull",
+      "firstEvent": 530,
+      "acquisition": {
+        "t": 43103,
+        "actor": "aster",
+        "epoch": 0,
+        "at": 718.3833333330086,
+        "action": {
+          "type": "pull",
+          "targetId": "object:587"
+        },
+        "need": "food"
+      },
+      "feedback": 928.4333333328176,
+      "effect": "sustained",
+      "prior": [
+        {
+          "source": "object:587",
+          "first": 268,
+          "recognized": 420.8499999999459
+        }
+      ]
+    }
+  ],
+  "actorStats": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "oldTechniques": [
+        {
+          "id": "technique:aster:90",
+          "sourceId": "object:727",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            81,
+            82,
+            91,
+            106,
+            107,
+            108,
+            109
+          ],
+          "at": 298.9166666667235,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 6,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:116",
+          "sourceId": "object:729",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            104,
+            105,
+            118,
+            135,
+            138,
+            139
+          ],
+          "at": 384.116666666646,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 4,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:133",
+          "sourceId": "object:587",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            111,
+            112,
+            137
+          ],
+          "at": 420.8499999999459,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 2,
+          "failures": 0
+        }
+      ],
+      "finalTechniques": [
+        {
+          "id": "technique:aster:90",
+          "sourceId": "object:727",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            81,
+            82,
+            91,
+            106,
+            107,
+            108,
+            109
+          ],
+          "at": 298.9166666667235,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 4,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:116",
+          "sourceId": "object:729",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            104,
+            105,
+            118,
+            135,
+            138,
+            139,
+            136,
+            225,
+            226,
+            241
+          ],
+          "at": 384.116666666646,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 7,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:133",
+          "sourceId": "object:587",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            111,
+            112,
+            137,
+            154,
+            155,
+            165,
+            215,
+            216,
+            224,
+            236,
+            237,
+            239,
+            240
+          ],
+          "at": 420.8499999999459,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 11,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:163",
+          "sourceId": "object:586",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            143,
+            151,
+            212,
+            213
+          ],
+          "at": 508.316666666533,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 2,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:208",
+          "sourceId": "object:737",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            192,
+            195,
+            209,
+            210
+          ],
+          "at": 694.4166666663638,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 3,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:211",
+          "sourceId": "object:734",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            188,
+            194
+          ],
+          "at": 702.5999999996897,
+          "effect": "sustained",
+          "confidence": "tentative",
+          "successes": 1,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:234",
+          "sourceId": "object:738",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            174,
+            193
+          ],
+          "at": 853.0333333328862,
+          "effect": "sustained",
+          "confidence": "tentative",
+          "successes": 1,
+          "failures": 0
+        },
+        {
+          "id": "technique:aster:238",
+          "sourceId": "object:740",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            232,
+            233
+          ],
+          "at": 878.4499999995297,
+          "effect": "sustained",
+          "confidence": "tentative",
+          "successes": 1,
+          "failures": 0
+        }
+      ],
+      "finalArchive": {
+        "recent": 64,
+        "archived": 18,
+        "evictions": 18,
+        "overwrites": 0,
+        "dropped": 0
+      },
+      "finalExperimentCount": 168
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "oldTechniques": [
+        {
+          "id": "technique:mira:117",
+          "sourceId": "object:729",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            99,
+            100,
+            118,
+            115,
+            119,
+            132,
+            134
+          ],
+          "at": 363.549999999998,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 5,
+          "failures": 0
+        },
+        {
+          "id": "technique:mira:150",
+          "sourceId": "object:587",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            127,
+            129,
+            140,
+            143
+          ],
+          "at": 441.8833333332601,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 2,
+          "failures": 0
+        }
+      ],
+      "finalTechniques": [
+        {
+          "id": "technique:mira:117",
+          "sourceId": "object:729",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            99,
+            100,
+            118,
+            115,
+            119,
+            132,
+            134,
+            152,
+            154,
+            155,
+            133,
+            153
+          ],
+          "at": 363.549999999998,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 9,
+          "failures": 0
+        },
+        {
+          "id": "technique:mira:150",
+          "sourceId": "object:587",
+          "steps": [
+            {
+              "type": "pull",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            127,
+            129,
+            140,
+            143,
+            151
+          ],
+          "at": 441.8833333332601,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 3,
+          "failures": 0
+        },
+        {
+          "id": "technique:mira:172",
+          "sourceId": "object:730",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            157,
+            158,
+            187
+          ],
+          "at": 502.4499999998717,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 2,
+          "failures": 0
+        },
+        {
+          "id": "technique:mira:234",
+          "sourceId": "object:739",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            215,
+            218,
+            241,
+            242
+          ],
+          "at": 721.0666666663395,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 3,
+          "failures": 0
+        },
+        {
+          "id": "technique:mira:247",
+          "sourceId": "object:735",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            229,
+            243,
+            244,
+            245,
+            246
+          ],
+          "at": 883.1166666661921,
+          "effect": "sustained",
+          "confidence": "supported",
+          "successes": 4,
+          "failures": 0
+        },
+        {
+          "id": "technique:mira:258",
+          "sourceId": "object:741",
+          "steps": [
+            {
+              "type": "grasp",
+              "targetId": "$source"
+            },
+            {
+              "type": "sample",
+              "targetId": "$material"
+            }
+          ],
+          "evidence": [
+            222,
+            252
+          ],
+          "at": 938.4999999994751,
+          "effect": "sustained",
+          "confidence": "tentative",
+          "successes": 1,
+          "failures": 0
+        }
+      ],
+      "finalArchive": {
+        "recent": 64,
+        "archived": 19,
+        "evictions": 21,
+        "overwrites": 2,
+        "dropped": 0
+      },
+      "finalExperimentCount": 168
+    }
+  ],
+  "final": [
+    {
+      "actor": "aster",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "epoch": 0,
+      "lifecycle": "AWAKE",
+      "position": {
+        "x": 5920.000000075957,
+        "y": -452.45867880680316
+      }
+    },
+    {
+      "actor": "mira",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "resting",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "epoch": 0,
+      "lifecycle": "AWAKE",
+      "position": {
+        "x": 7503.81052620731,
+        "y": -1239.0861940039772
+      }
+    }
+  ]
+}
