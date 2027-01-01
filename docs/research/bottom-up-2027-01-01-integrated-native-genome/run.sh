@@ -321,3 +321,6 @@ for i in 0 1 2 3;do
  (cd fresh;node integrated-fresh-run.mjs "$i" unified-shadow fresh "$seconds" shadow)
  node audit-integrated-fresh.mjs
 done
+cp "$integrated/"{APPRAISAL-CHOICE-PROTOCOL.md,audit-appraisal-choice.mjs,appraisal-choice-freeze.sha256} .
+sha256sum -c appraisal-choice-freeze.sha256
+node audit-appraisal-choice.mjs
