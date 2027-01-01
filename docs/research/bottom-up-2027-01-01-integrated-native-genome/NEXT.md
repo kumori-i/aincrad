@@ -945,3 +945,24 @@ Two preexisting resource-gradient sites (74201/74202) are now running
 ordinary matched 3600s physical-host lives with all prior gates frozen.
 Count independent true transitions, actual action opportunities, own
 source versus unvisited-feature transfer and nulls separately.
+
+## Jan 1 13:19 UTC: Aster independent replication, plus direct body prediction
+
+[Two full-day fresh thermal holdout pairs](thermal-holdout/RESULT.md):
+470 checks,44 exact earlier fields per pair. Aster in 74202 learned
+the same-feature association independently and returned (ARRIVED), six
+paid waits easing cold strain,55.98s after-choice protection vs0 in
+matched physical withheld. 74201 lacked actual encounters and staying
+opportunities, exact unchanged behavior. No transfer to a different
+feature yet. Two short co-visible peer/feature occasions exist in the
+moderate habitat before the later care; no learner knows the peer's
+private warmth or inferred benefit. Potential future social cue trial
+must not inherit actor-local thermal experience.
+
+[Direct paid ambient consequence memory](ambient-effect/RESULT.md):
+six verified actual earlier Mira wait receipts, five later prospective
+same-context effect predictions,109 pure guards,59 replay checks.
+Near-exact constant rate estimation in the simplified host is not
+generalized physics. Next test live memory, adaptive continued care based
+on paid easing and current body states, plus bounded opportunity
+substitution (alternative to a protracted spatial purpose).

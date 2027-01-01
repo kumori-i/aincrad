@@ -341,3 +341,17 @@ Pure guards use that export and check exact frozen research source equality.
 The two frozen native resource-gradient
 habitats (74201/74202) are a fresh natural thermal holdout, matched active
 and withheld over 3600s, with no gate changes or extra object placement.
+
+[Independent thermal holdout](../docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-holdout/RESULT.md):
+four full-day native lives, Aster in a separate moderate habitat independently
+learned same-feature cues and returned, six actual paid easing trials.
+55.98s protection vs zero after matched choice, final shivering vs
+dangerously cold. Sparse site lacked encounters. 470 checks,44-field
+exact matched prefix/parity. No transfer to a new cue demonstrated.
+Earlier brief co-visible peer-feature encounters are only opportunities
+for future social observation.
+
+[Private paid ambient effect replay](../docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-effect/RESULT.md):
+six actual paired earlier own bodily receipts, five prospective later
+same-feature forecasts; 109 guards and59 checks. Candidate memory
+separate from shared genome, no choice authority; live adapter pending.

@@ -1,0 +1,311 @@
+{
+  "checks": 59,
+  "arms": [
+    {
+      "arm": "active",
+      "seed": 74204,
+      "choices": 6,
+      "accepted": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "cueId": "recess:structure:33:-29",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "ambient": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "mode": "cold",
+          "bodyBefore": "shivering",
+          "bodyAfter": "shivering",
+          "event": 1124,
+          "startedAt": 3113.1666666786955,
+          "endedAt": 3118.166666678759,
+          "observedAt": 3118.2500000120936,
+          "paid": 5.000000000063665,
+          "startingStrain": 62.1640854282471,
+          "endingStrain": 61.76408542824661,
+          "easing": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "cueId": "recess:structure:33:-29",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "ambient": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "mode": "cold",
+          "bodyBefore": "shivering",
+          "bodyAfter": "shivering",
+          "event": 1129,
+          "startedAt": 3118.8166666787674,
+          "endedAt": 3123.816666678831,
+          "observedAt": 3124.0000000121668,
+          "paid": 5.000000000063665,
+          "startingStrain": 61.712085428246546,
+          "endingStrain": 61.31208542824606,
+          "easing": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "cueId": "recess:structure:33:-29",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "ambient": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "mode": "cold",
+          "bodyBefore": "shivering",
+          "bodyAfter": "shivering",
+          "event": 1131,
+          "startedAt": 3124.4666666788394,
+          "endedAt": 3129.466666678903,
+          "observedAt": 3129.500000012237,
+          "paid": 5.000000000063665,
+          "startingStrain": 61.26008542824599,
+          "endingStrain": 60.860085428245505,
+          "easing": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "cueId": "recess:structure:33:-29",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "ambient": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "mode": "cold",
+          "bodyBefore": "shivering",
+          "bodyAfter": "shivering",
+          "event": 1133,
+          "startedAt": 3130.1166666789113,
+          "endedAt": 3135.116666678975,
+          "observedAt": 3135.25000001231,
+          "paid": 5.000000000063665,
+          "startingStrain": 60.80808542824544,
+          "endingStrain": 60.40808542824495,
+          "easing": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "cueId": "recess:structure:33:-29",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "ambient": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "mode": "cold",
+          "bodyBefore": "shivering",
+          "bodyAfter": "shivering",
+          "event": 1135,
+          "startedAt": 3135.7666666789833,
+          "endedAt": 3140.766666679047,
+          "observedAt": 3141.000000012383,
+          "paid": 5.000000000063665,
+          "startingStrain": 60.35608542824489,
+          "endingStrain": 59.9560854282444,
+          "easing": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "cueId": "recess:structure:33:-29",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "ambient": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "mode": "cold",
+          "bodyBefore": "shivering",
+          "bodyAfter": "shivering",
+          "event": 1137,
+          "startedAt": 3141.416666679055,
+          "endedAt": 3146.416666679119,
+          "observedAt": 3146.5000000124533,
+          "paid": 5.000000000063665,
+          "startingStrain": 59.904085428244336,
+          "endingStrain": 59.50408542824385,
+          "easing": 0.40000000000048885
+        }
+      ],
+      "forecasts": [
+        {
+          "actor": "mira",
+          "at": 3118.8166666787674,
+          "event": 1129,
+          "forecast": {
+            "reason": "forecast",
+            "authority": false,
+            "level": "exact-feature",
+            "direction": "easing",
+            "rate": 0.07999999999907914,
+            "expectedEasing": 0.3999999999953957,
+            "support": 1,
+            "distinctFeatures": 1,
+            "events": [
+              1124
+            ]
+          },
+          "actual": 0.40000000000048885,
+          "error": 5.093148125467906e-12,
+          "neutralError": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "at": 3124.4666666788394,
+          "event": 1131,
+          "forecast": {
+            "reason": "forecast",
+            "authority": false,
+            "level": "exact-feature",
+            "direction": "easing",
+            "rate": 0.07999999999907914,
+            "expectedEasing": 0.3999999999953957,
+            "support": 2,
+            "distinctFeatures": 1,
+            "events": [
+              1124,
+              1129
+            ]
+          },
+          "actual": 0.40000000000048885,
+          "error": 5.093148125467906e-12,
+          "neutralError": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "at": 3130.1166666789113,
+          "event": 1133,
+          "forecast": {
+            "reason": "forecast",
+            "authority": false,
+            "level": "exact-feature",
+            "direction": "easing",
+            "rate": 0.07999999999907914,
+            "expectedEasing": 0.3999999999953957,
+            "support": 3,
+            "distinctFeatures": 1,
+            "events": [
+              1124,
+              1129,
+              1131
+            ]
+          },
+          "actual": 0.40000000000048885,
+          "error": 5.093148125467906e-12,
+          "neutralError": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "at": 3135.7666666789833,
+          "event": 1135,
+          "forecast": {
+            "reason": "forecast",
+            "authority": false,
+            "level": "exact-feature",
+            "direction": "easing",
+            "rate": 0.07999999999907914,
+            "expectedEasing": 0.3999999999953957,
+            "support": 4,
+            "distinctFeatures": 1,
+            "events": [
+              1124,
+              1129,
+              1131,
+              1133
+            ]
+          },
+          "actual": 0.40000000000048885,
+          "error": 5.093148125467906e-12,
+          "neutralError": 0.40000000000048885
+        },
+        {
+          "actor": "mira",
+          "at": 3141.416666679055,
+          "event": 1137,
+          "forecast": {
+            "reason": "forecast",
+            "authority": false,
+            "level": "exact-feature",
+            "direction": "easing",
+            "rate": 0.07999999999907914,
+            "expectedEasing": 0.3999999999953957,
+            "support": 5,
+            "distinctFeatures": 1,
+            "events": [
+              1124,
+              1129,
+              1131,
+              1133,
+              1135
+            ]
+          },
+          "actual": 0.40000000000048885,
+          "error": 5.093148125467906e-12,
+          "neutralError": 0.40000000000048885
+        }
+      ],
+      "missing": [],
+      "meanAbsoluteError": 5.093148125467906e-12,
+      "neutralMeanAbsoluteError": 0.40000000000048885
+    },
+    {
+      "arm": "withheld",
+      "seed": 74204,
+      "choices": 0,
+      "accepted": [],
+      "forecasts": [],
+      "missing": [],
+      "meanAbsoluteError": null,
+      "neutralMeanAbsoluteError": null
+    }
+  ],
+  "scope": "Actual own paid stationary receipts and fresh own local sensory observation. Offline prospective replay, not new action authority. Same feature unless two distinct supporting features have actually been experienced."
+}

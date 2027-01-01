@@ -1788,4 +1788,31 @@ replay node thermal-choice-run.mjs 1 admission-withheld prepared-holdout 3300 sh
 replay node audit-thermal-choice.mjs prepared-holdout-thermal-choice-active-1.json prepared-holdout-thermal-choice-withheld-1.json "$lab/thermal-recess-v1/live/prepared-holdout-recess-physical-1.json" thermal-choice-results.json
 replay cmp thermal-choice-results.json "$thermalChoice/thermal-choice-results.json"
 
+thermalHoldout="$integrated/thermal-holdout"
+mkdir -p "$lab/thermal-holdout-v1/fresh"
+cd "$lab/thermal-holdout-v1/fresh"
+cp "$lab/thermal-choice-v1/fresh/"*.mjs "$lab/thermal-choice-v1/fresh/"*panel.json .
+cp -aL "$lab/thermal-choice-v1/fresh/source" source
+cp "$thermalHoldout/"*.mjs "$thermalHoldout/"*.sha256 .
+sha256sum -c thermal-holdout-freeze.sha256
+sha256sum -c thermal-holdout-audit-freeze.sha256
+cmp learned-ambient-intention.mjs "$repo/dna/experimental/learned-ambient-intention.mjs"
+(cd "$thermalHoldout";sha256sum -c results.sha256)
+for site in 0 1;do for arm in active withheld;do
+replay node thermal-holdout-run.mjs "$site" admission-withheld resource-gradient 3600 shadow on active shadow physical "$arm"
+done;done
+replay node audit-thermal-holdout.mjs resource-gradient-thermal-holdout-active-0.json resource-gradient-thermal-holdout-withheld-0.json resource-gradient-thermal-holdout-active-1.json resource-gradient-thermal-holdout-withheld-1.json thermal-holdout-results.json
+replay cmp thermal-holdout-results.json "$thermalHoldout/thermal-holdout-results.json"
+
+ambientEffect="$integrated/ambient-effect"
+mkdir -p "$lab/ambient-effect-v1"
+cd "$lab/ambient-effect-v1"
+cp "$ambientEffect/"*.mjs "$ambientEffect/"*.sha256 .
+sha256sum -c ambient-effect-freeze.sha256
+sha256sum -c ambient-effect-audit-freeze.sha256
+node test-own-ambient-effect.mjs
+(cd "$ambientEffect";sha256sum -c results.sha256)
+replay node audit-own-ambient-effect.mjs "$lab/thermal-choice-v1/fresh/prepared-holdout-thermal-choice-active-1.json" "$lab/thermal-choice-v1/fresh/prepared-holdout-thermal-choice-withheld-1.json" ambient-effect-results.json
+replay cmp ambient-effect-results.json "$ambientEffect/ambient-effect-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
