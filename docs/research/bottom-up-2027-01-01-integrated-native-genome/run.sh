@@ -2426,6 +2426,14 @@ sha256sum -c spatial-novelty-causal-audit-freeze.sha256
 node --check source/src/discovery.js
 node --check spatial-novelty-run.mjs
 node test-spatial-novelty-arbitration.mjs
+(cd "$noveltyCausal";sha256sum -c results.sha256)
+for i in 0 1;do
+ for arm in active withheld;do
+  replay node spatial-novelty-run.mjs "$i" admission-withheld diverse-need 600 shadow on active shadow physical active withheld "$arm"
+ done
+ replay node audit-spatial-novelty-causal.mjs "spatial-novelty-result-$i.json" "diverse-need-spatial-novelty-active-$i.json" "diverse-need-spatial-novelty-withheld-$i.json" "$lab/spatial-route-probe-v1/fresh/diverse-need-spatial-route-withheld-$i.json"
+ replay cmp "spatial-novelty-result-$i.json" "$noveltyCausal/spatial-novelty-result-$i.json"
+done
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

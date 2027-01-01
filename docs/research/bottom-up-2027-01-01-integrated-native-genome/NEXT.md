@@ -1419,3 +1419,16 @@ qualifying optional choice only, full existing prior rank protection,
 exact current body and owned prior records. No promotion, compare paid
 movement, actual local sensations, learned association vs control.
 See spatial-familiarity/novelty-causal/PROTOCOL.md.
+
+## Jan1 17:51 UTC: causal independent spatial curiosity
+Both 600s active/withheld pairs passed 1,028 checks, exact 52 baseline
+and 50 prechoice fields each. At 447.75 and 446.55s independently,
+Aster's generic unvisited-location route score exceeded the optional
+incumbent. Both completed paid arrival (3.30 and 2.75 s, <2.63px)
+and separately sensed wind calm near the feature then breezy after
+leaving; recorded private reversible associations. Neither control
+reached the feature or formed this association by the horizon.
+No preassigned effect, score reward, coordinate or actor/time rule.
+No thermal/food reward claim. Next: repeated same-life curiosity and
+actual later learned reuse; keep default unchanged. See
+spatial-familiarity/novelty-causal/RESULT.md.

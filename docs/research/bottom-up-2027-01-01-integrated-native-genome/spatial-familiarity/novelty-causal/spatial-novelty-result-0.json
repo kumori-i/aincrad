@@ -1,0 +1,371 @@
+{
+  "checks": 871,
+  "seed": 74219,
+  "authority": "one optional generic native novelty preference, no semantic reward or taught effect",
+  "baselineFields": 52,
+  "prefixFields": 50,
+  "prefixHash": "c3671fb2f6f77dcf4dca6636ddb48e1b84e148a17d77f6c0e4b048e4e85be35e",
+  "arms": [
+    {
+      "arm": "active",
+      "queries": 173,
+      "choice": {
+        "reason": "eligible",
+        "authority": false,
+        "choice": {
+          "id": "recess:structure:181:3",
+          "score": 4.759973032344883,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "location": {
+            "x": 18160,
+            "y": 240
+          },
+          "distance": 360.0404514826758,
+          "observedAt": 447.49999999992167
+        },
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          },
+          "score": 4.1880153847392645
+        }
+      },
+      "actor": "aster",
+      "t": 26865,
+      "at": 447.74999999992144,
+      "selected": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": 240
+        }
+      },
+      "dispatch": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 156
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": 18160,
+            "y": 240
+          }
+        },
+        "route": {
+          "length": 7,
+          "index": 0,
+          "endpoint": {
+            "x": 18160,
+            "y": 240
+          }
+        },
+        "recordSequence": 467
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 156
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 18160,
+            "y": 240
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 3.2999999999969987,
+          "distance": 475.0000000000045
+        },
+        "eventId": 345,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 18159.999997645536,
+            "y": 237.4584889778711
+          },
+          "at": 451.04999999991844,
+          "epoch": 0
+        },
+        "route": {
+          "length": 7,
+          "index": 7,
+          "endpoint": {
+            "x": 18160,
+            "y": 240
+          }
+        },
+        "arrival": {
+          "reported": true,
+          "position": {
+            "x": 18159.999997645536,
+            "y": 237.4584889778711
+          },
+          "scene": "valley"
+        },
+        "recordSequence": 468
+      },
+      "paid": true,
+      "actualNear": true,
+      "nearAt": 450.9999999999185,
+      "before": {
+        "at": 447.49999999992167,
+        "ambient": [
+          "comfortable",
+          "breezy",
+          "none"
+        ]
+      },
+      "near": {
+        "at": 450.9999999999185,
+        "ambient": [
+          "comfortable",
+          "calm",
+          "none"
+        ],
+        "position": {
+          "x": 18159.999997645536,
+          "y": 237.4584889778711
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "wet",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      "localChange": true,
+      "learnedReversibleRecords": [
+        {
+          "t": 27120,
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 451.9999999999176,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "before": {
+            "at": 450.7499999999187,
+            "position": {
+              "x": 18159.999962905444,
+              "y": 199.9584889778873
+            },
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "inside": {
+            "at": 450.9999999999185,
+            "position": {
+              "x": 18159.999997645536,
+              "y": 237.4584889778711
+            },
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "after": {
+            "at": 451.9999999999176,
+            "position": {
+              "x": 18159.99999893737,
+              "y": 194.9584889778711
+            },
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          }
+        }
+      ],
+      "endingBody": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      }
+    },
+    {
+      "arm": "withheld",
+      "queries": 187,
+      "choice": {
+        "reason": "eligible",
+        "authority": false,
+        "choice": {
+          "id": "recess:structure:181:3",
+          "score": 4.759973032344883,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "location": {
+            "x": 18160,
+            "y": 240
+          },
+          "distance": 360.0404514826758,
+          "observedAt": 447.49999999992167
+        },
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          },
+          "score": 4.1880153847392645
+        }
+      },
+      "actor": "aster",
+      "t": 26865,
+      "at": 447.74999999992144,
+      "selected": {
+        "type": "inspect_object",
+        "targetId": "object:731"
+      },
+      "dispatch": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 156
+        },
+        "result": {
+          "ok": true,
+          "code": "ACTION_STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "inspect_object",
+          "targetId": "object:731"
+        },
+        "route": null,
+        "recordSequence": 467
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 156
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:731"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.145560425982811
+        },
+        "eventId": 343,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "at": 448.8999999999204,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 468
+      },
+      "paid": true,
+      "actualNear": false,
+      "nearAt": null,
+      "before": {
+        "at": 447.49999999992167,
+        "ambient": [
+          "comfortable",
+          "breezy",
+          "none"
+        ]
+      },
+      "near": null,
+      "localChange": false,
+      "learnedReversibleRecords": [],
+      "endingBody": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      }
+    }
+  ]
+}
