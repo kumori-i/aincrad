@@ -1941,6 +1941,27 @@ node test-observed-custody-choice.mjs
 node test-observed-possibility-inquiry.mjs
 node --check social-choice-run.mjs
 
+sha256sum -c negative-choice-freeze.sha256
+node test-observed-no-change-choice.mjs
+freshChoice="$integrated/social-choice-holdout"
+mkdir -p "$lab/social-choice-holdout-selection"
+cd "$lab/social-choice-holdout-selection"
+cp "$lab/rich-social-holdout-selection/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json,prior-rich-social-panel.json} .
+cp "$lab/rich-social-holdout-selection/rich-social-holdout-panel.json" prior-rich-holdout-panel.json
+cp -aL "$lab/rich-social-holdout-selection/source" source
+cp "$freshChoice/"{select-social-choice-holdout.mjs,fresh-choice-panel-freeze.sha256} .
+node select-social-choice-holdout.mjs
+sha256sum -c fresh-choice-panel-freeze.sha256
+cmp social-choice-holdout-panel.json "$freshChoice/social-choice-holdout-panel.json"
+cmp social-choice-holdout-selection.json "$freshChoice/social-choice-holdout-selection.json"
+mkdir -p "$lab/social-choice-holdout-v1/fresh"
+cd "$lab/social-choice-holdout-v1/fresh"
+cp "$lab/social-choice-v1/fresh/"*.mjs .
+cp -aL "$lab/social-choice-v1/fresh/source" source
+cp "$freshChoice/"{social-choice-holdout-run.mjs,audit-social-choice-holdout.mjs,social-choice-holdout-panel.json,fresh-choice-run-freeze.sha256} .
+sha256sum -c fresh-choice-run-freeze.sha256
+node --check social-choice-holdout-run.mjs
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"

@@ -1105,3 +1105,8 @@ and60s earlier observation. A second motor-independent inspection
 inquiry passive audit is frozen before outcomes. 43+22 unit guards,
 no actual result claimed yet. Source-only previous 69-module branch
 fully recovered from clean checkout.
+Additional fresh static outcome-blind rich sites74209/74210,1440s,
+matched same social gate, two prior-rich panels excluded. Passive
+negative exact-source no-visible-change alternative, known own
+success on distinct cue, existing own-only proposals veto,21 guards.
+No actual behavioral result before frozen publication.
