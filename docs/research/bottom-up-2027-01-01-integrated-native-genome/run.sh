@@ -1359,5 +1359,7 @@ replay node audit-loose.mjs repeated-procedure-active-0.json active-loose-result
 replay cmp active-loose-results.json "$looseChoice/active-loose-results.json"
 replay node audit-capacity.mjs repeated-procedure-active-0.json repeated-procedure-shadow-0.json procedure-causal-results.json procedure-capacity.json
 replay cmp procedure-capacity.json "$looseChoice/procedure-capacity.json"
+cmp own-loose-procedure.mjs "$repo/dna/experimental/own-loose-procedure.mjs"
+node "$repo/dna/tests/own-loose-procedure.mjs"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

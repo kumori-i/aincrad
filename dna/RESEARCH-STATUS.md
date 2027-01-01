@@ -37,7 +37,7 @@ trained neural network or completed general intelligence.
 
 ## Next proof
 
-The current genome includes the opt-in own-body forecast and distinct bodily surprise modules (53 modules, 63 capability records), with [full 53-module regression](verification-53-2027-01-01.txt) passed. The
+The current genome adds opt-in own loose-procedure memory (54 modules, 64 capability records), with [full 54-module regression](verification-54-2027-01-01.txt) passed. The
 new tentative source helper, interrupted lineage and pending episode memory passed
 targeted tests, full 51-module regression and actual adapter checks. [Cross-path material composition](../docs/research/bottom-up-2027-01-01-integrated-native-genome/composition-live/RESULT.md) caused an earlier sample and genuine body relief by 23.65s on one previously unlearned source path, using separate prior material experience and actual acquisition. The outstanding distinction is extending transfer across
 different appearances and composing longer useful plans without
@@ -93,3 +93,18 @@ identified two actual approach/acquire/sample paths with sustained
 body relief, but neither had evidence of both earlier distinct
 prerequisite skills. Next focus on independently composed useful
 procedures and naturally available physical affordances.
+
+[Own loose procedure memory](../docs/research/bottom-up-2027-01-01-integrated-native-genome/loose-procedure/SECOND-RESULT.md):
+five conservative naturally occurring three-action paths across two
+native research habitats, 30 conservative own body evidence records,
+78 adapter checks, 95 guards. Live endpoint uncertainty explicit
+(14 conservative of 17). Separate finite physical affordance not
+genome knowledge or a prewritten recipe. [Matched causal test](../docs/research/bottom-up-2027-01-01-integrated-native-genome/loose-procedure-choice/CAUSAL-RESULT.md):
+166 checks, 28 exact pre-choice fields, one active first motor
+selected from earlier own complete path, physical successor 9.85s
+earlier than two controls. **Full procedure not completed** in active;
+four of four hands occupied at choice; subsequent grasp unavailable
+for 248.12s and never selected. No full skill or overall benefit
+claim; choice gate off by default. Next priority is learned
+procedural readiness/prerequisites and retaining intended goals
+through actual available actions, not more motor-specific ranks.

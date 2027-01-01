@@ -1208,6 +1208,28 @@
       "capabilities": [
         "distinct-own-body-surprise"
       ]
+    },
+    {
+      "id": "own-loose-procedure",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-loose-procedure.mjs"
+      ],
+      "factory": "createOwnLooseProcedureMemory",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64
+      },
+      "capabilities": [
+        "own-loose-procedure-ancestry"
+      ]
     }
   ],
   "experimentalRuntime": {

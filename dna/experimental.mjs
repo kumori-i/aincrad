@@ -74,3 +74,5 @@ export {composeMaterialHypothesis,COMPOSITION_RULES} from './experimental/materi
 export {createOwnBodyForecast,OWN_BODY_FORECAST_RULES} from './experimental/own-body-forecast.mjs';
 
 export {createOwnBodySurprise,BODY_SURPRISE_RULES} from './experimental/own-body-surprise.mjs';
+
+export {createOwnLooseProcedureMemory,LOOSE_PROCEDURE_RULES} from './experimental/own-loose-procedure.mjs';

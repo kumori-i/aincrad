@@ -504,3 +504,18 @@ Consider ordinary fresh seed74197 loose-affordance (preexisting fixed
 repeat-source site1) or independent seed chosen by frozen geometry,
 no staged placements. Keep module54 experimental endpoint ancestry,
 choice rank not promoted, 3 ambiguous live records clearly marked.
+Module 54 own loose procedure memory validated full DNA test
+suite exit0 08:55 UTC, 64 capability records. The experimental
+choice gate remains research-only, not a default authority.
+Quick exploratory prior-evidence check in 74196 at actual gate:
+same visible output appearance (round/red-green/smooth), own
+unheld visible target with any actual menu option before175.833:
+3 observed menus on 1 distinct target, all held count3 and
+grasp offered. No same-cue full-hand comparison before gate.
+Do not assume actor learned the capacity constraint before this
+choice. Next test generic across own previously observed object
+affordance cues/held-count states, direct available and refused
+motor evidence; if sparse, report and allow gradual learning.
+Current native body interface exposes inventory capacity but
+learning task is recognizing future prerequisite availability,
+not hardcoding the grasp sequence. 

@@ -173,3 +173,17 @@ verified actual distinct events. Surprise-driven sensing bursts and
 memory reweighting were not consistently superior, so neither is
 activated. The signal is not a reward, emotional feeling, or
 decision policy.
+
+### Compose a longer procedure across a loose intermediate state
+
+The opt-in `createOwnLooseProcedureMemory` links an individual's
+attested physical creation of a loose successor with later own
+custody, actual sample and bodily feedback. The remembered primitive
+names come from the paid experience, not from an inherited recipe.
+[Two ordinary native research habitats](../docs/research/bottom-up-2027-01-01-integrated-native-genome/loose-procedure/SECOND-RESULT.md)
+produced five conservative full paths and live read-only associations.
+Endpoint continuity is explicitly uncertain; intervening peer
+handling can make even an exact endpoint connection ambiguous.
+The authored loose physical affordance is separate from this genome
+mechanism. The module supplies bounded evidence only, no choice
+authority or normal-game activation.
