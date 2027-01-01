@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {createOwnSensoryExpertJudgment as make} from './own-sensory-expert-judgment.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},names=['base','expert','joint'],F=(b,e,j,ctx='c')=>[{name:'base',context:ctx,p:b,count:3},{name:'expert',context:'e',p:e,count:3},{name:'joint',context:'j',p:j,count:3}],r=(t,y,b,e,j,x={})=>({...s,source:'b',startTick:t,recognizedTick:t+30,forecasts:F(b,e,j),eventOccurred:y,complete:true,observedAtStart:true,provenance:'own-completed-sensory-expert-calibration',authority:false,...x}),q=(t=1000,x={})=>({...s,t,source:'b',forecasts:F(.4,.8,.6),observed:true,authority:false,...x});let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++},m=make(s,30,names,(_,x)=>x);
+eq(m.choose(q()).selected,'base');
+for(const [i,y] of [true,false,true].entries())eq(m.receive(r(i*31,y,.5,y?.9:.1,y?.7:.3)).reason,'retained-own-expert-calibration');
+eq(m.choose(q()).selected,'base');
+eq(m.receive(r(93,false,.5,.1,.3)).reason,'retained-own-expert-calibration');let z=m.choose(q());eq(z.selected,'expert');eq(z.p,.8);eq(z.authority,false);
+eq(m.choose(q(1000,{forecasts:F(.4,.8,.6,'other')})).selected,'base');eq(m.choose(q(123)).reason,'invalid-scope-query-or-clock');eq(m.receive(r(110,true,.5,.8,.6)).reason,'invalid-or-overlapping-calibration');
+for(const x of [{actor:'b'},{epoch:1},{session:'x'},{scene:'x'},{authority:true},{provenance:'task-reward'},{eventOccurred:null},{complete:false},{observedAtStart:false},{recognizedTick:190},{forecasts:F(.3,1.2,.5)}])eq(m.receive(r(150,true,.5,.8,.6,x)).reason,'invalid-or-overlapping-calibration');
+eq(make(s,30,names,()=>null).receive(r(1,false,.5,.1,.3)).reason,'unattested-calibration');
+const bad=make(s,30,names,(_,x)=>x);for(let i=0;i<4;i++)bad.receive(r(i*31,false,.5,.1,.3));eq(bad.choose(q()).selected,'base');
+const reverse=make(s,30,names,(_,x)=>x);for(let i=0;i<4;i++){const y=i%2===0;reverse.receive(r(i*31,y,y?.9:.1,y?.1:.9,.5));}eq(reverse.choose(q()).selected,'base');
+const many=make(s,30,names,(_,x)=>x);for(let i=0;i<70;i++)many.receive(r(i*31,i%2===0,.5,.5,.5));eq(many.inspect().length,64);
+eq(make({...s,actor:'other'},30,names,(_,x)=>x).inspect().length,0);m.close();eq(m.inspect().length,0);eq(m.choose(q()).reason,'invalid-scope-query-or-clock');
+console.log(n+' own sensory expert calibration, diversity and scope safeguards passed');
