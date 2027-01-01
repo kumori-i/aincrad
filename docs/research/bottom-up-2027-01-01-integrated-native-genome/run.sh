@@ -1491,4 +1491,38 @@ replay cmp residue-learned-goal-replay.json "$nativeResidue/residue-learned-goal
 replay node audit-paid-sample-readiness.mjs paid-sample-readiness-initial.json repeated-residue-off-0.json repeated-residue-on-0.json repeated-residue-off-1.json repeated-residue-on-1.json body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json
 replay cmp paid-sample-readiness-initial.json "$nativeResidue/paid-sample-readiness-initial.json"
 
+gradient="$integrated/resource-gradient-social"
+(cd "$gradient";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cp "$gradient/"*.mjs "$gradient/gradient-prior-starts.json" .
+cmp own-pose-contrast.mjs "$repo/dna/experimental/own-pose-contrast.mjs"
+node test-own-pose-contrast.mjs
+node test-own-delay-source-hypothesis.mjs
+node select-resource-gradients.mjs
+cmp resource-gradient-panel.json "$gradient/resource-gradient-panel.json"
+cmp resource-gradient-selection.json "$gradient/resource-gradient-selection.json"
+replay node resource-gradient-run.mjs 0 admission-withheld resource-gradient 1920 shadow on
+replay node resource-gradient-run.mjs 1 admission-withheld resource-gradient 1920 shadow on
+replay node resource-gradient-pose-live-run.mjs 1 admission-withheld resource-gradient 960 shadow on
+replay node audit-gradient-life.mjs resource-gradient-results.json resource-gradient-residue-on-0.json resource-gradient-residue-on-1.json
+replay cmp resource-gradient-results.json "$gradient/resource-gradient-results.json"
+replay node audit-paid-sample-readiness.mjs paid-sample-readiness-gradient.json resource-gradient-residue-on-0.json resource-gradient-residue-on-1.json
+replay cmp paid-sample-readiness-gradient.json "$gradient/paid-sample-readiness-gradient.json"
+replay node audit-interrupted-personal-goals.mjs interrupted-goals-initial.json repeated-residue-on-0.json repeated-residue-on-1.json
+replay cmp interrupted-goals-initial.json "$gradient/interrupted-goals-initial.json"
+replay node audit-interrupted-personal-goals.mjs interrupted-goals-gradient.json resource-gradient-residue-on-0.json resource-gradient-residue-on-1.json
+replay cmp interrupted-goals-gradient.json "$gradient/interrupted-goals-gradient.json"
+replay node audit-own-delay-source.mjs own-delay-source-initial.json repeated-residue-on-0.json repeated-residue-on-1.json body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json
+replay cmp own-delay-source-initial.json "$gradient/own-delay-source-initial.json"
+replay node audit-pose-contrast.mjs pose-contrast-initial.json repeated-residue-on-0.json repeated-residue-on-1.json body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json
+replay node compact-pose-audit.mjs pose-contrast-initial.json pose-contrast-initial-compact.json
+replay cmp pose-contrast-initial-compact.json "$gradient/pose-contrast-initial-compact.json"
+replay node audit-pose-contrast.mjs pose-contrast-gradient.json resource-gradient-residue-on-0.json resource-gradient-residue-on-1.json
+replay cmp pose-contrast-gradient.json "$gradient/pose-contrast-gradient.json"
+replay node audit-pose-live-prefix.mjs resource-gradient-pose-live-1.json resource-gradient-residue-on-1.json pose-live-prefix.json
+replay cmp pose-live-prefix.json "$gradient/pose-live-prefix.json"
+replay node audit-pose-contrast.mjs pose-contrast-live.json resource-gradient-pose-live-1.json
+replay cmp pose-contrast-live.json "$gradient/pose-contrast-live.json"
+replay node audit-need-capacity.mjs need-capacity-gradient.json resource-gradient-residue-on-0.json resource-gradient-residue-on-1.json
+replay cmp need-capacity-gradient.json "$gradient/need-capacity-gradient.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

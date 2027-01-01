@@ -1,0 +1,317 @@
+{
+  "out": [
+    {
+      "summary": {
+        "seed": 74201,
+        "seconds": 1919.9999999985826,
+        "formed": 1,
+        "resumptions": 1,
+        "longResumptions": 0,
+        "careInterrupted": 0,
+        "naturalSelected": 1,
+        "naturalPaidSample": 1,
+        "lookalikeMenus": 0,
+        "eligible": 0,
+        "longEligible": 0,
+        "counts": {
+          "insufficient-goal-formation": 1,
+          "first-genuine-offer-after-interruption": 1
+        }
+      },
+      "formed": [
+        {
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:744",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "acquisitionEvent": 609,
+            "formedAt": 1082.0499999993447,
+            "completedTick": 64923,
+            "originEvent": 502,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 537,
+                    "target": "object:743",
+                    "at": 947.5999999994668
+                  },
+                  {
+                    "event": 570,
+                    "target": "object:746",
+                    "at": 986.4166666660982
+                  },
+                  {
+                    "event": 574,
+                    "target": "object:743",
+                    "at": 995.6333333327565
+                  },
+                  {
+                    "event": 576,
+                    "target": "object:742",
+                    "at": 998.7833333327536
+                  },
+                  {
+                    "event": 579,
+                    "target": "object:748",
+                    "at": 1009.666666666077
+                  }
+                ]
+              }
+            ]
+          },
+          "formation": 64923,
+          "at": 1082.0499999993447,
+          "originAt": 907.2666666661702,
+          "actualChoice": {
+            "type": "grasp",
+            "targetId": "object:744"
+          }
+        }
+      ],
+      "interruptions": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:744",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "acquisitionEvent": 609,
+            "formedAt": 1082.0499999993447,
+            "completedTick": 64923,
+            "originEvent": 502,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 537,
+                    "target": "object:743",
+                    "at": 947.5999999994668
+                  },
+                  {
+                    "event": 570,
+                    "target": "object:746",
+                    "at": 986.4166666660982
+                  },
+                  {
+                    "event": 574,
+                    "target": "object:743",
+                    "at": 995.6333333327565
+                  },
+                  {
+                    "event": 576,
+                    "target": "object:742",
+                    "at": 998.7833333327536
+                  },
+                  {
+                    "event": 579,
+                    "target": "object:748",
+                    "at": 1009.666666666077
+                  }
+                ]
+              }
+            ]
+          },
+          "interrupted": {
+            "t": 65058,
+            "at": 1084.2999999993426,
+            "reason": "own-custody-or-cue-unavailable",
+            "offeredBefore": true
+          },
+          "resumption": {
+            "t": 65487,
+            "at": 1091.4499999993361,
+            "age": 9.39999999999145,
+            "delay": 7.149999999993497,
+            "longerThanActiveHorizon": false,
+            "heldReacquired": true,
+            "needReturned": false,
+            "base": {
+              "type": "sample",
+              "targetId": "object:744"
+            },
+            "candidate": {
+              "type": "sample",
+              "targetId": "object:744"
+            },
+            "gap": 0,
+            "naturalSelected": true,
+            "eligible": false,
+            "actualPaidSample": {
+              "event": 618,
+              "at": 1093.7166666660007,
+              "ingestion": "ingestion:70"
+            }
+          },
+          "lookalikeMenus": 0
+        }
+      ],
+      "gates": [],
+      "lookalikes": []
+    },
+    {
+      "summary": {
+        "seed": 74202,
+        "seconds": 1919.9999999985826,
+        "formed": 1,
+        "resumptions": 1,
+        "longResumptions": 0,
+        "careInterrupted": 1,
+        "naturalSelected": 0,
+        "naturalPaidSample": 0,
+        "lookalikeMenus": 0,
+        "eligible": 0,
+        "longEligible": 0,
+        "counts": {
+          "insufficient-goal-formation": 1,
+          "first-genuine-offer-after-interruption": 1
+        }
+      },
+      "formed": [
+        {
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:745",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "acquisitionEvent": 417,
+            "formedAt": 496.4666666665438,
+            "completedTick": 29788,
+            "originEvent": 402,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 199,
+                    "target": "object:729",
+                    "at": 269.0666666667506
+                  },
+                  {
+                    "event": 366,
+                    "target": "object:739",
+                    "at": 438.5166666665965
+                  },
+                  {
+                    "event": 394,
+                    "target": "object:729",
+                    "at": 472.14999999989925
+                  }
+                ]
+              }
+            ]
+          },
+          "formation": 29788,
+          "at": 496.4666666665438,
+          "originAt": 479.4499999998926,
+          "actualChoice": {
+            "type": "grasp",
+            "targetId": "object:745"
+          }
+        }
+      ],
+      "interruptions": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:745",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "acquisitionEvent": 417,
+            "formedAt": 496.4666666665438,
+            "completedTick": 29788,
+            "originEvent": 402,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 199,
+                    "target": "object:729",
+                    "at": 269.0666666667506
+                  },
+                  {
+                    "event": 366,
+                    "target": "object:739",
+                    "at": 438.5166666665965
+                  },
+                  {
+                    "event": 394,
+                    "target": "object:729",
+                    "at": 472.14999999989925
+                  }
+                ]
+              }
+            ]
+          },
+          "interrupted": {
+            "t": 29828,
+            "at": 497.13333333320986,
+            "reason": "ordinary-care-or-other-need",
+            "need": "food",
+            "action": {
+              "type": "sample",
+              "targetId": "object:744"
+            },
+            "offeredBefore": false
+          },
+          "resumption": {
+            "t": 30001,
+            "at": 500.0166666665406,
+            "age": 3.5499999999967713,
+            "delay": 2.883333333330711,
+            "longerThanActiveHorizon": false,
+            "heldReacquired": false,
+            "needReturned": false,
+            "base": {
+              "type": "grasp",
+              "targetId": "object:738"
+            },
+            "candidate": {
+              "type": "sample",
+              "targetId": "object:745"
+            },
+            "gap": 0.6864187186583877,
+            "naturalSelected": false,
+            "eligible": false,
+            "actualPaidSample": null
+          },
+          "lookalikeMenus": 0
+        }
+      ],
+      "gates": [],
+      "lookalikes": []
+    }
+  ],
+  "authority": false,
+  "interpretation": "natural custody + earlier own body evidence forms shadow goal hypothesis, no causal claim"
+}

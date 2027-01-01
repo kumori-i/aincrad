@@ -1,0 +1,33 @@
+{
+  "checks": 83,
+  "seed": 74202,
+  "seconds": 959.9999999994556,
+  "prefixFields": 37,
+  "prefixHash": "189de463f1e0f211d74fb5a0379aad5cda8c5708ff5c33a26660a4cfe49adf09",
+  "lastBodyHash": "3a59aa08f57d00c4456f9cee77b9940de4e0831254e4d0725f1acd4ecdb2924b",
+  "observations": 34,
+  "calibrations": 45,
+  "stats": {
+    "aster": {
+      "frames": 3840,
+      "calibrations": 23,
+      "observations": 15,
+      "classifications": 8,
+      "sourceHypotheses": 2,
+      "ownDelay": 35,
+      "witnesses": 50,
+      "scopeRejected": 0
+    },
+    "mira": {
+      "frames": 3840,
+      "calibrations": 22,
+      "observations": 19,
+      "classifications": 6,
+      "sourceHypotheses": 0,
+      "ownDelay": 19,
+      "witnesses": 61,
+      "scopeRejected": 0
+    }
+  },
+  "policyChanged": false
+}

@@ -1,0 +1,305 @@
+{
+  "checks": 467,
+  "results": [
+    {
+      "seed": 74201,
+      "arm": "on",
+      "seconds": 1919.9999999985826,
+      "evidence": 48,
+      "outcomes": {
+        "SWALLOWED": 48
+      },
+      "reasons": {
+        "no-own-request-menu": 32
+      },
+      "stats": {
+        "aster/digestion": {
+          "n": 15,
+          "positive": 15,
+          "contexts": {
+            "empty": {
+              "n": 1,
+              "success": 1
+            },
+            "settled": {
+              "n": 14,
+              "success": 14
+            }
+          },
+          "baselineBrier": 0.052300327286355155,
+          "selectedBrier": 0.052300327286355155,
+          "contextualBrier": 0.061559586545614414,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "aster/hunger": {
+          "n": 18,
+          "positive": 18,
+          "contexts": {
+            "content": {
+              "n": 8,
+              "success": 8
+            },
+            "peckish": {
+              "n": 4,
+              "success": 4
+            },
+            "hungry": {
+              "n": 6,
+              "success": 6
+            }
+          },
+          "baselineBrier": 0.04059661390748129,
+          "selectedBrier": 0.04059661390748129,
+          "contextualBrier": 0.08435862307886118,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "aster/occupied": {
+          "n": 22,
+          "positive": 22,
+          "contexts": {
+            "1": {
+              "n": 5,
+              "success": 5
+            },
+            "2": {
+              "n": 8,
+              "success": 8
+            },
+            "3": {
+              "n": 2,
+              "success": 2
+            },
+            "4": {
+              "n": 7,
+              "success": 7
+            }
+          },
+          "baselineBrier": 0.04551026069849104,
+          "selectedBrier": 0.04551026069849104,
+          "contextualBrier": 0.09185812919443871,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "mira/digestion": {
+          "n": 13,
+          "positive": 13,
+          "contexts": {
+            "empty": {
+              "n": 1,
+              "success": 1
+            },
+            "settled": {
+              "n": 12,
+              "success": 12
+            }
+          },
+          "baselineBrier": 0.05246191609964057,
+          "selectedBrier": 0.05246191609964057,
+          "contextualBrier": 0.06314567678340124,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "mira/hunger": {
+          "n": 14,
+          "positive": 14,
+          "contexts": {
+            "content": {
+              "n": 4,
+              "success": 4
+            },
+            "peckish": {
+              "n": 3,
+              "success": 3
+            },
+            "hungry": {
+              "n": 6,
+              "success": 6
+            },
+            "faint with hunger": {
+              "n": 1,
+              "success": 1
+            }
+          },
+          "baselineBrier": 0.043184909694664826,
+          "selectedBrier": 0.043184909694664826,
+          "contextualBrier": 0.11778709102688696,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "mira/occupied": {
+          "n": 17,
+          "positive": 17,
+          "contexts": {
+            "1": {
+              "n": 6,
+              "success": 6
+            },
+            "2": {
+              "n": 7,
+              "success": 7
+            },
+            "3": {
+              "n": 2,
+              "success": 2
+            },
+            "4": {
+              "n": 2,
+              "success": 2
+            }
+          },
+          "baselineBrier": 0.04254390622905687,
+          "selectedBrier": 0.04254390622905687,
+          "contextualBrier": 0.10361419567827132,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "seed": 74202,
+      "arm": "on",
+      "seconds": 1919.9999999985826,
+      "evidence": 42,
+      "outcomes": {
+        "SWALLOWED": 42
+      },
+      "reasons": {
+        "no-own-request-menu": 67
+      },
+      "stats": {
+        "aster/digestion": {
+          "n": 17,
+          "positive": 17,
+          "contexts": {
+            "settled": {
+              "n": 17,
+              "success": 17
+            }
+          },
+          "baselineBrier": 0.05050462777703675,
+          "selectedBrier": 0.05050462777703675,
+          "contextualBrier": 0.05050462777703675,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "aster/hunger": {
+          "n": 17,
+          "positive": 17,
+          "contexts": {
+            "content": {
+              "n": 16,
+              "success": 16
+            },
+            "peckish": {
+              "n": 1,
+              "success": 1
+            }
+          },
+          "baselineBrier": 0.05050462777703675,
+          "selectedBrier": 0.05050462777703675,
+          "contextualBrier": 0.06462227483586028,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "aster/occupied": {
+          "n": 21,
+          "positive": 21,
+          "contexts": {
+            "1": {
+              "n": 3,
+              "success": 3
+            },
+            "2": {
+              "n": 4,
+              "success": 4
+            },
+            "3": {
+              "n": 3,
+              "success": 3
+            },
+            "4": {
+              "n": 11,
+              "success": 11
+            }
+          },
+          "baselineBrier": 0.049485889152839274,
+          "selectedBrier": 0.049485889152839274,
+          "contextualBrier": 0.10002317547772092,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "mira/digestion": {
+          "n": 13,
+          "positive": 13,
+          "contexts": {
+            "settled": {
+              "n": 13,
+              "success": 13
+            }
+          },
+          "baselineBrier": 0.06004676870748301,
+          "selectedBrier": 0.06004676870748301,
+          "contextualBrier": 0.06004676870748301,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "mira/hunger": {
+          "n": 13,
+          "positive": 13,
+          "contexts": {
+            "content": {
+              "n": 13,
+              "success": 13
+            }
+          },
+          "baselineBrier": 0.06004676870748301,
+          "selectedBrier": 0.06004676870748301,
+          "contextualBrier": 0.06004676870748301,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        },
+        "mira/occupied": {
+          "n": 17,
+          "positive": 17,
+          "contexts": {
+            "1": {
+              "n": 4,
+              "success": 4
+            },
+            "2": {
+              "n": 4,
+              "success": 4
+            },
+            "3": {
+              "n": 5,
+              "success": 5
+            },
+            "4": {
+              "n": 4,
+              "success": 4
+            }
+          },
+          "baselineBrier": 0.056539032279578516,
+          "selectedBrier": 0.056539032279578516,
+          "contextualBrier": 0.11408496732026145,
+          "paired": 0,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    }
+  ]
+}

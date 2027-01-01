@@ -1,0 +1,1402 @@
+{
+  "study": "observational prospective need-specific capacity bottlenecks; no active action",
+  "results": [
+    {
+      "seed": 74201,
+      "seconds": 1919.9999999985826,
+      "counts": {
+        "body-not-matched": 290,
+        "capacity-not-full": 196,
+        "no-previously-inspected-optional-contact": 40,
+        "already-experienced-source-or-output-cue": 5,
+        "no-visible-local-unknown": 4,
+        "eligible": 6,
+        "not-confirmed-need-mismatch": 2
+      },
+      "gates": [
+        {
+          "actor": "aster",
+          "t": 51267,
+          "at": 854.4499999995516,
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "reason": "eligible",
+          "target": {
+            "id": "object:588",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]"
+          },
+          "release": {
+            "index": 3,
+            "action": {
+              "type": "release",
+              "targetId": "object:740"
+            },
+            "score": 4.19067880990915,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:588"
+            },
+            "score": 9.579234468284994,
+            "origin": null
+          },
+          "held": [
+            {
+              "id": "object:739",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:738",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:741",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:740",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 51583,
+          "at": 859.7166666662134,
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "reason": "eligible",
+          "target": {
+            "id": "object:742",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]"
+          },
+          "release": {
+            "index": 2,
+            "action": {
+              "type": "release",
+              "targetId": "object:739"
+            },
+            "score": 4.1882907609920945,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:742"
+            },
+            "score": 8.395415545906872,
+            "origin": null
+          },
+          "held": [
+            {
+              "id": "object:739",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:738",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:741",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:740",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 51786,
+          "at": 863.0999999995437,
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "reason": "eligible",
+          "target": {
+            "id": "object:742",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]"
+          },
+          "release": {
+            "index": 8,
+            "action": {
+              "type": "release",
+              "targetId": "object:739"
+            },
+            "score": 4.1228476034477355,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:742"
+            },
+            "score": 4.196105170249939,
+            "origin": null
+          },
+          "held": [
+            {
+              "id": "object:739",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 862.4833333328776,
+                  "recognitionEvent": 469,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:738",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 862.4833333328776,
+                  "recognitionEvent": 469,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:741",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 862.4833333328776,
+                  "recognitionEvent": 469,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:740",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:720",
+                  "at": 283.70000000007065,
+                  "recognitionEvent": 186,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 481.7833333332238,
+                  "recognitionEvent": 290,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:732",
+                  "at": 582.9499999997985,
+                  "recognitionEvent": 344,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:720",
+                  "at": 624.4333333330941,
+                  "recognitionEvent": 346,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:728",
+                  "at": 862.4833333328776,
+                  "recognitionEvent": 469,
+                  "effect": "water relief"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "t": 61191,
+          "at": 1019.8499999994011,
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "reason": "eligible",
+          "target": {
+            "id": "object:654",
+            "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]"
+          },
+          "release": {
+            "index": 8,
+            "action": {
+              "type": "release",
+              "targetId": "object:745"
+            },
+            "score": 4.155994436424225,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:654"
+            },
+            "score": 9.049521977081895,
+            "origin": null
+          },
+          "held": [
+            {
+              "id": "object:745",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:747",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:749",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:750",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "t": 68819,
+          "at": 1146.983333332619,
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "reason": "eligible",
+          "target": {
+            "id": "object:752",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]"
+          },
+          "release": {
+            "index": 3,
+            "action": {
+              "type": "release",
+              "targetId": "object:750"
+            },
+            "score": 4.1584102613385765,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:752"
+            },
+            "score": 9.534568219911307,
+            "origin": null
+          },
+          "held": [
+            {
+              "id": "object:745",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:747",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:750",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:749",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "t": 69380,
+          "at": 1156.3333333326104,
+          "body": {
+            "hunger": "hungry",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "reason": "eligible",
+          "target": {
+            "id": "object:751",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]"
+          },
+          "release": {
+            "index": 7,
+            "action": {
+              "type": "release",
+              "targetId": "object:747"
+            },
+            "score": 4.159096530498937,
+            "origin": null
+          },
+          "base": {
+            "action": {
+              "type": "strike",
+              "targetId": "object:751"
+            },
+            "score": 8.861295322421938,
+            "origin": null
+          },
+          "held": [
+            {
+              "id": "object:745",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:747",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:750",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            },
+            {
+              "id": "object:749",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "evidence": [
+                {
+                  "target": "object:722",
+                  "at": 344.0666666666824,
+                  "recognitionEvent": 240,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 408.79999999995687,
+                  "recognitionEvent": 287,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 451.9999999999176,
+                  "recognitionEvent": 309,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 610.0166666664405,
+                  "recognitionEvent": 381,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:734",
+                  "at": 637.8999999997485,
+                  "recognitionEvent": 402,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:724",
+                  "at": 734.5499999996606,
+                  "recognitionEvent": 422,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:725",
+                  "at": 798.3833333329359,
+                  "recognitionEvent": 479,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:737",
+                  "at": 829.6166666662408,
+                  "recognitionEvent": 489,
+                  "effect": "water relief"
+                },
+                {
+                  "target": "object:733",
+                  "at": 939.6166666661408,
+                  "recognitionEvent": 532,
+                  "effect": "water relief"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74202,
+      "seconds": 1919.9999999985826,
+      "counts": {
+        "body-not-matched": 564
+      },
+      "gates": []
+    }
+  ]
+}

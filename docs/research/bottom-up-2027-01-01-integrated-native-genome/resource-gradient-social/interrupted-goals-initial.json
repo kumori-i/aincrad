@@ -1,0 +1,447 @@
+{
+  "out": [
+    {
+      "summary": {
+        "seed": 74196,
+        "seconds": 960,
+        "formed": 1,
+        "resumptions": 1,
+        "longResumptions": 0,
+        "careInterrupted": 0,
+        "naturalSelected": 1,
+        "naturalPaidSample": 1,
+        "lookalikeMenus": 0,
+        "eligible": 0,
+        "longEligible": 0,
+        "counts": {
+          "insufficient-goal-formation": 1,
+          "first-genuine-offer-after-interruption": 1
+        }
+      },
+      "formed": [
+        {
+          "goal": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:746",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "acquisitionEvent": 410,
+            "formedAt": 491.3499999998818,
+            "completedTick": 29481,
+            "originEvent": 368,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 144,
+                    "target": "object:727",
+                    "at": 199.31666666671742
+                  },
+                  {
+                    "event": 189,
+                    "target": "object:727",
+                    "at": 258.0333333334273
+                  },
+                  {
+                    "event": 240,
+                    "target": "object:738",
+                    "at": 305.8833333333838
+                  },
+                  {
+                    "event": 243,
+                    "target": "object:727",
+                    "at": 309.3500000000473
+                  },
+                  {
+                    "event": 249,
+                    "target": "object:727",
+                    "at": 312.7666666667109
+                  },
+                  {
+                    "event": 253,
+                    "target": "object:727",
+                    "at": 316.15000000004113
+                  },
+                  {
+                    "event": 257,
+                    "target": "object:727",
+                    "at": 319.5000000000381
+                  },
+                  {
+                    "event": 288,
+                    "target": "object:738",
+                    "at": 355.3500000000055
+                  },
+                  {
+                    "event": 319,
+                    "target": "object:741",
+                    "at": 398.6833333332994
+                  },
+                  {
+                    "event": 327,
+                    "target": "object:738",
+                    "at": 405.016666666627
+                  },
+                  {
+                    "event": 331,
+                    "target": "object:738",
+                    "at": 408.1333333332908
+                  },
+                  {
+                    "event": 334,
+                    "target": "object:738",
+                    "at": 411.233333333288
+                  },
+                  {
+                    "event": 338,
+                    "target": "object:738",
+                    "at": 414.29999999995186
+                  },
+                  {
+                    "event": 351,
+                    "target": "object:744",
+                    "at": 425.149999999942
+                  },
+                  {
+                    "event": 385,
+                    "target": "object:735",
+                    "at": 463.9166666665734
+                  },
+                  {
+                    "event": 394,
+                    "target": "object:744",
+                    "at": 475.3999999998963
+                  }
+                ]
+              }
+            ]
+          },
+          "formation": 29481,
+          "at": 491.3499999998818,
+          "originAt": 443.73333333325843,
+          "actualChoice": {
+            "type": "grasp",
+            "targetId": "object:746"
+          }
+        }
+      ],
+      "interruptions": [
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "goal": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:746",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "acquisitionEvent": 410,
+            "formedAt": 491.3499999998818,
+            "completedTick": 29481,
+            "originEvent": 368,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 144,
+                    "target": "object:727",
+                    "at": 199.31666666671742
+                  },
+                  {
+                    "event": 189,
+                    "target": "object:727",
+                    "at": 258.0333333334273
+                  },
+                  {
+                    "event": 240,
+                    "target": "object:738",
+                    "at": 305.8833333333838
+                  },
+                  {
+                    "event": 243,
+                    "target": "object:727",
+                    "at": 309.3500000000473
+                  },
+                  {
+                    "event": 249,
+                    "target": "object:727",
+                    "at": 312.7666666667109
+                  },
+                  {
+                    "event": 253,
+                    "target": "object:727",
+                    "at": 316.15000000004113
+                  },
+                  {
+                    "event": 257,
+                    "target": "object:727",
+                    "at": 319.5000000000381
+                  },
+                  {
+                    "event": 288,
+                    "target": "object:738",
+                    "at": 355.3500000000055
+                  },
+                  {
+                    "event": 319,
+                    "target": "object:741",
+                    "at": 398.6833333332994
+                  },
+                  {
+                    "event": 327,
+                    "target": "object:738",
+                    "at": 405.016666666627
+                  },
+                  {
+                    "event": 331,
+                    "target": "object:738",
+                    "at": 408.1333333332908
+                  },
+                  {
+                    "event": 334,
+                    "target": "object:738",
+                    "at": 411.233333333288
+                  },
+                  {
+                    "event": 338,
+                    "target": "object:738",
+                    "at": 414.29999999995186
+                  },
+                  {
+                    "event": 351,
+                    "target": "object:744",
+                    "at": 425.149999999942
+                  },
+                  {
+                    "event": 385,
+                    "target": "object:735",
+                    "at": 463.9166666665734
+                  },
+                  {
+                    "event": 394,
+                    "target": "object:744",
+                    "at": 475.3999999998963
+                  }
+                ]
+              }
+            ]
+          },
+          "interrupted": {
+            "t": 29624,
+            "at": 493.73333333321295,
+            "reason": "own-custody-or-cue-unavailable",
+            "offeredBefore": true
+          },
+          "resumption": {
+            "t": 30576,
+            "at": 509.5999999998652,
+            "age": 18.2499999999834,
+            "delay": 15.866666666652236,
+            "longerThanActiveHorizon": false,
+            "heldReacquired": true,
+            "needReturned": false,
+            "base": {
+              "type": "sample",
+              "targetId": "object:746"
+            },
+            "candidate": {
+              "type": "sample",
+              "targetId": "object:746"
+            },
+            "gap": 0,
+            "naturalSelected": true,
+            "eligible": false,
+            "actualPaidSample": {
+              "event": 431,
+              "at": 511.74999999986323,
+              "ingestion": "ingestion:104"
+            }
+          },
+          "lookalikeMenus": 0
+        }
+      ],
+      "gates": [],
+      "lookalikes": []
+    },
+    {
+      "summary": {
+        "seed": 74197,
+        "seconds": 960,
+        "formed": 1,
+        "resumptions": 1,
+        "longResumptions": 0,
+        "careInterrupted": 1,
+        "naturalSelected": 0,
+        "naturalPaidSample": 0,
+        "lookalikeMenus": 0,
+        "eligible": 0,
+        "longEligible": 0,
+        "counts": {
+          "insufficient-goal-formation": 2,
+          "first-genuine-offer-after-interruption": 1
+        }
+      },
+      "formed": [
+        {
+          "goal": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:749",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "acquisitionEvent": 473,
+            "formedAt": 536.3333333331742,
+            "completedTick": 32180,
+            "originEvent": 468,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 255,
+                    "target": "object:736",
+                    "at": 317.9500000000395
+                  },
+                  {
+                    "event": 355,
+                    "target": "object:741",
+                    "at": 424.9833333332755
+                  },
+                  {
+                    "event": 375,
+                    "target": "object:742",
+                    "at": 440.66666666659455
+                  },
+                  {
+                    "event": 409,
+                    "target": "object:743",
+                    "at": 471.0999999999002
+                  },
+                  {
+                    "event": 458,
+                    "target": "object:736",
+                    "at": 523.4166666665193
+                  }
+                ]
+              }
+            ]
+          },
+          "formation": 32180,
+          "at": 536.3333333331742,
+          "originAt": 531.7666666665117,
+          "actualChoice": {
+            "type": "grasp",
+            "targetId": "object:749"
+          }
+        }
+      ],
+      "interruptions": [
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "goal": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:749",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "acquisitionEvent": 473,
+            "formedAt": 536.3333333331742,
+            "completedTick": 32180,
+            "originEvent": 468,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 255,
+                    "target": "object:736",
+                    "at": 317.9500000000395
+                  },
+                  {
+                    "event": 355,
+                    "target": "object:741",
+                    "at": 424.9833333332755
+                  },
+                  {
+                    "event": 375,
+                    "target": "object:742",
+                    "at": 440.66666666659455
+                  },
+                  {
+                    "event": 409,
+                    "target": "object:743",
+                    "at": 471.0999999999002
+                  },
+                  {
+                    "event": 458,
+                    "target": "object:736",
+                    "at": 523.4166666665193
+                  }
+                ]
+              }
+            ]
+          },
+          "interrupted": {
+            "t": 32220,
+            "at": 536.9999999998403,
+            "reason": "ordinary-care-or-other-need",
+            "need": "food",
+            "action": {
+              "type": "sample",
+              "targetId": "object:748"
+            },
+            "offeredBefore": false
+          },
+          "resumption": {
+            "t": 32389,
+            "at": 539.8166666665044,
+            "age": 3.4833333333301653,
+            "delay": 2.816666666664105,
+            "longerThanActiveHorizon": false,
+            "heldReacquired": false,
+            "needReturned": false,
+            "base": {
+              "type": "pull",
+              "targetId": "object:748"
+            },
+            "candidate": {
+              "type": "sample",
+              "targetId": "object:749"
+            },
+            "gap": 1.447843807283789,
+            "naturalSelected": false,
+            "eligible": false,
+            "actualPaidSample": null
+          },
+          "lookalikeMenus": 0
+        }
+      ],
+      "gates": [],
+      "lookalikes": []
+    }
+  ],
+  "authority": false,
+  "interpretation": "natural custody + earlier own body evidence forms shadow goal hypothesis, no causal claim"
+}

@@ -1,0 +1,141 @@
+{
+  "sha256": "5035c7ee76054c188868e512e95a5a7947e3443d40ccbc07982a411f8101f195",
+  "checks": 7517,
+  "out": [
+    {
+      "stats": {
+        "seed": 74196,
+        "arm": "on",
+        "seconds": 960,
+        "oldObservations": 33,
+        "oldCalibrations": 48,
+        "oldMatches": 0,
+        "newCalibrations": 48,
+        "counts": {
+          "insufficient-own-contrast": 15,
+          "tentative-own-pose-match": 18
+        },
+        "classified": 18,
+        "correct": 18,
+        "wrong": 0,
+        "uncertain": 0,
+        "bodyMatches": 9,
+        "bodyCorrect": 9,
+        "bodyWrong": 0,
+        "bodyUncertain": 0,
+        "bodySourceHypotheses": 0,
+        "sourceCorrect": 0,
+        "sourceWrong": 0,
+        "sourceUncertain": 0,
+        "correctSourceWithoutOwnBenefit": 0,
+        "coverageQualified": 0,
+        "coverageCorrect": 0,
+        "coverageWrong": 0,
+        "actualLive": false
+      },
+      "forecastHash": "60fc7c44ef2f8f0ef6c013c99982b51b6dc4d6a4ca40a103ef87963910a0c7fd"
+    },
+    {
+      "stats": {
+        "seed": 74197,
+        "arm": "on",
+        "seconds": 960,
+        "oldObservations": 46,
+        "oldCalibrations": 53,
+        "oldMatches": 0,
+        "newCalibrations": 53,
+        "counts": {
+          "insufficient-own-contrast": 18,
+          "tentative-own-pose-match": 26,
+          "ambiguous-or-low-match": 2
+        },
+        "classified": 26,
+        "correct": 24,
+        "wrong": 0,
+        "uncertain": 2,
+        "bodyMatches": 11,
+        "bodyCorrect": 10,
+        "bodyWrong": 0,
+        "bodyUncertain": 1,
+        "bodySourceHypotheses": 1,
+        "sourceCorrect": 1,
+        "sourceWrong": 0,
+        "sourceUncertain": 0,
+        "correctSourceWithoutOwnBenefit": 0,
+        "coverageQualified": 1,
+        "coverageCorrect": 1,
+        "coverageWrong": 0,
+        "actualLive": false
+      },
+      "forecastHash": "0add5adcbed781a6892dd6fb993b72d2ec1a5b5ccafc4b222696c0d3a0e885b9"
+    },
+    {
+      "stats": {
+        "seed": 74200,
+        "arm": "shadow",
+        "seconds": 960,
+        "oldObservations": 70,
+        "oldCalibrations": 67,
+        "oldMatches": 0,
+        "newCalibrations": 67,
+        "counts": {
+          "insufficient-own-contrast": 17,
+          "tentative-own-pose-match": 46,
+          "ambiguous-or-low-match": 7
+        },
+        "classified": 46,
+        "correct": 46,
+        "wrong": 0,
+        "uncertain": 0,
+        "bodyMatches": 28,
+        "bodyCorrect": 28,
+        "bodyWrong": 0,
+        "bodyUncertain": 0,
+        "bodySourceHypotheses": 1,
+        "sourceCorrect": 1,
+        "sourceWrong": 0,
+        "sourceUncertain": 0,
+        "correctSourceWithoutOwnBenefit": 0,
+        "coverageQualified": 1,
+        "coverageCorrect": 1,
+        "coverageWrong": 0,
+        "actualLive": false
+      },
+      "forecastHash": "e1baa307b69bfeec3bd2442fe6bb1d0b140a2aa1821202635940f372e8c126ea"
+    },
+    {
+      "stats": {
+        "seed": 74200,
+        "arm": "active",
+        "seconds": 960,
+        "oldObservations": 65,
+        "oldCalibrations": 68,
+        "oldMatches": 0,
+        "newCalibrations": 68,
+        "counts": {
+          "insufficient-own-contrast": 17,
+          "tentative-own-pose-match": 45,
+          "ambiguous-or-low-match": 3
+        },
+        "classified": 45,
+        "correct": 45,
+        "wrong": 0,
+        "uncertain": 0,
+        "bodyMatches": 28,
+        "bodyCorrect": 28,
+        "bodyWrong": 0,
+        "bodyUncertain": 0,
+        "bodySourceHypotheses": 1,
+        "sourceCorrect": 1,
+        "sourceWrong": 0,
+        "sourceUncertain": 0,
+        "correctSourceWithoutOwnBenefit": 0,
+        "coverageQualified": 1,
+        "coverageCorrect": 1,
+        "coverageWrong": 0,
+        "actualLive": false
+      },
+      "forecastHash": "13973ba095fb0e49d039b4ad2304bf79993e773039492dc59c64e3df288f4530"
+    }
+  ]
+}

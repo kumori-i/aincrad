@@ -84,3 +84,5 @@ export {composeStatePrerequisites,STATE_PREREQUISITE_RULES} from './experimental
 export {createOwnOutputContinuity,OUTPUT_CONTINUITY_RULES} from './experimental/own-output-continuity.mjs';
 export {deriveOwnOutputRelevance} from './experimental/derive-output-relevance.mjs';
 export {formLearnedOutputGoal,queryLearnedOutputGoal,LEARNED_OUTPUT_GOAL_RULES} from './experimental/learned-output-goal.mjs';
+
+export {createOwnPoseContrast,OWN_POSE_CONTRAST_RULES} from './experimental/own-pose-contrast.mjs';

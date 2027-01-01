@@ -1,0 +1,1673 @@
+{
+  "checks": 4898,
+  "out": [
+    {
+      "stats": {
+        "seed": 74201,
+        "arm": "on",
+        "seconds": 1919.9999999985826,
+        "oldObservations": 11,
+        "oldCalibrations": 45,
+        "oldMatches": 0,
+        "newCalibrations": 45,
+        "counts": {
+          "insufficient-own-contrast": 11
+        },
+        "classified": 0,
+        "correct": 0,
+        "wrong": 0,
+        "uncertain": 0,
+        "bodyMatches": 0,
+        "bodyCorrect": 0,
+        "bodyWrong": 0,
+        "bodyUncertain": 0,
+        "bodySourceHypotheses": 0,
+        "sourceCorrect": 0,
+        "sourceWrong": 0,
+        "sourceUncertain": 0,
+        "correctSourceWithoutOwnBenefit": 0,
+        "coverageQualified": 0,
+        "coverageCorrect": 0,
+        "coverageWrong": 0,
+        "actualLive": false
+      },
+      "forecastHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "forecasts": []
+    },
+    {
+      "stats": {
+        "seed": 74202,
+        "arm": "on",
+        "seconds": 1919.9999999985826,
+        "oldObservations": 41,
+        "oldCalibrations": 74,
+        "oldMatches": 0,
+        "newCalibrations": 74,
+        "counts": {
+          "insufficient-own-contrast": 20,
+          "tentative-own-pose-match": 20,
+          "ambiguous-or-low-match": 1
+        },
+        "classified": 20,
+        "correct": 20,
+        "wrong": 0,
+        "uncertain": 0,
+        "bodyMatches": 8,
+        "bodyCorrect": 8,
+        "bodyWrong": 0,
+        "bodyUncertain": 0,
+        "bodySourceHypotheses": 3,
+        "sourceCorrect": 1,
+        "sourceWrong": 2,
+        "sourceUncertain": 0,
+        "correctSourceWithoutOwnBenefit": 0,
+        "coverageQualified": 2,
+        "coverageCorrect": 1,
+        "coverageWrong": 1,
+        "actualLive": false
+      },
+      "forecastHash": "05d67e47ec8f5041db76ce8872df62d5cd4fba770f03265dce85733ed9b8e56c",
+      "forecasts": [
+        {
+          "t": 16800,
+          "at": 280.000000000074,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 1,
+            "margin": 0.7843920283199768,
+            "ownIdentity": "contact:9",
+            "ownAt": 10.000000000000076,
+            "ownExamples": 8,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 2,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:200",
+            "at": 279.9666666667407
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 17445,
+          "at": 290.75000000006423,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999952758326726,
+            "margin": 0.7885276839305884,
+            "ownIdentity": "ingestion:ingestion:6",
+            "ownAt": 188.75000000004235,
+            "ownExamples": 2,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 2,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:16",
+            "at": 290.75000000006423
+          },
+          "hypothesis": {
+            "reason": "tentative-visible-source",
+            "category": "bodilyRelief",
+            "low": 29.234166666668735,
+            "high": 49.415833333371545,
+            "sources": [
+              {
+                "source": "object:726",
+                "low": 45.48333333336953,
+                "high": 45.48333333336953,
+                "median": 45.48333333336953
+              },
+              {
+                "source": "object:729",
+                "low": 33.16666666667075,
+                "high": 33.16666666667075,
+                "median": 33.16666666667075
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:732",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:8",
+                "at": 257.58333333342773
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": {
+            "ground": {
+              "target": "object:732",
+              "sampledAt": 257.58333333342773,
+              "effect": "sustained",
+              "recognizedAt": 290.75000000006423,
+              "event": 184,
+              "ingestionId": "ingestion:16"
+            },
+            "correct": true,
+            "exactReceiptTick": 15455,
+            "observerClockOffset": 0,
+            "priorOwnBenefit": true,
+            "priorOwnAdverse": false,
+            "sampledPeerCoverage": {
+              "expected": 81,
+              "visible": 81,
+              "complete": true
+            }
+          }
+        },
+        {
+          "t": 19980,
+          "at": 333.0000000000258,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999937953541922,
+            "margin": 0.7924806236354959,
+            "ownIdentity": "ingestion:ingestion:24",
+            "ownAt": 327.7500000000306,
+            "ownExamples": 4,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 4,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:2",
+            "at": 332.7666666666927
+          },
+          "hypothesis": {
+            "reason": "tentative-visible-source",
+            "category": "bodilyRelief",
+            "low": 28.618333333341553,
+            "high": 50.031666666698726,
+            "sources": [
+              {
+                "source": "object:726",
+                "low": 45.48333333336953,
+                "high": 45.48333333336953,
+                "median": 45.48333333336953
+              },
+              {
+                "source": "object:729",
+                "low": 33.16666666667075,
+                "high": 33.16666666667075,
+                "median": 33.16666666667075
+              },
+              {
+                "source": "object:733",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:727",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:732",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:9",
+                "at": 293.8500000000614
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": {
+            "ground": {
+              "target": "object:718",
+              "sampledAt": 58.58333333333129,
+              "effect": "water relief",
+              "recognizedAt": 332.7666666666927,
+              "event": 45,
+              "ingestionId": "ingestion:2"
+            },
+            "correct": false,
+            "exactReceiptTick": null,
+            "observerClockOffset": 235.26666666673012,
+            "priorOwnBenefit": true,
+            "priorOwnAdverse": false,
+            "sampledPeerCoverage": {
+              "expected": 86,
+              "visible": 86,
+              "complete": true
+            }
+          }
+        },
+        {
+          "t": 20505,
+          "at": 341.75000000001785,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999497989694148,
+            "margin": 0.7982861788639131,
+            "ownIdentity": "contact:5",
+            "ownAt": 6.499999999999982,
+            "ownExamples": 8,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 2,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:267",
+            "at": 341.61666666668464
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 21495,
+          "at": 358.25000000000284,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999968876852449,
+            "margin": 0.7949249717796449,
+            "ownIdentity": "ingestion:ingestion:2",
+            "ownAt": 333.0000000000258,
+            "ownExamples": 2,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 2,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:35",
+            "at": 358.0333333333364
+          },
+          "hypothesis": {
+            "reason": "ambiguous-visible-sources",
+            "category": "bodilyRelief",
+            "low": 17.799166666636605,
+            "high": 289.5508333333613,
+            "sources": [
+              {
+                "source": "object:732",
+                "low": 33.1666666666365,
+                "high": 33.1666666666365,
+                "median": 33.1666666666365
+              },
+              {
+                "source": "object:718",
+                "low": 274.1833333333614,
+                "high": 274.1833333333614,
+                "median": 274.1833333333614
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:722",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:2",
+                "at": 72.46666666666384
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:719",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:3",
+                "at": 111.3333333333283
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:4",
+                "at": 143.06666666667266
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:5",
+                "at": 193.80000000004637
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:720",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:6",
+                "at": 229.20000000007454
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:729",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:7",
+                "at": 235.90000000007987
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:8",
+                "at": 244.53333333342007
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:9",
+                "at": 248.1666666667563
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:10",
+                "at": 251.7333333334258
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:11",
+                "at": 255.26666666676195
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:12",
+                "at": 264.03333333342187
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:729",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:13",
+                "at": 273.2000000000802
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:14",
+                "at": 282.200000000072
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:719",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:15",
+                "at": 309.20000000004745
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:16",
+                "at": 312.53333333337775
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:17",
+                "at": 330.4333333333615
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": null
+        },
+        {
+          "t": 21780,
+          "at": 362.9999999999985,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999939692016055,
+            "margin": 0.7889165341266845,
+            "ownIdentity": "ingestion:ingestion:6",
+            "ownAt": 188.75000000004235,
+            "ownExamples": 5,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 5,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:4",
+            "at": 362.7666666666654
+          },
+          "hypothesis": {
+            "reason": "no-visible-source",
+            "category": "bodilyRelief",
+            "low": 28.618333333341553,
+            "high": 50.031666666698726,
+            "sources": [
+              {
+                "source": "object:726",
+                "low": 45.48333333336953,
+                "high": 45.48333333336953,
+                "median": 45.48333333336953
+              },
+              {
+                "source": "object:729",
+                "low": 33.16666666667075,
+                "high": 33.16666666667075,
+                "median": 33.16666666667075
+              },
+              {
+                "source": "object:733",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:727",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              }
+            ],
+            "candidates": [],
+            "guaranteed": false
+          },
+          "sourceValidation": null
+        },
+        {
+          "t": 22560,
+          "at": 375.9999999999867,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999988989286737,
+            "margin": 0.7939376145583549,
+            "ownIdentity": "ingestion:ingestion:2",
+            "ownAt": 333.0000000000258,
+            "ownExamples": 3,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 3,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:39",
+            "at": 375.91666666665344
+          },
+          "hypothesis": {
+            "reason": "ambiguous-visible-sources",
+            "category": "bodilyRelief",
+            "low": 6.164999999969563,
+            "high": 301.18500000002837,
+            "sources": [
+              {
+                "source": "object:732",
+                "low": 33.1666666666365,
+                "high": 33.1666666666365,
+                "median": 33.1666666666365
+              },
+              {
+                "source": "object:718",
+                "low": 274.1833333333614,
+                "high": 274.1833333333614,
+                "median": 274.1833333333614
+              },
+              {
+                "source": "object:723",
+                "low": 270.0166666666694,
+                "high": 270.0166666666694,
+                "median": 270.0166666666694
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:719",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:3",
+                "at": 111.3333333333283
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:4",
+                "at": 143.06666666667266
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:5",
+                "at": 193.80000000004637
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:720",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:6",
+                "at": 229.20000000007454
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:729",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:7",
+                "at": 235.90000000007987
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:8",
+                "at": 244.53333333342007
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:9",
+                "at": 248.1666666667563
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:10",
+                "at": 251.7333333334258
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:726",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:11",
+                "at": 255.26666666676195
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:12",
+                "at": 264.03333333342187
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:729",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:13",
+                "at": 273.2000000000802
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:14",
+                "at": 282.200000000072
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:719",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:15",
+                "at": 309.20000000004745
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:16",
+                "at": 312.53333333337775
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:17",
+                "at": 330.4333333333615
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:21",
+                "at": 360.20000000000107
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:23",
+                "at": 363.43333333333146
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:25",
+                "at": 366.63333333332855
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:733",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:26",
+                "at": 369.83333333332564
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": null
+        },
+        {
+          "t": 24150,
+          "at": 402.4999999999626,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999712032507387,
+            "margin": 0.7959270595578795,
+            "ownIdentity": "contact:5",
+            "ownAt": 6.499999999999982,
+            "ownExamples": 8,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 3,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:317",
+            "at": 402.2999999999628
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 24540,
+          "at": 408.9999999999567,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999966686404108,
+            "margin": 0.7914102439098207,
+            "ownIdentity": "ingestion:ingestion:39",
+            "ownAt": 375.9999999999867,
+            "ownExamples": 6,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 6,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:23",
+            "at": 408.79999999995687
+          },
+          "hypothesis": {
+            "reason": "ambiguous-visible-sources",
+            "category": "bodilyRelief",
+            "low": 28.618333333341553,
+            "high": 274.5649999999827,
+            "sources": [
+              {
+                "source": "object:726",
+                "low": 45.48333333336953,
+                "high": 45.48333333336953,
+                "median": 45.48333333336953
+              },
+              {
+                "source": "object:729",
+                "low": 33.16666666667075,
+                "high": 33.16666666667075,
+                "median": 33.16666666667075
+              },
+              {
+                "source": "object:733",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:727",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:719",
+                "low": 270.0166666666535,
+                "high": 270.0166666666535,
+                "median": 270.0166666666535
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:725",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:3",
+                "at": 140.6166666666707
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:728",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:4",
+                "at": 163.15000000002198
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:725",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:5",
+                "at": 178.0833333333672
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:728",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:6",
+                "at": 200.45000000005166
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:730",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:7",
+                "at": 218.11666666673239
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:732",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:8",
+                "at": 257.58333333342773
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:732",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:9",
+                "at": 293.8500000000614
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:740",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:12",
+                "at": 352.4166666666748
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:737",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:15",
+                "at": 363.3166666666649
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:730",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:17",
+                "at": 370.31666666665853
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": null
+        },
+        {
+          "t": 26670,
+          "at": 444.4999999999244,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.999998985392887,
+            "margin": 0.7898699180519646,
+            "ownIdentity": "contact:243",
+            "ownAt": 315.5000000000417,
+            "ownExamples": 11,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 6,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:327",
+            "at": 444.2999999999246
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 27540,
+          "at": 458.9999999999112,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999947855476596,
+            "margin": 0.7886792453646693,
+            "ownIdentity": "ingestion:ingestion:6",
+            "ownAt": 188.75000000004235,
+            "ownExamples": 6,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 6,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:33",
+            "at": 458.9999999999112
+          },
+          "hypothesis": {
+            "reason": "ambiguous-visible-sources",
+            "category": "bodilyRelief",
+            "low": 28.618333333307305,
+            "high": 274.5649999999827,
+            "sources": [
+              {
+                "source": "object:726",
+                "low": 45.48333333336953,
+                "high": 45.48333333336953,
+                "median": 45.48333333336953
+              },
+              {
+                "source": "object:729",
+                "low": 33.16666666667075,
+                "high": 33.16666666667075,
+                "median": 33.16666666667075
+              },
+              {
+                "source": "object:733",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:727",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:719",
+                "low": 270.0166666666535,
+                "high": 270.0166666666535,
+                "median": 270.0166666666535
+              },
+              {
+                "source": "object:739",
+                "low": 33.1666666666365,
+                "high": 33.1666666666365,
+                "median": 33.1666666666365
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:728",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:6",
+                "at": 200.45000000005166
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:730",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:7",
+                "at": 218.11666666673239
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:732",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:8",
+                "at": 257.58333333342773
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:732",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:9",
+                "at": 293.8500000000614
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:740",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:12",
+                "at": 352.4166666666748
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:737",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:15",
+                "at": 363.3166666666649
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:730",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:17",
+                "at": 370.31666666665853
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:740",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:21",
+                "at": 389.08333333330813
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:737",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "identity": "witness:26",
+                "at": 414.0166666666188
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:724",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "identity": "witness:27",
+                "at": 425.81666666660806
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "mira",
+                "sourceTarget": "object:723",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:28",
+                "at": 429.18333333327166
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": null
+        },
+        {
+          "t": 27615,
+          "at": 460.2499999999101,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999902567407646,
+            "margin": 0.7983282649913779,
+            "ownIdentity": "contact:327",
+            "ownAt": 444.4999999999244,
+            "ownExamples": 9,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 5,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:383",
+            "at": 460.08333333324356
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 28770,
+          "at": 479.49999999989257,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999968041881623,
+            "margin": 0.7964877331872356,
+            "ownIdentity": "contact:327",
+            "ownAt": 444.4999999999244,
+            "ownExamples": 9,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 5,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:402",
+            "at": 479.4499999998926
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 57225,
+          "at": 953.7499999994612,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999997123943234,
+            "margin": 0.7807499291853658,
+            "ownIdentity": "contact:621",
+            "ownAt": 942.2499999994717,
+            "ownExamples": 14,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 9,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:616",
+            "at": 953.7166666661279
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 69255,
+          "at": 1154.249999999279,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999999517447536,
+            "margin": 0.7803077033600838,
+            "ownIdentity": "contact:621",
+            "ownAt": 942.2499999994717,
+            "ownExamples": 14,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 11,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:716",
+            "at": 1154.0333333326125
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 69510,
+          "at": 1158.4999999992751,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999999497398284,
+            "margin": 0.7826798547009598,
+            "ownIdentity": "contact:616",
+            "ownAt": 953.7499999994612,
+            "ownExamples": 13,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 12,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:753",
+            "at": 1158.316666665942
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 79380,
+          "at": 1322.9999999991255,
+          "actor": "aster",
+          "peer": "mira",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999999930490406,
+            "margin": 0.7809492500096216,
+            "ownIdentity": "contact:753",
+            "ownAt": 1158.4999999992751,
+            "ownExamples": 17,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 13,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:804",
+            "at": 1322.8499999991257
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 79725,
+          "at": 1328.7499999991203,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999997721985622,
+            "margin": 0.7852807854445079,
+            "ownIdentity": "contact:404",
+            "ownAt": 585.7499999997959,
+            "ownExamples": 16,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 14,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:841",
+            "at": 1328.5666666657871
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        },
+        {
+          "t": 79740,
+          "at": 1328.99999999912,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "bodilyRelief",
+            "similarity": 0.9999993980843163,
+            "margin": 0.7851319161007277,
+            "ownIdentity": "ingestion:ingestion:79",
+            "ownAt": 989.9999999994283,
+            "ownExamples": 14,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 14,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "bodilyRelief",
+            "event": "ingestion:ingestion:144",
+            "at": 1328.9833333324534
+          },
+          "hypothesis": {
+            "reason": "tentative-visible-source",
+            "category": "bodilyRelief",
+            "low": 21.560833333313724,
+            "high": 285.7891666666842,
+            "sources": [
+              {
+                "source": "object:732",
+                "low": 33.1666666666365,
+                "high": 33.1666666666365,
+                "median": 33.1666666666365
+              },
+              {
+                "source": "object:718",
+                "low": 274.1833333333614,
+                "high": 274.1833333333614,
+                "median": 274.1833333333614
+              },
+              {
+                "source": "object:723",
+                "low": 270.0166666666694,
+                "high": 270.0166666666694,
+                "median": 270.0166666666694
+              },
+              {
+                "source": "object:737",
+                "low": 45.48333333329197,
+                "high": 45.48333333329197,
+                "median": 45.48333333329197
+              },
+              {
+                "source": "object:724",
+                "low": 33.1666666666365,
+                "high": 198.94999999981906,
+                "median": 116.05833333322778
+              },
+              {
+                "source": "object:743",
+                "low": 33.1666666666365,
+                "high": 198.94999999981906,
+                "median": 116.05833333322778
+              },
+              {
+                "source": "object:730",
+                "low": 270.01666666648566,
+                "high": 270.01666666648566,
+                "median": 270.01666666648566
+              },
+              {
+                "source": "object:735",
+                "low": 33.1666666666365,
+                "high": 198.94999999981906,
+                "median": 116.05833333322778
+              },
+              {
+                "source": "object:746",
+                "low": 33.1666666666365,
+                "high": 198.94999999981906,
+                "median": 116.05833333322778
+              },
+              {
+                "source": "object:748",
+                "low": 33.1666666666365,
+                "high": 198.94999999981906,
+                "median": 116.05833333322778
+              },
+              {
+                "source": "object:752",
+                "low": 33.1666666666365,
+                "high": 198.94999999981917,
+                "median": 116.05833333322784
+              },
+              {
+                "source": "object:757",
+                "low": 33.1666666666365,
+                "high": 33.1666666666365,
+                "median": 33.1666666666365
+              },
+              {
+                "source": "object:758",
+                "low": 33.1666666666365,
+                "high": 33.1666666666365,
+                "median": 33.1666666666365
+              }
+            ],
+            "candidates": [
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:753",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "identity": "witness:66",
+                "at": 1154.3333333326123
+              }
+            ],
+            "guaranteed": false
+          },
+          "sourceValidation": {
+            "ground": {
+              "target": "object:756",
+              "sampledAt": 1130.0333333326344,
+              "effect": "sustained",
+              "recognizedAt": 1328.9833333324534,
+              "event": 729,
+              "ingestionId": "ingestion:144"
+            },
+            "correct": false,
+            "exactReceiptTick": null,
+            "observerClockOffset": 24.2999999999779,
+            "priorOwnBenefit": false,
+            "priorOwnAdverse": false,
+            "sampledPeerCoverage": {
+              "expected": 1057,
+              "visible": 168,
+              "complete": false
+            }
+          }
+        },
+        {
+          "t": 85680,
+          "at": 1427.99999999903,
+          "actor": "mira",
+          "peer": "aster",
+          "prediction": {
+            "reason": "tentative-own-pose-match",
+            "category": "predictionSurprise",
+            "similarity": 0.9999996835925167,
+            "margin": 0.7870599783737601,
+            "ownIdentity": "contact:327",
+            "ownAt": 444.4999999999244,
+            "ownExamples": 16,
+            "guaranteed": false
+          },
+          "baseline": {
+            "reason": "insufficient-own-calibration",
+            "ownRelief": 16,
+            "ownConcern": 0
+          },
+          "categoryCorrect": true,
+          "ground": {
+            "channel": "predictionSurprise",
+            "event": "contact:929",
+            "at": 1427.9833333323634
+          },
+          "hypothesis": null,
+          "sourceValidation": null
+        }
+      ]
+    }
+  ]
+}

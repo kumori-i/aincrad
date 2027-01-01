@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';import {createOwnPoseContrast,OWN_POSE_CONTRAST_RULES as R} from '../experimental/own-pose-contrast.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},make=()=>createOwnPoseContrast(s,(_,x)=>x),m=make(),u=[1,0,0,0,0,0],v=[0,1,0,0,0,0],w=[0,0,1,0,0,0],r=(identity,category,at,delta=u,extra={})=>({...s,identity,category,at,delta,...extra}),q=(at,delta=u,extra={})=>({...s,peer:'B',at,delta,...extra});
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},ok=x=>{a.ok(x);n++;};
+eq(m.interpret(q(1)).reason,'insufficient-own-contrast');ok(m.remember(r('one','relief',1)));ok(m.remember(r('two','relief',2)));ok(m.remember(r('x','surprise',3,v)));eq(m.interpret(q(4)).reason,'insufficient-own-contrast');ok(m.remember(r('y','surprise',4,v)));
+const p=m.interpret(q(5));eq(p.reason,'tentative-own-pose-match');eq(p.category,'relief');eq(p.ownExamples,2);eq(p.guaranteed,false);eq(m.interpret(q(5,v)).category,'surprise');eq(m.interpret(q(5,w)).reason,'ambiguous-or-low-match');eq(m.interpret(q(4)).reason,'insufficient-own-contrast');
+eq(m.interpret(q(5,[0,0,0,0,0,0])).reason,'no-visible-change');eq(m.interpret(q(5,u,{peer:'A'})).reason,'scope-or-peer');eq(m.interpret(q(5,u,{actor:'B'})).reason,'scope-or-peer');eq(m.interpret(q(5,u,{scene:'x'})).reason,'scope-or-peer');
+for(const bad of [null,r('one','relief',5),r('z','relief',3),r('z','relief',5,[0,0,0,0,0,0]),r('z','',5),r('z','relief',5,u,{session:'other'}),r('z','relief',5,u,{epoch:1})])eq(m.remember(bad),null);
+const clone=m.inspect();clone[0].category='other';eq(m.inspect()[0].category,'relief');
+const one=make();ok(one.remember(r('a','x',1,u)));ok(one.remember(r('b','x',2,u)));ok(one.remember(r('c','y',3,v)));ok(one.remember(r('d','z',4,w)));eq(one.interpret(q(5)).reason,'insufficient-own-contrast');
+const mixed=createOwnPoseContrast(s,(_,z)=>z);for(let i=0;i<R.limit+2;i++)ok(mixed.remember(r('x'+i,'a',i,u)));eq(mixed.inspect().length,R.limit);
+m.close();eq(m.interpret(q(6)).reason,'scope-or-peer');eq(m.remember(r('z','relief',6)),null);
+console.log(n+' generalized own pose contrast safeguards passed');

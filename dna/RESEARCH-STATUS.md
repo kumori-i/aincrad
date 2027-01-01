@@ -182,3 +182,16 @@ matched first-stage-active shadow never sampled target. 157 checks,
 same output during the gap, so no uninterrupted original ancestry claim.
 Actual bodily benefit from a learned goal, no inherited recipe or default
 policy. Fresh independent static resource-gradient longer lives underway.
+
+[Resource gradients and live own-pose contrast](../docs/research/bottom-up-2027-01-01-integrated-native-genome/resource-gradient-social/RESULT.md):
+two fixed fresh natural 1920s lives (sparse/moderate), 3094 independent body
+and ecology checks, 189 successful samples; sparse Mira still faint with
+hunger despite 24 water-only samples. Generalized private pose contrast
+20/20 exact in fresh moderate life; sparse 11 abstentions. Actual live
+960s shadow 14/14 exact (7 bodily relief), 20 abstentions, 37 exact
+ordinary prefix fields, 83 checks. New 61st research genome module is
+observer-only. Separate temporal source inference failed 2 of 3 fresh
+hypotheses and is not promoted. No novel social benefit or feelings claim.
+Six need-specific full-capacity opportunities in sparse, none moderate;
+no causal effect or genuine long goal resumption. Next test bounded
+capacity release based on own mismatched body evidence.

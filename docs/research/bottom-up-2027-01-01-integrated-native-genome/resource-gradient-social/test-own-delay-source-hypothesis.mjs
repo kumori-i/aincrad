@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {createOwnDelaySourceHypothesis,OWN_DELAY_RULES as R} from './own-delay-source-hypothesis.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},make=()=>createOwnDelaySourceHypothesis(s,(_,x)=>x,(_,x)=>x),m=make(),own=(identity,source,category,eventAt,observedAt)=>({...s,identity,sourceTarget:source,category,eventAt,observedAt}),w=(identity,source,at,extra={})=>({...s,identity,sourceTarget:source,sourceCue:'appearance',peer:'B',at,...extra}),q=(category,at,extra={})=>({...s,category,at,peer:'B',provenance:'tentative-own-pose-match',...extra});
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},ok=x=>{a.ok(x);n++;};
+eq(m.infer(q('relief',30)).reason,'insufficient-own-delay');ok(m.remember(own('a','one','relief',0,10)));ok(m.remember(own('b','one','relief',4,14)));eq(m.infer(q('relief',30)).reason,'insufficient-own-delay');
+ok(m.remember(own('c','two','relief',5,16)));eq(m.infer(q('relief',30)).reason,'no-visible-source');
+ok(m.observe(w('w1','peer-original',19)));const r=m.infer(q('relief',30));eq(r.reason,'tentative-visible-source');eq(r.candidates[0].sourceTarget,'peer-original');eq(r.guaranteed,false);eq(m.infer(q('concern',30)).reason,'insufficient-own-delay');ok(m.observe(w('w2','other',20)));eq(m.infer(q('relief',30)).reason,'ambiguous-visible-sources');
+eq(m.infer(q('relief',20)).reason,'no-visible-source');eq(m.infer(q('relief',30,{provenance:'private-label'})).reason,'scope-or-unrecognized-pose');
+eq(m.infer(q('relief',30,{peer:'A'})).reason,'scope-or-unrecognized-pose');eq(m.infer(q('relief',30,{actor:'B'})).reason,'scope-or-unrecognized-pose');
+for(const r0 of [null,own('c','three','relief',20,31),own('x','three','relief',20,20),own('x','three','relief',10,15),{...own('x','three','relief',22,35),actor:'B'},{...own('x','three','relief',22,35),epoch:1}])eq(m.remember(r0),null);
+for(const r0 of [null,w('w1','other',30),w('w3','other',19),w('w3','other',30,{peer:'A'}),w('w3','other',30,{actor:'B'}),w('w3','other',30,{sourceCue:''})])eq(m.observe(r0),null);
+const other=make();for(let i=0;i<R.records+2;i++)ok(other.remember(own('i'+i,'source'+i,'x',i*3,i*3+1)));eq(other.inspect().own.length,R.records);
+for(let i=0;i<R.witnesses+2;i++)ok(other.observe(w('w'+i,'target'+i,i)));eq(other.inspect().witnesses.length,R.witnesses);
+const clone=m.inspect();clone.own[0].category='corrupt';eq(m.inspect().own[0].category,'relief');m.close();eq(m.infer(q('relief',40)).reason,'scope-or-unrecognized-pose');eq(m.remember(own('d','four','relief',30,40)),null);eq(m.observe(w('w4','new',40)),null);
+console.log(n+' private temporal source guards passed');

@@ -1366,6 +1366,32 @@
       "capabilities": [
         "learned-output-goal-continuation"
       ]
+    },
+    {
+      "id": "own-pose-contrast",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-pose-contrast.mjs",
+        "dna/experimental/expression-pose.mjs"
+      ],
+      "factory": "createOwnPoseContrast",
+      "requires": [
+        "body",
+        "senses",
+        "experience"
+      ],
+      "parameters": {
+        "minDelta": 0.08,
+        "minCosine": 0.95,
+        "minMargin": 0.1,
+        "limit": 32,
+        "minExamples": 2,
+        "minContrast": 2
+      },
+      "capabilities": [
+        "own-pose-contrast"
+      ]
     }
   ],
   "experimentalRuntime": {

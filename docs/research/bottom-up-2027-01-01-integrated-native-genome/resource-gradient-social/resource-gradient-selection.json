@@ -1,0 +1,175 @@
+{
+  "presets": [
+    {
+      "seed": 74201,
+      "band": "sparse",
+      "low": 0,
+      "high": 0.25
+    },
+    {
+      "seed": 74202,
+      "band": "moderate",
+      "low": 0.4,
+      "high": 0.6
+    }
+  ],
+  "excludedStarts": 90,
+  "summaries": [
+    {
+      "seed": 74201,
+      "band": "sparse",
+      "candidates": 8003,
+      "lowPlantCount": 1,
+      "highPlantCount": 4,
+      "qualified": 2501,
+      "selected": {
+        "mira": {
+          "x": -7800,
+          "y": 3920
+        },
+        "aster": {
+          "x": -7880,
+          "y": 4000
+        },
+        "ecologySeed": 74201,
+        "ecologyDigest": "159d5c0a052c47031e8cfdf22bb47ef1647ad9f4192302df234805337c64a51a",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-96:48",
+            "x": -7680,
+            "y": 3840,
+            "distance": 144.22205101855957
+          },
+          "aster": {
+            "id": "ozark-water:-96:48",
+            "x": -7680,
+            "y": 3840,
+            "distance": 256.12496949731394
+          }
+        },
+        "unionPlantCount": 1,
+        "sharedSources": 1,
+        "forms": [
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "hash": "000b160a2d7e9d364534c591770c6a13e0029e82556b09e0ef9fa4b25c46533f"
+      }
+    },
+    {
+      "seed": 74202,
+      "band": "moderate",
+      "candidates": 7856,
+      "lowPlantCount": 6,
+      "highPlantCount": 6,
+      "qualified": 2816,
+      "selected": {
+        "mira": {
+          "x": 16240,
+          "y": -2120
+        },
+        "aster": {
+          "x": 16160,
+          "y": -2200
+        },
+        "ecologySeed": 74202,
+        "ecologyDigest": "bc02eaf4ce6ca04bfeb6b0e2338186c12557ce65ab6e9b3fe1272dfe65419ec8",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:204:-27",
+            "x": 16320,
+            "y": -2160,
+            "distance": 89.44271909999159
+          },
+          "aster": {
+            "id": "ozark-water:203:-28",
+            "x": 16240,
+            "y": -2240,
+            "distance": 89.44271909999159
+          }
+        },
+        "unionPlantCount": 6,
+        "sharedSources": 6,
+        "forms": [
+          "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+          "[\"low tangled stems\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "hash": "000e1c303777b616e13f9303ca5b7994e5efe7d277103c319689033251031c59"
+      }
+    }
+  ],
+  "panel": [
+    {
+      "mira": {
+        "x": -7800,
+        "y": 3920
+      },
+      "aster": {
+        "x": -7880,
+        "y": 4000
+      },
+      "ecologySeed": 74201,
+      "ecologyDigest": "159d5c0a052c47031e8cfdf22bb47ef1647ad9f4192302df234805337c64a51a",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-96:48",
+          "x": -7680,
+          "y": 3840,
+          "distance": 144.22205101855957
+        },
+        "aster": {
+          "id": "ozark-water:-96:48",
+          "x": -7680,
+          "y": 3840,
+          "distance": 256.12496949731394
+        }
+      },
+      "unionPlantCount": 1,
+      "sharedSources": 1,
+      "forms": [
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "000b160a2d7e9d364534c591770c6a13e0029e82556b09e0ef9fa4b25c46533f",
+      "band": "sparse",
+      "seed": 76600,
+      "communication": 1490
+    },
+    {
+      "mira": {
+        "x": 16240,
+        "y": -2120
+      },
+      "aster": {
+        "x": 16160,
+        "y": -2200
+      },
+      "ecologySeed": 74202,
+      "ecologyDigest": "bc02eaf4ce6ca04bfeb6b0e2338186c12557ce65ab6e9b3fe1272dfe65419ec8",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:204:-27",
+          "x": 16320,
+          "y": -2160,
+          "distance": 89.44271909999159
+        },
+        "aster": {
+          "id": "ozark-water:203:-28",
+          "x": 16240,
+          "y": -2240,
+          "distance": 89.44271909999159
+        }
+      },
+      "unionPlantCount": 6,
+      "sharedSources": 6,
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "000e1c303777b616e13f9303ca5b7994e5efe7d277103c319689033251031c59",
+      "band": "moderate",
+      "seed": 76601,
+      "communication": 1491
+    }
+  ]
+}

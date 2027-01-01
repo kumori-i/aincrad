@@ -726,3 +726,15 @@ lives ongoing, no new rank. Next broaden social learning and bodily
 judgment; own expression recognition currently required concern calibration
 despite abundant genuine bodily relief. Study generalized contrast from
 own other observed posture classes, never supply peer hidden outcome.
+
+Fresh 74201/74202 complete. 3094 body/ecology assertions, 189 paid samples,
+sparse Mira ended faint with hunger despite 24 water-only samples. Moderate
+pose contrast 20/20 correct; sparse 11 abstentions. Actual live 960s prefix
+14/14 (7 body), 20 abstentions with behavior unchanged; 83 checks, 37
+fields. Temporal source attribution failed 2/3 fresh, do not promote
+or use for decisions. No long personal-goal retrieval gate. Passive
+need-capacity audit found six opportunities in sparse site: capacity
+occupied by cues whose personal earlier sampled effects did not resolve
+hunger, unknown exposed target, actual offered release. Next test
+first qualifying bounded capacity preparation, not food-specific cues,
+protected care/sequence preserved, no manufactured opportunity.
