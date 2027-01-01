@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';import {estimateEmpiricalOwnIntervention as e} from './empirical-own-intervention-prior.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},context={coarse:'pose',fine:'near'},r=(t,action,event,x={})=>({...s,id:'r'+t,action,source:'b',decisionTick:t,windowEndTick:t+30,completionTick:t+31,recognizedTick:t+31,admitted:true,completed:true,observedAtStart:true,completeWindow:true,eventOccurred:event,context,elapsedActionSeconds:3,authority:false,provenance:'own-completed-information-intervention',...x}),q={...s,t:1000,source:'b',action:'pull',observed:true,context};let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++},go=(h,edits={},attest=(_,x)=>x)=>e(s,30,{...q,...edits},h,attest);
+eq(go([]).reason,'no-comparable-prior-own-action');eq(go([r(1,'move',false)]).reason,'no-comparable-prior-own-action');
+let p=go([r(1,'pull',true)]);eq(p.general.p,2/3);eq(p.general.count,1);eq(p.authority,false);
+let h=[r(1,'move',false),r(40,'move',false),r(80,'pull',true)];p=go(h);eq(p.other.p,1/4);eq(p.general.p,1.75/4);eq(p.pooled.p,2/5);eq(p.coarse.count,1);eq(p.specific.count,1);
+eq(go(h,{actor:'other'}).reason,'invalid-private-comparable-history');eq(go(h,{observed:false}).reason,'invalid-private-comparable-history');eq(go(h,{t:111}).reason,'unverified-overlap-stale-or-foreign-history');eq(go(h,{},()=>null).reason,'unattested-private-history');
+for(const x of [{epoch:1},{actor:'b'},{scene:'x'},{session:'x'},{eventOccurred:null},{authority:true},{provenance:'reward'},{admitted:false},{completed:false},{observedAtStart:false},{completeWindow:false},{completionTick:100},{recognizedTick:100},{elapsedActionSeconds:-1},{windowEndTick:100},{id:'r1'}])eq(go([h[0],r(40,'pull',true,x)]).reason,'unverified-overlap-stale-or-foreign-history');
+eq(go([r(1,'move',true),r(10,'pull',false)]).reason,'unverified-overlap-stale-or-foreign-history');
+eq(go(Array.from({length:65},(_,i)=>r(i*40,'pull',true))).reason,'invalid-private-comparable-history');
+console.log(n+' empirical private prior scope and chronological safeguards passed');
