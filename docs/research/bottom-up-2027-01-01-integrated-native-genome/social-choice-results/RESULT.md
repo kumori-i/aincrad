@@ -1,3 +1,5 @@
+**CORRECTED 15:25 UTC:** 106 available witnessed sample choices were not all novel. The prior-sampling audit missed canonical dispatch records. Corrected count is 27 (4 fresh,23 longer); see [correction](../social-sampling/corrected/CORRECTION.md). Native direct custody-choice nulls remain valid.
+
 # Positive motor imitation null; genuine visible sample opportunities
 Four independent native habitats: two extended previously frozen rich
 sites74207/74208 (2400s) and two fresh static outcome-blind sites74209/74210

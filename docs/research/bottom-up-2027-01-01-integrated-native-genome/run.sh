@@ -2012,6 +2012,43 @@ sha256sum -c sample-choice-live-freeze.sha256
 sha256sum -c sample-live-audit-freeze.sha256
 node --check sample-choice-run.mjs
 
+sampleCorrected="$socialSampling/corrected"
+cp "$sampleCorrected/"*.mjs "$sampleCorrected/"*.sha256 .
+sha256sum -c corrected-audit-freeze.sha256
+sha256sum -c corrected-sample-run-freeze.sha256
+node test-own-sample-history.mjs
+node --check sample-choice-corrected-run.mjs
+for mode in long fresh;do
+ if [ "$mode" = long ];then cd "$lab/social-choice-v1/fresh";panel=rich-social-holdout
+ else cd "$lab/social-choice-holdout-v1/fresh";panel=social-choice-holdout
+ fi
+ cp "$sampleCorrected/"{own-sample-history.mjs,audit-observed-sample-corrected.mjs} .
+ files=("$panel-social-choice-active-0.json" "$panel-social-choice-withheld-0.json" "$panel-social-choice-active-1.json" "$panel-social-choice-withheld-1.json")
+ replay node audit-observed-sample-corrected.mjs "$mode-sample-corrected-results.json" "${files[@]}"
+ replay node compact-sample-opportunities.mjs "$mode-sample-corrected-results.json" "$mode-sample-corrected-compact.json" "${files[@]}"
+ cp "$sampleCorrected/$mode-corrected-results.sha256" .
+ replay sha256sum -c "$mode-corrected-results.sha256"
+done
+sampleFresh="$socialSampling/fresh-holdout"
+mkdir -p "$lab/social-sample-holdout-selection"
+cd "$lab/social-sample-holdout-selection"
+cp "$lab/social-choice-holdout-selection/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json,prior-rich-social-panel.json,prior-rich-holdout-panel.json} .
+cp "$lab/social-choice-holdout-selection/social-choice-holdout-panel.json" prior-social-choice-panel.json
+cp -aL "$lab/social-choice-holdout-selection/source" source
+cp "$sampleFresh/"{select-sample-holdout.mjs,fresh-sample-panel-freeze.sha256} .
+node select-sample-holdout.mjs
+sha256sum -c fresh-sample-panel-freeze.sha256
+cmp sample-holdout-panel.json "$sampleFresh/sample-holdout-panel.json"
+cmp sample-holdout-selection.json "$sampleFresh/sample-holdout-selection.json"
+mkdir -p "$lab/social-sample-holdout-v1/fresh"
+cd "$lab/social-sample-holdout-v1/fresh"
+cp "$lab/social-sample-choice-v1/fresh/"*.mjs .
+cp -aL "$lab/social-sample-choice-v1/fresh/source" source
+cp "$sampleFresh/"*.mjs "$sampleFresh/"*.sha256 "$sampleFresh/sample-holdout-panel.json" .
+sha256sum -c fresh-sample-run-freeze.sha256
+sha256sum -c corrected-holdout-run-freeze.sha256
+node --check sample-holdout-corrected-run.mjs
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"

@@ -1,0 +1,15 @@
+import a from 'node:assert/strict';import {ownSampleHistory} from './own-sample-history.mjs';
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++};
+const s={actor:'a',session:'s',epoch:0,scene:'v'},token={actor:'a',session:'s',epoch:0,sequence:1},action={type:'sample',targetId:'x'},ap={shape:'a',color:'b',texture:'c'},cue=JSON.stringify(['a','b','c']);
+const rows=[{t:10,actorId:'a',row:{kind:'request',token,start:{scene:'v'},requestCapture:'raw request deliberately not inspected'}},{t:10,actorId:'a',row:{kind:'dispatch-return',token,normalizedRequest:action}}];
+const d={rows,decisions:[{actor:'a',epoch:0,t:10,action}],menus:[{t:10,view:{actor:'a',epoch:0,scene:'v',objects:[{id:'x',appearance:ap}]}}],contacts:[]};
+const expected={...s,t:10,target:'x',cue};
+eq(ownSampleHistory(s,11,d),[expected]);eq(ownSampleHistory(s,10,d),[]);
+eq(ownSampleHistory(s,11,{...d,rows:rows.slice(0,1)}),[{...expected,cue:null}]);
+eq(ownSampleHistory(s,11,{...d,menus:[]}),[{...expected,cue:null}]);
+eq(ownSampleHistory({...s,session:'other'},11,d),[]);
+eq(ownSampleHistory({...s,scene:'other'},11,d),[]);
+eq(ownSampleHistory(s,11,{...d,rows:[rows[0],{...rows[1],row:{...rows[1].row,normalizedRequest:{type:'grasp',targetId:'x'}}}]}),[{...expected,cue:null}]);
+eq(ownSampleHistory(s,11,{...d,decisions:[{...d.decisions[0],actor:'b'}]}),[]);
+eq(ownSampleHistory(s,11,{...d,menus:[{...d.menus[0],t:12}]}),[{...expected,cue:null}]);
+console.log(checks+' normalized sampling history guards passed');

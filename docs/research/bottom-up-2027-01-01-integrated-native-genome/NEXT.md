@@ -1132,3 +1132,12 @@ peer sampling. 60 in fresh sites74209/74210. Live first eligible
 sample inquiry 480s matched runs underway on those two sites;
 no peer-body relief or food label; await paid physical consequences.
 Source-only frozen previous branch recovered completely.
+**Correction 15:25 UTC:** raw request rows intentionally lack raw action;
+previous sample-history check invalid, corrected canonical dispatch+
+earlier own decision/sight yields27 genuinely novel passive menus (4
+fresh,23 longer), not106. Aster first74209 case valid but ordinary base
+inspect refused HELD_BY_ANOTHER; water relief only. Mira earlier
+sample74210 confounds original gate; correct first later549s. User
+notified. Corrected live 480s pairs and independent 600s fresh seeds
+74211/74212 underway, prior buggy fresh runs stopped unread. Capture
+array prior visibility reconstructed from immutable event timestamps.
