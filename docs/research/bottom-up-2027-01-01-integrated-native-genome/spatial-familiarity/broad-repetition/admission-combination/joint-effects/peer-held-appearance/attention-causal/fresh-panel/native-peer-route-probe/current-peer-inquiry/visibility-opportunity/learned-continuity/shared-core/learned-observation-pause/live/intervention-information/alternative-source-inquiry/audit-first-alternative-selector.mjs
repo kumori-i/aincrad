@@ -1,0 +1,6 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {assessAlternativeSource as assess} from './assess-alternative-source.mjs';
+const case0=JSON.parse(fs.readFileSync(process.argv[3])).candidate,d=JSON.parse(fs.readFileSync(process.argv[4])),m=d.menus.find(x=>x.view.actor===case0.scope.actor&&x.t===case0.t),b=d.menuBodies.find(x=>x.actor===case0.scope.actor&&x.t===case0.t);a(m&&b);
+const entry={...m,body:b.body,lifecycle:b.lifecycle},chains=d.chainReceipts.map(x=>x.record),out=assess(case0.scope,entry,chains,d.decisions),without=assess(case0.scope,entry,[],d.decisions);
+a.equal(out.reason,'eligible-private-alternative-source-inquiry');a.deepEqual(out.choice.action,case0.candidate);a.deepEqual(out.base.action,case0.base);a.equal(out.gap,case0.gap);a.equal(without.reason,'not-one-proven-relevant-source');
+const result={checks:5,authority:false,calibrationOnly:true,seed:d.site.ecologySeed,t:case0.t,scope:case0.scope,actualExistingChoice:out.choice,actualOrdinary:out.base,priorEvidence:out.evidence,withheld:without};
+fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks:5,actual:out.choice.action,gap:out.gap,prior:out.evidence.length,withheld:without.reason}));

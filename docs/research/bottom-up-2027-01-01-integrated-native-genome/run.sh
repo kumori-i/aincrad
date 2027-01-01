@@ -3441,6 +3441,12 @@ cp "$alternativeInquiry/"{audit-alternative-source-inquiry.mjs,tentative-body-tr
 (cd "$alternativeInquiry";sha256sum -c alternative-source-freeze.sha256)
 replay node --max-old-space-size=4096 audit-alternative-source-inquiry.mjs alternative-source-opportunities.json "$phaseExtended/observation-pause-holdout-intervention-information-live-0.json" "$phaseExtended/observation-pause-holdout-intervention-information-live-1.json" "$compactLive/observation-pause-holdout-intervention-information-live-0.json" "$compactLive/observation-pause-holdout-intervention-information-live-1.json" "$compactLive/observation-pause-holdout-intervention-information-live-2.json" "$compactLive/observation-pause-holdout-intervention-information-live-3.json"
 compareArchive alternative-source-opportunities.json "$alternativeInquiry/alternative-source-opportunities.json"
+cp "$alternativeInquiry/"{assess-alternative-source.mjs,test-assess-alternative-source.mjs,audit-first-alternative-selector.mjs} .
+(cd "$alternativeInquiry";sha256sum -c alternative-source-selector-freeze.sha256)
+node test-assess-alternative-source.mjs
+replay node --max-old-space-size=4096 audit-first-alternative-selector.mjs first-alternative-selector-proof.json "$alternativeInquiry/first-alternative-source-candidate.json" "$phaseExtended/observation-pause-holdout-intervention-information-live-0.json"
+compareArchive first-alternative-selector-proof.json "$alternativeInquiry/first-alternative-selector-proof.json"
+
 
 
 

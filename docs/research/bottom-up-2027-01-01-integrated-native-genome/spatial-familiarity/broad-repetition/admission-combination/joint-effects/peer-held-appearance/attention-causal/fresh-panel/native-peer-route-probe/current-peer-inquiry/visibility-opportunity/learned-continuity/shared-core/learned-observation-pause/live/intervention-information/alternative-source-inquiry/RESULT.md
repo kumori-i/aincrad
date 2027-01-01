@@ -32,3 +32,22 @@ body-relief and whether another distinct source is learned and reused,
 against both controls; no external food label/task reward or invented
 movement. This is a follow-up calibration on a known natural opportunity
 before truly independent fresh tests, not generalized proof.
+
+The generic same-target candidate selector has now been frozen and passed
+17 pure scope/priority/body/prior-evidence guards. On the actual earliest
+known menu it reproduces the exact native grasp alternative, gap.982665,
+two prior personally verified ingestion records; removing only the
+supporting own history makes it abstain (5 actual replay checks).
+No native action change yet. Next implement read-only research hook after
+the already existing optional earlier ranks; if using the existing
+peer-held optional gate, preserve its original numeric inspection result
+and add an explicitly validated distinct structured private same-target
+contact result, requiring no pending recovery, genuine existing index,
+same target, and current visible/in-range non-held contact. In the runner,
+first let the existing prior peer-appearance callback resolve/abstain;
+preserve any pending prior proposal; then evaluate this selector with
+current own chain memory and actual earlier decisions. Active returns
+only the validated existing motor index; rank-withheld and own-history-
+withheld preserve native. Verify selected/dispatch/paid physical receipts,
+later sample, authenticated body feedback and actual reuse. Do not
+alter default world, forced target, or earlier priority.

@@ -1,0 +1,85 @@
+{
+  "checks": 5,
+  "authority": false,
+  "calibrationOnly": true,
+  "seed": 74235,
+  "t": 17362,
+  "scope": {
+    "actor": "mira",
+    "session": "capture-2",
+    "epoch": 0,
+    "scene": "valley"
+  },
+  "actualExistingChoice": {
+    "action": {
+      "type": "grasp",
+      "targetId": "object:735"
+    },
+    "score": 9.4092460218817,
+    "origin": null
+  },
+  "actualOrdinary": {
+    "action": {
+      "type": "inspect_object",
+      "targetId": "object:735"
+    },
+    "score": 10.391911168117076,
+    "origin": null
+  },
+  "priorEvidence": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sourceTarget": "object:730",
+      "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "firstMotor": "grasp",
+      "firstEvent": 124,
+      "acquiredAt": 170.2666666666943,
+      "outputTarget": "object:730",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "secondMotor": "sample",
+      "secondEvent": 126,
+      "sampledAt": 174.13333333336405,
+      "ingestionId": "ingestion:7",
+      "feedbackId": "feedback:8",
+      "recognitionEvent": 160,
+      "recognizedAt": 219.61666666673358,
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none"
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sourceTarget": "object:730",
+      "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "firstMotor": "grasp",
+      "firstEvent": 124,
+      "acquiredAt": 170.2666666666943,
+      "outputTarget": "object:730",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "secondMotor": "sample",
+      "secondEvent": 164,
+      "sampledAt": 224.78333333340436,
+      "ingestionId": "ingestion:10",
+      "feedbackId": "feedback:15",
+      "recognitionEvent": 200,
+      "recognizedAt": 270.26666666674953,
+      "effect": "sustained",
+      "hunger": "easing",
+      "thirst": "unchanged",
+      "energy": "easing",
+      "pain": "none"
+    }
+  ],
+  "withheld": {
+    "reason": "not-one-proven-relevant-source",
+    "authority": false
+  }
+}
