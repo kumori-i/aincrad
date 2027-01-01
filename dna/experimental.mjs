@@ -124,3 +124,4 @@ export {createOwnVisibilityContinuityMemory,VISIBILITY_CONTINUITY_RULES} from '.
 export {createOwnInterventionInformationMemory,INTERVENTION_INFORMATION_RULES} from './experimental/own-intervention-information.mjs';
 export {createScenePortRegistryFactory,SCENE_PORT_REGISTRY_RULES} from './experimental/scene-port-registry.mjs';
 export {createOwnPlaceSensoryRecurrence,PLACE_SENSORY_RECURRENCE_RULES} from './experimental/own-place-sensory-recurrence.mjs';
+export {createOwnSensoryExpertJudgment,SENSORY_EXPERT_RULES} from './experimental/own-sensory-expert-judgment.mjs';

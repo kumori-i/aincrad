@@ -704,3 +704,16 @@ One actual native base-only pause opportunity at164.75s (Aster phase
 Static compact habitats improved first-half visibility both pairs, but
 later social visibility mixed and later absorbed energy lower in both.
 More proximate resources alone are not a sustainable solution.
+
+### Jan1 23:37 UTC: actual learned sensory reliability decision, 81st opt-in module
+Separate first genuine compact74237 disagreement: Aster's earlier seven
+own paired forecasts favored phase .154 (one witnessed event) vs
+base pose .352. Existing unchanged pause gate admitted the original
+forecast's wait but rejected the personally selected forecast.
+Actual adaptive and rank-withheld matched original movement ARRIVED
+.567s; base-only WAITED5s. All 20 visible frames and no witness in the
+matched 5s window. Adaptive choice spent4.433s less, no observed change
+missed in that window. 202 native matched checks. One causal example,
+not general efficiency; independent cohort Brier slightly worse than
+base despite higher ordering AUC. Generic private reliability learner
+optional and no default rank. Full81 package regression passed.

@@ -274,3 +274,11 @@ entry visibility and time scope preserved. In a real 1800-second native
 life Mira later recalled her own previous encounter location when evaluating
 an existing move. Her body state did not permit choosing it. The mechanism
 does not know the peer's hidden location, share memories, or rank options.
+
+The optional sensory-expert judgment module learns private reliability of
+generic candidate forecast representations from completed actual own
+sensory outcomes, not task rewards. In a matched research case Aster's
+earned reliability judgment vetoed a five-second pause that produced no
+observed change, retaining his ordinary paid successful movement. Other
+individuals may select differently. Policy ranks are not enabled by the
+module, and broad predictive advantage is not established.

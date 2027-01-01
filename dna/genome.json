@@ -1841,6 +1841,28 @@
       "capabilities": [
         "own-place-sensory-recurrence"
       ]
+    },
+    {
+      "id": "own-sensory-expert-judgment",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-sensory-expert-judgment.mjs"
+      ],
+      "factory": "createOwnSensoryExpertJudgment",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "historyLimit": 64,
+        "minCalibration": 4,
+        "maxExperts": 8
+      },
+      "capabilities": [
+        "own-learned-sensory-expert-reliability"
+      ]
     }
   ],
   "experimentalRuntime": {

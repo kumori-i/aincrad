@@ -3428,7 +3428,34 @@ for h in 300 120;do
 done
 # FOOD_PURPOSE_DIAGNOSTIC_REPLAY
 
-# EXPERT_DISAGREEMENT_REPLAY
+# Next frozen independent actual live sensory feature judgment sites.
+expertIndependent="$intInfo/expert-live-independent"
+expertIndependentPanel="$lab/expert-live-independent-panel"
+mkdir -p "$expertIndependentPanel";cd "$expertIndependentPanel"
+cp "$phasePanel/"*.json "$phasePanel/peer-cue.mjs" .
+cp -aL "$phasePanel/source" source
+cp "$expertIndependent/"{select-expert-live-holdout.mjs,prior-contact-phase-panel.json,prior-compact-panel.json} .
+(cd "$expertIndependent";sha256sum -c expert-independent-panel-freeze.sha256;sha256sum -c expert-independent-live-freeze.sha256)
+node select-expert-live-holdout.mjs
+cmp observation-pause-holdout-panel.json "$expertIndependent/observation-pause-holdout-panel.json"
+cmp observation-pause-holdout-selection.json "$expertIndependent/observation-pause-holdout-selection.json"
+# EXPERT_INDEPENDENT_NATIVE_RESULTS_REPLAY
+
+# First actual genuine context-disagreement, unchanged optional wait gate.
+expertChoice="$intInfo/expert-disagreement-choice"
+expertDisagreement="$lab/expert-disagreement-v1/fresh"
+intStage "$expertDisagreement" "$compactLive"
+intOverlay "$expertChoice"
+cp "$expertChoice/learned-pause-native.patch" .
+(cd source;patch --batch -p1 < ../learned-pause-native.patch)
+node --check source/src/discovery.js
+node --check expert-disagreement-run.mjs
+for arm in adaptive base-only rank-withheld;do
+ replay node --max-old-space-size=4096 expert-disagreement-run.mjs 0 admission-active observation-pause-holdout 300 shadow on active shadow physical active withheld multi active withheld "$arm"
+done
+replay node --max-old-space-size=4096 audit-expert-disagreement.mjs expert-disagreement-proof.json observation-pause-holdout-expert-disagreement-adaptive-0.json observation-pause-holdout-expert-disagreement-base-only-0.json observation-pause-holdout-expert-disagreement-rank-withheld-0.json "$compactLive/observation-pause-holdout-intervention-information-live-0.json" "$compactLive/expert-independent-compact.json"
+compareArchive expert-disagreement-proof.json "$expertChoice/expert-disagreement-proof.json"
+
 
 
 # No second actual pause in earlier shorter lives. Extended natural recurrence.

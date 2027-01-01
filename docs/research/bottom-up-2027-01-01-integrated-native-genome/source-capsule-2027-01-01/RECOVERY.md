@@ -27,3 +27,9 @@ raw/instrumented variants. Both matched 21 earlier ordinary trace fields
 and all applicable prior private sensory prefix records against the
 actual independent 74235 900s lives (126 checks). This verifies runtime
 recovery of these exact source variants, not new learning evidence.
+
+Additional verification: the capsule's instrumented source plus the
+frozen sensory-expert observer overlay reproduced the complete native
+74235 900s live expert experiment (62 ordinary fields, earlier private
+memories, 77 checks). Thus later research can begin from this exact
+capsule and explicitly overlay a frozen variant, without changing main.

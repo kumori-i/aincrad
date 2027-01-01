@@ -1,0 +1,318 @@
+{
+  "checks": 202,
+  "authority": "first genuine context-disagreement observation pause only",
+  "seed": 74237,
+  "gate": {
+    "actor": "aster",
+    "t": 9885,
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "base": {
+      "reason": "eligible-observation-pause",
+      "authority": false,
+      "choice": {
+        "type": "wait",
+        "seconds": 5
+      },
+      "base": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 2480,
+            "y": -2240
+          }
+        },
+        "score": 5.3882619461663515,
+        "origin": {
+          "objectId": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 2519.038711871148,
+            "y": -2256.7032124391767
+          },
+          "observedAt": 163.9500000000226
+        }
+      },
+      "baseline": 5.3088235294117645,
+      "score": 5.527272727272727,
+      "forecast": {
+        "t": 9885,
+        "horizonSeconds": 5,
+        "general": 0.20588235294117646,
+        "conditioned": 0.3515151515151515,
+        "generalCount": 32,
+        "contextCount": 12,
+        "authority": false
+      }
+    },
+    "expert": {
+      "reason": "no-conditioned-information-increase",
+      "authority": false
+    },
+    "selection": {
+      "reason": "previous-own-paired-reliability-selected",
+      "authority": false,
+      "selected": "phase",
+      "p": 0.15384615384615385,
+      "count": 8,
+      "candidates": [
+        {
+          "name": "phase",
+          "context": "recent-contact",
+          "p": 0.15384615384615385,
+          "count": 8,
+          "calibrationCount": 7,
+          "witnessed": 1,
+          "meanAdvantage": 0.04967192863502338,
+          "supported": true
+        },
+        {
+          "name": "joint",
+          "context": "[\"visible-contact-pose\",\"[\\\"inner\\\",\\\"recent-contact\\\"]\"]",
+          "p": 0.2573789846517119,
+          "count": 8,
+          "calibrationCount": 7,
+          "witnessed": 1,
+          "meanAdvantage": 0.015741112540868983,
+          "supported": true
+        }
+      ]
+    },
+    "ordinary": {
+      "type": "move",
+      "target": {
+        "x": 2480,
+        "y": -2240
+      }
+    },
+    "preidentifiedOffline": true
+  },
+  "controlHashes": {
+    "decisions": "ee00e7cfec175a6a9437eec8897355220bc9ed488bd5e2c3ceff8cb0dab981d5",
+    "rows": "2ef61e74a25d5f4ebc76ce878785a9af7d3db4f5f3dbab244ac7eca0ccc4b013",
+    "frames": "36eb0575faa39be96d0a8e221b71c799fa0c8b1700d3ea1924f09cc6cf6e2306",
+    "menus": "dd06e67b8ae7bc25702e930f82dfe85c43e8ac5f79776f34ef7948af25b0df36",
+    "forecasts": "b02b2c78bc4a60240e11b1b668b15acb85b9be4a6b8bfb496a2f4d1c7d815227",
+    "contacts": "acd5028836ecc5c80336aa784492d1ec9db92bb383f4d1067626c83baa44b11c",
+    "bodySamples": "b2bfeff879534c52c8734229720c02b2253d977173edba7bd2808039e6fe3d7d",
+    "peerRouteQueries": "4d40d1dd663ebdc1bd548e2f6370892a2c6828c461dafc117603efbeedcd5150",
+    "appraisalEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "spatialQueries": "00af55bbf5f5a815758a0ba712deb89d151e073b369bb5d492b6d46971979e69",
+    "noveltyQueries": "b1800a20b75d44c88f2f3487b0746899539d255477d77ab3595ecfa3fb466d87",
+    "sampleQueries": "758c159d16f106d1bda197b1e138f24001061f2def862ca3c2086f44cc921967",
+    "needQueries": "c9b2ab8bfdd5d0e6c32ec96cda6a0f1e79293191fa2ba33a582cff3484c85f10",
+    "thermalQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "jointChoices": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "peerAppearanceSelections": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "metabolicReceipts": "c0b45c83dc8593d316e72a1609610787860458ee681f52cbfa5b15c028d9c4c9",
+    "authenticBodyFeedback": "cf5fdfa15798677658a6288ee4bd5a120227cc071b2c8e5fabc4c878fb43e347",
+    "chainReceipts": "7214a2501f4e561d093e1e18de80f26f93c9c7e8ae7fef1cfea6b3c3daa09671",
+    "socialPredictions": "eac5afaa78c19460f127a6ed87568b04609ab96f1d255ff5cfbe1457113f2681",
+    "archiveForecasts": "17e095b439495844cc7d99662b5cb70433543c8c1a0acf9450fa534e185bb0ee"
+  },
+  "matchedPre": {
+    "decisions": "6aeeffb960933396d824b67dd3d0214e8b13355effa353e53ecffa8178c2e259",
+    "rows": "a6facb0d2e688254a8fe233414bf2c0c41d7d3d87d1ace2639032cef114c4d7b",
+    "frames": "b3b6094e685aae457eccafc022ca6f31ff06d5e7b310da3c195ecf5aa7665eab",
+    "menus": "80ed647a4cc023c54987fd9e94b76234dcb6d7ab20dc0ed350bbda7d1bc60e55",
+    "forecasts": "34198fe5c85ea5c028f5e3aaae15b07328f8aa080d3fc4f6573cba55838fea24",
+    "contacts": "90f2af935c1e7e26d87c19990e06eee54c34aa1028e5ac7261220252d2b12f0b",
+    "bodySamples": "0306b6f031b479a4a25241e1947611819166ba2f0456817bf1e68ffb759b6bef",
+    "peerRouteQueries": "418cdfd105d75eb75358777f61baaa35dab3ff0536f0f3721fa6d37a47d260d1",
+    "appraisalEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "spatialQueries": "9a282919fc079f748f239e16d72092a8644c21ab575fc9fd04254d87e3429af1",
+    "noveltyQueries": "a1004b2d1d2d5801e6637568d613dd91bd69e280e036179c19c427907aadf85a",
+    "sampleQueries": "bffc005dcfcf4df0dbae510dc91089f345b664318956989f6832e5dd9b2f919e",
+    "needQueries": "dfb24ff856971955a09fa92dc6bd05d2078eeb1667a54af5b7efcd8ec0bd671d",
+    "thermalQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "jointChoices": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "peerAppearanceSelections": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "metabolicReceipts": "9a8205489715eca6521b310d9012b21be9da2266b08d8b04b1c5894099d717a1",
+    "authenticBodyFeedback": "862b3ef437349be0f7ea02548559ac01febd1be51375fa89cc15edff2429a408",
+    "chainReceipts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "socialPredictions": "db7017c92f21e2895ff51ad03d23807c7cdb1ccd0ce81d4f0ff74349b46d50a6",
+    "archiveForecasts": "9cd5c5b87d39abed63a0ac2caf66ef518f976a9c4500005fb8eff886e6c9f18b"
+  },
+  "out": [
+    {
+      "arm": "adaptive",
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 2480,
+          "y": -2240
+        }
+      },
+      "paid": {
+        "code": "ARRIVED",
+        "ok": true,
+        "elapsed": 0.5666666666671176,
+        "endTick": 9919,
+        "endAt": 165.31666666669037
+      },
+      "window": {
+        "frames": 20,
+        "visible": 20,
+        "witnesses": []
+      },
+      "exposure": [],
+      "laterWitnesses": 1,
+      "bodyAfter": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      }
+    },
+    {
+      "arm": "base-only",
+      "actual": {
+        "type": "wait",
+        "seconds": 5
+      },
+      "paid": {
+        "code": "WAITED",
+        "ok": true,
+        "elapsed": 5.000000000003979,
+        "endTick": 10185,
+        "endAt": 169.75000000002723
+      },
+      "window": {
+        "frames": 20,
+        "visible": 20,
+        "witnesses": []
+      },
+      "exposure": [
+        {
+          "horizon": 120,
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":59}",
+            "action": "wait",
+            "source": "mira",
+            "completionCode": "WAITED",
+            "decisionTick": 9885,
+            "windowEndTick": 10005,
+            "completionTick": 10185,
+            "recognizedTick": 10185,
+            "admitted": true,
+            "completed": true,
+            "observedAtStart": true,
+            "completeWindow": true,
+            "eventOccurred": false,
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "elapsedActionSeconds": 5.000000000003979,
+            "authority": false,
+            "provenance": "own-completed-information-intervention"
+          }
+        },
+        {
+          "horizon": 300,
+          "record": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":59}",
+            "action": "wait",
+            "source": "mira",
+            "completionCode": "WAITED",
+            "decisionTick": 9885,
+            "windowEndTick": 10185,
+            "completionTick": 10185,
+            "recognizedTick": 10185,
+            "admitted": true,
+            "completed": true,
+            "observedAtStart": true,
+            "completeWindow": true,
+            "eventOccurred": false,
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "elapsedActionSeconds": 5.000000000003979,
+            "authority": false,
+            "provenance": "own-completed-information-intervention"
+          }
+        }
+      ],
+      "laterWitnesses": 0,
+      "bodyAfter": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      }
+    },
+    {
+      "arm": "rank-withheld",
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 2480,
+          "y": -2240
+        }
+      },
+      "paid": {
+        "code": "ARRIVED",
+        "ok": true,
+        "elapsed": 0.5666666666671176,
+        "endTick": 9919,
+        "endAt": 165.31666666669037
+      },
+      "window": {
+        "frames": 20,
+        "visible": 20,
+        "witnesses": []
+      },
+      "exposure": [],
+      "laterWitnesses": 1,
+      "bodyAfter": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      }
+    }
+  ]
+}
