@@ -227,3 +227,6 @@ Resume protocol now has exact short continuation parity and the first 1200s
 snapshot, with synthetic environment checksum and compact result. It must
 continue from that snapshot to 14400s rather than retune or select early.
 The final fixed site-selection and 960s blank-agent entry audit are frozen.
+The restored 1200s checkpoint advanced to a full native world day (3600s),
+with no agent present. Four existing materials, no sensory contrast so far;
+not a final result. Continue the same frozen run from the 3600s checkpoint.

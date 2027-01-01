@@ -1003,6 +1003,8 @@ sha256sum -c resume-freeze.sha256
 replay node mature-resume.mjs parity
 cp "$mature/"{mature-checkpoint-1200.json.gz,checkpoint-1200-results.json,checkpoint-1200.sha256} .
 sha256sum -c checkpoint-1200.sha256
+cp "$mature/"{mature-checkpoint-3600.json.gz,checkpoint-3600-results.json,checkpoint-3600.sha256} .
+sha256sum -c checkpoint-3600.sha256
 # Fixed whole-world natural maturation pending, no agents.
 # Site selection frozen before seeing any mature result.
 
