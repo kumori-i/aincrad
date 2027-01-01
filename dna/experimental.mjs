@@ -104,3 +104,7 @@ export {assessOwnAmbientPersistence,AMBIENT_PERSISTENCE_RULES} from './experimen
 export {bindVisibleCustodyMotor,bindVisibleCustodyMotorWithResolvedIdentity,createTentativeCustodyMotorMemory,CUSTODY_MOTOR_BINDING_RULES} from './experimental/bind-visible-custody-motor.mjs';
 
 export {observedSampleInquiry,OBSERVED_SAMPLE_INQUIRY_RULES} from './experimental/observed-sample-inquiry.mjs';
+
+export {createVisibleLocationFamiliarity,VISIBLE_LOCATION_RULES} from './experimental/visible-location-familiarity.mjs';
+
+export {assessSpatialNovelty,SPATIAL_NOVELTY_RULES} from './experimental/spatial-novelty-arbitration.mjs';

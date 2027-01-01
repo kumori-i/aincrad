@@ -423,3 +423,18 @@ sample105.167s. Water relief372.917 vs375.183,2.267s earlier.
 same life, not same individual's second novel material. 682 checks;
 hardened selector complete exact replay. Site74211 no second gate,
 first-only/multi exact. No default change or new genome module.
+
+### Jan1 18:10 UTC: integrate independently verified spatial curiosity
+
+The two separately frozen transferable mechanisms, private visible-location
+familiarity and a conservative generic native spatial novelty comparator,
+are now opt-in exports. 72 genome modules, 90 capability records, 5 ports.
+The native matched results remain two 600s experiments (sites 74219/74220):
+1,028 exact/receipt checks, 52 baseline and 50 prechoice fields per pair;
+each Aster completed one paid exploratory move and learned a local reversible
+wind association while neither withheld control did. 33 and 35 pure guards.
+No normal-game activation, inherited knowledge, or claim of later reuse.
+The capability index also retains the nonreplicated visible identity
+replacement, need-conditioned sample evidence/holdout null, and independent
+feedback-driven ambient persistence replication, not promoting those
+diagnostics beyond actual evidence.

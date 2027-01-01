@@ -100,3 +100,14 @@ experimental export and exact historical parity tests passed.
 Both travel raw result hashes were reproduced. No native
 production/default/save changes. Test success is software
 and frozen behavior verification, not general intelligence.
+
+## 72-module spatial curiosity genome, 18:11 UTC
+Exact copies of the frozen two spatial modules, verified through public
+experimental exports. Full `npm test` passed (terminal exit 0).
+72 genome modules, 5 ports, 90 capability records; the 33 private
+familiarity and 35 novelty arbitration assertions passed alongside all
+earlier core, experimental export, dependent-memory, and raw travel
+parity tests. [Transcript](verification-72-2027-01-01.txt). No change
+to stable exports, native defaults, saves, or main. Actual native
+evidence and limitations are indexed in capabilities rather than
+embedded as inherited agent knowledge.

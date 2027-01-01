@@ -1441,3 +1441,16 @@ shivering, 39.55s after paired split. 1,846 checks, 50 baseline and
 prechoice fields in exact pairs. Endpoint water deficit higher, no
 optimal survival claim. See diverse-ambient/RESULT.md. Next evaluate
 repeated curiosity and context-sensitive reuse across longer lives.
+
+## Jan1 18:11 UTC: optional genome integration and longer repetition
+Latest verified native source recovered from e3b859c; source-only
+assembly passed. Exact frozen visible-location familiarity and spatial
+novelty comparator copied into optional portable DNA: 72 modules,
+90 capability index records, five ports. Full package npm test exit 0
+including 33+35 guards and exact historical dependency/travel parity.
+New native 3600s multi/single-first/withheld trials in sites 74219/20
+launched (six lives); own selected location-attempt memory records only
+actual native choice, no invented arrival/benefit, distinct withheld
+research-only reservations, 153 guards. Independent prequential
+per-axis sensory transfer diagnostic, 96 guards, no action authority.
+Protocols in spatial-familiarity/repetition and ambient-axis-transfer.

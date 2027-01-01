@@ -2434,6 +2434,24 @@ for i in 0 1;do
  replay node audit-spatial-novelty-causal.mjs "spatial-novelty-result-$i.json" "diverse-need-spatial-novelty-active-$i.json" "diverse-need-spatial-novelty-withheld-$i.json" "$lab/spatial-route-probe-v1/fresh/diverse-need-spatial-route-withheld-$i.json"
  replay cmp "spatial-novelty-result-$i.json" "$noveltyCausal/spatial-novelty-result-$i.json"
 done
+spatialRepetition="$spatialFamiliarity/repetition"
+ambientAxis="$integrated/ambient-axis-transfer"
+mkdir -p "$lab/spatial-repetition-v1/fresh"
+cd "$lab/spatial-repetition-v1/fresh"
+cp "$lab/spatial-novelty-v1/fresh/"*.mjs "$lab/spatial-novelty-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/spatial-novelty-v1/fresh/source" source
+cp "$spatialRepetition/"*.mjs "$spatialRepetition/"*.sha256 "$ambientAxis/"*.mjs "$ambientAxis/"*.sha256 .
+sha256sum -c spatial-repetition-freeze.sha256
+sha256sum -c spatial-repetition-audit-freeze.sha256
+sha256sum -c ambient-axis-transfer-freeze.sha256
+sha256sum -c ambient-axis-audit-freeze.sha256
+node test-own-location-inquiry-history.mjs
+node test-own-ambient-axis-transfer.mjs
+node --check spatial-repetition-run.mjs
+node --check audit-spatial-repetition.mjs
+node --check audit-ambient-axis-transfer.mjs
+cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
+cmp spatial-novelty-arbitration.mjs "$repo/dna/experimental/spatial-novelty-arbitration.mjs"
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

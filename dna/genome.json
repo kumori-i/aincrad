@@ -1610,6 +1610,55 @@
       "capabilities": [
         "observed-sample-inquiry"
       ]
+    },
+    {
+      "id": "visible-location-familiarity",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/visible-location-familiarity.mjs"
+      ],
+      "factory": "createVisibleLocationFamiliarity",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "step": 15,
+        "near": 40,
+        "vision": 400,
+        "limit": 128,
+        "minSightings": 2
+      },
+      "capabilities": [
+        "visible-location-familiarity"
+      ]
+    },
+    {
+      "id": "spatial-novelty-arbitration",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/spatial-novelty-arbitration.mjs"
+      ],
+      "factory": "assessSpatialNovelty",
+      "requires": [
+        "senses",
+        "body",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "base": 5,
+        "distanceScale": 1500,
+        "near": 40,
+        "vision": 400
+      },
+      "capabilities": [
+        "spatial-novelty-arbitration"
+      ]
     }
   ],
   "experimentalRuntime": {
