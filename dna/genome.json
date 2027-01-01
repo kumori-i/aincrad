@@ -1819,6 +1819,28 @@
         "own-completed-intervention-information",
         "private-scene-module-assembly"
       ]
+    },
+    {
+      "id": "own-place-sensory-recurrence",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-place-sensory-recurrence.mjs"
+      ],
+      "factory": "createOwnPlaceSensoryRecurrence",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "historyLimit": 64,
+        "priorMass": 3,
+        "cellLimit": 128
+      },
+      "capabilities": [
+        "own-place-sensory-recurrence"
+      ]
     }
   ],
   "experimentalRuntime": {

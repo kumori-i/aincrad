@@ -1,0 +1,45 @@
+{
+  "checks": 14,
+  "authority": false,
+  "seed": 74235,
+  "out": [
+    {
+      "actor": "aster",
+      "queries": 126,
+      "nonBase": 0
+    },
+    {
+      "actor": "mira",
+      "queries": 94,
+      "nonBase": 16,
+      "first": {
+        "t": 12722,
+        "at": 212.03333333333333,
+        "selected": "joint",
+        "baseline": 0.09962406015037595,
+        "selectedProbability": 0.08903508771929824,
+        "calibrationCount": 11,
+        "earlierWitnessed": 1,
+        "earlierNoWitness": 10,
+        "meanAdvantage": 0.00019118685338891754,
+        "priorRecognitionTicks": [
+          915,
+          1815,
+          2715,
+          3015,
+          3615,
+          3915,
+          5415,
+          5715,
+          6015,
+          6315,
+          12615
+        ],
+        "actualNativeSelection": {
+          "type": "strike",
+          "targetId": "object:625"
+        }
+      }
+    }
+  ]
+}

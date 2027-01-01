@@ -267,3 +267,10 @@ A separately scoped scene registry allows the developmental genome to assemble
 and retire observer memory modules without sharing learned state across agents.
 Both were verified in two independent native 900-second lives with exact
 ordinary behavior and earlier-memory parity.
+
+The optional own-place sensory recurrence module retains one complete
+personally observed sensory exposure per distinct own place visit, with
+entry visibility and time scope preserved. In a real 1800-second native
+life Mira later recalled her own previous encounter location when evaluating
+an existing move. Her body state did not permit choosing it. The mechanism
+does not know the peer's hidden location, share memories, or rank options.

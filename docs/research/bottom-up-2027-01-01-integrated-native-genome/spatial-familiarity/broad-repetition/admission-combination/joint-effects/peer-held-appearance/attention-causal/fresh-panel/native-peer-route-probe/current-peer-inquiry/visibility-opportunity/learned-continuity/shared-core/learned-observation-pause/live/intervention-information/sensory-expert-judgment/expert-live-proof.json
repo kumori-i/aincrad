@@ -1,0 +1,43 @@
+{
+  "checks": 77,
+  "seed": 74235,
+  "seconds": 900,
+  "ordinaryFields": 62,
+  "ordinaryHash": "2acd17094d861fcc700d67eff90de21b0d294347aef16f437bb387e80ea4683a",
+  "identicalEarlierPrivateMemories": true,
+  "authority": false,
+  "summary": [
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "calibration": 156,
+      "queries": 126,
+      "selected": {
+        "base": 126
+      },
+      "calibrationHash": "ab381f04ed492af6844afd1c561ff03c9eb702655f3db34d1951cc94d311137f",
+      "queryHash": "c5f083f69f68b74b5171cbdf521903a7f0dc05238b530516a87b711b4bea2c0e"
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "calibration": 156,
+      "queries": 94,
+      "selected": {
+        "base": 78,
+        "joint": 15,
+        "phase": 1
+      },
+      "calibrationHash": "38188e173a69284c9be37ecdca490fabfd43ad8f7b6f6efea14419e7573e56f1",
+      "queryHash": "263ea3fd9a22e42c05495ee075cc17810ca2e6b7e005a9d0194c5e8d9f01ebfa"
+    }
+  ]
+}

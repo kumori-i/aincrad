@@ -1,0 +1,135 @@
+{
+  "checks": 33,
+  "authority": false,
+  "seed": 74235,
+  "out": [
+    {
+      "actor": "mira",
+      "horizon": 300,
+      "recorded": [
+        {
+          "entry": 46410,
+          "recognized": 46710,
+          "cell": "[-82,10]",
+          "firstPersonallyVisibleSourceTick": 46605
+        }
+      ],
+      "recallTick": 62800,
+      "recallAt": 1046.6666666666667,
+      "forecast": {
+        "reason": "own-place-sensory-estimate",
+        "authority": false,
+        "uncertain": true,
+        "cell": "[-82,10]",
+        "general": {
+          "p": 0.6666666666666666,
+          "count": 1
+        },
+        "conditioned": {
+          "p": 0.6666666666666666,
+          "count": 1,
+          "witnessed": 1
+        },
+        "other": {
+          "p": 0.5,
+          "count": 0
+        },
+        "historyLimit": 64
+      },
+      "actualExistingAlternative": {
+        "type": "move",
+        "target": {
+          "x": -16320,
+          "y": 2160
+        }
+      },
+      "actualSelected": {
+        "type": "grasp",
+        "targetId": "object:731"
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "drowsy",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "bodySafe": false,
+      "rankClear": true,
+      "positiveAlternativeQueries": 1
+    },
+    {
+      "actor": "mira",
+      "horizon": 120,
+      "recorded": [
+        {
+          "entry": 48315,
+          "recognized": 48435,
+          "cell": "[-86,9]",
+          "firstPersonallyVisibleSourceTick": 48435
+        }
+      ],
+      "recallTick": 54064,
+      "recallAt": 901.0666666666667,
+      "forecast": {
+        "reason": "own-place-sensory-estimate",
+        "authority": false,
+        "uncertain": true,
+        "cell": "[-86,9]",
+        "general": {
+          "p": 0.25,
+          "count": 6
+        },
+        "conditioned": {
+          "p": 0.35714285714285715,
+          "count": 1,
+          "witnessed": 1
+        },
+        "other": {
+          "p": 0.14285714285714285,
+          "count": 5
+        },
+        "historyLimit": 64
+      },
+      "actualExistingAlternative": {
+        "type": "move",
+        "target": {
+          "x": -17200,
+          "y": 1920
+        }
+      },
+      "actualSelected": {
+        "type": "inspect_object",
+        "targetId": "object:751"
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "low",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "bodySafe": false,
+      "rankClear": true,
+      "positiveAlternativeQueries": 73
+    }
+  ]
+}

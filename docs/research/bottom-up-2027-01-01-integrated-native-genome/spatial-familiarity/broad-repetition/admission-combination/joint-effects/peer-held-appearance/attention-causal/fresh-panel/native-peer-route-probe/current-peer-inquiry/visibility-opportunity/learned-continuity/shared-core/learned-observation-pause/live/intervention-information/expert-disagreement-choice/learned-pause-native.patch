@@ -1,0 +1,12 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -837,2 +837,8 @@
+-      observePeerRouteOptional({phase:'route',result:option?structuredClone(option):null,alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target.x===option.target.x&&z.action.target.y===option.target.y)),base:{action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},protected:recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand,recoveryProtected,rngUnchanged:npc.rng===before});
++      const pauseBase={action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},pauseProtected=recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand;
++      const pause=observePeerRouteOptional({phase:'route',result:option?structuredClone(option):null,alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target.x===option.target.x&&z.action.target.y===option.target.y)),base:pauseBase,protected:pauseProtected,recoveryProtected,rngUnchanged:npc.rng===before});
++      // The existing wait primitive remains optional and bounded. Only an
++      // attested earlier own information forecast may alter its near tie.
++      if(pause?.reason==='eligible-observation-pause'&&pause.authority===false&&!pauseProtected&&npc.rng===before&&q&&typeof q.id==='string'&&distance(npc.position,q.position)>80&&distance(npc.position,q.position)<=NPC_RULES.visionRadius&&actorLineOfSight(npc,npc.position,q.position)&&pause.choice?.type==='wait'&&pause.choice.seconds===5&&JSON.stringify(pause.base)===JSON.stringify(pauseBase)&&Number.isFinite(pause.forecast?.general)&&Number.isFinite(pause.forecast?.conditioned)&&pause.forecast.general>=0&&pause.forecast.conditioned>pause.forecast.general&&pause.forecast.conditioned<=1&&pause.forecast.contextCount>=2&&pause.baseline===5+1.5*pause.forecast.general&&pause.score===5+1.5*pause.forecast.conditioned&&pause.baseline<=pauseBase.score&&pause.score>pauseBase.score){
++        selected={action:{type:'wait',seconds:5},score:5,reason:'My own earlier sensory experience suggests that a brief observation may reveal an unfamiliar change.'};choices.push(selected);
++      }
+     }

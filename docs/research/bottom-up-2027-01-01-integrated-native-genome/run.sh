@@ -3353,7 +3353,83 @@ for h in 300 120;do
  replay node --max-old-space-size=4096 audit-place-sensory-recurrence.mjs "phase-place-recurrence-$h.json" "$h" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
  compareArchive "phase-place-recurrence-$h.json" "$intInfo/place-recurrence/phase-place-recurrence-$h.json"
 done
-# CONTACT_PHASE_LONG_AND_WORLD_REPLAY
+# Same two natural native lives extended without behavior changes.
+phaseExtended="$lab/contact-phase-independent-v1/extended"
+phasePlaceLive="$lab/contact-phase-independent-v1/place-live"
+intStage "$phaseExtended" "$phaseLive"
+intOverlay "$intInfo/sustainable-care"
+intOverlay "$intInfo/place-recurrence"
+node --check contact-phase-extended-run.mjs
+for i in 0 1;do replay node --max-old-space-size=4096 contact-phase-extended-run.mjs "$i" admission-active observation-pause-holdout 1800 shadow on active shadow physical active withheld multi active withheld;done
+replay node --max-old-space-size=4096 audit-phase-extended-prefix.mjs phase-extended-prefix-proof.json observation-pause-holdout-intervention-information-live-0.json "$phaseLive/observation-pause-holdout-intervention-information-live-0.json" observation-pause-holdout-intervention-information-live-1.json "$phaseLive/observation-pause-holdout-intervention-information-live-1.json"
+compareArchive phase-extended-prefix-proof.json "$intInfo/sustainable-care/phase-extended-prefix-proof.json"
+replay node --max-old-space-size=4096 audit-sustainable-care.mjs sustainable-care-diagnosis.json observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive sustainable-care-diagnosis.json "$intInfo/sustainable-care/sustainable-care-diagnosis.json"
+for h in 300 120;do
+ replay node --max-old-space-size=4096 audit-place-sensory-recurrence.mjs "extended-place-recurrence-$h.json" "$h" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+ compareArchive "extended-place-recurrence-$h.json" "$intInfo/place-recurrence/extended-place-recurrence-$h.json"
+done
+intStage "$phasePlaceLive" "$phaseExtended"
+intOverlay "$intInfo/place-recurrence"
+node test-native-place-sensory-port.mjs
+node --check place-sensory-extended-live-run.mjs
+replay node --max-old-space-size=4096 place-sensory-extended-live-run.mjs 0 admission-active observation-pause-holdout 1800 shadow on active shadow physical active withheld multi active withheld
+replay node --max-old-space-size=4096 audit-place-sensory-live.mjs live-place-proof.json observation-pause-holdout-place-sensory-live-0.json "$phaseExtended/observation-pause-holdout-intervention-information-live-0.json" "$phaseExtended/extended-place-recurrence-300.json" "$phaseExtended/extended-place-recurrence-120.json"
+compareArchive live-place-proof.json "$intInfo/place-recurrence/live-place-proof.json"
+replay node --max-old-space-size=4096 audit-actual-place-recall.mjs actual-place-recall-proof.json observation-pause-holdout-place-sensory-live-0.json
+compareArchive actual-place-recall-proof.json "$intInfo/place-recurrence/actual-place-recall-proof.json"
+# Actual individually learned sensory expert selection, known calibration.
+expert="$intInfo/sensory-expert-judgment"
+expertLive="$lab/sensory-expert-live-v1/fresh"
+intStage "$expertLive" "$phaseLive"
+intOverlay "$expert"
+node test-own-sensory-expert-judgment.mjs
+node --check sensory-expert-live-run.mjs
+replay node --max-old-space-size=4096 audit-sensory-expert-judgment.mjs expert-calibration.json "$phaseLive/observation-pause-holdout-intervention-information-live-0.json" "$phaseLive/observation-pause-holdout-intervention-information-live-1.json"
+compareArchive expert-calibration.json "$expert/expert-calibration.json"
+replay node --max-old-space-size=4096 audit-sensory-expert-live-replay.mjs expert-live-calibration-replay.json "$phaseLive/observation-pause-holdout-intervention-information-live-0.json"
+compareArchive expert-live-calibration-replay.json "$expert/expert-live-calibration-replay.json"
+replay node --max-old-space-size=4096 sensory-expert-live-run.mjs 0 admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld
+replay node --max-old-space-size=4096 audit-sensory-expert-live-parity.mjs expert-live-proof.json observation-pause-holdout-sensory-expert-live-0.json "$phaseLive/observation-pause-holdout-intervention-information-live-0.json" expert-live-calibration-replay.json
+compareArchive expert-live-proof.json "$expert/expert-live-proof.json"
+replay node --max-old-space-size=4096 audit-actual-sensory-expert-selection.mjs actual-expert-selection-proof.json observation-pause-holdout-sensory-expert-live-0.json
+compareArchive actual-expert-selection-proof.json "$expert/actual-expert-selection-proof.json"
+
+# Matched natural resource accessibility and independent expert assay.
+compact="$intInfo/compact-habitat"
+compactPanel="$lab/compact-habitat-panel"
+compactLive="$lab/compact-habitat-v1/fresh"
+mkdir -p "$compactPanel";cd "$compactPanel"
+cp "$phasePanel/"*.json "$phasePanel/peer-cue.mjs" .
+cp -aL "$phasePanel/source" source
+cp "$compact/"{select-compact-matched-habitat.mjs,prior-contact-phase-panel.json} .
+(cd "$compact";sha256sum -c compact-habitat-freeze.sha256)
+node select-compact-matched-habitat.mjs
+cmp observation-pause-holdout-panel.json "$compact/observation-pause-holdout-panel.json"
+cmp observation-pause-holdout-selection.json "$compact/observation-pause-holdout-selection.json"
+intStage "$compactLive" "$phaseExtended"
+cp "$compactPanel/observation-pause-holdout-panel.json" .
+intOverlay "$compact"
+node --check compact-matched-native-run.mjs
+for i in 0 1 2 3;do
+ replay node --max-old-space-size=4096 compact-matched-native-run.mjs "$i" admission-active observation-pause-holdout 1800 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-sustainable-care.mjs "compact-care-$i.json" "observation-pause-holdout-intervention-information-live-$i.json"
+ compareArchive "compact-care-$i.json" "$compact/compact-care-$i.json"
+done
+replay node --max-old-space-size=4096 audit-compact-matched.mjs compact-matched-result.json observation-pause-holdout-panel.json observation-pause-holdout-intervention-information-live-0.json compact-care-0.json observation-pause-holdout-intervention-information-live-1.json compact-care-1.json observation-pause-holdout-intervention-information-live-2.json compact-care-2.json observation-pause-holdout-intervention-information-live-3.json compact-care-3.json
+compareArchive compact-matched-result.json "$compact/compact-matched-result.json"
+# Copy only read-only assay helpers, not the alternate native observer port.
+cp "$expert/"{own-sensory-expert-judgment.mjs,audit-sensory-expert-judgment.mjs,visible-contact-phase.mjs,own-observed-window-predictor.mjs,learned-observation-pause.mjs} .
+replay node --max-old-space-size=4096 audit-sensory-expert-judgment.mjs expert-independent-compact.json observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json observation-pause-holdout-intervention-information-live-2.json observation-pause-holdout-intervention-information-live-3.json
+compareArchive expert-independent-compact.json "$expert/expert-independent-compact.json"
+for h in 300 120;do
+ replay node --max-old-space-size=4096 audit-place-sensory-recurrence.mjs "compact-place-recurrence-$h.json" "$h" observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json observation-pause-holdout-intervention-information-live-2.json observation-pause-holdout-intervention-information-live-3.json
+ compareArchive "compact-place-recurrence-$h.json" "$compact/compact-place-recurrence-$h.json"
+done
+# FOOD_PURPOSE_DIAGNOSTIC_REPLAY
+
+# EXPERT_DISAGREEMENT_REPLAY
+
 
 # No second actual pause in earlier shorter lives. Extended natural recurrence.
 extCal="$lab/extended-pause-life-v1/calibration"

@@ -1,0 +1,1614 @@
+{
+  "checks": 425,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74238,
+      "actors": [
+        {
+          "actor": "aster",
+          "halves": [
+            {
+              "from": 0,
+              "to": 900,
+              "epochs": [
+                0
+              ],
+              "bodyEnergy": {
+                "steady": 11,
+                "waning": 79
+              },
+              "bodyHunger": {
+                "content": 90
+              },
+              "bodyOverall": {
+                "settled": 90
+              },
+              "frames": 3599,
+              "awakeFrames": 3599,
+              "visiblePeerFrames": 2886,
+              "visiblePeerFraction": 0.8018894137260351,
+              "peerRouteQueries": 94,
+              "optionalUnderstandingMenus": 178,
+              "decisions": 258,
+              "needs": {
+                "understanding": 192,
+                "water": 4,
+                "food": 60,
+                "rest": 2
+              },
+              "needActions": {
+                "[\"understanding\",\"inspect_object\"]": 51,
+                "[\"understanding\",\"catch\"]": 14,
+                "[\"understanding\",\"grasp\"]": 26,
+                "[\"understanding\",\"strike\"]": 30,
+                "[\"understanding\",\"pull\"]": 22,
+                "[\"water\",\"move\"]": 1,
+                "[\"water\",\"fill_flask\"]": 1,
+                "[\"water\",\"drink\"]": 2,
+                "[\"understanding\",\"sample\"]": 14,
+                "[\"understanding\",\"move\"]": 21,
+                "[\"understanding\",\"release\"]": 13,
+                "[\"food\",\"sample\"]": 42,
+                "[\"food\",\"pull\"]": 10,
+                "[\"food\",\"release\"]": 1,
+                "[\"food\",\"move\"]": 7,
+                "[\"rest\",\"rest\"]": 2,
+                "[\"understanding\",\"swim\"]": 1
+              },
+              "foodDispatch": {
+                "[\"water\",\"admitted\"]": 1,
+                "[\"water\",\"not-admitted\"]": 3,
+                "[\"food\",\"admitted\"]": 60
+              },
+              "foodReceipts": {
+                "[\"water\",\"move\",\"ARRIVED\"]": 1,
+                "[\"food\",\"sample\",\"SWALLOWED\"]": 42,
+                "[\"food\",\"pull\",\"piece_detached\"]": 10,
+                "[\"food\",\"release\",\"object_released\"]": 1,
+                "[\"food\",\"move\",\"ARRIVED\"]": 7
+              },
+              "actualMetabolicReceipts": 58,
+              "authenticFeedback": {
+                "[\"water relief\",\"unchanged\",\"unchanged\",\"easing\"]": 45,
+                "[\"sustained\",\"easing\",\"easing\",\"unchanged\"]": 43
+              },
+              "energyLedger": {
+                "sampleFrom": 10,
+                "sampleTo": 900,
+                "availableBefore": 1090.7305344442686,
+                "availableAfter": 567.8528649081551,
+                "storedBefore": 84000,
+                "storedAfter": 83819.2277777713,
+                "stockDelta": -703.6498917648132,
+                "ingestedKcal": 607.9999999999999,
+                "absorbedKcal": 518.2858350240462,
+                "metabolizedKcal": 1221.9357267549576,
+                "discardedKcal": 0.015541965302084269,
+                "outsideAssistanceKcal": 0,
+                "sourceResidual": -3.3901756069099065e-8,
+                "stomachRemainingBefore": 0,
+                "stomachRemainingAfter": 1.3332169312169009
+              },
+              "foodPairs": [
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 2678,
+                  "endTick": 2792,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.899999999999892
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 8326,
+                  "endTick": 8519,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 3.2145009360978216
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 11321,
+                  "endTick": 11597,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.592144194425459
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 11636,
+                  "endTick": 11822,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 3.0917886975737057
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 13823,
+                  "endTick": 14002,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.980754072506132
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 14041,
+                  "endTick": 14217,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.929264338804293
+                },
+                {
+                  "need": "food",
+                  "action": "release",
+                  "decisionTick": 16840,
+                  "endTick": 16904,
+                  "code": "object_released",
+                  "ok": true,
+                  "duration": 1.0600418391681277
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 16944,
+                  "endTick": 17117,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.880285789047398
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 17157,
+                  "endTick": 17328,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.8336959513492666
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 17368,
+                  "endTick": 17536,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.789378326848092
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 17576,
+                  "endTick": 17741,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.7472220983986007
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 17781,
+                  "endTick": 18037,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.2582201035801885
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 18077,
+                  "endTick": 18240,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.7071218534714703
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 18280,
+                  "endTick": 18485,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 3.4166666666635592
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 18525,
+                  "endTick": 18777,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.1846633411489895
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 18817,
+                  "endTick": 18978,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.668977320567098
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 20416,
+                  "endTick": 20574,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.632693118484624
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 21834,
+                  "endTick": 21988,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.5653472140914437
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 23276,
+                  "endTick": 23375,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.6499999999984993
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 23415,
+                  "endTick": 23658,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.048137073356095
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 23698,
+                  "endTick": 23849,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.5044101198450215
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 24784,
+                  "endTick": 24933,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.47615195485007
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 24973,
+                  "endTick": 25120,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.4492719568244756
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 25160,
+                  "endTick": 25306,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.423702911772009
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 25346,
+                  "endTick": 25490,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.3993808837617183
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 25530,
+                  "endTick": 25596,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.0999999999989996
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 25636,
+                  "endTick": 25876,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.98482618121156
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 25916,
+                  "endTick": 26059,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.3762450550547993
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 26099,
+                  "endTick": 26241,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.35423757402857
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 28950,
+                  "endTick": 29088,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.294448203747731
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 29227,
+                  "endTick": 29460,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.8673169335306716
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 29500,
+                  "endTick": 29637,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.276430002233777
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 31683,
+                  "endTick": 31818,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.2429870158415826
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 31858,
+                  "endTick": 31992,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.2274786060776877
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 32032,
+                  "endTick": 32165,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.2127265503830573
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 32205,
+                  "endTick": 32337,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.1986939609344516
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 32377,
+                  "endTick": 32509,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.185345748948999
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 32549,
+                  "endTick": 32714,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.749999999997499
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 32754,
+                  "endTick": 32983,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.812824743667283
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 33023,
+                  "endTick": 33154,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.1726485369439636
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 38452,
+                  "endTick": 38582,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.1605705752756506
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 38622,
+                  "endTick": 38787,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.749999999997499
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 38827,
+                  "endTick": 39053,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.760990169263749
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 39093,
+                  "endTick": 39222,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.149081662748759
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 41230,
+                  "endTick": 41358,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.1178688744984466
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 41398,
+                  "endTick": 41525,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.1084625484932578
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 41565,
+                  "endTick": 41691,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0995149744206762
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 41731,
+                  "endTick": 41857,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0910037786849363
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 41897,
+                  "endTick": 42022,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0829076788634158
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 42062,
+                  "endTick": 42227,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.749999999997499
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 42267,
+                  "endTick": 42490,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.711683596884635
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 42530,
+                  "endTick": 42655,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.075206430489491
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 44154,
+                  "endTick": 44583,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 7.149999999993497
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 44623,
+                  "endTick": 44843,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.664781734416348
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 44883,
+                  "endTick": 45008,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0678807764308247
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 45476,
+                  "endTick": 45600,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0542838728326407
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 47008,
+                  "endTick": 47131,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0479786239518165
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 48670,
+                  "endTick": 48793,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0419808856875763
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 48833,
+                  "endTick": 48956,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.036275660570177
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 48996,
+                  "endTick": 49118,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.030848682565106
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 49158,
+                  "endTick": 49280,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.025686381400565
+                }
+              ]
+            },
+            {
+              "from": 900,
+              "to": 1800,
+              "epochs": [
+                0
+              ],
+              "bodyEnergy": {
+                "waning": 32,
+                "low": 59
+              },
+              "bodyHunger": {
+                "content": 64,
+                "peckish": 15,
+                "hungry": 12
+              },
+              "bodyOverall": {
+                "settled": 80,
+                "uncomfortable": 11
+              },
+              "frames": 3600,
+              "awakeFrames": 3265,
+              "visiblePeerFrames": 779,
+              "visiblePeerFraction": 0.23859111791730475,
+              "peerRouteQueries": 4,
+              "optionalUnderstandingMenus": 91,
+              "decisions": 157,
+              "needs": {
+                "food": 4,
+                "understanding": 105,
+                "safety": 30,
+                "rest": 6,
+                "water": 12
+              },
+              "needActions": {
+                "[\"food\",\"move\"]": 1,
+                "[\"food\",\"pull\"]": 1,
+                "[\"food\",\"sample\"]": 2,
+                "[\"understanding\",\"inspect_object\"]": 22,
+                "[\"understanding\",\"move\"]": 19,
+                "[\"understanding\",\"swim\"]": 14,
+                "[\"safety\",\"swim\"]": 30,
+                "[\"rest\",\"rest\"]": 5,
+                "[\"water\",\"move\"]": 4,
+                "[\"water\",\"fill_flask\"]": 3,
+                "[\"water\",\"drink\"]": 5,
+                "[\"understanding\",\"grasp\"]": 10,
+                "[\"understanding\",\"strike\"]": 18,
+                "[\"understanding\",\"catch\"]": 9,
+                "[\"understanding\",\"pull\"]": 10,
+                "[\"understanding\",\"sample\"]": 2,
+                "[\"understanding\",\"release\"]": 1,
+                "[\"rest\",\"sleep\"]": 1
+              },
+              "foodDispatch": {
+                "[\"food\",\"admitted\"]": 4,
+                "[\"water\",\"admitted\"]": 4,
+                "[\"water\",\"not-admitted\"]": 8
+              },
+              "foodReceipts": {
+                "[\"food\",\"move\",\"ARRIVED\"]": 1,
+                "[\"food\",\"pull\",\"piece_detached\"]": 1,
+                "[\"food\",\"sample\",\"SWALLOWED\"]": 2,
+                "[\"water\",\"move\",\"ROUTE_BLOCKED\"]": 1,
+                "[\"water\",\"move\",\"ARRIVED\"]": 3
+              },
+              "actualMetabolicReceipts": 9,
+              "authenticFeedback": {
+                "[\"water relief\",\"unchanged\",\"unchanged\",\"easing\"]": 12,
+                "[\"sustained\",\"easing\",\"easing\",\"unchanged\"]": 3
+              },
+              "energyLedger": {
+                "sampleFrom": 900,
+                "sampleTo": 1800,
+                "availableBefore": 567.8528649081551,
+                "availableAfter": 270.98233811092473,
+                "storedBefore": 83819.2277777713,
+                "storedAfter": 83069.12777774443,
+                "stockDelta": -1046.9705268240941,
+                "ingestedKcal": 19,
+                "absorbedKcal": 108.69032132753216,
+                "metabolizedKcal": 1155.6608481264434,
+                "discardedKcal": 0.008301683407384509,
+                "outsideAssistanceKcal": 0,
+                "sourceResidual": -2.518299879739061e-8,
+                "stomachRemainingBefore": 1.3332169312169009,
+                "stomachRemainingAfter": 0
+              },
+              "foodPairs": [
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 54241,
+                  "endTick": 54571,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 5.499999999994998
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 54611,
+                  "endTick": 54829,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.6201673027726278
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 54869,
+                  "endTick": 54991,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.0207758486347185
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 57154,
+                  "endTick": 57275,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.016104805377871
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 66818,
+                  "endTick": 66878,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 66918,
+                  "endTick": 67061,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.3833333333311657
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 81852,
+                  "endTick": 81957,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.7499999999984084
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 99558,
+                  "endTick": 99690,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.199999999997999
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "halves": [
+            {
+              "from": 0,
+              "to": 900,
+              "epochs": [
+                0
+              ],
+              "bodyEnergy": {
+                "steady": 12,
+                "waning": 69,
+                "low": 9
+              },
+              "bodyHunger": {
+                "content": 90
+              },
+              "bodyOverall": {
+                "settled": 90
+              },
+              "frames": 3599,
+              "awakeFrames": 3599,
+              "visiblePeerFrames": 2886,
+              "visiblePeerFraction": 0.8018894137260351,
+              "peerRouteQueries": 121,
+              "optionalUnderstandingMenus": 216,
+              "decisions": 270,
+              "needs": {
+                "understanding": 230,
+                "water": 7,
+                "food": 31,
+                "rest": 2
+              },
+              "needActions": {
+                "[\"understanding\",\"inspect_object\"]": 52,
+                "[\"understanding\",\"strike\"]": 34,
+                "[\"understanding\",\"pull\"]": 27,
+                "[\"understanding\",\"grasp\"]": 32,
+                "[\"understanding\",\"release\"]": 17,
+                "[\"understanding\",\"catch\"]": 19,
+                "[\"understanding\",\"sample\"]": 17,
+                "[\"water\",\"move\"]": 2,
+                "[\"water\",\"fill_flask\"]": 2,
+                "[\"water\",\"drink\"]": 3,
+                "[\"understanding\",\"move\"]": 30,
+                "[\"food\",\"sample\"]": 16,
+                "[\"food\",\"grasp\"]": 3,
+                "[\"food\",\"pull\"]": 6,
+                "[\"food\",\"move\"]": 6,
+                "[\"rest\",\"rest\"]": 2,
+                "[\"understanding\",\"swim\"]": 2
+              },
+              "foodDispatch": {
+                "[\"water\",\"admitted\"]": 2,
+                "[\"water\",\"not-admitted\"]": 5,
+                "[\"food\",\"admitted\"]": 28,
+                "[\"food\",\"not-admitted\"]": 3
+              },
+              "foodReceipts": {
+                "[\"water\",\"move\",\"ARRIVED\"]": 2,
+                "[\"food\",\"sample\",\"SWALLOWED\"]": 16,
+                "[\"food\",\"pull\",\"piece_detached\"]": 6,
+                "[\"food\",\"move\",\"ARRIVED\"]": 5,
+                "[\"food\",\"move\",\"ROUTE_BLOCKED\"]": 1
+              },
+              "actualMetabolicReceipts": 36,
+              "authenticFeedback": {
+                "[\"water relief\",\"unchanged\",\"unchanged\",\"easing\"]": 22,
+                "[\"sustained\",\"easing\",\"easing\",\"unchanged\"]": 17
+              },
+              "energyLedger": {
+                "sampleFrom": 10,
+                "sampleTo": 900,
+                "availableBefore": 1082.3038677775664,
+                "availableAfter": 485.27779413135335,
+                "storedBefore": 84000,
+                "storedAfter": 83539.30888887239,
+                "stockDelta": -1057.717184773821,
+                "ingestedKcal": 190,
+                "absorbedKcal": 177.70329514639266,
+                "metabolizedKcal": 1235.4204799004663,
+                "discardedKcal": 0.007022314303618299,
+                "outsideAssistanceKcal": 0,
+                "sourceResidual": -1.9747403712244704e-8,
+                "stomachRemainingBefore": 0,
+                "stomachRemainingAfter": 12.289682539683874
+              },
+              "foodPairs": [
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 2918,
+                  "endTick": 3065,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.4499999999998607
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 7677,
+                  "endTick": 7870,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 3.2145009360978216
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 8128,
+                  "endTick": 8318,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 3.1516112333374626
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 11117,
+                  "endTick": 11388,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.502301761910661
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 11427,
+                  "endTick": 11610,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 3.034883741306974
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 13617,
+                  "endTick": 13793,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.929264338804293
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 19864,
+                  "endTick": 19963,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.6499999999984993
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 20003,
+                  "endTick": 20259,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.2582201035801885
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 20299,
+                  "endTick": 20467,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.789378326848092
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 22550,
+                  "endTick": 22713,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.7071218534714703
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 25877,
+                  "endTick": 25976,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.6499999999984993
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 26016,
+                  "endTick": 26259,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 4.048137073356095
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 26299,
+                  "endTick": 26457,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.632693118484624
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 28463,
+                  "endTick": 28617,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.5653472140914437
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 30130,
+                  "endTick": 30229,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.6499999999984993
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 30349,
+                  "endTick": 30502,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.5341171119408394
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 35285,
+                  "endTick": 35384,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.6499999999984993
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 35424,
+                  "endTick": 35664,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.98482618121156
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 35704,
+                  "endTick": 35855,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.5044101198450215
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 37910,
+                  "endTick": 38056,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.423702911772009
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 40816,
+                  "endTick": 41052,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.9246029977122863
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 41092,
+                  "endTick": 41232,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.333303410517279
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 42677,
+                  "endTick": 42815,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.294448203747731
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 43267,
+                  "endTick": 43404,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.276430002233777
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 45747,
+                  "endTick": 46168,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 7.016666666660285
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 46208,
+                  "endTick": 46214,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 0.09999999999990905
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 46254,
+                  "endTick": 46597,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 5.716666666661467
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 46677,
+                  "endTick": 46910,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.8673169335306716
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 46950,
+                  "endTick": 47086,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.25929055877712
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 52267,
+                  "endTick": 52402,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.2429870158415826
+                }
+              ]
+            },
+            {
+              "from": 900,
+              "to": 1800,
+              "epochs": [
+                0
+              ],
+              "bodyEnergy": {
+                "low": 91
+              },
+              "bodyHunger": {
+                "content": 91
+              },
+              "bodyOverall": {
+                "settled": 15,
+                "uncomfortable": 76
+              },
+              "frames": 3600,
+              "awakeFrames": 3254,
+              "visiblePeerFrames": 779,
+              "visiblePeerFraction": 0.23939766441303012,
+              "peerRouteQueries": 4,
+              "optionalUnderstandingMenus": 75,
+              "decisions": 143,
+              "needs": {
+                "water": 38,
+                "understanding": 83,
+                "food": 10,
+                "rest": 6,
+                "safety": 6
+              },
+              "needActions": {
+                "[\"water\",\"drink\"]": 7,
+                "[\"understanding\",\"move\"]": 27,
+                "[\"food\",\"move\"]": 2,
+                "[\"food\",\"pull\"]": 2,
+                "[\"food\",\"sample\"]": 6,
+                "[\"understanding\",\"inspect_object\"]": 17,
+                "[\"rest\",\"rest\"]": 5,
+                "[\"understanding\",\"swim\"]": 6,
+                "[\"understanding\",\"strike\"]": 10,
+                "[\"water\",\"move\"]": 29,
+                "[\"water\",\"fill_flask\"]": 2,
+                "[\"safety\",\"swim\"]": 6,
+                "[\"understanding\",\"catch\"]": 4,
+                "[\"understanding\",\"pull\"]": 8,
+                "[\"understanding\",\"grasp\"]": 6,
+                "[\"understanding\",\"sample\"]": 2,
+                "[\"understanding\",\"release\"]": 3,
+                "[\"rest\",\"sleep\"]": 1
+              },
+              "foodDispatch": {
+                "[\"water\",\"not-admitted\"]": 9,
+                "[\"food\",\"admitted\"]": 10,
+                "[\"water\",\"admitted\"]": 29
+              },
+              "foodReceipts": {
+                "[\"food\",\"move\",\"ARRIVED\"]": 2,
+                "[\"food\",\"pull\",\"piece_detached\"]": 2,
+                "[\"food\",\"sample\",\"SWALLOWED\"]": 6,
+                "[\"water\",\"move\",\"ROUTE_BLOCKED\"]": 25,
+                "[\"water\",\"move\",\"ACTION_TIMEOUT\"]": 3,
+                "[\"water\",\"move\",\"ARRIVED\"]": 1
+              },
+              "actualMetabolicReceipts": 15,
+              "authenticFeedback": {
+                "[\"sustained\",\"easing\",\"easing\",\"unchanged\"]": 10,
+                "[\"water relief\",\"unchanged\",\"unchanged\",\"easing\"]": 15
+              },
+              "energyLedger": {
+                "sampleFrom": 900,
+                "sampleTo": 1800,
+                "availableBefore": 485.27779413135335,
+                "availableAfter": 269.05602422637565,
+                "storedBefore": 83539.30888887239,
+                "storedAfter": 82759.30888884445,
+                "stockDelta": -996.2217699329194,
+                "ingestedKcal": 76,
+                "absorbedKcal": 86.72122758706277,
+                "metabolizedKcal": 1082.9429974945735,
+                "discardedKcal": 0.006031672728161505,
+                "outsideAssistanceKcal": 0,
+                "sourceResidual": -2.5408667170268018e-8,
+                "stomachRemainingBefore": 12.289682539683874,
+                "stomachRemainingAfter": 1.5624232804233735
+              },
+              "foodPairs": [
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 55710,
+                  "endTick": 55887,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 2.949999999997317
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 55927,
+                  "endTick": 56156,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.812824743667283
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 56196,
+                  "endTick": 56330,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.2274786060776877
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 62628,
+                  "endTick": 62761,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.2127265503830573
+                },
+                {
+                  "need": "food",
+                  "action": "move",
+                  "decisionTick": 65668,
+                  "endTick": 65901,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 3.8833333333298015
+                },
+                {
+                  "need": "food",
+                  "action": "pull",
+                  "decisionTick": 65941,
+                  "endTick": 66167,
+                  "code": "piece_detached",
+                  "ok": true,
+                  "duration": 3.760990169263749
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 66207,
+                  "endTick": 66339,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.1986939609344516
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 73000,
+                  "endTick": 73132,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.185345748948999
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 74401,
+                  "endTick": 74461,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 74501,
+                  "endTick": 74561,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 74601,
+                  "endTick": 75322,
+                  "code": "ACTION_TIMEOUT",
+                  "ok": false,
+                  "duration": 12.016666666655738
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 75362,
+                  "endTick": 75422,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 75462,
+                  "endTick": 75522,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 75562,
+                  "endTick": 76283,
+                  "code": "ACTION_TIMEOUT",
+                  "ok": false,
+                  "duration": 12.016666666655738
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 76323,
+                  "endTick": 77044,
+                  "code": "ACTION_TIMEOUT",
+                  "ok": false,
+                  "duration": 12.016666666655738
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77084,
+                  "endTick": 77144,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77184,
+                  "endTick": 77244,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77284,
+                  "endTick": 77344,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77384,
+                  "endTick": 77444,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77484,
+                  "endTick": 77544,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77584,
+                  "endTick": 77644,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77684,
+                  "endTick": 77744,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 77784,
+                  "endTick": 77844,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 82425,
+                  "endTick": 82485,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 82525,
+                  "endTick": 82585,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 82625,
+                  "endTick": 82685,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 82725,
+                  "endTick": 82785,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 82825,
+                  "endTick": 82885,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 82925,
+                  "endTick": 82985,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83025,
+                  "endTick": 83085,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83125,
+                  "endTick": 83185,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83225,
+                  "endTick": 83285,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83325,
+                  "endTick": 83385,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83425,
+                  "endTick": 83485,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83525,
+                  "endTick": 83585,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83625,
+                  "endTick": 83685,
+                  "code": "ROUTE_BLOCKED",
+                  "ok": false,
+                  "duration": 0.9999999999990905
+                },
+                {
+                  "need": "water",
+                  "action": "move",
+                  "decisionTick": 83890,
+                  "endTick": 83954,
+                  "code": "ARRIVED",
+                  "ok": true,
+                  "duration": 1.0666666666656965
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 95678,
+                  "endTick": 95807,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.149081662748759
+                },
+                {
+                  "need": "food",
+                  "action": "sample",
+                  "decisionTick": 100835,
+                  "endTick": 100964,
+                  "code": "SWALLOWED",
+                  "ok": true,
+                  "duration": 2.138153071097665
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

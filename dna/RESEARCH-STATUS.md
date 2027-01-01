@@ -674,3 +674,33 @@ zero eligible unchanged pause gates; do not promote. Own place exposure
 diagnostic captured actual distinct personally witnessed reappearances
 but zero safe unmodified native positive encounter alternatives.
 Longer lives and exact live place memory investigation underway.
+
+### Jan1 23:27 UTC: 80th optional private place-sensory memory
+Fresh extended74235/74236 prefixes exact (152 checks). In the first
+and latter halves actual personally visible peer fraction fell80.2%→26.0%;
+queries374→44. Actual four-individual energy absorption837/1169 kcal
+versus metabolism5073/4275;49/100 completed food-driven movement
+attempts failed,132 actual samples swallowed. Not a task reward or
+causal attribution. Existing body protection correctly excludes all
+138 prospectively positive shorter own-place alternatives.
+Live74235 exact 62 ordinary fields, three prior private sensory
+streams,196 complete personal visit-horizon records,87 live parity checks,
+33 actual recall checks. Mira later estimated a possible re-encounter
+from earlier direct observation and existing movement option (body-vetoed).
+Read-only inherited mechanism, no rank/utility promotion. Next determine
+why currently available genuine food-purpose alternatives are not reliably
+ordered or reached; same native no-action diagnostic underway.
+
+### Jan1 23:33 UTC: native individual forecast reliability and habitat contrast
+Full80 genome package test passed including new place memory. Actual
+separate native expert calibration reproduced 62 ordinary and all earlier
+private memory fields (77 checks); Aster kept base126/126, while Mira
+learned a different representation at16/94 queries. Four independent
+compact/diffuse 1800s lives:627 paired passive predictions,69 witnessed,
+76 self-selected alternative cue predictions. Selected AUC .745 vs base
+.735, Brier .08620 vs .08595 slightly worse; no broad forecast superiority.
+One actual native base-only pause opportunity at164.75s (Aster phase
+.154 vs pose .352); same genuine gate disagreement causal test underway.
+Static compact habitats improved first-half visibility both pairs, but
+later social visibility mixed and later absorbed energy lower in both.
+More proximate resources alone are not a sustainable solution.
