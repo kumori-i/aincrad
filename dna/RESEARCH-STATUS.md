@@ -593,3 +593,16 @@ Fresh74231/74232 held-out geometry and source frozen, no behavior
 run yet. Next measure independent actual learned pause opportunities
 and own paid intervention-specific information yield without
 changing curiosity coefficients or forcing social following.
+
+### Jan1 22:13 UTC: actual action-specific knowledge of an observation attempt
+Native74230 learned-pause re-run verified64 ordinary fields and both
+original live sensory memories exact;2535 offline receipt checks,324
+live parity +39 acquisition checks. Before Aster's actual wait there
+was no own comparable wait estimate. After actual completed5.0167s
+WAITED with no witnessed change, his private action-information model
+received one complete2s and5s own wait exposure, uncertain prior
+posterior1/3 at next actual menu320.5833s. This is distinct from
+passive perceptual .275758 and uses no external reward. Sparse
+action-specific forecasts underperform no-witness in calibration;
+no rank authority. New independent holdouts and runtime assembly
+parity underway.

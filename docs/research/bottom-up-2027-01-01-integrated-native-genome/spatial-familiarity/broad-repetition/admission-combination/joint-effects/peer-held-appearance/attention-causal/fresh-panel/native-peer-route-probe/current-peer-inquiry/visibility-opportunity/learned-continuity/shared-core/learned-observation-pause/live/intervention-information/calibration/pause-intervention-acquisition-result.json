@@ -1,0 +1,152 @@
+{
+  "checks": 39,
+  "seed": 74230,
+  "authority": false,
+  "actor": "aster",
+  "gateAt": 314.90000000004227,
+  "exposures": [
+    {
+      "horizon": 120,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":105}",
+        "action": "wait",
+        "source": "mira",
+        "completionCode": "WAITED",
+        "decisionTick": 18894,
+        "windowEndTick": 19014,
+        "completionTick": 19195,
+        "recognizedTick": 19195,
+        "admitted": true,
+        "completed": true,
+        "observedAtStart": true,
+        "completeWindow": true,
+        "eventOccurred": false,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "middle"
+        },
+        "elapsedActionSeconds": 5.016666666662104,
+        "authority": false,
+        "provenance": "own-completed-information-intervention"
+      },
+      "before": {
+        "t": 18894,
+        "estimate": {
+          "reason": "no-prior-comparable-own-action",
+          "authority": false,
+          "uncertain": true,
+          "action": "wait",
+          "general": null,
+          "coarse": null,
+          "specific": null,
+          "meanElapsedActionSeconds": null
+        }
+      },
+      "after": {
+        "t": 19235,
+        "actualAction": "inspect_object",
+        "waitEstimate": {
+          "reason": "own-intervention-information-estimate",
+          "authority": false,
+          "uncertain": true,
+          "action": "wait",
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "general": {
+            "p": 0.3333333333333333,
+            "count": 1
+          },
+          "coarse": {
+            "p": 0.3333333333333333,
+            "count": 0
+          },
+          "specific": {
+            "p": 0.3333333333333333,
+            "count": 0
+          },
+          "meanElapsedActionSeconds": 5.016666666662104,
+          "actionSupport": 1,
+          "historySaturated": false
+        }
+      }
+    },
+    {
+      "horizon": 300,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":105}",
+        "action": "wait",
+        "source": "mira",
+        "completionCode": "WAITED",
+        "decisionTick": 18894,
+        "windowEndTick": 19194,
+        "completionTick": 19195,
+        "recognizedTick": 19195,
+        "admitted": true,
+        "completed": true,
+        "observedAtStart": true,
+        "completeWindow": true,
+        "eventOccurred": false,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "middle"
+        },
+        "elapsedActionSeconds": 5.016666666662104,
+        "authority": false,
+        "provenance": "own-completed-information-intervention"
+      },
+      "before": {
+        "t": 18894,
+        "estimate": {
+          "reason": "no-prior-comparable-own-action",
+          "authority": false,
+          "uncertain": true,
+          "action": "wait",
+          "general": null,
+          "coarse": null,
+          "specific": null,
+          "meanElapsedActionSeconds": null
+        }
+      },
+      "after": {
+        "t": 19235,
+        "actualAction": "inspect_object",
+        "waitEstimate": {
+          "reason": "own-intervention-information-estimate",
+          "authority": false,
+          "uncertain": true,
+          "action": "wait",
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "general": {
+            "p": 0.3333333333333333,
+            "count": 1
+          },
+          "coarse": {
+            "p": 0.3333333333333333,
+            "count": 0
+          },
+          "specific": {
+            "p": 0.3333333333333333,
+            "count": 0
+          },
+          "meanElapsedActionSeconds": 5.016666666662104,
+          "actionSupport": 1,
+          "historySaturated": false
+        }
+      }
+    }
+  ],
+  "interpretation": "own actual no-witness pause supplies a completed action-specific exposure, distinct from prior passive forecast; no benefit or causal superiority asserted"
+}
