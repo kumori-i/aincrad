@@ -152,10 +152,20 @@ raw parity hashes and all new portable module guards.
     may improve longer-lived procedural memory without assuming
     missing continuity.
 
-**Next**: complete two frozen 960s ordinary repeated-source lives,
-then test exact stored ancestry and delayed feedback preservation
-on already verified ordinary/active traces. No new rank or
-source placement.
+27. [Repeated natural lives](repeated-source/RESULT.md): both
+    independent seeds content with hunger after 960s; 44
+    temporal physical transfers, three exact new-instance
+    sustained bodily-transfer chains in seed74197. Seed74196
+    pending actual new tree fruit sample at horizon.
+28. [Partial-source own inquiry](partial-source/RESULT.md): one
+    qualifying new-instance motor alternative at Mira tick
+    27800 in independent seed74197, prior two own sustained
+    ingestions from the different same-looking source.
+
+**Next**: [actual matched transfer shadow](partial-live/PROTOCOL.md)
+then first actual eligibility trial, plus stored ancestry and
+delayed feedback preservation. The next extended ordinary
+source life is frozen separately. No learned food label.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

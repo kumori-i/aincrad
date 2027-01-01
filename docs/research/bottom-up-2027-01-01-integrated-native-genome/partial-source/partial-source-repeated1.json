@@ -1,0 +1,128 @@
+{
+  "checks": 738,
+  "results": {
+    "repeated1": {
+      "cutoff": -1,
+      "counts": {
+        "no-current-need": 56,
+        "existing-priority": 22,
+        "no-single-source-support": 68,
+        "incumbent-not-physical": 165,
+        "incumbent-not-visible-stationary": 39,
+        "incumbent-already-supported": 4,
+        "already-known-source": 8,
+        "no-supported-near-tie": 3,
+        "eligible": 1,
+        "priority-or-scope": 2
+      },
+      "gates": [
+        {
+          "t": 27800,
+          "actor": "mira",
+          "at": 463.3333333332406,
+          "scope": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "session": "capture-2"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 3,
+            "gap": 1.4381442973390222,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:741"
+              },
+              "score": 8.421870251186192,
+              "origin": null
+            },
+            "base": {
+              "action": {
+                "type": "strike",
+                "targetId": "object:741"
+              },
+              "score": 9.860014548525214,
+              "origin": null
+            },
+            "needs": [
+              "energy"
+            ],
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "prior": [
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:729",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 132,
+                "acquiredAt": 198.45000000005007,
+                "outputTarget": "object:729",
+                "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "secondMotor": "sample",
+                "secondEvent": 134,
+                "sampledAt": 202.26666666671977,
+                "ingestionId": "ingestion:8",
+                "feedbackId": "feedback:10",
+                "recognitionEvent": 162,
+                "recognizedAt": 235.43333333341283,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:729",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 132,
+                "acquiredAt": 198.45000000005007,
+                "outputTarget": "object:729",
+                "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "secondMotor": "sample",
+                "secondEvent": 164,
+                "sampledAt": 238.91666666674894,
+                "ingestionId": "ingestion:11",
+                "feedbackId": "feedback:31",
+                "recognitionEvent": 328,
+                "recognizedAt": 437.8666666665971,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              }
+            ],
+            "uncertain": true
+          }
+        }
+      ],
+      "chains": 52
+    }
+  }
+}

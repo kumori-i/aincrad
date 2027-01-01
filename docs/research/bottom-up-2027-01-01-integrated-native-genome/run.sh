@@ -839,7 +839,45 @@ cmp repeated-animal-identities.json "$repeated/repeated-animal-identities.json"
 cp repeated-panel.json fresh/
 cp "$repeated/"{AUDIT-PROTOCOL.md,audit-repeated.mjs,audit-freeze.sha256} .
 sha256sum -c audit-freeze.sha256
-# Frozen repeated-source ordinary 960-second runs in progress.
+(cd fresh;replay node repeated-run.mjs 0 admission-withheld repeated 960 shadow)
+(cd fresh;replay node repeated-run.mjs 1 admission-withheld repeated 960 shadow)
+replay node audit-repeated.mjs
+replay cmp repeated-results.json "$repeated/repeated-results.json"
+
+partial="$integrated/partial-source"
+mkdir "$lab/native-source-inquiry"
+cd "$lab/native-source-inquiry"
+cp "$partial/"{PROTOCOL.md,partial-source-inquiry.mjs,audit-partial-source.mjs,freeze.sha256} .
+ln -s ../native-mixed-opportunity/fresh/peer-cue.mjs .
+ln -s ../native-mixed-opportunity/fresh/body-relevance.mjs .
+sha256sum -c freeze.sha256
+replay node audit-partial-source.mjs repeated0 seed0 seed1
+replay cmp partial-source-repeated0-seed0-seed1.json "$partial/partial-source-repeated0-seed0-seed1.json"
+replay node audit-partial-source.mjs repeated1
+replay cmp partial-source-repeated1.json "$partial/partial-source-repeated1.json"
+
+partialLive="$integrated/partial-live"
+mkdir "$lab/native-partial-live"
+cd "$lab/native-partial-live"
+mkdir fresh
+cp ../native-seeded-habitat/fresh/*.mjs ../native-seeded-habitat/fresh/seeded-panel.json ../native-repeated-source/fresh/repeated-panel.json fresh/
+ln -s ../../native-ambient-change/fresh/source fresh/source
+cp "$partial/partial-source-inquiry.mjs" fresh/
+cp "$partialLive/"{PROTOCOL.md,select-partial.mjs,audit-partial-live.mjs,freeze.sha256} .
+cp "$partialLive/partial-run.mjs" fresh/
+sha256sum -c freeze.sha256
+# Actual partial-source shadow in progress.
+
+repeatedExtension="$integrated/repeated-extension"
+mkdir "$lab/native-repeated-extension"
+cd "$lab/native-repeated-extension"
+mkdir fresh
+cp ../native-repeated-source/fresh/*.mjs ../native-repeated-source/fresh/repeated-panel.json fresh/
+ln -s ../../native-mixed-opportunity/fresh/source fresh/source
+cp "$repeatedExtension/"{PROTOCOL.md,audit-extension-body.mjs,audit-extension-prefix.mjs,freeze.sha256} .
+cp "$repeatedExtension/repeated-extension-run.mjs" fresh/
+sha256sum -c freeze.sha256
+# Separate fixed 1440s extension pending.
 
 lineage="$integrated/material-lineage"
 mkdir "$lab/native-material-lineage"

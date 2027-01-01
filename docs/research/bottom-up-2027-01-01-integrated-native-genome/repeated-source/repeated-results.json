@@ -1,0 +1,1645 @@
+{
+  "checks": 226,
+  "results": [
+    {
+      "i": 0,
+      "status": "observed",
+      "counts": {
+        "physical:unknown": 108,
+        "physical:observed-nondetachment": 87,
+        "physical:material-detached": 30,
+        "physical:custody-acquired": 23,
+        "decision:inspect_object": 102,
+        "decision:catch": 30,
+        "decision:grasp": 50,
+        "decision:pull": 56,
+        "decision:strike": 70,
+        "decision:sample": 86,
+        "decision:move": 61,
+        "decision:release": 26,
+        "decision:fill_flask": 3,
+        "decision:drink": 5,
+        "decision:rest": 6,
+        "body:sustained": 49,
+        "body:water relief": 53
+      },
+      "linked": 88,
+      "unlinked": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 90,
+          "feedback": "feedback:7",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 90,
+          "feedback": "feedback:8",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 131,
+          "feedback": "feedback:10",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 131,
+          "feedback": "feedback:11",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 172,
+          "feedback": "feedback:19",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 174,
+          "feedback": "feedback:20",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 172,
+          "feedback": "feedback:21",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 176,
+          "feedback": "feedback:22",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 174,
+          "feedback": "feedback:23",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 178,
+          "feedback": "feedback:24",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 176,
+          "feedback": "feedback:25",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 178,
+          "feedback": "feedback:27",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 190,
+          "feedback": "feedback:28",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 190,
+          "feedback": "feedback:31",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        }
+      ],
+      "transfers": [],
+      "physicalTransfers": [
+        {
+          "actor": "mira",
+          "target": "object:631",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 26,
+          "at": 37.59999999999915,
+          "pastSources": [
+            "object:632"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:163",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 78,
+          "at": 104.71666666666201,
+          "pastSources": [
+            "object:632",
+            "object:631"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 92,
+          "at": 123.18333333332762,
+          "pastSources": [
+            "object:723"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:724",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 98,
+          "at": 131.04999999999643,
+          "pastSources": [
+            "object:726"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:633",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 100,
+          "at": 134.3166666666657,
+          "pastSources": [
+            "object:632"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:163",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 156,
+          "at": 202.9000000000536,
+          "pastSources": [
+            "object:632",
+            "object:633"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:633",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 162,
+          "at": 210.1333333333927,
+          "pastSources": [
+            "object:632",
+            "object:631",
+            "object:163"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:734",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 176,
+          "at": 225.23333333340472,
+          "pastSources": [
+            "object:726",
+            "object:724"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:629",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 202,
+          "at": 263.6166666667556,
+          "pastSources": [
+            "object:632",
+            "object:633",
+            "object:163"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:631",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 214,
+          "at": 275.4000000000782,
+          "pastSources": [
+            "object:632",
+            "object:633",
+            "object:163",
+            "object:629"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:729",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 263,
+          "at": 318.500000000039,
+          "pastSources": [
+            "object:723",
+            "object:725"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:731",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 278,
+          "at": 334.5500000000244,
+          "pastSources": [
+            "object:723",
+            "object:725",
+            "object:729"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:738",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 273,
+          "at": 338.48333333335415,
+          "pastSources": [
+            "object:726",
+            "object:724",
+            "object:734"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 280,
+          "at": 345.43333333334783,
+          "pastSources": [
+            "object:726",
+            "object:724",
+            "object:734",
+            "object:738"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 311,
+          "at": 388.4166666666421,
+          "pastSources": [
+            "object:723",
+            "object:725",
+            "object:729",
+            "object:731"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:742",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 370,
+          "at": 458.78333333324474,
+          "pastSources": [
+            "object:726",
+            "object:724",
+            "object:734",
+            "object:738",
+            "object:725"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:747",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 437,
+          "at": 510.9666666665306,
+          "pastSources": [
+            "object:746"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:740",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 450,
+          "at": 527.3666666665157,
+          "pastSources": [
+            "object:728"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:748",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 512,
+          "at": 662.216666666393,
+          "pastSources": [
+            "object:723",
+            "object:725",
+            "object:729",
+            "object:731",
+            "object:733"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:173",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 587,
+          "at": 756.7666666663071,
+          "pastSources": [
+            "object:632",
+            "object:633",
+            "object:163",
+            "object:629",
+            "object:631"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:635",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 633,
+          "at": 812.4666666662564,
+          "pastSources": [
+            "object:634"
+          ]
+        }
+      ],
+      "gates": [],
+      "actorStats": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "finalExperiments": 168,
+          "finalTechniques": [
+            {
+              "id": "technique:aster:88",
+              "sourceId": "object:634",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                132,
+                147,
+                192,
+                193,
+                209,
+                210,
+                211,
+                228,
+                229,
+                230,
+                231,
+                232,
+                246,
+                247,
+                248,
+                249
+              ],
+              "at": 292.91666666672893,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 12,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:186",
+              "sourceId": "object:746",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                160,
+                178,
+                189
+              ],
+              "at": 572.5999999998079,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:187",
+              "sourceId": "object:747",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                168,
+                179,
+                190
+              ],
+              "at": 575.5666666664719,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:188",
+              "sourceId": "object:740",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                174,
+                175,
+                176,
+                177
+              ],
+              "at": 575.8999999998049,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 3,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:219",
+              "sourceId": "object:164",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                206,
+                207,
+                221,
+                250,
+                251
+              ],
+              "at": 730.4999999996643,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 3,
+              "failures": 0
+            }
+          ],
+          "finalArchive": {
+            "recent": 64,
+            "archived": 13,
+            "evictions": 13,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "distinctObservedCues": 7,
+          "sustainedByCue": {
+            "[\"[\\\"branching trunk with a leafy crown\\\",\\\"brown and green\\\",\\\"rough bark\\\"]\",\"pull\"]": [
+              "object:634"
+            ],
+            "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"grasp\"]": [
+              "object:746"
+            ],
+            "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"grasp\"]": [
+              "object:740"
+            ],
+            "[\"[\\\"low tangled stems\\\",\\\"green and purple\\\",\\\"prickly stems\\\"]\",\"pull\"]": [
+              "object:164"
+            ]
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "finalExperiments": 164,
+          "finalTechniques": [
+            {
+              "id": "technique:mira:44",
+              "sourceId": "object:164",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                25,
+                32,
+                51,
+                52,
+                88,
+                89,
+                46,
+                64,
+                116,
+                117,
+                150,
+                151,
+                99,
+                132,
+                163
+              ],
+              "at": 141.91666666667174,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 10,
+              "failures": 0
+            },
+            {
+              "id": "technique:mira:70",
+              "sourceId": "object:730",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                49,
+                54,
+                72,
+                83,
+                84,
+                85,
+                86
+              ],
+              "at": 216.1166666667308,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 6,
+              "failures": 0
+            },
+            {
+              "id": "technique:mira:157",
+              "sourceId": "object:635",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                137,
+                140,
+                158,
+                164,
+                165,
+                166,
+                167
+              ],
+              "at": 489.1833333332171,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 6,
+              "failures": 0
+            }
+          ],
+          "finalArchive": {
+            "recent": 56,
+            "archived": 0,
+            "evictions": 0,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "distinctObservedCues": 7,
+          "sustainedByCue": {
+            "[\"[\\\"low tangled stems\\\",\\\"green and purple\\\",\\\"prickly stems\\\"]\",\"pull\"]": [
+              "object:164"
+            ],
+            "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"grasp\"]": [
+              "object:730"
+            ],
+            "[\"[\\\"branching trunk with a leafy crown\\\",\\\"brown and green\\\",\\\"rough bark\\\"]\",\"pull\"]": [
+              "object:635"
+            ]
+          }
+        }
+      ],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "dry mouth",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "position": {
+            "x": 5948.782517062739,
+            "y": -3354.1197711401574
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "position": {
+            "x": 7307.29927375359,
+            "y": -1560.6357779271434
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "observed",
+      "counts": {
+        "physical:unknown": 91,
+        "physical:observed-nondetachment": 83,
+        "physical:material-detached": 25,
+        "physical:custody-acquired": 25,
+        "decision:inspect_object": 89,
+        "decision:strike": 62,
+        "decision:catch": 29,
+        "decision:pull": 52,
+        "decision:grasp": 53,
+        "decision:sample": 55,
+        "decision:move": 81,
+        "decision:fill_flask": 4,
+        "decision:drink": 8,
+        "decision:release": 27,
+        "decision:swim": 20,
+        "decision:rest": 6,
+        "body:sustained": 25,
+        "body:water relief": 27
+      },
+      "linked": 52,
+      "unlinked": [],
+      "transfers": [
+        {
+          "r": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:741",
+            "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "firstMotor": "grasp",
+            "firstEvent": 358,
+            "acquiredAt": 472.86666666656527,
+            "outputTarget": "object:741",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "secondEvent": 360,
+            "sampledAt": 476.13333333322896,
+            "ingestionId": "ingestion:33",
+            "feedbackId": "feedback:37",
+            "recognitionEvent": 389,
+            "recognizedAt": 509.29999999986546,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none",
+            "t": 30558,
+            "acquisition": {
+              "t": 28248,
+              "actor": "mira",
+              "epoch": 0,
+              "at": 470.7999999999005,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:741"
+              },
+              "need": "understanding"
+            }
+          },
+          "prior": [
+            {
+              "source": "object:729",
+              "firstEvent": 132,
+              "recognizedAt": 235.43333333341283
+            },
+            {
+              "source": "object:729",
+              "firstEvent": 132,
+              "recognizedAt": 437.8666666665971
+            }
+          ],
+          "feedback": [
+            {
+              "ingestion": "ingestion:33",
+              "recognizedAt": 509.29999999986546
+            },
+            {
+              "ingestion": "ingestion:41",
+              "recognizedAt": 775.6666666662899
+            }
+          ]
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:743",
+            "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "firstMotor": "grasp",
+            "firstEvent": 433,
+            "acquiredAt": 590.8499999997913,
+            "outputTarget": "object:743",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "secondEvent": 437,
+            "sampledAt": 596.7999999997859,
+            "ingestionId": "ingestion:46",
+            "feedbackId": "feedback:48",
+            "recognitionEvent": 456,
+            "recognizedAt": 629.9666666664224,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none",
+            "t": 37798,
+            "acquisition": {
+              "t": 35325,
+              "actor": "aster",
+              "epoch": 0,
+              "at": 588.7499999997932,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:743"
+              },
+              "need": "understanding"
+            }
+          },
+          "prior": [
+            {
+              "source": "object:736",
+              "firstEvent": 279,
+              "recognizedAt": 374.6499999999879
+            },
+            {
+              "source": "object:736",
+              "firstEvent": 279,
+              "recognizedAt": 588.183333333127
+            }
+          ],
+          "feedback": [
+            {
+              "ingestion": "ingestion:46",
+              "recognizedAt": 629.9666666664224
+            },
+            {
+              "ingestion": "ingestion:50",
+              "recognizedAt": 898.8999999995111
+            }
+          ]
+        },
+        {
+          "r": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "sourceTarget": "object:745",
+            "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "firstMotor": "grasp",
+            "firstEvent": 483,
+            "acquiredAt": 731.4333333329968,
+            "outputTarget": "object:745",
+            "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "secondMotor": "sample",
+            "secondEvent": 485,
+            "sampledAt": 734.533333332994,
+            "ingestionId": "ingestion:53",
+            "feedbackId": "feedback:58",
+            "recognitionEvent": 521,
+            "recognizedAt": 767.6999999996304,
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none",
+            "t": 46062,
+            "acquisition": {
+              "t": 43762,
+              "actor": "aster",
+              "epoch": 0,
+              "at": 729.366666666332,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:745"
+              },
+              "need": "understanding"
+            }
+          },
+          "prior": [
+            {
+              "source": "object:736",
+              "firstEvent": 279,
+              "recognizedAt": 374.6499999999879
+            },
+            {
+              "source": "object:736",
+              "firstEvent": 279,
+              "recognizedAt": 588.183333333127
+            },
+            {
+              "source": "object:743",
+              "firstEvent": 433,
+              "recognizedAt": 629.9666666664224
+            }
+          ],
+          "feedback": [
+            {
+              "ingestion": "ingestion:53",
+              "recognizedAt": 767.6999999996304
+            }
+          ]
+        }
+      ],
+      "physicalTransfers": [
+        {
+          "actor": "aster",
+          "target": "object:581",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 50,
+          "at": 70.84999999999727,
+          "pastSources": [
+            "object:583"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 75,
+          "at": 115.81666666666138,
+          "pastSources": [
+            "object:727"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:722",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 87,
+          "at": 128.69999999999456,
+          "pastSources": [
+            "object:726"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:723",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 85,
+          "at": 132.96666666666462,
+          "pastSources": [
+            "object:727",
+            "object:721"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:724",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 130,
+          "at": 174.65000000003113,
+          "pastSources": [
+            "object:726",
+            "object:722"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:728",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 128,
+          "at": 191.63333333337798,
+          "pastSources": [
+            "object:727",
+            "object:721",
+            "object:723"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:580",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 153,
+          "at": 197.2666666667158,
+          "pastSources": [
+            "object:583",
+            "object:581"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:582",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 152,
+          "at": 224.80000000007104,
+          "pastSources": [
+            "object:580"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:731",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 158,
+          "at": 231.466666666743,
+          "pastSources": [
+            "object:727",
+            "object:721",
+            "object:723",
+            "object:728"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:721",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 176,
+          "at": 232.8833333334108,
+          "pastSources": [
+            "object:726",
+            "object:722",
+            "object:724"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:582",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 195,
+          "at": 250.10000000009117,
+          "pastSources": [
+            "object:583",
+            "object:581",
+            "object:580"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:732",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 192,
+          "at": 269.36666666675035,
+          "pastSources": [
+            "object:727",
+            "object:721",
+            "object:723",
+            "object:728",
+            "object:731"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:732",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 228,
+          "at": 281.4166666667394,
+          "pastSources": [
+            "object:726",
+            "object:722",
+            "object:724",
+            "object:721"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:730",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 234,
+          "at": 291.05000000006396,
+          "pastSources": [
+            "object:726",
+            "object:722",
+            "object:724",
+            "object:721",
+            "object:732"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:734",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 214,
+          "at": 298.3500000000573,
+          "pastSources": [
+            "object:727",
+            "object:721",
+            "object:723",
+            "object:728",
+            "object:731",
+            "object:732"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:258",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 323,
+          "at": 431.8833333332692,
+          "pastSources": [
+            "object:580",
+            "object:582"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:264",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 350,
+          "at": 434.6666666666,
+          "pastSources": [
+            "object:583",
+            "object:581",
+            "object:580",
+            "object:582"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:259",
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 344,
+          "at": 454.4999999999153,
+          "pastSources": [
+            "object:584"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:741",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 358,
+          "at": 472.86666666656527,
+          "pastSources": [
+            "object:729"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:739",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 408,
+          "at": 588.183333333127,
+          "pastSources": [
+            "object:727",
+            "object:721",
+            "object:723",
+            "object:728",
+            "object:731",
+            "object:732",
+            "object:734"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:743",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 433,
+          "at": 590.8499999997913,
+          "pastSources": [
+            "object:736"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:745",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 483,
+          "at": 731.4333333329968,
+          "pastSources": [
+            "object:736",
+            "object:743"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:744",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 491,
+          "at": 739.549999999656,
+          "pastSources": [
+            "object:726",
+            "object:722",
+            "object:724",
+            "object:721",
+            "object:732",
+            "object:730"
+          ]
+        }
+      ],
+      "gates": [],
+      "actorStats": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "finalExperiments": 168,
+          "finalTechniques": [
+            {
+              "id": "technique:aster:46",
+              "sourceId": "object:725",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                27,
+                28,
+                47,
+                66,
+                67,
+                68,
+                69
+              ],
+              "at": 145.66666666667473,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 6,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:129",
+              "sourceId": "object:736",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                117,
+                118,
+                130
+              ],
+              "at": 374.6499999999879,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:152",
+              "sourceId": "object:743",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                141,
+                143,
+                153
+              ],
+              "at": 629.9666666664224,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:168",
+              "sourceId": "object:584",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                154,
+                155,
+                170,
+                185,
+                186
+              ],
+              "at": 740.9499999996548,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 3,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:182",
+              "sourceId": "object:745",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                163,
+                164
+              ],
+              "at": 767.6999999996304,
+              "effect": "sustained",
+              "confidence": "tentative",
+              "successes": 1,
+              "failures": 0
+            }
+          ],
+          "finalArchive": {
+            "recent": 64,
+            "archived": 0,
+            "evictions": 0,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "distinctObservedCues": 7,
+          "sustainedByCue": {
+            "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"grasp\"]": [
+              "object:725"
+            ],
+            "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"grasp\"]": [
+              "object:736",
+              "object:743",
+              "object:745"
+            ],
+            "[\"[\\\"low tangled stems\\\",\\\"green and purple\\\",\\\"prickly stems\\\"]\",\"pull\"]": [
+              "object:584"
+            ]
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "finalExperiments": 168,
+          "finalTechniques": [
+            {
+              "id": "technique:mira:72",
+              "sourceId": "object:729",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                58,
+                59,
+                73
+              ],
+              "at": 235.43333333341283,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            },
+            {
+              "id": "technique:mira:106",
+              "sourceId": "object:584",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                92,
+                93,
+                127,
+                128,
+                108,
+                154,
+                156,
+                136,
+                174,
+                175,
+                172,
+                179,
+                180
+              ],
+              "at": 328.71666666669637,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 8,
+              "failures": 0
+            },
+            {
+              "id": "technique:mira:155",
+              "sourceId": "object:741",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                151,
+                152,
+                157
+              ],
+              "at": 509.29999999986546,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 2,
+              "failures": 0
+            }
+          ],
+          "finalArchive": {
+            "recent": 64,
+            "archived": 3,
+            "evictions": 3,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "distinctObservedCues": 7,
+          "sustainedByCue": {
+            "[\"[\\\"small round clusters\\\",\\\"purple\\\",\\\"soft\\\"]\",\"grasp\"]": [
+              "object:729",
+              "object:741"
+            ],
+            "[\"[\\\"low tangled stems\\\",\\\"green and purple\\\",\\\"prickly stems\\\"]\",\"pull\"]": [
+              "object:584"
+            ]
+          }
+        }
+      ],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "position": {
+            "x": 17360.000455469974,
+            "y": -457.6245508919369
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "position": {
+            "x": 18047.35273908119,
+            "y": -525.9479342788339
+          }
+        }
+      ]
+    }
+  ]
+}

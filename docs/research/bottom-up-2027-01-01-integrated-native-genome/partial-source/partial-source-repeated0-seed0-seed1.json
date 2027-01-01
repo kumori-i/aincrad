@@ -1,0 +1,230 @@
+{
+  "checks": 1864,
+  "results": {
+    "repeated0": {
+      "cutoff": -1,
+      "counts": {
+        "no-current-need": 66,
+        "existing-priority": 18,
+        "incumbent-not-physical": 154,
+        "no-single-source-support": 94,
+        "incumbent-not-visible-stationary": 31,
+        "already-known-source": 6,
+        "incumbent-already-supported": 2,
+        "no-supported-near-tie": 1,
+        "priority-or-scope": 1
+      },
+      "gates": [],
+      "chains": 102
+    },
+    "seed0": {
+      "cutoff": -1,
+      "counts": {
+        "no-current-need": 67,
+        "existing-priority": 16,
+        "incumbent-not-physical": 110,
+        "incumbent-not-visible-stationary": 22,
+        "no-single-source-support": 73,
+        "already-known-source": 1
+      },
+      "gates": [],
+      "chains": 32
+    },
+    "seed1": {
+      "cutoff": -1,
+      "counts": {
+        "no-current-need": 68,
+        "existing-priority": 12,
+        "no-single-source-support": 55,
+        "incumbent-not-physical": 98,
+        "incumbent-not-visible-stationary": 27,
+        "no-supported-near-tie": 4,
+        "already-known-source": 4,
+        "eligible": 1
+      },
+      "gates": [
+        {
+          "t": 25687,
+          "actor": "aster",
+          "at": 428.11666666660597,
+          "scope": {
+            "actor": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "session": "capture-1"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 1.3206308684311807,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:733"
+              },
+              "score": 8.007277064491063,
+              "origin": null
+            },
+            "base": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:733"
+              },
+              "score": 9.327907932922244,
+              "origin": null
+            },
+            "needs": [
+              "energy"
+            ],
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "prior": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:714",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 77,
+                "acquiredAt": 96.71666666666246,
+                "outputTarget": "object:714",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 90,
+                "sampledAt": 123.36666666666095,
+                "ingestionId": "ingestion:7",
+                "feedbackId": "feedback:10",
+                "recognitionEvent": 125,
+                "recognizedAt": 168.8500000000265,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:714",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 77,
+                "acquiredAt": 96.71666666666246,
+                "outputTarget": "object:714",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 129,
+                "sampledAt": 174.0000000000306,
+                "ingestionId": "ingestion:12",
+                "feedbackId": "feedback:17",
+                "recognitionEvent": 161,
+                "recognizedAt": 219.48333333340014,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:714",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 77,
+                "acquiredAt": 96.71666666666246,
+                "outputTarget": "object:714",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 131,
+                "sampledAt": 177.7500000000336,
+                "ingestionId": "ingestion:13",
+                "feedbackId": "feedback:18",
+                "recognitionEvent": 165,
+                "recognizedAt": 223.23333333340312,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:714",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 77,
+                "acquiredAt": 96.71666666666246,
+                "outputTarget": "object:714",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 133,
+                "sampledAt": 181.45000000003654,
+                "ingestionId": "ingestion:14",
+                "feedbackId": "feedback:20",
+                "recognitionEvent": 168,
+                "recognizedAt": 226.93333333340607,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:714",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 77,
+                "acquiredAt": 96.71666666666246,
+                "outputTarget": "object:714",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 135,
+                "sampledAt": 185.08333333337276,
+                "ingestionId": "ingestion:15",
+                "feedbackId": "feedback:23",
+                "recognitionEvent": 175,
+                "recognizedAt": 230.5666666667423,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              }
+            ],
+            "uncertain": true
+          }
+        }
+      ],
+      "chains": 64
+    }
+  }
+}
