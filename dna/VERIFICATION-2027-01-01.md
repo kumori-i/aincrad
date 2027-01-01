@@ -41,3 +41,21 @@ New native evidence (all experimental, no default changes):
 The next [preregistered active context comparison](../docs/research/bottom-up-2027-01-01-integrated-native-genome/context-live/CAUSAL-PROTOCOL.md)
 is prepared; no causal contextual regulation claim yet. All
 research default flags remain off.
+
+## Lifetime memory extension — second full suite
+
+After adding the 41st experimental module and 51st
+capability, `createLifetimeHistory`, the complete same
+`npm test` suite was rerun on Node 24.24.0 and again exited
+zero. All prior frozen parity counts/hashes reproduced and
+the additional lifetime identity, scope retirement, bounded
+records, replay rejection and same-life history tests passed.
+[Second test transcript](verification-lifetime-2027-01-01.txt).
+
+The [actual native controlled lifecycle boundary](../docs/research/bottom-up-2027-01-01-integrated-native-genome/lifetime-boundary/RESULT.md)
+retained 50 distinct own associations across three native
+authority-epoch changes, with 32 historical queries of
+different currently visible objects after recovery. Prior
+behavior exactly reproduced; no post-recovery decision was
+allowed in that fixture. The continued-life forecast test
+is separate. No save or default change.
