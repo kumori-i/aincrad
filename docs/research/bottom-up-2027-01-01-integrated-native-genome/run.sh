@@ -3254,6 +3254,56 @@ replay node --max-old-space-size=4096 audit-learned-intervention-choice.mjs lear
 compareArchive learned-intervention-choice-proof.json "$intInfo/learned-choice/learned-intervention-choice-proof.json"
 
 
+# Read-only personal empirical prior and independent natural holdout.
+empirical="$intInfo/empirical-prior"
+repeatPause="$intInfo/repeated-pause"
+empiricalPanel="$lab/empirical-own-information-panel"
+empiricalRaw="$lab/empirical-own-information-v1/raw"
+empiricalLive="$lab/empirical-own-information-v1/instrumented"
+mkdir -p "$empiricalPanel"
+cd "$empiricalPanel"
+cp "$lab/observation-pause-holdout-panel/"*.json "$lab/observation-pause-holdout-panel/peer-cue.mjs" .
+cp -aL "$lab/observation-pause-holdout-panel/source" source
+cp "$empirical/"{select-empirical-information-panel.mjs,previous-observation-pause-panel.json} .
+(cd "$empirical";sha256sum -c empirical-panel-freeze.sha256)
+node select-empirical-information-panel.mjs
+cmp observation-pause-holdout-panel.json "$empirical/observation-pause-holdout-panel.json"
+cmp observation-pause-holdout-selection.json "$empirical/observation-pause-holdout-selection.json"
+intStage "$empiricalRaw" "$lab/observation-pause-holdout-v1/baseline"
+cp "$empiricalPanel/observation-pause-holdout-panel.json" .
+cp "$empirical/empirical-prior-baseline-run.mjs" .
+node --check empirical-prior-baseline-run.mjs
+intStage "$empiricalLive" "$lab/observation-pause-holdout-v1/baseline"
+cp "$empiricalPanel/observation-pause-holdout-panel.json" .
+intOverlay "$intInfo"
+intOverlay "$intNative"
+intOverlay "$empirical"
+node --check empirical-prior-instrumented-run.mjs
+node test-empirical-own-intervention-prior.mjs
+node test-empirical-intervention-memory.mjs
+replay node --max-old-space-size=4096 audit-empirical-own-intervention-prior.mjs calibration-empirical-prior.json "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intCal/calibration-intervention-live-result.json" "$intBase/observation-pause-holdout-intervention-information-live-0.json" "$intBase/holdout-intervention-live-result-0.json" "$intBase/observation-pause-holdout-intervention-information-live-1.json" "$intBase/holdout-intervention-live-result-1.json"
+compareArchive calibration-empirical-prior.json "$empirical/calibration-empirical-prior.json"
+replay node --max-old-space-size=4096 audit-empirical-intervention-memory.mjs calibration-empirical-memory-proof.json "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intBase/observation-pause-holdout-intervention-information-live-0.json" "$intBase/observation-pause-holdout-intervention-information-live-1.json"
+compareArchive calibration-empirical-memory-proof.json "$empirical/calibration-empirical-memory-proof.json"
+cd "$empiricalRaw"
+for i in 0 1;do replay node --max-old-space-size=4096 empirical-prior-baseline-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld;done
+cd "$empiricalLive"
+for i in 0 1;do
+ replay node --max-old-space-size=4096 empirical-prior-instrumented-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-own-intervention-information.mjs "empirical-holdout-replay-$i.json" "$empiricalRaw/observation-pause-holdout-dual-observed-window-live-$i.json"
+ compareArchive "empirical-holdout-replay-$i.json" "$empirical/empirical-holdout-replay-$i.json"
+ replay node --max-old-space-size=4096 audit-intervention-information-live.mjs "empirical-holdout-live-proof-$i.json" "observation-pause-holdout-intervention-information-live-$i.json" "$empiricalRaw/observation-pause-holdout-dual-observed-window-live-$i.json" "empirical-holdout-replay-$i.json"
+ compareArchive "empirical-holdout-live-proof-$i.json" "$empirical/empirical-holdout-live-proof-$i.json"
+done
+replay node --max-old-space-size=4096 audit-empirical-own-intervention-prior.mjs independent-empirical-prior.json observation-pause-holdout-intervention-information-live-0.json empirical-holdout-live-proof-0.json observation-pause-holdout-intervention-information-live-1.json empirical-holdout-live-proof-1.json
+compareArchive independent-empirical-prior.json "$empirical/independent-empirical-prior.json"
+replay node --max-old-space-size=4096 audit-empirical-intervention-memory.mjs independent-empirical-memory-proof.json observation-pause-holdout-intervention-information-live-0.json observation-pause-holdout-intervention-information-live-1.json
+compareArchive independent-empirical-memory-proof.json "$empirical/independent-empirical-memory-proof.json"
+
+replay node --max-old-space-size=4096 describe-empirical-discrimination.mjs independent-discrimination.json independent-empirical-prior.json
+compareArchive independent-discrimination.json "$empirical/independent-discrimination.json"
+# EXTENDED_PAUSE_RECURRENCE_REPLAY
+
 peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"
 mkdir -p "$lab/peer-current-route-witness-v1/fresh"
 cd "$lab/peer-current-route-witness-v1/fresh"

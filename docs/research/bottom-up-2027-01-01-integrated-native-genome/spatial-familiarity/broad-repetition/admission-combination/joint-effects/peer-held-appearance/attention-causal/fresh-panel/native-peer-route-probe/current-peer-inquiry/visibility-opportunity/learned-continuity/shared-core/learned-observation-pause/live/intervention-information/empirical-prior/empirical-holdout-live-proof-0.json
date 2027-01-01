@@ -1,0 +1,1931 @@
+{
+  "checks": 513,
+  "seed": 74233,
+  "authority": false,
+  "ordinaryFields": 62,
+  "ordinaryHash": "c81029c793b87a3562cffa8f2fed1938bb6712b04eab99782090d136952bfcdb",
+  "identicalExistingSensoryMemories": true,
+  "scopes": [
+    {
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "horizon": 120,
+      "counts": {
+        "queries": 50,
+        "excluded": {
+          "short-paid-exposure": 16,
+          "not-admitted": 6
+        },
+        "complete": 28,
+        "witnessed": 3,
+        "actionSupportQueries": 27,
+        "waitSupportQueries": 0,
+        "waitSupportOnOtherChoices": 0,
+        "waitComparable": 0,
+        "waitWitnessed": 0,
+        "prospectiveComparable": 23,
+        "prospectiveWitnessed": 2,
+        "pairedPassive": 0
+      },
+      "brier": {
+        "ownActionGeneral": 0.13957513802622498,
+        "ownActionCoarse": 0.14099231428078476,
+        "ownActionSpecific": 0.14039340123730654,
+        "noWitness": 0.08695652173913043,
+        "neutral": 0.25
+      },
+      "pairedBrier": {
+        "ownActionGeneral": null,
+        "ownActionCoarse": null,
+        "ownActionSpecific": null,
+        "passiveGeneral": null,
+        "passiveCoarse": null,
+        "passiveSpecific": null,
+        "noWitness": null
+      },
+      "recordHash": "0b1dbe4e92e592fd2d696dde5838d5a192fd7c29c25b14ce332e80428abc9ba0",
+      "predictionHash": "c2f75a04cb7c096e196beb9e8642c8a6ee91462fad3d1a045d76177ef614cd6b",
+      "finalMemory": {
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 120,
+        "lastRecognized": 31486,
+        "actions": [
+          {
+            "action": "pull",
+            "complete": 6,
+            "witnessed": 1,
+            "elapsedSeconds": 27.765266613850184,
+            "core": {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 6,
+                "event": 1
+              },
+              "coarse": [
+                [
+                  "unknown-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 3,
+                    "event": 0
+                  }
+                ],
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 1,
+                    "event": 1
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"unknown-pose\",\"inner\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 1
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "strike",
+            "complete": 7,
+            "witnessed": 0,
+            "elapsedSeconds": 23.72845464225032,
+            "core": {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 7,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "unknown-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 4,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"unknown-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "grasp",
+            "complete": 6,
+            "witnessed": 2,
+            "elapsedSeconds": 13.87318449581536,
+            "core": {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 6,
+                "event": 2
+              },
+              "coarse": [
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 3,
+                    "event": 2
+                  }
+                ],
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 3,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 3,
+                    "event": 2
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 3,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "sample",
+            "complete": 4,
+            "witnessed": 0,
+            "elapsedSeconds": 12.492784608315965,
+            "core": {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 4,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "unknown-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"unknown-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "move",
+            "complete": 5,
+            "witnessed": 0,
+            "elapsedSeconds": 23.349999999983453,
+            "core": {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 5,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 5,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"no-visible-contact-pose\",\"middle\"]",
+                  {
+                    "count": 3,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          }
+        ],
+        "history": [
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":35}",
+            "action": "pull",
+            "source": "mira",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 5799,
+            "windowEndTick": 5919,
+            "completionTick": 6087,
+            "recognizedTick": 6087,
+            "eventOccurred": false,
+            "completionCode": "object_resists_pull",
+            "elapsedActionSeconds": 4.785884190580909
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":36}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 6127,
+            "windowEndTick": 6247,
+            "completionTick": 6344,
+            "recognizedTick": 6344,
+            "eventOccurred": false,
+            "completionCode": "object_recoiled",
+            "elapsedActionSeconds": 3.6018414095285287
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":37}",
+            "action": "grasp",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 6384,
+            "windowEndTick": 6504,
+            "completionTick": 6525,
+            "recognizedTick": 6525,
+            "eventOccurred": true,
+            "completionCode": "object_resists_grasp",
+            "elapsedActionSeconds": 2.3432964734781905
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":38}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 6565,
+            "windowEndTick": 6685,
+            "completionTick": 6778,
+            "recognizedTick": 6778,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.533472797227092
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":39}",
+            "action": "grasp",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 6818,
+            "windowEndTick": 6938,
+            "completionTick": 6959,
+            "recognizedTick": 6959,
+            "eventOccurred": false,
+            "completionCode": "object_still_attached",
+            "elapsedActionSeconds": 2.3432964734781905
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":43}",
+            "action": "pull",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 7321,
+            "windowEndTick": 7441,
+            "completionTick": 7609,
+            "recognizedTick": 7609,
+            "eventOccurred": false,
+            "completionCode": "piece_detached",
+            "elapsedActionSeconds": 4.785884190580909
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":46}",
+            "action": "sample",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 8020,
+            "windowEndTick": 8140,
+            "completionTick": 8213,
+            "recognizedTick": 8213,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.2145009360978216
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":52}",
+            "action": "pull",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 8606,
+            "windowEndTick": 8726,
+            "completionTick": 8888,
+            "recognizedTick": 8888,
+            "eventOccurred": false,
+            "completionCode": "piece_detached",
+            "elapsedActionSeconds": 4.686592946956381
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":55}",
+            "action": "grasp",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 9165,
+            "windowEndTick": 9285,
+            "completionTick": 9306,
+            "recognizedTick": 9306,
+            "eventOccurred": false,
+            "completionCode": "object_held",
+            "elapsedActionSeconds": 2.3432964734781905
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":56}",
+            "action": "sample",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 9345,
+            "windowEndTick": 9465,
+            "completionTick": 9535,
+            "recognizedTick": 9535,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.1516112333374626
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":57}",
+            "action": "grasp",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 9574,
+            "windowEndTick": 9694,
+            "completionTick": 9712,
+            "recognizedTick": 9712,
+            "eventOccurred": true,
+            "completionCode": "object_still_attached",
+            "elapsedActionSeconds": 2.2960720972127295
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":60}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10196,
+            "windowEndTick": 10316,
+            "completionTick": 10405,
+            "recognizedTick": 10405,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.4684385614936843
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":63}",
+            "action": "grasp",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10589,
+            "windowEndTick": 10709,
+            "completionTick": 10727,
+            "recognizedTick": 10727,
+            "eventOccurred": false,
+            "completionCode": "object_held",
+            "elapsedActionSeconds": 2.2960720972127295
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":64}",
+            "action": "sample",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10766,
+            "windowEndTick": 10886,
+            "completionTick": 10952,
+            "recognizedTick": 10952,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.0917886975737057
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":65}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10991,
+            "windowEndTick": 11111,
+            "completionTick": 11196,
+            "recognizedTick": 11196,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.406576082864151
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":66}",
+            "action": "pull",
+            "source": "mira",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 11235,
+            "windowEndTick": 11355,
+            "completionTick": 11506,
+            "recognizedTick": 11506,
+            "eventOccurred": false,
+            "completionCode": "nothing_detached",
+            "elapsedActionSeconds": 4.502301761910661
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":69}",
+            "action": "grasp",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 11889,
+            "windowEndTick": 12009,
+            "completionTick": 12025,
+            "recognizedTick": 12025,
+            "eventOccurred": false,
+            "completionCode": "object_held",
+            "elapsedActionSeconds": 2.2511508809553304
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":72}",
+            "action": "pull",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 12330,
+            "windowEndTick": 12450,
+            "completionTick": 12601,
+            "recognizedTick": 12601,
+            "eventOccurred": true,
+            "completionCode": "nothing_detached",
+            "elapsedActionSeconds": 4.502301761910661
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":73}",
+            "action": "pull",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 12640,
+            "windowEndTick": 12760,
+            "completionTick": 12911,
+            "recognizedTick": 12911,
+            "eventOccurred": false,
+            "completionCode": "piece_detached",
+            "elapsedActionSeconds": 4.502301761910661
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":74}",
+            "action": "sample",
+            "source": "mira",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 12950,
+            "windowEndTick": 13070,
+            "completionTick": 13133,
+            "recognizedTick": 13133,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.034883741306974
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":76}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 13299,
+            "windowEndTick": 13419,
+            "completionTick": 13497,
+            "recognizedTick": 13497,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.29175518748274
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":77}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 13536,
+            "windowEndTick": 13656,
+            "completionTick": 13731,
+            "recognizedTick": 13731,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.238509658684876
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":78}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "middle"
+            },
+            "decisionTick": 13770,
+            "windowEndTick": 13890,
+            "completionTick": 13935,
+            "recognizedTick": 13935,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 2.7500000000021885
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":81}",
+            "action": "strike",
+            "source": "mira",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 14139,
+            "windowEndTick": 14259,
+            "completionTick": 14331,
+            "recognizedTick": 14331,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.187860944969248
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":160}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "middle"
+            },
+            "decisionTick": 26100,
+            "windowEndTick": 26220,
+            "completionTick": 26428,
+            "recognizedTick": 26428,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 5.466666666661695
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":168}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 27668,
+            "windowEndTick": 27788,
+            "completionTick": 27965,
+            "recognizedTick": 27965,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 4.949999999995498
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":169}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "middle"
+            },
+            "decisionTick": 28005,
+            "windowEndTick": 28125,
+            "completionTick": 28253,
+            "recognizedTick": 28253,
+            "eventOccurred": false,
+            "completionCode": "ROUTE_BLOCKED",
+            "elapsedActionSeconds": 4.133333333329574
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":187}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 31123,
+            "windowEndTick": 31243,
+            "completionTick": 31486,
+            "recognizedTick": 31486,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 6.049999999994498
+          }
+        ],
+        "saturated": false
+      }
+    },
+    {
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "horizon": 300,
+      "counts": {
+        "queries": 50,
+        "excluded": {
+          "short-paid-exposure": 42,
+          "not-admitted": 6
+        },
+        "complete": 2,
+        "witnessed": 0,
+        "actionSupportQueries": 4,
+        "waitSupportQueries": 0,
+        "waitSupportOnOtherChoices": 0,
+        "waitComparable": 0,
+        "waitWitnessed": 0,
+        "prospectiveComparable": 1,
+        "prospectiveWitnessed": 0,
+        "pairedPassive": 1
+      },
+      "brier": {
+        "ownActionGeneral": 0.1111111111111111,
+        "ownActionCoarse": 0.140625,
+        "ownActionSpecific": 0.140625,
+        "noWitness": 0,
+        "neutral": 0.25
+      },
+      "pairedBrier": {
+        "ownActionGeneral": 0.1111111111111111,
+        "ownActionCoarse": 0.140625,
+        "ownActionSpecific": 0.140625,
+        "passiveGeneral": 0.0144,
+        "passiveCoarse": 0.0009603908750869123,
+        "passiveSpecific": 0.0007081971438439356,
+        "noWitness": 0
+      },
+      "recordHash": "0f264d6ab4cbebab6fad804fb7e1cc264002ffa9f81bbf9a43f3cf42fdf1a06b",
+      "predictionHash": "4be3935cab91b9feb517c438751c87cc60ad579827a2767a403f854329a16969",
+      "finalMemory": {
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 300,
+        "lastRecognized": 31486,
+        "actions": [
+          {
+            "action": "move",
+            "complete": 2,
+            "witnessed": 0,
+            "elapsedSeconds": 11.516666666656192,
+            "core": {
+              "scope": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 300,
+              "total": {
+                "count": 2,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"no-visible-contact-pose\",\"middle\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          }
+        ],
+        "history": [
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":160}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "middle"
+            },
+            "decisionTick": 26100,
+            "windowEndTick": 26400,
+            "completionTick": 26428,
+            "recognizedTick": 26428,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 5.466666666661695
+          },
+          {
+            "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":187}",
+            "action": "move",
+            "source": "mira",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 31123,
+            "windowEndTick": 31423,
+            "completionTick": 31486,
+            "recognizedTick": 31486,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 6.049999999994498
+          }
+        ],
+        "saturated": false
+      }
+    },
+    {
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "horizon": 120,
+      "counts": {
+        "queries": 53,
+        "excluded": {
+          "short-paid-exposure": 13,
+          "not-admitted": 10,
+          "ordinary-choice-mismatch": 1
+        },
+        "complete": 29,
+        "witnessed": 2,
+        "actionSupportQueries": 28,
+        "waitSupportQueries": 0,
+        "waitSupportOnOtherChoices": 0,
+        "waitComparable": 0,
+        "waitWitnessed": 0,
+        "prospectiveComparable": 24,
+        "prospectiveWitnessed": 2,
+        "pairedPassive": 0
+      },
+      "brier": {
+        "ownActionGeneral": 0.1118366428361468,
+        "ownActionCoarse": 0.11393935657596373,
+        "ownActionSpecific": 0.11393935657596373,
+        "noWitness": 0.08333333333333333,
+        "neutral": 0.25
+      },
+      "pairedBrier": {
+        "ownActionGeneral": null,
+        "ownActionCoarse": null,
+        "ownActionSpecific": null,
+        "passiveGeneral": null,
+        "passiveCoarse": null,
+        "passiveSpecific": null,
+        "noWitness": null
+      },
+      "recordHash": "936003b7ce7ed2b487c4d4da7fdb189d6d007ffedf97230346db8850eedc465d",
+      "predictionHash": "a439307d1ac31e0e8494c2df58d769e4ef9e17d1c1580f00bbc5b105119148f2",
+      "finalMemory": {
+        "scope": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 120,
+        "lastRecognized": 31059,
+        "actions": [
+          {
+            "action": "pull",
+            "complete": 4,
+            "witnessed": 1,
+            "elapsedSeconds": 18.56692309387341,
+            "core": {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 4,
+                "event": 1
+              },
+              "coarse": [
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 1,
+                    "event": 1
+                  }
+                ],
+                [
+                  "unknown-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 1
+                  }
+                ],
+                [
+                  "[\"unknown-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "grasp",
+            "complete": 7,
+            "witnessed": 0,
+            "elapsedSeconds": 16.07711100050523,
+            "core": {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 7,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 5,
+                    "event": 0
+                  }
+                ],
+                [
+                  "unknown-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 4,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"unknown-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "strike",
+            "complete": 8,
+            "witnessed": 1,
+            "elapsedSeconds": 27.56203972574063,
+            "core": {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 8,
+                "event": 1
+              },
+              "coarse": [
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 5,
+                    "event": 1
+                  }
+                ],
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 3,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 4,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 1
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "sample",
+            "complete": 4,
+            "witnessed": 0,
+            "elapsedSeconds": 13.069913575893374,
+            "core": {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 4,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "unknown-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"unknown-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          },
+          {
+            "action": "move",
+            "complete": 6,
+            "witnessed": 0,
+            "elapsedSeconds": 21.649999999996197,
+            "core": {
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "horizonTicks": 120,
+              "total": {
+                "count": 6,
+                "event": 0
+              },
+              "coarse": [
+                [
+                  "unknown-pose",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "visible-contact-pose",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "no-visible-contact-pose",
+                  {
+                    "count": 3,
+                    "event": 0
+                  }
+                ]
+              ],
+              "specific": [
+                [
+                  "[\"unknown-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 2,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"middle\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"inner\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ],
+                [
+                  "[\"no-visible-contact-pose\",\"edge\"]",
+                  {
+                    "count": 1,
+                    "event": 0
+                  }
+                ]
+              ],
+              "sourceCount": 1,
+              "saturated": false
+            }
+          }
+        ],
+        "history": [
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":36}",
+            "action": "pull",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 5628,
+            "windowEndTick": 5748,
+            "completionTick": 5916,
+            "recognizedTick": 5916,
+            "eventOccurred": false,
+            "completionCode": "nothing_detached",
+            "elapsedActionSeconds": 4.785884190580909
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":37}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 5956,
+            "windowEndTick": 6076,
+            "completionTick": 6097,
+            "recognizedTick": 6097,
+            "eventOccurred": false,
+            "completionCode": "object_still_attached",
+            "elapsedActionSeconds": 2.3432964734781905
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":39}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 6465,
+            "windowEndTick": 6585,
+            "completionTick": 6686,
+            "recognizedTick": 6686,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.6737153555403674
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":41}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 6834,
+            "windowEndTick": 6954,
+            "completionTick": 6975,
+            "recognizedTick": 6975,
+            "eventOccurred": false,
+            "completionCode": "object_held",
+            "elapsedActionSeconds": 2.3432964734781905
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":43}",
+            "action": "sample",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 7147,
+            "windowEndTick": 7267,
+            "completionTick": 7353,
+            "recognizedTick": 7353,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.4231863435886245
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":44}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 7393,
+            "windowEndTick": 7513,
+            "completionTick": 7610,
+            "recognizedTick": 7610,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.6018414095285287
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":46}",
+            "action": "sample",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 7891,
+            "windowEndTick": 8011,
+            "completionTick": 8088,
+            "recognizedTick": 8088,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.280615062869466
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":48}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 8166,
+            "windowEndTick": 8286,
+            "completionTick": 8379,
+            "recognizedTick": 8379,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.533472797227092
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":53}",
+            "action": "pull",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 8853,
+            "windowEndTick": 8973,
+            "completionTick": 9135,
+            "recognizedTick": 9135,
+            "eventOccurred": true,
+            "completionCode": "object_resists_pull",
+            "elapsedActionSeconds": 4.686592946956381
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":54}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 9174,
+            "windowEndTick": 9294,
+            "completionTick": 9312,
+            "recognizedTick": 9312,
+            "eventOccurred": false,
+            "completionCode": "object_still_attached",
+            "elapsedActionSeconds": 2.2960720972127295
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":57}",
+            "action": "sample",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 9799,
+            "windowEndTick": 9919,
+            "completionTick": 9992,
+            "recognizedTick": 9992,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.2145009360978216
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":58}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10031,
+            "windowEndTick": 10151,
+            "completionTick": 10240,
+            "recognizedTick": 10240,
+            "eventOccurred": false,
+            "completionCode": "object_recoiled",
+            "elapsedActionSeconds": 3.4684385614936843
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":61}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10424,
+            "windowEndTick": 10544,
+            "completionTick": 10629,
+            "recognizedTick": 10629,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.406576082864151
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":63}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10707,
+            "windowEndTick": 10827,
+            "completionTick": 10845,
+            "recognizedTick": 10845,
+            "eventOccurred": false,
+            "completionCode": "object_resists_grasp",
+            "elapsedActionSeconds": 2.2960720972127295
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":64}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 10884,
+            "windowEndTick": 11004,
+            "completionTick": 11022,
+            "recognizedTick": 11022,
+            "eventOccurred": false,
+            "completionCode": "object_held",
+            "elapsedActionSeconds": 2.2960720972127295
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":66}",
+            "action": "pull",
+            "source": "aster",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 11100,
+            "windowEndTick": 11220,
+            "completionTick": 11376,
+            "recognizedTick": 11376,
+            "eventOccurred": false,
+            "completionCode": "nothing_detached",
+            "elapsedActionSeconds": 4.592144194425459
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":67}",
+            "action": "move",
+            "source": "aster",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 11415,
+            "windowEndTick": 11535,
+            "completionTick": 11580,
+            "recognizedTick": 11580,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 2.7500000000021885
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":68}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 11619,
+            "windowEndTick": 11739,
+            "completionTick": 11820,
+            "recognizedTick": 11820,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.347730672919192
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":70}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 11985,
+            "windowEndTick": 12105,
+            "completionTick": 12121,
+            "recognizedTick": 12121,
+            "eventOccurred": false,
+            "completionCode": "object_still_attached",
+            "elapsedActionSeconds": 2.2511508809553304
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":72}",
+            "action": "sample",
+            "source": "aster",
+            "context": {
+              "coarse": "unknown-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 12475,
+            "windowEndTick": 12595,
+            "completionTick": 12665,
+            "recognizedTick": 12665,
+            "eventOccurred": false,
+            "completionCode": "SWALLOWED",
+            "elapsedActionSeconds": 3.1516112333374626
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":74}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 12828,
+            "windowEndTick": 12948,
+            "completionTick": 13026,
+            "recognizedTick": 13026,
+            "eventOccurred": true,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.29175518748274
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":78}",
+            "action": "pull",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 13247,
+            "windowEndTick": 13367,
+            "completionTick": 13518,
+            "recognizedTick": 13518,
+            "eventOccurred": false,
+            "completionCode": "nothing_detached",
+            "elapsedActionSeconds": 4.502301761910661
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":79}",
+            "action": "grasp",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 13557,
+            "windowEndTick": 13677,
+            "completionTick": 13693,
+            "recognizedTick": 13693,
+            "eventOccurred": false,
+            "completionCode": "object_held",
+            "elapsedActionSeconds": 2.2511508809553304
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":80}",
+            "action": "move",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 13732,
+            "windowEndTick": 13852,
+            "completionTick": 13897,
+            "recognizedTick": 13897,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 2.7500000000021885
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":81}",
+            "action": "strike",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 13936,
+            "windowEndTick": 14056,
+            "completionTick": 14131,
+            "recognizedTick": 14131,
+            "eventOccurred": false,
+            "completionCode": "object_struck",
+            "elapsedActionSeconds": 3.238509658684876
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":83}",
+            "action": "move",
+            "source": "aster",
+            "context": {
+              "coarse": "visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 14293,
+            "windowEndTick": 14413,
+            "completionTick": 14522,
+            "recognizedTick": 14522,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 3.816666666669704
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":168}",
+            "action": "move",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "middle"
+            },
+            "decisionTick": 27621,
+            "windowEndTick": 27741,
+            "completionTick": 27817,
+            "recognizedTick": 27817,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 3.2666666666636957
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":185}",
+            "action": "move",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "inner"
+            },
+            "decisionTick": 30429,
+            "windowEndTick": 30549,
+            "completionTick": 30679,
+            "recognizedTick": 30679,
+            "eventOccurred": false,
+            "completionCode": "ROUTE_BLOCKED",
+            "elapsedActionSeconds": 4.166666666662877
+          },
+          {
+            "id": "{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":187}",
+            "action": "move",
+            "source": "aster",
+            "context": {
+              "coarse": "no-visible-contact-pose",
+              "fine": "edge"
+            },
+            "decisionTick": 30765,
+            "windowEndTick": 30885,
+            "completionTick": 31059,
+            "recognizedTick": 31059,
+            "eventOccurred": false,
+            "completionCode": "ARRIVED",
+            "elapsedActionSeconds": 4.8999999999955435
+          }
+        ],
+        "saturated": false
+      }
+    },
+    {
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "horizon": 300,
+      "counts": {
+        "queries": 53,
+        "excluded": {
+          "short-paid-exposure": 42,
+          "not-admitted": 10,
+          "ordinary-choice-mismatch": 1
+        },
+        "complete": 0,
+        "witnessed": 0,
+        "actionSupportQueries": 0,
+        "waitSupportQueries": 0,
+        "waitSupportOnOtherChoices": 0,
+        "waitComparable": 0,
+        "waitWitnessed": 0,
+        "prospectiveComparable": 0,
+        "prospectiveWitnessed": 0,
+        "pairedPassive": 0
+      },
+      "brier": {
+        "ownActionGeneral": null,
+        "ownActionCoarse": null,
+        "ownActionSpecific": null,
+        "noWitness": null,
+        "neutral": null
+      },
+      "pairedBrier": {
+        "ownActionGeneral": null,
+        "ownActionCoarse": null,
+        "ownActionSpecific": null,
+        "passiveGeneral": null,
+        "passiveCoarse": null,
+        "passiveSpecific": null,
+        "noWitness": null
+      },
+      "recordHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "predictionHash": "c2dddd4af441730d7b3844d6e8811d109ab6bbd06a4cfc89b9d469fc3f025c91",
+      "finalMemory": {
+        "scope": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 300,
+        "lastRecognized": -1,
+        "actions": [],
+        "history": [],
+        "saturated": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "analysisOnly": true,
+  "postHoc": true,
+  "authority": false,
+  "summary": {
+    "oldGeneral": {
+      "meanEvent": 0.2472222222222222,
+      "meanNon": 0.22158395930519825,
+      "withinActorAUC": 0.46474358974358976,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "oldCoarse": {
+      "meanEvent": 0.2463293650793651,
+      "meanNon": 0.21904507278085025,
+      "withinActorAUC": 0.4583333333333333,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "oldSpecific": {
+      "meanEvent": 0.2452876984126984,
+      "meanNon": 0.21411181370252166,
+      "withinActorAUC": 0.46794871794871795,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "empiricalGeneral": {
+      "meanEvent": 0.09803992303992304,
+      "meanNon": 0.0971725057760574,
+      "withinActorAUC": 0.41346153846153844,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "empiricalCoarse": {
+      "meanEvent": 0.10826118326118327,
+      "meanNon": 0.09366950662963554,
+      "withinActorAUC": 0.4358974358974359,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "empiricalSpecific": {
+      "meanEvent": 0.10801767676767676,
+      "meanNon": 0.09304991042389119,
+      "withinActorAUC": 0.4423076923076923,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "personalPooled": {
+      "meanEvent": 0.11952519444779508,
+      "meanNon": 0.12070947227677942,
+      "withinActorAUC": 0.3108974358974359,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    },
+    "noWitness": {
+      "meanEvent": 0,
+      "meanNon": 0,
+      "withinActorAUC": 0.5,
+      "comparisons": 156,
+      "eventCount": 6,
+      "nonCount": 113
+    }
+  }
+}

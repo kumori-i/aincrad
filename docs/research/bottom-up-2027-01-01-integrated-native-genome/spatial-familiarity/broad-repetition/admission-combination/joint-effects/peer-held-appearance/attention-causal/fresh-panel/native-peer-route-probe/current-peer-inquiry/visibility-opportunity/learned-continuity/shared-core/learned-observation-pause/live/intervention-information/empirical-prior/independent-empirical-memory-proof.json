@@ -1,0 +1,123 @@
+{
+  "checks": 1742,
+  "authority": false,
+  "offlineExactReplay": true,
+  "out": [
+    {
+      "seed": 74233,
+      "arm": "ordinary-baseline",
+      "scopes": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 120,
+          "acquired": 29,
+          "queries": 52,
+          "supported": 28,
+          "forecastHash": "bb619fa45f143bf2ee37771133ada7df95b4d5dfc7e86e15cf4217518f029dee"
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 300,
+          "acquired": 0,
+          "queries": 52,
+          "supported": 0,
+          "forecastHash": "c77d03603a5bc12b4d6f9779ef24a3a58928f298591f28d6298a6e872aed07f8"
+        },
+        {
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 120,
+          "acquired": 28,
+          "queries": 50,
+          "supported": 27,
+          "forecastHash": "e9964d894dbaf521ee3fe2d18035b055e45362f61d720b0d7e8917466ee69228"
+        },
+        {
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 300,
+          "acquired": 2,
+          "queries": 50,
+          "supported": 4,
+          "forecastHash": "f00c91e819005613b904dba52bdf0f06587cee49c8bb2924961ffd2c4401b9f9"
+        }
+      ]
+    },
+    {
+      "seed": 74234,
+      "arm": "ordinary-baseline",
+      "scopes": [
+        {
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 120,
+          "acquired": 36,
+          "queries": 67,
+          "supported": 32,
+          "forecastHash": "81f3308233397787ab71e7b6c530b29417f2f8d9d15ace44d0d62f2975e6c0a2"
+        },
+        {
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 300,
+          "acquired": 1,
+          "queries": 67,
+          "supported": 8,
+          "forecastHash": "f7e3e95ed5bd70b73d4df0ecfc2a52df6989da958103d7bd94aa73c31d12b1aa"
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 120,
+          "acquired": 46,
+          "queries": 94,
+          "supported": 49,
+          "forecastHash": "12d74f557a0d5203854b66b1f48e8c4bd8ad07e4df2c2b23ddd6b2420534a7d4"
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "horizon": 300,
+          "acquired": 2,
+          "queries": 94,
+          "supported": 14,
+          "forecastHash": "72ea18b6173e1f907d17799279e00ae994a7f97d1e23d42cbd3858df133365a4"
+        }
+      ]
+    }
+  ]
+}

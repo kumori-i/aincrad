@@ -641,3 +641,13 @@ change (1/3). No context support. A real separate short-window decision
 intervention changed pull to strike and took .969s less, but both controls
 and active witnessed no new peer change; no validated information or skill
 benefit. Preserve null, no policy promotion.
+
+### Jan1 22:38 UTC: independent sparse-information calibration
+Frozen 74233/74234 900s raw/instrumented lives matched 62 ordinary fields,
+prior sensor histories, and own exposure memory. Across 119 paired actual
+short-window forecasts (6 witnessed), personal pooled prior reduced
+Brier error .08686→.05645, 35%; still worse than constant no-witness .05042
+and no reliable positive/negative discrimination. All four individual
+lives improved versus original, but action-information prediction is not
+decision-ready. Candidate and guards archived, no extra genome module or
+rank enabled. Next: natural recurrence and better opportunity context.
