@@ -37,7 +37,7 @@ trained neural network or completed general intelligence.
 
 ## Next proof
 
-The current genome adds an opt-in own-body forecast module (52 modules, 62 capability records), with [full 52-module regression](verification-52-2027-01-01.txt) passed. The
+The current genome includes the opt-in own-body forecast and distinct bodily surprise modules (53 modules, 63 capability records), with [full 53-module regression](verification-53-2027-01-01.txt) passed. The
 new tentative source helper, interrupted lineage and pending episode memory passed
 targeted tests, full 51-module regression and actual adapter checks. [Cross-path material composition](../docs/research/bottom-up-2027-01-01-integrated-native-genome/composition-live/RESULT.md) caused an earlier sample and genuine body relief by 23.65s on one previously unlearned source path, using separate prior material experience and actual acquisition. The outstanding distinction is extending transfer across
 different appearances and composing longer useful plans without
@@ -70,3 +70,16 @@ compared with the same individual's memory frozen before 720s
 remain observational. No policy activation. Next identify how
 contradictory bodily evidence can revise individual judgment without
 assigning unrelated outcomes to a recent motor action.
+
+[Distinct bodily surprise](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-surprise/HOLDOUT-RESULT.md):
+five independent native habitats, 209 broad low-probability windows
+reduced to 88 distinct known change onsets, plus 109 novel values.
+9,133 cohort assertions, 118 targeted guards; 35 live fresh signals
+exactly replayed. Numerical unexpectedness without a cause or
+good/bad label. [Context selection](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-context/HOLDOUT-RESULT.md)
+abstained on the fresh holdout; [matched-budget sensing](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-surprise-cadence/RESULT.md)
+coverage was worse than average control despite faster common detections;
+[temporary belief reweighting](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-revision/RESULT.md)
+worsened all five. No rank or memory override. Pivot to physically
+grounded firsthand movement outcome vs actual visible context, not
+infer action consequences from temporal bodily changes.

@@ -1,0 +1,1049 @@
+{
+  "checks": 611,
+  "dense": 960,
+  "transitions": 106,
+  "baseSamples": 192,
+  "adaptiveSamples": 288,
+  "bursts": 32,
+  "rejected": 1,
+  "base": {
+    "identified": 58,
+    "delay": 192,
+    "meanDelay": 3.310344827586207,
+    "byDimension": {
+      "thirst": {
+        "transitions": 10,
+        "identified": 4,
+        "delay": 10
+      },
+      "thermal": {
+        "transitions": 26,
+        "identified": 8,
+        "delay": 24
+      },
+      "energy": {
+        "transitions": 3,
+        "identified": 3,
+        "delay": 18
+      },
+      "stamina": {
+        "transitions": 14,
+        "identified": 8,
+        "delay": 24
+      },
+      "wetness": {
+        "transitions": 21,
+        "identified": 11,
+        "delay": 34
+      },
+      "digestion": {
+        "transitions": 4,
+        "identified": 2,
+        "delay": 2
+      },
+      "relief": {
+        "transitions": 28,
+        "identified": 22,
+        "delay": 80
+      }
+    },
+    "byActor": {
+      "aster": {
+        "transitions": 63,
+        "identified": 35,
+        "delay": 106
+      },
+      "mira": {
+        "transitions": 43,
+        "identified": 23,
+        "delay": 86
+      }
+    }
+  },
+  "adaptive": {
+    "identified": 64,
+    "delay": 130,
+    "meanDelay": 2.03125,
+    "byDimension": {
+      "thirst": {
+        "transitions": 10,
+        "identified": 6,
+        "delay": 6
+      },
+      "thermal": {
+        "transitions": 26,
+        "identified": 10,
+        "delay": 18
+      },
+      "energy": {
+        "transitions": 3,
+        "identified": 3,
+        "delay": 18
+      },
+      "stamina": {
+        "transitions": 14,
+        "identified": 8,
+        "delay": 8
+      },
+      "wetness": {
+        "transitions": 21,
+        "identified": 13,
+        "delay": 22
+      },
+      "digestion": {
+        "transitions": 4,
+        "identified": 2,
+        "delay": 2
+      },
+      "relief": {
+        "transitions": 28,
+        "identified": 22,
+        "delay": 56
+      }
+    },
+    "byActor": {
+      "aster": {
+        "transitions": 63,
+        "identified": 39,
+        "delay": 58
+      },
+      "mira": {
+        "transitions": 43,
+        "identified": 25,
+        "delay": 72
+      }
+    }
+  },
+  "controls": [
+    {
+      "salt": 0,
+      "identified": 65,
+      "delay": 144,
+      "meanDelay": 2.2153846153846155,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 6,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 11,
+          "delay": 18
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 6
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 20
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 13,
+          "delay": 22
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 66
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 40,
+          "delay": 72
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 25,
+          "delay": 72
+        }
+      },
+      "commonTransitions": 60,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 144
+    },
+    {
+      "salt": 1,
+      "identified": 68,
+      "delay": 162,
+      "meanDelay": 2.3823529411764706,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 12,
+          "delay": 18
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 12
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 14
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 13,
+          "delay": 34
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 26,
+          "delay": 72
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 41,
+          "delay": 96
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 27,
+          "delay": 66
+        }
+      },
+      "commonTransitions": 62,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 162
+    },
+    {
+      "salt": 2,
+      "identified": 65,
+      "delay": 162,
+      "meanDelay": 2.4923076923076923,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 6,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 11,
+          "delay": 18
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 13,
+          "delay": 30
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 66
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 38,
+          "delay": 82
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 27,
+          "delay": 80
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 162
+    },
+    {
+      "salt": 3,
+      "identified": 60,
+      "delay": 158,
+      "meanDelay": 2.6333333333333333,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 8,
+          "delay": 14
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 11,
+          "delay": 30
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 24,
+          "delay": 66
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 37,
+          "delay": 90
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 23,
+          "delay": 68
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 158
+    },
+    {
+      "salt": 4,
+      "identified": 74,
+      "delay": 186,
+      "meanDelay": 2.5135135135135136,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 6,
+          "delay": 12
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 20,
+          "delay": 26
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 13,
+          "delay": 34
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 76
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 47,
+          "delay": 104
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 27,
+          "delay": 82
+        }
+      },
+      "commonTransitions": 60,
+      "commonAdaptiveDelay": 130,
+      "commonControlDelay": 184
+    },
+    {
+      "salt": 5,
+      "identified": 63,
+      "delay": 178,
+      "meanDelay": 2.8253968253968256,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 11,
+          "delay": 18
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 24
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 13,
+          "delay": 26
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 80
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 38,
+          "delay": 92
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 25,
+          "delay": 86
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 178
+    },
+    {
+      "salt": 6,
+      "identified": 67,
+      "delay": 146,
+      "meanDelay": 2.1791044776119404,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 8,
+          "delay": 14
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 10,
+          "delay": 14
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 16,
+          "delay": 14
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 24,
+          "delay": 74
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 44,
+          "delay": 70
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 23,
+          "delay": 76
+        }
+      },
+      "commonTransitions": 60,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 146
+    },
+    {
+      "salt": 7,
+      "identified": 66,
+      "delay": 148,
+      "meanDelay": 2.242424242424242,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 4
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 13,
+          "delay": 14
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 6
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 24
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 14,
+          "delay": 30
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 68
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 43,
+          "delay": 78
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 23,
+          "delay": 70
+        }
+      },
+      "commonTransitions": 60,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 148
+    },
+    {
+      "salt": 8,
+      "identified": 71,
+      "delay": 168,
+      "meanDelay": 2.3661971830985915,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 6,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 10,
+          "delay": 24
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 10,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 14,
+          "delay": 34
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 26,
+          "delay": 62
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 44,
+          "delay": 98
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 27,
+          "delay": 70
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 168
+    },
+    {
+      "salt": 9,
+      "identified": 76,
+      "delay": 158,
+      "meanDelay": 2.0789473684210527,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 8,
+          "delay": 12
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 13,
+          "delay": 20
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 14
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 16,
+          "delay": 30
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 26,
+          "delay": 62
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 47,
+          "delay": 84
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 29,
+          "delay": 74
+        }
+      },
+      "commonTransitions": 62,
+      "commonAdaptiveDelay": 130,
+      "commonControlDelay": 156
+    },
+    {
+      "salt": 10,
+      "identified": 65,
+      "delay": 172,
+      "meanDelay": 2.646153846153846,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 6,
+          "delay": 6
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 10,
+          "delay": 24
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 24
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 14,
+          "delay": 34
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 64
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 40,
+          "delay": 98
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 25,
+          "delay": 74
+        }
+      },
+      "commonTransitions": 60,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 172
+    },
+    {
+      "salt": 11,
+      "identified": 64,
+      "delay": 172,
+      "meanDelay": 2.6875,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 12,
+          "delay": 24
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 12
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 10,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 11,
+          "delay": 34
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 72
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 39,
+          "delay": 98
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 25,
+          "delay": 74
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 172
+    },
+    {
+      "salt": 12,
+      "identified": 66,
+      "delay": 146,
+      "meanDelay": 2.212121212121212,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 4
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 15,
+          "delay": 26
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 12,
+          "delay": 30
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 48
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 42,
+          "delay": 84
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 24,
+          "delay": 62
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 144
+    },
+    {
+      "salt": 13,
+      "identified": 64,
+      "delay": 174,
+      "meanDelay": 2.71875,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 10,
+          "delay": 24
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 12
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 24
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 15,
+          "delay": 22
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 80
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 40,
+          "delay": 94
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 24,
+          "delay": 80
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 174
+    },
+    {
+      "salt": 14,
+      "identified": 67,
+      "delay": 154,
+      "meanDelay": 2.298507462686567,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 14,
+          "delay": 24
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 12
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 8,
+          "delay": 18
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 14,
+          "delay": 26
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 22,
+          "delay": 62
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 44,
+          "delay": 72
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 23,
+          "delay": 82
+        }
+      },
+      "commonTransitions": 60,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 154
+    },
+    {
+      "salt": 15,
+      "identified": 64,
+      "delay": 166,
+      "meanDelay": 2.59375,
+      "byDimension": {
+        "thirst": {
+          "transitions": 10,
+          "identified": 4,
+          "delay": 10
+        },
+        "thermal": {
+          "transitions": 26,
+          "identified": 10,
+          "delay": 22
+        },
+        "energy": {
+          "transitions": 3,
+          "identified": 3,
+          "delay": 18
+        },
+        "stamina": {
+          "transitions": 14,
+          "identified": 10,
+          "delay": 20
+        },
+        "wetness": {
+          "transitions": 21,
+          "identified": 11,
+          "delay": 30
+        },
+        "digestion": {
+          "transitions": 4,
+          "identified": 2,
+          "delay": 2
+        },
+        "relief": {
+          "transitions": 28,
+          "identified": 24,
+          "delay": 64
+        }
+      },
+      "byActor": {
+        "aster": {
+          "transitions": 63,
+          "identified": 39,
+          "delay": 86
+        },
+        "mira": {
+          "transitions": 43,
+          "identified": 25,
+          "delay": 80
+        }
+      },
+      "commonTransitions": 58,
+      "commonAdaptiveDelay": 128,
+      "commonControlDelay": 162
+    }
+  ],
+  "commonBase": 58,
+  "triggerHash": "26fb895947ca0a20b43772959d0fee14df50ab432be593112f2cc0922d7735c8"
+}

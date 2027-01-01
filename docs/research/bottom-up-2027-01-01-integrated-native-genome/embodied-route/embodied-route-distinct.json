@@ -1,0 +1,123 @@
+{
+  "checks": 1976,
+  "counts": {
+    "movement-completions": 142,
+    "qualified": 116,
+    "traversal:walking": 22,
+    "traversal:wading": 18,
+    "traversal:adrift": 76,
+    "no-exact-visible-query": 2,
+    "unqualified-completion": 24,
+    "optional-movement-menus": 26,
+    "distinct-visible-alternatives": 26
+  },
+  "records": 116,
+  "metrics": {
+    "n": 580,
+    "motor": 329.92069469962416,
+    "context": 242.3563533849872,
+    "matched": 470,
+    "matchedMotor": 272.4599522154285,
+    "matchedContext": 184.8956109007905,
+    "better": 443,
+    "worse": 27,
+    "tied": 0
+  },
+  "byDimension": {
+    "progress": {
+      "n": 116,
+      "motor": 96.75502872810664,
+      "context": 61.564893205011884,
+      "matched": 94,
+      "matchedMotor": 83.50313561922114,
+      "matchedContext": 48.31300009612634,
+      "better": 92,
+      "worse": 2,
+      "tied": 0
+    },
+    "resistance": {
+      "n": 116,
+      "motor": 96.75502872810664,
+      "context": 61.564893205011884,
+      "matched": 94,
+      "matchedMotor": 83.50313561922114,
+      "matchedContext": 48.31300009612634,
+      "better": 92,
+      "worse": 2,
+      "tied": 0
+    },
+    "wetness": {
+      "n": 116,
+      "motor": 28.858570261889092,
+      "context": 32.72146833795701,
+      "matched": 94,
+      "matchedMotor": 15.615973755603614,
+      "matchedContext": 19.478871831671487,
+      "better": 72,
+      "worse": 22,
+      "tied": 0
+    },
+    "effort": {
+      "n": 116,
+      "motor": 2.2790714222916457,
+      "context": 1.601872060165751,
+      "matched": 94,
+      "matchedMotor": 0.8557499943441093,
+      "matchedContext": 0.17855063221821368,
+      "better": 94,
+      "worse": 0,
+      "tied": 0
+    },
+    "traversal": {
+      "n": 116,
+      "motor": 105.27299555923048,
+      "context": 84.90322657683986,
+      "matched": 94,
+      "matchedMotor": 88.98195722703828,
+      "matchedContext": 68.61218824464763,
+      "better": 93,
+      "worse": 1,
+      "tied": 0
+    }
+  },
+  "byActor": {
+    "aster": {
+      "n": 380,
+      "motor": 202.83602358381626,
+      "context": 124.77480893592035,
+      "matched": 325,
+      "matchedMotor": 178.65301988851093,
+      "matchedContext": 100.59180524061492,
+      "better": 324,
+      "worse": 1,
+      "tied": 0
+    },
+    "mira": {
+      "n": 200,
+      "motor": 127.08467111580835,
+      "context": 117.58154444906624,
+      "matched": 145,
+      "matchedMotor": 93.80693232691733,
+      "matchedContext": 84.30380566017517,
+      "better": 119,
+      "worse": 26,
+      "tied": 0
+    }
+  },
+  "byMotor": {
+    "move": {
+      "n": 580,
+      "motor": 329.92069469962416,
+      "context": 242.3563533849872,
+      "matched": 470,
+      "matchedMotor": 272.4599522154285,
+      "matchedContext": 184.8956109007905,
+      "better": 443,
+      "worse": 27,
+      "tied": 0
+    }
+  },
+  "opportunities": [],
+  "recordsHash": "e09365f546427da6d2340868fccc3b35ae02df91a0b66c3536f586bad74f7382",
+  "forecastHash": "9fda3a09de10649c94bf8561d6da5f2c7fef0e8f30068735591a17aebfd89b08"
+}

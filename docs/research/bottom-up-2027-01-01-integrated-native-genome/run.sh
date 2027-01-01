@@ -1179,6 +1179,56 @@ replay node audit-context.mjs repeated-body-context-0.json context-calibration.j
 replay cmp context-calibration.json "$bodyContext/context-calibration.json"
 replay node audit-surprise.mjs repeated-body-context-0.json surprise-context-calibration.json
 replay cmp surprise-context-calibration.json "$bodySurprise/surprise-context-calibration.json"
-# Fresh body-context holdout and dense attention audit pending.
+(cd "$bodyContext";sha256sum -c holdout.sha256)
+(cd "$bodySurprise";sha256sum -c holdout.sha256)
+(cd "$bodyCadence";sha256sum -c results.sha256)
+replay node dense-live-run.mjs 0 admission-withheld body-context 960 shadow
+replay node audit-context.mjs body-context-body-cadence-0.json context-holdout.json
+replay cmp context-holdout.json "$bodyContext/context-holdout.json"
+replay node audit-surprise.mjs body-context-body-cadence-0.json surprise-holdout.json
+replay cmp surprise-holdout.json "$bodySurprise/surprise-holdout.json"
+cmp own-body-surprise.mjs "$repo/dna/experimental/own-body-surprise.mjs"
+node "$repo/dna/tests/own-body-surprise.mjs"
+replay node audit-cadence.mjs body-context-body-cadence-0.json cadence-holdout.json
+replay cmp cadence-holdout.json "$bodyCadence/cadence-holdout.json"
+bodyRevision="$integrated/body-revision"
+(cd "$bodyRevision";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cp "$bodyRevision/evaluate-revision.mjs" .
+for i in 0 1;do
+ replay node evaluate-revision.mjs ../../native-interoceptive-episode/fresh/repeated-interoceptive-$i.json revision$i.json
+ replay cmp revision$i.json "$bodyRevision/revision$i.json"
+done
+replay node evaluate-revision.mjs ../../native-interoceptive-horizon-live/fresh/seeded-horizon-live-0.json revision2.json
+replay cmp revision2.json "$bodyRevision/revision2.json"
+replay node evaluate-revision.mjs ../../native-interoceptive-horizon-live/fresh/seeded-portable-long-1.json revision3.json
+replay cmp revision3.json "$bodyRevision/revision3.json"
+replay node evaluate-revision.mjs body-context-body-cadence-0.json revision-holdout.json
+replay cmp revision-holdout.json "$bodyRevision/revision-holdout.json"
+embodiedRoute="$integrated/embodied-route"
+(cd "$embodiedRoute";sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c distinct-freeze.sha256;sha256sum -c menu-freeze.sha256;sha256sum -c results.sha256)
+routeCuriosity="$integrated/route-curiosity"
+(cd "$routeCuriosity";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+mkdir "$lab/native-embodied-route"
+cd "$lab/native-embodied-route"
+mkdir fresh
+cp ../native-seeded-long/fresh/*.mjs ../native-seeded-long/fresh/seeded-panel.json fresh/
+ln -s ../../native-seeded-long/fresh/source fresh/source
+cp "$embodiedRoute/"{route-run.mjs,visual-route.mjs,audit-route.mjs,audit-prefix.mjs,audit-route-distinct.mjs,audit-route-menu.mjs} fresh/
+cp "$routeCuriosity/"{extract-routes.mjs,audit-gate.mjs} fresh/
+cd fresh
+replay node route-run.mjs 1 admission-withheld seeded 960 shadow
+replay node audit-route.mjs seeded-embodied-route-1.json embodied-route-results.json
+replay cmp embodied-route-results.json "$embodiedRoute/embodied-route-results.json"
+replay node audit-prefix.mjs seeded-embodied-route-1.json ../../native-interoceptive-horizon-live/fresh/seeded-portable-long-1.json embodied-route-prefix.json
+replay cmp embodied-route-prefix.json "$embodiedRoute/embodied-route-prefix.json"
+replay node audit-route-distinct.mjs seeded-embodied-route-1.json embodied-route-distinct.json
+replay cmp embodied-route-distinct.json "$embodiedRoute/embodied-route-distinct.json"
+replay node audit-route-menu.mjs seeded-embodied-route-1.json embodied-route-menu.json
+replay cmp embodied-route-menu.json "$embodiedRoute/embodied-route-menu.json"
+replay node extract-routes.mjs seeded-embodied-route-1.json route-records.json
+replay node audit-gate.mjs seeded-embodied-route-1.json route-records.json route-curiosity-results.json
+replay cmp route-curiosity-results.json "$routeCuriosity/route-curiosity-results.json"
+(cd "$integrated/embodied-route-holdout";sha256sum -c freeze.sha256)
+# Independent embodied route holdout underway.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

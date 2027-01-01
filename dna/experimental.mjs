@@ -72,3 +72,5 @@ export {createPendingBodyEpisodeMemory,PENDING_BODY_RULES} from './experimental/
 export {composeMaterialHypothesis,COMPOSITION_RULES} from './experimental/material-composition.mjs';
 
 export {createOwnBodyForecast,OWN_BODY_FORECAST_RULES} from './experimental/own-body-forecast.mjs';
+
+export {createOwnBodySurprise,BODY_SURPRISE_RULES} from './experimental/own-body-surprise.mjs';

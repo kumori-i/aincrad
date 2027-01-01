@@ -1182,6 +1182,32 @@
       "capabilities": [
         "own-body-state-forecast"
       ]
+    },
+    {
+      "id": "own-body-surprise",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-body-surprise.mjs"
+      ],
+      "factory": "createOwnBodySurprise",
+      "requires": [
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "cadence": 10,
+        "horizon": 30,
+        "minMatched": 5,
+        "probabilityThreshold": 0.15,
+        "maxEvents": 64,
+        "maxMatched": 256,
+        "maxDimensions": 32
+      },
+      "capabilities": [
+        "distinct-own-body-surprise"
+      ]
     }
   ],
   "experimentalRuntime": {

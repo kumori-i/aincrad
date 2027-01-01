@@ -160,3 +160,16 @@ accuracy over persistence and a learned general-rate model. See
 [portable verification](../docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-portable/RESULT.md).
 The port supplies probabilities, not a direction to act; no policy
 or production default is enabled.
+
+### Distinct own bodily surprise
+
+The experimental `createOwnBodySurprise` observes exact, attested
+own-body forecast resolutions. Overlapping forecasts may describe
+one change; the observer records a single new known unexpected
+transition or previously unknown state at its observed onset, with
+bounded numerical unexpectedness and no causal assignment. The
+[native live and independent replay](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-surprise/HOLDOUT-RESULT.md)
+verified actual distinct events. Surprise-driven sensing bursts and
+memory reweighting were not consistently superior, so neither is
+activated. The signal is not a reward, emotional feeling, or
+decision policy.

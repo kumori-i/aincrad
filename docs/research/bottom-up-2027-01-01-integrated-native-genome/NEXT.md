@@ -306,3 +306,36 @@ worsening, no activation. Fresh fixed seed74199 no geometry gate, 74200
 one site (946 qualifying), running ordinary 960s context+live surprise
 and dense cadence shadow; source/protocol frozen. Test actual sensory
 sampling opportunity at matched budget; no forced actions.
+Fresh 74200 ordinary native holdout finished. Context learner abstained all
+2418 queries, 32753 checks, baseline exact; calibration slight worsening.
+Actual live surprise 35 signals (16 known distinct, 19 novel), 5973 exact
+checks. Five distinct habitats: 209 broad windows ->88 known onsets +109
+novel; 9133 cohort assertions, 118 guards. Cadence extra 32 bursts, 288 vs
+192 samples, 64 vs 58 transitions; equal-budget controls mean 66.56
+(range60–76), faster but coverage worse, not promoted. Surprise-revision
+weights worse all five habitats, retain ordinary learning. Pivot to own
+native movement outcomes and visible cue judgment: 74195 fixed 960s
+prefix of earlier long life, shadow-only run underway. No hidden route
+facts, no action/rank override. 
+Embodied route 74195 diagnostic complete: exact 26-field 960s prefix,
+116 qualified native qualitative movement outcomes of 142, 76
+adrift (do not claim paid propulsion). 580 forecasts, context error
+34.00% lower than motor only; excluding redundant resistance 31.30%.
+Strict earlier different origin >=tile and different target:
+26.54% lower overall, nonredundant 22.46%; wetness worsened 13.39%.
+26 distinct optional alternatives all lack dual prior support; zero
+curiosity gate because no supported incumbent mismatch under fixed
+distinct-target criterion. This is promising within-life outcome
+prediction only, no active behavior effect. Next fixed independent
+74200 body-context site: instrument same visual route and physical
+feedback, original fresh raw baseline available if cloud persists,
+otherwise regenerate from committed body-context panel. Use fixed
+unmodified same 960 duration and either verify exact 48 original
+fields (only world UUID normalization) or original compact proof.
+Don't tune seed/gate; if no choice opportunity consider physical
+object consequence judgment rather than overfocus locomotion.
+Module 53 distinct own-body surprise portable observer, 63 capability
+records; full DNA regression exit 0, January 1 07:33 UTC. No
+directional/choice authority. Detailed route holdout source frozen
+before run; same prior 74200 ordinary scene, no resource/placement
+changes. Started 07:33.
