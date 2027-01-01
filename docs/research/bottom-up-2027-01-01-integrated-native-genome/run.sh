@@ -2125,6 +2125,23 @@ sha256sum -c multi-sample-run-freeze.sha256
 sha256sum -c multi-audit-freeze.sha256
 node --check sample-multi-run.mjs
 
+cp "$sampleMulti/"{compact-sample-multi.mjs,multi-compact-freeze.sha256,multi-results.sha256} .
+sha256sum -c multi-compact-freeze.sha256
+for i in 0 1;do for arm in multi single withheld;do
+ replay node sample-multi-run.mjs "$i" admission-withheld sample-holdout 1200 shadow on active shadow physical active "$arm"
+done;done
+files=(sample-holdout-sample-multi-multi-0.json sample-holdout-sample-multi-single-0.json sample-holdout-sample-multi-withheld-0.json sample-holdout-sample-multi-multi-1.json sample-holdout-sample-multi-single-1.json sample-holdout-sample-multi-withheld-1.json)
+replay node audit-sample-multi.mjs multi-sample-results.json "${files[@]}"
+replay node compact-sample-multi.mjs multi-sample-results.json multi-sample-compact.json
+replay sha256sum -c multi-results.sha256
+mkdir hardened-replay
+cp ./*.mjs hardened-replay/
+cp "$sampleHardened/observed-sample-inquiry.mjs" hardened-replay/
+ln -s ../source hardened-replay/source
+cd hardened-replay
+replay node audit-sample-multi.mjs hardened-multi-results.json "../${files[0]}" "../${files[1]}" "../${files[2]}" "../${files[3]}" "../${files[4]}" "../${files[5]}"
+replay cmp hardened-multi-results.json ../multi-sample-results.json
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"

@@ -1174,3 +1174,32 @@ Full 70-module/86-capability package test passed, including existing
 exact travel parity. Correction-branch complete source-only replay
 passed. Main unchanged. Multi per-cue experimental runs still in
 progress, no second-gate outcome claimed.
+
+## Jan1 15:46 UTC: reciprocal social-guided learning in one continuous life
+74212 multi per-actor/cue fixed1200s: first social-guided Mira fruit
+sample at37.4s, then Aster at99.617s saw Mira sample a distinct fibrous
+cue, his earlier three samples were all another cue. Multi vs single
+same first intervention, exact47 ordinary fields until second.
+Actual sample102.90 versus successful paid inspection and sample
+105.167s, both actual water relief, multi2.267s earlier. Two agents
+separately learned in same continuous life; no same-individual second
+new cue proof. 74211 no second gate, exact multi/single. 682 checks,
+hardened selector complete report repl. No promotion of per-cue
+reservation or default action authority; genome70 modules/86 capabilities.
+Previous full source-only reconstruction and full package suite passed.
+
+**Next cycle:** preserve the successful social-sampling mechanism, and
+work toward individual accumulated learning and judgment instead of
+repeating a single sampling demonstration. Inspect actual own
+food/water/thermal relief chains and competing native available
+choices in longer rich ordinary lives. Test whether agents can
+use learned bodily effect of familiar visible cue when a need
+changes, retain and resume a learned goal after another need, or
+form/use more complex independently discovered action sequences.
+Compare matched own-only/signal-withheld choices; no task-specific
+reward, no hidden labels, no pressure forcing a prescribed action.
+If appropriate, use fresh outcome-blind richer sites to evaluate
+same-individual second unfamiliar cue without requiring or staging
+an encounter. Keep no new social cause inference until reliability
+improves. Preserve negative/nulls, actual paid receipts and body
+safety; no default/main/save changes.

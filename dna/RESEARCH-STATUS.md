@@ -411,3 +411,15 @@ successful paid strike on same held item, hunger and energy relief
 18.217 simulated seconds earlier. Earlier 74208 against successful
 paid inspection had 2.4s earlier actual water-relief sample. These
 calibrated repetitions strengthen the real comparator evidence.
+
+### Jan1 15:46 UTC: reciprocal social-guided inquiry in one life
+Site74212 fixed1200s multi per-actor/cue vs first-only vs withheld:
+Mira first learned bodily nourishment from visible peer sampling, then
+Aster at99.617s independently tried a new fibrous cue after watching
+Mira. Both initial first active events identical; second actual
+sample102.90s vs successful admitted paid inspect comparator and later
+sample105.167s. Water relief372.917 vs375.183,2.267s earlier.
+47 exact ordinary fields matched to second gate. Two individuals in
+same life, not same individual's second novel material. 682 checks;
+hardened selector complete exact replay. Site74211 no second gate,
+first-only/multi exact. No default change or new genome module.
