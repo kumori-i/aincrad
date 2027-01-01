@@ -95,3 +95,5 @@ export {createNativePeerNoChangePort as createPeerVisibleNoChangeMemory} from '.
 export {createConsolidatingBodyChain,BODY_CHAIN_ARCHIVE_RULES} from './experimental/consolidating-body-chain.mjs';
 
 export {createOwnLocalTransition} from './experimental/own-local-transition.mjs';
+
+export {ambientCareEligible,learnedAmbientApproach,learnedAmbientStay} from './experimental/learned-ambient-intention.mjs';

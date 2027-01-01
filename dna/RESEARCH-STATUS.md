@@ -333,3 +333,11 @@ protected exposure 46.35s vs 0.433s withheld with same physical host.
 checks and35 pure guards. One genuine causal location return and bounded
 care continuation, experimental research adapter only; pending portable
 module promotion and new-feature holdout. Main/default/save unchanged.
+
+### Jan 1 13:00: promote the verified ambient regulator
+The exact tested approach/stay implementation is now an optional portable
+DNA export and 66th declarative genome module; no default activation.
+Pure guards use that export and check exact frozen research source equality.
+The two frozen native resource-gradient
+habitats (74201/74202) are a fresh natural thermal holdout, matched active
+and withheld over 3600s, with no gate changes or extra object placement.

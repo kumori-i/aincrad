@@ -1018,19 +1018,21 @@
     {
       "id": "learned-ambient-intention",
       "name": "Use own learned environmental association to pursue bodily relief",
-      "status": "research-verified",
+      "status": "portable-research-verified",
       "implementation": [
+        "dna/experimental/learned-ambient-intention.mjs",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/learned-ambient-intention.mjs",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/thermal-choice-run.mjs",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/thermal-choice-host.patch"
       ],
       "evidence": [
+        "dna/tests/learned-ambient-intention.mjs",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/RESULT.md",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/thermal-choice-results.json",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/test-learned-ambient-intention.mjs"
       ],
       "finding": "Natural Mira firsthand local sensory association made a different actual move under innate cold discomfort, paid 0.55s ARRIVED within1.33px, six paid wait trials each eased cold strain; 46.35s protected vs0.433s matched physical withheld; 44 exact pre-choice and prior withheld fields,315 checks,35 guards.",
-      "limit": "One same-feature causal return and bounded care sequence. Does not establish new-feature transfer, complete recovery, self-selected optimal dwell duration or subjective emotion. Research-only pending portable module integration."
+      "limit": "One same-feature causal return and bounded care sequence. Does not establish new-feature transfer, complete recovery, self-selected optimal dwell duration or subjective emotion. Opt-in module; no action authority. Fresh natural holdout and learned stopping judgment remain required."
     }
   ]
 }

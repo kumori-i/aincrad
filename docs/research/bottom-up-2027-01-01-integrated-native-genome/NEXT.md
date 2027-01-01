@@ -935,3 +935,13 @@ feedback provenance. Parallel broader priority is the five naturally
 visible out-of-reach opportunities in the purpose audit: only probe
 existing legal approaches and actual local curiosity, never force an
 object/recipe or abandon learned source solely from timeouts.
+
+## Jan 1 13:04 UTC: unchanged regulation mechanism, now portable
+
+[66th DNA module](ambient-regulator-promotion/RESULT.md) exports the exact
+already demonstrated learned ambient approach/stay mechanism. Full npm
+test suite passed including exact frozen source copy and 35 guards.
+Two preexisting resource-gradient sites (74201/74202) are now running
+ordinary matched 3600s physical-host lives with all prior gates frozen.
+Count independent true transitions, actual action opportunities, own
+source versus unvisited-feature transfer and nulls separately.

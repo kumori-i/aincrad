@@ -1489,6 +1489,30 @@
       "capabilities": [
         "own-local-sensory-transition"
       ]
+    },
+    {
+      "id": "learned-ambient-intention",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/learned-ambient-intention.mjs"
+      ],
+      "factory": "learnedAmbientApproach",
+      "requires": [
+        "senses",
+        "body",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "defaultReach": 40,
+        "defaultVision": 400,
+        "maximumWaits": 6
+      },
+      "capabilities": [
+        "learned-ambient-intention"
+      ]
     }
   ],
   "experimentalRuntime": {
