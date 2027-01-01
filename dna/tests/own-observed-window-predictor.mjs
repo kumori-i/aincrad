@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {createOwnObservedWindowPredictor as make,OBSERVED_WINDOW_RULES as R} from '../experimental/own-observed-window-predictor.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},context={coarse:'sensor:a',fine:'sensor:b'},w=(t,eventOccurred,edits={})=>({...s,source:'entity',startTick:t,recognizedTick:t+30,observedAtStart:true,complete:true,eventOccurred,context,provenance:'own-observed-window',authority:false,...edits}),q=(t,edits={})=>({...s,source:'entity',t,observed:true,context,...edits}),m=make(s,30,(_,x)=>x);let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+eq(m.predict(q(1)).reason,'no-earlier-complete-window');eq(m.receive(w(1,true)).reason,'retained-own-observed-window');let z=m.predict(q(32));eq(z.general.p,2/3);eq(z.coarse.p,.625);eq(z.specific.p,.625);eq(z.authority,false);
+eq(m.receive(w(31,false)).reason,'retained-own-observed-window');eq(m.predict(q(62)).general.p,.5);
+eq(m.receive(w(61,true,{context:{coarse:'other',fine:'b'}})).reason,'retained-own-observed-window');z=m.predict(q(92));eq(z.general.p,.6);eq(z.coarse.p,.6);eq(z.specific.p,.6);
+eq(m.predict(q(92,{source:'new',context:{coarse:'unused',fine:'b'}})).specific.p,.6);
+eq(m.predict(q(92,{observed:false})).reason,'scope-stale-or-unobserved');eq(m.predict(q(91)).reason,'scope-stale-or-unobserved');
+for(const edit of [{actor:'b'},{session:'x'},{epoch:1},{scene:'x'},{authority:true},{complete:false},{observedAtStart:false},{provenance:'own-reward'},{eventOccurred:null},{recognizedTick:900}])eq(m.receive(w(100,false,edit)).reason,'unverified-or-foreign-window');
+eq(m.receive(w(90,true)).reason,'overlapping-or-reused-window');eq(m.receive(w(100,false,{context:{coarse:'',fine:'ok'}})).reason,'invalid-own-context');eq(make(s,30,()=>null).receive(w(1,true)).reason,'unverified-or-foreign-window');
+const b=make(s,30,(_,x)=>x);for(let i=0;i<R.coarseLimit;i++)eq(b.receive(w(1+i*30,false,{context:{coarse:'c'+i,fine:'f'}})).reason,'retained-own-observed-window');eq(b.receive(w(1+R.coarseLimit*30,true,{context:{coarse:'new',fine:'f'}})).reason,'capacity');eq(b.inspect().saturated,true);
+const v=make(s,30,(_,x)=>x);for(let i=0;i<R.specificLimit;i++)eq(v.receive(w(1+i*30,false,{context:{coarse:'c',fine:'f'+i}})).reason,'retained-own-observed-window');eq(v.receive(w(1+R.specificLimit*30,true,{context:{coarse:'c',fine:'new'}})).reason,'capacity');
+m.close();eq(m.receive(w(500,true)).reason,'closed');eq(m.predict(q(501)).reason,'scope-stale-or-unobserved');
+console.log(n+' world-neutral observer-window prediction safeguards passed');

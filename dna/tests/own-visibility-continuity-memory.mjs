@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {createOwnVisibilityContinuityMemory as make,VISIBILITY_CONTINUITY_RULES as R} from '../experimental/own-visibility-continuity-memory.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},feat={rangeFraction:.9,radialFractionPerSecond:.1},w=(t,loss,edits={})=>({...s,source:'entity',startTick:t,recognizedTick:t+30,visibleAtStart:true,complete:true,loss,features:feat,provenance:'own-visible-continuity-observation',authority:false,...edits}),q=(t,edits={})=>({...s,source:'entity',t,visible:true,features:feat,...edits}),m=make(s,30,(_,x)=>x);let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+eq(m.predict(q(1)).reason,'no-earlier-complete-window');
+eq(m.receive(w(1,true)).reason,'retained-own-visibility-window');let z=m.predict(q(32));eq(z.general.p,2/3);eq(z.distance.p,2.5/4);eq(z.specific.p,2.5/4);eq(z.authority,false);eq(z.bucket,{d:'edge',m:'receding'});
+eq(m.receive(w(31,false)).reason,'retained-own-visibility-window');eq(m.predict(q(62)).general.p,.5);
+eq(m.receive(w(61,true,{features:{rangeFraction:.2,radialFractionPerSecond:-.2}})).reason,'retained-own-visibility-window');z=m.predict(q(92));eq(z.general.p,.6);eq(z.distance.p,3/5);eq(z.specific.p,3/5);
+eq(m.predict(q(92,{source:'novel',features:{rangeFraction:.6,radialFractionPerSecond:null}})).specific.p,.6);
+eq(m.predict(q(92,{visible:false})).reason,'scope-stale-or-unseen');eq(m.predict(q(91)).reason,'scope-stale-or-unseen');
+for(const edit of [{actor:'b'},{session:'x'},{epoch:1},{scene:'x'},{authority:true},{complete:false},{visibleAtStart:false},{provenance:'inferred-intention'},{loss:null},{recognizedTick:500}])eq(m.receive(w(100,false,edit)).reason,'unverified-or-foreign-window');
+eq(m.receive(w(90,true)).reason,'overlapping-or-reused-window');eq(m.receive(w(100,false,{features:{rangeFraction:1.2,radialFractionPerSecond:0}})).reason,'invalid-own-features');eq(m.receive(w(100,true,{features:{rangeFraction:.5,radialFractionPerSecond:Infinity}})).reason,'invalid-own-features');
+eq(make(s,30,()=>null).receive(w(1,true)).reason,'unverified-or-foreign-window');
+const b=make(s,30,(_,x)=>x);for(let i=0;i<R.sourceLimit;i++)eq(b.receive(w(1+i*30,false,{source:'s'+i})).reason,'retained-own-visibility-window');eq(b.receive(w(1+R.sourceLimit*30,true,{source:'new'})).reason,'source-capacity');eq(b.inspect().saturated,true);
+m.close();eq(m.receive(w(500,true)).reason,'closed');eq(m.predict(q(501)).reason,'scope-stale-or-unseen');
+console.log(n+' portable own visibility continuity safeguards passed');

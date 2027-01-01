@@ -1,0 +1,150 @@
+{
+  "checks": 15,
+  "authority": false,
+  "seed": 74230,
+  "actor": "mira",
+  "gateAt": 217.8666666667322,
+  "prefixChecks": [
+    39509,
+    39509
+  ],
+  "prefixFields": [
+    62,
+    62
+  ],
+  "arms": [
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 170,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -3200
+        }
+      },
+      "start": {
+        "x": 5759.9197960918555,
+        "y": -3197.3877924863964
+      },
+      "end": {
+        "x": 5901.625888317713,
+        "y": -3196.199907024628
+      },
+      "startedAt": 217.8666666667322,
+      "endedAt": 229.86666666674174,
+      "paidSeconds": 11.983333333323971,
+      "fundedCalls": 719,
+      "propelledDistance": 348.77993813388764,
+      "netDuringFundedDistance": 141.8203545922104,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3200
+          }
+        ],
+        "index": 1,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 170,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5759.9197960918555,
+        "y": -3197.3877924863964
+      },
+      "end": {
+        "x": 5901.625888317713,
+        "y": -3196.199907024628
+      },
+      "startedAt": 217.8666666667322,
+      "endedAt": 229.86666666674174,
+      "paidSeconds": 11.983333333323971,
+      "fundedCalls": 719,
+      "propelledDistance": 348.77993813388764,
+      "netDuringFundedDistance": 141.8203545922104,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 1,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    }
+  ],
+  "comparison": {
+    "sameInitialPlan": false,
+    "sharedLeadingWaypoints": 2,
+    "activeLength": 3,
+    "controlLength": 6,
+    "activeReachedIndex": 1,
+    "controlReachedIndex": 1,
+    "sameReachedPrefix": true,
+    "activeCurrentWaypoint": {
+      "x": 5920,
+      "y": -3200
+    },
+    "controlCurrentWaypoint": {
+      "x": 5920,
+      "y": -3200
+    },
+    "sameCurrentWaypoint": true,
+    "samePaidEnd": true,
+    "samePaidSeconds": true,
+    "samePropelledDistance": true
+  }
+}

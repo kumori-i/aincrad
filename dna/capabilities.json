@@ -1584,9 +1584,10 @@
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/current-peer-inquiry-result-0.json",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/current-peer-inquiry-result-1.json",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/independent-holdout/RESULT.md",
-        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/matched-observation-followthrough/RESULT.md"
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/matched-observation-followthrough/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/independent-holdout/route-equivalence/RESULT.md"
       ],
-      "finding": "Aster observed Mira new held appearance at83.75s and independently selected an actual paid native optional approach at86.3167s; arrived 89.6167s where Mira remained visible and within80 units for30s. Both controls retained original move and original 900s native hash. 59-field pre-gate parity, 15,210+668 checks, 53 pure safeguards. 74228 no gate. Two independent fresh first choices by Mira at94.0833 and217.8667s; 74229 actual arrival in2.2s vs control timeout, 74230 both choices same actual displacement/timeout. 17,354+14,911 checks. Three gate habitats out of four, two distinct native arrivals.",
+      "finding": "Aster observed Mira new held appearance at83.75s and independently selected an actual paid native optional approach at86.3167s; arrived 89.6167s where Mira remained visible and within80 units for30s. Both controls retained original move and original 900s native hash. 59-field pre-gate parity, 15,210+668 checks, 53 pure safeguards. 74228 no gate. Two independent fresh first choices by Mira at94.0833 and217.8667s; 74229 actual arrival in2.2s vs control timeout, 74230 both choices same actual displacement/timeout. 17,354+14,911 checks. Three gate habitats out of four, two distinct native arrivals. Actual native route witnesses confirmed different planned destinations but identical executed first two waypoints and paid timeout in74230.",
       "limit": "No incremental witnessed information. At matched30s Aster missed two control-visible changes; Mira witnessed the identical source decrement as both controls in fresh74229, no change in74230. No social learning advantage or default policy."
     },
     {
@@ -1608,16 +1609,49 @@
     {
       "id": "own-visibility-continuity-memory",
       "name": "Private learned sensory opportunity persistence",
-      "status": "research-diagnostic",
+      "status": "portable-research-verified",
       "implementation": [
-        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/own-visibility-continuity-memory.mjs"
+        "dna/experimental/own-visibility-continuity-memory.mjs",
+        "dna/experimental/own-observed-window-predictor.mjs"
       ],
       "evidence": [
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/RESULT.md",
-        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/own-visibility-learning-result.json.gz"
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/own-visibility-learning-result.json.gz",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/live/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/shared-core/RESULT.md"
       ],
-      "finding": "Four distinct native withheld lives,731 earlier nonoverlapping own sensory windows,408 prospectively evaluated actual menus. 4357 replay checks,98 pure guards. Own general Brier .069193 vs persistence .073529; later independent two-site aggregate .028845 vs .029520, general improves overall by5.9%. Geometric range forecast underperformed.",
-      "limit": "Correlated low-loss windows, detailed context worse than own general overall. Offline native replay only; live observer parity pending. No decision rank, subjective feeling or learned skill claim."
+      "finding": "Four distinct native withheld lives,731 earlier nonoverlapping own sensory windows,408 prospectively evaluated actual menus. 4357 replay checks,98 pure guards. Own general Brier .069193 vs persistence .073529; later independent two-site aggregate .028845 vs .029520, general improves overall by5.9%. Geometric range forecast underperformed. Live two independent native900s runs exactly reproduced62 whole ordinary fields,476 earlier completed windows and271 actual predictions,2894 checks. Shared core extraction reproduced prior four-site full replay exactly.",
+      "limit": "No causal decision intervention; contextual estimate worse overall than general. Research-only optional portable module, no default activation. No subjective feeling or acquired skill claim."
+    },
+    {
+      "id": "own-observed-window-predictor",
+      "name": "Shared private observer-window event prediction",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/own-observed-window-predictor.mjs",
+        "dna/experimental/own-visibility-continuity-memory.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/shared-core/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/live/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/shared-core/dual-live/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/shared-core/attention-opportunity/RESULT.md"
+      ],
+      "finding": "225 generic and98 original profile guards. Shared core exactly reproduces prior four-site native visibility replay; live original adapter confirmed separately. Same core predicted observable physical change from earlier own contact-pose windows:731 completed windows,408 prospective menus, pose Brier .083780 vs no-witness .095588; later two-site pose+range .078488 vs .095941. As-of-frame actor own overlap audit exact. Both live observer ports simultaneously reproduced476 earlier own windows and271 prospective menus,2902 exact checks,62 whole ordinary fields exact and visibility memory identical. Above-own-general learned pose windows:25/93 later witnesses vs10/277 others; descriptive only.",
+      "limit": "No action rank or causal new skill. Correlated exposure windows; forecasts better on aggregate not universal. Actual live perception only, no private peer cause, subjective state or default change."
+    },
+    {
+      "id": "learned-observation-pause",
+      "name": "Candidate-only observation pause based on private learned information forecast",
+      "status": "research-diagnostic",
+      "implementation": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/shared-core/learned-observation-pause/learned-observation-pause.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/attention-causal/fresh-panel/native-peer-route-probe/current-peer-inquiry/visibility-opportunity/learned-continuity/shared-core/learned-observation-pause/RESULT.md"
+      ],
+      "finding": "24 pure guards,1220 corrected shadow checks; Aster one hypothetical native wait candidate in74230 at314.9s with prior learned conditioned .275758 vs own general .109375 and no prior held appearance. Other three sites no gate.",
+      "limit": "No actual pause or paid benefit yet; live matched test pending. No fixed social reward or learned skill claim."
     }
   ]
 }

@@ -1,0 +1,2495 @@
+{
+  "checks": 1484,
+  "authority": false,
+  "analysisOnly": true,
+  "aggregate": {
+    "above": {
+      "queries": 93,
+      "witnesses": 25,
+      "noPriorAppearance": 29,
+      "noPriorAppearanceWitnesses": 11,
+      "observedRate": 0.26881720430107525
+    },
+    "other": {
+      "queries": 277,
+      "witnesses": 10,
+      "noPriorAppearance": 76,
+      "noPriorAppearanceWitnesses": 4,
+      "observedRate": 0.036101083032490974
+    }
+  },
+  "out": [
+    {
+      "seed": 74227,
+      "counts": {
+        "above": {
+          "queries": 27,
+          "witnesses": 7,
+          "noPriorAppearance": 14,
+          "noPriorAppearanceWitnesses": 3,
+          "types": {
+            "release": {
+              "queries": 2,
+              "witnesses": 0
+            },
+            "grasp": {
+              "queries": 6,
+              "witnesses": 1
+            },
+            "inspect_object": {
+              "queries": 5,
+              "witnesses": 3
+            },
+            "pull": {
+              "queries": 6,
+              "witnesses": 2
+            },
+            "strike": {
+              "queries": 3,
+              "witnesses": 0
+            },
+            "catch": {
+              "queries": 1,
+              "witnesses": 0
+            },
+            "sample": {
+              "queries": 1,
+              "witnesses": 1
+            },
+            "move": {
+              "queries": 3,
+              "witnesses": 0
+            }
+          }
+        },
+        "other": {
+          "queries": 88,
+          "witnesses": 4,
+          "noPriorAppearance": 37,
+          "noPriorAppearanceWitnesses": 2,
+          "types": {
+            "inspect_object": {
+              "queries": 22,
+              "witnesses": 2
+            },
+            "strike": {
+              "queries": 11,
+              "witnesses": 1
+            },
+            "release": {
+              "queries": 6,
+              "witnesses": 0
+            },
+            "pull": {
+              "queries": 8,
+              "witnesses": 0
+            },
+            "catch": {
+              "queries": 11,
+              "witnesses": 0
+            },
+            "grasp": {
+              "queries": 6,
+              "witnesses": 0
+            },
+            "sample": {
+              "queries": 9,
+              "witnesses": 1
+            },
+            "move": {
+              "queries": 15,
+              "witnesses": 0
+            }
+          }
+        }
+      },
+      "examples": [
+        {
+          "actor": "mira",
+          "t": 952,
+          "at": 15.866666666667035,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.4,
+            "pose": 0.4375,
+            "poseRange": 0.4375,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "release",
+            "targetId": "object:716"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 1064,
+          "at": 17.733333333333608,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.4,
+            "pose": 0.4375,
+            "poseRange": 0.4375,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:569"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 1588,
+          "at": 26.466666666666445,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.2857142857142857,
+            "pose": 0.32,
+            "poseRange": 0.32,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:718"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 5947,
+          "at": 99.11666666666233,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.19047619047619047,
+            "pose": 0.453781512605042,
+            "poseRange": 0.453781512605042,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:723"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 6327,
+          "at": 105.4499999999953,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.17391304347826086,
+            "pose": 0.3958333333333333,
+            "poseRange": 0.3392857142857143,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:723"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 6643,
+          "at": 110.71666666666167,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.16666666666666666,
+            "pose": 0.35185185185185186,
+            "poseRange": 0.27142857142857146,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:257"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 8059,
+          "at": 134.3166666666657,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.14285714285714285,
+            "pose": 0.2863636363636364,
+            "poseRange": 0.19285714285714287,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:723"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 8780,
+          "at": 146.33333333334193,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.12903225806451613,
+            "pose": 0.26136363636363635,
+            "poseRange": 0.1680194805194805,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:722"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 16451,
+          "at": 274.18333333341263,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.16071428571428573,
+            "pose": 0.3673218673218673,
+            "poseRange": 0.4118156618156618,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:734"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 30913,
+          "at": 515.2166666665267,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13953488372093023,
+            "pose": 0.36065573770491804,
+            "poseRange": 0.555327868852459,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:738"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 30953,
+          "at": 515.8833333331928,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13793103448275862,
+            "pose": 0.36059907834101385,
+            "poseRange": 0.5552995391705069,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:742"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 1122,
+          "at": 18.70000000000022,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.4,
+            "pose": 0.4375,
+            "poseRange": 0.4375,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:257"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 2148,
+          "at": 35.79999999999925,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.3333333333333333,
+            "pose": 0.48571428571428565,
+            "poseRange": 0.48571428571428565,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:258"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 2616,
+          "at": 43.59999999999881,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.3,
+            "pose": 0.475,
+            "poseRange": 0.475,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "release",
+            "targetId": "object:720"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 2728,
+          "at": 45.46666666666537,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.2727272727272727,
+            "pose": 0.4666666666666667,
+            "poseRange": 0.4666666666666667,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:720"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 3824,
+          "at": 63.733333333331,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.21428571428571427,
+            "pose": 0.37878787878787873,
+            "poseRange": 0.37878787878787873,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:719"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 4937,
+          "at": 82.28333333332995,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.2777777777777778,
+            "pose": 0.5288461538461539,
+            "poseRange": 0.6230769230769231,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:720"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 5487,
+          "at": 91.4499999999961,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.3,
+            "pose": 0.5793650793650794,
+            "poseRange": 0.6845238095238096,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:716"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 6775,
+          "at": 112.91666666666154,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.2916666666666667,
+            "pose": 0.6176470588235294,
+            "poseRange": 0.726890756302521,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:718"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 6959,
+          "at": 115.98333333332803,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.28,
+            "pose": 0.6166666666666667,
+            "poseRange": 0.7261904761904762,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:716"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 7891,
+          "at": 131.51666666666347,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.2857142857142857,
+            "pose": 0.65,
+            "poseRange": 0.759375,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:718"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 15545,
+          "at": 259.08333333342637,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.18867924528301888,
+            "pose": 0.509375,
+            "poseRange": 0.39821428571428574,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:567"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 15851,
+          "at": 264.18333333342173,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.18518518518518517,
+            "pose": 0.5091463414634146,
+            "poseRange": 0.3980836236933798,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:733"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 27356,
+          "at": 455.93333333324733,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 2,
+          "scores": {
+            "general": 0.2,
+            "pose": 0.5097402597402597,
+            "poseRange": 0.6850198412698413,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:747"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 27873,
+          "at": 464.54999999990616,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 2,
+          "scores": {
+            "general": 0.19736842105263158,
+            "pose": 0.48757763975155277,
+            "poseRange": 0.6165178571428571,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 17840,
+              "y": -960
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 28378,
+          "at": 472.9666666665652,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 2,
+          "scores": {
+            "general": 0.20512820512820512,
+            "pose": 0.48857142857142855,
+            "poseRange": 0.4941690962099125,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 18000,
+              "y": -1200
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 28478,
+          "at": 474.6333333332303,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 2,
+          "scores": {
+            "general": 0.20512820512820512,
+            "pose": 0.48857142857142855,
+            "poseRange": 0.4941690962099125,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 17840,
+              "y": -1360
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        }
+      ]
+    },
+    {
+      "seed": 74228,
+      "counts": {
+        "above": {
+          "queries": 0,
+          "witnesses": 0,
+          "noPriorAppearance": 0,
+          "noPriorAppearanceWitnesses": 0,
+          "types": {}
+        },
+        "other": {
+          "queries": 5,
+          "witnesses": 0,
+          "noPriorAppearance": 5,
+          "noPriorAppearanceWitnesses": 0,
+          "types": {
+            "release": {
+              "queries": 2,
+              "witnesses": 0
+            },
+            "inspect_object": {
+              "queries": 2,
+              "witnesses": 0
+            },
+            "pull": {
+              "queries": 1,
+              "witnesses": 0
+            }
+          }
+        }
+      },
+      "examples": []
+    },
+    {
+      "seed": 74229,
+      "counts": {
+        "above": {
+          "queries": 35,
+          "witnesses": 5,
+          "noPriorAppearance": 0,
+          "noPriorAppearanceWitnesses": 0,
+          "types": {
+            "inspect_object": {
+              "queries": 9,
+              "witnesses": 0
+            },
+            "strike": {
+              "queries": 9,
+              "witnesses": 1
+            },
+            "grasp": {
+              "queries": 3,
+              "witnesses": 2
+            },
+            "pull": {
+              "queries": 3,
+              "witnesses": 0
+            },
+            "catch": {
+              "queries": 3,
+              "witnesses": 1
+            },
+            "sample": {
+              "queries": 1,
+              "witnesses": 0
+            },
+            "move": {
+              "queries": 5,
+              "witnesses": 1
+            },
+            "release": {
+              "queries": 2,
+              "witnesses": 0
+            }
+          }
+        },
+        "other": {
+          "queries": 97,
+          "witnesses": 4,
+          "noPriorAppearance": 0,
+          "noPriorAppearanceWitnesses": 0,
+          "types": {
+            "inspect_object": {
+              "queries": 23,
+              "witnesses": 0
+            },
+            "pull": {
+              "queries": 7,
+              "witnesses": 1
+            },
+            "grasp": {
+              "queries": 12,
+              "witnesses": 0
+            },
+            "strike": {
+              "queries": 14,
+              "witnesses": 1
+            },
+            "release": {
+              "queries": 10,
+              "witnesses": 1
+            },
+            "catch": {
+              "queries": 7,
+              "witnesses": 1
+            },
+            "sample": {
+              "queries": 8,
+              "witnesses": 0
+            },
+            "move": {
+              "queries": 16,
+              "witnesses": 0
+            }
+          }
+        }
+      },
+      "examples": [
+        {
+          "actor": "mira",
+          "t": 3140,
+          "at": 52.333333333331645,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "edge"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.16666666666666666,
+            "pose": 0.19642857142857142,
+            "poseRange": 0.19642857142857142,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:528"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 3800,
+          "at": 63.33333333333102,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.21428571428571427,
+            "pose": 0.2916666666666667,
+            "poseRange": 0.2916666666666667,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:733"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 4070,
+          "at": 67.83333333333077,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.2,
+            "pose": 0.2875,
+            "poseRange": 0.2875,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:528"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 6953,
+          "at": 115.88333333332804,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.12,
+            "pose": 0.26875,
+            "poseRange": 0.26607142857142857,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:525"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 7598,
+          "at": 126.63333333332743,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14814814814814814,
+            "pose": 0.315,
+            "poseRange": 0.31805555555555554,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:733"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 8262,
+          "at": 137.70000000000172,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13793103448275862,
+            "pose": 0.3136363636363636,
+            "poseRange": 0.3169191919191919,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:525"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 8301,
+          "at": 138.35000000000224,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13793103448275862,
+            "pose": 0.3136363636363636,
+            "poseRange": 0.3169191919191919,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:733"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 8340,
+          "at": 139.00000000000276,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13793103448275862,
+            "pose": 0.3136363636363636,
+            "poseRange": 0.3169191919191919,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:733"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 8633,
+          "at": 143.88333333333998,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13333333333333333,
+            "pose": 0.3130434782608696,
+            "poseRange": 0.3130434782608696,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:531"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 9842,
+          "at": 164.033333333356,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14705882352941177,
+            "pose": 0.2937062937062937,
+            "poseRange": 0.2937062937062937,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:737"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 10523,
+          "at": 175.38333333336504,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13513513513513514,
+            "pose": 0.26785714285714285,
+            "poseRange": 0.21915584415584416,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": -1040,
+              "y": 480
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 10873,
+          "at": 181.21666666670302,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13157894736842105,
+            "pose": 0.24725274725274726,
+            "poseRange": 0.26071428571428573,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:532"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 11640,
+          "at": 194.00000000004653,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.125,
+            "pose": 0.229064039408867,
+            "poseRange": 0.16034482758620688,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": -1120,
+              "y": 480
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 11735,
+          "at": 195.58333333338112,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.12195121951219512,
+            "pose": 0.2285714285714286,
+            "poseRange": 0.23636363636363636,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:527"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 11861,
+          "at": 197.6833333333828,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.12195121951219512,
+            "pose": 0.2285714285714286,
+            "poseRange": 0.23636363636363636,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:527"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 28165,
+          "at": 469.4166666665684,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.09803921568627451,
+            "pose": 0.1669172932330827,
+            "poseRange": 0.09910714285714285,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:751"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 28276,
+          "at": 471.2666666665667,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.09615384615384616,
+            "pose": 0.16666666666666666,
+            "poseRange": 0.09895833333333333,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:749"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 28386,
+          "at": 473.0999999998984,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.09615384615384616,
+            "pose": 0.16666666666666666,
+            "poseRange": 0.09895833333333333,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:740"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 28426,
+          "at": 473.76666666656445,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.09615384615384616,
+            "pose": 0.16666666666666666,
+            "poseRange": 0.09895833333333333,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": -1120,
+              "y": 1200
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 3408,
+          "at": 56.79999999999806,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.15384615384615385,
+            "pose": 0.21666666666666667,
+            "poseRange": 0.21666666666666667,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:732"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 3548,
+          "at": 59.13333333333126,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.15384615384615385,
+            "pose": 0.21666666666666667,
+            "poseRange": 0.21666666666666667,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "release",
+            "targetId": "object:732"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 3660,
+          "at": 60.99999999999782,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14285714285714285,
+            "pose": 0.18571428571428572,
+            "poseRange": 0.1625,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:732"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 4120,
+          "at": 68.66666666666406,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13333333333333333,
+            "pose": 0.1625,
+            "poseRange": 0.13,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:732"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 6741,
+          "at": 112.3499999999949,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.125,
+            "pose": 0.14814814814814814,
+            "poseRange": 0.19444444444444445,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:528"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 7063,
+          "at": 117.71666666666127,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.12,
+            "pose": 0.14619883040935674,
+            "poseRange": 0.1929824561403509,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:734"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 7197,
+          "at": 119.94999999999447,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.12,
+            "pose": 0.14619883040935674,
+            "poseRange": 0.1929824561403509,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:528"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 8851,
+          "at": 147.5166666666762,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.12903225806451613,
+            "pose": 0.20553359683794464,
+            "poseRange": 0.14130434782608695,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:528"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 9701,
+          "at": 161.68333333335414,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.17647058823529413,
+            "pose": 0.22377622377622378,
+            "poseRange": 0.15384615384615385,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:731"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10320,
+          "at": 172.00000000002902,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.16666666666666666,
+            "pose": 0.20370370370370372,
+            "poseRange": 0.13095238095238096,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:525"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10447,
+          "at": 174.11666666669737,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.16666666666666666,
+            "pose": 0.20370370370370372,
+            "poseRange": 0.13095238095238096,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:527"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 10947,
+          "at": 182.45000000003733,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.15789473684210525,
+            "pose": 0.20114942528735633,
+            "poseRange": 0.2721674876847291,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:734"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 12024,
+          "at": 200.40000000005162,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14285714285714285,
+            "pose": 0.196969696969697,
+            "poseRange": 0.2694805194805195,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": -1280,
+              "y": 560
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 12487,
+          "at": 208.11666666672443,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13953488372093023,
+            "pose": 0.18181818181818182,
+            "poseRange": 0.23953823953823955,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "release",
+            "targetId": "object:738"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 33369,
+          "at": 556.1499999998229,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.08955223880597014,
+            "pose": 0.1700404858299595,
+            "poseRange": 0.2322472848788638,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:526"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 33409,
+          "at": 556.8166666664889,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.08955223880597014,
+            "pose": 0.1700404858299595,
+            "poseRange": 0.2322472848788638,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": -1280,
+              "y": 560
+            }
+          },
+          "actualWitness": true,
+          "authority": false
+        }
+      ]
+    },
+    {
+      "seed": 74230,
+      "counts": {
+        "above": {
+          "queries": 31,
+          "witnesses": 13,
+          "noPriorAppearance": 15,
+          "noPriorAppearanceWitnesses": 8,
+          "types": {
+            "pull": {
+              "queries": 6,
+              "witnesses": 4
+            },
+            "sample": {
+              "queries": 6,
+              "witnesses": 2
+            },
+            "release": {
+              "queries": 2,
+              "witnesses": 0
+            },
+            "catch": {
+              "queries": 4,
+              "witnesses": 1
+            },
+            "move": {
+              "queries": 5,
+              "witnesses": 2
+            },
+            "strike": {
+              "queries": 2,
+              "witnesses": 1
+            },
+            "inspect_object": {
+              "queries": 5,
+              "witnesses": 3
+            },
+            "grasp": {
+              "queries": 1,
+              "witnesses": 0
+            }
+          }
+        },
+        "other": {
+          "queries": 87,
+          "witnesses": 2,
+          "noPriorAppearance": 34,
+          "noPriorAppearanceWitnesses": 2,
+          "types": {
+            "strike": {
+              "queries": 17,
+              "witnesses": 0
+            },
+            "grasp": {
+              "queries": 11,
+              "witnesses": 0
+            },
+            "inspect_object": {
+              "queries": 25,
+              "witnesses": 2
+            },
+            "release": {
+              "queries": 6,
+              "witnesses": 0
+            },
+            "move": {
+              "queries": 6,
+              "witnesses": 0
+            },
+            "sample": {
+              "queries": 7,
+              "witnesses": 0
+            },
+            "catch": {
+              "queries": 6,
+              "witnesses": 0
+            },
+            "pull": {
+              "queries": 9,
+              "witnesses": 0
+            }
+          }
+        }
+      },
+      "examples": [
+        {
+          "actor": "mira",
+          "t": 10027,
+          "at": 167.1166666666918,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.17142857142857143,
+            "pose": 0.25846153846153846,
+            "poseRange": 0.25846153846153846,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:729"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 21846,
+          "at": 364.0999999999975,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14285714285714285,
+            "pose": 0.34545454545454546,
+            "poseRange": 0.36256684491978614,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:738"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 22049,
+          "at": 367.4833333333278,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14084507042253522,
+            "pose": 0.34523809523809523,
+            "poseRange": 0.36239495798319327,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "release",
+            "targetId": "object:740"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 22153,
+          "at": 369.21666666665953,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14084507042253522,
+            "pose": 0.34523809523809523,
+            "poseRange": 0.36239495798319327,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:740"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 22193,
+          "at": 369.8833333333256,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.14084507042253522,
+            "pose": 0.34523809523809523,
+            "poseRange": 0.36239495798319327,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:563"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 22465,
+          "at": 374.4166666666548,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.1388888888888889,
+            "pose": 0.32706766917293234,
+            "poseRange": 0.34226190476190477,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:740"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 23131,
+          "at": 385.5166666666447,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13333333333333333,
+            "pose": 0.2957393483709273,
+            "poseRange": 0.3078947368421053,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 5760,
+              "y": -3040
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 25549,
+          "at": 425.81666666660806,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13253012048192772,
+            "pose": 0.29973118279569894,
+            "poseRange": 0.3689149560117302,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 5760,
+              "y": -2960
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 25688,
+          "at": 428.1333333332726,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13253012048192772,
+            "pose": 0.29973118279569894,
+            "poseRange": 0.30527859237536653,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 5840,
+              "y": -2960
+            }
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 25762,
+          "at": 429.36666666660483,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13253012048192772,
+            "pose": 0.29973118279569894,
+            "poseRange": 0.30527859237536653,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:569"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 25802,
+          "at": 430.0333333332709,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.13253012048192772,
+            "pose": 0.29973118279569894,
+            "poseRange": 0.30527859237536653,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:569"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 34945,
+          "at": 582.4166666664656,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.10526315789473684,
+            "pose": 0.2712643678160919,
+            "poseRange": 0.23206896551724138,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:725"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 35127,
+          "at": 585.4499999997962,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.10434782608695652,
+            "pose": 0.27121212121212124,
+            "poseRange": 0.23204545454545455,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "grasp",
+            "targetId": "object:720"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "t": 50250,
+          "at": 837.499999999567,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.1,
+            "pose": 0.3183157894736842,
+            "poseRange": 0.3551666666666667,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:568"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 9563,
+          "at": 159.3833333333523,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.09090909090909091,
+            "pose": 0.16387959866220736,
+            "poseRange": 0.16387959866220736,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:563"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 9824,
+          "at": 163.73333333335577,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.08823529411764706,
+            "pose": 0.16346153846153846,
+            "poseRange": 0.16346153846153846,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:568"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 9952,
+          "at": 165.8666666666908,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.08571428571428572,
+            "pose": 0.15178571428571427,
+            "poseRange": 0.15178571428571427,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:563"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 12454,
+          "at": 207.566666666724,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.11627906976744186,
+            "pose": 0.24137931034482762,
+            "poseRange": 0.24137931034482762,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 5920,
+              "y": -2960
+            }
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 18465,
+          "at": 307.7500000000488,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.09523809523809523,
+            "pose": 0.24126984126984125,
+            "poseRange": 0.24126984126984125,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:730"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 18894,
+          "at": 314.90000000004227,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.109375,
+            "pose": 0.27575757575757576,
+            "poseRange": 0.4309523809523809,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 5680,
+              "y": -3120
+            }
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 21560,
+          "at": 359.3333333333352,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.10144927536231885,
+            "pose": 0.2526041666666667,
+            "poseRange": 0.26339285714285715,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:739"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 21679,
+          "at": 361.3166666666667,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.1,
+            "pose": 0.2425,
+            "poseRange": 0.25142045454545453,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "release",
+            "targetId": "object:739"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 22602,
+          "at": 376.69999999998606,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.1095890410958904,
+            "pose": 0.2715384615384615,
+            "poseRange": 0.2839130434782609,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:741"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 22720,
+          "at": 378.66666666665094,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.1095890410958904,
+            "pose": 0.2715384615384615,
+            "poseRange": 0.2839130434782609,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "strike",
+            "targetId": "object:741"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 34412,
+          "at": 573.5333333331404,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.08928571428571429,
+            "pose": 0.2738359201773836,
+            "poseRange": 0.3897032320076895,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "catch",
+            "targetId": "object:745"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 34452,
+          "at": 574.1999999998064,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.08928571428571429,
+            "pose": 0.2738359201773836,
+            "poseRange": 0.3897032320076895,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:734"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 35176,
+          "at": 586.2666666664621,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.09565217391304348,
+            "pose": 0.2748663101604278,
+            "poseRange": 0.3902057374674007,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:745"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 35680,
+          "at": 594.6666666664545,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.09482758620689655,
+            "pose": 0.2748414376321353,
+            "poseRange": 0.39019360751517923,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:739"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 35862,
+          "at": 597.6999999997851,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "priorAppearance": 0,
+          "scores": {
+            "general": 0.09401709401709402,
+            "pose": 0.2748171368861024,
+            "poseRange": 0.39018175641243413,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:741"
+          },
+          "actualWitness": false,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 48803,
+          "at": 813.3833333329222,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.08387096774193549,
+            "pose": 0.31567944250871083,
+            "poseRange": 0.2879170171012055,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "pull",
+            "targetId": "object:752"
+          },
+          "actualWitness": true,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 50429,
+          "at": 840.4833333328976,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "inner"
+          },
+          "priorAppearance": 1,
+          "scores": {
+            "general": 0.08695652173913043,
+            "pose": 0.3346354166666667,
+            "poseRange": 0.3116319444444445,
+            "noChange": 0,
+            "neutral": 0.5
+          },
+          "base": {
+            "type": "sample",
+            "targetId": "object:752"
+          },
+          "actualWitness": false,
+          "authority": false
+        }
+      ]
+    }
+  ]
+}

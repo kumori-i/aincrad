@@ -549,3 +549,32 @@ actual menus, overall general Brier .069193 vs .073529 persistence,
 later two-site .028845 vs .029520. Geometric range forecast worse;
 detailed context worse overall. Live private perception port
 preregistered to prove exact individual learning in the simulation.
+
+### Jan1 21:31 UTC: portable shared observation-window learning
+Live visibility continuity in two native900s worlds independently
+reproduced476 earlier acquired sensory windows,271 actual menu
+predictions,62 unchanged whole fields per site,2894 checks. Extracted
+generic observed-window core exactly reproduces all four-site earlier
+visibility replay outputs,225 generic/98 profile guards; portable
+optional module78 (no live default). Shared core also forecasts
+personally observed change from own earlier contact-pose contexts:
+408 actual prospective menus, overall Brier .083780 vs .095588
+constant no-change; later two-site pose+range .078488 vs .095941.
+As-of own active overlap independent reconstruction exact. Dual live
+perception verification running; no new rank. Route witness for
+74230 different destinations showed identical executed first two
+waypoints, same actual 11.9833s paid timeout, not a novel experienced
+path (62-field exact prefixes).
+
+### Jan1 21:37 UTC: verified simultaneous live observed-change and visibility memory
+Two native900s worlds with both private ports simultaneously retained
+476 actual completed own observation windows and271 prospective
+predictions, exact62 ordinary fields, identical existing visibility
+memory,2902 verification checks. Contact-pose based actual live
+observed-change forecast Brier .079398 vs .095941 constant no witness
+in these independent habitats; no rank. Descriptive safe opportunity
+funnel25/93 contextual-above-general witnessed vs10/277 other windows,
+including11/29 vs4/76 without prior held appearance. A single candidate
+for bounded native five-second observation pause (Aster314.9s) was
+found from unchanged learned probability and score bounds; actual
+live matched test underway. Full78-module package tests passed.

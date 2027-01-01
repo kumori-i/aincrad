@@ -1,0 +1,258 @@
+{
+  "checks": 1516,
+  "seed": 74229,
+  "authority": false,
+  "ordinaryFields": 62,
+  "ordinaryHash": "3838e6f2b54bad04ce4a7753a080ed355741d1bef72d9bb7d068eb857d795f2d",
+  "identicalVisibilityMemory": true,
+  "actors": [
+    {
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "stats": {
+        "observedChangeWindows": 6,
+        "trainingStarts": 77,
+        "trainingCensored": 0,
+        "trainingReceived": 77,
+        "trainingChanges": 6,
+        "queries": 75,
+        "rejected": 0
+      },
+      "trainingHash": "aa0fcce0097801990f186c886d5e2a8ed5b1da62e3649bfea2dabbe3a5856345",
+      "predictionHash": "021fc24f8a982fea682cf98dd1d446608c8ed65ca46c6d3134c6bf647de1ae97",
+      "witnessHash": "a029834e772636e32a349eb257ab937c774c39d3a3e778c8f910ba144e71b822",
+      "finalMemory": {
+        "scope": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 300,
+        "total": {
+          "count": 77,
+          "event": 6
+        },
+        "coarse": [
+          [
+            "no-visible-contact-pose",
+            {
+              "count": 48,
+              "event": 1
+            }
+          ],
+          [
+            "visible-contact-pose",
+            {
+              "count": 22,
+              "event": 5
+            }
+          ],
+          [
+            "unknown-pose",
+            {
+              "count": 7,
+              "event": 0
+            }
+          ]
+        ],
+        "specific": [
+          [
+            "[\"no-visible-contact-pose\",\"inner\"]",
+            {
+              "count": 28,
+              "event": 0
+            }
+          ],
+          [
+            "[\"visible-contact-pose\",\"inner\"]",
+            {
+              "count": 16,
+              "event": 3
+            }
+          ],
+          [
+            "[\"no-visible-contact-pose\",\"middle\"]",
+            {
+              "count": 18,
+              "event": 1
+            }
+          ],
+          [
+            "[\"visible-contact-pose\",\"edge\"]",
+            {
+              "count": 1,
+              "event": 1
+            }
+          ],
+          [
+            "[\"unknown-pose\",\"middle\"]",
+            {
+              "count": 4,
+              "event": 0
+            }
+          ],
+          [
+            "[\"visible-contact-pose\",\"middle\"]",
+            {
+              "count": 5,
+              "event": 1
+            }
+          ],
+          [
+            "[\"unknown-pose\",\"inner\"]",
+            {
+              "count": 2,
+              "event": 0
+            }
+          ],
+          [
+            "[\"no-visible-contact-pose\",\"edge\"]",
+            {
+              "count": 2,
+              "event": 0
+            }
+          ],
+          [
+            "[\"unknown-pose\",\"edge\"]",
+            {
+              "count": 1,
+              "event": 0
+            }
+          ]
+        ],
+        "sourceCount": 1,
+        "saturated": false
+      },
+      "brier": {
+        "general": 0.047270729884281534,
+        "pose": 0.051568522247055035,
+        "poseRange": 0.05041025951448542,
+        "noChange": 0.04,
+        "neutral": 0.25
+      }
+    },
+    {
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "stats": {
+        "observedChangeWindows": 7,
+        "trainingStarts": 77,
+        "trainingCensored": 0,
+        "trainingReceived": 77,
+        "trainingChanges": 7,
+        "queries": 67,
+        "rejected": 0
+      },
+      "trainingHash": "99bea70adba3b7d53961d262c1cea3b8fcdd4e52cc9ffef3c8d7e2c97b341c10",
+      "predictionHash": "d386d9b7b8c30234fab43c54867a4713321124c4930effef3440cfaf917c9b47",
+      "witnessHash": "c5096f1c36022853a0bcdab699470b08670ae748ddb15cd3c0f41de2af66fdc0",
+      "finalMemory": {
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 300,
+        "total": {
+          "count": 77,
+          "event": 7
+        },
+        "coarse": [
+          [
+            "no-visible-contact-pose",
+            {
+              "count": 57,
+              "event": 4
+            }
+          ],
+          [
+            "visible-contact-pose",
+            {
+              "count": 12,
+              "event": 3
+            }
+          ],
+          [
+            "unknown-pose",
+            {
+              "count": 8,
+              "event": 0
+            }
+          ]
+        ],
+        "specific": [
+          [
+            "[\"no-visible-contact-pose\",\"inner\"]",
+            {
+              "count": 34,
+              "event": 1
+            }
+          ],
+          [
+            "[\"visible-contact-pose\",\"inner\"]",
+            {
+              "count": 8,
+              "event": 3
+            }
+          ],
+          [
+            "[\"unknown-pose\",\"inner\"]",
+            {
+              "count": 4,
+              "event": 0
+            }
+          ],
+          [
+            "[\"no-visible-contact-pose\",\"middle\"]",
+            {
+              "count": 19,
+              "event": 3
+            }
+          ],
+          [
+            "[\"no-visible-contact-pose\",\"edge\"]",
+            {
+              "count": 4,
+              "event": 0
+            }
+          ],
+          [
+            "[\"visible-contact-pose\",\"middle\"]",
+            {
+              "count": 4,
+              "event": 0
+            }
+          ],
+          [
+            "[\"unknown-pose\",\"middle\"]",
+            {
+              "count": 4,
+              "event": 0
+            }
+          ]
+        ],
+        "sourceCount": 1,
+        "saturated": false
+      },
+      "brier": {
+        "general": 0.08888712399369185,
+        "pose": 0.0823377780136617,
+        "poseRange": 0.08338620676836572,
+        "noChange": 0.08955223880597014,
+        "neutral": 0.25
+      }
+    }
+  ]
+}

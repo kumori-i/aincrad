@@ -3000,7 +3000,98 @@ replay node --max-old-space-size=4096 audit-relative-visibility-forecast.mjs rel
 compareArchive relative-visibility-result.json "$visibilityOpportunity/relative-visibility-result.json"
 replay node --max-old-space-size=4096 audit-own-visibility-learning.mjs own-visibility-learning-result.json peer-fresh-peer-current-inquiry-withheld-0.json peer-fresh-peer-current-inquiry-withheld-1.json "$lab/current-peer-holdout-v1/baseline/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$lab/current-peer-holdout-v1/baseline/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
 compareArchive own-visibility-learning-result.json "$visibilityLearned/own-visibility-learning-result.json"
-# VISIBILITY_CONTINUITY_LIVE_REPLAY
+visibilityLive="$visibilityLearned/live"
+mkdir -p "$lab/visibility-continuity-live-v1/fresh"
+cd "$lab/visibility-continuity-live-v1/fresh"
+cp "$lab/current-peer-holdout-v1/baseline/"*.mjs "$lab/current-peer-holdout-panel/peer-inquiry-holdout-panel.json" .
+cp -aL "$lab/current-peer-holdout-v1/baseline/source" source
+cp "$visibilityLive/"{PROTOCOL.md,native-visibility-continuity-port.mjs,test-native-visibility-continuity-port.mjs,visibility-continuity-live-run.mjs,audit-visibility-continuity-live.mjs,own-visibility-continuity-memory.mjs,visibility-live-freeze.sha256} .
+sha256sum -c visibility-live-freeze.sha256
+node test-native-visibility-continuity-port.mjs
+node --check visibility-continuity-live-run.mjs
+node --check audit-visibility-continuity-live.mjs
+(cd "$visibilityLive";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node visibility-continuity-live-run.mjs "$i" admission-active peer-inquiry-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-visibility-continuity-live.mjs "visibility-live-result-$i.json" "peer-inquiry-holdout-visibility-continuity-live-$i.json" "$lab/current-peer-holdout-v1/baseline/peer-inquiry-holdout-peer-route-probe-withheld-$i.json" "$lab/current-peer-inquiry-v1/fresh/own-visibility-learning-result.json"
+ compareArchive "visibility-live-result-$i.json" "$visibilityLive/visibility-live-result-$i.json"
+done
+sharedObserved="$visibilityLearned/shared-core"
+mkdir -p "$lab/shared-observed-window"
+cd "$lab/shared-observed-window"
+cp "$lab/current-peer-inquiry-v1/fresh/"{peer-cue.mjs,peer-new-held-appearance.mjs,visible-custody-transition.mjs,audit-own-visibility-learning.mjs,relative-visibility-forecast.mjs} .
+cp "$sharedObserved/"{PROTOCOL.md,own-observed-window-predictor.mjs,test-own-observed-window-predictor.mjs,own-visibility-continuity-memory.mjs,test-own-visibility-continuity-memory.mjs,audit-observed-change-window-prediction.mjs,audit-observed-change-window-asof.mjs,sensed-window-prediction-freeze.sha256,asof-source-freeze.sha256} .
+sha256sum -c sensed-window-prediction-freeze.sha256
+sha256sum -c asof-source-freeze.sha256
+node test-own-observed-window-predictor.mjs
+node test-own-visibility-continuity-memory.mjs
+node --check audit-observed-change-window-prediction.mjs
+node --check audit-observed-change-window-asof.mjs
+(cd "$sharedObserved";sha256sum -c results.sha256)
+cv="$lab/current-peer-inquiry-v1/fresh"
+hv="$lab/current-peer-holdout-v1/baseline"
+replay node --max-old-space-size=4096 audit-own-visibility-learning.mjs shared-core-visibility-parity.json "$cv/peer-fresh-peer-current-inquiry-withheld-0.json" "$cv/peer-fresh-peer-current-inquiry-withheld-1.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
+compareArchive shared-core-visibility-parity.json "$visibilityLearned/own-visibility-learning-result.json"
+replay node --max-old-space-size=4096 audit-observed-change-window-prediction.mjs observed-change-window-result.json "$cv/peer-fresh-peer-current-inquiry-withheld-0.json" "$cv/peer-fresh-peer-current-inquiry-withheld-1.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
+compareArchive observed-change-window-result.json "$sharedObserved/observed-change-window-result.json"
+replay node --max-old-space-size=4096 audit-observed-change-window-asof.mjs observed-change-window-asof-result.json "$cv/peer-fresh-peer-current-inquiry-withheld-0.json" "$cv/peer-fresh-peer-current-inquiry-withheld-1.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
+replay cmp observed-change-window-asof-result.json observed-change-window-result.json
+replay sha256sum -c "$sharedObserved/exact-parity-output.sha256"
+cmp own-observed-window-predictor.mjs "$repo/dna/experimental/own-observed-window-predictor.mjs"
+cmp own-visibility-continuity-memory.mjs "$repo/dna/experimental/own-visibility-continuity-memory.mjs"
+dualObserved="$sharedObserved/dual-live"
+mkdir -p "$lab/dual-observed-window-live-v1/fresh"
+cd "$lab/dual-observed-window-live-v1/fresh"
+cp "$lab/visibility-continuity-live-v1/fresh/"*.mjs "$lab/current-peer-holdout-panel/peer-inquiry-holdout-panel.json" .
+cp -aL "$lab/visibility-continuity-live-v1/fresh/source" source
+cp "$dualObserved/"{PROTOCOL.md,native-observed-change-window-port.mjs,test-native-observed-change-window-port.mjs,dual-observed-window-live-run.mjs,own-observed-window-predictor.mjs,audit-dual-observed-window-live.mjs,dual-observed-window-live-freeze.sha256,dual-live-audit-freeze.sha256} .
+sha256sum -c dual-observed-window-live-freeze.sha256
+sha256sum -c dual-live-audit-freeze.sha256
+node test-native-observed-change-window-port.mjs
+node --check dual-observed-window-live-run.mjs
+node --check audit-dual-observed-window-live.mjs
+(cd "$dualObserved";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node dual-observed-window-live-run.mjs "$i" admission-active peer-inquiry-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-dual-observed-window-live.mjs "dual-observed-live-result-$i.json" "peer-inquiry-holdout-dual-observed-window-live-$i.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-$i.json" "$lab/visibility-continuity-live-v1/fresh/peer-inquiry-holdout-visibility-continuity-live-$i.json" "$lab/shared-observed-window/observed-change-window-asof-result.json"
+ compareArchive "dual-observed-live-result-$i.json" "$dualObserved/dual-observed-live-result-$i.json"
+done
+cd "$lab/shared-observed-window"
+attentionOpportunity="$sharedObserved/attention-opportunity"
+(cd "$attentionOpportunity";sha256sum -c attention-opportunity-freeze.sha256)
+cp "$attentionOpportunity/audit-observer-attention-opportunity.mjs" .
+node --check audit-observer-attention-opportunity.mjs
+replay node --max-old-space-size=4096 audit-observer-attention-opportunity.mjs observer-attention-opportunity-result.json observed-change-window-result.json "$cv/peer-fresh-peer-current-inquiry-withheld-0.json" "$cv/peer-fresh-peer-current-inquiry-withheld-1.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
+compareArchive observer-attention-opportunity-result.json "$attentionOpportunity/observer-attention-opportunity-result.json"
+learnedPause="$sharedObserved/learned-observation-pause"
+(cd "$learnedPause";sha256sum -c learned-observation-pause-v2-results.sha256;sha256sum -c audit-v2-freeze.sha256)
+cp "$learnedPause/"{learned-observation-pause.mjs,test-learned-observation-pause.mjs,audit-learned-observation-pause.mjs} .
+node test-learned-observation-pause.mjs
+node --check audit-learned-observation-pause.mjs
+replay node --max-old-space-size=4096 audit-learned-observation-pause.mjs learned-observation-pause-result.json observed-change-window-result.json "$cv/peer-fresh-peer-current-inquiry-withheld-0.json" "$cv/peer-fresh-peer-current-inquiry-withheld-1.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
+compareArchive learned-observation-pause-result.json "$learnedPause/learned-observation-pause-result.json"
+# LEARNED_PAUSE_LIVE_REPLAY
+peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"
+mkdir -p "$lab/peer-current-route-witness-v1/fresh"
+cd "$lab/peer-current-route-witness-v1/fresh"
+cp "$lab/current-peer-holdout-v1/active/"*.mjs "$lab/current-peer-holdout-panel/peer-inquiry-holdout-panel.json" .
+cp -aL "$lab/current-peer-holdout-v1/active/source" source
+cp "$peerRouteEquivalence/"{PROTOCOL.md,peer-current-route-witness-run.mjs,audit-peer-route-witness-payment.mjs,audit-peer-route-equivalence.mjs,peer-route-equivalence-freeze.sha256} .
+sha256sum -c peer-route-equivalence-freeze.sha256
+cp "$spatialFamiliarity/inquiry-regulation/route-witness/research-paid-movement.js" source/src/
+(cd source;patch -p1 < "$spatialFamiliarity/inquiry-regulation/paid-movement-observer.patch")
+node --check peer-current-route-witness-run.mjs
+node --check audit-peer-route-witness-payment.mjs
+node --check audit-peer-route-equivalence.mjs
+(cd "$peerRouteEquivalence";sha256sum -c results.sha256)
+for arm in active withheld;do
+ replay node peer-current-route-witness-run.mjs 1 admission-active peer-inquiry-holdout 300 shadow on active shadow physical active withheld multi active withheld "$arm"
+ replay node --max-old-space-size=4096 audit-peer-route-witness-payment.mjs "payment-$arm.json" "peer-inquiry-holdout-peer-current-route-witness-$arm-1.json" "$lab/current-peer-holdout-v1/active/peer-inquiry-holdout-peer-current-inquiry-$arm-1.json"
+ compareArchive "payment-$arm.json" "$peerRouteEquivalence/payment-$arm.json"
+done
+replay node audit-peer-route-equivalence.mjs peer-route-equivalence-result.json payment-active.json payment-withheld.json "$lab/current-peer-holdout-v1/active/current-peer-inquiry-holdout-result-1.json"
+compareArchive peer-route-equivalence-result.json "$peerRouteEquivalence/peer-route-equivalence-result.json"
+
 
 cd "$lab/joint-admission-v1/fresh"
 (cd "$custodyConsequence";sha256sum -c calibration-results.sha256)

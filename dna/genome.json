@@ -1771,6 +1771,31 @@
       "capabilities": [
         "own-planned-approach-memory"
       ]
+    },
+    {
+      "id": "own-observed-window-prediction",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-observed-window-predictor.mjs",
+        "dna/experimental/own-visibility-continuity-memory.mjs"
+      ],
+      "factory": "createOwnObservedWindowPredictor",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "priorMass": 3,
+        "sourceLimit": 64,
+        "coarseLimit": 64,
+        "specificLimit": 128
+      },
+      "capabilities": [
+        "own-visibility-continuity-memory",
+        "own-observed-window-predictor"
+      ]
     }
   ],
   "experimentalRuntime": {

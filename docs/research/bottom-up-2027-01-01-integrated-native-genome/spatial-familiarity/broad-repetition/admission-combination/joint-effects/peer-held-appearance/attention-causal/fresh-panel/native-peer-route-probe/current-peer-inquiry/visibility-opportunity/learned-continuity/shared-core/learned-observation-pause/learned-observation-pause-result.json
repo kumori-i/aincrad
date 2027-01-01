@@ -1,0 +1,106 @@
+{
+  "checks": 1220,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74227,
+      "counts": {
+        "no-attested-learned-opportunity": 12,
+        "preserve-incumbent": 12,
+        "no-learned-near-tie": 16,
+        "no-conditioned-information-increase": 40,
+        "scope-body-or-priority": 51,
+        "preserve-native-actual-choice-mismatch": 1
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74228,
+      "counts": {
+        "preserve-incumbent": 2,
+        "no-conditioned-information-increase": 3
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74229,
+      "counts": {
+        "no-conditioned-information-increase": 65,
+        "preserve-incumbent": 19,
+        "no-learned-near-tie": 26,
+        "no-attested-learned-opportunity": 2,
+        "scope-body-or-priority": 24,
+        "preserve-independent-novelty": 4,
+        "preserve-native-actual-choice-mismatch": 2
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74230,
+      "counts": {
+        "no-conditioned-information-increase": 26,
+        "no-learned-near-tie": 5,
+        "preserve-incumbent": 5,
+        "scope-body-or-priority": 90,
+        "no-attested-learned-opportunity": 1,
+        "preserve-native-actual-choice-mismatch": 1,
+        "eligible-observation-pause": 1
+      },
+      "eligible": [
+        {
+          "actor": "aster",
+          "t": 18894,
+          "at": 314.90000000004227,
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "z": {
+            "reason": "eligible-observation-pause",
+            "authority": false,
+            "choice": {
+              "type": "wait",
+              "seconds": 5
+            },
+            "base": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 5680,
+                  "y": -3120
+                }
+              },
+              "score": 5.312371973810682,
+              "origin": {
+                "objectId": "object:737",
+                "scene": "valley",
+                "position": {
+                  "x": 5680.002704442685,
+                  "y": -3117.4540313409075
+                },
+                "observedAt": 311.71666666671183
+              }
+            },
+            "baseline": 5.1640625,
+            "score": 5.413636363636364,
+            "forecast": {
+              "t": 18894,
+              "horizonSeconds": 5,
+              "general": 0.109375,
+              "conditioned": 0.27575757575757576,
+              "generalCount": 62,
+              "contextCount": 19,
+              "authority": false
+            }
+          },
+          "priorAppearance": 0,
+          "ordinaryWitness": false,
+          "authority": false
+        }
+      ]
+    }
+  ]
+}

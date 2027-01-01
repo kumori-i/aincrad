@@ -1,0 +1,1247 @@
+{
+  "checks": 39509,
+  "seed": 74230,
+  "seconds": 300,
+  "prefixFields": 62,
+  "prefixHash": "999c7b177a1e4ae1c984218b5404bb48f7b674afcf0aa125b80399b2059f86a5",
+  "stats": {
+    "aster": {
+      "started": 11,
+      "finished": 11,
+      "invalid": {},
+      "dropped": 0,
+      "pending": false
+    },
+    "mira": {
+      "started": 11,
+      "finished": 11,
+      "invalid": {},
+      "dropped": 0,
+      "pending": false
+    }
+  },
+  "summary": {
+    "completed": 22,
+    "paid": 22,
+    "paidBlocked": 10,
+    "paidArrival": 12,
+    "elapsedMinusPaid": 0.9166666667540001,
+    "selectedSpatial": 0
+  },
+  "paymentRows": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 31,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3200
+        }
+      },
+      "start": {
+        "x": 5680,
+        "y": -3080
+      },
+      "end": {
+        "x": 5759.997670074119,
+        "y": -3197.54022767895
+      },
+      "startedAt": 44.24999999999877,
+      "endedAt": 46.16666666666533,
+      "paidSeconds": 1.816666666666665,
+      "fundedCalls": 109,
+      "propelledDistance": 272.49999999998727,
+      "netDuringFundedDistance": 272.49999999998727,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5680,
+            "y": -3040
+          },
+          {
+            "x": 5760,
+            "y": -3040
+          },
+          {
+            "x": 5760,
+            "y": -3120
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          }
+        ],
+        "index": 5,
+        "blockedSegment": null
+      },
+      "elapsed": 1.9166666666665577,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 75,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3120
+        }
+      },
+      "start": {
+        "x": 5759.997670074119,
+        "y": -3197.54022767895
+      },
+      "end": {
+        "x": 5759.999923671332,
+        "y": -3122.5402277128105
+      },
+      "startedAt": 93.11666666666267,
+      "endedAt": 93.66666666666264,
+      "paidSeconds": 0.49999999999999994,
+      "fundedCalls": 30,
+      "propelledDistance": 74.99999999999748,
+      "netDuringFundedDistance": 74.99999999999748,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5760,
+            "y": -3120
+          },
+          {
+            "x": 5760,
+            "y": -3120
+          }
+        ],
+        "index": 2,
+        "blockedSegment": null
+      },
+      "elapsed": 0.5499999999999687,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 127,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5840,
+          "y": -3040
+        }
+      },
+      "start": {
+        "x": 5759.999923671332,
+        "y": -3122.5402277128105
+      },
+      "end": {
+        "x": 5839.9169418892,
+        "y": -3042.6195514207448
+      },
+      "startedAt": 157.63333333335092,
+      "endedAt": 158.7333333333518,
+      "paidSeconds": 1.0333333333333345,
+      "fundedCalls": 62,
+      "propelledDistance": 154.99999999997536,
+      "netDuringFundedDistance": 154.99999999997536,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3120
+          },
+          {
+            "x": 5840,
+            "y": -3040
+          },
+          {
+            "x": 5840,
+            "y": -3040
+          }
+        ],
+        "index": 3,
+        "blockedSegment": null
+      },
+      "elapsed": 1.1000000000008754,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 143,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3200
+        }
+      },
+      "start": {
+        "x": 5839.9169418892,
+        "y": -3042.6195514207448
+      },
+      "end": {
+        "x": 5760.002250535954,
+        "y": -3197.543908585618
+      },
+      "startedAt": 176.0833333333656,
+      "endedAt": 177.73333333336691,
+      "paidSeconds": 1.566666666666666,
+      "fundedCalls": 94,
+      "propelledDistance": 235.000000000005,
+      "netDuringFundedDistance": 235.000000000005,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5760,
+            "y": -3040
+          },
+          {
+            "x": 5760,
+            "y": -3120
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          }
+        ],
+        "index": 4,
+        "blockedSegment": null
+      },
+      "elapsed": 1.650000000001313,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 174,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5760.002250535954,
+        "y": -3197.543908585618
+      },
+      "end": {
+        "x": 5901.567793003218,
+        "y": -3196.1916409177843
+      },
+      "startedAt": 207.566666666724,
+      "endedAt": 219.56666666673354,
+      "paidSeconds": 11.983333333323971,
+      "fundedCalls": 719,
+      "propelledDistance": 348.5711543133333,
+      "netDuringFundedDistance": 141.68628943242786,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 1,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 177,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5680,
+          "y": -3120
+        }
+      },
+      "start": {
+        "x": 5914.361207915756,
+        "y": -3183.3982260052467
+      },
+      "end": {
+        "x": 5932.433954733589,
+        "y": -3165.4452899471303
+      },
+      "startedAt": 220.21666666673406,
+      "endedAt": 221.21666666673485,
+      "paidSeconds": 1.0000000000000013,
+      "fundedCalls": 60,
+      "propelledDistance": 1.765397801115796,
+      "netDuringFundedDistance": 25.678534418833262,
+      "ok": false,
+      "code": "ROUTE_BLOCKED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3200
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          },
+          {
+            "x": 5680,
+            "y": -3200
+          },
+          {
+            "x": 5680,
+            "y": -3120
+          },
+          {
+            "x": 5680,
+            "y": -3120
+          }
+        ],
+        "index": 0,
+        "blockedSegment": {
+          "from": {
+            "x": 5914.361207915756,
+            "y": -3183.3982260052467
+          },
+          "to": {
+            "x": 5840,
+            "y": -3200
+          }
+        }
+      },
+      "elapsed": 1.0000000000007958,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 180,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5945.249175204417,
+        "y": -3152.6300694763027
+      },
+      "end": {
+        "x": 5925.859712362423,
+        "y": -3171.5929446722726
+      },
+      "startedAt": 221.86666666673537,
+      "endedAt": 233.86666666674492,
+      "paidSeconds": 11.999999999990639,
+      "fundedCalls": 720,
+      "propelledDistance": 416.6721388436167,
+      "netDuringFundedDistance": 284.0564506195832,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 0,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 182,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5938.597293881662,
+        "y": -3158.8553631530335
+      },
+      "end": {
+        "x": 5925.853280140971,
+        "y": -3171.722352670045
+      },
+      "startedAt": 234.51666666674544,
+      "endedAt": 246.516666666755,
+      "paidSeconds": 11.999999999990639,
+      "fundedCalls": 720,
+      "propelledDistance": 408.8726015693806,
+      "netDuringFundedDistance": 281.1098631107304,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 0,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 187,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5951.373206362077,
+        "y": -3146.2024264489387
+      },
+      "end": {
+        "x": 5925.851670509261,
+        "y": -3171.0201461478173
+      },
+      "startedAt": 247.81666666675602,
+      "endedAt": 259.81666666675903,
+      "paidSeconds": 11.999999999997147,
+      "fundedCalls": 720,
+      "propelledDistance": 423.945426873222,
+      "netDuringFundedDistance": 287.4457282818316,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 0,
+        "blockedSegment": null
+      },
+      "elapsed": 12.000000000003013,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 190,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5938.807433145672,
+        "y": -3158.064383511395
+      },
+      "end": {
+        "x": 5926.184025263343,
+        "y": -3171.336855028185
+      },
+      "startedAt": 260.4833333334251,
+      "endedAt": 272.50000000008083,
+      "paidSeconds": 12.000000000000176,
+      "fundedCalls": 721,
+      "propelledDistance": 409.3522550214904,
+      "netDuringFundedDistance": 281.24276887311845,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 0,
+        "blockedSegment": null
+      },
+      "elapsed": 12.016666666655738,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 192,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5939.260946444907,
+        "y": -3158.259933846657
+      },
+      "end": {
+        "x": 5920.002128301948,
+        "y": -2962.4945349284526
+      },
+      "startedAt": 273.1666666667469,
+      "endedAt": 274.76666666674544,
+      "paidSeconds": 1.5166666666666662,
+      "fundedCalls": 91,
+      "propelledDistance": 197.7499999999867,
+      "netDuringFundedDistance": 200.09214406653038,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 4,
+        "blockedSegment": null
+      },
+      "elapsed": 1.5999999999985448,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 37,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3200
+        }
+      },
+      "start": {
+        "x": 5600,
+        "y": -3080
+      },
+      "end": {
+        "x": 5759.99752696671,
+        "y": -3197.463431162456
+      },
+      "startedAt": 49.683333333331795,
+      "endedAt": 52.14999999999832,
+      "paidSeconds": 2.3499999999999965,
+      "fundedCalls": 141,
+      "propelledDistance": 352.499999999982,
+      "netDuringFundedDistance": 352.499999999982,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5600,
+            "y": -3040
+          },
+          {
+            "x": 5680,
+            "y": -3040
+          },
+          {
+            "x": 5760,
+            "y": -3040
+          },
+          {
+            "x": 5760,
+            "y": -3120
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          }
+        ],
+        "index": 6,
+        "blockedSegment": null
+      },
+      "elapsed": 2.4666666666665265,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 109,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3120
+        }
+      },
+      "start": {
+        "x": 5759.99752696671,
+        "y": -3197.463431162456
+      },
+      "end": {
+        "x": 5759.999921354538,
+        "y": -3122.463431200682
+      },
+      "startedAt": 146.16666666667513,
+      "endedAt": 146.71666666667556,
+      "paidSeconds": 0.49999999999999994,
+      "fundedCalls": 30,
+      "propelledDistance": 74.9999999999945,
+      "netDuringFundedDistance": 74.9999999999945,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5760,
+            "y": -3120
+          },
+          {
+            "x": 5760,
+            "y": -3120
+          }
+        ],
+        "index": 2,
+        "blockedSegment": null
+      },
+      "elapsed": 0.5500000000004377,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 145,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3040
+        }
+      },
+      "start": {
+        "x": 5759.999921354538,
+        "y": -3122.463431200682
+      },
+      "end": {
+        "x": 5759.999997650624,
+        "y": -3042.463431200711
+      },
+      "startedAt": 190.18333333337682,
+      "endedAt": 190.76666666671062,
+      "paidSeconds": 0.5333333333333333,
+      "fundedCalls": 32,
+      "propelledDistance": 80.00000000000728,
+      "netDuringFundedDistance": 80.00000000000728,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5760,
+            "y": -3040
+          },
+          {
+            "x": 5760,
+            "y": -3040
+          }
+        ],
+        "index": 2,
+        "blockedSegment": null
+      },
+      "elapsed": 0.5833333333337976,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 156,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5680,
+          "y": -3120
+        }
+      },
+      "start": {
+        "x": 5759.999997650624,
+        "y": -3042.463431200711
+      },
+      "end": {
+        "x": 5680.078108624713,
+        "y": -3117.539104615026
+      },
+      "startedAt": 202.7500000000535,
+      "endedAt": 203.85000000005437,
+      "paidSeconds": 1.0333333333333345,
+      "fundedCalls": 62,
+      "propelledDistance": 155.00000000003462,
+      "netDuringFundedDistance": 155.00000000003462,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5680,
+            "y": -3040
+          },
+          {
+            "x": 5680,
+            "y": -3120
+          },
+          {
+            "x": 5680,
+            "y": -3120
+          }
+        ],
+        "index": 3,
+        "blockedSegment": null
+      },
+      "elapsed": 1.1000000000008754,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 162,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5760,
+          "y": -3200
+        }
+      },
+      "start": {
+        "x": 5680.078108624713,
+        "y": -3117.539104615026
+      },
+      "end": {
+        "x": 5759.9197960918555,
+        "y": -3197.3877924863964
+      },
+      "startedAt": 213.3666666667286,
+      "endedAt": 214.46666666672948,
+      "paidSeconds": 1.0333333333333345,
+      "fundedCalls": 62,
+      "propelledDistance": 154.99999999998207,
+      "netDuringFundedDistance": 154.99999999998207,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5760,
+            "y": -3120
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          },
+          {
+            "x": 5760,
+            "y": -3200
+          }
+        ],
+        "index": 3,
+        "blockedSegment": null
+      },
+      "elapsed": 1.1000000000008754,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 170,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5759.9197960918555,
+        "y": -3197.3877924863964
+      },
+      "end": {
+        "x": 5901.625888317713,
+        "y": -3196.199907024628
+      },
+      "startedAt": 217.8666666667322,
+      "endedAt": 229.86666666674174,
+      "paidSeconds": 11.983333333323971,
+      "fundedCalls": 719,
+      "propelledDistance": 348.77993813388764,
+      "netDuringFundedDistance": 141.8203545922104,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 1,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 172,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -3040
+        }
+      },
+      "start": {
+        "x": 5914.43138100894,
+        "y": -3183.3944143334015
+      },
+      "end": {
+        "x": 5933.327478028627,
+        "y": -3164.558704702401
+      },
+      "startedAt": 230.51666666674225,
+      "endedAt": 231.51666666674305,
+      "paidSeconds": 1.0000000000000013,
+      "fundedCalls": 60,
+      "propelledDistance": 0.8835993887978475,
+      "netDuringFundedDistance": 26.76363895732203,
+      "ok": false,
+      "code": "ROUTE_BLOCKED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5840,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          }
+        ],
+        "index": 0,
+        "blockedSegment": {
+          "from": {
+            "x": 5914.43138100894,
+            "y": -3183.3944143334015
+          },
+          "to": {
+            "x": 5840,
+            "y": -3200
+          }
+        }
+      },
+      "elapsed": 1.0000000000007958,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 175,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 5946.1439612245895,
+        "y": -3151.742221506439
+      },
+      "end": {
+        "x": 5925.851524807267,
+        "y": -3171.350790514313
+      },
+      "startedAt": 232.16666666674357,
+      "endedAt": 244.16666666675312,
+      "paidSeconds": 11.999999999990639,
+      "fundedCalls": 720,
+      "propelledDistance": 417.59520083779864,
+      "netDuringFundedDistance": 284.43499197009027,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -3200
+          },
+          {
+            "x": 5920,
+            "y": -3120
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 0,
+        "blockedSegment": null
+      },
+      "elapsed": 12.00000000000955,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 184,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -3040
+        }
+      },
+      "start": {
+        "x": 6088.8951577062,
+        "y": -3008.30715761538
+      },
+      "end": {
+        "x": 6086.1783488635665,
+        "y": -3010.759987390105
+      },
+      "startedAt": 252.51666666675976,
+      "endedAt": 264.5333333334214,
+      "paidSeconds": 12.000000000000176,
+      "fundedCalls": 721,
+      "propelledDistance": 396.2101816658348,
+      "netDuringFundedDistance": 277.4177899396623,
+      "ok": false,
+      "code": "ACTION_TIMEOUT",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 6080,
+            "y": -3040
+          },
+          {
+            "x": 6000,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          },
+          {
+            "x": 5920,
+            "y": -3040
+          }
+        ],
+        "index": 0,
+        "blockedSegment": null
+      },
+      "elapsed": 12.01666666666165,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 186,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6000,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 6099.146528491354,
+        "y": -2997.7918077623176
+      },
+      "end": {
+        "x": 6002.755269869839,
+        "y": -2960.0303556480853
+      },
+      "startedAt": 265.20000000008747,
+      "endedAt": 266.2500000000865,
+      "paidSeconds": 0.9833333333333347,
+      "fundedCalls": 59,
+      "propelledDistance": 118.18750000002,
+      "netDuringFundedDistance": 119.83209537557377,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 6080,
+            "y": -2960
+          },
+          {
+            "x": 6000,
+            "y": -2960
+          },
+          {
+            "x": 6000,
+            "y": -2960
+          }
+        ],
+        "index": 3,
+        "blockedSegment": null
+      },
+      "elapsed": 1.049999999999045,
+      "selectedSpatial": false
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley",
+      "eventId": 195,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 5920,
+          "y": -2960
+        }
+      },
+      "start": {
+        "x": 6002.755269869839,
+        "y": -2960.0303556480853
+      },
+      "end": {
+        "x": 5922.755275251894,
+        "y": -2960.00101066876
+      },
+      "startedAt": 268.91666666675076,
+      "endedAt": 269.50000000008356,
+      "paidSeconds": 0.5333333333333333,
+      "fundedCalls": 32,
+      "propelledDistance": 79.99999999999407,
+      "netDuringFundedDistance": 79.99999999999407,
+      "ok": true,
+      "code": "ARRIVED",
+      "routeWitness": {
+        "status": "stable-admitted-plan",
+        "waypoints": [
+          {
+            "x": 5920,
+            "y": -2960
+          },
+          {
+            "x": 5920,
+            "y": -2960
+          }
+        ],
+        "index": 2,
+        "blockedSegment": null
+      },
+      "elapsed": 0.5833333333328028,
+      "selectedSpatial": false
+    }
+  ]
+}

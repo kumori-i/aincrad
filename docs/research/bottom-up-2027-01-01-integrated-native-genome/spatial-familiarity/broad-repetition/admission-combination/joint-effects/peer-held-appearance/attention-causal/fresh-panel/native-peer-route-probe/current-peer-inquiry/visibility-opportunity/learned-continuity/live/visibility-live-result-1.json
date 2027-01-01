@@ -1,0 +1,267 @@
+{
+  "checks": 1382,
+  "seed": 74230,
+  "authority": false,
+  "ordinaryFields": 62,
+  "ordinaryHash": "8fc698c3ea31831a1f1b6059da531184eb5496b6e5e472cfb0932c8ed194ea4c",
+  "arms": [
+    {
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "stats": {
+        "trainingStarts": 161,
+        "trainingCensored": 0,
+        "trainingReceived": 161,
+        "trainingLosses": 3,
+        "queries": 54,
+        "rejected": 0
+      },
+      "trainingHash": "15ab462da728108c88651a185ed509d097d6452a04877d5695875e313d54456f",
+      "predictionHash": "73f9ef9845215c5e4e730ed5fc0bf731d4cd712bc496ba9bb72ffd2d1d4a400b",
+      "finalMemory": {
+        "scope": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 300,
+        "total": {
+          "count": 161,
+          "loss": 3
+        },
+        "distances": [
+          [
+            "inner",
+            {
+              "count": 129,
+              "loss": 2
+            }
+          ],
+          [
+            "middle",
+            {
+              "count": 25,
+              "loss": 1
+            }
+          ],
+          [
+            "edge",
+            {
+              "count": 7,
+              "loss": 0
+            }
+          ]
+        ],
+        "specifics": [
+          [
+            "inner|unknown",
+            {
+              "count": 1,
+              "loss": 0
+            }
+          ],
+          [
+            "inner|steady",
+            {
+              "count": 114,
+              "loss": 2
+            }
+          ],
+          [
+            "inner|receding",
+            {
+              "count": 9,
+              "loss": 0
+            }
+          ],
+          [
+            "inner|approaching",
+            {
+              "count": 5,
+              "loss": 0
+            }
+          ],
+          [
+            "middle|steady",
+            {
+              "count": 16,
+              "loss": 0
+            }
+          ],
+          [
+            "middle|approaching",
+            {
+              "count": 5,
+              "loss": 0
+            }
+          ],
+          [
+            "middle|receding",
+            {
+              "count": 4,
+              "loss": 1
+            }
+          ],
+          [
+            "edge|receding",
+            {
+              "count": 1,
+              "loss": 0
+            }
+          ],
+          [
+            "edge|steady",
+            {
+              "count": 6,
+              "loss": 0
+            }
+          ]
+        ],
+        "sourceCount": 1,
+        "saturated": false
+      },
+      "brier": {
+        "general": 0.000708660244590374,
+        "distance": 0.0017437794086953686,
+        "specific": 0.0008036991361120898,
+        "persistence": 0,
+        "neutral": 0.25
+      }
+    },
+    {
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "stats": {
+        "trainingStarts": 161,
+        "trainingCensored": 0,
+        "trainingReceived": 161,
+        "trainingLosses": 3,
+        "queries": 75,
+        "rejected": 0
+      },
+      "trainingHash": "14726751a138fd2de34f4a5e4c001ee28e9588e5dfae318d6ffb6032fc5afc3f",
+      "predictionHash": "1f252931560d8fe96a20d0083da8e4939e694a65cd8afbcb75de83f9ef6a8b96",
+      "finalMemory": {
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "horizonTicks": 300,
+        "total": {
+          "count": 161,
+          "loss": 3
+        },
+        "distances": [
+          [
+            "inner",
+            {
+              "count": 129,
+              "loss": 2
+            }
+          ],
+          [
+            "middle",
+            {
+              "count": 25,
+              "loss": 1
+            }
+          ],
+          [
+            "edge",
+            {
+              "count": 7,
+              "loss": 0
+            }
+          ]
+        ],
+        "specifics": [
+          [
+            "inner|unknown",
+            {
+              "count": 1,
+              "loss": 0
+            }
+          ],
+          [
+            "inner|steady",
+            {
+              "count": 114,
+              "loss": 2
+            }
+          ],
+          [
+            "inner|receding",
+            {
+              "count": 9,
+              "loss": 0
+            }
+          ],
+          [
+            "inner|approaching",
+            {
+              "count": 5,
+              "loss": 0
+            }
+          ],
+          [
+            "middle|steady",
+            {
+              "count": 16,
+              "loss": 0
+            }
+          ],
+          [
+            "middle|approaching",
+            {
+              "count": 5,
+              "loss": 0
+            }
+          ],
+          [
+            "middle|receding",
+            {
+              "count": 4,
+              "loss": 1
+            }
+          ],
+          [
+            "edge|receding",
+            {
+              "count": 1,
+              "loss": 0
+            }
+          ],
+          [
+            "edge|steady",
+            {
+              "count": 6,
+              "loss": 0
+            }
+          ]
+        ],
+        "sourceCount": 1,
+        "saturated": false
+      },
+      "brier": {
+        "general": 0.02641378605341569,
+        "distance": 0.027707791789879154,
+        "specific": 0.026960469060557934,
+        "persistence": 0.02666666666666667,
+        "neutral": 0.25
+      }
+    }
+  ]
+}

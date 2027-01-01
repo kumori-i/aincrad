@@ -118,3 +118,6 @@ export {createOwnAmbientAxisTransfer,AMBIENT_AXIS_TRANSFER_RULES} from './experi
 export {compareOwnEvidence,OWN_EVIDENCE_DOMINANCE_RULES} from './experimental/own-evidence-dominance.mjs';
 
 export {createOwnPlannedApproachMemory,PLANNED_APPROACH_RULES} from './experimental/own-planned-approach-memory.mjs';
+
+export {createOwnObservedWindowPredictor,OBSERVED_WINDOW_RULES} from './experimental/own-observed-window-predictor.mjs';
+export {createOwnVisibilityContinuityMemory,VISIBILITY_CONTINUITY_RULES} from './experimental/own-visibility-continuity-memory.mjs';
