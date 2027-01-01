@@ -2193,6 +2193,10 @@ cp -aL "$lab/need-judgment-v1/fresh/source" source
 cp "$mobileRich/"{mobile-rich-run.mjs,mobile-rich-run-freeze.sha256,mobile-rich-panel.json} .
 sha256sum -c mobile-rich-run-freeze.sha256
 node --check mobile-rich-run.mjs
+cp "$mobileRich/repeat-inquiry/"{mobile-repeat-run.mjs,audit-mobile-repeat.mjs,mobile-repeat-freeze.sha256} .
+sha256sum -c mobile-repeat-freeze.sha256
+node --check mobile-repeat-run.mjs
+node --check audit-mobile-repeat.mjs
 deferredGoal="$integrated/deferred-goal"
 for dest in "$lab/need-judgment-v1/fresh" "$lab/need-judgment-extension-v1/fresh" "$lab/mobile-rich-v1/fresh";do
  cd "$dest"
