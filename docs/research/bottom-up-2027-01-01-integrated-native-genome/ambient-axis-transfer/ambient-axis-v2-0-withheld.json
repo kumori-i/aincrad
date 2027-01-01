@@ -1,0 +1,60 @@
+{
+  "checks": 22,
+  "authority": false,
+  "interpretation": "only prior verified reversible visual/sensory transition; cross-context tentative per-axis hypotheses; no semantic purpose, bodily reward or decision authority",
+  "out": [
+    {
+      "seed": 74219,
+      "arm": "withheld",
+      "transitions": 1,
+      "counts": {
+        "insufficient-prior": 3
+      },
+      "scores": {},
+      "predictions": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 3205.000000013198,
+          "cue": {
+            "id": "recess:structure:176:-5",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "dawn"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "cold"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "breezy"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "rain"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1547,3 +1547,25 @@ opportunities, one known location/context. Next native shadow route
 exposure for known places with changed observed context, retain body
 priorities. See contextual-revisit/PROTOCOL.md and ambient-axis-transfer/
 OPPORTUNITY.md.
+
+## Jan1 18:50 UTC: real same-individual repeated curiosity plus later care
+Corrected full 74219 triplet completed, exact old/new withheld 50
+ordinary fields and final state; 4,748 checks, both 50-field first/
+second matched prefixes. Multi Aster paid first arrival; Mira
+separately chose two distinct unfamiliar features in same life at
+1457.97 and1611.67s, paid3.85/1.65s arrivals and learned local
+reversible sensations. At2929.75s later own cold-context observation
+at her first explored feature, then at2974.70s she chose learned
+return, paid arrival and six5s waits, actual summed cold strain
+easing2.4. Single-first actual different move passed near first
+feature incidentally (one observed association) but no later matched
+care; no claim the third choice/later benefit separately causal.
+Generic curiosity->own knowledge->later deliberate need-directed
+reuse in a full life; original 74220 no-second opportunity.
+Per-axis actual prior-only new-condition forecasts correct on8/8
+multi,6/6 single, shared evidence not independent. One actual
+forecasted wind change on common pre-second path correctly verified.
+Known-location context revisit 51/71 optional windows, no matching
+ordinary near moves. Next: generic current-context route opportunity,
+reusing learned associations (not scripted benefit). No subjective
+claims or full survival. See recovery-protection/RESULT.md.

@@ -1,0 +1,1495 @@
+{
+  "checks": 4748,
+  "seed": 74219,
+  "authority": "actual optional novelty selection history separate from experiment-only withheld reservation; no task reward or learned external label",
+  "firstPrefix": {
+    "fields": 50,
+    "hash": "c3671fb2f6f77dcf4dca6636ddb48e1b84e148a17d77f6c0e4b048e4e85be35e",
+    "cutoff": 26865
+  },
+  "secondPrefix": {
+    "fields": 50,
+    "hash": "57e04044045e688aadbaf6b28ce9c424cd8c8b0f1477fee9edcda23f30c5ee1d",
+    "cutoff": 87478
+  },
+  "arms": [
+    {
+      "arm": "multi",
+      "queries": 209,
+      "reasons": {
+        "no-new-route-outranks-ordinary-option": 119,
+        "protected-or-unknown-incumbent": 24,
+        "scope-body-or-ordinary-choice": 63,
+        "eligible": 3,
+        "native-recovery-protected": 1
+      },
+      "activeCount": 3,
+      "shadowCount": 0,
+      "byActor": {
+        "aster": [
+          "recess:structure:181:3"
+        ],
+        "mira": [
+          "recess:structure:176:-5",
+          "recess:structure:177:7"
+        ]
+      },
+      "distinctActive": 3,
+      "paidNear": 3,
+      "localChanged": 3,
+      "activeObserved": 3,
+      "actualLaterThermalReuse": 1,
+      "sides": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 26865,
+          "at": 447.74999999992144,
+          "activate": true,
+          "source": {
+            "id": "recess:structure:181:3",
+            "position": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:731"
+            },
+            "score": 4.1880153847392645
+          },
+          "choice": {
+            "id": "recess:structure:181:3",
+            "score": 4.759973032344883,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18160,
+                "y": 240
+              }
+            },
+            "location": {
+              "x": 18160,
+              "y": 240
+            },
+            "distance": 360.0404514826758,
+            "observedAt": 447.49999999992167
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "ARRIVED",
+            "duration": 3.2999999999969987,
+            "endpoint": {
+              "x": 18159.999997645536,
+              "y": 237.4584889778711
+            }
+          },
+          "actualNear": true,
+          "firstNearAt": 450.9999999999185,
+          "localChange": true,
+          "before": {
+            "at": 447.49999999992167,
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "near": {
+            "at": 450.9999999999185,
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "observations": [
+            {
+              "t": 27120,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 451.9999999999176,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "clear",
+                "morning"
+              ],
+              "before": {
+                "at": 450.7499999999187,
+                "position": {
+                  "x": 18159.999962905444,
+                  "y": 199.9584889778873
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 450.9999999999185,
+                "position": {
+                  "x": 18159.999997645536,
+                  "y": 237.4584889778711
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 451.9999999999176,
+                "position": {
+                  "x": 18159.99999893737,
+                  "y": 194.9584889778711
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 58155,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 969.2499999994471,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "windy",
+                "afternoon"
+              ],
+              "before": {
+                "at": 968.4999999994478,
+                "position": {
+                  "x": 18119.962240062185,
+                  "y": 239.96156824637234
+                },
+                "ambient": [
+                  "warm",
+                  "gusty",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 968.7499999994476,
+                "position": {
+                  "x": 18157.462222786187,
+                  "y": 239.99756401884633
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 969.2499999994471,
+                "position": {
+                  "x": 18159.76099701195,
+                  "y": 167.53401706550676
+                },
+                "ambient": [
+                  "warm",
+                  "gusty",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 87495,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1458.2499999990025,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1457.4999999990032,
+                "position": {
+                  "x": 18099.989938124043,
+                  "y": 238.09595461855434
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1457.749999999003,
+                "position": {
+                  "x": 18137.471076462123,
+                  "y": 239.28518499281137
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1458.2499999990025,
+                "position": {
+                  "x": 18159.128063048072,
+                  "y": 187.44591494183436
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            }
+          ],
+          "laterReuses": []
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 87478,
+          "at": 1457.9666666656694,
+          "activate": true,
+          "source": {
+            "id": "recess:structure:176:-5",
+            "position": {
+              "x": 17520,
+              "y": -480
+            }
+          },
+          "base": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 17520,
+                "y": -880
+              }
+            },
+            "score": 3.4654879516456276
+          },
+          "choice": {
+            "id": "recess:structure:176:-5",
+            "score": 4.734346521856351,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 17520,
+                "y": -480
+              }
+            },
+            "location": {
+              "x": 17520,
+              "y": -480
+            },
+            "distance": 398.48021721547246,
+            "observedAt": 1457.749999999003
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 17520,
+              "y": -480
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "ARRIVED",
+            "duration": 3.8499999999964984,
+            "endpoint": {
+              "x": 17520.000076254815,
+              "y": -477.460959989759
+            }
+          },
+          "actualNear": true,
+          "firstNearAt": 1461.7499999989993,
+          "localChange": true,
+          "before": {
+            "at": 1457.749999999003,
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "near": {
+            "at": 1461.7499999989993,
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "observations": [
+            {
+              "t": 87765,
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1462.7499999989984,
+              "cue": {
+                "id": "recess:structure:176:-5",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1461.4999999989996,
+                "position": {
+                  "x": 17520.001277572053,
+                  "y": -437.4609600077979
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1461.7499999989993,
+                "position": {
+                  "x": 17520.00015133714,
+                  "y": -474.9609599908864
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1462.7499999989984,
+                "position": {
+                  "x": 17559.979945410494,
+                  "y": -478.7298422916192
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 88050,
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1467.499999998994,
+              "cue": {
+                "id": "recess:structure:176:-5",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1466.7499999989948,
+                "position": {
+                  "x": 17583.711210456957,
+                  "y": -479.9979532023593
+                },
+                "ambient": [
+                  "warm",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1466.9999999989946,
+                "position": {
+                  "x": 17546.211210476275,
+                  "y": -479.99915793400623
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1467.499999998994,
+                "position": {
+                  "x": 17520.492136321172,
+                  "y": -432.50540421777066
+                },
+                "ambient": [
+                  "warm",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 175785,
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 2929.7500000096934,
+              "cue": {
+                "id": "recess:structure:176:-5",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "night"
+              ],
+              "before": {
+                "at": 2928.5000000096775,
+                "position": {
+                  "x": 17462.581625798965,
+                  "y": -479.999975878905
+                },
+                "ambient": [
+                  "cold",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 2929.000000009684,
+                "position": {
+                  "x": 17503.831625798965,
+                  "y": -479.99999320776845
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 2929.7500000096934,
+                "position": {
+                  "x": 17564.331625798965,
+                  "y": -479.9999995603277
+                },
+                "ambient": [
+                  "cold",
+                  "breezy",
+                  "none"
+                ]
+              }
+            }
+          ],
+          "laterReuses": [
+            {
+              "decisionAt": 2974.7000000102657,
+              "expectation": {
+                "expected": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ],
+                "support": 1,
+                "distinctFeatures": 1,
+                "authority": false
+              },
+              "arrival": true,
+              "care": [
+                {
+                  "event": 1343,
+                  "paid": 5.000000000063665,
+                  "startingStrain": 44.281664809128934,
+                  "endingStrain": 43.881664809128445
+                },
+                {
+                  "event": 1345,
+                  "paid": 5.000000000063665,
+                  "startingStrain": 43.82966480912838,
+                  "endingStrain": 43.42966480912789
+                },
+                {
+                  "event": 1347,
+                  "paid": 5.000000000063665,
+                  "startingStrain": 43.37766480912783,
+                  "endingStrain": 42.97766480912734
+                },
+                {
+                  "event": 1350,
+                  "paid": 5.000000000063665,
+                  "startingStrain": 42.92566480912728,
+                  "endingStrain": 42.52566480912679
+                },
+                {
+                  "event": 1353,
+                  "paid": 5.000000000063665,
+                  "startingStrain": 42.473664809126724,
+                  "endingStrain": 42.073664809126235
+                },
+                {
+                  "event": 1355,
+                  "paid": 5.000000000063665,
+                  "startingStrain": 42.02166480912617,
+                  "endingStrain": 41.62166480912568
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 96700,
+          "at": 1611.6666666655296,
+          "activate": true,
+          "source": {
+            "id": "recess:structure:177:7",
+            "position": {
+              "x": 17680,
+              "y": 720
+            }
+          },
+          "base": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18160,
+                "y": 800
+              }
+            },
+            "score": 3.036144512705505
+          },
+          "choice": {
+            "id": "recess:structure:177:7",
+            "score": 4.879202974712934,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 17680,
+                "y": 720
+              }
+            },
+            "location": {
+              "x": 17680,
+              "y": 720
+            },
+            "distance": 181.195537930599,
+            "observedAt": 1611.4999999988631
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 17680,
+              "y": 720
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "ARRIVED",
+            "duration": 1.6499999999984993,
+            "endpoint": {
+              "x": 17680.002726852228,
+              "y": 717.3754779589472
+            }
+          },
+          "actualNear": true,
+          "firstNearAt": 1613.2499999988615,
+          "localChange": true,
+          "before": {
+            "at": 1611.4999999988631,
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "near": {
+            "at": 1613.2499999988615,
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "observations": [
+            {
+              "t": 96855,
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1614.2499999988606,
+              "cue": {
+                "id": "recess:structure:177:7",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1612.9999999988618,
+                "position": {
+                  "x": 17680.044286430904,
+                  "y": 677.3754995489362
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1613.2499999988615,
+                "position": {
+                  "x": 17680.0053243259,
+                  "y": 714.8754793083215
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1614.2499999988606,
+                "position": {
+                  "x": 17719.981217384488,
+                  "y": 718.6870780353165
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 97095,
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1618.249999998857,
+              "cue": {
+                "id": "recess:structure:177:7",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1617.249999998858,
+                "position": {
+                  "x": 17723.74974109952,
+                  "y": 718.8530586379767
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1617.7499999988574,
+                "position": {
+                  "x": 17678.764338408015,
+                  "y": 719.9678738551
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1618.249999998857,
+                "position": {
+                  "x": 17603.76434464664,
+                  "y": 719.9984646112188
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            }
+          ],
+          "laterReuses": []
+        }
+      ]
+    },
+    {
+      "arm": "single",
+      "queries": 211,
+      "reasons": {
+        "no-new-route-outranks-ordinary-option": 119,
+        "protected-or-unknown-incumbent": 24,
+        "scope-body-or-ordinary-choice": 66,
+        "eligible": 2,
+        "native-recovery-protected": 1
+      },
+      "activeCount": 1,
+      "shadowCount": 1,
+      "byActor": {
+        "aster": [
+          "recess:structure:181:3"
+        ]
+      },
+      "distinctActive": 1,
+      "paidNear": 1,
+      "localChanged": 1,
+      "activeObserved": 1,
+      "actualLaterThermalReuse": 0,
+      "sides": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 26865,
+          "at": 447.74999999992144,
+          "activate": true,
+          "source": {
+            "id": "recess:structure:181:3",
+            "position": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:731"
+            },
+            "score": 4.1880153847392645
+          },
+          "choice": {
+            "id": "recess:structure:181:3",
+            "score": 4.759973032344883,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18160,
+                "y": 240
+              }
+            },
+            "location": {
+              "x": 18160,
+              "y": 240
+            },
+            "distance": 360.0404514826758,
+            "observedAt": 447.49999999992167
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "ARRIVED",
+            "duration": 3.2999999999969987,
+            "endpoint": {
+              "x": 18159.999997645536,
+              "y": 237.4584889778711
+            }
+          },
+          "actualNear": true,
+          "firstNearAt": 450.9999999999185,
+          "localChange": true,
+          "before": {
+            "at": 447.49999999992167,
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "near": {
+            "at": 450.9999999999185,
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "observations": [
+            {
+              "t": 27120,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 451.9999999999176,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "clear",
+                "morning"
+              ],
+              "before": {
+                "at": 450.7499999999187,
+                "position": {
+                  "x": 18159.999962905444,
+                  "y": 199.9584889778873
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 450.9999999999185,
+                "position": {
+                  "x": 18159.999997645536,
+                  "y": 237.4584889778711
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 451.9999999999176,
+                "position": {
+                  "x": 18159.99999893737,
+                  "y": 194.9584889778711
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 58155,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 969.2499999994471,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "windy",
+                "afternoon"
+              ],
+              "before": {
+                "at": 968.4999999994478,
+                "position": {
+                  "x": 18119.962240062185,
+                  "y": 239.96156824637234
+                },
+                "ambient": [
+                  "warm",
+                  "gusty",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 968.7499999994476,
+                "position": {
+                  "x": 18157.462222786187,
+                  "y": 239.99756401884633
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 969.2499999994471,
+                "position": {
+                  "x": 18159.76099701195,
+                  "y": 167.53401706550676
+                },
+                "ambient": [
+                  "warm",
+                  "gusty",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 87495,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1458.2499999990025,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1457.4999999990032,
+                "position": {
+                  "x": 18099.989938124043,
+                  "y": 238.09595461855434
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1457.749999999003,
+                "position": {
+                  "x": 18137.471076462123,
+                  "y": 239.28518499281137
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1458.2499999990025,
+                "position": {
+                  "x": 18159.128063048072,
+                  "y": 187.44591494183436
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 205335,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 3422.2500000159644,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "dawn"
+              ],
+              "before": {
+                "at": 3421.2500000159516,
+                "position": {
+                  "x": 18162.508565413453,
+                  "y": 164.99720570822302
+                },
+                "ambient": [
+                  "cold",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 3421.750000015958,
+                "position": {
+                  "x": 18160.085064341838,
+                  "y": 237.45668847311492
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 3422.2500000159644,
+                "position": {
+                  "x": 18160.0077737397,
+                  "y": 312.45664864752314
+                },
+                "ambient": [
+                  "cold",
+                  "breezy",
+                  "none"
+                ]
+              }
+            },
+            {
+              "t": 205560,
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 3426.000000016012,
+              "cue": {
+                "id": "recess:structure:181:3",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "dawn"
+              ],
+              "before": {
+                "at": 3425.2500000160026,
+                "position": {
+                  "x": 18160.000000000095,
+                  "y": 284.9566473200034
+                },
+                "ambient": [
+                  "cold",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 3425.5000000160057,
+                "position": {
+                  "x": 18160.000000000087,
+                  "y": 247.4566473200034
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 3426.000000016012,
+                "position": {
+                  "x": 18092.53180331653,
+                  "y": 240.38482776290482
+                },
+                "ambient": [
+                  "cold",
+                  "breezy",
+                  "none"
+                ]
+              }
+            }
+          ],
+          "laterReuses": []
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 87478,
+          "at": 1457.9666666656694,
+          "activate": false,
+          "source": {
+            "id": "recess:structure:176:-5",
+            "position": {
+              "x": 17520,
+              "y": -480
+            }
+          },
+          "base": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 17520,
+                "y": -880
+              }
+            },
+            "score": 3.4654879516456276
+          },
+          "choice": {
+            "id": "recess:structure:176:-5",
+            "score": 4.734346521856351,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 17520,
+                "y": -480
+              }
+            },
+            "location": {
+              "x": 17520,
+              "y": -480
+            },
+            "distance": 398.48021721547246,
+            "observedAt": 1457.749999999003
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 17520,
+              "y": -880
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "ARRIVED",
+            "duration": 6.599999999993997,
+            "endpoint": {
+              "x": 17520.00000000007,
+              "y": -877.4609599897242
+            }
+          },
+          "actualNear": false,
+          "firstNearAt": 1461.7499999989993,
+          "localChange": true,
+          "before": {
+            "at": 1457.749999999003,
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "near": {
+            "at": 1461.7499999989993,
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "observations": [
+            {
+              "t": 87735,
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "at": 1462.2499999989989,
+              "cue": {
+                "id": "recess:structure:176:-5",
+                "appearance": [
+                  "low arch",
+                  "rough stone",
+                  "gray"
+                ]
+              },
+              "context": [
+                "cloudy",
+                "evening"
+              ],
+              "before": {
+                "at": 1461.4999999989996,
+                "position": {
+                  "x": 17520.001277572053,
+                  "y": -437.4609600077979
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              },
+              "inside": {
+                "at": 1461.7499999989993,
+                "position": {
+                  "x": 17520.00015133714,
+                  "y": -474.9609599908864
+                },
+                "ambient": [
+                  "comfortable",
+                  "calm",
+                  "none"
+                ]
+              },
+              "after": {
+                "at": 1462.2499999989989,
+                "position": {
+                  "x": 17520.00001158438,
+                  "y": -547.4609599897287
+                },
+                "ambient": [
+                  "comfortable",
+                  "breezy",
+                  "none"
+                ]
+              }
+            }
+          ],
+          "laterReuses": []
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "queries": 219,
+      "reasons": {
+        "no-new-route-outranks-ordinary-option": 116,
+        "protected-or-unknown-incumbent": 24,
+        "scope-body-or-ordinary-choice": 77,
+        "eligible": 2
+      },
+      "activeCount": 0,
+      "shadowCount": 2,
+      "byActor": {},
+      "distinctActive": 0,
+      "paidNear": 0,
+      "localChanged": 0,
+      "activeObserved": 0,
+      "actualLaterThermalReuse": 0,
+      "sides": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 26865,
+          "at": 447.74999999992144,
+          "activate": false,
+          "source": {
+            "id": "recess:structure:181:3",
+            "position": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:731"
+            },
+            "score": 4.1880153847392645
+          },
+          "choice": {
+            "id": "recess:structure:181:3",
+            "score": 4.759973032344883,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18160,
+                "y": 240
+              }
+            },
+            "location": {
+              "x": 18160,
+              "y": 240
+            },
+            "distance": 360.0404514826758,
+            "observedAt": 447.49999999992167
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "OBJECT_OBSERVED",
+            "duration": 1.145560425982811,
+            "endpoint": {
+              "x": 18000.000002478824,
+              "y": -82.53546703746045
+            }
+          },
+          "actualNear": false,
+          "firstNearAt": null,
+          "localChange": false,
+          "before": {
+            "at": 447.49999999992167,
+            "ambient": [
+              "comfortable",
+              "breezy",
+              "none"
+            ]
+          },
+          "near": null,
+          "observations": [],
+          "laterReuses": []
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 61445,
+          "at": 1024.0833333327307,
+          "activate": false,
+          "source": {
+            "id": "recess:structure:181:3",
+            "position": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "base": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18800,
+                "y": -320
+              }
+            },
+            "score": 2.9740006087813526
+          },
+          "choice": {
+            "id": "recess:structure:181:3",
+            "score": 4.923370233695474,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18160,
+                "y": 240
+              }
+            },
+            "location": {
+              "x": 18160,
+              "y": 240
+            },
+            "distance": 114.9446494567894,
+            "observedAt": 1023.9999999993973
+          },
+          "actual": {
+            "type": "move",
+            "target": {
+              "x": 18800,
+              "y": -320
+            }
+          },
+          "receipt": {
+            "admitted": true,
+            "paid": false,
+            "code": "ACTION_TIMEOUT",
+            "duration": 12.016666666655738,
+            "endpoint": {
+              "x": 18745.161953171402,
+              "y": 171.7450566527754
+            }
+          },
+          "actualNear": false,
+          "firstNearAt": null,
+          "localChange": false,
+          "before": {
+            "at": 1023.9999999993973,
+            "ambient": [
+              "comfortable",
+              "gusty",
+              "none"
+            ]
+          },
+          "near": null,
+          "observations": [],
+          "laterReuses": []
+        }
+      ]
+    }
+  ]
+}

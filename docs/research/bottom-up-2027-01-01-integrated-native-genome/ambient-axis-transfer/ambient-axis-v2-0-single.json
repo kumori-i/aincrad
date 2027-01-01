@@ -1,0 +1,507 @@
+{
+  "checks": 186,
+  "authority": false,
+  "interpretation": "only prior verified reversible visual/sensory transition; cross-context tentative per-axis hypotheses; no semantic purpose, bodily reward or decision authority",
+  "out": [
+    {
+      "seed": 74219,
+      "arm": "single",
+      "transitions": 8,
+      "counts": {
+        "insufficient-prior": 12,
+        "exact-context": 6,
+        "same-identity-cross-context-tentative": 6
+      },
+      "scores": {
+        "exact-context": {
+          "n": 6,
+          "correct": 6,
+          "baselineCorrect": 2,
+          "changed": 4,
+          "changedCorrect": 4
+        },
+        "same-identity-cross-context-tentative": {
+          "n": 6,
+          "correct": 6,
+          "baselineCorrect": 4,
+          "changed": 2,
+          "changedCorrect": 2
+        }
+      },
+      "predictions": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 450.7499999999187,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "comfortable"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "breezy"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "none"
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 939.2499999994744,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "windy",
+            "afternoon"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "warm"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "gusty"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "none"
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 942.4999999994715,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "windy",
+            "afternoon"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "tentative-axis",
+              "tier": "exact-context",
+              "expected": "comfortable",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                940.2499999994735
+              ],
+              "authority": false,
+              "actual": "comfortable",
+              "baseline": "warm",
+              "correct": true,
+              "baselineCorrect": false,
+              "actualChanged": true
+            },
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "exact-context",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                940.2499999994735
+              ],
+              "authority": false,
+              "actual": "calm",
+              "baseline": "gusty",
+              "correct": true,
+              "baselineCorrect": false,
+              "actualChanged": true
+            },
+            {
+              "axis": "precipitation",
+              "reason": "tentative-axis",
+              "tier": "exact-context",
+              "expected": "none",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                940.2499999994735
+              ],
+              "authority": false,
+              "actual": "none",
+              "baseline": "none",
+              "correct": true,
+              "baselineCorrect": true,
+              "actualChanged": false
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 968.4999999994478,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "windy",
+            "afternoon"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "warm"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "gusty"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "none",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                451.9999999999176
+              ],
+              "authority": false,
+              "actual": "none",
+              "baseline": "none",
+              "correct": true,
+              "baselineCorrect": true,
+              "actualChanged": false
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 1457.4999999990032,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "cloudy",
+            "evening"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "comfortable",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                451.9999999999176
+              ],
+              "authority": false,
+              "actual": "comfortable",
+              "baseline": "comfortable",
+              "correct": true,
+              "baselineCorrect": true,
+              "actualChanged": false
+            },
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                451.9999999999176
+              ],
+              "authority": false,
+              "actual": "calm",
+              "baseline": "breezy",
+              "correct": true,
+              "baselineCorrect": false,
+              "actualChanged": true
+            },
+            {
+              "axis": "precipitation",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "none",
+              "support": 2,
+              "distinctFeatures": 1,
+              "priorAt": [
+                451.9999999999176,
+                969.2499999994471
+              ],
+              "authority": false,
+              "actual": "none",
+              "baseline": "none",
+              "correct": true,
+              "baselineCorrect": true,
+              "actualChanged": false
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 1461.4999999989996,
+          "cue": {
+            "id": "recess:structure:176:-5",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "cloudy",
+            "evening"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "comfortable"
+            },
+            {
+              "axis": "wind",
+              "reason": "insufficient-prior",
+              "actual": "calm",
+              "baseline": "breezy"
+            },
+            {
+              "axis": "precipitation",
+              "reason": "insufficient-prior",
+              "actual": "none",
+              "baseline": "none"
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 3421.2500000159516,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "cloudy",
+            "dawn"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "insufficient-prior",
+              "actual": "comfortable",
+              "baseline": "cold"
+            },
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "calm",
+              "support": 2,
+              "distinctFeatures": 1,
+              "priorAt": [
+                451.9999999999176,
+                1458.2499999990025
+              ],
+              "authority": false,
+              "actual": "calm",
+              "baseline": "breezy",
+              "correct": true,
+              "baselineCorrect": false,
+              "actualChanged": true
+            },
+            {
+              "axis": "precipitation",
+              "reason": "tentative-axis",
+              "tier": "same-identity-cross-context-tentative",
+              "expected": "none",
+              "support": 3,
+              "distinctFeatures": 1,
+              "priorAt": [
+                451.9999999999176,
+                969.2499999994471,
+                1458.2499999990025
+              ],
+              "authority": false,
+              "actual": "none",
+              "baseline": "none",
+              "correct": true,
+              "baselineCorrect": true,
+              "actualChanged": false
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "at": 3425.2500000160026,
+          "cue": {
+            "id": "recess:structure:181:3",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "cloudy",
+            "dawn"
+          ],
+          "forecasts": [
+            {
+              "axis": "warmth",
+              "reason": "tentative-axis",
+              "tier": "exact-context",
+              "expected": "comfortable",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                3422.2500000159644
+              ],
+              "authority": false,
+              "actual": "comfortable",
+              "baseline": "cold",
+              "correct": true,
+              "baselineCorrect": false,
+              "actualChanged": true
+            },
+            {
+              "axis": "wind",
+              "reason": "tentative-axis",
+              "tier": "exact-context",
+              "expected": "calm",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                3422.2500000159644
+              ],
+              "authority": false,
+              "actual": "calm",
+              "baseline": "breezy",
+              "correct": true,
+              "baselineCorrect": false,
+              "actualChanged": true
+            },
+            {
+              "axis": "precipitation",
+              "reason": "tentative-axis",
+              "tier": "exact-context",
+              "expected": "none",
+              "support": 1,
+              "distinctFeatures": 1,
+              "priorAt": [
+                3422.2500000159644
+              ],
+              "authority": false,
+              "actual": "none",
+              "baseline": "none",
+              "correct": true,
+              "baselineCorrect": true,
+              "actualChanged": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

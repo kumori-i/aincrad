@@ -2464,6 +2464,7 @@ for arm in multi single withheld;do
 done
 replay node --max-old-space-size=6144 audit-spatial-repetition.mjs spatial-repetition-result-1.json diverse-need-spatial-repetition-multi-1.json diverse-need-spatial-repetition-single-1.json diverse-need-spatial-repetition-withheld-1.json "$noveltyCausal/spatial-novelty-result-1.json"
 replay cmp spatial-repetition-result-1.json "$spatialRepetition/original-site1/spatial-repetition-result-1.json"
+replay node spatial-repetition-run.mjs 0 admission-withheld diverse-need 3600 shadow on active shadow physical active withheld withheld
 cp "$spatialRepetition/original-site1/audit-repetition-opportunity-diagnostic.mjs" .
 cp "$ambientAxis/audit-ambient-axis-opportunity.mjs" .
 (cd "$spatialRepetition/original-site1";sha256sum -c opportunity-freeze.sha256)
@@ -2502,6 +2503,27 @@ node --check verify-recovery-guard-withheld-parity.mjs
 mkdir -p source/tests
 cp recovery-observer-protection.test.mjs source/tests/
 (cd source;node --test tests/recovery-observer-protection.test.mjs)
+(cd "$recoveryProtection";sha256sum -c results.sha256)
+(cd "$ambientAxis";sha256sum -c recovery-v2-results.sha256)
+(cd "$peerSpatialOriginal";sha256sum -c recovery-v2-results.sha256)
+(cd "$contextRevisit";sha256sum -c recovery-v2-results.sha256)
+for arm in multi single withheld;do
+ replay node spatial-repetition-v2-run.mjs 0 admission-withheld diverse-need 3600 shadow on active shadow physical active withheld "$arm"
+ replay node audit-ambient-axis-transfer.mjs "ambient-axis-v2-0-$arm.json" "diverse-need-spatial-repetition-v2-$arm-0.json"
+ replay cmp "ambient-axis-v2-0-$arm.json" "$ambientAxis/ambient-axis-v2-0-$arm.json"
+ replay node audit-peer-visible-location-visit.mjs "peer-spatial-v2-0-$arm.json" "diverse-need-spatial-repetition-v2-$arm-0.json"
+ replay cmp "peer-spatial-v2-0-$arm.json" "$peerSpatialOriginal/peer-spatial-v2-0-$arm.json"
+done
+replay node --max-old-space-size=6144 audit-spatial-repetition.mjs spatial-repetition-v2-result-0.json diverse-need-spatial-repetition-v2-multi-0.json diverse-need-spatial-repetition-v2-single-0.json diverse-need-spatial-repetition-v2-withheld-0.json "$noveltyCausal/spatial-novelty-result-0.json"
+replay cmp spatial-repetition-v2-result-0.json "$recoveryProtection/spatial-repetition-v2-result-0.json"
+replay node --max-old-space-size=6144 verify-recovery-guard-withheld-parity.mjs recovery-withheld-parity.json "$lab/spatial-repetition-v1/fresh/diverse-need-spatial-repetition-withheld-0.json" diverse-need-spatial-repetition-v2-withheld-0.json
+replay cmp recovery-withheld-parity.json "$recoveryProtection/recovery-withheld-parity.json"
+replay node --max-old-space-size=6144 audit-repetition-opportunity-diagnostic.mjs repetition-opportunity-v2-0.json diverse-need-spatial-repetition-v2-multi-0.json diverse-need-spatial-repetition-v2-single-0.json diverse-need-spatial-repetition-v2-withheld-0.json
+replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$recoveryProtection/repetition-opportunity-v2-0.json.gz" repetition-opportunity-v2-0.json
+replay node --max-old-space-size=6144 audit-ambient-axis-opportunity.mjs ambient-axis-opportunity-v2-0.json diverse-need-spatial-repetition-v2-multi-0.json diverse-need-spatial-repetition-v2-single-0.json diverse-need-spatial-repetition-v2-withheld-0.json
+replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$ambientAxis/ambient-axis-opportunity-v2-0.json.gz" ambient-axis-opportunity-v2-0.json
+replay node --max-old-space-size=6144 audit-context-revisit-opportunity.mjs contextual-revisit-v2-0.json diverse-need-spatial-repetition-v2-multi-0.json diverse-need-spatial-repetition-v2-single-0.json diverse-need-spatial-repetition-v2-withheld-0.json
+replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$contextRevisit/contextual-revisit-v2-0.json.gz" contextual-revisit-v2-0.json
 genericSpatial="$spatialFamiliarity/generic-visual-holdout"
 mkdir -p "$lab/generic-spatial-panel"
 cd "$lab/generic-spatial-panel"
