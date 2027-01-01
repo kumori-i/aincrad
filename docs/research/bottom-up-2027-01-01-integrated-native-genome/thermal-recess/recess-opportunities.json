@@ -1,0 +1,182 @@
+{
+  "checks": 912,
+  "results": [
+    {
+      "seed": 74203,
+      "agents": [
+        {
+          "actor": "aster",
+          "visibleDistinct": 4,
+          "visibleBeforeWarning": 3,
+          "visibleDuringWarning": 1,
+          "visibleSamplePositions": 100,
+          "coveredDistinct": 0,
+          "coveredSamplePositions": 0,
+          "firstVisible": {
+            "t": 42600,
+            "position": {
+              "x": -8024.863397146992,
+              "y": -4567.294329981868
+            },
+            "thermal": "warm",
+            "cue": {
+              "id": "recess:structure:-76:-47",
+              "position": {
+                "x": -7680,
+                "y": -4640
+              },
+              "appearance": {
+                "shape": "low arch",
+                "texture": "rough stone",
+                "color": "gray"
+              },
+              "motion": "still"
+            }
+          },
+          "firstWarningVisible": {
+            "t": 169800,
+            "position": {
+              "x": -2998.071540898857,
+              "y": -1919.936162590439
+            },
+            "thermal": "shivering",
+            "cue": {
+              "id": "recess:structure:-28:-23",
+              "position": {
+                "x": -2800,
+                "y": -2240
+              },
+              "appearance": {
+                "shape": "low arch",
+                "texture": "rough stone",
+                "color": "gray"
+              },
+              "motion": "still"
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "visibleDistinct": 3,
+          "visibleBeforeWarning": 2,
+          "visibleDuringWarning": 1,
+          "visibleSamplePositions": 21,
+          "coveredDistinct": 0,
+          "coveredSamplePositions": 0,
+          "firstVisible": {
+            "t": 51600,
+            "position": {
+              "x": -7792.316323110318,
+              "y": -4399.21493639728
+            },
+            "thermal": "warm",
+            "cue": {
+              "id": "recess:structure:-76:-47",
+              "position": {
+                "x": -7680,
+                "y": -4640
+              },
+              "appearance": {
+                "shape": "low arch",
+                "texture": "rough stone",
+                "color": "gray"
+              },
+              "motion": "still"
+            }
+          },
+          "firstWarningVisible": {
+            "t": 170400,
+            "position": {
+              "x": -5001.914541346756,
+              "y": -3161.9145413448387
+            },
+            "thermal": "shivering",
+            "cue": {
+              "id": "recess:structure:-47:-33",
+              "position": {
+                "x": -4640,
+                "y": -3120
+              },
+              "appearance": {
+                "shape": "low arch",
+                "texture": "rough stone",
+                "color": "gray"
+              },
+              "motion": "still"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "seed": 74204,
+      "agents": [
+        {
+          "actor": "aster",
+          "visibleDistinct": 2,
+          "visibleBeforeWarning": 2,
+          "visibleDuringWarning": 0,
+          "visibleSamplePositions": 3,
+          "coveredDistinct": 0,
+          "coveredSamplePositions": 0,
+          "firstVisible": {
+            "t": 19200,
+            "position": {
+              "x": -2351.0744222161143,
+              "y": -981.9390713444658
+            },
+            "thermal": "comfortable",
+            "cue": {
+              "id": "recess:structure:-25:-6",
+              "position": {
+                "x": -2480,
+                "y": -640
+              },
+              "appearance": {
+                "shape": "low arch",
+                "texture": "rough stone",
+                "color": "gray"
+              },
+              "motion": "still"
+            }
+          },
+          "firstWarningVisible": null
+        },
+        {
+          "actor": "mira",
+          "visibleDistinct": 6,
+          "visibleBeforeWarning": 6,
+          "visibleDuringWarning": 1,
+          "visibleSamplePositions": 175,
+          "coveredDistinct": 0,
+          "coveredSamplePositions": 0,
+          "firstVisible": {
+            "t": 31200,
+            "position": {
+              "x": -3523.794021876913,
+              "y": -1682.3377629060126
+            },
+            "thermal": "comfortable",
+            "cue": {
+              "id": "recess:structure:-39:-14",
+              "position": {
+                "x": -3840,
+                "y": -1440
+              },
+              "appearance": {
+                "shape": "low arch",
+                "texture": "rough stone",
+                "color": "gray"
+              },
+              "motion": "still"
+            }
+          },
+          "firstWarningVisible": null
+        }
+      ]
+    }
+  ],
+  "policyChanged": false,
+  "hostAffordancePrototype": true,
+  "interpretation": "Counterfactual geometry projected on historical positions only; not actual agent observations, decisions, or outcomes."
+}

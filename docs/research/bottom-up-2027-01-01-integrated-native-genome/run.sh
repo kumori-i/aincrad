@@ -1684,4 +1684,44 @@ replay node route-witness-run.mjs 0 admission-withheld prepared-holdout 1200 sha
 replay node audit-route-witness.mjs prepared-holdout-route-witness-0.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" route-reconsideration-day.json route-witness-results.json
 replay cmp route-witness-results.json "$routeStudy/route-witness-results.json"
 
+routeChoiceStudy="$integrated/route-choice"
+mkdir -p "$lab/route-choice-v1/fresh"
+cd "$lab/route-choice-v1/fresh"
+cp "$lab/route-witness-v1/fresh/"*.mjs "$lab/route-witness-v1/fresh/"*panel.json .
+cp -aL "$lab/route-witness-v1/fresh/source" source
+cp "$routeChoiceStudy/"*.mjs "$routeChoiceStudy/"*.patch "$routeChoiceStudy/"*.sha256 .
+sha256sum -c route-choice-freeze.sha256
+sha256sum -c route-choice-audit-freeze.sha256
+sha256sum -c route-choice-before.sha256
+patch --batch --fuzz=0 -p0 < route-choice-host.patch
+sha256sum -c route-choice-after.sha256
+node test-choose-reconsidered-route.mjs
+replay node route-choice-run.mjs 0 admission-withheld prepared-holdout 1440 shadow on active shadow active
+replay node route-choice-run.mjs 0 admission-withheld prepared-holdout 1440 shadow on active shadow shadow
+replay node audit-route-choice.mjs prepared-holdout-route-choice-active-0.json prepared-holdout-route-choice-shadow-0.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-prepared-shadow-0.json" route-choice-results.json
+replay cmp route-choice-results.json "$routeChoiceStudy/route-choice-results.json"
+(cd "$routeChoiceStudy";sha256sum -c results.sha256)
+replay node audit-route-abstention.mjs prepared-holdout-route-choice-active-0.json prepared-holdout-route-choice-shadow-0.json route-abstention-diagnostic.json
+replay cmp route-abstention-diagnostic.json "$routeChoiceStudy/route-abstention-diagnostic.json"
+
+thermal="$integrated/thermal-recess"
+(cd "$thermal";sha256sum -c host-results.sha256)
+mkdir -p "$lab/thermal-recess-v1"
+cd "$lab/thermal-recess-v1"
+cp "$thermal/"*.mjs "$thermal/"*freeze.sha256 .
+sha256sum -c recess-opportunity-freeze.sha256
+sha256sum -c recess-crossing-freeze.sha256
+sha256sum -c recess-physics-freeze.sha256
+node test-research-rock-recess.mjs > recess-physics.log
+cmp recess-physics.log "$thermal/recess-physics.log"
+replay node audit-recess-opportunities.mjs recess-opportunities.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-1.json"
+replay cmp recess-opportunities.json "$thermal/recess-opportunities.json"
+replay node audit-recess-crossings.mjs recess-crossings.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-1.json"
+replay cmp recess-crossings.json "$thermal/recess-crossings.json"
+cd "$lab/route-choice-v1/fresh"
+cp "$thermal/audit-thermal-host-envelope.mjs" "$thermal/thermal-host-freeze.sha256" .
+sha256sum -c thermal-host-freeze.sha256
+replay node audit-thermal-host-envelope.mjs thermal-host-envelope.json "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-0.json" "$lab/prepared-inquiry-v1/fresh/prepared-holdout-long-shadow-1.json"
+replay cmp thermal-host-envelope.json "$thermal/thermal-host-envelope.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

@@ -863,3 +863,24 @@ force swim, or weakened urgency guards. Fixed first Mira gate before
 depleted crisis; prior long ordinary and exact1200 shadow controls.
 Test actual paid travel/arrival and nourishment; no retrospective
 gate retuning. Full64 npm and source-only preparation both exited0.
+
+## Jan 1 12:11 UTC: route correction, and a missing thermal affordance
+
+The [actual earlier path receipt test](route-choice/RESULT.md) shows the
+native route selection already avoided its personally failed directed edge
+in the first low-energy opportunity. The new route selector correctly
+abstained in both arms; it did not duplicate existing behavior. More local
+progress did not guarantee reaching the original remembered source. Focus
+next on purpose-level evidence, accumulated cost and alternatives, not
+another per-waypoint preference. Preserve all body guards.
+
+The [thermal host envelope](thermal-recess/HOST-RESULT.md) shows that each of
+180 critical-cold samples occurred when no open-air location could physically
+relieve cold, even if perfectly dry and windless. Native Ozark has no
+enterable cave/roof affordance. Added a separate deterministic opt-in rock
+recess host *prototype*, validated actual bodily relief in a unit fixture and
+mapped hypothetical visibility on both old lives; no learning or default
+world change claimed. Next actual host test uses the same ordinary agents
+and natural movement, comparing a physical variant against a withheld
+variant and recording actual own sensory changes without prescribing an
+interpretation or shelter action.

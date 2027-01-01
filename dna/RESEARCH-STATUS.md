@@ -283,3 +283,20 @@ no weakened body-safety guard. 106 pure safeguards. Next use **earlier**
 own paid attempted path/index to evaluate alternate route, not this
 choice's future failure. Full64 genome suite & source-only preparation
 exit0.
+
+### Jan 1: purpose-level route and missing thermal opportunity
+
+[Route choice study](../docs/research/bottom-up-2027-01-01-integrated-native-genome/route-choice/RESULT.md):
+two 1440s matched native lives; the already selected route had avoided the
+earlier genuinely failed segment, so the proposed experimental selector
+abstained. No new genome module, no active reroute success. Native local
+correction made partial progress but longer-term purpose-level judgment
+remains open. Aster's urgent case was appropriately excluded.
+
+[Thermal host study](../docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-recess/HOST-RESULT.md):
+all observed critical-cold samples occurred when even the dry windless
+open-air upper bound was below 14 C, with no actual persistent-world shelter
+primitive available. A research-only natural rock recess host prototype
+passed physical relief and local geometry checks; no artificial learned
+temperature labels, agent movement instruction, default/save changes or
+claim of autonomous shelter use. Genome remains 64 modules.

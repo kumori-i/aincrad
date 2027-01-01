@@ -1,0 +1,54 @@
+--- source/src/discovery.js
++++ source/src/discovery.js
+@@ -221,7 +221,7 @@
+   return npc.navigationAnchor&&cells[npc.navigationAnchor]?.walkable&&distance(npc.position,tilePoint(npc.navigationAnchor))<160?npc.navigationAnchor:null;
+ }
+ const routeWitnesses=new WeakMap();
+-function routeTarget(npc,point){
++function routeTarget(npc,point,purpose=null){
+   const cells=rememberedCells(npc),edges=rememberedEdges(npc);
+   const b=bodySignals(npc),slowed=['winded','exhausted'].includes(b.stamina)||b.fatigue==='exhausted'||b.energy==='depleted'||b.sleepiness==='groggy';
+   const speed=Math.min(CONFIG.walkSpeed*(slowed?BIOLOGY_RULES.exhaustionWalkMultiplier:1),1/(npc.cognition?.travel?.secondsPerUnit||1/CONFIG.walkSpeed));
+@@ -232,7 +232,11 @@
+   let admitted=0;
+   for(const c of choices){if(admitted>=24)break;const route=routes.metrics(c,30);if(!route||!(route.returnedLength<speed*(NPC_RULES.maxActionSeconds-1)))continue;admitted++;if(distance(c,point)>=distance(npc.position,point)-20)continue;
+     const selected={type:'move',target:{x:c.x,y:c.y}},witness=routeWitnesses.get(npc);
+-    if(witness?.({phase:'query',selected:structuredClone(selected),point:{x:point.x,y:point.y}})===true){
++    if(purpose&&witness){
++      const path=routes.route(c,30);
++      witness({phase:'planned',selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose),path:structuredClone(path)});
++    }
++    if(witness?.({phase:'query',selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose)})===true){
+       // Observe alternatives from the same remembered-route index, with the
+       // same native admission budget and speed/length checks. Never rank or
+       // change the selected action. No hidden-world geometry is queried.
+@@ -241,7 +245,10 @@
+         const path=routes.route(other,30);if(!path)continue;
+         alternatives.push({action:{type:'move',target:{x:other.x,y:other.y}},length:m.returnedLength,path:structuredClone(path)});
+       }
+-      witness({phase:'options',selected:structuredClone(selected),point:{x:point.x,y:point.y},alternatives,speed,considered,mode:'closing'});
++      const offered=witness({phase:'options',selected:structuredClone(selected),point:{x:point.x,y:point.y},purpose:structuredClone(purpose),alternatives:structuredClone(alternatives),speed,considered,mode:'closing'});
++      // Opt-in only, within a previously selected learned bodily purpose;
++      // never invent a route or interfere with the ordinary recovery wrapper.
++      if(purpose&&Number.isInteger(offered)&&offered>0&&offered<alternatives.length)return alternatives[offered].action;
+     }
+     return selected;
+   }
+@@ -481,7 +488,7 @@
+     if(!o||!['pull','grasp'].includes(t.steps[0]?.type)||npc.inventory.items.includes(t.sourceId)||
+       priorAdverseSource(npc.discovery,t.sourceId)||distance(npc.position,o.position)<=DISCOVERY_RULES.reach||
+       !learnedCapacityRelease(npc,[t],{allowUntested:true,eligible:id=>!recentlyFailed(npc,'release',id)&&!availabilityBlocked(npc,'release',id)}))continue;
+-    const move=routeTarget(npc,o.position);if(move)return move;
++    const move=routeTarget(npc,o.position,{kind:'capacity-approach',sourceId:t.sourceId,techniqueId:t.id});if(move)return move;
+   }
+   return null;
+ }
+@@ -513,7 +520,7 @@
+   if(!npc.inventory.items.includes(id)&&!object){endFoodRun(npc,run,'unavailable');d.run=null;return survivalReturn(npc,'run:missing-or-expired',null);}
+   if(availabilityBlocked(npc,step.type,id)){endFoodRun(npc,run,'availability-blocked');d.run=null;return survivalReturn(npc,'run:availability-blocked',null);}
+   if(recentlyFailed(npc,step.type,id)||step.type==='sample'&&!sampleEligible(npc,id))return survivalReturn(npc,'run:eligibility-blocked',null);
+-  if(!npc.inventory.items.includes(id)&&object&&distance(npc.position,object.position)>DISCOVERY_RULES.reach){const move=routeTarget(npc,object.position);if(move){markNpcRunTravel(npc,move);markFoodRunChoice(npc,run,move,'travel');return survivalReturn(npc,'run:travel',move);}endFoodRun(npc,run,'no-route');d.run=null;return survivalReturn(npc,'run:route-missing',null);}
++  if(!npc.inventory.items.includes(id)&&object&&distance(npc.position,object.position)>DISCOVERY_RULES.reach){const move=routeTarget(npc,object.position,{kind:'learned-procedure',sourceId:technique.sourceId,techniqueId:technique.id});if(move){markNpcRunTravel(npc,move);markFoodRunChoice(npc,run,move,'travel');return survivalReturn(npc,'run:travel',move);}endFoodRun(npc,run,'no-route');d.run=null;return survivalReturn(npc,'run:route-missing',null);}
+   run.awaiting=true;run.expectedType=step.type;run.expectedId=id;
+   const request={type:step.type,targetId:id};
+   markFoodRunChoice(npc,run,request,step.type==='sample'?'sample':'acquisition',

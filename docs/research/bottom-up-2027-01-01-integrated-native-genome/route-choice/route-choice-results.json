@@ -1,0 +1,37 @@
+{
+  "checks": 5020,
+  "seed": 74203,
+  "horizon": 1440,
+  "shadowPriorExactFields": 40,
+  "prefixFields": 40,
+  "prefixHash": "b4b14428a8233a8303a2e4e88f0a46fd9121a4ce710cce6ec8a357f0c61b9b93",
+  "arms": [
+    {
+      "arm": "shadow",
+      "observedPlans": 91,
+      "paidPathReceipts": 91,
+      "signals": 2,
+      "options": 2,
+      "opportunityReasons": {
+        "failed-prefix-not-repeated": 1,
+        "body-care-priority": 1
+      },
+      "offers": []
+    },
+    {
+      "arm": "active",
+      "observedPlans": 91,
+      "paidPathReceipts": 91,
+      "signals": 2,
+      "options": 2,
+      "opportunityReasons": {
+        "failed-prefix-not-repeated": 1,
+        "body-care-priority": 1
+      },
+      "offers": []
+    }
+  ],
+  "outcomes": [],
+  "policyChanged": false,
+  "causalScope": "one opt-in prospective change only; no generalized success inference"
+}

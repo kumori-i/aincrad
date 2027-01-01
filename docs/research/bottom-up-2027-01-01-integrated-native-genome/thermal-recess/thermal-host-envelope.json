@@ -1,0 +1,197 @@
+{
+  "checks": 1801,
+  "weatherSeed": 74193,
+  "sampledIntervals": 360,
+  "threshold": 14,
+  "weatherHours": {
+    "clear": 181,
+    "windy": 53,
+    "cloudy": 90,
+    "rainy": 36
+  },
+  "analyses": [
+    {
+      "ecologySeed": 74203,
+      "agents": [
+        {
+          "actor": "aster",
+          "warning": {
+            "count": 97,
+            "openAirEvenIfDryInsufficient": 97,
+            "evenDryWindlessInsufficient": 97,
+            "weather": {
+              "clear": 7,
+              "windy": 18,
+              "cloudy": 36,
+              "rainy": 36
+            }
+          },
+          "danger": {
+            "count": 59,
+            "openAirEvenIfDryInsufficient": 59,
+            "evenDryWindlessInsufficient": 59,
+            "weather": {
+              "cloudy": 22,
+              "rainy": 36,
+              "clear": 1
+            }
+          },
+          "firstDanger": {
+            "t": 181200,
+            "at": 3020.0000000108425,
+            "hour": 4.133333333405616,
+            "weather": "cloudy",
+            "openAirDry": 4.799648868923019,
+            "stillDry": 6.009648868923019,
+            "sensed": "dangerously cold"
+          },
+          "lastDanger": {
+            "t": 216000,
+            "at": 3600.0000000182276,
+            "hour": 8.000000000121517,
+            "weather": "clear",
+            "openAirDry": 12.390813064598982,
+            "stillDry": 13.600813064097721
+          },
+          "decisions": 0,
+          "finalWetness": "soaked"
+        },
+        {
+          "actor": "mira",
+          "warning": {
+            "count": 98,
+            "openAirEvenIfDryInsufficient": 98,
+            "evenDryWindlessInsufficient": 98,
+            "weather": {
+              "clear": 8,
+              "windy": 18,
+              "cloudy": 36,
+              "rainy": 36
+            }
+          },
+          "danger": {
+            "count": 60,
+            "openAirEvenIfDryInsufficient": 60,
+            "evenDryWindlessInsufficient": 60,
+            "weather": {
+              "cloudy": 23,
+              "rainy": 36,
+              "clear": 1
+            }
+          },
+          "firstDanger": {
+            "t": 180600,
+            "at": 3010.000000010715,
+            "hour": 4.066666666738101,
+            "weather": "cloudy",
+            "openAirDry": 4.792412481781869,
+            "stillDry": 6.002412481781869,
+            "sensed": "dangerously cold"
+          },
+          "lastDanger": {
+            "t": 216000,
+            "at": 3600.0000000182276,
+            "hour": 8.000000000121517,
+            "weather": "clear",
+            "openAirDry": 12.390813064598982,
+            "stillDry": 13.600813064097721
+          },
+          "decisions": 0,
+          "finalWetness": "soaked"
+        }
+      ]
+    },
+    {
+      "ecologySeed": 74204,
+      "agents": [
+        {
+          "actor": "aster",
+          "warning": {
+            "count": 73,
+            "openAirEvenIfDryInsufficient": 73,
+            "evenDryWindlessInsufficient": 73,
+            "weather": {
+              "cloudy": 36,
+              "rainy": 36,
+              "clear": 1
+            }
+          },
+          "danger": {
+            "count": 28,
+            "openAirEvenIfDryInsufficient": 28,
+            "evenDryWindlessInsufficient": 28,
+            "weather": {
+              "rainy": 9,
+              "cloudy": 18,
+              "clear": 1
+            }
+          },
+          "firstDanger": {
+            "t": 199800,
+            "at": 3330.0000000147897,
+            "hour": 6.200000000098598,
+            "weather": "rainy",
+            "openAirDry": 5.544354329683507,
+            "stillDry": 7.524354329683508,
+            "sensed": "dangerously cold"
+          },
+          "lastDanger": {
+            "t": 216000,
+            "at": 3600.0000000182276,
+            "hour": 8.000000000121517,
+            "weather": "clear",
+            "openAirDry": 12.390813064598982,
+            "stillDry": 13.600813064097721
+          },
+          "decisions": 0,
+          "finalWetness": "soaked"
+        },
+        {
+          "actor": "mira",
+          "warning": {
+            "count": 73,
+            "openAirEvenIfDryInsufficient": 73,
+            "evenDryWindlessInsufficient": 73,
+            "weather": {
+              "cloudy": 36,
+              "rainy": 36,
+              "clear": 1
+            }
+          },
+          "danger": {
+            "count": 33,
+            "openAirEvenIfDryInsufficient": 33,
+            "evenDryWindlessInsufficient": 33,
+            "weather": {
+              "rainy": 14,
+              "cloudy": 18,
+              "clear": 1
+            }
+          },
+          "firstDanger": {
+            "t": 196800,
+            "at": 3280.000000014153,
+            "hour": 5.86666666676102,
+            "weather": "rainy",
+            "openAirDry": 4.857866352369346,
+            "stillDry": 6.837866352369346,
+            "sensed": "dangerously cold"
+          },
+          "lastDanger": {
+            "t": 216000,
+            "at": 3600.0000000182276,
+            "hour": 8.000000000121517,
+            "weather": "clear",
+            "openAirDry": 12.390813064598982,
+            "stillDry": 13.600813064097721
+          },
+          "decisions": 0,
+          "finalWetness": "soaked"
+        }
+      ]
+    }
+  ],
+  "hostRule": "Current persistent Ozark perception supplies no shelters; enter/exit shelter refused. Current shade only cools, local offsets nonpositive. Open-air dry maximum removes all local cooling except original weather wind. Dry windless maximum additionally removes wind, hypothetical not implemented.",
+  "agentAccess": false,
+  "policyChanged": false
+}

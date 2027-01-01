@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "seed": 74203,
+      "out": [
+        {
+          "actor": "aster",
+          "episodes": [],
+          "distinct": 0,
+          "framesInside": 0
+        },
+        {
+          "actor": "mira",
+          "episodes": [],
+          "distinct": 0,
+          "framesInside": 0
+        }
+      ]
+    },
+    {
+      "seed": 74204,
+      "out": [
+        {
+          "actor": "aster",
+          "episodes": [],
+          "distinct": 0,
+          "framesInside": 0
+        },
+        {
+          "actor": "mira",
+          "episodes": [
+            {
+              "id": "recess:structure:33:-29",
+              "first": 186555,
+              "last": 186570,
+              "samples": 2,
+              "at": 3109.250000011979,
+              "position": {
+                "x": 3270.0741232880623,
+                "y": -2880.000304197294
+              }
+            },
+            {
+              "id": "recess:structure:33:-29",
+              "first": 186750,
+              "last": 186750,
+              "samples": 1,
+              "at": 3112.5000000120203,
+              "position": {
+                "x": 3281.282750098647,
+                "y": -2877.5003423715452
+              }
+            }
+          ],
+          "distinct": 1,
+          "framesInside": 3
+        }
+      ]
+    }
+  ],
+  "interpretation": "Geometric counterfactual on native historical sampled poses, not actual cover exposure; between-frame occupancy unresolved."
+}
