@@ -6,7 +6,7 @@ function normalize(j){for(const n of j.final){a.ok(typeof n.discovery.changeMemo
 for(const j of [shadow,withheld,active,base])normalize(j);
 for(const f of originalKeys){a.deepEqual(shadow[f],base[f],f);a.deepEqual(withheld[f],base[f],f);checks+=2;}
 a.deepEqual(shadow.looseRecords,withheld.looseRecords);a.deepEqual(shadow.looseQueries,withheld.looseQueries);checks+=2;
-a.equal(withheld.procedureOffers.length,0);a.ok(shadow.procedureOffers.length>0);a.ok(active.procedureOffers.length>0);checks+=3;
+a.equal(withheld.procedureOffers.length,0);a.ok(shadow.procedureOffers.length>0);a.equal(active.procedureOffers.length,1);checks+=3;
 const gate=shadow.procedureOffers[0],intervention=active.procedureOffers[0];
 a.equal(intervention.t,gate.t);a.equal(intervention.actor,gate.actor);a.deepEqual(intervention.gate,gate.gate);a.deepEqual(gate.actual,gate.gate.base.action);a.deepEqual(intervention.actual,gate.gate.choice.action);checks+=5;
 const prefix={};

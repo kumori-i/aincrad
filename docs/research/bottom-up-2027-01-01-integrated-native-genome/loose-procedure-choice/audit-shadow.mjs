@@ -1,0 +1,6 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';
+const [j,b,offline]=process.argv.slice(2,5).map(p=>JSON.parse(fs.readFileSync(p))),hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+for(const r of [j,b]){const ids=r.final.map(n=>n.discovery.changeMemory.worldId);a.ok(ids.every(x=>typeof x==='string'&&/^[0-9a-f-]{36}$/i.test(x)));a.equal(new Set(ids).size,1);for(const n of r.final)n.discovery.changeMemory.worldId='validated-world-instance';}
+const fields=Object.keys(b);for(const k of fields)a.deepEqual(j[k],b[k],k);a.equal(j.procedureOffers.length,1);a.equal(offline.gates.length,1);
+const o=j.procedureOffers[0],{actor,t,at,...gate}=offline.gates[0];a.equal(o.actor,actor);a.equal(o.t,t);a.equal(o.at,at);a.deepEqual(o.gate,gate);a.deepEqual(o.actual,o.gate.base.action);
+const result={fields:fields.length,exact:fields,normalized:['final[*].discovery.changeMemory.worldId'],hash:hash(Object.fromEntries(fields.map(k=>[k,j[k]]))),offer:o,liveRecords:j.looseRecords.length,liveQueries:j.looseQueries.length};fs.writeFileSync(process.argv[5],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({fields:result.fields,hash:result.hash,offer:result.offer,liveRecords:result.liveRecords,liveQueries:result.liveQueries},null,2));

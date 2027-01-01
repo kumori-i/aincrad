@@ -1341,6 +1341,14 @@ replay node audit-live.mjs body-context-loose-0.json loose-live-audit1.json
 replay cmp loose-live-audit1.json "$looseProcedure/loose-live-audit1.json"
 replay node audit-choice.mjs body-context-loose-0.json loose-choice1.json
 replay cmp loose-choice1.json "$looseChoice/loose-choice1.json"
-# Matched native 74196 choice calibration underway.
+(cd "$looseChoice";sha256sum -c shadow-freeze.sha256;sha256sum -c shadow-results.sha256)
+(cd "$looseProcedure";sha256sum -c shadow-results.sha256)
+cp "$looseChoice/"{choice-run-fixed-shadow.mjs,audit-shadow.mjs} .
+replay node choice-run-fixed-shadow.mjs 0 admission-withheld repeated 960 shadow shadow
+replay node audit-shadow.mjs repeated-procedure-shadow-0.json repeated-loose-0.json loose-choice0.json procedure-shadow-results.json
+replay cmp procedure-shadow-results.json "$looseChoice/procedure-shadow-results.json"
+replay node audit-live.mjs repeated-procedure-shadow-0.json loose-shadow-live-audit.json
+replay cmp loose-shadow-live-audit.json "$looseProcedure/loose-shadow-live-audit.json"
+# Matched withheld and one global active override underway.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

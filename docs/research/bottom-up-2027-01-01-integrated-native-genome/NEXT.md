@@ -464,3 +464,13 @@ and distinguishes actual selected contact from later unrelated
 success. Experimental own-loose-procedure module candidate prepared
 with scoped evidence and targeted guards; full genome promotion
 pending matched runs/regression.
+Corrected live shadow 74196 exact 49 baseline fields and actual
+one tentative gate at175.8333s, identical to offline gate. All 16
+live endpoint records and all 166 actual queries conservatively
+clean, 18 live parity checks. No selection in shadow. Additional
+global active-use guard frozen (one actual intervention total,
+no second actor override); withheld then active running sequentially.
+Check exact prefix and actual gate-support conservative path before
+claiming causal effect. Candidate module 54 source/guards prepared
+but not published until full test; latest durable research branch
+has shadow evidence.

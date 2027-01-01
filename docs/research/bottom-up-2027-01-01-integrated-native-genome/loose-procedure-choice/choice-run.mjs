@@ -90,7 +90,7 @@ const hooks={
   const lifetime=learners.get(n.id).propose(entry),attention=attentionOpportunity(entry,learners.get(n.id),sc,history);
   const p=genome.choose(entry.trace,{body,intention,lifetime,attention});
   if(p.reason!=='eligible'){
-   if(procedureArm==='withheld')return undefined;
+   if(procedureArm==='withheld'||procedureArm==='active'&&procedureOffers.length>0)return undefined;
    const scope0={actor:n.id,session:sc.session,epoch:n.epoch,scene:v.scene},k=JSON.stringify([scope0.actor,scope0.session,scope0.epoch,scope0.scene]),slot=looseScopes.get(k);
    if(!slot)return undefined;
    const gate=looseProcedureOpportunity({...entry,actualMatch:true,need:'understanding'},scope0,slot.model,owned,own,history,procedureUsed.has(k));

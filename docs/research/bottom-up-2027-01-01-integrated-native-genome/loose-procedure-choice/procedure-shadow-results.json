@@ -1,0 +1,117 @@
+{
+  "fields": 49,
+  "exact": [
+    "site",
+    "seconds",
+    "ecologyValidation",
+    "motionReceipts",
+    "admissionAccepted",
+    "admissionStats",
+    "contacts",
+    "rows",
+    "final",
+    "accepted",
+    "menus",
+    "decisions",
+    "moves",
+    "proofDiagnostics",
+    "frames",
+    "menuBodies",
+    "hypotheses",
+    "stateHypotheses",
+    "proposals",
+    "forecasts",
+    "bodySamples",
+    "chainReceipts",
+    "chainQueries",
+    "chainEnded",
+    "intentionEvents",
+    "agencyOnsets",
+    "agencyEnded",
+    "agencyOffers",
+    "radialLearned",
+    "radialFull",
+    "radialPrefix",
+    "socialPredictions",
+    "socialRegistered",
+    "socialObserved",
+    "appraisalEvents",
+    "expressionObservations",
+    "expressionCalibrations",
+    "expressionWitnesses",
+    "expressionStats",
+    "appraisalStats",
+    "archiveForecasts",
+    "archiveStats",
+    "socialStats",
+    "radialStats",
+    "agencyStats",
+    "waterEndpoints",
+    "waterFeedback",
+    "chainStats",
+    "learnerStats"
+  ],
+  "normalized": [
+    "final[*].discovery.changeMemory.worldId"
+  ],
+  "hash": "a760a4574ea0d57cc1d9206daff8efe91b53faaeba3bda6ed4dc8387dc19532c",
+  "offer": {
+    "t": 10550,
+    "actor": "aster",
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "at": 175.8333333333654,
+    "gate": {
+      "reason": "eligible-tentative",
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:635"
+        },
+        "score": 10.227028390858322,
+        "origin": null
+      },
+      "target": "object:635",
+      "visual": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "needs": [
+        "energy"
+      ],
+      "index": 1,
+      "gap": 0.3225989961065352,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:635"
+        },
+        "score": 9.904429394751787,
+        "origin": null
+      },
+      "support": [
+        {
+          "source": "object:634",
+          "output": "object:731",
+          "steps": [
+            "strike",
+            "grasp",
+            "sample"
+          ],
+          "at": 171.16666666669502,
+          "need": [
+            "energy"
+          ]
+        }
+      ]
+    },
+    "arm": "shadow",
+    "actual": {
+      "type": "inspect_object",
+      "targetId": "object:635"
+    }
+  },
+  "liveRecords": 16,
+  "liveQueries": 166
+}
