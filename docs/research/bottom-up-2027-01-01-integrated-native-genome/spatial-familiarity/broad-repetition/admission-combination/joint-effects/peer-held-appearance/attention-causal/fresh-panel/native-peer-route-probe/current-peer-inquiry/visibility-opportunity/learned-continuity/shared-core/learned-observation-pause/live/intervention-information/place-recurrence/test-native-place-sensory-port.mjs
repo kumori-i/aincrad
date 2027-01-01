@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {createNativePlaceSensoryPort as make} from './native-place-sensory-port.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},cfg={cellSize:10,cadenceTicks:15,windowTicks:30},p=x=>({x,y:0}),f=(t,x,visible)=>({t,actor:'a',epoch:0,scene:'v',position:p(x),awake:true,peer:visible?{id:'b'}:null}),b={lifecycle:'AWAKE',body:{overall:'settled',hunger:'content',thirst:'quenched',energy:'steady',thermal:'comfortable',stamina:'easy breathing',fatigue:'fresh',sleepiness:'alert',pain:'none',sleep:'awake'}};
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++},m=make(s,cfg);
+m.frame(f(15,0,false));m.frame(f(30,1,true));m.frame(f(45,2,false));eq(m.finish().completed.length,1);eq(m.finish().completed[0].eventOccurred,true);
+m.frame(f(60,12,false));m.frame(f(75,13,false));m.frame(f(90,14,false));eq(m.finish().completed.length,2);
+const menu={t:91,view:{actor:'a',epoch:0,scene:'v',position:p(14)},actualMatch:true,need:'understanding',actual:{type:'inspect_object',targetId:'x'},trace:{selected:0,choices:[{action:{type:'inspect_object',targetId:'x'},score:5},{action:{type:'move',target:p(2)},score:4}]}};
+m.menu(menu,b);eq(m.finish().menuForecasts.length,1);eq(m.finish().menuForecasts[0].candidates[0].forecast.conditioned.witnessed,1);eq(m.finish().menuForecasts[0].rankClear,true);
+m.frame(f(105,2,false));m.frame(f(120,2,false));m.frame(f(135,2,true));eq(m.finish().entryForecasts.length,1);eq(m.finish().entryForecasts[0].result,true);
+const original=m.finish();m.frame({...f(150,2,false),actor:'b'});eq(m.finish(),original);
+m.close();m.frame(f(150,22,false));eq(m.finish().completed.length,3);
+console.log(n+' native private place-sensory adapter guards passed');
