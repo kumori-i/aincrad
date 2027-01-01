@@ -1033,3 +1033,14 @@ the one sparse blocked route. Later test unfamiliar feature transfer and
 sensed variable conditions, compare direct learned effect forecasts
 with last-paid rate, and explore actual body-signal tradeoffs from
 experience rather than authored goal rewards.
+
+## Jan 1 14:18 UTC: fresh cloud recovery and frozen rich-life audits
+The clean checkout exposed one omitted git-ignored transcript
+thermal-recess/recess-physics.log. Regenerated from exact existing frozen
+physics source; SHA256 f2ad114c7f0d50102df25c4761dd7f230a310bd9685578e715c637c5ab3ea06e
+matches original manifest and host-results manifest. Published exact file
+without changing any earlier hash. Independent original source-only
+replay then exited zero. Four rich lives underway in this wake. Audits
+and a consequence-specific shadow temporal attribution prototype frozen
+before completed outputs: rich-social-live/PROTOCOL.md. No new behavioral
+result, method promotion or action authority claimed yet.

@@ -1864,6 +1864,14 @@ cp "$richSocial/"{rich-social-run.mjs,rich-social-panel.json,rich-social-run-fre
 sha256sum -c rich-social-run-freeze.sha256
 node --check rich-social-run.mjs
 
+richLive="$integrated/rich-social-live"
+cp "$richLive/"{audit-rich-social.mjs,audit-rich-social-freeze.sha256,audit-retained-social-rich.mjs,retained-social-rich-freeze.sha256} .
+sha256sum -c audit-rich-social-freeze.sha256
+sha256sum -c retained-social-rich-freeze.sha256
+mkdir temporal
+cp "$richLive/temporal/"{own-appraisal-temporal.mjs,test-own-appraisal-temporal.mjs,audit-own-appraisal-temporal.mjs,freeze.sha256} temporal/
+(cd temporal;sha256sum -c freeze.sha256;node test-own-appraisal-temporal.mjs)
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"
