@@ -1,0 +1,118 @@
+{
+  "checks": 4,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74227,
+      "arm": "active",
+      "counts": {
+        "current-observed-peer-optional-menu": 291,
+        "safe-far-visible-peer": 125,
+        "no-current-near-tie-peer-proximity-route": 264,
+        "safe-near-visible-peer": 142,
+        "own-prior-peer-appearance": 210,
+        "preserve-body-or-native-priority": 24,
+        "ordinary-route-already-near-peer": 2,
+        "existing-near-tie-peer-approach-endpoint": 1
+      },
+      "offers": [
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "t": 27873,
+          "at": 464.54999999990616,
+          "observedAt": 464.4999999999062,
+          "priorOwnPeerAppearance": true,
+          "distance": 329.7674641179739,
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 17840,
+              "y": -960
+            }
+          },
+          "options": [
+            {
+              "index": 9,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18080,
+                  "y": -1120
+                }
+              },
+              "gap": 1.4455978656163984,
+              "destinationDistance": 2.5402060184890054,
+              "nearOrigin": {
+                "objectId": "object:569",
+                "scene": "valley",
+                "position": {
+                  "x": 18072.651404897595,
+                  "y": -1145.178838478346
+                },
+                "observedAt": 464.366666666573
+              }
+            }
+          ],
+          "authority": false
+        }
+      ]
+    },
+    {
+      "seed": 74227,
+      "arm": "withheld",
+      "counts": {
+        "current-observed-peer-optional-menu": 291,
+        "safe-far-visible-peer": 125,
+        "no-current-near-tie-peer-proximity-route": 264,
+        "safe-near-visible-peer": 142,
+        "own-prior-peer-appearance": 210,
+        "preserve-body-or-native-priority": 24,
+        "ordinary-route-already-near-peer": 2,
+        "existing-near-tie-peer-approach-endpoint": 1
+      },
+      "offers": [
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "t": 27873,
+          "at": 464.54999999990616,
+          "observedAt": 464.4999999999062,
+          "priorOwnPeerAppearance": true,
+          "distance": 329.7674641179739,
+          "base": {
+            "type": "move",
+            "target": {
+              "x": 17840,
+              "y": -960
+            }
+          },
+          "options": [
+            {
+              "index": 9,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18080,
+                  "y": -1120
+                }
+              },
+              "gap": 1.4455978656163984,
+              "destinationDistance": 2.5402060184890054,
+              "nearOrigin": {
+                "objectId": "object:569",
+                "scene": "valley",
+                "position": {
+                  "x": 18072.651404897595,
+                  "y": -1145.178838478346
+                },
+                "observedAt": 464.366666666573
+              }
+            }
+          ],
+          "authority": false
+        }
+      ]
+    }
+  ]
+}

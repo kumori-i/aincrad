@@ -1,0 +1,1845 @@
+{
+  "checks": 1132,
+  "seed": 74227,
+  "authority": false,
+  "seconds": 180,
+  "prefixFields": 59,
+  "prefixHash": "f239ea249f18e16984118033d3829961041514d0059d3f09932d28087dfb8d45",
+  "nativeQueryCounts": {
+    "called": 101,
+    "no-current-prior-peer-frame": 3,
+    "actual-peer-route-query": 76,
+    "already-near-peer": 22
+  },
+  "counts": {
+    "native-near-peer-endpoint": 76,
+    "body-safe-unprotected-near-route": 72,
+    "not-already-offered": 34,
+    "prior-actor-observed-peer-held-appearance": 17,
+    "preserve-body-or-native-rank": 4
+  },
+  "options": [
+    {
+      "actor": "mira",
+      "t": 149,
+      "at": 2.4833333333333294,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:569"
+        },
+        "score": 9.867362591437995,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 157,
+      "at": 2.6166666666666623,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:257"
+        },
+        "score": 10.7035932992585,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 189,
+      "at": 3.1499999999999937,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:569"
+        },
+        "score": 9.634997483808547,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 305,
+      "at": 5.083333333333321,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:257"
+        },
+        "score": 9.76050171861425,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 528,
+      "at": 8.800000000000017,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:716"
+        },
+        "score": 10.81148359598592,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 644,
+      "at": 10.733333333333446,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:717"
+        },
+        "score": 10.634746189694852,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 673,
+      "at": 11.216666666666804,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:716"
+        },
+        "score": 9.702658598311245,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 789,
+      "at": 13.150000000000233,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:258"
+        },
+        "score": 9.956076606642455,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 932,
+      "at": 15.533333333333685,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:258"
+        },
+        "score": 9.65878669405356,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 952,
+      "at": 15.866666666667035,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:716"
+        },
+        "score": 9.123107147403061,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 1064,
+      "at": 17.733333333333608,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:569"
+        },
+        "score": 9.215867723803967,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 1122,
+      "at": 18.70000000000022,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:257"
+        },
+        "score": 9.801113484892994,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 1588,
+      "at": 26.466666666666445,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:718"
+        },
+        "score": 10.362482976634055,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 1646,
+      "at": 27.433333333333056,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:719"
+        },
+        "score": 10.070801861584187,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 1732,
+      "at": 28.86666666666631,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:718"
+        },
+        "score": 9.847916415892541,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 1788,
+      "at": 29.79999999999959,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:717"
+        },
+        "score": 9.939375787973404,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 2007,
+      "at": 33.449999999999385,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:718"
+        },
+        "score": 9.899378010071814,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2068,
+      "at": 34.46666666666599,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:257"
+        },
+        "score": 9.97383126989007,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2108,
+      "at": 35.13333333333262,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:258"
+        },
+        "score": 9.970511397346854,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 2118,
+      "at": 35.29999999999928,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:718"
+        },
+        "score": 9.858438675291836,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2148,
+      "at": 35.79999999999925,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:258"
+        },
+        "score": 9.840992045588791,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 2446,
+      "at": 40.766666666665635,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:716"
+        },
+        "score": 9.573528698645532,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2476,
+      "at": 41.26666666666561,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:720"
+        },
+        "score": 10.018951239995658,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 2486,
+      "at": 41.433333333332264,
+      "peer": "aster",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:716"
+        },
+        "score": 9.80887756170705,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2616,
+      "at": 43.59999999999881,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:720"
+        },
+        "score": 9.912584846839309,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2728,
+      "at": 45.46666666666537,
+      "peer": "mira",
+      "distance": 290.44101774138204,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:720"
+        },
+        "score": 9.886807478498667,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 2918,
+      "at": 48.633333333331855,
+      "peer": "mira",
+      "distance": 355.387216384736,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1040
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "sample",
+          "targetId": "object:717"
+        },
+        "score": 9.891848920844495,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 3168,
+      "at": 52.799999999998285,
+      "peer": "mira",
+      "distance": 334.7193799144388,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1040
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:719"
+        },
+        "score": 9.694964499212801,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 3279,
+      "at": 54.64999999999818,
+      "peer": "mira",
+      "distance": 159.8899120459432,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1040
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:719"
+        },
+        "score": 9.840069743804634,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 3319,
+      "at": 55.31666666666481,
+      "peer": "mira",
+      "distance": 85.00791220632735,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:719"
+        },
+        "score": 9.790359454229474,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 3578,
+      "at": 59.63333333333123,
+      "peer": "aster",
+      "distance": 172.55623338307748,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18240,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:257"
+        },
+        "score": 10.221025709994137,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 3718,
+      "at": 61.96666666666443,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:258"
+        },
+        "score": 9.98287543328479,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 3824,
+      "at": 63.733333333331,
+      "peer": "mira",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:719"
+        },
+        "score": 9.992049457971007,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 3988,
+      "at": 66.46666666666418,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:721"
+        },
+        "score": 9.969051484018564,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4028,
+      "at": 67.13333333333081,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:721"
+        },
+        "score": 10.070105844642967,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 4146,
+      "at": 69.09999999999737,
+      "peer": "mira",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:719"
+        },
+        "score": 9.514912305399776,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4166,
+      "at": 69.43333333333068,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:258"
+        },
+        "score": 9.960088038817048,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4206,
+      "at": 70.09999999999731,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:721"
+        },
+        "score": 9.565159985329956,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4396,
+      "at": 73.2666666666638,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:721"
+        },
+        "score": 9.762032405938953,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 4421,
+      "at": 73.68333333333044,
+      "peer": "mira",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "sample",
+          "targetId": "object:719"
+        },
+        "score": 9.28168668039143,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 4667,
+      "at": 77.7833333333302,
+      "peer": "mira",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:720"
+        },
+        "score": 8.59109957749024,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4724,
+      "at": 78.73333333333015,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:258"
+        },
+        "score": 9.854004390072078,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 4937,
+      "at": 82.28333333332995,
+      "peer": "mira",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "sample",
+          "targetId": "object:720"
+        },
+        "score": 9.076022882480174,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 5052,
+      "at": 84.1999999999965,
+      "peer": "aster",
+      "distance": 335.8326244475259,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:722"
+        },
+        "score": 10.69276763824746,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 5179,
+      "at": 86.31666666666305,
+      "peer": "mira",
+      "distance": 335.8326244475259,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 18080,
+            "y": -1120
+          }
+        },
+        "score": 5.731517473347654,
+        "origin": {
+          "objectId": "object:716",
+          "scene": "valley",
+          "position": {
+            "x": 18120,
+            "y": -1120
+          },
+          "observedAt": 86.26666666666306
+        }
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 5188,
+      "at": 86.46666666666304,
+      "peer": "aster",
+      "distance": 350.8224686755316,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18160,
+          "y": -960
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "sample",
+          "targetId": "object:721"
+        },
+        "score": 9.970079643186182,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 5349,
+      "at": 89.14999999999623,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:569"
+        },
+        "score": 10.929147058166564,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 5438,
+      "at": 90.63333333332947,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:258"
+        },
+        "score": 9.882002045866102,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 5487,
+      "at": 91.4499999999961,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:716"
+        },
+        "score": 10.475782185327262,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 5623,
+      "at": 93.71666666666263,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:718"
+        },
+        "score": 10.277065619360656,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 5947,
+      "at": 99.11666666666233,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:723"
+        },
+        "score": 10.608274838421494,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 6079,
+      "at": 101.3166666666622,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:717"
+        },
+        "score": 9.943748126272112,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 6081,
+      "at": 101.34999999999553,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "sample",
+          "targetId": "object:722"
+        },
+        "score": 9.898721148259938,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 6327,
+      "at": 105.4499999999953,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:723"
+        },
+        "score": 9.658611366990954,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 6453,
+      "at": 107.54999999999518,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:718"
+        },
+        "score": 9.850341123063117,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 6643,
+      "at": 110.71666666666167,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:257"
+        },
+        "score": 9.792580897919834,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 6775,
+      "at": 112.91666666666154,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:718"
+        },
+        "score": 9.920272822026163,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 6959,
+      "at": 115.98333333332803,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:716"
+        },
+        "score": 9.850688712205738,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 7140,
+      "at": 118.99999999999453,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:716"
+        },
+        "score": 9.868999109137803,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 7146,
+      "at": 119.09999999999452,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:724"
+        },
+        "score": 10.694061837624758,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 7248,
+      "at": 120.79999999999443,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:717"
+        },
+        "score": 9.94610686134547,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 7288,
+      "at": 121.46666666666106,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:716"
+        },
+        "score": 9.68833516119048,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 7756,
+      "at": 129.26666666666168,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:257"
+        },
+        "score": 9.4608596842736,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 7785,
+      "at": 129.7499999999954,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:718"
+        },
+        "score": 9.751118674874306,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 7795,
+      "at": 129.9166666666622,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:257"
+        },
+        "score": 9.305987703148276,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 7891,
+      "at": 131.51666666666347,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:718"
+        },
+        "score": 9.998277857434005,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 8059,
+      "at": 134.3166666666657,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:723"
+        },
+        "score": 9.705764173995703,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 8468,
+      "at": 141.1333333333378,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:569"
+        },
+        "score": 9.865001229569316,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 8507,
+      "at": 141.7833333333383,
+      "peer": "mira",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:569"
+        },
+        "score": 9.799585840199143,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 8780,
+      "at": 146.33333333334193,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:722"
+        },
+        "score": 9.314660660922527,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 8819,
+      "at": 146.98333333334244,
+      "peer": "aster",
+      "distance": 329.5538165019594,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18080,
+          "y": -1120
+        }
+      },
+      "alreadyOffered": true,
+      "base": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 18080,
+            "y": -1120
+          }
+        },
+        "score": 5.282484168008606,
+        "origin": {
+          "objectId": "object:717",
+          "scene": "valley",
+          "position": {
+            "x": 18080.002221772407,
+            "y": -1118.6545608614533
+          },
+          "observedAt": 146.95000000000908
+        }
+      },
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "t": 8828,
+      "at": 147.13333333334256,
+      "peer": "mira",
+      "distance": 307.948712492537,
+      "priorAppearance": 1,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 18400,
+          "y": -1200
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:725"
+        },
+        "score": 10.98214353248477,
+        "origin": null
+      },
+      "authority": false
+    }
+  ]
+}

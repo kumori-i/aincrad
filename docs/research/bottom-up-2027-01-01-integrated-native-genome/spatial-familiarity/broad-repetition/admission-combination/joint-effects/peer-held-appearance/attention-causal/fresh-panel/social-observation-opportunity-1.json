@@ -1,0 +1,937 @@
+{
+  "checks": 4,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74228,
+      "arm": "active",
+      "seconds": 899.9999999995101,
+      "coverage": {
+        "aster": {
+          "frames": 3600,
+          "awakeFrames": 3600,
+          "peerVisibleFrames": 291,
+          "bothGripsVisibleFrames": 290,
+          "peerWithin80Frames": 213,
+          "firstPeerAt": 0.24999999999999997,
+          "lastPeerAt": 72.74999999999716,
+          "observerReceiptCoverage": {
+            "visible-grip-change-unqualified:possible-own-contact": 2,
+            "visible-grip-change-unqualified:unobserved-or-moving": 1,
+            "peer-not-continuously-covisible": 25
+          }
+        },
+        "mira": {
+          "frames": 3600,
+          "awakeFrames": 3600,
+          "peerVisibleFrames": 291,
+          "bothGripsVisibleFrames": 290,
+          "peerWithin80Frames": 213,
+          "firstPeerAt": 0.24999999999999997,
+          "lastPeerAt": 72.74999999999716,
+          "observerReceiptCoverage": {
+            "visible-grip-change-unqualified:possible-own-contact": 1,
+            "peer-not-continuously-covisible": 10
+          }
+        }
+      },
+      "events": [
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 13,
+          "at": 18.38333333333357,
+          "target": "object:722",
+          "source": "object:517",
+          "priorFrame": 1095,
+          "laterFrame": 1110,
+          "reason": "visible-grip-change-unqualified:possible-own-contact"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 13,
+          "at": 21.883333333333372,
+          "target": "object:723",
+          "source": "object:517",
+          "priorFrame": 1305,
+          "laterFrame": 1320,
+          "reason": "visible-grip-change-unqualified:possible-own-contact"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 39,
+          "at": 53.416666666664916,
+          "target": "object:722",
+          "source": "object:722",
+          "priorFrame": 3195,
+          "laterFrame": 3210,
+          "reason": "visible-grip-change-unqualified:possible-own-contact"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 48,
+          "at": 68.96666666666404,
+          "target": "object:724",
+          "source": "object:521",
+          "priorFrame": 4125,
+          "laterFrame": 4140,
+          "reason": "visible-grip-change-unqualified:unobserved-or-moving"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 56,
+          "at": 81.69999999999665,
+          "target": "object:725",
+          "source": "object:521",
+          "priorFrame": 4890,
+          "laterFrame": 4905,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 60,
+          "at": 87.08333333332968,
+          "target": "object:724",
+          "source": "object:724",
+          "priorFrame": 5220,
+          "laterFrame": 5235,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 68,
+          "at": 101.14999999999554,
+          "target": "object:726",
+          "source": "object:726",
+          "priorFrame": 6060,
+          "laterFrame": 6075,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 79,
+          "at": 119.73333333332782,
+          "target": "object:725",
+          "source": "object:725",
+          "priorFrame": 7170,
+          "laterFrame": 7185,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 114,
+          "at": 127.0833333333274,
+          "target": "object:727",
+          "source": "object:254",
+          "priorFrame": 7620,
+          "laterFrame": 7635,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 126,
+          "at": 151.0833333333457,
+          "target": "object:728",
+          "source": "object:254",
+          "priorFrame": 9060,
+          "laterFrame": 9075,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 139,
+          "at": 168.58333333335963,
+          "target": "object:728",
+          "source": "object:728",
+          "priorFrame": 10110,
+          "laterFrame": 10125,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 120,
+          "at": 174.53333333336437,
+          "target": "object:729",
+          "source": "object:522",
+          "priorFrame": 10470,
+          "laterFrame": 10485,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 132,
+          "at": 191.55000000004458,
+          "target": "object:729",
+          "source": "object:729",
+          "priorFrame": 11490,
+          "laterFrame": 11505,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 157,
+          "at": 194.3500000000468,
+          "target": "object:727",
+          "source": "object:727",
+          "priorFrame": 11655,
+          "laterFrame": 11670,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 134,
+          "at": 194.46666666671356,
+          "target": "object:730",
+          "source": "object:730",
+          "priorFrame": 11655,
+          "laterFrame": 11670,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 140,
+          "at": 203.76666666672097,
+          "target": "object:731",
+          "source": "object:521",
+          "priorFrame": 12225,
+          "laterFrame": 12240,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 169,
+          "at": 238.48333333341526,
+          "target": "object:732",
+          "source": "object:517",
+          "priorFrame": 14295,
+          "laterFrame": 14310,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 197,
+          "at": 273.28333333341345,
+          "target": "object:735",
+          "source": "object:519",
+          "priorFrame": 16395,
+          "laterFrame": 16410,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 208,
+          "at": 284.4333333334033,
+          "target": "object:735",
+          "source": "object:735",
+          "priorFrame": 17055,
+          "laterFrame": 17070,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 240,
+          "at": 328.4333333333633,
+          "target": "object:736",
+          "source": "object:521",
+          "priorFrame": 19695,
+          "laterFrame": 19710,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 254,
+          "at": 346.83333333334656,
+          "target": "object:732",
+          "source": "object:732",
+          "priorFrame": 20805,
+          "laterFrame": 20820,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 283,
+          "at": 372.03333333332364,
+          "target": "object:737",
+          "source": "object:737",
+          "priorFrame": 22320,
+          "laterFrame": 22335,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 293,
+          "at": 384.09999999997933,
+          "target": "object:730",
+          "source": "object:730",
+          "priorFrame": 23040,
+          "laterFrame": 23055,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 307,
+          "at": 402.41666666662934,
+          "target": "object:738",
+          "source": "object:516",
+          "priorFrame": 24135,
+          "laterFrame": 24150,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 279,
+          "at": 411.9166666666207,
+          "target": "object:739",
+          "source": "object:263",
+          "priorFrame": 24705,
+          "laterFrame": 24720,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 329,
+          "at": 426.5499999999407,
+          "target": "object:740",
+          "source": "object:521",
+          "priorFrame": 25590,
+          "laterFrame": 25605,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 350,
+          "at": 448.0833333332545,
+          "target": "object:742",
+          "source": "object:742",
+          "priorFrame": 26880,
+          "laterFrame": 26895,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 306,
+          "at": 449.1999999999201,
+          "target": "object:743",
+          "source": "object:263",
+          "priorFrame": 26940,
+          "laterFrame": 26955,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 358,
+          "at": 456.1499999999138,
+          "target": "object:738",
+          "source": "object:738",
+          "priorFrame": 27360,
+          "laterFrame": 27375,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 410,
+          "at": 525.7499999998505,
+          "target": "object:746",
+          "source": "object:521",
+          "priorFrame": 31530,
+          "laterFrame": 31545,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 322,
+          "at": 539.5833333331713,
+          "target": "object:739",
+          "source": "object:739",
+          "priorFrame": 32370,
+          "laterFrame": 32385,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 330,
+          "at": 548.9166666664961,
+          "target": "object:739",
+          "source": "object:739",
+          "priorFrame": 32925,
+          "laterFrame": 32940,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 358,
+          "at": 595.3999999997872,
+          "target": "object:743",
+          "source": "object:743",
+          "priorFrame": 35715,
+          "laterFrame": 35730,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 366,
+          "at": 604.5499999997788,
+          "target": "object:743",
+          "source": "object:743",
+          "priorFrame": 36270,
+          "laterFrame": 36285,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 470,
+          "at": 665.8499999997231,
+          "target": "object:747",
+          "source": "object:521",
+          "priorFrame": 39945,
+          "laterFrame": 39960,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 485,
+          "at": 679.866666666377,
+          "target": "object:748",
+          "source": "object:519",
+          "priorFrame": 40785,
+          "laterFrame": 40800,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 494,
+          "at": 690.5999999997006,
+          "target": "object:748",
+          "source": "object:748",
+          "priorFrame": 41430,
+          "laterFrame": 41445,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 538,
+          "at": 842.8666666662288,
+          "target": "object:749",
+          "source": "object:521",
+          "priorFrame": 50565,
+          "laterFrame": 50580,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 551,
+          "at": 852.3999999995534,
+          "target": "object:748",
+          "source": "object:748",
+          "priorFrame": 51135,
+          "laterFrame": 51150,
+          "reason": "peer-not-continuously-covisible"
+        }
+      ]
+    },
+    {
+      "seed": 74228,
+      "arm": "withheld",
+      "seconds": 899.9999999995101,
+      "coverage": {
+        "aster": {
+          "frames": 3600,
+          "awakeFrames": 3600,
+          "peerVisibleFrames": 291,
+          "bothGripsVisibleFrames": 290,
+          "peerWithin80Frames": 213,
+          "firstPeerAt": 0.24999999999999997,
+          "lastPeerAt": 72.74999999999716,
+          "observerReceiptCoverage": {
+            "visible-grip-change-unqualified:possible-own-contact": 2,
+            "visible-grip-change-unqualified:unobserved-or-moving": 1,
+            "peer-not-continuously-covisible": 25
+          }
+        },
+        "mira": {
+          "frames": 3600,
+          "awakeFrames": 3600,
+          "peerVisibleFrames": 291,
+          "bothGripsVisibleFrames": 290,
+          "peerWithin80Frames": 213,
+          "firstPeerAt": 0.24999999999999997,
+          "lastPeerAt": 72.74999999999716,
+          "observerReceiptCoverage": {
+            "visible-grip-change-unqualified:possible-own-contact": 1,
+            "peer-not-continuously-covisible": 10
+          }
+        }
+      },
+      "events": [
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 13,
+          "at": 18.38333333333357,
+          "target": "object:722",
+          "source": "object:517",
+          "priorFrame": 1095,
+          "laterFrame": 1110,
+          "reason": "visible-grip-change-unqualified:possible-own-contact"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 13,
+          "at": 21.883333333333372,
+          "target": "object:723",
+          "source": "object:517",
+          "priorFrame": 1305,
+          "laterFrame": 1320,
+          "reason": "visible-grip-change-unqualified:possible-own-contact"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 39,
+          "at": 53.416666666664916,
+          "target": "object:722",
+          "source": "object:722",
+          "priorFrame": 3195,
+          "laterFrame": 3210,
+          "reason": "visible-grip-change-unqualified:possible-own-contact"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 48,
+          "at": 68.96666666666404,
+          "target": "object:724",
+          "source": "object:521",
+          "priorFrame": 4125,
+          "laterFrame": 4140,
+          "reason": "visible-grip-change-unqualified:unobserved-or-moving"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 56,
+          "at": 81.69999999999665,
+          "target": "object:725",
+          "source": "object:521",
+          "priorFrame": 4890,
+          "laterFrame": 4905,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 60,
+          "at": 87.08333333332968,
+          "target": "object:724",
+          "source": "object:724",
+          "priorFrame": 5220,
+          "laterFrame": 5235,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 68,
+          "at": 101.14999999999554,
+          "target": "object:726",
+          "source": "object:726",
+          "priorFrame": 6060,
+          "laterFrame": 6075,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 79,
+          "at": 119.73333333332782,
+          "target": "object:725",
+          "source": "object:725",
+          "priorFrame": 7170,
+          "laterFrame": 7185,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 114,
+          "at": 127.0833333333274,
+          "target": "object:727",
+          "source": "object:254",
+          "priorFrame": 7620,
+          "laterFrame": 7635,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 126,
+          "at": 151.0833333333457,
+          "target": "object:728",
+          "source": "object:254",
+          "priorFrame": 9060,
+          "laterFrame": 9075,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 139,
+          "at": 168.58333333335963,
+          "target": "object:728",
+          "source": "object:728",
+          "priorFrame": 10110,
+          "laterFrame": 10125,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 120,
+          "at": 174.53333333336437,
+          "target": "object:729",
+          "source": "object:522",
+          "priorFrame": 10470,
+          "laterFrame": 10485,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 132,
+          "at": 191.55000000004458,
+          "target": "object:729",
+          "source": "object:729",
+          "priorFrame": 11490,
+          "laterFrame": 11505,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 157,
+          "at": 194.3500000000468,
+          "target": "object:727",
+          "source": "object:727",
+          "priorFrame": 11655,
+          "laterFrame": 11670,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 134,
+          "at": 194.46666666671356,
+          "target": "object:730",
+          "source": "object:730",
+          "priorFrame": 11655,
+          "laterFrame": 11670,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 140,
+          "at": 203.76666666672097,
+          "target": "object:731",
+          "source": "object:521",
+          "priorFrame": 12225,
+          "laterFrame": 12240,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 169,
+          "at": 238.48333333341526,
+          "target": "object:732",
+          "source": "object:517",
+          "priorFrame": 14295,
+          "laterFrame": 14310,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 197,
+          "at": 273.28333333341345,
+          "target": "object:735",
+          "source": "object:519",
+          "priorFrame": 16395,
+          "laterFrame": 16410,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 208,
+          "at": 284.4333333334033,
+          "target": "object:735",
+          "source": "object:735",
+          "priorFrame": 17055,
+          "laterFrame": 17070,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 240,
+          "at": 328.4333333333633,
+          "target": "object:736",
+          "source": "object:521",
+          "priorFrame": 19695,
+          "laterFrame": 19710,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 254,
+          "at": 346.83333333334656,
+          "target": "object:732",
+          "source": "object:732",
+          "priorFrame": 20805,
+          "laterFrame": 20820,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 283,
+          "at": 372.03333333332364,
+          "target": "object:737",
+          "source": "object:737",
+          "priorFrame": 22320,
+          "laterFrame": 22335,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 293,
+          "at": 384.09999999997933,
+          "target": "object:730",
+          "source": "object:730",
+          "priorFrame": 23040,
+          "laterFrame": 23055,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 307,
+          "at": 402.41666666662934,
+          "target": "object:738",
+          "source": "object:516",
+          "priorFrame": 24135,
+          "laterFrame": 24150,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 279,
+          "at": 411.9166666666207,
+          "target": "object:739",
+          "source": "object:263",
+          "priorFrame": 24705,
+          "laterFrame": 24720,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 329,
+          "at": 426.5499999999407,
+          "target": "object:740",
+          "source": "object:521",
+          "priorFrame": 25590,
+          "laterFrame": 25605,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 350,
+          "at": 448.0833333332545,
+          "target": "object:742",
+          "source": "object:742",
+          "priorFrame": 26880,
+          "laterFrame": 26895,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 306,
+          "at": 449.1999999999201,
+          "target": "object:743",
+          "source": "object:263",
+          "priorFrame": 26940,
+          "laterFrame": 26955,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 358,
+          "at": 456.1499999999138,
+          "target": "object:738",
+          "source": "object:738",
+          "priorFrame": 27360,
+          "laterFrame": 27375,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 410,
+          "at": 525.7499999998505,
+          "target": "object:746",
+          "source": "object:521",
+          "priorFrame": 31530,
+          "laterFrame": 31545,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 322,
+          "at": 539.5833333331713,
+          "target": "object:739",
+          "source": "object:739",
+          "priorFrame": 32370,
+          "laterFrame": 32385,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 330,
+          "at": 548.9166666664961,
+          "target": "object:739",
+          "source": "object:739",
+          "priorFrame": 32925,
+          "laterFrame": 32940,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 358,
+          "at": 595.3999999997872,
+          "target": "object:743",
+          "source": "object:743",
+          "priorFrame": 35715,
+          "laterFrame": 35730,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "mira",
+          "peer": "aster",
+          "event": 366,
+          "at": 604.5499999997788,
+          "target": "object:743",
+          "source": "object:743",
+          "priorFrame": 36270,
+          "laterFrame": 36285,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 470,
+          "at": 665.8499999997231,
+          "target": "object:747",
+          "source": "object:521",
+          "priorFrame": 39945,
+          "laterFrame": 39960,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 485,
+          "at": 679.866666666377,
+          "target": "object:748",
+          "source": "object:519",
+          "priorFrame": 40785,
+          "laterFrame": 40800,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 494,
+          "at": 690.5999999997006,
+          "target": "object:748",
+          "source": "object:748",
+          "priorFrame": 41430,
+          "laterFrame": 41445,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 538,
+          "at": 842.8666666662288,
+          "target": "object:749",
+          "source": "object:521",
+          "priorFrame": 50565,
+          "laterFrame": 50580,
+          "reason": "peer-not-continuously-covisible"
+        },
+        {
+          "observer": "aster",
+          "peer": "mira",
+          "event": 551,
+          "at": 852.3999999995534,
+          "target": "object:748",
+          "source": "object:748",
+          "priorFrame": 51135,
+          "laterFrame": 51150,
+          "reason": "peer-not-continuously-covisible"
+        }
+      ]
+    }
+  ]
+}

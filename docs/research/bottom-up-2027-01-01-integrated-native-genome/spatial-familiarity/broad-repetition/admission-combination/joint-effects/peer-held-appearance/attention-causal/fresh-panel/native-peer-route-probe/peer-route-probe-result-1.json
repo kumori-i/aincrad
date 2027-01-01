@@ -1,0 +1,146 @@
+{
+  "checks": 138,
+  "seed": 74228,
+  "authority": false,
+  "seconds": 180,
+  "prefixFields": 59,
+  "prefixHash": "aa8a835195330b7d3765fa8ac60c628da898588206d81f98451f0d6bc78b6f53",
+  "nativeQueryCounts": {
+    "called": 88,
+    "no-current-prior-peer-frame": 53,
+    "already-near-peer": 30,
+    "actual-peer-route-query": 5
+  },
+  "counts": {
+    "native-near-peer-endpoint": 5,
+    "body-safe-unprotected-near-route": 5,
+    "not-already-offered": 5
+  },
+  "options": [
+    {
+      "actor": "mira",
+      "t": 2943,
+      "at": 49.0499999999985,
+      "peer": "aster",
+      "distance": 160.28539956568372,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 10080,
+          "y": -1040
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:722"
+        },
+        "score": 9.542517091147602,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 3704,
+      "at": 61.73333333333111,
+      "peer": "aster",
+      "distance": 259.2999400849866,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 10080,
+          "y": -1280
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:521"
+        },
+        "score": 10.84884411143139,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 3844,
+      "at": 64.06666666666432,
+      "peer": "aster",
+      "distance": 240.2571370603144,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 10160,
+          "y": -1280
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:521"
+        },
+        "score": 9.613056302536279,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4178,
+      "at": 69.63333333333067,
+      "peer": "aster",
+      "distance": 228.87336654505395,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 10480,
+          "y": -1280
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:724"
+        },
+        "score": 10.551451606210321,
+        "origin": null
+      },
+      "authority": false
+    },
+    {
+      "actor": "mira",
+      "t": 4316,
+      "at": 71.93333333333054,
+      "peer": "aster",
+      "distance": 360.0546783271442,
+      "priorAppearance": 0,
+      "route": {
+        "type": "move",
+        "target": {
+          "x": 10640,
+          "y": -1280
+        }
+      },
+      "alreadyOffered": false,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:724"
+        },
+        "score": 9.828704267274588,
+        "origin": null
+      },
+      "authority": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "checks": 4,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74228,
+      "arm": "active",
+      "counts": {
+        "current-observed-peer-optional-menu": 35,
+        "safe-near-visible-peer": 30,
+        "no-current-near-tie-peer-proximity-route": 35,
+        "safe-far-visible-peer": 5
+      },
+      "offers": []
+    },
+    {
+      "seed": 74228,
+      "arm": "withheld",
+      "counts": {
+        "current-observed-peer-optional-menu": 35,
+        "safe-near-visible-peer": 30,
+        "no-current-near-tie-peer-proximity-route": 35,
+        "safe-far-visible-peer": 5
+      },
+      "offers": []
+    }
+  ]
+}

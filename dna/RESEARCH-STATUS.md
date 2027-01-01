@@ -508,3 +508,16 @@ experienced relief earlier. Fresh independent social holdouts pending.
 Exact measured route appraisal remains a separate diagnostic: existing
 decaying control-discrepancy signal cannot alone distinguish previously
 valuable food persistence from costly optional unachieved approaches.
+
+### Jan1 20:42 UTC: social observation opportunity bottleneck
+Independent 74227/74228 900s matched peer-appearance holdout: five/zero
+new qualifying appearances and no genuine inspection gate; both 58
+ordinary fields exact. Observers saw one another 67.44%/8.08% of sampled
+frames; 35/39 actual acquisition windows lacked continuous peer
+visibility in the latter habitat. Separate native read-only planner
+probe in two matched 180s prefixes passed 1,270 checks and all 59 fields
+exact, 77 safe current-peer route projections (39 not already offered).
+No new authority and no inference about peer future position. Next
+prospective test asks whether independently motivated, optional inquiry
+toward a currently observed peer creates new learning opportunities
+without overriding bodily care or known effective behavior.

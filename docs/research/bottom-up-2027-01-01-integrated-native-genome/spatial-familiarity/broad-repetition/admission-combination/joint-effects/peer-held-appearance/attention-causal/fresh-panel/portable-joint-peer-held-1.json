@@ -1,0 +1,160 @@
+{
+  "checks": 1416,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74228,
+      "arm": "active",
+      "seconds": 899.9999999995101,
+      "evaluated": 5,
+      "reasons": {
+        "no-dominating-own-effect": 2,
+        "no-consistent-prior-nondetachment": 3
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 25669,
+          "at": 427.81666666660624,
+          "actual": {
+            "type": "strike",
+            "targetId": "object:263"
+          },
+          "candidate": null,
+          "reason": "no-dominating-own-effect",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 30471,
+          "at": 507.8499999998668,
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:250"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 32231,
+          "at": 537.1833333331734,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 35586,
+          "at": 593.0999999997892,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:743"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 53221,
+          "at": 887.0166666661886,
+          "actual": {
+            "type": "strike",
+            "targetId": "object:250"
+          },
+          "candidate": null,
+          "reason": "no-dominating-own-effect",
+          "actualJointGate": false,
+          "activate": null
+        }
+      ]
+    },
+    {
+      "seed": 74228,
+      "arm": "active",
+      "seconds": 899.9999999995101,
+      "evaluated": 5,
+      "reasons": {
+        "no-dominating-own-effect": 2,
+        "no-consistent-prior-nondetachment": 3
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 25669,
+          "at": 427.81666666660624,
+          "actual": {
+            "type": "strike",
+            "targetId": "object:263"
+          },
+          "candidate": null,
+          "reason": "no-dominating-own-effect",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 30471,
+          "at": 507.8499999998668,
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:250"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 32231,
+          "at": 537.1833333331734,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 35586,
+          "at": 593.0999999997892,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:743"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 53221,
+          "at": 887.0166666661886,
+          "actual": {
+            "type": "strike",
+            "targetId": "object:250"
+          },
+          "candidate": null,
+          "reason": "no-dominating-own-effect",
+          "actualJointGate": false,
+          "activate": null
+        }
+      ]
+    }
+  ]
+}

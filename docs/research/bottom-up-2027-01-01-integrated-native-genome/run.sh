@@ -2864,6 +2864,42 @@ cp -aL "$lab/peer-held-attention-v2/fresh/source" source
 cp "$peerFresh/"{peer-held-fresh-run.mjs,audit-peer-held-fresh.mjs} .
 node --check peer-held-fresh-run.mjs
 node --check audit-peer-held-fresh.mjs
+(cd "$peerFresh";sha256sum -c social-coverage-audit-freeze.sha256;sha256sum -c results.sha256)
+cp "$peerFresh/"{audit-social-observation-opportunity.mjs,audit-current-peer-route-opportunity.mjs} .
+node --check audit-social-observation-opportunity.mjs
+node --check audit-current-peer-route-opportunity.mjs
+for i in 0 1;do
+ for arm in active withheld;do
+  replay node peer-held-fresh-run.mjs "$i" admission-active peer-fresh 900 shadow on active shadow physical active withheld multi active "$arm"
+ done
+ af="peer-fresh-peer-held-fresh-active-$i.json";wf="peer-fresh-peer-held-fresh-withheld-$i.json"
+ replay node --max-old-space-size=4096 audit-peer-held-fresh.mjs "peer-held-fresh-result-$i.json" "$af" "$wf"
+ compareArchive "peer-held-fresh-result-$i.json" "$peerFresh/peer-held-fresh-result-$i.json"
+ replay node --max-old-space-size=4096 audit-portable-joint-parity.mjs "portable-joint-peer-held-$i.json" "$af" "$wf"
+ compareArchive "portable-joint-peer-held-$i.json" "$peerFresh/portable-joint-peer-held-$i.json"
+ replay node --max-old-space-size=4096 audit-social-observation-opportunity.mjs "social-observation-opportunity-$i.json" "$af" "$wf"
+ compareArchive "social-observation-opportunity-$i.json" "$peerFresh/social-observation-opportunity-$i.json"
+ replay node --max-old-space-size=4096 audit-current-peer-route-opportunity.mjs "current-peer-route-opportunity-$i.json" "$af" "$wf"
+ compareArchive "current-peer-route-opportunity-$i.json" "$peerFresh/current-peer-route-opportunity-$i.json"
+done
+peerRoute="$peerFresh/native-peer-route-probe"
+mkdir -p "$lab/peer-route-probe-v1/fresh"
+cd "$lab/peer-route-probe-v1/fresh"
+cp "$lab/peer-held-fresh-v1/fresh/"*.mjs "$lab/peer-held-fresh-v1/fresh/peer-fresh-panel.json" .
+cp -aL "$lab/peer-held-fresh-v1/fresh/source" source
+cp "$peerRoute/"{peer-route-probe-run.mjs,audit-peer-route-probe.mjs,peer-route-observer.patch,peer-route-probe-freeze.sha256} .
+sha256sum -c peer-route-probe-freeze.sha256
+(cd source;patch -p1 < ../peer-route-observer.patch)
+node --check source/src/discovery.js
+node --check source/src/controller.js
+node --check peer-route-probe-run.mjs
+node --check audit-peer-route-probe.mjs
+(cd "$peerRoute";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node peer-route-probe-run.mjs "$i" admission-active peer-fresh 180 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-peer-route-probe.mjs "peer-route-probe-result-$i.json" "peer-fresh-peer-route-probe-withheld-$i.json" "$lab/peer-held-fresh-v1/fresh/peer-fresh-peer-held-fresh-withheld-$i.json"
+ compareArchive "peer-route-probe-result-$i.json" "$peerRoute/peer-route-probe-result-$i.json"
+done
 cd "$lab/joint-admission-v1/fresh"
 (cd "$custodyConsequence";sha256sum -c calibration-results.sha256)
 (cd "$portableJoint";sha256sum -c calibration-results.sha256)
