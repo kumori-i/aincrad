@@ -1,0 +1,596 @@
+{
+  "seed": 74197,
+  "checks": 80,
+  "counts": {
+    "native-loose-release": 9,
+    "visible-unheld-origin": 9,
+    "no-own-grasp": 5,
+    "own-grasp-of-loose-successor": 4,
+    "own-three-action-sustained-path": 3,
+    "no-exact-sampled-feedback": 1,
+    "laterDifferentSourceAfterOwnRelief": 0,
+    "laterCompletedPaths": 0
+  },
+  "origins": [
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 12,
+      "event": 26,
+      "source": "object:585",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:724",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "started": 35.5833333333326,
+      "at": 39.49999999999904,
+      "position": {
+        "x": 17845.707614345738,
+        "y": -508.13070411645765
+      }
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 29,
+      "event": 62,
+      "source": "object:585",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:730",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "started": 87.11666666666301,
+      "at": 90.79999999999613,
+      "position": {
+        "x": 17845.707614345738,
+        "y": -508.13070411645765
+      }
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 63,
+      "event": 136,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:732",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 190.85000000004402,
+      "at": 194.05000000004657,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      }
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 83,
+      "event": 191,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:734",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 245.05000000008715,
+      "at": 248.30000000008974,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      }
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 115,
+      "event": 270,
+      "source": "object:259",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:740",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 337.7833333333548,
+      "at": 340.68333333335215,
+      "position": {
+        "x": 17815.208853656026,
+        "y": -204.92739794622867
+      }
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 139,
+      "event": 328,
+      "source": "object:259",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:744",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 398.18333333329986,
+      "at": 401.0499999999639,
+      "position": {
+        "x": 17815.208853656026,
+        "y": -204.92739794622867
+      }
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 168,
+      "event": 393,
+      "source": "object:259",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:748",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 472.449999999899,
+      "at": 475.1499999998965,
+      "position": {
+        "x": 17815.208853656026,
+        "y": -204.92739794622867
+      }
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 175,
+      "event": 408,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:749",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 495.499999999878,
+      "at": 498.13333333320895,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      }
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 237,
+      "event": 575,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:754",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 727.6333333330002,
+      "at": 730.1666666663313,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      }
+    }
+  ],
+  "recoveries": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 29,
+      "event": 62,
+      "source": "object:585",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:730",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "started": 87.11666666666301,
+      "at": 90.79999999999613,
+      "position": {
+        "x": 17845.707614345738,
+        "y": -508.13070411645765
+      },
+      "grasp": {
+        "event": 93,
+        "started": 136.28333333333393,
+        "at": 138.68333333333584,
+        "scope": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 44
+        }
+      },
+      "delay": 45.4833333333378,
+      "visibleAgain": 14
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 83,
+      "event": 191,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:734",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 245.05000000008715,
+      "at": 248.30000000008974,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      },
+      "grasp": {
+        "event": 325,
+        "started": 390.4666666666402,
+        "at": 392.68333333330486,
+        "scope": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 137
+        }
+      },
+      "delay": 142.16666666655047,
+      "visibleAgain": 30
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 175,
+      "event": 408,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:749",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 495.499999999878,
+      "at": 498.13333333320895,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      },
+      "grasp": {
+        "event": 418,
+        "started": 509.4333333331987,
+        "at": 511.46666666653016,
+        "scope": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        }
+      },
+      "delay": 11.299999999989723,
+      "visibleAgain": 4
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 237,
+      "event": 575,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:754",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 727.6333333330002,
+      "at": 730.1666666663313,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      },
+      "grasp": {
+        "event": 579,
+        "started": 732.5833333329957,
+        "at": 734.6166666663272,
+        "scope": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 239
+        }
+      },
+      "delay": 2.4166666666644687,
+      "visibleAgain": 1
+    }
+  ],
+  "paths": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 29,
+      "event": 62,
+      "source": "object:585",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:730",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "started": 87.11666666666301,
+      "at": 90.79999999999613,
+      "position": {
+        "x": 17845.707614345738,
+        "y": -508.13070411645765
+      },
+      "grasp": {
+        "event": 93,
+        "started": 136.28333333333393,
+        "at": 138.68333333333584,
+        "scope": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 44
+        }
+      },
+      "delay": 45.4833333333378,
+      "visibleAgain": 14,
+      "firstSample": 146.56666666667545,
+      "firstRelief": 192.05000000004497,
+      "feedback": [
+        {
+          "sample": 97,
+          "ingestion": "ingestion:8",
+          "at": 192.05000000004497
+        },
+        {
+          "sample": 139,
+          "ingestion": "ingestion:15",
+          "at": 243.16666666675232
+        },
+        {
+          "sample": 177,
+          "ingestion": "ingestion:24",
+          "at": 293.35000000006187
+        },
+        {
+          "sample": 180,
+          "ingestion": "ingestion:26",
+          "at": 296.7166666667255
+        },
+        {
+          "sample": 183,
+          "ingestion": "ingestion:28",
+          "at": 300.0500000000558
+        },
+        {
+          "sample": 186,
+          "ingestion": "ingestion:30",
+          "at": 303.3333333333861
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 175,
+      "event": 408,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:749",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 495.499999999878,
+      "at": 498.13333333320895,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      },
+      "grasp": {
+        "event": 418,
+        "started": 509.4333333331987,
+        "at": 511.46666666653016,
+        "scope": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        }
+      },
+      "delay": 11.299999999989723,
+      "visibleAgain": 4,
+      "firstSample": 514.4333333331941,
+      "firstRelief": 547.5999999998306,
+      "feedback": [
+        {
+          "sample": 420,
+          "ingestion": "ingestion:72",
+          "at": 547.5999999998306
+        },
+        {
+          "sample": 489,
+          "ingestion": "ingestion:90",
+          "at": 834.5499999995696
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sequence": 237,
+      "event": 575,
+      "source": "object:584",
+      "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "output": "object:754",
+      "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "started": 727.6333333330002,
+      "at": 730.1666666663313,
+      "position": {
+        "x": 17605.845923321405,
+        "y": -633.0259098725272
+      },
+      "grasp": {
+        "event": 579,
+        "started": 732.5833333329957,
+        "at": 734.6166666663272,
+        "scope": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 239
+        }
+      },
+      "delay": 2.4166666666644687,
+      "visibleAgain": 1,
+      "firstSample": 737.4666666663246,
+      "firstRelief": 770.6333333329611,
+      "feedback": [
+        {
+          "sample": 581,
+          "ingestion": "ingestion:100",
+          "at": 770.6333333329611
+        }
+      ]
+    }
+  ],
+  "later": [],
+  "techniques": [
+    {
+      "actor": "aster",
+      "steps": [
+        {
+          "source": "object:585",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 9
+        },
+        {
+          "source": "object:732",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:584",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:738",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 3
+        },
+        {
+          "source": "object:749",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:746",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:734",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:743",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "steps": [
+        {
+          "source": "object:724",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 4
+        },
+        {
+          "source": "object:730",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 5
+        },
+        {
+          "source": "object:733",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 6
+        },
+        {
+          "source": "object:584",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 9
+        },
+        {
+          "source": "object:739",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 6
+        },
+        {
+          "source": "object:754",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        }
+      ]
+    }
+  ],
+  "hash": "058172142ff5c2e0b77a86f490342ae9f63b7c90b20785d40ab2984bc3afc6af"
+}

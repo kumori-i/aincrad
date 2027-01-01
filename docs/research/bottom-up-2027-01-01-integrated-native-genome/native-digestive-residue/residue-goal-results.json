@@ -1,0 +1,583 @@
+{
+  "checks": 157,
+  "seed": 74200,
+  "prefixFields": 31,
+  "prefixHash": "ea1870a883ffa69d4a27e1e08dda639d3839003712801403b6c1ffe010914aa9",
+  "noOpportunity": null,
+  "outcome": {
+    "offer": {
+      "t": 27856,
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "at": 464.2666666665731,
+      "gate": {
+        "reason": "eligible-tentative",
+        "base": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:728"
+          },
+          "score": 9.789041385054588,
+          "origin": null
+        },
+        "goal": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:717",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "acquisitionEvent": 385,
+          "formedAt": 462.93333333324097,
+          "completedTick": 27776,
+          "originEvent": 21,
+          "paths": [
+            {
+              "need": "energy",
+              "motor": "sample",
+              "support": [
+                {
+                  "event": 323,
+                  "target": "object:739",
+                  "at": 389.6833333333076
+                },
+                {
+                  "event": 358,
+                  "target": "object:742",
+                  "at": 430.28333333327066
+                },
+                {
+                  "event": 375,
+                  "target": "object:741",
+                  "at": 452.0999999999175
+                }
+              ]
+            }
+          ]
+        },
+        "index": 3,
+        "gap": 1.0259093488566577,
+        "choice": {
+          "action": {
+            "type": "sample",
+            "targetId": "object:717"
+          },
+          "score": 8.76313203619793,
+          "origin": null
+        },
+        "need": "energy",
+        "support": [
+          {
+            "event": 323,
+            "target": "object:739",
+            "at": 389.6833333333076
+          },
+          {
+            "event": 358,
+            "target": "object:742",
+            "at": 430.28333333327066
+          },
+          {
+            "event": 375,
+            "target": "object:741",
+            "at": 452.0999999999175
+          }
+        ]
+      },
+      "arm": "active",
+      "actual": {
+        "type": "sample",
+        "targetId": "object:717"
+      }
+    },
+    "firstOffer": {
+      "t": 27648,
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "at": 460.7999999999096,
+      "gate": {
+        "reason": "eligible-tentative",
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:744"
+          },
+          "score": 10.387464076746255,
+          "origin": null
+        },
+        "needs": [
+          "energy"
+        ],
+        "index": 1,
+        "gap": 0.4390143225900829,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:717"
+          },
+          "score": 9.948449754156172,
+          "origin": null
+        },
+        "origin": {
+          "source": "object:300",
+          "output": "object:717",
+          "event": 21,
+          "at": 25.616666666666493,
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]"
+        },
+        "priorGrip": [
+          {
+            "event": 48,
+            "target": "object:718",
+            "at": 60.48333333333118,
+            "motor": "grasp"
+          },
+          {
+            "event": 69,
+            "target": "object:720",
+            "at": 87.366666666663,
+            "motor": "grasp"
+          },
+          {
+            "event": 347,
+            "target": "object:741",
+            "at": 415.966666666617,
+            "motor": "grasp"
+          },
+          {
+            "event": 381,
+            "target": "object:728",
+            "at": 458.4499999999117,
+            "motor": "grasp"
+          }
+        ],
+        "priorBody": [
+          {
+            "event": 323,
+            "target": "object:739",
+            "at": 389.6833333333076,
+            "need": [
+              "energy"
+            ]
+          },
+          {
+            "event": 358,
+            "target": "object:742",
+            "at": 430.28333333327066,
+            "need": [
+              "energy"
+            ]
+          },
+          {
+            "event": 375,
+            "target": "object:741",
+            "at": 452.0999999999175,
+            "need": [
+              "energy"
+            ]
+          }
+        ],
+        "continuityGuaranteed": false
+      },
+      "arm": "active",
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:717"
+      }
+    },
+    "originAge": 435.18333333324307,
+    "goalAge": 1.3333333333321207,
+    "actualGoalSample": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:717",
+      "motor": "sample",
+      "event": 389,
+      "started": 464.2666666665731,
+      "at": 466.4999999999044,
+      "paid": 2.2274786060776877,
+      "ingestion": "ingestion:85"
+    },
+    "goalBodyFeedback": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:717",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 385,
+        "acquiredAt": 462.93333333324097,
+        "outputTarget": "object:717",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 389,
+        "sampledAt": 466.4999999999044,
+        "ingestionId": "ingestion:85",
+        "feedbackId": "feedback:87",
+        "recognitionEvent": 414,
+        "recognizedAt": 499.6666666665409,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:717",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 385,
+        "acquiredAt": 462.93333333324097,
+        "outputTarget": "object:717",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 389,
+        "sampledAt": 466.4999999999044,
+        "ingestionId": "ingestion:85",
+        "feedbackId": "feedback:89",
+        "recognitionEvent": 422,
+        "recognizedAt": 505.8833333332019,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "transferProof": {
+      "portion": {
+        "energyKcal": 16.285714285714285,
+        "waterMl": 24,
+        "massGrams": 30,
+        "digestHours": 1.5,
+        "toxicity": 0,
+        "objectId": "object:717"
+      },
+      "oldCount": 26,
+      "physicalMassBefore": 296.55166666671886,
+      "physBefore": 7,
+      "residuesBefore": 19,
+      "physAfter": 8,
+      "residuesAfter": 19,
+      "authenticFeedback": 2,
+      "transaction": {
+        "actorId": "mira",
+        "target": "object:717",
+        "before": {
+          "massGrams": 35,
+          "energyKcal": 19,
+          "waterMl": 28,
+          "humanRemovedKcal": 683.9999999999999,
+          "discardedKcal": 125.99999999999999
+        },
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:717"
+        },
+        "removed": false,
+        "after": {
+          "massGrams": 5,
+          "energyKcal": 2.7142857142857153,
+          "waterMl": 4,
+          "humanRemovedKcal": 700.2857142857142,
+          "discardedKcal": 125.99999999999999
+        },
+        "ingestion": {
+          "ok": true,
+          "code": "SWALLOWED",
+          "ingestionId": "ingestion:85",
+          "delayed": true
+        }
+      }
+    },
+    "intervening": [
+      {
+        "actor": "aster",
+        "motor": "grasp",
+        "at": 401.4666666666302,
+        "event": 324
+      },
+      {
+        "actor": "aster",
+        "motor": "release",
+        "at": 405.06666666662693,
+        "event": 328
+      }
+    ],
+    "active": {
+      "gate": {
+        "request": {
+          "type": "sample",
+          "targetId": "object:717"
+        },
+        "result": {
+          "ok": true,
+          "code": "SWALLOWED",
+          "durationSeconds": 2.2274786060776877,
+          "ingestionId": "ingestion:85"
+        },
+        "event": 389,
+        "at": 466.4999999999044
+      },
+      "grips": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:717",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "outputState": "held",
+          "event": 385,
+          "started": 460.7999999999096,
+          "at": 462.93333333324097,
+          "paid": 2.1291100517900943
+        }
+      ],
+      "samples": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:717",
+          "motor": "sample",
+          "event": 389,
+          "started": 464.2666666665731,
+          "at": 466.4999999999044,
+          "paid": 2.2274786060776877,
+          "ingestion": "ingestion:85"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:717",
+          "motor": "sample",
+          "event": 416,
+          "started": 499.8333333332074,
+          "at": 502.0333333332054,
+          "paid": 2.1986939609344516,
+          "ingestion": "ingestion:88"
+        }
+      ],
+      "feedback": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:717",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 385,
+          "acquiredAt": 462.93333333324097,
+          "outputTarget": "object:717",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 389,
+          "sampledAt": 466.4999999999044,
+          "ingestionId": "ingestion:85",
+          "feedbackId": "feedback:87",
+          "recognitionEvent": 414,
+          "recognizedAt": 499.6666666665409,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:717",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 385,
+          "acquiredAt": 462.93333333324097,
+          "outputTarget": "object:717",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 389,
+          "sampledAt": 466.4999999999044,
+          "ingestionId": "ingestion:85",
+          "feedbackId": "feedback:89",
+          "recognitionEvent": 422,
+          "recognizedAt": 505.8833333332019,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:717",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 385,
+          "acquiredAt": 462.93333333324097,
+          "outputTarget": "object:717",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 416,
+          "sampledAt": 502.0333333332054,
+          "ingestionId": "ingestion:88",
+          "feedbackId": "feedback:109",
+          "recognitionEvent": 537,
+          "recognizedAt": 700.9833333330245,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      ],
+      "conservative": [],
+      "auth": [
+        {
+          "t": 29980,
+          "actor": "mira",
+          "epoch": 0,
+          "feedback": {
+            "id": "feedback:87",
+            "ingestionId": "ingestion:85",
+            "at": 499.6666666665409,
+            "objectId": "object:717",
+            "actionId": 389,
+            "provenance": "sampled",
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          "authentic": true
+        },
+        {
+          "t": 30353,
+          "actor": "mira",
+          "epoch": 0,
+          "feedback": {
+            "id": "feedback:89",
+            "ingestionId": "ingestion:85",
+            "at": 505.8833333332019,
+            "objectId": "object:717",
+            "actionId": 389,
+            "provenance": "sampled",
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "thirst": "easing",
+            "energy": "unchanged",
+            "pain": "none"
+          },
+          "authentic": true
+        },
+        {
+          "t": 42059,
+          "actor": "mira",
+          "epoch": 0,
+          "feedback": {
+            "id": "feedback:109",
+            "ingestionId": "ingestion:88",
+            "at": 700.9833333330245,
+            "objectId": "object:717",
+            "actionId": 416,
+            "provenance": "sampled",
+            "effect": "sustained",
+            "hunger": "easing",
+            "thirst": "unchanged",
+            "energy": "easing",
+            "pain": "none"
+          },
+          "authentic": true
+        }
+      ],
+      "metabolic": {
+        "before": {
+          "pending": 7,
+          "residues": 19,
+          "mass": 296.55166666671886
+        },
+        "after": {
+          "pending": 8,
+          "residues": 19,
+          "mass": 326.5147222222745
+        },
+        "result": {
+          "ok": true,
+          "code": "SWALLOWED",
+          "durationSeconds": 2.2274786060776877,
+          "ingestionId": "ingestion:85"
+        }
+      }
+    },
+    "shadow": {
+      "gate": {
+        "request": {
+          "type": "strike",
+          "targetId": "object:728"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.8298879484000796
+        },
+        "event": 389,
+        "at": 467.09999999990384
+      },
+      "grips": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:717",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "outputState": "held",
+          "event": 385,
+          "started": 460.7999999999096,
+          "at": 462.93333333324097,
+          "paid": 2.1291100517900943
+        }
+      ],
+      "samples": [],
+      "feedback": [],
+      "conservative": [],
+      "auth": [],
+      "metabolic": null
+    }
+  },
+  "ecologyValid": true
+}

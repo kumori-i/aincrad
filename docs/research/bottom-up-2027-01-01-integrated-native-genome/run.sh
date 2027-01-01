@@ -1465,4 +1465,30 @@ cmp native-residue-unit-results.json "$nativeResidue/native-residue-unit-results
 node test-residue-save-boundary.mjs > native-residue-save-results.json
 cmp native-residue-save-results.json "$nativeResidue/native-residue-save-results.json"
 
+(cd "$nativeResidue";sha256sum -c results.sha256)
+replay node residue-native-run.mjs 0 admission-withheld repeated 960 shadow off
+replay node residue-native-run.mjs 0 admission-withheld repeated 960 shadow on
+replay node residue-native-run.mjs 1 admission-withheld repeated 960 shadow off
+replay node residue-native-run.mjs 1 admission-withheld repeated 960 shadow on
+replay node residue-goal-run.mjs 0 admission-withheld body-context 960 shadow active shadow on
+replay node residue-goal-run.mjs 0 admission-withheld body-context 960 shadow active active on
+replay node audit-native-residue.mjs repeated-residue-off-0.json repeated-residue-on-0.json native-residue-results0.json
+replay cmp native-residue-results0.json "$nativeResidue/native-residue-results0.json"
+replay node audit-native-residue.mjs repeated-residue-off-1.json repeated-residue-on-1.json native-residue-results1.json
+replay cmp native-residue-results1.json "$nativeResidue/native-residue-results1.json"
+replay node audit-loose.mjs repeated-residue-off-0.json residue-default-loose0.json
+replay cmp residue-default-loose0.json "$nativeResidue/residue-default-loose0.json"
+replay cmp residue-default-loose0.json "$loosePhysics/loose-corrected-results0.json"
+replay node audit-readiness-holdout-loose.mjs repeated-residue-off-1.json residue-default-loose1.json
+replay cmp residue-default-loose1.json "$nativeResidue/residue-default-loose1.json"
+replay cmp residue-default-loose1.json "$readiness/readiness-holdout-loose.json"
+replay node audit-residue-goal.mjs body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json residue-goal-results.json
+replay cmp residue-goal-results.json "$nativeResidue/residue-goal-results.json"
+replay node audit-derived-relevance.mjs residue-output-relevance.json body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json
+replay cmp residue-output-relevance.json "$nativeResidue/residue-output-relevance.json"
+replay node audit-learned-output-goal.mjs residue-learned-goal-replay.json body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json
+replay cmp residue-learned-goal-replay.json "$nativeResidue/residue-learned-goal-replay.json"
+replay node audit-paid-sample-readiness.mjs paid-sample-readiness-initial.json repeated-residue-off-0.json repeated-residue-on-0.json repeated-residue-off-1.json repeated-residue-on-1.json body-context-residue-goal-shadow-on-0.json body-context-residue-goal-active-on-0.json
+replay cmp paid-sample-readiness-initial.json "$nativeResidue/paid-sample-readiness-initial.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

@@ -1,0 +1,281 @@
+{
+  "checks": 118,
+  "seed": 74196,
+  "seconds": 960,
+  "prefixFields": 31,
+  "prefixHash": "bd09a65d6458825d6427cdfaf489f7bc28c48c1008760108ee0658587dfe929f",
+  "first": {
+    "t": 21647,
+    "at": 360.78333333333387,
+    "actor": "aster",
+    "target": "object:737",
+    "event": 298,
+    "ingestion": "ingestion:61",
+    "off": {
+      "ok": false,
+      "code": "TOO_FULL",
+      "durationSeconds": 2.3993808837617183
+    },
+    "on": {
+      "ok": true,
+      "code": "SWALLOWED",
+      "durationSeconds": 2.3993808837617183,
+      "ingestionId": "ingestion:61"
+    },
+    "before": {
+      "pending": 24,
+      "mass": 418.6270833334271
+    },
+    "after": {
+      "pending": 8,
+      "residues": 17,
+      "mass": 448.59250000009376
+    },
+    "portion": {
+      "energyKcal": 15.833333333333334,
+      "waterMl": 25.5,
+      "massGrams": 30,
+      "digestHours": 2,
+      "toxicity": 0,
+      "objectId": "object:737"
+    },
+    "proof": [
+      {
+        "t": 24376,
+        "actor": "aster",
+        "epoch": 0,
+        "feedback": {
+          "id": "feedback:76",
+          "ingestionId": "ingestion:61",
+          "at": 406.26666666662584,
+          "objectId": "object:737",
+          "actionId": 298,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "authentic": true
+      },
+      {
+        "t": 24683,
+        "actor": "aster",
+        "epoch": 0,
+        "feedback": {
+          "id": "feedback:79",
+          "ingestionId": "ingestion:61",
+          "at": 411.38333333328785,
+          "objectId": "object:737",
+          "actionId": 298,
+          "provenance": "sampled",
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        },
+        "authentic": true
+      }
+    ],
+    "linked": [],
+    "oldTransfer": {
+      "actorId": "aster",
+      "target": "object:737",
+      "before": {
+        "massGrams": 60,
+        "energyKcal": 31.666666666666668,
+        "waterMl": 51,
+        "humanRemovedKcal": 573.1666666666666,
+        "discardedKcal": 94.49999999999999
+      },
+      "portion": {
+        "energyKcal": 15.833333333333334,
+        "waterMl": 25.5,
+        "massGrams": 30,
+        "digestHours": 2,
+        "toxicity": 0,
+        "objectId": "object:737"
+      },
+      "removed": false,
+      "after": {
+        "massGrams": 60,
+        "energyKcal": 31.666666666666668,
+        "waterMl": 51,
+        "humanRemovedKcal": 573.1666666666666,
+        "discardedKcal": 94.49999999999999
+      },
+      "ingestion": {
+        "ok": false,
+        "code": "TOO_FULL"
+      }
+    },
+    "newTransfer": {
+      "actorId": "aster",
+      "target": "object:737",
+      "before": {
+        "massGrams": 60,
+        "energyKcal": 31.666666666666668,
+        "waterMl": 51,
+        "humanRemovedKcal": 573.1666666666666,
+        "discardedKcal": 94.49999999999999
+      },
+      "portion": {
+        "energyKcal": 15.833333333333334,
+        "waterMl": 25.5,
+        "massGrams": 30,
+        "digestHours": 2,
+        "toxicity": 0,
+        "objectId": "object:737"
+      },
+      "removed": false,
+      "after": {
+        "massGrams": 30,
+        "energyKcal": 15.833333333333334,
+        "waterMl": 25.5,
+        "humanRemovedKcal": 589,
+        "discardedKcal": 94.49999999999999
+      },
+      "ingestion": {
+        "ok": true,
+        "code": "SWALLOWED",
+        "ingestionId": "ingestion:61",
+        "delayed": true
+      }
+    }
+  },
+  "off": {
+    "samples": 111,
+    "swallowed": 103,
+    "tooFull": 8,
+    "evidenceBusy": 0,
+    "authenticFeedback": 188,
+    "bodyFeedbackForActor": 93,
+    "firstPartition": [],
+    "final": [
+      {
+        "actor": "aster",
+        "pending": 14,
+        "residues": 0,
+        "held": 1,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "pending": 17,
+        "residues": 0,
+        "held": 3,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  },
+  "on": {
+    "samples": 119,
+    "swallowed": 118,
+    "tooFull": 0,
+    "evidenceBusy": 1,
+    "authenticFeedback": 214,
+    "bodyFeedbackForActor": 109,
+    "firstPartition": [
+      {
+        "t": 21647,
+        "actor": "aster",
+        "target": "object:737",
+        "beforePending": 24,
+        "afterPending": 8,
+        "afterResidues": 17,
+        "beforeMass": 418.6270833334271,
+        "afterMass": 448.59250000009376,
+        "result": "SWALLOWED"
+      },
+      {
+        "t": 22129,
+        "actor": "mira",
+        "target": "object:738",
+        "beforePending": 24,
+        "afterPending": 8,
+        "afterResidues": 17,
+        "beforeMass": 453.2476851852748,
+        "afterMass": 483.2117592593489,
+        "result": "SWALLOWED"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "pending": 5,
+        "residues": 0,
+        "held": 2,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "pending": 2,
+        "residues": 4,
+        "held": 0,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "empty",
+          "sleep": "awake",
+          "relief": "none"
+        }
+      }
+    ]
+  }
+}

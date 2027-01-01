@@ -14,6 +14,9 @@ if(!active.goalOffers.length){
 }else{
  const x=active.goalOffers[0],y=shadow.goalOffers[0],t=x.t,actor=x.actor,s=x.scope,g=x.gate.goal,target=g.target,first=active.procedureOffers[0];eq(x.scope,y.scope);eq(x.t,y.t);eq(x.gate,y.gate);eq(x.actual,x.gate.choice.action);eq(y.actual,y.gate.base.action);ok(x.gate.gap>0&&x.gate.gap<1.5);eq(g.target,first.gate.origin.output);eq(g.actor,actor);ok(g.formedAt>first.at&&g.formedAt<x.at);
  const own=q=>q.actor===actor&&q.session===s.session&&q.epoch===s.epoch&&q.scene===s.scene;
+ const source=shadow.contacts.map(looseOrigin).filter(Boolean).find(r=>own(r)&&r.event===first.gate.origin.event&&r.output===target);ok(source);eq(source.at,first.gate.origin.at);eq(source.source,first.gate.origin.source);eq(source.outputCue,first.gate.origin.outputCue);ok(source.at<first.at&&source.paid>0);
+ for(const prior of first.gate.priorGrip){const r=shadow.contacts.map(ownCustody).filter(Boolean).find(r=>own(r)&&r.event===prior.event&&r.target===prior.target);ok(r);eq(r.at,prior.at);eq(r.motor,prior.motor);eq(r.cue,source.outputCue);ok(r.at<first.at&&r.target!==target&&r.paid>0);}
+ for(const prior of first.gate.priorBody){const r=shadow.chainReceipts.map(q=>q.record).find(r=>own(r)&&r.recognitionEvent===prior.event&&r.outputTarget===prior.target);ok(r);eq(r.recognizedAt,prior.at);eq(r.outputCue,source.outputCue);eq(r.effect,'sustained');eq(r.pain,'none');ok(r.recognizedAt<first.at&&r.outputTarget!==target);ok(prior.need.every(n=>r[n]==='easing'));}
  const held=shadow.contacts.map(ownCustody).filter(Boolean).find(r=>own(r)&&r.event===g.acquisitionEvent&&r.target===target);ok(held);eq(held.at,g.formedAt);eq(held.cue,g.cue);
  for(const p of g.paths){ok(new Set(p.support.map(r=>r.target)).size>=2);for(const z of p.support){const r=shadow.chainReceipts.map(q=>q.record).find(q=>own(q)&&q.recognitionEvent===z.event&&q.outputTarget===z.target);ok(r);eq(r.recognizedAt,z.at);eq(r.secondMotor,p.motor);eq(r.outputCue,g.cue);eq(r.effect,'sustained');eq(r[p.need],'easing');ok(r.recognizedAt<first.at&&r.outputTarget!==target);}}
  for(const f of ['decisions','rows','frames','menus','forecasts','contacts','bodySamples','chainReceipts','agencyOnsets','agencyOffers','accepted','socialPredictions','archiveForecasts','radialFull','radialPrefix','expressionObservations','expressionCalibrations','waterFeedback','waterEndpoints','menuBodies','stateHypotheses','admissionAccepted','motionReceipts','hypotheses','proposals','looseRecords','looseQueries','metabolicReceipts','digestiveTransfers','authenticBodyFeedback']){
@@ -33,6 +36,19 @@ if(!active.goalOffers.length){
  }
  const v=results(active),w=results(shadow);if(v.gate)eq(v.gate.request,x.actual);if(w.gate)eq(w.gate.request,y.actual);
  const actual=v.samples.find(r=>r.event===v.gate?.event),body=v.feedback.filter(r=>r.secondEvent===actual?.event&&r.firstEvent===g.acquisitionEvent);
- outcome={offer:x,firstOffer:first,actualGoalSample:actual??null,goalBodyFeedback:body,active:v,shadow:w};
+ let transferProof=null;
+ if(actual){
+  const met=active.metabolicReceipts.find(q=>q.actor===actor&&q.event===actual.event),tr=active.digestiveTransfers.find(q=>q.t===met?.t&&q.event.actorId===actor&&q.event.target===target);ok(met&&tr&&met.before);
+  eq(tr.event.ingestion.ingestionId,actual.ingestion);eq(met.receipt.result.ingestionId,actual.ingestion);
+  const input=met.after.physical.find(r=>r.id===actual.ingestion);ok(input);eq(input.actionId,actual.event);eq(input.objectId,target);
+  const near=(u,v,m)=>ok(Number.isFinite(u)&&Number.isFinite(v)&&Math.abs(u-v)<1e-6,m);
+  for(const k of ['massGrams','energyKcal','waterMl'])near(tr.event.before[k]-tr.event.after[k],tr.event.portion[k],k+' finite transfer');
+  near(input.originalMassGrams,tr.event.portion.massGrams,'ingest mass');near(input.originalKcal,tr.event.portion.energyKcal,'ingest kcal');near(input.originalWaterMl,tr.event.portion.waterMl,'ingest water');
+  near(tr.event.after.humanRemovedKcal-tr.event.before.humanRemovedKcal,input.originalKcal,'ledger');
+  for(const r of body){ok(v.auth.some(q=>q.authentic&&q.feedback.id===r.feedbackId&&q.feedback.ingestionId===actual.ingestion&&q.feedback.actionId===actual.event&&q.feedback.effect===r.effect));}
+  transferProof={portion:tr.event.portion,oldCount:met.before.pending+met.before.residues,physicalMassBefore:met.before.mass,physBefore:met.before.pending,residuesBefore:met.before.residues,physAfter:met.after.pending,residuesAfter:met.after.residues,authenticFeedback:body.length,transaction:tr.event};
+ }
+ const intervening=shadow.rows.filter(q=>q.row.kind==='completion'&&q.row.result?.ok===true&&q.row.request?.targetId===target&&['grasp','release','pull','sample','catch'].includes(q.row.request.type)&&q.row.end.at>source.at&&q.row.end.at<held.started).map(q=>({actor:q.actorId,motor:q.row.request.type,at:q.row.end.at,event:q.row.eventId}));
+ outcome={offer:x,firstOffer:first,originAge:first.at-source.at,goalAge:x.at-g.formedAt,actualGoalSample:actual??null,goalBodyFeedback:body,transferProof,intervening,active:v,shadow:w};
 }
 const out={checks,seed:active.site.ecologySeed,prefixFields:Object.keys(prefix).length,prefixHash:hash(prefix),noOpportunity,outcome,ecologyValid:true};fs.writeFileSync(process.argv[4],JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify(out,null,2));

@@ -1,0 +1,275 @@
+{
+  "checks": 12,
+  "out": [
+    {
+      "seed": 74200,
+      "arm": "active",
+      "results": [
+        {
+          "actor": "mira",
+          "t": 27648,
+          "source": "object:300",
+          "target": "object:717",
+          "retained": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 48,
+                    "target": "object:718",
+                    "at": 60.48333333333118,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 69,
+                    "target": "object:720",
+                    "at": 87.366666666663,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 347,
+                    "target": "object:741",
+                    "at": 415.966666666617,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 381,
+                    "target": "object:728",
+                    "at": 458.4499999999117,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:739",
+                "event": 323,
+                "at": 389.6833333333076,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 358,
+                "at": 430.28333333327066,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:741",
+                "event": 375,
+                "at": 452.0999999999175,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "full": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 48,
+                    "target": "object:718",
+                    "at": 60.48333333333118,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 69,
+                    "target": "object:720",
+                    "at": 87.366666666663,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 347,
+                    "target": "object:741",
+                    "at": 415.966666666617,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 381,
+                    "target": "object:728",
+                    "at": 458.4499999999117,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:739",
+                "event": 323,
+                "at": 389.6833333333076,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 358,
+                "at": 430.28333333327066,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:741",
+                "event": 375,
+                "at": 452.0999999999175,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "noForgottenContradiction": true
+        }
+      ]
+    },
+    {
+      "seed": 74200,
+      "arm": "active",
+      "results": [
+        {
+          "actor": "mira",
+          "t": 27648,
+          "source": "object:300",
+          "target": "object:717",
+          "retained": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 48,
+                    "target": "object:718",
+                    "at": 60.48333333333118,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 69,
+                    "target": "object:720",
+                    "at": 87.366666666663,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 347,
+                    "target": "object:741",
+                    "at": 415.966666666617,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 381,
+                    "target": "object:728",
+                    "at": 458.4499999999117,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:739",
+                "event": 323,
+                "at": 389.6833333333076,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 358,
+                "at": 430.28333333327066,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:741",
+                "event": 375,
+                "at": 452.0999999999175,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "full": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 48,
+                    "target": "object:718",
+                    "at": 60.48333333333118,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 69,
+                    "target": "object:720",
+                    "at": 87.366666666663,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 347,
+                    "target": "object:741",
+                    "at": 415.966666666617,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 381,
+                    "target": "object:728",
+                    "at": 458.4499999999117,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:739",
+                "event": 323,
+                "at": 389.6833333333076,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 358,
+                "at": 430.28333333327066,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:741",
+                "event": 375,
+                "at": 452.0999999999175,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "noForgottenContradiction": true
+        }
+      ]
+    }
+  ]
+}

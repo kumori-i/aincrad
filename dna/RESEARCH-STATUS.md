@@ -164,3 +164,21 @@ sustained/hydration feedback. 2227 native unit assertions, 20 mock
 save boundary checks; 70 original tests pass and one unchanged prior
 research controller-fixture seam failure independently reproduced.
 No native learned behavior claim yet; ordinary matched experiments pending.
+
+[Native digestive repair and retained goal outcome](../docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/NATIVE-RESULT.md):
+two fixed ordinary matched habitats 74196/74197. Actual same paid sample
+refused by old record cap instead committed finite30g in new research body;
+exact 31 pre-change fields and 118+118 checks, old world stock unchanged
+on refusal, new real authenticated later hunger/energy and water effects.
+Zero TOO_FULL in corrected body vs11 disabled, one separate accounting
+backpressure; no global survival claim. Disabled raw audits exactly match
+archived results. More importantly, 74200 corrected-body sequential goal
+calibration (new ordinary trajectory): Mira's learned first-stage custody
+of her own old output (435.18s since origin), held goal 1.333s then chose
+sample over real valid paid strike, actual 30g/16.2857kcal/24mL transferred.
+Exact own sustained/hydration feedback linked to that paid custody/sample;
+matched first-stage-active shadow never sampled target. 157 checks,
+31 exact prefix fields, portable 12+18 replay assertions. Aster handled
+same output during the gap, so no uninterrupted original ancestry claim.
+Actual bodily benefit from a learned goal, no inherited recipe or default
+policy. Fresh independent static resource-gradient longer lives underway.

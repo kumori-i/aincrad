@@ -692,3 +692,37 @@ controller fixture seam identical baseline fail. Six actual 960s native
 matched lives running: ordinary 74196/74197 on+off; goal 74200 shadow
 and active both new body. Do not claim their results until actual exact
 prefix, transaction stock/energy and authentic feedback checks complete.
+
+10:20 UTC actual native proof: four ordinary matched 960s lives and both
+new-body goal arms complete, strict final ecology all valid, no proof
+diagnostics. Native repair: 74196 Aster360.7833s and74197 Mira369.7833s,
+same real paid sample2.39938s, old TOO_FULL vs corrected native SWALLOWED
+30g exact finite stock/energy/water (15.8333kcal/25.5mL). Exact31 prechange
+fields each118 checks, both old-loose audits byte-identical archived.
+New authentic own sustained/water at406.2667/411.3833 and415.2667/460.7167.
+Before24 physical records ~419/384g; after8+17 or7+18 pending/residue
+with old physical row order retained. Off11 TOO_FULL vs on0, one
+DIGESTIVE_EVIDENCE_BUSY. No general survival/efficiency claim.
+
+KEY RESULT corrected-body goal calibration 74200: new natural Mira
+trajectory, witnessed output initially at25.6167s, generic first
+retained-output custody selection460.8s (435.18s after origin), exact paid
+own grasp462.9333. Goal formed from distinct earlier own grip and
+body histories, at464.2667 retained goal chose actual sample instead
+of genuinely paid valid strike. Actual swallow466.5 with authentic
+ingestion85, exact finite30g/16.2857kcal/24mL; before26 rows (7 unresolved,
+19 closed) ~297g vs old cap24. Own sustained relief499.6667 and water
+505.8833 exactly linked to own grip/sample and authentic feedback.
+Matched same first-stage-active shadow never sampled target. 157 checks,
+31 exact pregoal fields, portable relevance12 and goal18 replay exact.
+Earlier another peer handled output, no conservative uninterrupted
+original ancestry, but actual self custody/sample/body chain verified.
+This is a real causal learned goal-derived bodily benefit, not assigned
+food reward or independent fresh-world replication. Main/default unchanged.
+Paid sample readiness diagnostic across 6 arms986 checks174 evidence,
+no paired forecast; don't claim body state prediction. Fresh gradient
+74201 sparse (1 initial shared plant),74202 moderate (6), 1920s natural
+lives ongoing, no new rank. Next broaden social learning and bodily
+judgment; own expression recognition currently required concern calibration
+despite abundant genuine bodily relief. Study generalized contrast from
+own other observed posture classes, never supply peer hidden outcome.
