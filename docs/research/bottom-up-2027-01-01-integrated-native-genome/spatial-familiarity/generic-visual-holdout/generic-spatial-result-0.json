@@ -1,0 +1,239 @@
+{
+  "checks": 137513,
+  "seed": 74221,
+  "prefixFields": 54,
+  "prefixHash": "11c12217b8b12e255ec1cfb1e20c49fbd0476edd9f051f56e5447f47909cc140",
+  "authority": "one first optional native broad visual novelty choice; no supplied semantic category or bodily effect",
+  "arms": [
+    {
+      "arm": "active",
+      "counts": {
+        "physical-object-candidate": 706,
+        "scope-body-or-ordinary-choice": 89,
+        "protected-or-unknown-incumbent": 18,
+        "no-new-route-outranks-ordinary-option": 98,
+        "eligible": 1
+      },
+      "appearanceForms": [
+        "[\"tuft of narrow blades\",\"fibrous\",\"green\"]",
+        "[\"low tangled stems\",\"prickly stems\",\"green and purple\"]",
+        "[\"branching trunk with a leafy crown\",\"rough bark\",\"brown and green\"]",
+        "[\"long narrow blades\",\"fibrous\",\"green\"]",
+        "[\"round\",\"smooth\",\"red-green\"]",
+        "[\"small round clusters\",\"soft\",\"purple\"]"
+      ],
+      "choice": {
+        "reason": "eligible",
+        "authority": false,
+        "choice": {
+          "id": "object:730",
+          "score": 4.883083575857151,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2160,
+              "y": 4800
+            }
+          },
+          "location": {
+            "x": -2160.0003378180663,
+            "y": 4801.398533317299
+          },
+          "distance": 175.37463621427275,
+          "observedAt": 242.75000000008532
+        },
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:736"
+          },
+          "score": 4.196949322149157
+        }
+      },
+      "actor": "aster",
+      "t": 14579,
+      "at": 242.98333333341884,
+      "candidate": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "object:730",
+        "appearance": [
+          "long narrow blades",
+          "fibrous",
+          "green"
+        ],
+        "position": {
+          "x": -2160.0003378180663,
+          "y": 4801.398533317299
+        },
+        "distance": 175.37463621427275,
+        "sightings": 563,
+        "continuousWitnesses": 563,
+        "firstSeenAt": 102.24999999999548,
+        "lastSeenAt": 242.75000000008532,
+        "provenance": "own-visible-location-no-observed-near-encounter",
+        "authority": false
+      },
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": -2160,
+          "y": 4800
+        }
+      },
+      "receipt": {
+        "admitted": true,
+        "paid": true,
+        "code": "ARRIVED",
+        "duration": 1.650000000001313,
+        "endpoint": {
+          "x": -2160.0023310181878,
+          "y": 4802.458579672764
+        }
+      },
+      "actualNear": true,
+      "visibleNearAt": 244.50000000008671,
+      "laterContacts": [
+        {
+          "at": 245.28333333342067,
+          "endAt": 248.26666666675638,
+          "motor": "strike",
+          "paid": 2.969346877507708,
+          "code": "object_struck",
+          "verified": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 87,
+            "scene": "valley",
+            "target": "object:730",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "strike",
+            "at": 248.26666666675638,
+            "event": 188,
+            "startedAt": 245.28333333342067,
+            "paid": 2.969346877507708,
+            "effect": "observed-nondetachment"
+          }
+        },
+        {
+          "at": 252.61666666675984,
+          "endAt": 254.91666666676167,
+          "motor": "grasp",
+          "paid": 2.2960720972127295,
+          "code": "object_held",
+          "verified": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 90,
+            "scene": "valley",
+            "target": "object:730",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 254.91666666676167,
+            "event": 194,
+            "startedAt": 252.61666666675984,
+            "paid": 2.2960720972127295,
+            "effect": "custody-acquired"
+          }
+        }
+      ],
+      "ownChains": [],
+      "localRecords": []
+    },
+    {
+      "arm": "withheld",
+      "counts": {
+        "physical-object-candidate": 595,
+        "scope-body-or-ordinary-choice": 84,
+        "protected-or-unknown-incumbent": 18,
+        "no-new-route-outranks-ordinary-option": 98,
+        "eligible": 1
+      },
+      "appearanceForms": [
+        "[\"tuft of narrow blades\",\"fibrous\",\"green\"]",
+        "[\"low tangled stems\",\"prickly stems\",\"green and purple\"]",
+        "[\"branching trunk with a leafy crown\",\"rough bark\",\"brown and green\"]",
+        "[\"long narrow blades\",\"fibrous\",\"green\"]",
+        "[\"round\",\"smooth\",\"red-green\"]",
+        "[\"small round clusters\",\"soft\",\"purple\"]"
+      ],
+      "choice": {
+        "reason": "eligible",
+        "authority": false,
+        "choice": {
+          "id": "object:730",
+          "score": 4.883083575857151,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2160,
+              "y": 4800
+            }
+          },
+          "location": {
+            "x": -2160.0003378180663,
+            "y": 4801.398533317299
+          },
+          "distance": 175.37463621427275,
+          "observedAt": 242.75000000008532
+        },
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:736"
+          },
+          "score": 4.196949322149157
+        }
+      },
+      "actor": "aster",
+      "t": 14579,
+      "at": 242.98333333341884,
+      "candidate": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "object:730",
+        "appearance": [
+          "long narrow blades",
+          "fibrous",
+          "green"
+        ],
+        "position": {
+          "x": -2160.0003378180663,
+          "y": 4801.398533317299
+        },
+        "distance": 175.37463621427275,
+        "sightings": 563,
+        "continuousWitnesses": 563,
+        "firstSeenAt": 102.24999999999548,
+        "lastSeenAt": 242.75000000008532,
+        "provenance": "own-visible-location-no-observed-near-encounter",
+        "authority": false
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:736"
+      },
+      "receipt": {
+        "admitted": true,
+        "paid": true,
+        "code": "OBJECT_OBSERVED",
+        "duration": 1.3193214243898854,
+        "endpoint": {
+          "x": -2240.0024325245267,
+          "y": 4957.462391624938
+        }
+      },
+      "actualNear": false,
+      "visibleNearAt": null,
+      "laterContacts": [],
+      "ownChains": [],
+      "localRecords": []
+    }
+  ]
+}

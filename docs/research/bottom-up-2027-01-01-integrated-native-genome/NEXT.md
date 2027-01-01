@@ -1494,3 +1494,18 @@ read-only check for pending native recovery protects new spatial
 curiosity before ranking; unchanged native wrap/body/physics. Corrected
 fresh matched 74219 triplet running; 74220 original variant finishing
 separately. See spatial-familiarity/repetition/recovery-protection.
+
+## Jan1 18:28 UTC: fresh generic visual curiosity, social opportunities
+74221 independent actual new ordinary-object curiosity: Aster
+at242.983s chose unvisited blade appearance, paid move1.65s, then
+struck without material change and grasped actual custody from the
+same prior unfamiliar identity. Withheld paid inspection elsewhere,
+no contact with candidate. 74222 no eligible novelty, exact full
+parity; 297,017 checks, 54 prefix fields per pair. No nourishment
+or motor-skill reuse claim. Five independent visible peer visit
+records, 33 optional native near-route opportunities across three
+distinct observer-location combinations. Read-only, no social choice.
+Compact memory exact on 1,222 real menus, 3,537 verified candidates;
+no existing detailed cap reached (24–40 identities), synthetic stress
+only. See generic-visual-holdout/RESULT.md, peer-spatial-interest/
+GENERIC-RESULT.md and location-memory-consolidation/GENERIC-RESULT.md.

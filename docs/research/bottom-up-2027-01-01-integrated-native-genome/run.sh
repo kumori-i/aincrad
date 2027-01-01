@@ -2500,6 +2500,20 @@ node test-location-archive-capacity.mjs > archive-capacity-replay.json
 cmp archive-capacity-replay.json "$locationMemory/archive-capacity-result.json"
 node --check audit-consolidated-location-familiarity.mjs
 cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
+(cd "$genericSpatial";sha256sum -c results.sha256)
+(cd "$peerSpatial";sha256sum -c generic-results.sha256)
+(cd "$locationMemory";sha256sum -c generic-results.sha256)
+for i in 0 1;do
+ for arm in active withheld;do
+  replay node generic-spatial-run.mjs "$i" admission-withheld generic-spatial 900 shadow on active shadow physical active withheld "$arm"
+  replay node audit-peer-visible-location-visit.mjs "peer-generic-$i-$arm.json" "generic-spatial-generic-novelty-$arm-$i.json"
+  replay cmp "peer-generic-$i-$arm.json" "$peerSpatial/peer-generic-$i-$arm.json"
+  replay node audit-consolidated-location-familiarity.mjs "location-memory-$i-$arm.json" "generic-spatial-generic-novelty-$arm-$i.json"
+  replay cmp "location-memory-$i-$arm.json" "$locationMemory/location-memory-$i-$arm.json"
+ done
+ replay node audit-generic-spatial.mjs "generic-spatial-result-$i.json" "generic-spatial-generic-novelty-active-$i.json" "generic-spatial-generic-novelty-withheld-$i.json"
+ replay cmp "generic-spatial-result-$i.json" "$genericSpatial/generic-spatial-result-$i.json"
+done
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

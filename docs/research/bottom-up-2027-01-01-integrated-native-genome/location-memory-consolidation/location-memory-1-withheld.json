@@ -1,0 +1,57 @@
+{
+  "checks": 2460,
+  "authority": false,
+  "interpretation": "bounded detail/retired-identity filter replay on actual own local frames; conservative abstention, no new actions, no learned benefit",
+  "out": [
+    {
+      "seed": 74222,
+      "arm": "withheld",
+      "broad": true,
+      "counts": {
+        "pre-limit-exact": 302,
+        "checked-current-candidate": 776
+      },
+      "additional": [],
+      "scopes": [
+        {
+          "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+          "actualIndividualObservedIdentities": 38,
+          "baseline": {
+            "first-near-observation": 23,
+            "identity-change": 5291,
+            "retained": 38,
+            "saturated": false
+          },
+          "consolidated": {
+            "first-near-observation": 23,
+            "identity-change": 5291,
+            "retained": 38,
+            "saturated": false,
+            "archiveSetBits": 0,
+            "archiveFill": 0,
+            "archiveBytes": 4096
+          }
+        },
+        {
+          "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+          "actualIndividualObservedIdentities": 40,
+          "baseline": {
+            "first-near-observation": 21,
+            "identity-change": 5103,
+            "retained": 40,
+            "saturated": false
+          },
+          "consolidated": {
+            "first-near-observation": 21,
+            "identity-change": 5103,
+            "retained": 40,
+            "saturated": false,
+            "archiveSetBits": 0,
+            "archiveFill": 0,
+            "archiveBytes": 4096
+          }
+        }
+      ]
+    }
+  ]
+}
