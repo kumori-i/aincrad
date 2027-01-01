@@ -329,4 +329,13 @@ for i in 0 1 2 3;do
    cmp appraisal-choice-results.json "$integrated/partial/site0-appraisal-choice-results.json"
    cmp fresh-social-validation-results.json "$integrated/partial/site0-social-validation-results.json"
  fi
+ if [ "$i" -eq 1 ];then
+   cmp integrated-fresh-results.json "$integrated/partial/site1-integrated-results.json"
+   cmp appraisal-choice-results.json "$integrated/partial/site1-appraisal-choice-results.json"
+   cmp fresh-social-validation-results.json "$integrated/partial/site1-social-validation-results.json"
+ fi
 done
+cp "$integrated/"{select-fresh-causal.mjs,audit-selected-causal.mjs,selected-freeze.sha256} .
+cp "$integrated/integrated-selected-run.mjs" fresh/
+sha256sum -c selected-freeze.sha256
+node select-fresh-causal.mjs

@@ -1,0 +1,109 @@
+{
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "menus": 296,
+        "recent:predictionSurprise": 168,
+        "no-existing-alternative:predictionSurprise": 161,
+        "recent:bodilyRelief": 108,
+        "no-existing-alternative:bodilyRelief": 102,
+        "existing-proposal": 10,
+        "proposal-with:predictionSurprise": 7,
+        "proposal-with:bodilyRelief": 6,
+        "recent:controlDiscrepancy": 6,
+        "no-existing-alternative:controlDiscrepancy": 6,
+        "coeligible-different-indices": 1
+      },
+      "eligible": [
+        {
+          "actor": "aster",
+          "t": 40619,
+          "base": {
+            "type": "grasp",
+            "targetId": "object:255"
+          },
+          "signals": {
+            "predictionSurprise": 0.00027838491258833016,
+            "controlDiscrepancy": 0.010186101673079845,
+            "bodilyRelief": 0.030944162546220524,
+            "bodilyConcern": 0
+          },
+          "recent": [],
+          "candidates": [
+            {
+              "module": "lifetime",
+              "kind": "detach-reuse",
+              "index": 4
+            },
+            {
+              "module": "attention",
+              "kind": "attention",
+              "index": 5
+            }
+          ],
+          "choices": [
+            {
+              "index": 4,
+              "action": {
+                "type": "pull",
+                "targetId": "object:255"
+              },
+              "score": 8.892659188248217
+            },
+            {
+              "index": 5,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:256"
+              },
+              "score": 8.025582592003047
+            }
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "proposal": "detach-reuse"
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "counts": {
+        "menus": 432,
+        "recent:predictionSurprise": 391,
+        "no-existing-alternative:predictionSurprise": 371,
+        "existing-proposal": 22,
+        "proposal-with:predictionSurprise": 20,
+        "recent:bodilyRelief": 262,
+        "no-existing-alternative:bodilyRelief": 251,
+        "proposal-with:bodilyRelief": 11,
+        "recent:controlDiscrepancy": 2,
+        "no-existing-alternative:controlDiscrepancy": 2
+      },
+      "eligible": []
+    },
+    {
+      "i": 2,
+      "status": "pending"
+    },
+    {
+      "i": 3,
+      "status": "pending"
+    }
+  ],
+  "checks": 1456
+}

@@ -1,0 +1,310 @@
+{
+  "sites": [
+    {
+      "i": 0,
+      "status": "observed",
+      "seconds": 900,
+      "decisions": 440,
+      "contacts": 160,
+      "counts": {
+        "physical:unknown": 89,
+        "physical:observed-nondetachment": 42,
+        "physical:material-detached": 16,
+        "physical:custody-acquired": 13,
+        "body:sustained": 17,
+        "body:water relief": 23,
+        "appraisal:predictionSurprise": 71,
+        "appraisal:bodilyRelief": 23,
+        "appraisal:controlDiscrepancy": 6,
+        "expression-abstain": 17
+      },
+      "scores": {
+        "recent": {
+          "n": 71,
+          "brier": 0.1391099908492855
+        },
+        "archive": {
+          "n": 71,
+          "brier": 0.1391099908492855
+        }
+      },
+      "proposalCounts": {
+        "custody-reuse": 5,
+        "predictive-curiosity": 3,
+        "detach-reuse": 1,
+        "attention": 1
+      },
+      "firstProposals": {
+        "custody-reuse": {
+          "actor": "mira",
+          "t": 6966,
+          "base": {
+            "type": "strike",
+            "targetId": "object:727"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:727"
+          }
+        },
+        "predictive-curiosity": {
+          "actor": "mira",
+          "t": 7456,
+          "base": {
+            "type": "pull",
+            "targetId": "object:727"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:727"
+          }
+        },
+        "detach-reuse": {
+          "actor": "aster",
+          "t": 40619,
+          "base": {
+            "type": "grasp",
+            "targetId": "object:255"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:255"
+          }
+        },
+        "attention": {
+          "actor": "aster",
+          "t": 42978,
+          "base": {
+            "type": "pull",
+            "targetId": "object:738"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:737"
+          }
+        }
+      },
+      "agencyOffers": 0,
+      "radialLearned": 56,
+      "radialFull": 10,
+      "radialPrefix": 80,
+      "socialPredictions": 3,
+      "archiveStats": {
+        "aster": {
+          "recent": 37,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0
+        },
+        "mira": {
+          "recent": 34,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0
+        }
+      },
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": 18483.341982028982,
+            "y": -158.88582233079651
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "walking",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "position": {
+            "x": 18744.83327227299,
+            "y": 171.39925829395108
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "status": "observed",
+      "seconds": 900,
+      "decisions": 523,
+      "contacts": 259,
+      "counts": {
+        "physical:unknown": 83,
+        "physical:observed-nondetachment": 113,
+        "physical:material-detached": 26,
+        "physical:custody-acquired": 37,
+        "body:sustained": 23,
+        "body:water relief": 33,
+        "appraisal:predictionSurprise": 176,
+        "appraisal:bodilyRelief": 34,
+        "appraisal:controlDiscrepancy": 4,
+        "archive-influence": 44,
+        "expression-abstain": 23,
+        "social-observed-custody": 2
+      },
+      "scores": {
+        "recent": {
+          "n": 176,
+          "brier": 0.07282457999189192
+        },
+        "archive": {
+          "n": 176,
+          "brier": 0.07152294061874988
+        }
+      },
+      "proposalCounts": {
+        "detach-reuse": 5,
+        "predictive-curiosity": 12,
+        "custody-reuse": 5
+      },
+      "firstProposals": {
+        "detach-reuse": {
+          "actor": "aster",
+          "t": 4872,
+          "base": {
+            "type": "grasp",
+            "targetId": "object:612"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:612"
+          }
+        },
+        "predictive-curiosity": {
+          "actor": "mira",
+          "t": 8291,
+          "base": {
+            "type": "strike",
+            "targetId": "object:724"
+          },
+          "offer": {
+            "type": "pull",
+            "targetId": "object:724"
+          }
+        },
+        "custody-reuse": {
+          "actor": "mira",
+          "t": 9500,
+          "base": {
+            "type": "strike",
+            "targetId": "object:728"
+          },
+          "offer": {
+            "type": "grasp",
+            "targetId": "object:728"
+          }
+        }
+      },
+      "agencyOffers": 0,
+      "radialLearned": 135,
+      "radialFull": 16,
+      "radialPrefix": 154,
+      "socialPredictions": 14,
+      "archiveStats": {
+        "aster": {
+          "recent": 64,
+          "archived": 24,
+          "evictions": 24,
+          "overwrites": 0,
+          "dropped": 0
+        },
+        "mira": {
+          "recent": 64,
+          "archived": 15,
+          "evictions": 15,
+          "overwrites": 0,
+          "dropped": 0
+        }
+      },
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": -6240.079616065558,
+            "y": 7042.539203675549
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": -5279.999798933286,
+            "y": 6877.517973836628
+          }
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "status": "pending"
+    },
+    {
+      "i": 3,
+      "status": "pending"
+    }
+  ],
+  "checks": 628
+}
