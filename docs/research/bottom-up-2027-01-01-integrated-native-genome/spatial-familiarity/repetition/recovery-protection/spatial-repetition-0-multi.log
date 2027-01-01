@@ -1,0 +1,63 @@
+admission-withheld 60 sim seconds
+admission-withheld 120 sim seconds
+admission-withheld 180 sim seconds
+admission-withheld 240 sim seconds
+admission-withheld 300 sim seconds
+admission-withheld 360 sim seconds
+admission-withheld 420 sim seconds
+admission-withheld 480 sim seconds
+admission-withheld 540 sim seconds
+admission-withheld 600 sim seconds
+admission-withheld 660 sim seconds
+admission-withheld 720 sim seconds
+admission-withheld 780 sim seconds
+admission-withheld 840 sim seconds
+admission-withheld 900 sim seconds
+admission-withheld 960 sim seconds
+admission-withheld 1020 sim seconds
+admission-withheld 1080 sim seconds
+admission-withheld 1140 sim seconds
+admission-withheld 1200 sim seconds
+admission-withheld 1260 sim seconds
+admission-withheld 1320 sim seconds
+admission-withheld 1380 sim seconds
+admission-withheld 1440 sim seconds
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   duration: 0.75,
+    target: {
++     x: 17839.999932676837,
++     y: -240.0415445183004
+-     x: 17520,
+-     y: -480
+    },
+    type: 'move'
+  }
+
+    at Object.decision (file:///workspace/scratch/9460752329be/recovered-v71-verified/spatial-repetition-v1/fresh/spatial-repetition-run.mjs:309:101)
+    at NpcController.tickDiscovery (file:///workspace/scratch/9460752329be/recovered-v71-verified/spatial-repetition-v1/fresh/source/src/controller.js:294:1596)
+    at NpcController.tick (file:///workspace/scratch/9460752329be/recovered-v71-verified/spatial-repetition-v1/fresh/source/src/controller.js:222:42)
+    at PopulationRuntime.tick (file:///workspace/scratch/9460752329be/recovered-v71-verified/spatial-repetition-v1/fresh/source/src/population.js:113:32)
+    at file:///workspace/scratch/9460752329be/recovered-v71-verified/spatial-repetition-v1/fresh/spatial-repetition-run.mjs:370:34
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    type: 'move',
+    target: { x: 17839.999932676837, y: -240.0415445183004 },
+    duration: 0.75
+  },
+  expected: { type: 'move', target: { x: 17520, y: -480 } },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

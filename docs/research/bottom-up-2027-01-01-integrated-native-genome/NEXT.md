@@ -1485,3 +1485,12 @@ all 128 tested retired reentries withheld; 4,111 checks. Conservative
 75% filter fill stop after 11,489 presented identities in capacity
 fixture; not infinite memory or actual native learning. Frozen full
 broad-frame replay audit next; no policy activation.
+
+## Jan1 18:27 UTC: actual native recovery boundary correction
+Original long 74219 multi/single aborted at ~1440s: ordinary final
+move wrapped into existing actual motor-failure retrace, so strict
+receipt capture refused false trial. Frozen logs, stricter host-only
+read-only check for pending native recovery protects new spatial
+curiosity before ranking; unchanged native wrap/body/physics. Corrected
+fresh matched 74219 triplet running; 74220 original variant finishing
+separately. See spatial-familiarity/repetition/recovery-protection.

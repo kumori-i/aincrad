@@ -1,0 +1,58 @@
+--- a/src/movement-recovery.js
++++ b/src/movement-recovery.js
+@@ -69,20 +69,24 @@
+   pending.set(npc,{event,scene:npc.scene,epoch:npc.epoch,at:npc.elapsed,origin:copy(npc.position),target:copy(target)});
+ }
+ 
+-function eligible(npc){
++function eligible(npc,prune=true){
+   const entry=pending.get(npc);
+   if(!entry)return null;
+   const cell=rememberedCells(npc)[tileKey(entry.target)];
+   if(entry.scene!==npc.scene||entry.epoch!==npc.epoch||npc.elapsed<entry.at||npc.elapsed-entry.at>5||
+     distance(entry.origin,npc.position)>3||!npc.memory.experience.includes(entry.event)||
+     !recoverySafe(npc)||!cell?.walkable||cell.observedAt>npc.elapsed||npc.elapsed-cell.observedAt>2||
+-    !actorLineOfSight(npc,npc.position,entry.target)){pending.delete(npc);return null;}
++    !actorLineOfSight(npc,npc.position,entry.target)){if(prune)pending.delete(npc);return null;}
+   return entry;
+ }
+ 
+ /** A supplied, uncertain retracing heuristic, only after actual motor failure.
+  * It substitutes one short attempt for a newly selected ordinary walk, never
+  * for an interaction, voluntary pause, swimming, climbing, or safety choice. */
++// Observer-only guard: query existing native retreat eligibility without
++// pruning or consuming a pending movement-recovery record.
++export function hasPendingRecoveryRoute(npc){return !!eligible(npc,false);}
++
+ export function recoveryChoice(npc,action,need){
+   if(action?.type!=='move'||need==='safety')return null;
+   const entry=eligible(npc);
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -20,7 +20,7 @@
+ import { experiencedFoodSourceCaution } from './food-source-caution.js';
+ import { witnessedMaterialCompletion } from './discovery-completion.js';
+ import { ingestVisualSamples } from './visual-group-memory.js';
+-import { recoveryChoice } from './movement-recovery.js';
++import { recoveryChoice,hasPendingRecoveryRoute } from './movement-recovery.js';
+ import { parseHumanHint } from './human-hints.js';
+ import { recordHandlingOutcome, handlingExperiment, handlingInquiries, HANDLING_QUESTION } from './handling-inquiry.js';
+ import { observationalInquiries, observationalExperiment, priorAdverseSource } from './observational-learning.js';
+@@ -804,13 +804,14 @@
+         result.push({id:c.id,position:{...c.position},option:option?structuredClone(option):null,
+           direct:!!(option&&distance(option.target,c.position)<=DISCOVERY_RULES.reach),alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target?.x===option.target.x&&z.action.target?.y===option.target.y))});
+       }
+-      const proposal=observeSpatialOptional({phase:'routes',result,selected:structuredClone(selected.action),
++      const recoveryProtected=hasPendingRecoveryRoute(npc);
++      const proposal=observeSpatialOptional({phase:'routes',result,selected:structuredClone(selected.action),recoveryProtected,
+         base:{action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},
+-        protected:selected!==choices[0]||selected===sequence||selected===freeHand,rngUnchanged:npc.rng===before});
++        protected:recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand,rngUnchanged:npc.rng===before});
+       // A non-authoritative novelty proposal can be accepted only as an
+       // exact native observed-map route after prior ranks and care. The
+       // compiled ordinary scorer remains the baseline; no RNG changes.
+-      if(proposal?.reason==='eligible'&&proposal.authority===false&&selected===choices[0]&&selected!==sequence&&selected!==freeHand&&
++      if(!recoveryProtected&&proposal?.reason==='eligible'&&proposal.authority===false&&selected===choices[0]&&selected!==sequence&&selected!==freeHand&&
+          Number.isFinite(proposal.choice?.score)&&proposal.choice.score>selected.score&&
+          result.some(r=>r.id===proposal.choice.id&&!r.alreadyOffered&&r.option?.type==='move'&&distance(r.option.target,r.position)<=40&&
+            r.option.target.x===proposal.choice.action?.target?.x&&r.option.target.y===proposal.choice.action?.target?.y)){

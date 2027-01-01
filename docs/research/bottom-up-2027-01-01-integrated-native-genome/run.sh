@@ -2452,6 +2452,19 @@ node --check audit-spatial-repetition.mjs
 node --check audit-ambient-axis-transfer.mjs
 cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
 cmp spatial-novelty-arbitration.mjs "$repo/dna/experimental/spatial-novelty-arbitration.mjs"
+recoveryProtection="$spatialRepetition/recovery-protection"
+mkdir -p "$lab/spatial-repetition-recovery-v2/fresh"
+cd "$lab/spatial-repetition-recovery-v2/fresh"
+cp "$lab/spatial-repetition-v1/fresh/"*.mjs "$lab/spatial-repetition-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/spatial-repetition-v1/fresh/source" source
+cp "$recoveryProtection/"*.mjs "$recoveryProtection/"*.sha256 "$recoveryProtection/spatial-recovery-protection.patch" .
+sha256sum -c spatial-repetition-v2-freeze.sha256
+sha256sum -c spatial-repetition-v2-audit-freeze.sha256
+(cd "$recoveryProtection";sha256sum -c original-failure-logs.sha256)
+(cd source;patch -p1 < ../spatial-recovery-protection.patch)
+node --check source/src/movement-recovery.js
+node --check source/src/discovery.js
+node --check spatial-repetition-v2-run.mjs
 genericSpatial="$spatialFamiliarity/generic-visual-holdout"
 mkdir -p "$lab/generic-spatial-panel"
 cd "$lab/generic-spatial-panel"
