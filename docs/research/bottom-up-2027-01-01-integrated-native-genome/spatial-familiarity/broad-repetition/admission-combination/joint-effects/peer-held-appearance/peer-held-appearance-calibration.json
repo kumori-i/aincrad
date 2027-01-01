@@ -1,0 +1,46 @@
+{
+  "checks": 6,
+  "authority": false,
+  "meaning": "observed appearance of new item in peer grip, not own production or identified source/motor",
+  "out": [
+    {
+      "seed": 74221,
+      "arm": "multi",
+      "seconds": 360.00000000000125,
+      "reasons": {
+        "possible-own-contact": 1703,
+        "no-unique-empty-to-held": 942,
+        "new-visible-peer-held-item": 1,
+        "unobserved-or-moving": 232
+      },
+      "events": [
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 810,
+          "t": 825,
+          "at": 13.750000000000263,
+          "target": "object:729",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        }
+      ],
+      "distinctObservedItems": 1,
+      "notPreviouslyInCapturedFrames": 1
+    }
+  ]
+}

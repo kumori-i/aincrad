@@ -1,0 +1,20 @@
+{
+  "checks": 2,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74221,
+      "arm": "multi",
+      "observed": 1,
+      "reasons": {
+        "no-novel-native-inspection": 5,
+        "base-not-visible": 8,
+        "preserve-own-known-base": 1,
+        "no-optional-native-contact": 3,
+        "preserve-priority": 1
+      },
+      "distinctOffers": 0,
+      "offers": []
+    }
+  ]
+}

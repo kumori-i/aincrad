@@ -20,7 +20,9 @@ export function attestCustodyConsequence(actor,c,{coarseOutput=true}={}){
   effect=CUSTODY_EFFECTS[0];provenance='strict-detachment-and-new-visible-custody';output=newOwned.output.id;
  }else if(coarseOutput&&newOwned.ok){
   effect=CUSTODY_EFFECTS[0];provenance='separate-new-visible-custody';output=newOwned.output.id;
- }else if(strict.ok&&['observed-nondetachment','material-detached'].includes(strict.effect)&&same(before,after)){
+ }else if(strict.ok&&same(before,after)&&(
+   strict.effect==='observed-nondetachment'&&v.r.materialId===undefined&&v.r.resultObjectId===undefined||
+   strict.effect==='material-detached'&&v.r.code==='piece_displaced'&&v.r.materialId===undefined&&id(v.r.resultObjectId))){
   // A physically detached but loose item is NOT a custody gain. It may
   // still be useful and remains a positive distinct physical-effect fact.
   effect=CUSTODY_EFFECTS[1];provenance='strict-paid-unchanged-own-custody';

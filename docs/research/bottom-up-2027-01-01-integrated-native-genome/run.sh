@@ -2761,6 +2761,39 @@ node test-peer-new-held-appearance.mjs
 node --check native-own-custody-consequence.mjs
 node --check audit-custody-consequence.mjs
 node --check audit-joint-fresh-followthrough.mjs
+cd "$lab/joint-admission-v1/fresh"
+(cd "$custodyConsequence";sha256sum -c calibration-results.sha256)
+(cd "$portableJoint";sha256sum -c calibration-results.sha256)
+(cd "$peerHeldAppearance";sha256sum -c calibration-results.sha256)
+replay node test-native-custody-consequence.mjs generic-spatial-joint-admission-multi-0.json
+replay node audit-custody-consequence.mjs custody-consequence-calibration.json generic-spatial-joint-admission-multi-0.json
+replay bash -c 'gzip -dc "$1" | cmp - "$2"' _ "$custodyConsequence/custody-consequence-calibration.json.gz" custody-consequence-calibration.json
+replay node audit-portable-joint-parity.mjs portable-joint-calibration.json generic-spatial-joint-admission-multi-0.json
+replay cmp portable-joint-calibration.json "$portableJoint/portable-joint-calibration.json"
+replay node audit-peer-new-held-appearance.mjs peer-held-appearance-calibration.json generic-spatial-joint-admission-multi-0.json
+replay cmp peer-held-appearance-calibration.json "$peerHeldAppearance/peer-held-appearance-calibration.json"
+replay node audit-peer-held-attention.mjs peer-held-attention-calibration.json peer-held-appearance-calibration.json generic-spatial-joint-admission-multi-0.json
+replay cmp peer-held-attention-calibration.json "$peerHeldAppearance/peer-held-attention-calibration.json"
+plannedApproach="$spatialFamiliarity/inquiry-regulation/planned-approach"
+mkdir -p "$lab/planned-approach"
+cd "$lab/planned-approach"
+cp "$plannedApproach/"*.mjs .
+(cd "$plannedApproach";sha256sum -c planned-approach-freeze.sha256;sha256sum -c results.sha256)
+node test-own-planned-approach-memory.mjs
+node audit-planned-approach-history.mjs planned-approach-history.json "$spatialFamiliarity/inquiry-regulation/route-witness/paid-route-witness-result.json"
+cmp planned-approach-history.json "$plannedApproach/planned-approach-history.json"
+freshRoute="$plannedApproach/fresh-native"
+mkdir -p "$lab/fresh-route-witness-v1/fresh"
+cd "$lab/fresh-route-witness-v1/fresh"
+cp "$lab/joint-fresh-v1/fresh/"*.mjs "$lab/joint-fresh-v1/fresh/joint-fresh-panel.json" .
+cp -aL "$lab/joint-fresh-v1/fresh/source" source
+cp "$freshRoute/"*.mjs "$plannedApproach/"{own-planned-approach-memory.mjs,audit-planned-approach-history.mjs} .
+(cd "$freshRoute";sha256sum -c fresh-route-witness-freeze.sha256)
+cp "$spatialFamiliarity/inquiry-regulation/route-witness/research-paid-movement.js" source/src/
+(cd source;patch -p1 < "$spatialFamiliarity/inquiry-regulation/paid-movement-observer.patch")
+node --check fresh-route-witness-run.mjs
+node --check audit-fresh-paid-movement.mjs
+node --check audit-fresh-route-witness.mjs
 cd "$lab/broad-repetition-v1/fresh"
 inquiryRegulation="$spatialFamiliarity/inquiry-regulation"
 mkdir -p "$lab/inquiry-regulation-v1/fresh"

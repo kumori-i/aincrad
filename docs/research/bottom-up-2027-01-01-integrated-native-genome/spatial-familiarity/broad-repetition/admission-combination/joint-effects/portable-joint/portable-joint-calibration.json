@@ -1,0 +1,63 @@
+{
+  "checks": 244,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74221,
+      "arm": "calibration",
+      "seconds": 360.00000000000125,
+      "evaluated": 3,
+      "reasons": {
+        "eligible": 2,
+        "no-consistent-prior-nondetachment": 1
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 8878,
+          "at": 147.96666666667656,
+          "actual": {
+            "type": "pull",
+            "targetId": "object:313"
+          },
+          "candidate": {
+            "type": "pull",
+            "targetId": "object:313"
+          },
+          "reason": "eligible",
+          "actualJointGate": true,
+          "activate": true
+        },
+        {
+          "actor": "aster",
+          "t": 10396,
+          "at": 173.2666666666967,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:657"
+          },
+          "candidate": {
+            "type": "pull",
+            "targetId": "object:657"
+          },
+          "reason": "eligible",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 14176,
+          "at": 236.26666666674683,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:737"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        }
+      ]
+    }
+  ]
+}
