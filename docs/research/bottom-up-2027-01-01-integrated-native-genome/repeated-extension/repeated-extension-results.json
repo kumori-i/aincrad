@@ -1,0 +1,1292 @@
+{
+  "checks": 127,
+  "results": [
+    {
+      "i": 0,
+      "status": "observed",
+      "counts": {
+        "physical:unknown": 126,
+        "physical:observed-nondetachment": 92,
+        "physical:material-detached": 37,
+        "physical:custody-acquired": 26,
+        "decision:inspect_object": 119,
+        "decision:catch": 31,
+        "decision:grasp": 54,
+        "decision:pull": 64,
+        "decision:strike": 74,
+        "decision:sample": 114,
+        "decision:move": 99,
+        "decision:release": 29,
+        "decision:fill_flask": 5,
+        "decision:drink": 9,
+        "decision:rest": 12,
+        "decision:swim": 1,
+        "body:sustained": 72,
+        "body:water relief": 77
+      },
+      "linked": 88,
+      "unlinked": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 90,
+          "feedback": "feedback:7",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 90,
+          "feedback": "feedback:8",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 131,
+          "feedback": "feedback:10",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 131,
+          "feedback": "feedback:11",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 172,
+          "feedback": "feedback:19",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 174,
+          "feedback": "feedback:20",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 172,
+          "feedback": "feedback:21",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 176,
+          "feedback": "feedback:22",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 174,
+          "feedback": "feedback:23",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 178,
+          "feedback": "feedback:24",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 176,
+          "feedback": "feedback:25",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 88,
+          "second": 178,
+          "feedback": "feedback:27",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 190,
+          "feedback": "feedback:28",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 190,
+          "feedback": "feedback:31",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 32,
+          "second": 46,
+          "feedback": "feedback:33",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 241,
+          "feedback": "feedback:34",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 241,
+          "feedback": "feedback:36",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 286,
+          "feedback": "feedback:41",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 289,
+          "feedback": "feedback:43",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 286,
+          "feedback": "feedback:44",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 291,
+          "feedback": "feedback:45",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 289,
+          "feedback": "feedback:46",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 293,
+          "feedback": "feedback:47",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 291,
+          "feedback": "feedback:48",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 184,
+          "second": 293,
+          "feedback": "feedback:49",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 297,
+          "second": 299,
+          "feedback": "feedback:50",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 297,
+          "second": 299,
+          "feedback": "feedback:53",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 297,
+          "second": 349,
+          "feedback": "feedback:58",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 297,
+          "second": 349,
+          "feedback": "feedback:60",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 214,
+          "second": 229,
+          "feedback": "feedback:68",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 420,
+          "second": 458,
+          "feedback": "feedback:69",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 450,
+          "second": 452,
+          "feedback": "feedback:71",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 420,
+          "second": 458,
+          "feedback": "feedback:72",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 450,
+          "second": 454,
+          "feedback": "feedback:73",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 450,
+          "second": 452,
+          "feedback": "feedback:74",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 450,
+          "second": 456,
+          "feedback": "feedback:76",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 450,
+          "second": 454,
+          "feedback": "feedback:77",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 450,
+          "second": 456,
+          "feedback": "feedback:78",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 263,
+          "second": 265,
+          "feedback": "feedback:79",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 311,
+          "second": 316,
+          "feedback": "feedback:83",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 502,
+          "feedback": "feedback:86",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 502,
+          "feedback": "feedback:87",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 536,
+          "second": 538,
+          "feedback": "feedback:91",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 536,
+          "second": 538,
+          "feedback": "feedback:93",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 546,
+          "second": 548,
+          "feedback": "feedback:94",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 550,
+          "feedback": "feedback:95",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 546,
+          "second": 548,
+          "feedback": "feedback:97",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 550,
+          "feedback": "feedback:99",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 546,
+          "second": 590,
+          "feedback": "feedback:103",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 593,
+          "feedback": "feedback:104",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 546,
+          "second": 590,
+          "feedback": "feedback:105",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 596,
+          "feedback": "feedback:106",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 593,
+          "feedback": "feedback:107",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 598,
+          "feedback": "feedback:108",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 596,
+          "feedback": "feedback:109",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 600,
+          "feedback": "feedback:110",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 598,
+          "feedback": "feedback:111",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 500,
+          "second": 600,
+          "feedback": "feedback:112",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 420,
+          "second": 492,
+          "feedback": "feedback:113",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 536,
+          "second": 569,
+          "feedback": "feedback:122",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "first": 512,
+          "second": 514,
+          "feedback": "feedback:123",
+          "proof": true,
+          "sample": true,
+          "retainedFeedback": false
+        }
+      ],
+      "transfers": [],
+      "physicalTransfers": [
+        {
+          "actor": "mira",
+          "target": "object:631",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 26,
+          "at": 37.59999999999915,
+          "pastSources": [
+            "object:632"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:163",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 78,
+          "at": 104.71666666666201,
+          "pastSources": [
+            "object:632",
+            "object:631"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 92,
+          "at": 123.18333333332762,
+          "pastSources": [
+            "object:723"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:724",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 98,
+          "at": 131.04999999999643,
+          "pastSources": [
+            "object:726"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:633",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 100,
+          "at": 134.3166666666657,
+          "pastSources": [
+            "object:632"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:163",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 156,
+          "at": 202.9000000000536,
+          "pastSources": [
+            "object:632",
+            "object:633"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:633",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 162,
+          "at": 210.1333333333927,
+          "pastSources": [
+            "object:632",
+            "object:631",
+            "object:163"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:734",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 176,
+          "at": 225.23333333340472,
+          "pastSources": [
+            "object:726",
+            "object:724"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:629",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 202,
+          "at": 263.6166666667556,
+          "pastSources": [
+            "object:632",
+            "object:633",
+            "object:163"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:631",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 214,
+          "at": 275.4000000000782,
+          "pastSources": [
+            "object:632",
+            "object:633",
+            "object:163",
+            "object:629"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:729",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 263,
+          "at": 318.500000000039,
+          "pastSources": [
+            "object:723",
+            "object:725"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:731",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 278,
+          "at": 334.5500000000244,
+          "pastSources": [
+            "object:723",
+            "object:725",
+            "object:729"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:738",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 273,
+          "at": 338.48333333335415,
+          "pastSources": [
+            "object:726",
+            "object:724",
+            "object:734"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 280,
+          "at": 345.43333333334783,
+          "pastSources": [
+            "object:726",
+            "object:724",
+            "object:734",
+            "object:738"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:733",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 311,
+          "at": 388.4166666666421,
+          "pastSources": [
+            "object:723",
+            "object:725",
+            "object:729",
+            "object:731"
+          ]
+        },
+        {
+          "actor": "mira",
+          "target": "object:742",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 370,
+          "at": 458.78333333324474,
+          "pastSources": [
+            "object:726",
+            "object:724",
+            "object:734",
+            "object:738",
+            "object:725"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:747",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 437,
+          "at": 510.9666666665306,
+          "pastSources": [
+            "object:746"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:740",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 450,
+          "at": 527.3666666665157,
+          "pastSources": [
+            "object:728"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:748",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 512,
+          "at": 662.216666666393,
+          "pastSources": [
+            "object:723",
+            "object:725",
+            "object:729",
+            "object:731",
+            "object:733"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:173",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 587,
+          "at": 756.7666666663071,
+          "pastSources": [
+            "object:632",
+            "object:633",
+            "object:163",
+            "object:629",
+            "object:631"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:635",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "effect": "material-detached",
+          "event": 633,
+          "at": 812.4666666662564,
+          "pastSources": [
+            "object:634"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:757",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 741,
+          "at": 986.7833333327645,
+          "pastSources": [
+            "object:728",
+            "object:740"
+          ]
+        },
+        {
+          "actor": "aster",
+          "target": "object:754",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "effect": "custody-acquired",
+          "event": 783,
+          "at": 1125.1666666659721,
+          "pastSources": [
+            "object:746",
+            "object:747"
+          ]
+        }
+      ],
+      "gates": [],
+      "actorStats": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "finalExperiments": 168,
+          "finalTechniques": [
+            {
+              "id": "technique:aster:88",
+              "sourceId": "object:634",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                210,
+                211,
+                228,
+                229,
+                230,
+                231,
+                232,
+                246,
+                247,
+                248,
+                249,
+                252,
+                253,
+                305,
+                306,
+                318
+              ],
+              "at": 292.91666666672893,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 3,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:219",
+              "sourceId": "object:164",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                206,
+                207,
+                221,
+                250,
+                251,
+                276,
+                277,
+                261,
+                303,
+                304,
+                292
+              ],
+              "at": 730.4999999996643,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 5,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:264",
+              "sourceId": "object:635",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                257,
+                265,
+                271,
+                272,
+                273,
+                274,
+                278,
+                279,
+                299,
+                311,
+                312,
+                313,
+                314,
+                315,
+                316,
+                319
+              ],
+              "at": 973.8833333327763,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 8,
+              "failures": 0
+            },
+            {
+              "id": "technique:aster:293",
+              "sourceId": "object:757",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                270,
+                275,
+                294,
+                295,
+                296,
+                297
+              ],
+              "at": 1146.8166666659524,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 5,
+              "failures": 0
+            }
+          ],
+          "finalArchive": {
+            "recent": 64,
+            "archived": 21,
+            "evictions": 22,
+            "overwrites": 1,
+            "dropped": 0
+          },
+          "distinctObservedCues": 7,
+          "sustainedByCue": {
+            "[\"[\\\"low tangled stems\\\",\\\"green and purple\\\",\\\"prickly stems\\\"]\",\"pull\"]": [
+              "object:164"
+            ],
+            "[\"[\\\"branching trunk with a leafy crown\\\",\\\"brown and green\\\",\\\"rough bark\\\"]\",\"pull\"]": [
+              "object:634",
+              "object:635"
+            ],
+            "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"grasp\"]": [
+              "object:757"
+            ]
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "finalExperiments": 168,
+          "finalTechniques": [
+            {
+              "id": "technique:mira:44",
+              "sourceId": "object:164",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                32,
+                51,
+                52,
+                88,
+                89,
+                46,
+                64,
+                116,
+                117,
+                150,
+                151,
+                99,
+                132,
+                163,
+                168,
+                169
+              ],
+              "at": 141.91666666667174,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 9,
+              "failures": 0
+            },
+            {
+              "id": "technique:mira:70",
+              "sourceId": "object:730",
+              "steps": [
+                {
+                  "type": "grasp",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                49,
+                54,
+                72,
+                83,
+                84,
+                85,
+                86
+              ],
+              "at": 216.1166666667308,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 6,
+              "failures": 0
+            },
+            {
+              "id": "technique:mira:157",
+              "sourceId": "object:635",
+              "steps": [
+                {
+                  "type": "pull",
+                  "targetId": "$source"
+                },
+                {
+                  "type": "sample",
+                  "targetId": "$material"
+                }
+              ],
+              "evidence": [
+                137,
+                140,
+                158,
+                164,
+                165,
+                166,
+                167,
+                170,
+                171
+              ],
+              "at": 489.1833333332171,
+              "effect": "sustained",
+              "confidence": "supported",
+              "successes": 7,
+              "failures": 0
+            }
+          ],
+          "finalArchive": {
+            "recent": 58,
+            "archived": 0,
+            "evictions": 0,
+            "overwrites": 0,
+            "dropped": 0
+          },
+          "distinctObservedCues": 7,
+          "sustainedByCue": {
+            "[\"[\\\"low tangled stems\\\",\\\"green and purple\\\",\\\"prickly stems\\\"]\",\"pull\"]": [
+              "object:164"
+            ],
+            "[\"[\\\"round\\\",\\\"red-green\\\",\\\"smooth\\\"]\",\"grasp\"]": [
+              "object:730"
+            ],
+            "[\"[\\\"branching trunk with a leafy crown\\\",\\\"brown and green\\\",\\\"rough bark\\\"]\",\"pull\"]": [
+              "object:635"
+            ]
+          }
+        }
+      ],
+      "final": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "position": {
+            "x": 7906.665238391889,
+            "y": -1733.7463365698059
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "peckish",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "resting",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "epoch": 0,
+          "lifecycle": "AWAKE",
+          "position": {
+            "x": 6996.10232934696,
+            "y": -1590.7458070956257
+          }
+        }
+      ]
+    }
+  ]
+}

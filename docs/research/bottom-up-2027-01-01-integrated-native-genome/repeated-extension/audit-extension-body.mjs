@@ -1,5 +1,5 @@
 import fs from 'node:fs';import a from 'node:assert/strict';import {attest} from './fresh/native-prediction-port.mjs';import {cue} from './fresh/peer-cue.mjs';
-const read=p=>JSON.parse(fs.readFileSync(p)),panel=read('repeated-panel.json'),inc=(o,k)=>o[k]=(o[k]??0)+1,key=x=>JSON.stringify(x),results=[];let checks=0;
+const read=p=>JSON.parse(fs.readFileSync(p)),panel=read('fresh/repeated-panel.json'),inc=(o,k)=>o[k]=(o[k]??0)+1,key=x=>JSON.stringify(x),results=[];let checks=0;
 for(let i=0;i<1;i++){
  const path='fresh/repeated-extension-'+i+'.json';if(!fs.existsSync(path)){results.push({i,status:'pending'});continue;}
  const j=read(path),counts={},forms=new Map(),actorStats=[],links=[],unlinked=[],transfers=[],physicalTransfers=[],gates=[];

@@ -895,7 +895,15 @@ ln -s ../../native-mixed-opportunity/fresh/source fresh/source
 cp "$repeatedExtension/"{PROTOCOL.md,audit-extension-body.mjs,audit-extension-prefix.mjs,freeze.sha256} .
 cp "$repeatedExtension/repeated-extension-run.mjs" fresh/
 sha256sum -c freeze.sha256
-# Separate fixed 1440s extension pending.
+(cd fresh;replay node repeated-extension-run.mjs 0 admission-withheld repeated 1440 shadow)
+replay node audit-extension-prefix.mjs
+replay cmp extension-prefix-results.json "$repeatedExtension/extension-prefix-results.json"
+replay node audit-extension-body.mjs
+replay cmp repeated-extension-results.json "$repeatedExtension/repeated-extension-results.json"
+cp "$repeatedExtension/"{audit-extension-body-original.mjs,audit-temporal-bridge.mjs,bridge-freeze.sha256} .
+sha256sum -c bridge-freeze.sha256
+replay node audit-temporal-bridge.mjs
+replay cmp temporal-bridge-results.json "$repeatedExtension/temporal-bridge-results.json"
 
 lineage="$integrated/material-lineage"
 mkdir "$lab/native-material-lineage"

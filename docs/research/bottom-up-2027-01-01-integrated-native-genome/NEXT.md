@@ -188,8 +188,15 @@ raw parity hashes and all then-new portable module guards. New
     and later own paid acquisition from a different source appearance.
     Live matched test frozen in composition-live; not yet causal.
 
-**Next**: the extended ordinary
-source life is frozen separately. No learned food label.
+33. [Extended ordinary repeated-source life](repeated-extension/RESULT.md)
+    reproduced all 26 prefix fields. Aster's initially pending sample
+    from another matching tree gave actual hunger/energy relief at
+    973.8833s, with six sustained and six water receipts overall.
+    13 earlier prior-source receipts revalidated from exact prefix.
+    Temporal transfer, no causal choice claim.
+
+**Next**: test the separately frozen composition gate in the actual native
+world. No learned food label.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 
