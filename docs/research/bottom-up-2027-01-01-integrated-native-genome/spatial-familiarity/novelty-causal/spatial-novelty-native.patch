@@ -1,0 +1,33 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -788,7 +788,6 @@
+     }
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,
+     // save, scores or random draw stream. Observer sees only detached copies.
+-    if(routeOrigins)observeLateOptional(structuredClone({choices:choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})),selected:choices.indexOf(selected),sequence:choices.indexOf(sequence),freeHand:choices.indexOf(freeHand)}));
+     // Experimental observer-only route exposure. Use currently personally
+     // visible locations and existing observed route admission; no new choice,
+     // score, random draw, priority change or physical action.
+@@ -805,8 +804,21 @@
+         result.push({id:c.id,position:{...c.position},option:option?structuredClone(option):null,
+           direct:!!(option&&distance(option.target,c.position)<=DISCOVERY_RULES.reach),alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target?.x===option.target.x&&z.action.target?.y===option.target.y))});
+       }
+-      observeSpatialOptional({phase:'routes',result,selected:structuredClone(selected.action),rngUnchanged:npc.rng===before});
++      const proposal=observeSpatialOptional({phase:'routes',result,selected:structuredClone(selected.action),
++        base:{action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},
++        protected:selected!==choices[0]||selected===sequence||selected===freeHand,rngUnchanged:npc.rng===before});
++      // A non-authoritative novelty proposal can be accepted only as an
++      // exact native observed-map route after prior ranks and care. The
++      // compiled ordinary scorer remains the baseline; no RNG changes.
++      if(proposal?.reason==='eligible'&&proposal.authority===false&&selected===choices[0]&&selected!==sequence&&selected!==freeHand&&
++         Number.isFinite(proposal.choice?.score)&&proposal.choice.score>selected.score&&
++         result.some(r=>r.id===proposal.choice.id&&!r.alreadyOffered&&r.option?.type==='move'&&distance(r.option.target,r.position)<=40&&
++           r.option.target.x===proposal.choice.action?.target?.x&&r.option.target.y===proposal.choice.action?.target?.y)){
++        const option={action:structuredClone(proposal.choice.action),score:proposal.choice.score,reason:'An observed location I have not personally approached offers an optional experiment.'};
++        choices.push(option);selected=option;
++      }
+     }
++    if(routeOrigins)observeLateOptional(structuredClone({choices:choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})),selected:choices.indexOf(selected),sequence:choices.indexOf(sequence),freeHand:choices.indexOf(freeHand)}));
+     if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);
+     return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
+   return wrap({type:'wait',seconds:5},'I am allowing time for changes and sensations before another bounded experiment.');

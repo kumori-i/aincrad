@@ -1398,3 +1398,24 @@ independent sites, first 600s with 50-field exact ordinary prefixes
 required. Readiness only: route calculation is not a real movement
 or a learned benefit. No default, score, RNG or choice changes. See
 spatial-familiarity/native-route-probe/PROTOCOL.md. Two probes ongoing.
+
+## Jan1 17:45 UTC: native additional route exposure verified
+Two 600s observer-only probes reproduced 50 exact fields each.
+185 newly exposed native planner near-encounter options (184 in
+74219, one in 74220), all body-safe optional contexts, three
+actor-location combinations / two distinct physical features, still
+no actions selected or admitted. Existing ordinary menu had only
+three matching routes inside this 600s prefix. 4,146 assertions.
+A generic no-meaning novelty-score comparator is next, not forced
+walking or known shelter semantics. See native-route-probe/RESULT.md.
+
+## Jan1 17:48 UTC: prospective novelty arbitration and actual causal runs
+Pure generic spatial novelty uses deterministic base of native untried
+route score with current observed density and distance, no extra random
+draw or taught reward. 35 guards. Shadow had 5 qualifying options in
+74219, one in 74220 at distinct native times; now four 600s active/
+withheld runs launched without hardcoded target/time/actor. First
+qualifying optional choice only, full existing prior rank protection,
+exact current body and owned prior records. No promotion, compare paid
+movement, actual local sensations, learned association vs control.
+See spatial-familiarity/novelty-causal/PROTOCOL.md.

@@ -1,0 +1,59 @@
+{
+  "checks": 27,
+  "authority": false,
+  "interpretation": "read-only existing observed route planner; no movement addition, ranking, admission or goal intervention",
+  "out": [
+    {
+      "seed": 74220,
+      "seconds": 599.999999999783,
+      "checks": 27,
+      "authority": false,
+      "queries": 1,
+      "counts": {
+        "planner-queried": 1,
+        "additional-native-planner-route": 1,
+        "additional-near-encounter-route": 1,
+        "body-safe-additional-route": 1,
+        "body-safe-additional-near-route": 1
+      },
+      "distinctPlannerLocations": 1,
+      "distinctAdditionalLocations": 1,
+      "distinctAdditionalNearLocations": 1,
+      "candidates": [
+        {
+          "actor": "aster",
+          "t": 26793,
+          "at": 446.54999999992253,
+          "cue": "recess:structure:141:-11",
+          "position": {
+            "x": 14079.99811947346,
+            "y": -1442.5230417912219
+          },
+          "feature": {
+            "x": 14160,
+            "y": -1120
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 14160,
+              "y": -1120
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 13920,
+              "y": -1920
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

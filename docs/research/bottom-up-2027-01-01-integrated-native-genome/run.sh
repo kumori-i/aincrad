@@ -2400,6 +2400,32 @@ node --check source/src/discovery.js
 node --check source/src/controller.js
 node --check spatial-route-run.mjs
 node --check audit-spatial-route-probe.mjs
+(cd "$spatialRoute";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node spatial-route-run.mjs "$i" admission-withheld diverse-need 600 shadow on active shadow physical active withheld
+ replay node verify-spatial-route-prefix.mjs "$lab/diverse-need-v1/fresh/diverse-need-need-judgment-withheld-$i.json" "diverse-need-spatial-route-withheld-$i.json" "spatial-route-prefix-$i.json"
+ replay cmp "spatial-route-prefix-$i.json" "$spatialRoute/spatial-route-prefix-$i.json"
+ replay node audit-spatial-route-probe.mjs "spatial-route-result-$i.json" "diverse-need-spatial-route-withheld-$i.json"
+ replay cmp "spatial-route-result-$i.json" "$spatialRoute/spatial-route-result-$i.json"
+done
+cp "$spatialFamiliarity/"{spatial-novelty-arbitration,test-spatial-novelty-arbitration,audit-spatial-novelty-shadow}.mjs "$spatialFamiliarity/spatial-novelty-freeze.sha256" .
+cp "$spatialFamiliarity/spatial-novelty-shadow.json" .
+sha256sum -c spatial-novelty-freeze.sha256
+node test-spatial-novelty-arbitration.mjs
+replay node audit-spatial-novelty-shadow.mjs spatial-novelty-shadow-replay.json diverse-need-spatial-route-withheld-0.json diverse-need-spatial-route-withheld-1.json
+replay cmp spatial-novelty-shadow-replay.json "$spatialFamiliarity/spatial-novelty-shadow.json"
+noveltyCausal="$spatialFamiliarity/novelty-causal"
+mkdir -p "$lab/spatial-novelty-v1/fresh"
+cd "$lab/spatial-novelty-v1/fresh"
+cp "$lab/spatial-route-probe-v1/fresh/"*.mjs "$lab/spatial-route-probe-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/spatial-route-probe-v1/fresh/source" source
+cp "$noveltyCausal/"*.mjs "$noveltyCausal/"*.sha256 "$noveltyCausal/spatial-novelty-native.patch" .
+sha256sum -c spatial-novelty-run-freeze.sha256
+sha256sum -c spatial-novelty-causal-audit-freeze.sha256
+(cd source;patch -p1 < ../spatial-novelty-native.patch)
+node --check source/src/discovery.js
+node --check spatial-novelty-run.mjs
+node test-spatial-novelty-arbitration.mjs
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

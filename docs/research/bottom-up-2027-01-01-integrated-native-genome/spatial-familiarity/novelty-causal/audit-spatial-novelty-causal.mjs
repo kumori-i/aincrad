@@ -1,0 +1,30 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';import {assessSpatialNovelty} from './spatial-novelty-arbitration.mjs';
+const key=JSON.stringify,same=(x,y)=>key(x)===key(y),hash=x=>createHash('sha256').update(key(x)).digest('hex'),tick=x=>x.endTick??x.t??x.observedAt??x.q?.t,ft=(f,x)=>f==='bindingReports'?x.h.t:tick(x),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),point=p=>p&&Number.isFinite(p.x)&&Number.isFinite(p.y),ambient=f=>[f.ambient.warmth,f.ambient.wind,f.ambient.precipitation];let checks=0;const eq=(x,y,m)=>{a.deepEqual(x,y,m);checks++},ok=(x,m)=>{a.ok(x,m);checks++};
+const [active,control,baseline]=process.argv.slice(3,6).map(p=>JSON.parse(fs.readFileSync(p)));
+const fields=['decisions','rows','frames','menus','forecasts','contacts','bodySamples','chainReceipts','agencyOnsets','agencyOffers','accepted','socialPredictions','archiveForecasts','radialFull','radialPrefix','expressionObservations','expressionCalibrations','waterFeedback','waterEndpoints','menuBodies','stateHypotheses','admissionAccepted','motionReceipts','hypotheses','proposals','looseRecords','looseQueries','chainQueries','chainEnded','intentionEvents','agencyEnded','radialLearned','expressionWitnesses','metabolicReceipts','digestiveTransfers','authenticBodyFeedback','capacityOffers','preparedOffers','preparedEvents','recessFrames','recessTransitions','recessForecasts','noChangeObservations','bindingReports','contrastObservations','contrastCalibrations','goalSnapshots','sampleQueries','needQueries'];
+eq(active.site,control.site);eq(control.site,baseline.site);eq(active.noveltyArm,'active');eq(control.noveltyArm,'withheld');for(const d of [active,control,baseline]){eq(d.plannedSeconds,600);eq(d.ecologyValidation.accepted,true);eq(d.proofDiagnostics.length,0);eq(d.needArm,'withheld');eq(d.sampleArm,'multi');}
+for(const f of fields)eq(control[f],baseline[f],f);eq(control.appraisalEvents,baseline.appraisalEvents);eq(control.spatialQueries,baseline.spatialQueries);eq(control.spatialRoutes,baseline.spatialRoutes);
+const first=active.noveltyDecisions[0]??null,other=control.noveltyDecisions[0]??null;ok(active.noveltyDecisions.length<=1);ok(control.noveltyDecisions.length<=1);
+if(first){ok(other);eq(first.scope,other.scope);eq(first.t,other.t);eq(first.v,other.v);eq(first.z,other.z);ok(!same(first.actual,other.actual));}else eq(other,null);
+const hashes={};for(const f of fields){const x=first?active[f].filter(r=>ft(f,r)<first.t):active[f],y=first?control[f].filter(r=>ft(f,r)<first.t):control[f];eq(x,y,f);hashes[f]=hash(x);}
+const x=active.appraisalEvents.filter(e=>!first||e.at<first.v.at),y=control.appraisalEvents.filter(e=>!first||e.at<first.v.at);eq(x,y);hashes.appraisalEvents=hash(x);
+const arms=[];
+for(const d of [active,control]){
+ for(const q of d.noveltyQueries){const r=assessSpatialNovelty(q.scope,q.v,(_,r)=>q.v.routes.find(x=>same(x,r))??null);eq(r,q.z);eq(r.authority,false);}
+ const g=d.noveltyDecisions[0];if(!g){arms.push({arm:d.noveltyArm,queries:d.noveltyQueries.length,choice:null});continue;}
+ const m=d.menus.find(x=>x.t===g.t&&x.view.actor===g.actor);ok(m);eq(m.actualMatch,true);eq(m.actual,g.actual);eq(m.trace.choices[m.trace.selected].action,g.actual);eq(g.actual,d.noveltyArm==='active'?g.z.choice.action:g.z.base.action);
+ const q=d.noveltyQueries.find(x=>x.t===g.t&&x.actor===g.actor);eq(q.z,g.z);eq(q.v,g.v);
+ const req=d.rows.filter(x=>x.t===g.t&&x.actorId===g.actor&&x.row.kind==='request');eq(req.length,1);
+ const receipt=d.rows.filter(r=>same(r.row.token,req[0].row.token)&&r.actorId===g.actor),dis=receipt.find(r=>r.row.kind==='dispatch-return'),end=receipt.find(r=>r.row.kind==='completion');
+ ok(dis);if(dis.row.admitted)eq(dis.row.normalizedRequest,g.actual);if(end)eq(end.row.request,g.actual);
+ const paid=!!(dis.row.admitted&&!dis.row.threw&&end?.row.result?.ok&&end.row.result.durationSeconds>0);
+ const actualNear=paid&&g.actual.type==='move'&&end.row.result.code==='ARRIVED'&&point(end.row.end.position)&&dist(end.row.end.position,g.z.choice.location)<=40;
+ const frames=d.recessFrames.filter(f=>f.actor===g.actor&&f.session===g.scope.session&&f.epoch===g.scope.epoch&&f.scene===g.scope.scene&&f.at>g.v.at);
+ const before=d.recessFrames.findLast(f=>f.actor===g.actor&&f.session===g.scope.session&&f.epoch===g.scope.epoch&&f.scene===g.scope.scene&&f.at<g.v.at);
+ const visibleNear=frames.find(f=>f.awake&&dist(f.position,g.z.choice.location)<=40&&f.cues.some(c=>c.id===g.z.choice.id&&same(c.position,g.z.choice.location)));
+ const localChange=visibleNear&&before&&same([before.ambient.weather,before.ambient.timeOfDay],[visibleNear.ambient.weather,visibleNear.ambient.timeOfDay])&&!same(ambient(before),ambient(visibleNear));
+ const records=d.recessTransitions.filter(r=>r.actor===g.actor&&r.session===g.scope.session&&r.epoch===g.scope.epoch&&r.scene===g.scope.scene&&r.t>g.t&&r.cue.id===g.z.choice.id);
+ arms.push({arm:d.noveltyArm,queries:d.noveltyQueries.length,choice:g.z,actor:g.actor,t:g.t,at:g.v.at,selected:g.actual,dispatch:dis.row,completion:end?.row??null,paid,actualNear,nearAt:visibleNear?.at??null,before:before?{at:before.at,ambient:ambient(before)}:null,near:visibleNear?{at:visibleNear.at,ambient:ambient(visibleNear),position:visibleNear.position,body:visibleNear.body}:null,localChange:!!localChange,learnedReversibleRecords:records,endingBody:d.bodySamples.filter(x=>x.actor===g.actor).at(-1)?.body??null});
+}
+const result={checks,seed:active.site.ecologySeed,authority:'one optional generic native novelty preference, no semantic reward or taught effect',baselineFields:fields.length+3,prefixFields:Object.keys(hashes).length,prefixHash:hash(hashes),arms};
+fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks,seed:result.seed,first: first?{actor:first.actor,at:first.v.at,t:first.t}:null,arms:arms.map(x=>({arm:x.arm,paid:x.paid,actualNear:x.actualNear,nearAt:x.nearAt,localChange:x.localChange,records:x.learnedReversibleRecords?.length,selected:x.selected,code:x.completion?.result?.code}))}));

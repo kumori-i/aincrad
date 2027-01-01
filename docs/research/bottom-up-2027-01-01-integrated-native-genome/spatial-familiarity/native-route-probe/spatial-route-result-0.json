@@ -1,0 +1,5662 @@
+{
+  "checks": 4119,
+  "authority": false,
+  "interpretation": "read-only existing observed route planner; no movement addition, ranking, admission or goal intervention",
+  "out": [
+    {
+      "seed": 74219,
+      "seconds": 599.999999999783,
+      "checks": 4119,
+      "authority": false,
+      "queries": 187,
+      "counts": {
+        "planner-queried": 187,
+        "additional-native-planner-route": 184,
+        "additional-near-encounter-route": 184,
+        "body-safe-additional-route": 184,
+        "body-safe-additional-near-route": 184,
+        "already-in-native-menu": 3,
+        "existing-near-encounter-route": 3
+      },
+      "distinctPlannerLocations": 2,
+      "distinctAdditionalLocations": 2,
+      "distinctAdditionalNearLocations": 2,
+      "candidates": [
+        {
+          "actor": "mira",
+          "t": 149,
+          "at": 2.4833333333333294,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 149,
+          "at": 2.4833333333333294,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 339,
+          "at": 5.649999999999985,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 339,
+          "at": 5.649999999999985,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 379,
+          "at": 6.3166666666666496,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 484,
+          "at": 8.066666666666647,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 523,
+          "at": 8.71666666666668,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 712,
+          "at": 11.866666666666836,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 718,
+          "at": 11.96666666666684,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 863,
+          "at": 14.383333333333628,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 1197,
+          "at": 19.95000000000015,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 1309,
+          "at": 21.81666666666671,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 1349,
+          "at": 22.483333333333338,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 1386,
+          "at": 23.09999999999997,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 1530,
+          "at": 25.499999999999833,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:720"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 1629,
+          "at": 27.14999999999974,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 1672,
+          "at": 27.866666666666365,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 1784,
+          "at": 29.733333333332926,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:720"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 1904,
+          "at": 31.733333333332812,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 2048,
+          "at": 34.13333333333268,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 2088,
+          "at": 34.79999999999931,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 2112,
+          "at": 35.199999999999285,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 2252,
+          "at": 37.533333333332486,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:718"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 2292,
+          "at": 38.199999999999115,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:720"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 2358,
+          "at": 39.29999999999905,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -40
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 2542,
+          "at": 42.366666666665544,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:645"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 2680,
+          "at": 44.666666666665414,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:645"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 3008,
+          "at": 50.13333333333177,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18200,
+            "y": -120
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:641"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 4501,
+          "at": 75.0166666666637,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 4829,
+          "at": 80.48333333333005,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": true,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 4967,
+          "at": 82.78333333332992,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5103,
+          "at": 85.04999999999646,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5237,
+          "at": 87.28333333332967,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": true,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5277,
+          "at": 87.9499999999963,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": true,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5599,
+          "at": 93.31666666666266,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5731,
+          "at": 95.51666666666253,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 6047,
+          "at": 100.7833333333289,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 6308,
+          "at": 105.13333333332865,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 6624,
+          "at": 110.39999999999502,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 6870,
+          "at": 114.49999999999478,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 6981,
+          "at": 116.34999999999468,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 7040,
+          "at": 117.33333333332796,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 7171,
+          "at": 119.51666666666117,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 7211,
+          "at": 120.1833333333278,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 7340,
+          "at": 122.33333333332767,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 7468,
+          "at": 124.46666666666088,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 7487,
+          "at": 124.78333333332753,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 7618,
+          "at": 126.96666666666074,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 7726,
+          "at": 128.76666666666128,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:721"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 7789,
+          "at": 129.81666666666212,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 7833,
+          "at": 130.54999999999603,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 8332,
+          "at": 138.86666666666932,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 8345,
+          "at": 139.08333333333616,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 8460,
+          "at": 141.00000000000435,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 8597,
+          "at": 143.2833333333395,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:721"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 8636,
+          "at": 143.93333333334002,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 8701,
+          "at": 145.0166666666742,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 8760,
+          "at": 146.00000000000833,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 8799,
+          "at": 146.65000000000884,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 8828,
+          "at": 147.13333333334256,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 8838,
+          "at": 147.30000000000936,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 8867,
+          "at": 147.78333333334308,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 9086,
+          "at": 151.43333333334598,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 9172,
+          "at": 152.86666666668046,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 9209,
+          "at": 153.48333333334762,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 9211,
+          "at": 153.51666666668098,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 9467,
+          "at": 157.78333333335104,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 9524,
+          "at": 158.7333333333518,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 9646,
+          "at": 160.76666666668675,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 9656,
+          "at": 160.93333333335354,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 9782,
+          "at": 163.03333333335522,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:645"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 9890,
+          "at": 164.83333333335665,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:645"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 9906,
+          "at": 165.10000000002353,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 9929,
+          "at": 165.48333333335717,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:645"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 10115,
+          "at": 168.58333333335963,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 10142,
+          "at": 169.03333333336,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 10154,
+          "at": 169.23333333336015,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 10394,
+          "at": 173.23333333336333,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 10394,
+          "at": 173.23333333336333,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 10433,
+          "at": 173.88333333336385,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 10433,
+          "at": 173.88333333336385,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:725"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 10472,
+          "at": 174.53333333336437,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 10619,
+          "at": 176.98333333336632,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 10725,
+          "at": 178.7500000000344,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 10787,
+          "at": 179.78333333336855,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 10973,
+          "at": 182.883333333371,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 11024,
+          "at": 183.7333333333717,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:730"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 11156,
+          "at": 185.93333333337344,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 11260,
+          "at": 187.66666666670815,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 11299,
+          "at": 188.31666666670867,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:255"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 11400,
+          "at": 190.00000000004334,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 11504,
+          "at": 191.73333333337806,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:729"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 11736,
+          "at": 195.6000000000478,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 11795,
+          "at": 196.58333333338192,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:730"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 11916,
+          "at": 198.6000000000502,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12036,
+          "at": 200.60000000005178,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 12041,
+          "at": 200.68333333338518,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 12080,
+          "at": 201.3333333333857,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12144,
+          "at": 202.4000000000532,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:731"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12251,
+          "at": 204.18333333338796,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12485,
+          "at": 208.08333333339107,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12524,
+          "at": 208.73333333339158,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:731"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12710,
+          "at": 211.83333333339405,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12893,
+          "at": 214.88333333339648,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 12999,
+          "at": 216.65000000006455,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:723"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 13103,
+          "at": 218.38333333339926,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 13481,
+          "at": 224.68333333340428,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:723"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 13520,
+          "at": 225.3333333334048,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:732"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 13566,
+          "at": 226.10000000007207,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:731"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 13643,
+          "at": 227.38333333340643,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:722"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 13795,
+          "at": 229.91666666674178,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14076,
+          "at": 234.60000000007884,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14198,
+          "at": 236.6333333334138,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14237,
+          "at": 237.2833333334143,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14414,
+          "at": 240.23333333341665,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 14505,
+          "at": 241.75000000008453,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 14685,
+          "at": 244.7500000000869,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:733"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14714,
+          "at": 245.23333333342063,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:733"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14753,
+          "at": 245.88333333342115,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:733"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14792,
+          "at": 246.53333333342167,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 14804,
+          "at": 246.73333333342183,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 14831,
+          "at": 247.18333333342218,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:726"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 15143,
+          "at": 252.38333333342632,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 15292,
+          "at": 254.86666666676163,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:732"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 15331,
+          "at": 255.51666666676215,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 15444,
+          "at": 257.40000000009456,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 15569,
+          "at": 259.483333333426,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 15673,
+          "at": 261.21666666675776,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:724"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 15745,
+          "at": 262.41666666675667,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 15896,
+          "at": 264.93333333342105,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 15936,
+          "at": 265.6000000000871,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 15976,
+          "at": 266.26666666675317,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:727"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 16016,
+          "at": 266.9333333334192,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00245031879,
+            "y": -82.53815957769085
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18320,
+              "y": -160
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 16166,
+          "at": 269.43333333341695,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 16270,
+          "at": 271.1666666667487,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18320,
+              "y": 0
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 16475,
+          "at": 274.58333333341227,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.92204430492,
+            "y": -2.536575387002854
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:643"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 16710,
+          "at": 278.5000000000754,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.92204430492,
+            "y": -2.536575387002854
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:643"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 17077,
+          "at": 284.6166666667365,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.078036198516,
+            "y": -77.46335524035648
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18080,
+              "y": -160
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 18560,
+          "at": 309.33333333338066,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:735"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 18677,
+          "at": 311.2833333333789,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:643"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 18793,
+          "at": 313.21666666671047,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:735"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 19089,
+          "at": 318.1500000000393,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:735"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 19129,
+          "at": 318.8166666667054,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:643"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 19169,
+          "at": 319.48333333337143,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:643"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 19390,
+          "at": 323.1666666667014,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18319.999923662595,
+            "y": -2.4611153356095867
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:740"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 19577,
+          "at": 326.28333333336525,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.075637788097,
+            "y": -82.45620291125078
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:739"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 19695,
+          "at": 328.2500000000301,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.075637788097,
+            "y": -82.45620291125078
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18080,
+              "y": -240
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 20219,
+          "at": 336.9833333333555,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.08050324645,
+            "y": -77.46107347473435
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:741"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 20334,
+          "at": 338.90000000002044,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.08050324645,
+            "y": -77.46107347473435
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18080,
+              "y": -160
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 25010,
+          "at": 416.8333333332829,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00232903465,
+            "y": -82.4610023558582
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:737"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 25111,
+          "at": 418.5166666666147,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00232903465,
+            "y": -82.4610023558582
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:745"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 25325,
+          "at": 422.0833333332781,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00232903465,
+            "y": -82.4610023558582
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:746"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 25439,
+          "at": 423.9833333332764,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00232903465,
+            "y": -82.4610023558582
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:745"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 25633,
+          "at": 427.2166666666068,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00232903465,
+            "y": -82.4610023558582
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:737"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 25673,
+          "at": 427.88333333327284,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00232903465,
+            "y": -82.4610023558582
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18320,
+              "y": -240
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 26572,
+          "at": 442.86666666659255,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:748"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 26682,
+          "at": 444.6999999999242,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:737"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 26722,
+          "at": 445.3666666665903,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:736"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 26825,
+          "at": 447.0833333332554,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:736"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 26865,
+          "at": 447.74999999992144,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:731"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 26974,
+          "at": 449.56666666658646,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:748"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 27083,
+          "at": 451.38333333325147,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:736"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 27295,
+          "at": 454.9166666665816,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:256"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 27403,
+          "at": 456.71666666657995,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:728"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 27511,
+          "at": 458.5166666665783,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.000002478824,
+            "y": -82.53546703746045
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18080,
+              "y": -160
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 27967,
+          "at": 466.1166666665714,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 28079,
+          "at": 467.9833333332364,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 28287,
+          "at": 471.4499999998999,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 28733,
+          "at": 478.88333333322646,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:752"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 28844,
+          "at": 480.7333333332248,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:752"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29051,
+          "at": 484.18333333322164,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:751"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29091,
+          "at": 484.8499999998877,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:748"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29131,
+          "at": 485.51666666655376,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:752"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29320,
+          "at": 488.6666666665509,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:745"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29420,
+          "at": 490.33333333321605,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:745"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29773,
+          "at": 496.21666666654403,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 29937,
+          "at": 498.9499999998749,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "release",
+            "targetId": "object:719"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 30036,
+          "at": 500.5999999998734,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "grasp",
+            "targetId": "object:750"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 30076,
+          "at": 501.26666666653944,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "catch",
+            "targetId": "object:638"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 30116,
+          "at": 501.9333333332055,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18157.462854510304,
+            "y": -159.9205775027151
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": -240
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 35752,
+          "at": 595.8666666664534,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00239146492,
+            "y": -82.53421031483946
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:753"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 35795,
+          "at": 596.5833333331194,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.002393139854,
+            "y": -82.53646586689396
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:754"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 35862,
+          "at": 597.6999999997851,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00239146492,
+            "y": -82.53421031483946
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:754"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 35902,
+          "at": 598.3666666664511,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.002393139854,
+            "y": -82.53646586689396
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:753"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 35902,
+          "at": 598.3666666664511,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.00239146492,
+            "y": -82.53421031483946
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:736"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 35942,
+          "at": 599.0333333331172,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.002393139854,
+            "y": -82.53646586689396
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "strike",
+            "targetId": "object:753"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 35982,
+          "at": 599.6999999997832,
+          "cue": "recess:structure:181:3",
+          "position": {
+            "x": 18000.002393139854,
+            "y": -82.53646586689396
+          },
+          "feature": {
+            "x": 18160,
+            "y": 240
+          },
+          "option": {
+            "type": "move",
+            "target": {
+              "x": 18160,
+              "y": 240
+            }
+          },
+          "endpointDistance": 0,
+          "sameCurrentSelection": false,
+          "existing": false,
+          "visit": true,
+          "safe": true,
+          "selected": {
+            "type": "pull",
+            "targetId": "object:753"
+          }
+        }
+      ]
+    }
+  ]
+}
