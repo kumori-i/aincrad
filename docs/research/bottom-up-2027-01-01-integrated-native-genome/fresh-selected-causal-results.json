@@ -1,0 +1,1154 @@
+{
+  "plan": {
+    "inputs": [
+      {
+        "site": 0,
+        "seconds": 900,
+        "proposals": 10,
+        "hash": "ea4c73c2e0f74556a05bbf3ee2c00ec676989ddd9a5217362c3ce4521132e56d"
+      },
+      {
+        "site": 1,
+        "seconds": 900,
+        "proposals": 22,
+        "hash": "83b7cb319d89c3a96d80a757fb64193aa06e7a7bb61e449cf91014967094b33f"
+      },
+      {
+        "site": 2,
+        "seconds": 480,
+        "proposals": 11,
+        "hash": "d5ade8af954139db428c9e1267375c8bd39c6924203ad5d7a4cb98fa25b24b5d"
+      },
+      {
+        "site": 3,
+        "seconds": 480,
+        "proposals": 10,
+        "hash": "eeff82d739dce258c9092641ec625425d901856a81971b1c14c88b23491d9902"
+      }
+    ],
+    "counts": {
+      "peer-inquiry": 0,
+      "peer-motion": 0,
+      "acquisition": 0,
+      "continuation": 0,
+      "intention": 0,
+      "predictive-curiosity": 21,
+      "agency": 1,
+      "custody-reuse": 15,
+      "detach-reuse": 14
+    },
+    "selected": {
+      "site": 0,
+      "t": 7456,
+      "actor": "mira",
+      "kind": "predictive-curiosity",
+      "base": {
+        "type": "pull",
+        "targetId": "object:727"
+      },
+      "offer": {
+        "type": "grasp",
+        "targetId": "object:727"
+      },
+      "evidenceHash": "b23e9afcdb4bd6b90f40686a501c82d6909e7eef8dc214c3fe9a273117056af1"
+    },
+    "horizon": 300
+  },
+  "checks": 30,
+  "first": {
+    "ordinary": {
+      "effect": "observed-nondetachment",
+      "proof": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 43,
+        "scene": "valley",
+        "target": "object:727",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 128.86666666666136,
+        "event": 93,
+        "startedAt": 124.2666666666609,
+        "paid": 4.592144194425459,
+        "effect": "observed-nondetachment"
+      },
+      "paid": 4.592144194425459,
+      "code": "nothing_detached",
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 43
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "pull",
+          "targetId": "object:727"
+        },
+        "result": {
+          "ok": false,
+          "code": "nothing_detached",
+          "durationSeconds": 4.592144194425459
+        },
+        "eventId": 93,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 16320,
+            "y": -2840
+          },
+          "at": 128.86666666666136,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 129
+      },
+      "endTick": 7732
+    },
+    "active": {
+      "effect": "custody-acquired",
+      "proof": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 43,
+        "scene": "valley",
+        "target": "object:727",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 126.61666666666076,
+        "event": 93,
+        "startedAt": 124.2666666666609,
+        "paid": 2.3432964734781905,
+        "effect": "custody-acquired"
+      },
+      "paid": 2.3432964734781905,
+      "code": "object_held",
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 43
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "grasp",
+          "targetId": "object:727"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_held",
+          "durationSeconds": 2.3432964734781905,
+          "materialId": "object:727"
+        },
+        "eventId": 93,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 16320,
+            "y": -2840
+          },
+          "at": 126.61666666666076,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 129
+      },
+      "endTick": 7597
+    }
+  },
+  "gate": {
+    "t": 7456,
+    "actor": "mira",
+    "epoch": 0,
+    "scene": "valley",
+    "at": 124.2666666666609,
+    "scope": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0
+    },
+    "base": {
+      "action": {
+        "type": "pull",
+        "targetId": "object:727"
+      },
+      "score": 9.957715490367264,
+      "origin": null
+    },
+    "proposal": {
+      "reason": "eligible",
+      "mechanism": "predictive-curiosity",
+      "index": 1,
+      "gap": 1.1820939253084362,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:727"
+        },
+        "score": 8.775621565058827,
+        "origin": null
+      },
+      "proposal": {
+        "reason": "eligible",
+        "index": 1,
+        "gap": 1.1820939253084362,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:727"
+          },
+          "score": 8.775621565058827,
+          "origin": null
+        },
+        "query": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "sequence": 42,
+          "at": 124.2666666666609
+        },
+        "conflict": {
+          "reason": "conflict",
+          "divergence": 0.053281402287146354,
+          "specific": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 22,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 62.216666666664416,
+              "event": 47,
+              "startedAt": 59.766666666664555,
+              "paid": 2.4451331025633034,
+              "effect": "custody-acquired"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 32,
+              "scene": "valley",
+              "target": "object:721",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 84.86666666666314,
+              "event": 68,
+              "startedAt": 82.46666666666327,
+              "paid": 2.3929420952904543,
+              "effect": "custody-acquired"
+            }
+          ],
+          "other": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 5,
+              "scene": "valley",
+              "target": "object:184",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 12.733333333333546,
+              "event": 11,
+              "startedAt": 10.233333333333421,
+              "paid": 2.499999999999996,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 6,
+              "scene": "valley",
+              "target": "object:185",
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "motor": "grasp",
+              "at": 15.883333333333702,
+              "event": 13,
+              "startedAt": 13.383333333333578,
+              "paid": 2.499999999999996,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 12,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "grasp",
+              "at": 36.333333333332554,
+              "event": 25,
+              "startedAt": 33.833333333332696,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired"
+            }
+          ],
+          "specificForecast": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "generalForecast": [
+            0.16666666666666666,
+            0.3333333333333333,
+            0.5
+          ],
+          "combined": [
+            0.1,
+            0.6,
+            0.3
+          ]
+        },
+        "baseline": {
+          "reason": "conflict",
+          "divergence": 0.03382207556860528,
+          "specific": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 23,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 67.68333333333078,
+              "event": 50,
+              "startedAt": 62.883333333331045,
+              "paid": 4.785884190580909,
+              "effect": "observed-nondetachment"
+            }
+          ],
+          "other": [
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 34,
+              "scene": "valley",
+              "target": "object:185",
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "motor": "pull",
+              "at": 94.3666666666626,
+              "event": 74,
+              "startedAt": 89.56666666666287,
+              "paid": 4.785884190580909,
+              "effect": "material-detached"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 37,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "pull",
+              "at": 105.9833333333286,
+              "event": 80,
+              "startedAt": 101.28333333332887,
+              "paid": 4.686592946956381,
+              "effect": "observed-nondetachment"
+            },
+            {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 38,
+              "scene": "valley",
+              "target": "object:184",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 111.34999999999496,
+              "event": 82,
+              "startedAt": 106.64999999999523,
+              "paid": 4.686592946956381,
+              "effect": "material-detached"
+            }
+          ],
+          "specificForecast": [
+            0.25,
+            0.25,
+            0.5
+          ],
+          "generalForecast": [
+            0.5,
+            0.16666666666666666,
+            0.3333333333333333
+          ],
+          "combined": [
+            0.375,
+            0.125,
+            0.5
+          ]
+        },
+        "base": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:727"
+          },
+          "score": 9.957715490367264,
+          "origin": null
+        }
+      },
+      "coeligible": [
+        {
+          "module": "lifetime",
+          "kind": "predictive-curiosity",
+          "index": 1
+        }
+      ],
+      "kind": "predictive-curiosity",
+      "assemblyModule": "lifetime"
+    },
+    "prior": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:722",
+        "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 25,
+        "acquiredAt": 36.333333333332554,
+        "outputTarget": "object:722",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "secondMotor": "sample",
+        "secondEvent": 29,
+        "sampledAt": 42.89999999999885,
+        "ingestionId": "ingestion:1",
+        "feedbackId": "feedback:5",
+        "recognitionEvent": 70,
+        "recognizedAt": 88.3833333333296,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:722",
+        "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 25,
+        "acquiredAt": 36.333333333332554,
+        "outputTarget": "object:722",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "secondMotor": "sample",
+        "secondEvent": 29,
+        "sampledAt": 42.89999999999885,
+        "ingestionId": "ingestion:1",
+        "feedbackId": "feedback:7",
+        "recognitionEvent": 73,
+        "recognizedAt": 92.31666666666271,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "priorOutcomes": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 4,
+        "scene": "valley",
+        "target": "object:184",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "at": 9.583333333333389,
+        "event": 9,
+        "startedAt": 5.583333333333319,
+        "paid": 3.9999999999999907,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 5,
+        "scene": "valley",
+        "target": "object:184",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 12.733333333333546,
+        "event": 11,
+        "startedAt": 10.233333333333421,
+        "paid": 2.499999999999996,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 6,
+        "scene": "valley",
+        "target": "object:185",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "grasp",
+        "at": 15.883333333333702,
+        "event": 13,
+        "startedAt": 13.383333333333578,
+        "paid": 2.499999999999996,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 7,
+        "scene": "valley",
+        "target": "object:185",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "strike",
+        "at": 20.466666666666786,
+        "event": 15,
+        "startedAt": 16.55000000000034,
+        "paid": 3.9122129641012853,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 8,
+        "scene": "valley",
+        "target": "object:185",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "at": 26.13333333333313,
+        "event": 17,
+        "startedAt": 21.133333333333415,
+        "paid": 4.999999999999988,
+        "effect": "material-detached"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 10,
+        "scene": "valley",
+        "target": "object:722",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "at": 31.299999999999503,
+        "event": 21,
+        "startedAt": 27.466666666666388,
+        "paid": 3.8287073524647273,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 12,
+        "scene": "valley",
+        "target": "object:722",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "grasp",
+        "at": 36.333333333332554,
+        "event": 25,
+        "startedAt": 33.833333333332696,
+        "paid": 2.499999999999996,
+        "effect": "custody-acquired"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 15,
+        "scene": "valley",
+        "target": "object:184",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 48.4666666666652,
+        "event": 32,
+        "startedAt": 43.566666666665476,
+        "paid": 4.890266205126607,
+        "effect": "material-detached"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 18,
+        "scene": "valley",
+        "target": "object:725",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "at": 54.21666666666487,
+        "event": 39,
+        "startedAt": 50.466666666665084,
+        "paid": 3.7492743575651044,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 22,
+        "scene": "valley",
+        "target": "object:725",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 62.216666666664416,
+        "event": 47,
+        "startedAt": 59.766666666664555,
+        "paid": 2.4451331025633034,
+        "effect": "custody-acquired"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 23,
+        "scene": "valley",
+        "target": "object:725",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 67.68333333333078,
+        "event": 50,
+        "startedAt": 62.883333333331045,
+        "paid": 4.785884190580909,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 29,
+        "scene": "valley",
+        "target": "object:185",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "strike",
+        "at": 78.79999999999681,
+        "event": 62,
+        "startedAt": 75.11666666666369,
+        "paid": 3.6737153555403674,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 32,
+        "scene": "valley",
+        "target": "object:721",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 84.86666666666314,
+        "event": 68,
+        "startedAt": 82.46666666666327,
+        "paid": 2.3929420952904543,
+        "effect": "custody-acquired"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 34,
+        "scene": "valley",
+        "target": "object:185",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "at": 94.3666666666626,
+        "event": 74,
+        "startedAt": 89.56666666666287,
+        "paid": 4.785884190580909,
+        "effect": "material-detached"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 37,
+        "scene": "valley",
+        "target": "object:722",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "pull",
+        "at": 105.9833333333286,
+        "event": 80,
+        "startedAt": 101.28333333332887,
+        "paid": 4.686592946956381,
+        "effect": "observed-nondetachment"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 38,
+        "scene": "valley",
+        "target": "object:184",
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "at": 111.34999999999496,
+        "event": 82,
+        "startedAt": 106.64999999999523,
+        "paid": 4.686592946956381,
+        "effect": "material-detached"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "sequence": 41,
+        "scene": "valley",
+        "target": "object:727",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "at": 119.71666666666115,
+        "event": 88,
+        "startedAt": 116.0999999999947,
+        "paid": 3.6018414095285287,
+        "effect": "observed-nondetachment"
+      }
+    ],
+    "actual": {
+      "type": "grasp",
+      "targetId": "object:727"
+    },
+    "need": "understanding",
+    "selected": 1,
+    "actualMatch": true
+  },
+  "prefix": {
+    "decisions": "da2ff0390d135bce5cfcacf6e879bd56ff5813678a1f2e48f3a6d24e1a0f6b07",
+    "rows": "f00a9b6e3225b6cb273793f33dde4827f5372f480e9fa5eb0e357144bd0d177b",
+    "frames": "fcbc0e2765802407fef2c1ca21155fbad55e3c9c55886b4a653b015fcf0d25df",
+    "menus": "88e33e2a9f95ff1019af3b8c6dcc455c1e3a918e076b45dfbaba3cc825642de5",
+    "forecasts": "b79110d7f052d49bb02bb171eaecb8456801bac4792c5d0fa2e79791354e13ef",
+    "chainReceipts": "2edb69817fbc0420c27e807d6ca49d62d730a23bf31d6344fe1a9b8ca65bb96b",
+    "agencyOnsets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "contacts": "ce17a820454cdff40cd7db114a6c744bfd7b513c5fe564ed5eda3c90a9f8d8dc",
+    "bodySamples": "4341281960442a25f5a97f95462f0a805d7cd8c46313220c24078291aa24da7f",
+    "hypotheses": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stateHypotheses": "41030d91d7f6c270ada2b94c3083fe91127d525e4acef83cd43b51935f1f0e23",
+    "accepted": "269ced9604534fd50a88186d5baf60b6acf622f7300f8b1184f51d9a95b6ea2c",
+    "appraisalEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "expressionObservations": "99022df1edbe7c69dec4cdfc51cd880a6c775736640b21d7f441455b281da594",
+    "socialPredictions": "dbabe1fe751b2980cdb4e769c884390eeb5908b935c202eeb7d88ce72af02f5c",
+    "archiveForecasts": "818b05290db11270776dcedc9b305184c2f4c438731fa35bd0f31f3e3681f2d8"
+  },
+  "activeOffers": [
+    {
+      "t": 7456,
+      "actor": "mira",
+      "kind": "predictive-curiosity",
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:727"
+      }
+    }
+  ],
+  "history": {
+    "ordinary": [
+      {
+        "t": 7456,
+        "end": 7732,
+        "target": "object:727",
+        "motor": "pull",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 43,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 128.86666666666136,
+          "event": 93,
+          "startedAt": 124.2666666666609,
+          "paid": 4.592144194425459,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 7771,
+        "end": 7912,
+        "target": "object:727",
+        "motor": "grasp",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 44,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 131.86666666666375,
+          "event": 95,
+          "startedAt": 129.51666666666188,
+          "paid": 2.3432964734781905,
+          "effect": "custody-acquired"
+        }
+      },
+      {
+        "t": 8420,
+        "end": 8558,
+        "target": "object:725",
+        "motor": "grasp",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 48,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 142.63333333333898,
+          "event": 104,
+          "startedAt": 140.33333333333715,
+          "paid": 2.2960720972127295,
+          "effect": "custody-acquired"
+        }
+      },
+      {
+        "t": 8597,
+        "end": 8810,
+        "target": "object:725",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 49,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 146.83333333334232,
+          "event": 108,
+          "startedAt": 143.2833333333395,
+          "paid": 3.533472797227092,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 9812,
+        "end": 10021,
+        "target": "object:184",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 56,
+          "scene": "valley",
+          "target": "object:184",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 167.01666666669172,
+          "event": 123,
+          "startedAt": 163.5333333333556,
+          "paid": 3.4684385614936843,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 11438,
+        "end": 11643,
+        "target": "object:727",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 64,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 194.05000000004657,
+          "event": 141,
+          "startedAt": 190.63333333337718,
+          "paid": 3.406576082864151,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 15721,
+        "end": 15997,
+        "target": "object:185",
+        "motor": "pull",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 83,
+          "scene": "valley",
+          "target": "object:185",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "at": 266.61666666675285,
+          "event": 201,
+          "startedAt": 262.01666666675703,
+          "paid": 4.592144194425459,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 16605,
+        "end": 16806,
+        "target": "object:185",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 88,
+          "scene": "valley",
+          "target": "object:185",
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "strike",
+          "at": 280.1000000000739,
+          "event": 211,
+          "startedAt": 276.75000000007697,
+          "paid": 3.347730672919192,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 16846,
+        "end": 17044,
+        "target": "object:184",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 89,
+          "scene": "valley",
+          "target": "object:184",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 284.066666666737,
+          "event": 213,
+          "startedAt": 280.76666666674,
+          "paid": 3.29175518748274,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 17084,
+        "end": 17355,
+        "target": "object:184",
+        "motor": "pull",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 90,
+          "scene": "valley",
+          "target": "object:184",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 289.2500000000656,
+          "event": 215,
+          "startedAt": 284.73333333340304,
+          "paid": 4.502301761910661,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 17395,
+        "end": 17661,
+        "target": "object:730",
+        "motor": "pull",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 91,
+          "scene": "valley",
+          "target": "object:730",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 294.35000000006096,
+          "event": 218,
+          "startedAt": 289.91666666673166,
+          "paid": 4.416840996533865,
+          "effect": "observed-nondetachment"
+        }
+      }
+    ],
+    "active": [
+      {
+        "t": 7456,
+        "end": 7597,
+        "target": "object:727",
+        "motor": "grasp",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 43,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 126.61666666666076,
+          "event": 93,
+          "startedAt": 124.2666666666609,
+          "paid": 2.3432964734781905,
+          "effect": "custody-acquired"
+        }
+      },
+      {
+        "t": 7866,
+        "end": 8079,
+        "target": "object:184",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 45,
+          "scene": "valley",
+          "target": "object:184",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "strike",
+          "at": 134.6499999999993,
+          "event": 97,
+          "startedAt": 131.09999999999647,
+          "paid": 3.533472797227092,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 8725,
+        "end": 9001,
+        "target": "object:726",
+        "motor": "pull",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 51,
+          "scene": "valley",
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "pull",
+          "at": 150.0166666666782,
+          "event": 113,
+          "startedAt": 145.41666666667453,
+          "paid": 4.592144194425459,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 9079,
+        "end": 9288,
+        "target": "object:726",
+        "motor": "strike",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 53,
+          "scene": "valley",
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "strike",
+          "at": 154.80000000001533,
+          "event": 117,
+          "startedAt": 151.31666666667923,
+          "paid": 3.4684385614936843,
+          "effect": "observed-nondetachment"
+        }
+      },
+      {
+        "t": 9327,
+        "end": 9465,
+        "target": "object:726",
+        "motor": "grasp",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 54,
+          "scene": "valley",
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "grasp",
+          "at": 157.75000000001768,
+          "event": 119,
+          "startedAt": 155.45000000001585,
+          "paid": 2.2960720972127295,
+          "effect": "custody-acquired"
+        }
+      },
+      {
+        "t": 9857,
+        "end": 9993,
+        "target": "object:725",
+        "motor": "grasp",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 57,
+          "scene": "valley",
+          "target": "object:725",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "at": 166.55000000002468,
+          "event": 125,
+          "startedAt": 164.2833333333562,
+          "paid": 2.2511508809553304,
+          "effect": "custody-acquired"
+        }
+      },
+      {
+        "t": 11148,
+        "end": 11424,
+        "target": "object:727",
+        "motor": "pull",
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 64,
+          "scene": "valley",
+          "target": "object:727",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 190.40000000004366,
+          "event": 141,
+          "startedAt": 185.80000000004,
+          "paid": 4.592144194425459,
+          "effect": "observed-nondetachment"
+        }
+      }
+    ]
+  },
+  "actualHorizon": 300,
+  "noDefaultChange": true
+}

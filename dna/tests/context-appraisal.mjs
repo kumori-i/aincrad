@@ -1,0 +1,18 @@
+import a from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createContextAppraisal as make,CONTEXT_APPRAISAL_RULES as R,createFunctionalAppraisal as functional} from '../experimental.mjs';
+a.deepEqual(JSON.parse(readFileSync(new URL('../genome.json',import.meta.url))).modules.find(m=>m.id==='context-appraisal').parameters,R);
+const s={actor:'a',session:'s',epoch:0,scene:'v'},m=make(s,(_,r)=>r),f=functional(s,(_,r)=>r);
+const q=(target,cue,motor,at,add={})=>({...s,target,cue,motor,at,...add});
+const r=(seq,target,cue,motor,at,probability,add={})=>({...q(target,cue,motor,at),sequence:seq,event:seq,probability,...add});
+const add=z=>{const n=m.receive(z);a(n);const k=f.receive({...s,at:z.at,channel:'predictionSurprise',identity:'r'+z.event,strength:1-z.probability});a.equal(m.query(q(z.target,z.cue,z.motor,z.at)).global,k.after.predictionSurprise);return n};
+a.equal(m.query(q('x','round','pull',0)).global,0);
+add(r(1,'x','round','strike',1,.2));let x=m.query(q('x','round','pull',1));a.equal(x.target.value,.4);a.equal(x.targetMotor.value,0);
+a.equal(m.query(q('y','flat','pull',1)).target.value,0);a.equal(m.query(q('y','round','strike',21)).cueMotorOther.value,.2);
+add(r(2,'y','flat','pull',21,.75));a.equal(m.query(q('x','round','strike',21)).target.value,.2);a.equal(m.query(q('x','round','strike',21)).cueOther.value,0);
+add(r(3,'z','round','strike',41,.5));x=m.query(q('x','round','strike',41));a.equal(x.target.value,.1);a.equal(x.cueMotorOther.value,.25);a.equal(x.cueOther.count,1);
+for(const invalid of [{actor:'b'},{session:'q'},{epoch:1},{scene:'w'},{event:2},{sequence:3},{probability:0},{probability:1.1},{target:''},{cue:''},{at:40}])a.equal(m.receive(r(4,'k','round','pull',42,.5,invalid)),null);
+a.equal(m.query(q('x','round','pull',41,{actor:'b'})),null);a.equal(m.query(q('x','round','pull',40)),null);
+const copy=m.inspect();copy[0].cue='fake';a.equal(m.inspect()[0].cue,'round');
+for(let i=4;i<180;i++)add(r(i,'t'+i,'round','pull',40+i,.5));a.equal(m.stats().records,R.recentLimit);a.equal(m.stats().evicted,179-R.recentLimit);a.equal(m.receive(r(1,'x','round','strike',220,.2)),null);
+const other=make({...s,actor:'b'},(_,r)=>r);a.equal(other.query(q('x','round','pull',220,{actor:'b'})).global,0);
+m.close();a.equal(m.query(q('x','round','pull',220)),null);a.equal(m.receive(r(180,'x','round','pull',220,.5)),null);
+console.log('Context appraisal: own receipt scope, source/appearance/motor separation, exact global decay, bounded memory, no cross-individual transfer or archived replay');

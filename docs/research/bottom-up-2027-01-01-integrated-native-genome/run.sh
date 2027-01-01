@@ -343,3 +343,10 @@ cmp integrated-fresh-results.json "$integrated/integrated-fresh-results.json"
 cmp appraisal-choice-results.json "$integrated/appraisal-choice-results.json"
 cmp fresh-social-validation-results.json "$integrated/fresh-social-validation-results.json"
 cmp fresh-causal-selection.json "$integrated/fresh-causal-selection.json"
+cp "$repo/dna/experimental/context-appraisal.mjs" fresh/
+cp "$integrated/audit-context-appraisal.mjs" .
+node audit-context-appraisal.mjs
+cmp context-appraisal-results.json "$integrated/context-appraisal-results.json"
+(cd fresh;node integrated-selected-run.mjs 0 selected-active fresh 300 active)
+node audit-selected-causal.mjs
+cmp fresh-selected-causal-results.json "$integrated/fresh-selected-causal-results.json"

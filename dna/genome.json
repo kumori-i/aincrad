@@ -898,6 +898,29 @@
       ],
       "capabilities": [],
       "scope": "Blank adaptive neural components, not pretrained skills or guaranteed human intelligence."
+    },
+    {
+      "id": "context-appraisal",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/context-appraisal.mjs"
+      ],
+      "factory": "createContextAppraisal",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "recentLimit": 128,
+        "gain": 0.5,
+        "halfLife": 20
+      },
+      "capabilities": [
+        "context-bound-appraisal"
+      ]
     }
   ],
   "experimentalRuntime": {

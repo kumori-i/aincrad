@@ -1,0 +1,569 @@
+{
+  "checks": 5112,
+  "sites": [
+    {
+      "i": 0,
+      "counts": {
+        "attested-surprise": 71,
+        "checked-context-query": 96,
+        "target-context": 53,
+        "global-only-no-related-context": 25,
+        "similar-other-context": 41
+      },
+      "qualified": [
+        {
+          "t": 40619,
+          "actor": "aster",
+          "proposal": "detach-reuse",
+          "coeligible": [
+            {
+              "module": "lifetime",
+              "kind": "detach-reuse",
+              "index": 4
+            },
+            {
+              "module": "attention",
+              "kind": "attention",
+              "index": 5
+            }
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:255"
+              },
+              "q": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:255",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 676.9833333330463
+              },
+              "result": {
+                "global": 0.00027838491258833016,
+                "target": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0.00010676806608172397,
+                  "count": 6,
+                  "events": [
+                    15,
+                    25,
+                    288,
+                    293,
+                    295,
+                    325
+                  ],
+                  "lastAt": 438.8333333332629
+                },
+                "cueMotorOther": {
+                  "value": 6.043621079040713e-11,
+                  "count": 1,
+                  "events": [
+                    25
+                  ],
+                  "lastAt": 29.766666666666257
+                }
+              }
+            },
+            {
+              "index": 4,
+              "action": {
+                "type": "pull",
+                "targetId": "object:255"
+              },
+              "q": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:255",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 676.9833333330463
+              },
+              "result": {
+                "global": 0.00027838491258833016,
+                "target": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0.00010676806608172397,
+                  "count": 6,
+                  "events": [
+                    15,
+                    25,
+                    288,
+                    293,
+                    295,
+                    325
+                  ],
+                  "lastAt": 438.8333333332629
+                },
+                "cueMotorOther": {
+                  "value": 0.00010037619593315015,
+                  "count": 3,
+                  "events": [
+                    15,
+                    295,
+                    325
+                  ],
+                  "lastAt": 438.8333333332629
+                }
+              }
+            },
+            {
+              "index": 5,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:256"
+              },
+              "q": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:256",
+                "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                "motor": "grasp",
+                "at": 676.9833333330463
+              },
+              "result": {
+                "global": 0.00027838491258833016,
+                "target": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueMotorOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "counts": {
+        "attested-surprise": 176,
+        "checked-context-query": 190,
+        "target-context": 127,
+        "global-only-no-related-context": 10,
+        "similar-other-context": 158
+      },
+      "qualified": []
+    },
+    {
+      "i": 2,
+      "counts": {
+        "attested-surprise": 98,
+        "checked-context-query": 105,
+        "target-context": 55,
+        "global-only-no-related-context": 13,
+        "similar-other-context": 68
+      },
+      "qualified": []
+    },
+    {
+      "i": 3,
+      "counts": {
+        "attested-surprise": 72,
+        "checked-context-query": 80,
+        "global-only-no-related-context": 10,
+        "target-context": 47,
+        "similar-other-context": 48
+      },
+      "qualified": [
+        {
+          "t": 6335,
+          "actor": "mira",
+          "proposal": "attention",
+          "coeligible": [
+            {
+              "module": "lifetime",
+              "kind": "persistence",
+              "index": 3
+            },
+            {
+              "module": "attention",
+              "kind": "attention",
+              "index": 1
+            }
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "action": {
+                "type": "pull",
+                "targetId": "object:722"
+              },
+              "q": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:722",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 105.58333333332862
+              },
+              "result": {
+                "global": 0.4125278930594615,
+                "target": {
+                  "value": 0.1260616252038364,
+                  "count": 1,
+                  "events": [
+                    68
+                  ],
+                  "lastAt": 100.56666666666224
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0.09245447243689343,
+                  "count": 4,
+                  "events": [
+                    11,
+                    19,
+                    31,
+                    41
+                  ],
+                  "lastAt": 56.266666666664754
+                },
+                "cueMotorOther": {
+                  "value": 0.0563970727798737,
+                  "count": 2,
+                  "events": [
+                    19,
+                    31
+                  ],
+                  "lastAt": 47.7833333333319
+                }
+              }
+            },
+            {
+              "index": 3,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:722"
+              },
+              "q": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:722",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 105.58333333332862
+              },
+              "result": {
+                "global": 0.4125278930594615,
+                "target": {
+                  "value": 0.1260616252038364,
+                  "count": 1,
+                  "events": [
+                    68
+                  ],
+                  "lastAt": 100.56666666666224
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0.09245447243689343,
+                  "count": 4,
+                  "events": [
+                    11,
+                    19,
+                    31,
+                    41
+                  ],
+                  "lastAt": 56.266666666664754
+                },
+                "cueMotorOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                }
+              }
+            },
+            {
+              "index": 1,
+              "action": {
+                "type": "pull",
+                "targetId": "object:163"
+              },
+              "q": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:163",
+                "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                "motor": "pull",
+                "at": 105.58333333332862
+              },
+              "result": {
+                "global": 0.4125278930594615,
+                "target": {
+                  "value": 0.15572526693330904,
+                  "count": 2,
+                  "events": [
+                    17,
+                    70
+                  ],
+                  "lastAt": 104.916666666662
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueMotorOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                }
+              }
+            }
+          ]
+        },
+        {
+          "t": 11035,
+          "actor": "aster",
+          "proposal": "detach-reuse",
+          "coeligible": [
+            {
+              "module": "lifetime",
+              "kind": "detach-reuse",
+              "index": 1
+            },
+            {
+              "module": "attention",
+              "kind": "attention",
+              "index": 6
+            }
+          ],
+          "choices": [
+            {
+              "index": 0,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:652"
+              },
+              "q": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:652",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 183.91666666670517
+              },
+              "result": {
+                "global": 0.4550950115752672,
+                "target": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0.054415057568351854,
+                  "count": 8,
+                  "events": [
+                    15,
+                    30,
+                    71,
+                    73,
+                    82,
+                    95,
+                    97,
+                    107
+                  ],
+                  "lastAt": 125.16666666666084
+                },
+                "cueMotorOther": {
+                  "value": 0.022829249860812258,
+                  "count": 2,
+                  "events": [
+                    71,
+                    95
+                  ],
+                  "lastAt": 107.48333333332852
+                }
+              }
+            },
+            {
+              "index": 1,
+              "action": {
+                "type": "pull",
+                "targetId": "object:652"
+              },
+              "q": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:652",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 183.91666666670517
+              },
+              "result": {
+                "global": 0.4550950115752672,
+                "target": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0.054415057568351854,
+                  "count": 8,
+                  "events": [
+                    15,
+                    30,
+                    71,
+                    73,
+                    82,
+                    95,
+                    97,
+                    107
+                  ],
+                  "lastAt": 125.16666666666084
+                },
+                "cueMotorOther": {
+                  "value": 0.02645197257598824,
+                  "count": 3,
+                  "events": [
+                    15,
+                    73,
+                    97
+                  ],
+                  "lastAt": 112.94999999999487
+                }
+              }
+            },
+            {
+              "index": 6,
+              "action": {
+                "type": "grasp",
+                "targetId": "object:658"
+              },
+              "q": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "target": "object:658",
+                "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+                "motor": "grasp",
+                "at": 183.91666666670517
+              },
+              "result": {
+                "global": 0.4550950115752672,
+                "target": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "targetMotor": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                },
+                "cueMotorOther": {
+                  "value": 0,
+                  "count": 0,
+                  "events": [],
+                  "lastAt": null
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
