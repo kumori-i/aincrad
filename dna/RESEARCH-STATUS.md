@@ -131,3 +131,25 @@ improvement; first converged with control, second released item without
 sampling. No uninterrupted origin-to-outcome proof in those later cases.
 Portable independent relevance composition exact replay, no earlier own
 forgotten adverse contradiction. Research-only, no default rank.
+
+[Long own-output observation](../docs/research/bottom-up-2027-01-01-integrated-native-genome/own-output-continuity/RESULT.md):
+same fixed native 74197 ordinary 960s life extended to1920s with exact
+36-field prefix and prior individual state; 202,552 checks. Nine own
+outputs, 57,053 observed states compressed into 163 segments / 24,996
+bytes, explicit unknown gaps, seven outputs visible independently of
+peer visibility. Aster naturally acquired a prior output after 1,211.87s,
+sampled and received verified conservative sustained/water relief; no
+causal memory claim. Later 29 nonempty-source choices available, zero
+naturally selected. Diagnostic sample-readiness in held body contexts
+abstained on all digestion/hunger tests (one other context wrong).
+[Retained goal calibration](../docs/research/bottom-up-2027-01-01-integrated-native-genome/learned-output-goal/RESULT.md):
+same paid acquisition; goal formed from four earlier different targets'
+body relief, retained9.083s, changed later optional selection to learned
+sample instead of actual paid valid inspection. 165 checks, 53 exact
+shadow fields, 28 prefix fields, 18 portable replay checks. Paid
+sample failed TOO_FULL. Existing simulator has 24 per-ingestion record
+limit while mass 235g/1400g; read-only diagnostics prove false
+physiological fullness caused by record bookkeeping. No full-path
+advantage; no rank default; preserve physical/proof bounds, design
+separate digestive physiology and provenance representation before further
+goal learning tests.

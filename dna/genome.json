@@ -1300,6 +1300,72 @@
       "capabilities": [
         "learned-state-prerequisite-composition"
       ]
+    },
+    {
+      "id": "own-output-continuity",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-output-continuity.mjs"
+      ],
+      "factory": "createOwnOutputContinuity",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "outputs": 64,
+        "segments": 128
+      },
+      "capabilities": [
+        "own-output-continuity"
+      ]
+    },
+    {
+      "id": "derive-output-relevance",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/derive-output-relevance.mjs"
+      ],
+      "factory": "deriveOwnOutputRelevance",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {},
+      "capabilities": [
+        "own-output-relevance-composition"
+      ]
+    },
+    {
+      "id": "learned-output-goal",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/learned-output-goal.mjs"
+      ],
+      "factory": "formLearnedOutputGoal",
+      "requires": [
+        "senses",
+        "action",
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "maxSeconds": 60,
+        "minDistinct": 2
+      },
+      "capabilities": [
+        "learned-output-goal-continuation"
+      ]
     }
   ],
   "experimentalRuntime": {

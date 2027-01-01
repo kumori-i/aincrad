@@ -316,7 +316,7 @@ novel; 9133 cohort assertions, 118 guards. Cadence extra 32 bursts, 288 vs
 weights worse all five habitats, retain ordinary learning. Pivot to own
 native movement outcomes and visible cue judgment: 74195 fixed 960s
 prefix of earlier long life, shadow-only run underway. No hidden route
-facts, no action/rank override. 
+facts, no action/rank override.
 Embodied route 74195 diagnostic complete: exact 26-field 960s prefix,
 116 qualified native qualitative movement outcomes of 142, 76
 adrift (do not claim paid propulsion). 580 forecasts, context error
@@ -518,7 +518,7 @@ affordance cues/held-count states, direct available and refused
 motor evidence; if sparse, report and allow gradual learning.
 Current native body interface exposes inventory capacity but
 learning task is recognizing future prerequisite availability,
-not hardcoding the grasp sequence. 
+not hardcoding the grasp sequence.
 
 Jan 1 09:12 UTC: state prerequisites test completed live shadow.
 Three native 960s habitats (74196,74200, fresh frozen 74197).
@@ -579,3 +579,98 @@ choices. Compare same first-stage active run with goal shadow and active.
 Not an independent holdout; don't infer subjective intention or continuous
 ownership. Long independent local output observation in 74197 1920s also
 underway. Verify both before promoting modules.
+
+09:40 UTC: long output continuity and goal calibration verified.
+Same fixed 74197 960s ordinary life extended to1920s with exact 36 timestamped
+fields and entire prior individual final state. 202,552 assertions, nine own
+outputs; 57,053 sensed output-state samples compressed to 163 segments
+24,996 JSON bytes; 3,056 new unheld samples when peer invisible across
+seven outputs, 69 reappearances. UNKNOWN not loss; no policy. Aster's
+own loose successor at340.6833s naturally acquired1552.55s (1211.8667s
+later, seven unknown→observed transitions), sampled1555.3167; sustained
+body relief1588.4833, water1594.7; conservative exact ancestry. Four
+complete sustained paths across nine outputs by 1920s; no new release
+after960s. 29 later nonempty-source learned procedure options, no native
+selected. Longer life uncovered genuine opportunity without action
+instruction, no claim policy used observational tracker.
+Held-body readiness diagnostic 4197 checks: digestion 145 distinct rows
+(17 full, no sample offered, zero tentative because insufficient paired
+contrast); hunger 119 all content in qualifying held-object menus,
+zero tentative; occupied 294 one wrong. Need diverse body states, don't
+encode a hidden rule.
+
+Goal sequential 74200 calibration: matched initial active custody
+480.8833s, prospective goal from four earlier distinct own bodily
+benefit targets, learned same next motor. After9.0833s (489.9667s)
+active chose currently offered sample over valid paid control inspection,
+score gap1.431649 within existing1.5. 165 checks, 53 shared original
+fields exact, 28 prefix fields, 18 portable replay checks. Actual paid
+sample failed TOO_FULL at492.25s; no ingestion/relief or complete
+learning path. Earlier peer Mira grasp/release459.6333/468.75 actual
+receipt precludes uninterrupted ancestry. Both first-stage-active
+shadow and goal-active did not sample output; ordinary no-intervention
+control had subsequent relief. Actual causal decision continuity,
+not independent holdout, no default rank.
+
+CRITICAL NEXT: diagnosed non-biological digestive accounting bottleneck.
+On exact same actor snapshot t490s in paid attempted sample: 24 of24
+digestive provenance entries, only234.9736g of1400g physical capacity,
+bite<=30g; digestion sensed settled, no intervening own completion
+before refusal. Read-only existing canIngestMaterial on unchanged clone
+returned TOO_FULL for 0.1,1,10,30g; fewer-entry clone CAN_SWALLOW, actual
+full mass synthetic control TOO_FULL. 16 checks, no state/save modified.
+13 ordinary paid TOO_FULL events across 3 sites, 11 with nearby settled
+low-mass ledger-cap snapshots; not exact at all events. Source
+src/biology.js canIngestMaterial combines R.maxDigestiveInputs and mass;
+interoception.js projects only mass. Proof-retention bounds and
+canonicalization also use maxDigestiveInputs, so DO NOT simply increase
+or remove limit, delete pending entries, edit save, or teach genome the
+24 bookkeeping constant.
+
+Next development: create research-only physiology/provenance design:
+separate physical stomach occupancy and processing from bounded
+individual provenance/feedback bookkeeping. Existing digest uses
+per-ingestion identity, WeakMap proof of authentic input, actual
+mass/kcal/water/toxicity and delayed feedback. Distinguish physical
+fullness from internal storage backpressure; maintain all pending
+proof claims and strict save rejection, no guard relaxation. Investigate
+whether closed-effect material can be conservatively coalesced into a
+physical bolus with separate exact retained receipt evidence; ensure
+exact accounting and enough proof retention, avoid false food reward.
+Unit test conservation, timing, adverse delayed effects and exact
+per-ingestion provenance before native matched tests. The main world
+remains unchanged. If structural change too deep, save design/diagnostic
+and pivot to richer natural body conditions/independent social learning
+rather than forcing release or increasing rank. Fixed spatial panel
+selected by geometry/actual resources (not outcomes) and longer ordinary
+lives may expose hunger/energy variation; never place food or force goals.
+
+09:44 UTC additional design proof: conservative read-only classifier
+digestive-evidence-closure.mjs bounds all future possible personal
+feedback using current flags, residual nutrient upper bounds and
+toxicity upper bound (including terminal no-noticeable-change).
+At failed goal exact snapshot, 16/24 entries closed to *new evidence*
+but represented155.0747g residual physical mass; 8 unresolved entries
+79.8989g. All16 isolated copies ran existing digestion until physically
+empty under maximum nutrient/water acceptance; no future ordinary
+feedback, energy/water accounted exactly within1e-6; original unchanged.
+79 assertions, actual 11 ordinary near-cap snapshots 12–22 closed.
+This supports **separate closed physical residues from pending evidence**
+while preserving old proof IDs and exact digestion order/kinetics;
+closed does not mean disposable. Research-only next structural prototype:
+distinct versioned residue representation with hard bounds, exact
+conservation and old/copy/restore authenticity rejection; pending proof
+limit remains. Do not change native save/default or merely raise 24.
+
+09:45 UTC: isolated digestive partition workbench now demonstrates
+separate bounded pending evidence (24) and closed residues (128) as
+exact object-reference partition, preserves original order and all
+physical rows. WeakMap packet authenticity, stale/mutated invalid,
+no actual action authority or save schema. At failure snapshot 8 pending
+16 residues, hypothetical30g room vs real native TOO_FULL. 300 simulated
+seconds of exact existing native digestive behavior on copied actor,
+partition/flatten each step, 1211 assertions including all actor fields
+and ordinary feedback per step. 26 guards. Next actual integration must
+retain authentic native WeakMap receipt identities and exact order,
+separate residue persistence and pending proof bounds with explicit
+strict new research schema, no native save conversion/relaxed limit.

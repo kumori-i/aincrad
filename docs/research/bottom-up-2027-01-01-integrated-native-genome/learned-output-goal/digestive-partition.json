@@ -1,0 +1,90 @@
+{
+  "checks": 1211,
+  "seconds": 300,
+  "initial": {
+    "pending": 8,
+    "closed": 16,
+    "mass": 234.97361111114253,
+    "projection": {
+      "reason": "hypothetical-room",
+      "eligible": true,
+      "authority": false
+    },
+    "originalNative": "TOO_FULL"
+  },
+  "progression": [
+    {
+      "t": 30,
+      "physicalRows": 23,
+      "pending": 8,
+      "closed": 15,
+      "mass": 178.21972222224176
+    },
+    {
+      "t": 60,
+      "physicalRows": 17,
+      "pending": 5,
+      "closed": 12,
+      "mass": 134.15805555557785
+    },
+    {
+      "t": 90,
+      "physicalRows": 14,
+      "pending": 5,
+      "closed": 9,
+      "mass": 97.79712962964842
+    },
+    {
+      "t": 120,
+      "physicalRows": 14,
+      "pending": 5,
+      "closed": 9,
+      "mass": 64.04712962964649
+    },
+    {
+      "t": 150,
+      "physicalRows": 8,
+      "pending": 4,
+      "closed": 4,
+      "mass": 38.89768518519247
+    },
+    {
+      "t": 180,
+      "physicalRows": 6,
+      "pending": 1,
+      "closed": 5,
+      "mass": 28.639166666673695
+    },
+    {
+      "t": 210,
+      "physicalRows": 3,
+      "pending": 1,
+      "closed": 2,
+      "mass": 20.918333333335582
+    },
+    {
+      "t": 240,
+      "physicalRows": 1,
+      "pending": 1,
+      "closed": 0,
+      "mass": 17.171666666667296
+    },
+    {
+      "t": 270,
+      "physicalRows": 1,
+      "pending": 0,
+      "closed": 1,
+      "mass": 15.671666666667262
+    },
+    {
+      "t": 300,
+      "physicalRows": 1,
+      "pending": 0,
+      "closed": 1,
+      "mass": 14.171666666667187
+    }
+  ],
+  "staleProjection": "invalid",
+  "authority": false,
+  "limitChanged": false
+}

@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {partitionDigestiveRows,physicalOrdering,projectAdmission,PARTITION_RULES} from './digestive-partition-workbench.mjs';
+const p={massKg:70,basalKcalPerDay:2400,waterMlPerDay:2100,stomachCapacityGrams:1400},r=(id,closed=false,extra={})=>({id,remainingMassGrams:1,remainingKcal:0,remainingWaterMl:0,absorbedKcal:0,absorbedWaterMl:0,harm:0,toxicity:0,feedbackSent:closed,sustenanceFeedbackSent:false,waterFeedbackSent:false,...extra});
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},ok=x=>{a.ok(x);n++;};
+const rows=[r('a'),r('b',true),r('c')],packet=partitionDigestiveRows(rows,p);ok(packet);eq(packet.pending.length,2);eq(packet.residues.length,1);eq(packet.authority,false);eq(physicalOrdering(packet),rows);ok(physicalOrdering(packet).every((x,i)=>x===rows[i]));eq(projectAdmission(packet,30).reason,'hypothetical-room');eq(projectAdmission(packet,1400).reason,'physical-full');
+eq(physicalOrdering(structuredClone(packet)),null);eq(projectAdmission(structuredClone(packet),30).reason,'invalid');
+for(const x of [null,[r('x'),r('x')],[r('x',false,{remainingMassGrams:-1})],[r('x',false,{remainingMassGrams:1401})],[r('',true)],[r('x',true,{toxicity:2})]])eq(partitionDigestiveRows(x,p),null);
+eq(partitionDigestiveRows(rows,null),null);
+rows[1].remainingMassGrams=2;eq(physicalOrdering(packet),null);eq(projectAdmission(packet,30).reason,'invalid');rows[1].remainingMassGrams=1;
+eq(projectAdmission(partitionDigestiveRows(rows,p),0).reason,'invalid');
+const pending=Array.from({length:PARTITION_RULES.pending},(_,i)=>r('p'+i));eq(projectAdmission(partitionDigestiveRows(pending,p),1).reason,'pending-evidence-backpressure');eq(partitionDigestiveRows([...pending,r('extra')],p),null);
+const residue=Array.from({length:PARTITION_RULES.residues},(_,i)=>r('r'+i,true));eq(projectAdmission(partitionDigestiveRows(residue,p),1).reason,'residual-accounting-backpressure');eq(partitionDigestiveRows([...residue,r('extra',true)],p),null);
+const mixed=[...pending,...residue];ok(partitionDigestiveRows(mixed,p));eq(projectAdmission(partitionDigestiveRows(mixed,p),1).authority,false);
+console.log(n+' isolated digestive partition boundaries passed');

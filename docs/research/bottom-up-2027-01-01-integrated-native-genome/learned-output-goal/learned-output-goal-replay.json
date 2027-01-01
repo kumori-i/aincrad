@@ -1,0 +1,181 @@
+{
+  "checks": 18,
+  "result": [
+    {
+      "seed": 74200,
+      "arm": "shadow",
+      "formations": 1,
+      "queryCount": 1,
+      "results": [
+        {
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:728",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "acquisitionEvent": 389,
+            "formedAt": 480.88333333322464,
+            "completedTick": 28853,
+            "originEvent": 160,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 177,
+                    "target": "object:727",
+                    "at": 225.53333333340495
+                  },
+                  {
+                    "event": 263,
+                    "target": "object:736",
+                    "at": 338.51666666668746
+                  },
+                  {
+                    "event": 348,
+                    "target": "object:742",
+                    "at": 433.03333333326816
+                  },
+                  {
+                    "event": 365,
+                    "target": "object:738",
+                    "at": 452.14999999991744
+                  }
+                ]
+              }
+            ]
+          },
+          "availability": {
+            "reason": "tentative-own-goal",
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 177,
+                    "target": "object:727",
+                    "at": 225.53333333340495
+                  },
+                  {
+                    "event": 263,
+                    "target": "object:736",
+                    "at": 338.51666666668746
+                  },
+                  {
+                    "event": 348,
+                    "target": "object:742",
+                    "at": 433.03333333326816
+                  },
+                  {
+                    "event": 365,
+                    "target": "object:738",
+                    "at": 452.14999999991744
+                  }
+                ]
+              }
+            ],
+            "authority": false
+          },
+          "at": 489.9666666665497,
+          "t": 29398,
+          "selected": {
+            "type": "inspect_object",
+            "targetId": "object:744"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 74200,
+      "arm": "active",
+      "formations": 1,
+      "queryCount": 1,
+      "results": [
+        {
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:728",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "acquisitionEvent": 389,
+            "formedAt": 480.88333333322464,
+            "completedTick": 28853,
+            "originEvent": 160,
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 177,
+                    "target": "object:727",
+                    "at": 225.53333333340495
+                  },
+                  {
+                    "event": 263,
+                    "target": "object:736",
+                    "at": 338.51666666668746
+                  },
+                  {
+                    "event": 348,
+                    "target": "object:742",
+                    "at": 433.03333333326816
+                  },
+                  {
+                    "event": 365,
+                    "target": "object:738",
+                    "at": 452.14999999991744
+                  }
+                ]
+              }
+            ]
+          },
+          "availability": {
+            "reason": "tentative-own-goal",
+            "paths": [
+              {
+                "need": "energy",
+                "motor": "sample",
+                "support": [
+                  {
+                    "event": 177,
+                    "target": "object:727",
+                    "at": 225.53333333340495
+                  },
+                  {
+                    "event": 263,
+                    "target": "object:736",
+                    "at": 338.51666666668746
+                  },
+                  {
+                    "event": 348,
+                    "target": "object:742",
+                    "at": 433.03333333326816
+                  },
+                  {
+                    "event": 365,
+                    "target": "object:738",
+                    "at": 452.14999999991744
+                  }
+                ]
+              }
+            ],
+            "authority": false
+          },
+          "at": 489.9666666665497,
+          "t": 29398,
+          "selected": {
+            "type": "sample",
+            "targetId": "object:728"
+          }
+        }
+      ]
+    }
+  ]
+}

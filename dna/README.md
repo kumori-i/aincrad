@@ -203,3 +203,25 @@ not instructions to release an item or guaranteed physical success.
 [Three native habitats and live matched shadow](../docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md)
 verified the learned projections. A self-maintained goal and causal full-path
 improvement are still unproven; production and normal-game defaults unchanged.
+
+### Retain and revisit a self-experienced opportunity
+
+createOwnOutputContinuity stores the individual's own witnessed physical
+successor as compressed sampled visible/held/unknown states, independently
+of whether a peer is visible. Returning to a known object is not enough to
+assume the agent perceived it continuously.
+[Longer fixed native life](../docs/research/bottom-up-2027-01-01-integrated-native-genome/own-output-continuity/RESULT.md)
+revealed a natural paid grasp and sample 1,212 simulated seconds after
+origin, with conservative receipt-linked bodily relief, no memory
+intervention or claim that native policy intended this.
+
+deriveOwnOutputRelevance connects earlier private paid custody and
+independent body evidence to a current witnessed output.
+formLearnedOutputGoal and queryLearnedOutputGoal can preserve a tentative
+next motor learned from distinct earlier personally useful outcomes,
+after a verified acquisition. [Sequential matched experiment](../docs/research/bottom-up-2027-01-01-integrated-native-genome/learned-output-goal/RESULT.md)
+causally changed a later actual decision, but the sample was refused
+because of digestive record saturation, not physiology at physical
+capacity. No completed goal advantage, no action dispatch in the portable
+functions, and no normal-game activation. Separate actual body physics
+from accounting resources before further learning tests.

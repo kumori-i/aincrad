@@ -1,0 +1,564 @@
+{
+  "checks": 202552,
+  "retainedMemory": {
+    "outputs": 9,
+    "segments": 163,
+    "serializedBytes": 24996,
+    "maxSegments": 62
+  },
+  "lateNonemptyProcedure": {
+    "options": 29,
+    "menus": 29,
+    "selected": 0
+  },
+  "lateRecovered": [
+    {
+      "actor": "aster",
+      "output": "object:740",
+      "originAt": 340.68333333335215,
+      "custodyAt": 1552.5499999989167,
+      "delay": 1211.8666666655645,
+      "sampledAt": 1555.316666665581,
+      "bodyEffects": [
+        {
+          "effect": "sustained",
+          "at": 1588.4833333322174,
+          "event": 961
+        },
+        {
+          "effect": "water relief",
+          "at": 1594.6999999988784,
+          "event": 968
+        }
+      ],
+      "unknownReappearances": 7
+    }
+  ],
+  "seed": 74197,
+  "prefixFields": 36,
+  "prefixHash": "586b1ac123f5159b37d264b00099acc5a22306c51d7abb4e3c7f1c2cc9dbf103",
+  "observations": 14840,
+  "changes": 163,
+  "recordHash": "1ba688e99499a828a5604ab6fe2798c59099f9cf3d2152dd7b1e1a4e9441fa60",
+  "total": {
+    "origins": 9,
+    "visibleSamples": 4270,
+    "heldSamples": 1778,
+    "unknownSamples": 51005,
+    "visibleNoPeer": 3056,
+    "heldNoPeer": 1248,
+    "unknownNoPeer": 45318,
+    "outputsVisibleWithoutPeer": 7,
+    "outputsHeldWithoutPeer": 5,
+    "reappearance": 69,
+    "ownCustody": 5,
+    "ownSample": 5,
+    "conservativeSustained": 4,
+    "noOwnGrasp": 4,
+    "noOffer": 2,
+    "offerButNoAttempt": 2,
+    "failedPaidGrasps": 0
+  },
+  "earlierOrigins": {
+    "origins": 9,
+    "visibleSamples": 4270,
+    "heldSamples": 1778,
+    "unknownSamples": 51005,
+    "visibleNoPeer": 3056,
+    "heldNoPeer": 1248,
+    "unknownNoPeer": 45318,
+    "outputsVisibleWithoutPeer": 7,
+    "outputsHeldWithoutPeer": 5,
+    "reappearance": 69,
+    "ownCustody": 5,
+    "ownSample": 5,
+    "conservativeSustained": 4,
+    "noOwnGrasp": 4,
+    "noOffer": 2,
+    "offerButNoAttempt": 2,
+    "failedPaidGrasps": 0
+  },
+  "laterOrigins": {
+    "origins": 0,
+    "visibleSamples": 0,
+    "heldSamples": 0,
+    "unknownSamples": 0,
+    "visibleNoPeer": 0,
+    "heldNoPeer": 0,
+    "unknownNoPeer": 0,
+    "outputsVisibleWithoutPeer": 0,
+    "outputsHeldWithoutPeer": 0,
+    "reappearance": 0,
+    "ownCustody": 0,
+    "ownSample": 0,
+    "conservativeSustained": 0,
+    "noOwnGrasp": 0,
+    "noOffer": 0,
+    "offerButNoAttempt": 0,
+    "failedPaidGrasps": 0
+  },
+  "laterProcedureQueries": 29,
+  "laterReadinessQueries": 54,
+  "outputRows": [
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:585",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:724",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 26,
+        "started": 35.5833333333326,
+        "at": 39.49999999999904,
+        "paid": 3.9122129641012853
+      },
+      "originTick": 2370,
+      "visible": 252,
+      "held": 0,
+      "unknown": 7271,
+      "visibleNoPeer": 0,
+      "heldNoPeer": 0,
+      "unknownNoPeer": 5788,
+      "firstVisible": 2370,
+      "firstHeld": null,
+      "firstUnknown": 6150,
+      "reappearAfterUnknown": 0,
+      "last": "unknown",
+      "ownCustody": null,
+      "ownSample": null,
+      "bodyEffects": [],
+      "graspOffers": 2,
+      "graspAttempts": 0,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:585",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:730",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 62,
+        "started": 87.11666666666301,
+        "at": 90.79999999999613,
+        "paid": 3.6737153555403674
+      },
+      "originTick": 5448,
+      "visible": 191,
+      "held": 477,
+      "unknown": 6649,
+      "visibleNoPeer": 0,
+      "heldNoPeer": 4,
+      "unknownNoPeer": 5784,
+      "firstVisible": 5460,
+      "firstHeld": 8325,
+      "firstUnknown": 15480,
+      "reappearAfterUnknown": 0,
+      "last": "unknown",
+      "ownCustody": {
+        "event": 93,
+        "at": 138.68333333333584
+      },
+      "ownSample": {
+        "event": 97,
+        "at": 146.56666666667545
+      },
+      "bodyEffects": [
+        {
+          "effect": "sustained",
+          "at": 192.05000000004497,
+          "event": 135
+        },
+        {
+          "effect": "water relief",
+          "at": 195.98333333338144,
+          "event": 138
+        }
+      ],
+      "graspOffers": 9,
+      "graspAttempts": 2,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:584",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:732",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 136,
+        "started": 190.85000000004402,
+        "at": 194.05000000004657,
+        "paid": 3.187860944969248
+      },
+      "originTick": 11643,
+      "visible": 174,
+      "held": 0,
+      "unknown": 6730,
+      "visibleNoPeer": 4,
+      "heldNoPeer": 0,
+      "unknownNoPeer": 5784,
+      "firstVisible": 11655,
+      "firstHeld": null,
+      "firstUnknown": 14265,
+      "reappearAfterUnknown": 0,
+      "last": "unknown",
+      "ownCustody": null,
+      "ownSample": null,
+      "bodyEffects": [],
+      "graspOffers": 0,
+      "graspAttempts": 0,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:584",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:734",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 191,
+        "started": 245.05000000008715,
+        "at": 248.30000000008974,
+        "paid": 3.238509658684876
+      },
+      "originTick": 14898,
+      "visible": 1009,
+      "held": 469,
+      "unknown": 5209,
+      "visibleNoPeer": 607,
+      "heldNoPeer": 447,
+      "unknownNoPeer": 4730,
+      "firstVisible": 14910,
+      "firstHeld": 23565,
+      "firstUnknown": 19485,
+      "reappearAfterUnknown": 2,
+      "last": "unknown",
+      "ownCustody": {
+        "event": 325,
+        "at": 392.68333333330486
+      },
+      "ownSample": {
+        "event": 450,
+        "at": 539.6499999998379
+      },
+      "bodyEffects": [],
+      "graspOffers": 37,
+      "graspAttempts": 3,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:259",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:740",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 270,
+        "started": 337.7833333333548,
+        "at": 340.68333333335215,
+        "paid": 2.896133842218102
+      },
+      "originTick": 20441,
+      "visible": 381,
+      "held": 180,
+      "unknown": 5757,
+      "visibleNoPeer": 262,
+      "heldNoPeer": 180,
+      "unknownNoPeer": 5341,
+      "firstVisible": 20445,
+      "firstHeld": 93165,
+      "firstUnknown": 20880,
+      "reappearAfterUnknown": 7,
+      "last": "unknown",
+      "ownCustody": {
+        "event": 933,
+        "at": 1552.5499999989167
+      },
+      "ownSample": {
+        "event": 935,
+        "at": 1555.316666665581
+      },
+      "bodyEffects": [
+        {
+          "effect": "sustained",
+          "at": 1588.4833333322174,
+          "event": 961
+        },
+        {
+          "effect": "water relief",
+          "at": 1594.6999999988784,
+          "event": 968
+        }
+      ],
+      "graspOffers": 15,
+      "graspAttempts": 1,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:259",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:744",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 328,
+        "started": 398.18333333329986,
+        "at": 401.0499999999639,
+        "paid": 2.862182994108596
+      },
+      "originTick": 24063,
+      "visible": 1244,
+      "held": 0,
+      "unknown": 4832,
+      "visibleNoPeer": 1204,
+      "heldNoPeer": 0,
+      "unknownNoPeer": 4463,
+      "firstVisible": 24075,
+      "firstHeld": null,
+      "firstUnknown": 35205,
+      "reappearAfterUnknown": 30,
+      "last": "unknown",
+      "ownCustody": null,
+      "ownSample": null,
+      "bodyEffects": [],
+      "graspOffers": 11,
+      "graspAttempts": 0,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:259",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:748",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 393,
+        "started": 472.449999999899,
+        "at": 475.1499999998965,
+        "paid": 2.690557227461223
+      },
+      "originTick": 28509,
+      "visible": 948,
+      "held": 0,
+      "unknown": 4832,
+      "visibleNoPeer": 908,
+      "heldNoPeer": 0,
+      "unknownNoPeer": 4463,
+      "firstVisible": 28515,
+      "firstHeld": null,
+      "firstUnknown": 35205,
+      "reappearAfterUnknown": 30,
+      "last": "unknown",
+      "ownCustody": null,
+      "ownSample": null,
+      "bodyEffects": [],
+      "graspOffers": 0,
+      "graspAttempts": 0,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:584",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:749",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 408,
+        "started": 495.499999999878,
+        "at": 498.13333333320895,
+        "paid": 2.622226518568836
+      },
+      "originTick": 29888,
+      "visible": 53,
+      "held": 497,
+      "unknown": 5138,
+      "visibleNoPeer": 53,
+      "heldNoPeer": 475,
+      "unknownNoPeer": 4751,
+      "firstVisible": 29895,
+      "firstHeld": 30690,
+      "firstUnknown": 38145,
+      "reappearAfterUnknown": 0,
+      "last": "unknown",
+      "ownCustody": {
+        "event": 418,
+        "at": 511.46666666653016
+      },
+      "ownSample": {
+        "event": 420,
+        "at": 514.4333333331941
+      },
+      "bodyEffects": [
+        {
+          "effect": "sustained",
+          "at": 547.5999999998306,
+          "event": 457
+        },
+        {
+          "effect": "water relief",
+          "at": 553.8166666664916,
+          "event": 460
+        }
+      ],
+      "graspOffers": 5,
+      "graspAttempts": 2,
+      "failedPaidGrasps": 0
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:584",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "output": "object:754",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 575,
+        "started": 727.6333333330002,
+        "at": 730.1666666663313,
+        "paid": 2.5288303432949224
+      },
+      "originTick": 43810,
+      "visible": 18,
+      "held": 155,
+      "unknown": 4587,
+      "visibleNoPeer": 18,
+      "heldNoPeer": 142,
+      "unknownNoPeer": 4214,
+      "firstVisible": 43815,
+      "firstHeld": 44085,
+      "firstUnknown": 46410,
+      "reappearAfterUnknown": 0,
+      "last": "unknown",
+      "ownCustody": {
+        "event": 579,
+        "at": 734.6166666663272
+      },
+      "ownSample": {
+        "event": 581,
+        "at": 737.4666666663246
+      },
+      "bodyEffects": [
+        {
+          "effect": "sustained",
+          "at": 770.6333333329611,
+          "event": 617
+        },
+        {
+          "effect": "water relief",
+          "at": 776.8499999996221,
+          "event": 624
+        }
+      ],
+      "graspOffers": 2,
+      "graspAttempts": 2,
+      "failedPaidGrasps": 0
+    }
+  ],
+  "ecologyValidation": {
+    "accepted": true,
+    "digest": "581cffc4cc8fbf42db6b24285278242e702b232bb2e3f0805be58a7c5096e580",
+    "elapsed": 1919.9999999985826,
+    "plants": 641,
+    "animals": 43,
+    "materials": 7
+  }
+}

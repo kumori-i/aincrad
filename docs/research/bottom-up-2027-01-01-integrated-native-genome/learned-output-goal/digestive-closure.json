@@ -1,0 +1,542 @@
+{
+  "checks": 79,
+  "snapshotAt": 490,
+  "closed": 16,
+  "pending": 8,
+  "closedMass": 155.07472222224717,
+  "pendingMass": 79.89888888889536,
+  "classified": [
+    {
+      "id": "ingestion:3",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 9.994166666672655,
+      "kcal": 0,
+      "water": 3.109296296298165,
+      "toxicity": 0.015
+    },
+    {
+      "id": "ingestion:5",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-water",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 5.431666666669894,
+      "kcal": 0,
+      "water": 1.6898518518527474,
+      "toxicity": 0.015
+    },
+    {
+      "id": "ingestion:14",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 0.6066666666628598,
+      "kcal": 0.3201851851830126,
+      "water": 0.5156666666631506,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:17",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 3.386666666666865,
+      "kcal": 1.787407407406587,
+      "water": 2.8786666666652048,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:19",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 3.745000000000545,
+      "kcal": 1.9765277777770502,
+      "water": 3.1832499999987194,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:20",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 4.098333333334242,
+      "kcal": 2.163009259258624,
+      "water": 3.4835833333322315,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:22",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 4.448333333334651,
+      "kcal": 2.3477314814809374,
+      "water": 3.78108333333232,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:26",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 7.898333333337029,
+      "kcal": 4.168564814814957,
+      "water": 6.71358333333299,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:36",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 4.253333333334611,
+      "kcal": 2.308952380953919,
+      "water": 3.4026666666671486,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:37",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 5.380000000001454,
+      "kcal": 2.920571428573307,
+      "water": 4.304000000000449,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:40",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 12.791666666671182,
+      "kcal": 6.751157407407517,
+      "water": 10.872916666664391,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:42",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 13.1183333333379,
+      "kcal": 6.92356481481492,
+      "water": 11.150583333330875,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:43",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 13.441666666671283,
+      "kcal": 7.094212962963068,
+      "water": 11.425416666664027,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:44",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 13.763333333338,
+      "kcal": 7.263981481481585,
+      "water": 11.698833333330514,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:47",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-sustained",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 1.52666666666711,
+      "kcal": 0.8287619047620565,
+      "water": 1.221333333333327,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:49",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-sustained",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 1.7081481481485836,
+      "kcal": 0.9272804232805754,
+      "water": 1.366518518518484,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:61",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 17.982222222220344,
+      "kcal": 9.761777777778953,
+      "water": 14.385777777774047,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:62",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 19.635555555553935,
+      "kcal": 10.6593015873026,
+      "water": 15.708444444440127,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:63",
+      "status": {
+        "closed": true,
+        "reason": "all-remaining-feedback-impossible",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 20.53111111110963,
+      "kcal": 11.145460317461243,
+      "water": 16.424888888884677,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:66",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-sustained",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 3.821851851852396,
+      "kcal": 2.074719576719222,
+      "water": 3.0574814814809574,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:69",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-sustained",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 4.137407407407962,
+      "kcal": 2.2460211640209047,
+      "water": 3.3099259259255422,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:72",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-sustained",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 4.2448148148153,
+      "kcal": 2.3043280423278154,
+      "water": 3.395851851851516,
+      "toxicity": 0
+    },
+    {
+      "id": "ingestion:74",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-water",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 29.121666666667466,
+      "kcal": 0,
+      "water": 9.060074074074155,
+      "toxicity": 0.015
+    },
+    {
+      "id": "ingestion:75",
+      "status": {
+        "closed": false,
+        "reason": "possible-future-sustained",
+        "physicalMustRemain": true,
+        "authority": false
+      },
+      "mass": 29.906666666666652,
+      "kcal": 16.235047619047627,
+      "water": 23.925333333333292,
+      "toxicity": 0
+    }
+  ],
+  "simulations": [
+    {
+      "id": "ingestion:3",
+      "steps": 200,
+      "energy": 0,
+      "water": 3.1092962962798083,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:14",
+      "steps": 7,
+      "energy": 0.3201851851830497,
+      "water": 0.5156666666625824,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:17",
+      "steps": 34,
+      "energy": 1.7874074074065334,
+      "water": 2.8786666666649126,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:19",
+      "steps": 38,
+      "energy": 1.9765277777771075,
+      "water": 3.1832499999986794,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:20",
+      "steps": 41,
+      "energy": 2.1630092592587857,
+      "water": 3.4835833333322626,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:22",
+      "steps": 45,
+      "energy": 2.3477314814811905,
+      "water": 3.7810833333326173,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:26",
+      "steps": 79,
+      "energy": 4.168564814814289,
+      "water": 6.713583333335464,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:36",
+      "steps": 32,
+      "energy": 2.308952380954196,
+      "water": 3.402666666664345,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:37",
+      "steps": 41,
+      "energy": 2.9205714285728277,
+      "water": 4.303999999997359,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:40",
+      "steps": 128,
+      "energy": 6.7511574074083,
+      "water": 10.872916666672836,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:42",
+      "steps": 132,
+      "energy": 6.923564814815819,
+      "water": 11.15058333333991,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:43",
+      "steps": 135,
+      "energy": 7.094212962964065,
+      "water": 11.425416666673527,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:44",
+      "steps": 138,
+      "energy": 7.263981481482659,
+      "water": 11.698833333340417,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:61",
+      "steps": 135,
+      "energy": 9.761777777780082,
+      "water": 14.385777777765043,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:62",
+      "steps": 148,
+      "energy": 10.659301587303702,
+      "water": 15.708444444429915,
+      "feedback": 0
+    },
+    {
+      "id": "ingestion:63",
+      "steps": 154,
+      "energy": 11.145460317462437,
+      "water": 16.42488888887374,
+      "feedback": 0
+    }
+  ],
+  "cohorts": [
+    {
+      "seed": 74196,
+      "cases": [
+        {
+          "actor": "aster",
+          "event": 298,
+          "snapshotAt": 360,
+          "count": 24,
+          "closed": 17,
+          "pending": 7
+        },
+        {
+          "actor": "mira",
+          "event": 298,
+          "snapshotAt": 370,
+          "count": 24,
+          "closed": 17,
+          "pending": 7
+        },
+        {
+          "actor": "aster",
+          "event": 358,
+          "snapshotAt": 430,
+          "count": 24,
+          "closed": 19,
+          "pending": 5
+        },
+        {
+          "actor": "mira",
+          "event": 351,
+          "snapshotAt": 430,
+          "count": 24,
+          "closed": 22,
+          "pending": 2
+        },
+        {
+          "actor": "aster",
+          "event": 576,
+          "snapshotAt": 730,
+          "count": 24,
+          "closed": 12,
+          "pending": 12
+        },
+        {
+          "actor": "aster",
+          "event": 648,
+          "snapshotAt": 800,
+          "count": 24,
+          "closed": 17,
+          "pending": 7
+        },
+        {
+          "actor": "mira",
+          "event": 662,
+          "snapshotAt": 900,
+          "count": 24,
+          "closed": 18,
+          "pending": 6
+        }
+      ]
+    },
+    {
+      "seed": 74200,
+      "cases": [
+        {
+          "actor": "aster",
+          "event": 420,
+          "snapshotAt": 520,
+          "count": 24,
+          "closed": 15,
+          "pending": 9
+        }
+      ]
+    },
+    {
+      "seed": 74197,
+      "cases": [
+        {
+          "actor": "mira",
+          "event": 302,
+          "snapshotAt": 370,
+          "count": 24,
+          "closed": 18,
+          "pending": 6
+        },
+        {
+          "actor": "aster",
+          "event": 347,
+          "snapshotAt": 420,
+          "count": 24,
+          "closed": 17,
+          "pending": 7
+        },
+        {
+          "actor": "mira",
+          "event": 356,
+          "snapshotAt": 440,
+          "count": 24,
+          "closed": 21,
+          "pending": 3
+        }
+      ]
+    }
+  ],
+  "authority": false
+}

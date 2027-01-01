@@ -1416,4 +1416,37 @@ replay cmp output-relevance-results0.json "$retainedOutput/output-relevance-resu
 replay node audit-derived-relevance.mjs output-relevance-results1.json body-context-output-continuation-shadow-0.json body-context-output-continuation-active-0.json
 replay cmp output-relevance-results1.json "$retainedOutput/output-relevance-results1.json"
 
+continuity="$integrated/own-output-continuity"
+(cd "$continuity";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cp "$continuity/"*.mjs .
+cmp own-output-continuity.mjs "$repo/dna/experimental/own-output-continuity.mjs"
+cmp derive-output-relevance.mjs "$repo/dna/experimental/derive-output-relevance.mjs"
+node test-output-continuity.mjs
+replay node continuity-long-run.mjs 1 admission-withheld repeated 1920 shadow
+replay node audit-continuity-long.mjs repeated-continuity-long-1.json repeated-readiness-live-1.json continuity-long-results.json
+replay cmp continuity-long-results.json "$continuity/continuity-long-results.json"
+replay node audit-held-body-readiness.mjs held-body-readiness.json repeated-loose-0.json body-context-loose-0.json repeated-loose-1.json
+replay cmp held-body-readiness.json "$continuity/held-body-readiness.json"
+
+outputGoal="$integrated/learned-output-goal"
+(cd "$outputGoal";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cp "$outputGoal/"*.mjs .
+cmp learned-output-goal.mjs "$repo/dna/experimental/learned-output-goal.mjs"
+node test-output-goal.mjs
+node test-learned-output-goal.mjs
+replay node output-goal-run.mjs 0 admission-withheld body-context 960 shadow active shadow
+replay node output-goal-run.mjs 0 admission-withheld body-context 960 shadow active active
+replay node audit-output-goal-causal.mjs body-context-output-goal-shadow-0.json body-context-output-goal-active-0.json body-context-output-continuation-active-0.json body-context-output-continuation-shadow-0.json output-goal-results.json
+replay cmp output-goal-results.json "$outputGoal/output-goal-results.json"
+replay node audit-learned-output-goal.mjs learned-output-goal-replay.json body-context-output-goal-shadow-0.json body-context-output-goal-active-0.json
+replay cmp learned-output-goal-replay.json "$outputGoal/learned-output-goal-replay.json"
+replay node audit-digestive-bottleneck.mjs output-goal-results.json body-context-output-goal-active-0.json digestive-bottleneck.json repeated-loose-0.json body-context-loose-0.json repeated-loose-1.json
+replay cmp digestive-bottleneck.json "$outputGoal/digestive-bottleneck.json"
+node test-digestive-closure.mjs
+replay node audit-digestive-closure.mjs digestive-bottleneck.json body-context-output-goal-active-0.json digestive-closure.json repeated-loose-0.json body-context-loose-0.json repeated-loose-1.json
+replay cmp digestive-closure.json "$outputGoal/digestive-closure.json"
+node test-digestive-partition.mjs
+replay node audit-digestive-partition.mjs digestive-bottleneck.json body-context-output-goal-active-0.json digestive-partition.json
+replay cmp digestive-partition.json "$outputGoal/digestive-partition.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

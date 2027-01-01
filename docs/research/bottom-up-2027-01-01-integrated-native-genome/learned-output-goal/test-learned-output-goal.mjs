@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {formLearnedOutputGoal,queryLearnedOutputGoal} from './learned-output-goal.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},offer={scope:s,t:5,at:2,gate:{origin:{output:'target',outputCue:'cue',event:1},choice:{action:{type:'m'}},priorBody:[{event:2},{event:3}],needs:['energy']}},c={...s,target:'target',cue:'cue',motor:'m',started:2,at:4,paid:2,event:10,outputState:'held'},b=(event,target,extra={})=>({...s,outputTarget:target,outputCue:'cue',recognitionEvent:event,recognizedAt:1,effect:'sustained',pain:'none',energy:'easing',secondMotor:'x',...extra}),bs=[b(2,'a'),b(3,'b')],g=formLearnedOutputGoal(s,offer,c,bs,10);
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},ok=x=>{a.ok(x);n++;};ok(g);eq(g.paths[0].motor,'x');eq(g.paths[0].support.length,2);
+for(const x of [null,{...c,actor:'B'},{...c,session:'q'},{...c,scene:'q'},{...c,epoch:2},{...c,paid:3},{...c,started:2.1},{...c,motor:'z'},{...c,target:'other'},{...c,cue:'other'},{...c,outputState:'loose'},{...c,event:0}])eq(formLearnedOutputGoal(s,offer,x,bs,10),null);
+eq(formLearnedOutputGoal(s,offer,c,[bs[0]],10),null);eq(formLearnedOutputGoal(s,offer,c,[b(2,'a'),b(3,'a')],10),null);eq(formLearnedOutputGoal(s,offer,c,[...bs,b(4,'z',{effect:'discomfort'})],10),null);eq(formLearnedOutputGoal(s,offer,c,bs,5),null);
+const obs={...s,t:11,at:5,target:'target',held:true,cue:'cue',present:true,needs:['energy']},q=(o=obs,body=bs,h=[],goal=g)=>queryLearnedOutputGoal(s,goal,o,body,h);
+eq(q().reason,'tentative-own-goal');eq(q().paths,g.paths);eq(q().authority,false);
+for(const x of [null,{...obs,actor:'B'},{...obs,session:'q'},{...obs,epoch:2},{...obs,scene:'q'},{...obs,t:10},{...obs,at:4},{...obs,at:65},{...obs,held:false},{...obs,present:false},{...obs,cue:'other'},{...obs,target:'other'},{...obs,needs:[]}])eq(q(x).paths.length,0);
+eq(q(obs,[bs[0]]).paths.length,0);eq(q(obs,[...bs,b(4,'z',{effect:'discomfort'})]).reason,'own-adverse');
+eq(q(obs,bs,[{...s,target:'target',t:11,at:4.5,changesTarget:true}]).reason,'own-intervening-action');eq(q(obs,bs,[{...s,target:'target',t:11,at:4.5,changesTarget:false}]).reason,'tentative-own-goal');eq(q({...obs,held:false}).reason,'current-state-uncertain');eq(q().reason,'tentative-own-goal'); // uncertainty did not erase goal
+console.log(n+' portable retained goal safeguards passed');

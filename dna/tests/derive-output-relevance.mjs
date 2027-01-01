@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';import {deriveOwnOutputRelevance} from '../experimental/derive-output-relevance.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},q={...s,at:10,target:'new',cue:'thing',needs:['need']},o={...s,source:'source',output:'new',outputCue:'thing',outputState:'loose',event:1,started:1,at:2,paid:1},g={...s,target:'old',cue:'thing',motor:'x',outputState:'held',event:2,started:3,at:4,paid:1},b={...s,target:'old',cue:'thing',event:3,sampledAt:5,observedAt:6,eases:['need'],adverse:false};
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},go=(query=q,origin=o,grips=[g],effects=[b],scope=s)=>deriveOwnOutputRelevance(scope,query,origin,grips,effects);
+const p=go();eq(p.reason,'tentative-own-relevance');eq(p.motors[0].motor,'x');eq(p.support[0].target,'old');eq(p.guaranteed,false);
+for(const x of [null,{...q,needs:[]},{...q,needs:['need','need']},{...q,target:'other'},{...q,cue:'other'},{...q,actor:'B'},{...q,at:2}])eq(go(x).reason==='tentative-own-relevance',false);
+for(const x of [null,{...o,actor:'B'},{...o,session:'B'},{...o,epoch:1},{...o,scene:'z'},{...o,source:'new'},{...o,outputState:'held'},{...o,paid:0},{...o,paid:2},{...o,at:10}])eq(go(q,x).reason==='tentative-own-relevance',false);
+for(const x of [[],[{...g,target:'new'}],[{...g,actor:'B'}],[{...g,cue:'other'}],[{...g,at:10}],[{...g,paid:0}],[{...g,outputState:'loose'}]])eq(go(q,o,x).reason==='tentative-own-relevance',false);
+for(const x of [[],[{...b,target:'new'}],[{...b,actor:'B'}],[{...b,observedAt:10}],[{...b,eases:[]}],[{...b,adverse:true}],[b,{...b,event:4,adverse:true}]])eq(go(q,o,[g],x).reason==='tentative-own-relevance',false);
+eq(go(q,o,[g,{...g,motor:'y',target:'another',event:4}], [b]).motors.map(x=>x.motor),['x','y']);eq(go(q,o,[g],[{...b,eases:['different']}]).reason,'insufficient-own-evidence');
+console.log(n+' own output relevance safeguards passed');

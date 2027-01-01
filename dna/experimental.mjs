@@ -80,3 +80,7 @@ export {createOwnLooseProcedureMemory,LOOSE_PROCEDURE_RULES} from './experimenta
 export {createOwnReadinessMemory,READINESS_RULES} from './experimental/own-readiness.mjs';
 export {createOwnStateTransitionMemory,STATE_TRANSITION_RULES} from './experimental/own-state-transition.mjs';
 export {composeStatePrerequisites,STATE_PREREQUISITE_RULES} from './experimental/compose-prerequisite.mjs';
+
+export {createOwnOutputContinuity,OUTPUT_CONTINUITY_RULES} from './experimental/own-output-continuity.mjs';
+export {deriveOwnOutputRelevance} from './experimental/derive-output-relevance.mjs';
+export {formLearnedOutputGoal,queryLearnedOutputGoal,LEARNED_OUTPUT_GOAL_RULES} from './experimental/learned-output-goal.mjs';

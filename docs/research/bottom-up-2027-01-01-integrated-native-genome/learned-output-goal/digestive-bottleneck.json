@@ -1,0 +1,174 @@
+{
+  "checks": 16,
+  "seed": 74200,
+  "actor": "aster",
+  "choiceAt": 489.9666666665497,
+  "failedAt": 492.24999999988097,
+  "snapshotAt": 490,
+  "priorDigestion": "settled",
+  "entries": 24,
+  "maxEntries": 24,
+  "occupiedMassGrams": 234.97361111114253,
+  "physicalCapacityGrams": 1400,
+  "maxBiteGrams": 30,
+  "interveningActorCompletions": 0,
+  "readOnlyAtCap": "TOO_FULL",
+  "readOnlyCopiedOneFewer": "CAN_SWALLOW",
+  "physicallyFullControl": "TOO_FULL",
+  "cohorts": [
+    {
+      "seed": 74196,
+      "failures": 8,
+      "nearSnapshots": 8,
+      "nearSettledAtLedgerCap": 7,
+      "near": [
+        {
+          "actor": "aster",
+          "event": 298,
+          "at": 360.78333333333387,
+          "snapshotAt": 360,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 420.21791666676006,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "mira",
+          "event": 298,
+          "at": 368.8166666666599,
+          "snapshotAt": 370,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 450.66101851860867,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "aster",
+          "event": 358,
+          "at": 431.38333333326966,
+          "snapshotAt": 430,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 335.77625000008476,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "mira",
+          "event": 351,
+          "at": 432.76666666660174,
+          "snapshotAt": 430,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 321.327685185275,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "aster",
+          "event": 422,
+          "at": 503.31666666653757,
+          "snapshotAt": 500,
+          "digestion": "settled",
+          "entries": 23,
+          "mass": 225.55458333339598,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "aster",
+          "event": 576,
+          "at": 732.4333333329959,
+          "snapshotAt": 730,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 457.74115740746754,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "aster",
+          "event": 648,
+          "at": 799.3499999996017,
+          "snapshotAt": 800,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 318.6920833334116,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "mira",
+          "event": 662,
+          "at": 896.2333333328469,
+          "snapshotAt": 900,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 248.94708333338644,
+          "lowPhysicalMass": true
+        }
+      ]
+    },
+    {
+      "seed": 74200,
+      "failures": 2,
+      "nearSnapshots": 2,
+      "nearSettledAtLedgerCap": 1,
+      "near": [
+        {
+          "actor": "mira",
+          "event": 283,
+          "at": 344.18333333334897,
+          "snapshotAt": 340,
+          "digestion": "settled",
+          "entries": 23,
+          "mass": 374.79250000007346,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "aster",
+          "event": 420,
+          "at": 518.8999999998567,
+          "snapshotAt": 520,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 204.46138888890118,
+          "lowPhysicalMass": true
+        }
+      ]
+    },
+    {
+      "seed": 74197,
+      "failures": 3,
+      "nearSnapshots": 3,
+      "nearSettledAtLedgerCap": 3,
+      "near": [
+        {
+          "actor": "mira",
+          "event": 302,
+          "at": 369.7833333333257,
+          "snapshotAt": 370,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 383.3563425926979,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "aster",
+          "event": 347,
+          "at": 419.3499999999473,
+          "snapshotAt": 420,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 318.74523148156527,
+          "lowPhysicalMass": true
+        },
+        {
+          "actor": "mira",
+          "event": 356,
+          "at": 435.81666666659896,
+          "snapshotAt": 440,
+          "digestion": "settled",
+          "entries": 24,
+          "mass": 270.37578703711773,
+          "lowPhysicalMass": true
+        }
+      ]
+    }
+  ]
+}
