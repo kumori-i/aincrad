@@ -233,3 +233,5 @@ not a final result. Continue the same frozen run from the 3600s checkpoint.
 The identical run reached 7200s (two world days): 628 plants, 41 animals,
 six natural materials, all fresh, no sensory contrast yet. Continue from
 the 7200s snapshot; the only selection gate is at the fixed 14400s horizon.
+At 10800s (three days): 628 plants, 22 animals and 25 natural materials,
+all fresh; no odor contrast. The final chunk continues without changes.
