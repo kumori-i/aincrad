@@ -91,3 +91,5 @@ export {formPreparedInquiryGoal,queryPreparedInquiryGoal,PREPARED_INQUIRY_RULES}
 
 export {recognizeVisibleNoChange,VISIBLE_NO_CHANGE_RULES} from './experimental/peer-visible-no-change.mjs';
 export {createNativePeerNoChangePort as createPeerVisibleNoChangeMemory} from './experimental/native-peer-no-change-port.mjs';
+
+export {createConsolidatingBodyChain,BODY_CHAIN_ARCHIVE_RULES} from './experimental/consolidating-body-chain.mjs';

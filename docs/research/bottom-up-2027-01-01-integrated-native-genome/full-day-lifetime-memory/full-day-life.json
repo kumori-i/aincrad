@@ -1,0 +1,402 @@
+{
+  "checks": 5782,
+  "study": "fixed full-day sparse continuation, preparation stage active if genuine, goal shadow, observer-only social memory",
+  "out": [
+    {
+      "seed": 74203,
+      "band": "sparse",
+      "plannedSeconds": 3600,
+      "seconds": 3600.0000000182276,
+      "initialPlantUnion": 2,
+      "initialWater": {
+        "mira": {
+          "id": "ozark-water:-117:-70",
+          "x": -9360,
+          "y": -5600,
+          "distance": 144.22205101855957
+        },
+        "aster": {
+          "id": "ozark-water:-116:-69",
+          "x": -9280,
+          "y": -5520,
+          "distance": 200
+        }
+      },
+      "ecology": {
+        "accepted": true,
+        "digest": "19c6501313643c9e3051559da0dc7b078b3d09cba6cdb6934c439677d7885cc6",
+        "elapsed": 3600.0000000182276,
+        "plants": 639,
+        "animals": 40,
+        "materials": 8
+      },
+      "individuals": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "observedMenuCount": 153,
+          "distinctSensedObjects": 18,
+          "distinctCues": 5,
+          "observedTravelPx": 24010.636466901717,
+          "maxDistanceFromSpawnPx": 7273.430005032612,
+          "bodySamples": 360,
+          "hunger": {
+            "content": 107,
+            "peckish": 15,
+            "hungry": 28,
+            "faint with hunger": 210
+          },
+          "energy": {
+            "steady": 11,
+            "waning": 52,
+            "low": 66,
+            "depleted": 231
+          },
+          "thirst": {
+            "quenched": 354,
+            "dry mouth": 6
+          },
+          "digestion": {
+            "empty": 273,
+            "settled": 87
+          },
+          "firstNonContentHunger": {
+            "at": 1080,
+            "state": "peckish"
+          },
+          "physicalOutcomes": {
+            "material-detached": 11,
+            "custody-acquired": 11,
+            "observed-nondetachment": 23
+          },
+          "actualOwnLooseOrigins": 3,
+          "actualOwnCustodies": 11,
+          "sampleAttempts": 20,
+          "swallowed": 20,
+          "distinctIntakeTargets": 12,
+          "failures": {},
+          "authenticSampleFeedback": {
+            "sustained": 16,
+            "water relief": 12
+          },
+          "authenticAllBodyFeedback": {
+            "water relief": 25,
+            "sustained": 16
+          },
+          "conservativeLooseSustained": 0,
+          "prospectiveNonemptyProcedureOptions": 0,
+          "naturallySelectedSupported": 0,
+          "peerMotionSamples": 62,
+          "socialPredictions": 3,
+          "partition": [],
+          "finalBody": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "depleted",
+            "stamina": "easy breathing",
+            "fatigue": "tired",
+            "sleepiness": "struggling to stay awake",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "finalPhysical": {
+            "pending": 0,
+            "residues": 0,
+            "mass": 0
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "observedMenuCount": 178,
+          "distinctSensedObjects": 22,
+          "distinctCues": 5,
+          "observedTravelPx": 32378.323051663647,
+          "maxDistanceFromSpawnPx": 5902.290082070183,
+          "bodySamples": 360,
+          "hunger": {
+            "content": 132,
+            "peckish": 15,
+            "hungry": 11,
+            "faint with hunger": 202
+          },
+          "energy": {
+            "steady": 11,
+            "waning": 57,
+            "low": 69,
+            "depleted": 223
+          },
+          "thirst": {
+            "quenched": 348,
+            "dry mouth": 12
+          },
+          "digestion": {
+            "empty": 261,
+            "settled": 98,
+            "full": 1
+          },
+          "firstNonContentHunger": {
+            "at": 1330,
+            "state": "peckish"
+          },
+          "physicalOutcomes": {
+            "material-detached": 13,
+            "observed-nondetachment": 24,
+            "custody-acquired": 11
+          },
+          "actualOwnLooseOrigins": 3,
+          "actualOwnCustodies": 11,
+          "sampleAttempts": 27,
+          "swallowed": 27,
+          "distinctIntakeTargets": 15,
+          "failures": {},
+          "authenticSampleFeedback": {
+            "sustained": 20,
+            "water relief": 17
+          },
+          "authenticAllBodyFeedback": {
+            "water relief": 31,
+            "sustained": 20
+          },
+          "conservativeLooseSustained": 2,
+          "prospectiveNonemptyProcedureOptions": 0,
+          "naturallySelectedSupported": 0,
+          "peerMotionSamples": 94,
+          "socialPredictions": 7,
+          "partition": [],
+          "finalBody": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "depleted",
+            "stamina": "easy breathing",
+            "fatigue": "tired",
+            "sleepiness": "struggling to stay awake",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "finalPhysical": {
+            "pending": 0,
+            "residues": 0,
+            "mass": 0
+          }
+        }
+      ]
+    },
+    {
+      "seed": 74204,
+      "band": "sparse",
+      "plannedSeconds": 3600,
+      "seconds": 3600.0000000182276,
+      "initialPlantUnion": 1,
+      "initialWater": {
+        "mira": {
+          "id": "ozark-water:-64:-36",
+          "x": -5120,
+          "y": -2880,
+          "distance": 226.27416997969522
+        },
+        "aster": {
+          "id": "ozark-water:-64:-36",
+          "x": -5120,
+          "y": -2880,
+          "distance": 288.44410203711914
+        }
+      },
+      "ecology": {
+        "accepted": true,
+        "digest": "fc31e1464f3f5fc77ba93290e91eddea80027ec6d552663bef85550ec0d8ee40",
+        "elapsed": 3600.0000000182276,
+        "plants": 637,
+        "animals": 42,
+        "materials": 8
+      },
+      "individuals": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "observedMenuCount": 328,
+          "distinctSensedObjects": 58,
+          "distinctCues": 12,
+          "observedTravelPx": 38540.07684165339,
+          "maxDistanceFromSpawnPx": 9219.160327584756,
+          "bodySamples": 360,
+          "hunger": {
+            "content": 201,
+            "peckish": 30,
+            "hungry": 93,
+            "ravenous": 36
+          },
+          "energy": {
+            "steady": 10,
+            "waning": 165,
+            "low": 126,
+            "depleted": 59
+          },
+          "thirst": {
+            "quenched": 262,
+            "dry mouth": 98
+          },
+          "digestion": {
+            "empty": 147,
+            "settled": 212,
+            "overfull": 1
+          },
+          "firstNonContentHunger": {
+            "at": 310,
+            "state": "peckish"
+          },
+          "physicalOutcomes": {
+            "material-detached": 28,
+            "observed-nondetachment": 64,
+            "custody-acquired": 16
+          },
+          "actualOwnLooseOrigins": 4,
+          "actualOwnCustodies": 16,
+          "sampleAttempts": 93,
+          "swallowed": 93,
+          "distinctIntakeTargets": 28,
+          "failures": {},
+          "authenticSampleFeedback": {
+            "water relief": 77,
+            "sustained": 75
+          },
+          "authenticAllBodyFeedback": {
+            "water relief": 90,
+            "sustained": 75
+          },
+          "conservativeLooseSustained": 10,
+          "prospectiveNonemptyProcedureOptions": 0,
+          "naturallySelectedSupported": 0,
+          "peerMotionSamples": 26,
+          "socialPredictions": 1,
+          "partition": [
+            {
+              "at": 3118.48333334543,
+              "pending": 13,
+              "residues": 12,
+              "mass": 472.5887500000526,
+              "actual": "SWALLOWED"
+            }
+          ],
+          "finalBody": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "waning",
+            "stamina": "winded",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "finalPhysical": {
+            "pending": 10,
+            "residues": 11,
+            "mass": 230.28402777786272
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "observedMenuCount": 286,
+          "distinctSensedObjects": 40,
+          "distinctCues": 7,
+          "observedTravelPx": 27520.114902275243,
+          "maxDistanceFromSpawnPx": 8808.971096160094,
+          "bodySamples": 360,
+          "hunger": {
+            "content": 186,
+            "peckish": 35,
+            "hungry": 88,
+            "faint with hunger": 16,
+            "ravenous": 35
+          },
+          "energy": {
+            "steady": 10,
+            "waning": 151,
+            "low": 131,
+            "depleted": 68
+          },
+          "thirst": {
+            "quenched": 328,
+            "dry mouth": 32
+          },
+          "digestion": {
+            "empty": 150,
+            "settled": 209,
+            "full": 1
+          },
+          "firstNonContentHunger": {
+            "at": 310,
+            "state": "peckish"
+          },
+          "physicalOutcomes": {
+            "observed-nondetachment": 38,
+            "custody-acquired": 13,
+            "material-detached": 12
+          },
+          "actualOwnLooseOrigins": 2,
+          "actualOwnCustodies": 13,
+          "sampleAttempts": 55,
+          "swallowed": 55,
+          "distinctIntakeTargets": 14,
+          "failures": {},
+          "authenticSampleFeedback": {
+            "water relief": 49,
+            "sustained": 38,
+            "no noticeable change": 1
+          },
+          "authenticAllBodyFeedback": {
+            "water relief": 61,
+            "sustained": 38,
+            "no noticeable change": 1
+          },
+          "conservativeLooseSustained": 6,
+          "prospectiveNonemptyProcedureOptions": 0,
+          "naturallySelectedSupported": 0,
+          "peerMotionSamples": 26,
+          "socialPredictions": 0,
+          "partition": [],
+          "finalBody": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "low",
+            "stamina": "winded",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "finalPhysical": {
+            "pending": 9,
+            "residues": 0,
+            "mass": 166.26833333336353
+          }
+        }
+      ]
+    }
+  ]
+}

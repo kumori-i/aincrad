@@ -1,0 +1,178 @@
+{
+  "checks": 1715,
+  "out": [
+    {
+      "seed": 74201,
+      "seconds": 1919.9999999985826,
+      "actualLive": false,
+      "counts": {
+        "forecasts": 106
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 64,
+          "archived": 6,
+          "evictions": 6,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "eeb2c1fe777a86a5f88b7a8f11233d21e94e497a9ff0bfd975db8b449121ca40",
+          "oldestArchivedTime": 283.70000000007065
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 12,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        }
+      },
+      "reports": [],
+      "authority": false
+    },
+    {
+      "seed": 74202,
+      "seconds": 1919.9999999985826,
+      "actualLive": false,
+      "counts": {
+        "forecasts": 125,
+        "after-archive": 16,
+        "archive-support-channel": 1,
+        "added-channel": 1,
+        "added-unresolved-channel": 1
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 64,
+          "archived": 2,
+          "evictions": 2,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "bdd78f04f9bdd5257ddc294ac3930d2bb3b7bbd0e8e0bcbbca0f383d0aa9392d",
+          "oldestArchivedTime": 275.28333333341163
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 45,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        }
+      },
+      "reports": [
+        {
+          "actor": "aster",
+          "t": 94419,
+          "at": 1573.6499999988976,
+          "source": "object:765",
+          "motor": "grasp",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:719",
+                  "recognitionEvent": 303,
+                  "recognizedAt": 381.3666666666485
+                },
+                {
+                  "sourceTarget": "object:755",
+                  "recognitionEvent": 913,
+                  "recognizedAt": 1409.3333333323803
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:719",
+                  "recognitionEvent": 303,
+                  "recognizedAt": 381.3666666666485
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        }
+      ],
+      "authority": false
+    },
+    {
+      "seed": 74203,
+      "seconds": 1439.999999999019,
+      "actualLive": false,
+      "counts": {
+        "forecasts": 68
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 24,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 28,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        }
+      },
+      "reports": [],
+      "authority": false
+    },
+    {
+      "seed": 74204,
+      "seconds": 1439.999999999019,
+      "actualLive": false,
+      "counts": {
+        "forecasts": 58
+      },
+      "stats": {
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 5,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        },
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 6,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        }
+      },
+      "reports": [],
+      "authority": false
+    }
+  ],
+  "authority": false
+}

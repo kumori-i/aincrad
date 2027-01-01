@@ -1,0 +1,799 @@
+{
+  "checks": 1424,
+  "out": [
+    {
+      "seed": 74203,
+      "seconds": 3600.0000000182276,
+      "counts": {
+        "forecasts": 105,
+        "unknown": 12
+      },
+      "scores": {
+        "all:recent": {
+          "n": 93,
+          "brier": 0.1601154519779627
+        },
+        "all:archive": {
+          "n": 93,
+          "brier": 0.1601154519779627
+        },
+        "initial:recent": {
+          "n": 93,
+          "brier": 0.1601154519779627
+        },
+        "initial:archive": {
+          "n": 93,
+          "brier": 0.1601154519779627
+        }
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 45,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 48,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0
+        }
+      },
+      "oldestInfluence": null,
+      "influencedHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "influenced": []
+    },
+    {
+      "seed": 74204,
+      "seconds": 3600.0000000182276,
+      "counts": {
+        "forecasts": 199,
+        "unknown": 28,
+        "archiveInfluenced": 40,
+        "later:archiveInfluenced": 40,
+        "improved": 25,
+        "worsened": 15
+      },
+      "scores": {
+        "all:recent": {
+          "n": 171,
+          "brier": 0.12289938778115632
+        },
+        "all:archive": {
+          "n": 171,
+          "brier": 0.12139159089194605
+        },
+        "initial:recent": {
+          "n": 74,
+          "brier": 0.14760782121622523
+        },
+        "initial:archive": {
+          "n": 74,
+          "brier": 0.14760782121622523
+        },
+        "later:recent": {
+          "n": 97,
+          "brier": 0.10404965505749547
+        },
+        "later:archive": {
+          "n": 97,
+          "brier": 0.1013915801290938
+        },
+        "influenced:recent": {
+          "n": 40,
+          "brier": 0.10521801707099118
+        },
+        "influenced:archive": {
+          "n": 40,
+          "brier": 0.09877218536961711
+        },
+        "later:influenced:recent": {
+          "n": 40,
+          "brier": 0.10521801707099118
+        },
+        "later:influenced:archive": {
+          "n": 40,
+          "brier": 0.09877218536961711
+        }
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 64,
+          "archived": 26,
+          "evictions": 26,
+          "overwrites": 0,
+          "dropped": 0
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 63,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0
+        }
+      },
+      "oldestInfluence": 3437.050000016428,
+      "influencedHash": "ab91244c2733658cd7248b7a3776608a724b700508fe2fcf20a64052cff89685",
+      "influenced": [
+        {
+          "actor": "aster",
+          "t": 183152,
+          "at": 3052.53333334459,
+          "truth": "material-detached",
+          "delta": -0.035987654320987716,
+          "oldestAge": 3030.93333334459,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 183860,
+          "at": 3064.3333333447404,
+          "truth": "observed-nondetachment",
+          "delta": -0.0070221606648199625,
+          "oldestAge": 2969.8833333447446,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 184717,
+          "at": 3078.6166666782556,
+          "truth": "material-detached",
+          "delta": 0.022534626038781314,
+          "oldestAge": 2984.16666667826,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 185010,
+          "at": 3083.500000011651,
+          "truth": "observed-nondetachment",
+          "delta": -0.0039499653739612645,
+          "oldestAge": 2989.0500000116554,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 185200,
+          "at": 3086.666666678358,
+          "truth": "observed-nondetachment",
+          "delta": -0.0024296210859071493,
+          "oldestAge": 2992.2166666783623,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 185491,
+          "at": 3091.51666667842,
+          "truth": "observed-nondetachment",
+          "delta": -0.008576388888888911,
+          "oldestAge": 2997.066666678424,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 188034,
+          "at": 3133.900000012293,
+          "truth": "material-detached",
+          "delta": 0.016833910034602106,
+          "oldestAge": 3112.300000012293,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 190035,
+          "at": 3167.2500000127175,
+          "truth": "material-detached",
+          "delta": 0.016833910034602106,
+          "oldestAge": 3145.6500000127176,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 191082,
+          "at": 3184.7000000129397,
+          "truth": "material-detached",
+          "delta": 0.08226035512244101,
+          "oldestAge": 3163.1000000129397,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 191605,
+          "at": 3193.4166666797173,
+          "truth": "observed-nondetachment",
+          "delta": -0.018303152400357153,
+          "oldestAge": 3098.9666666797216,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443,
+            508
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 191928,
+          "at": 3198.800000013119,
+          "truth": "observed-nondetachment",
+          "delta": -0.14920910493827155,
+          "oldestAge": 2451.0000000134705,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            435,
+            510
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 192089,
+          "at": 3201.4833333464867,
+          "truth": "observed-nondetachment",
+          "delta": -0.01585066162570886,
+          "oldestAge": 3107.033333346491,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443,
+            508
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 192276,
+          "at": 3204.600000013193,
+          "truth": "custody-acquired",
+          "delta": 0.06548394097222227,
+          "oldestAge": 2456.8000000135444,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            435,
+            510
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 192635,
+          "at": 3210.5833333466026,
+          "truth": "observed-nondetachment",
+          "delta": -0.06927944214876025,
+          "oldestAge": 3188.9833333466026,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499,
+            519,
+            568
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 192894,
+          "at": 3214.900000013324,
+          "truth": "custody-acquired",
+          "delta": 0.10314814814814816,
+          "oldestAge": 2467.1000000136755,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            435,
+            510
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 193212,
+          "at": 3220.2000000133917,
+          "truth": "observed-nondetachment",
+          "delta": -0.010552573970764796,
+          "oldestAge": 3125.750000013396,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            525,
+            62,
+            443,
+            508
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 193697,
+          "at": 3228.283333346828,
+          "truth": "observed-nondetachment",
+          "delta": -0.013451849489795933,
+          "oldestAge": 3133.833333346832,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            525,
+            62,
+            443,
+            508,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 194084,
+          "at": 3234.73333334691,
+          "truth": "observed-nondetachment",
+          "delta": -0.026883271775931056,
+          "oldestAge": 3140.2833333469143,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443,
+            508,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 195074,
+          "at": 3251.23333334712,
+          "truth": "material-detached",
+          "delta": 0.04526084710743805,
+          "oldestAge": 3229.6333333471202,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499,
+            519,
+            568
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 196011,
+          "at": 3266.8500000139857,
+          "truth": "material-detached",
+          "delta": 0.04526084710743805,
+          "oldestAge": 3245.2500000139858,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499,
+            519,
+            568
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 196667,
+          "at": 3277.783333347458,
+          "truth": "material-detached",
+          "delta": -0.1480682910283228,
+          "oldestAge": 3256.1833333474583,
+          "modalRecent": 0,
+          "modalArchive": 0,
+          "archiveEvents": [
+            519,
+            642,
+            19,
+            29,
+            430,
+            499,
+            568
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 197022,
+          "at": 3283.7000000142,
+          "truth": "observed-nondetachment",
+          "delta": -0.010651874438602764,
+          "oldestAge": 3189.2500000142045,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            508,
+            443,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 197364,
+          "at": 3289.400000014273,
+          "truth": "observed-nondetachment",
+          "delta": -0.023399999999999962,
+          "oldestAge": 3194.950000014277,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443,
+            508,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 198593,
+          "at": 3309.883333347867,
+          "truth": "observed-nondetachment",
+          "delta": -0.7151683113332478,
+          "oldestAge": 2562.0833333482183,
+          "modalRecent": 1,
+          "modalArchive": 2,
+          "archiveEvents": [
+            510,
+            619,
+            649,
+            435
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 198850,
+          "at": 3314.166666681255,
+          "truth": "material-detached",
+          "delta": -0.1480682910283228,
+          "oldestAge": 3292.566666681255,
+          "modalRecent": 0,
+          "modalArchive": 0,
+          "archiveEvents": [
+            519,
+            642,
+            19,
+            29,
+            430,
+            499,
+            568
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 199336,
+          "at": 3322.266666681358,
+          "truth": "observed-nondetachment",
+          "delta": -0.054763131845150165,
+          "oldestAge": 3300.666666681358,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            29,
+            499,
+            568,
+            19,
+            430,
+            519,
+            642
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 199585,
+          "at": 3326.416666681411,
+          "truth": "custody-acquired",
+          "delta": 0.04525891989448838,
+          "oldestAge": 2578.616666681762,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            435,
+            510,
+            619,
+            649
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 199742,
+          "at": 3329.033333348111,
+          "truth": "observed-nondetachment",
+          "delta": -0.007800232102666209,
+          "oldestAge": 3234.583333348115,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            508,
+            443,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 200082,
+          "at": 3334.7000000148496,
+          "truth": "observed-nondetachment",
+          "delta": -0.08827184252407816,
+          "oldestAge": 3313.1000000148497,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            29,
+            499,
+            568,
+            682,
+            19,
+            430,
+            519,
+            642,
+            695
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 200464,
+          "at": 3341.0666666815973,
+          "truth": "custody-acquired",
+          "delta": 0.015762746425100643,
+          "oldestAge": 2593.2666666819487,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            699,
+            435,
+            510,
+            619,
+            649
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 200814,
+          "at": 3346.900000015005,
+          "truth": "custody-acquired",
+          "delta": 0.02897100038240144,
+          "oldestAge": 2599.1000000153563,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            699,
+            435,
+            510,
+            619,
+            649,
+            704
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 200968,
+          "at": 3349.4666666817043,
+          "truth": "observed-nondetachment",
+          "delta": -0.007800232102666209,
+          "oldestAge": 3255.0166666817086,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            508,
+            443,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 201778,
+          "at": 3362.966666681876,
+          "truth": "material-detached",
+          "delta": 0.12231111111111115,
+          "oldestAge": 3341.3666666818763,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499,
+            519,
+            568,
+            642,
+            682,
+            695,
+            708
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 203338,
+          "at": 3388.9666666822072,
+          "truth": "observed-nondetachment",
+          "delta": -0.007800232102666209,
+          "oldestAge": 3294.5166666822115,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            508,
+            443,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 206182,
+          "at": 3436.366666682811,
+          "truth": "observed-nondetachment",
+          "delta": -0.01152864992150704,
+          "oldestAge": 3341.916666682815,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443,
+            508,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 206363,
+          "at": 3439.383333349516,
+          "truth": "material-detached",
+          "delta": 0.10663163265306114,
+          "oldestAge": 3417.783333349516,
+          "modalRecent": 0,
+          "modalArchive": 0,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499,
+            519,
+            568,
+            642,
+            682,
+            695,
+            708,
+            740
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 206710,
+          "at": 3445.166666682923,
+          "truth": "observed-nondetachment",
+          "delta": -0.010155213753698586,
+          "oldestAge": 3350.716666682927,
+          "modalRecent": 2,
+          "modalArchive": 2,
+          "archiveEvents": [
+            62,
+            443,
+            508,
+            525,
+            597
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 206984,
+          "at": 3449.7333333496476,
+          "truth": "custody-acquired",
+          "delta": 0.0998281323842155,
+          "oldestAge": 2701.933333349999,
+          "modalRecent": 1,
+          "modalArchive": 1,
+          "archiveEvents": [
+            435,
+            510,
+            619,
+            649,
+            699,
+            704,
+            716
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 207135,
+          "at": 3452.2500000163463,
+          "truth": "observed-nondetachment",
+          "delta": -0.19904979455017302,
+          "oldestAge": 2704.4500000166977,
+          "modalRecent": 1,
+          "modalArchive": 2,
+          "archiveEvents": [
+            435,
+            510,
+            619,
+            649,
+            699,
+            704,
+            716
+          ]
+        },
+        {
+          "actor": "aster",
+          "t": 207519,
+          "at": 3458.650000016428,
+          "truth": "material-detached",
+          "delta": 0.20414201183431957,
+          "oldestAge": 3437.050000016428,
+          "modalRecent": -1,
+          "modalArchive": 2,
+          "archiveEvents": [
+            19,
+            29,
+            430,
+            499,
+            519,
+            568,
+            642,
+            682,
+            695,
+            708,
+            740,
+            744,
+            785
+          ]
+        }
+      ]
+    }
+  ],
+  "authority": false
+}

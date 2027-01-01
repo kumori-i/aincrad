@@ -1,0 +1,319 @@
+{
+  "checks": 999,
+  "out": [
+    {
+      "seed": 74203,
+      "seconds": 3600.0000000182276,
+      "actualLive": false,
+      "counts": {
+        "forecasts": 68
+      },
+      "stats": {
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 24,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        },
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 28,
+          "archived": 0,
+          "evictions": 0,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "oldestArchivedTime": null
+        }
+      },
+      "reports": [],
+      "authority": false
+    },
+    {
+      "seed": 74204,
+      "seconds": 3600.0000000182276,
+      "actualLive": false,
+      "counts": {
+        "forecasts": 124,
+        "after-archive": 18,
+        "archive-support-channel": 6,
+        "added-channel": 6,
+        "added-unresolved-channel": 6
+      },
+      "stats": {
+        "[\"mira\",\"capture-2\",0]": {
+          "recent": 64,
+          "archived": 1,
+          "evictions": 1,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "20fbe9cff0dca857bd5934927b6529970886fe8bcd91f3592e99c0e10e9385a0",
+          "oldestArchivedTime": 307.7500000000488
+        },
+        "[\"aster\",\"capture-1\",0]": {
+          "recent": 64,
+          "archived": 7,
+          "evictions": 7,
+          "overwrites": 0,
+          "dropped": 0,
+          "droppedAdverse": 0,
+          "archiveHash": "8bf25b5c8e34dbe2ca97f7b10b7411d924d114e16ad49721a35385a91b434864",
+          "oldestArchivedTime": 305.51666666671747
+        }
+      },
+      "reports": [
+        {
+          "actor": "aster",
+          "t": 198850,
+          "at": 3314.166666681255,
+          "source": "object:231",
+          "motor": "pull",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:154",
+                  "recognitionEvent": 684,
+                  "recognizedAt": 1285.766666665826
+                },
+                {
+                  "sourceTarget": "object:488",
+                  "recognitionEvent": 788,
+                  "recognizedAt": 1475.5166666656535
+                },
+                {
+                  "sourceTarget": "object:489",
+                  "recognitionEvent": 903,
+                  "recognizedAt": 1626.0833333321832
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:154",
+                  "recognitionEvent": 684,
+                  "recognizedAt": 1285.766666665826
+                },
+                {
+                  "sourceTarget": "object:488",
+                  "recognitionEvent": 788,
+                  "recognizedAt": 1475.5166666656535
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        },
+        {
+          "actor": "aster",
+          "t": 199585,
+          "at": 3326.416666681411,
+          "source": "object:759",
+          "motor": "grasp",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                },
+                {
+                  "sourceTarget": "object:742",
+                  "recognitionEvent": 1000,
+                  "recognizedAt": 2914.916666676171
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        },
+        {
+          "actor": "aster",
+          "t": 200464,
+          "at": 3341.0666666815973,
+          "source": "object:758",
+          "motor": "grasp",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                },
+                {
+                  "sourceTarget": "object:742",
+                  "recognitionEvent": 1000,
+                  "recognizedAt": 2914.916666676171
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        },
+        {
+          "actor": "aster",
+          "t": 200814,
+          "at": 3346.900000015005,
+          "source": "object:758",
+          "motor": "grasp",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                },
+                {
+                  "sourceTarget": "object:742",
+                  "recognitionEvent": 1000,
+                  "recognizedAt": 2914.916666676171
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        },
+        {
+          "actor": "aster",
+          "t": 203676,
+          "at": 3394.6000000156123,
+          "source": "object:734",
+          "motor": "grasp",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                },
+                {
+                  "sourceTarget": "object:742",
+                  "recognitionEvent": 1000,
+                  "recognizedAt": 2914.916666676171
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:730",
+                  "recognitionEvent": 873,
+                  "recognizedAt": 1580.8833333322243
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        },
+        {
+          "actor": "mira",
+          "t": 210875,
+          "at": 3514.5833333504734,
+          "source": "object:735",
+          "motor": "grasp",
+          "added": [
+            {
+              "need": "thirst",
+              "path": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "sample",
+              "old": "insufficient-evidence",
+              "supports": [
+                {
+                  "sourceTarget": "object:718",
+                  "recognitionEvent": 124,
+                  "recognizedAt": 307.7500000000488
+                },
+                {
+                  "sourceTarget": "object:741",
+                  "recognitionEvent": 1225,
+                  "recognizedAt": 3226.183333346801
+                }
+              ],
+              "archivedSupports": [
+                {
+                  "sourceTarget": "object:718",
+                  "recognitionEvent": 124,
+                  "recognizedAt": 307.7500000000488
+                }
+              ],
+              "confirmed": [],
+              "adverse": [],
+              "unchanged": []
+            }
+          ],
+          "veto": [],
+          "actualRecords": []
+        }
+      ],
+      "authority": false
+    }
+  ],
+  "authority": false
+}

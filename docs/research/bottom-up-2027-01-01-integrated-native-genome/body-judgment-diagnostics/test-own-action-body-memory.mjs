@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';import {createOwnActionBodyMemory,OWN_ACTION_BODY_RULES as R} from './own-action-body-memory.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},mk=()=>createOwnActionBodyMemory(s,['energy','stamina'],(_,x)=>x),m=mk(),b={energy:'low',stamina:'winded'},r=(i,motor='one',after={energy:'low',stamina:'easy'},extra={})=>({...s,episode:'ep'+i,event:i,motor,startedAt:100*i,at:100*i+2,endedAt:100*i+32,recognizedAt:100*i+40,paid:40,before:b,after,...extra}),q=(at=10000,motor='one',extra={})=>({...s,episode:'new',motor,at,body:b,...extra});
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},ok=x=>{a.ok(x);n++;};
+eq(m.predict(q()).priorEvents,[]);ok(m.receive(r(1)));ok(m.receive(r(2)));let p=m.predict(q());eq(p.authority,false);eq(p.estimates.energy.matchedCount,2);eq(p.estimates.energy.matchedChanges,0);eq(p.estimates.stamina.matchedChanges,2);ok(p.estimates.stamina.context[0]<p.estimates.energy.context[0]);
+eq(m.predict(q(240)).priorEvents,[1]);eq(m.predict(q(10000,'other')).priorEvents,[]);eq(m.predict(q(10000,'one',{episode:'ep1'})).priorEvents,[2]);
+eq(m.receive(r(2)),null);for(const extra of [{actor:'B'},{session:'other'},{epoch:1},{scene:'other'},{event:0},{paid:1},{paid:50},{endedAt:332.5},{recognizedAt:330},{before:{energy:'low'}},{episode:'ep1'}])eq(m.receive(r(3,'one',{energy:'steady',stamina:'easy'},extra)),null);
+eq(m.predict(q(10000,'one',{actor:'B'})),null);eq(m.predict(q(10000,'one',{at:Infinity})),null);
+ok(m.receive(r(3,'two',{energy:'steady',stamina:'winded'})));eq(m.predict(q(10000,'two')).estimates.energy.matchedChanges,1);eq(m.predict(q(10000,'one')).estimates.energy.matchedChanges,0);
+const c=m.inspect();c[0].before.energy='bad';eq(m.inspect()[0].before.energy,'low');
+for(let i=4;i<=70;i++)ok(m.receive(r(i,'two')));eq(m.inspect().length,R.limit);eq(m.predict(q()).priorEvents,[]);
+m.close();eq(m.predict(q()),null);eq(m.inspect(),[]);eq(m.receive(r(71)),null);
+console.log(n+' action-conditioned body memory safeguards passed');

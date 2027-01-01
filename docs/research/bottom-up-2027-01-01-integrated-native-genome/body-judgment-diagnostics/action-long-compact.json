@@ -1,0 +1,686 @@
+{
+  "type": "action",
+  "sha256": "1b58a08a0f7dd9d323ac687b01784afb110bae5c3ef4ae915f15b42af97e1bf9",
+  "checks": 1692,
+  "sites": [
+    {
+      "seed": 74203,
+      "seconds": 3600.0000000182276,
+      "qualified": 2,
+      "rejects": {
+        "sensation-gap-or-inconsistent-activity": 12,
+        "no-paid-complete-action": 18
+      },
+      "scores": {
+        "rest/hunger": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 3.5996847600842643e-7,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.014096000000000003,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/thirst": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.0024464678561447804,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.014096000000000003,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/thermal": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.07355557295148214,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.016399999999999988,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/energy": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.0005000794419210005,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.016399999999999988,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/stamina": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.028781905736432,
+          "motorForecast": 1.3284,
+          "contextForecast": 1.1417760000000001,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/fatigue": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 3.5996847600842643e-7,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.014096000000000003,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/sleepiness": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.000014977095826091818,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.016399999999999988,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/pain": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 3.5996847600842643e-7,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.014096000000000003,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/wetness": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.0162749457765172,
+          "motorForecast": 1.3284,
+          "contextForecast": 1.1417760000000001,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/overall": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.000020259056503392114,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.016399999999999988,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/digestion": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.029316725380871426,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.016399999999999988,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/sleep": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 3.5996847600842643e-7,
+          "motorForecast": 0.016399999999999988,
+          "contextForecast": 0.014096000000000003,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/relief": {
+          "n": 2,
+          "changes": 1,
+          "matched": 0,
+          "baseline": 0.6878572505142172,
+          "motorForecast": 0.8564,
+          "contextForecast": 0.8860959999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        }
+      },
+      "lateScores": {},
+      "reportsHash": "ba9f9a705a24d10cad7f3f6c35239b86b664135523a17844fd531f12395f4d0a",
+      "recordsHash": "614fa5e52e595b05ba2780e12e79a322149f3272c43bf36c00c4ea2ca8359824"
+    },
+    {
+      "seed": 74204,
+      "seconds": 3600.0000000182276,
+      "qualified": 13,
+      "rejects": {
+        "sensation-gap-or-inconsistent-activity": 7,
+        "no-paid-complete-action": 7
+      },
+      "scores": {
+        "rest/hunger": {
+          "n": 11,
+          "changes": 0,
+          "matched": 1,
+          "baseline": 0.020533605723884296,
+          "motorForecast": 0.055194809775762146,
+          "contextForecast": 0.04946963970773494,
+          "supportedBaseline": 0.0000116384268120259,
+          "supportedContext": 0.001451247165532878
+        },
+        "rest/thirst": {
+          "n": 11,
+          "changes": 2,
+          "matched": 7,
+          "baseline": 1.8592848152617467,
+          "motorForecast": 1.9781160115898213,
+          "contextForecast": 2.23435846792895,
+          "supportedBaseline": 0.9735038559622109,
+          "supportedContext": 1.23048646792895
+        },
+        "rest/thermal": {
+          "n": 11,
+          "changes": 6,
+          "matched": 1,
+          "baseline": 4.442658438927703,
+          "motorForecast": 4.329679818594105,
+          "contextForecast": 4.224924263038549,
+          "supportedBaseline": 0.08226149738635222,
+          "supportedContext": 0.13444444444444448
+        },
+        "rest/energy": {
+          "n": 11,
+          "changes": 1,
+          "matched": 1,
+          "baseline": 0.9952812289857056,
+          "motorForecast": 0.9663059208868734,
+          "contextForecast": 0.9898381568265167,
+          "supportedBaseline": 0.9918727641051572,
+          "supportedContext": 0.9416186556927297
+        },
+        "rest/stamina": {
+          "n": 11,
+          "changes": 3,
+          "matched": 4,
+          "baseline": 0.4891802857701412,
+          "motorForecast": 2.646511419753087,
+          "contextForecast": 2.2659160493827164,
+          "supportedBaseline": 0.02910077352371391,
+          "supportedContext": 0.07382716049382712
+        },
+        "rest/fatigue": {
+          "n": 11,
+          "changes": 0,
+          "matched": 7,
+          "baseline": 0.0000025197267011231755,
+          "motorForecast": 0.055194809775762146,
+          "contextForecast": 0.03591524652171739,
+          "supportedBaseline": 1.0988907900770024e-7,
+          "supportedContext": 0.007723246521717394
+        },
+        "rest/sleepiness": {
+          "n": 11,
+          "changes": 0,
+          "matched": 3,
+          "baseline": 0.00011753703508758526,
+          "motorForecast": 0.055194809775762146,
+          "contextForecast": 0.04275114448083761,
+          "supportedBaseline": 0.0000018442117249841024,
+          "supportedContext": 0.004828532235939638
+        },
+        "rest/pain": {
+          "n": 11,
+          "changes": 0,
+          "matched": 7,
+          "baseline": 0.0000025197267011231755,
+          "motorForecast": 0.055194809775762146,
+          "contextForecast": 0.03591524652171739,
+          "supportedBaseline": 1.0988907900770024e-7,
+          "supportedContext": 0.007723246521717394
+        },
+        "rest/wetness": {
+          "n": 11,
+          "changes": 7,
+          "matched": 0,
+          "baseline": 3.995504418319996,
+          "motorForecast": 4.599345508944319,
+          "contextForecast": 4.132052064499875,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/overall": {
+          "n": 11,
+          "changes": 0,
+          "matched": 4,
+          "baseline": 0.0035720431755476953,
+          "motorForecast": 0.055194809775762146,
+          "contextForecast": 0.04374719677500629,
+          "supportedBaseline": 0.0024846226947641795,
+          "supportedContext": 0.0038725119677500627
+        },
+        "rest/digestion": {
+          "n": 11,
+          "changes": 2,
+          "matched": 4,
+          "baseline": 1.8695941042943154,
+          "motorForecast": 2.0191364197530866,
+          "contextForecast": 2.2763484817334336,
+          "supportedBaseline": 0.025733046472972726,
+          "supportedContext": 0.2829635928445453
+        },
+        "rest/sleep": {
+          "n": 11,
+          "changes": 0,
+          "matched": 7,
+          "baseline": 0.0000025197267011231755,
+          "motorForecast": 0.055194809775762146,
+          "contextForecast": 0.03591524652171739,
+          "supportedBaseline": 1.0988907900770024e-7,
+          "supportedContext": 0.007723246521717394
+        },
+        "rest/relief": {
+          "n": 11,
+          "changes": 4,
+          "matched": 4,
+          "baseline": 2.5956942157706,
+          "motorForecast": 3.171804598135551,
+          "contextForecast": 3.4135332968281964,
+          "supportedBaseline": 1.0721773113381978,
+          "supportedContext": 1.525135074605974
+        },
+        "sleep/hunger": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.004835259174868951,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/thirst": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.0025283736450072963,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/thermal": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.15110662792101176,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/energy": {
+          "n": 2,
+          "changes": 1,
+          "matched": 0,
+          "baseline": 0.9959896503272856,
+          "motorForecast": 0.8200000000000001,
+          "contextForecast": 0.8200000000000001,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/stamina": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.01765696386737007,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/fatigue": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 5.8500041388831996e-9,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/sleepiness": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.9217117360735534,
+          "motorForecast": 1.62,
+          "contextForecast": 1.62,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/pain": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 5.8500041388831996e-9,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/wetness": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.10597561255620352,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/overall": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.0018924496997086463,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/digestion": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.006678305593011991,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/sleep": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.9907084910762571,
+          "motorForecast": 1.62,
+          "contextForecast": 1.62,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/relief": {
+          "n": 2,
+          "changes": 1,
+          "matched": 0,
+          "baseline": 0.642091489785357,
+          "motorForecast": 0.8200000000000001,
+          "contextForecast": 0.8200000000000001,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        }
+      },
+      "lateScores": {
+        "rest/hunger": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.006646074146111664,
+          "motorForecast": 0.004475308641975309,
+          "contextForecast": 0.0037641975308642024,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/thirst": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 0.002863012320141372,
+          "motorForecast": 0.05482253086419755,
+          "contextForecast": 0.07764519985520502,
+          "supportedBaseline": 0.002863012320141372,
+          "supportedContext": 0.07764519985520502
+        },
+        "rest/thermal": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.133621465875603,
+          "motorForecast": 1.027777777777778,
+          "contextForecast": 0.6577777777777778,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/energy": {
+          "n": 2,
+          "changes": 1,
+          "matched": 1,
+          "baseline": 0.9918880501967591,
+          "motorForecast": 0.9155864197530865,
+          "contextForecast": 0.9432186556927298,
+          "supportedBaseline": 0.9918727641051572,
+          "supportedContext": 0.9416186556927297
+        },
+        "rest/stamina": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 0.019930350223239943,
+          "motorForecast": 0.11419753086419755,
+          "contextForecast": 0.04604938271604935,
+          "supportedBaseline": 0.019930350223239943,
+          "supportedContext": 0.04604938271604935
+        },
+        "rest/fatigue": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 7.343407280945109e-9,
+          "motorForecast": 0.004475308641975309,
+          "contextForecast": 0.0010151844231062331,
+          "supportedBaseline": 7.343407280945109e-9,
+          "supportedContext": 0.0010151844231062331
+        },
+        "rest/sleepiness": {
+          "n": 2,
+          "changes": 0,
+          "matched": 1,
+          "baseline": 0.000003475272220280118,
+          "motorForecast": 0.004475308641975309,
+          "contextForecast": 0.0024779149519890313,
+          "supportedBaseline": 0.0000017756881185074675,
+          "supportedContext": 0.0008779149519890286
+        },
+        "rest/pain": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 7.343407280945109e-9,
+          "motorForecast": 0.004475308641975309,
+          "contextForecast": 0.0010151844231062331,
+          "supportedBaseline": 7.343407280945109e-9,
+          "supportedContext": 0.0010151844231062331
+        },
+        "rest/wetness": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.1380694686748843,
+          "motorForecast": 0.41963734567901245,
+          "contextForecast": 0.268567901234568,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "rest/overall": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 0.002471288515852604,
+          "motorForecast": 0.004475308641975309,
+          "contextForecast": 0.0016049382716049393,
+          "supportedBaseline": 0.002471288515852604,
+          "supportedContext": 0.0016049382716049393
+        },
+        "rest/digestion": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 0.008057598797856289,
+          "motorForecast": 0.05482253086419755,
+          "contextForecast": 0.11268581506676749,
+          "supportedBaseline": 0.008057598797856289,
+          "supportedContext": 0.11268581506676749
+        },
+        "rest/sleep": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 7.343407280945109e-9,
+          "motorForecast": 0.004475308641975309,
+          "contextForecast": 0.0010151844231062331,
+          "supportedBaseline": 7.343407280945109e-9,
+          "supportedContext": 0.0010151844231062331
+        },
+        "rest/relief": {
+          "n": 2,
+          "changes": 0,
+          "matched": 2,
+          "baseline": 0.2399833503291621,
+          "motorForecast": 0.17334104938271605,
+          "contextForecast": 0.23413734217967022,
+          "supportedBaseline": 0.2399833503291621,
+          "supportedContext": 0.23413734217967022
+        },
+        "sleep/hunger": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.004835259174868951,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/thirst": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.0025283736450072963,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/thermal": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.15110662792101176,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/energy": {
+          "n": 2,
+          "changes": 1,
+          "matched": 0,
+          "baseline": 0.9959896503272856,
+          "motorForecast": 0.8200000000000001,
+          "contextForecast": 0.8200000000000001,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/stamina": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.01765696386737007,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/fatigue": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 5.8500041388831996e-9,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/sleepiness": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.9217117360735534,
+          "motorForecast": 1.62,
+          "contextForecast": 1.62,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/pain": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 5.8500041388831996e-9,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/wetness": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.10597561255620352,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/overall": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.0018924496997086463,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/digestion": {
+          "n": 2,
+          "changes": 0,
+          "matched": 0,
+          "baseline": 0.006678305593011991,
+          "motorForecast": 0.01999999999999999,
+          "contextForecast": 0.01999999999999999,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/sleep": {
+          "n": 2,
+          "changes": 2,
+          "matched": 0,
+          "baseline": 1.9907084910762571,
+          "motorForecast": 1.62,
+          "contextForecast": 1.62,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        },
+        "sleep/relief": {
+          "n": 2,
+          "changes": 1,
+          "matched": 0,
+          "baseline": 0.642091489785357,
+          "motorForecast": 0.8200000000000001,
+          "contextForecast": 0.8200000000000001,
+          "supportedBaseline": 0,
+          "supportedContext": 0
+        }
+      },
+      "reportsHash": "81b04f7cfbcda8d66e4378d37275043b8245fa31913b013ad2bb869aa5d6f5ad",
+      "recordsHash": "9755e0967e32907725843aa7acf129f10465d0bb78282e9def0ac8053d003d4c"
+    }
+  ]
+}

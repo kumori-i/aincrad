@@ -801,3 +801,46 @@ supported by still-valid goal, detached863.5333 (7.45s from formation),
 retired864.2 with two paid attempts and one refusal. No new causal rank
 or long interruption claim. 38 safeguards. Next true prospective choice
 after suspension must differ from ordinary, no tolerance retuning.
+
+FULL DAY 74203/74204 completed 3600s each, both epoch0, 40 exact prior
+1440s fields each (82+82 checks),5782 physiology/ecology checks. 195 paid
+samples all swallowed. 117 exact sustained personal chains,16 material
+instances with curious sample then actual food-directed reuse after own
+relief,7 new after1440 (all74204). Aster two different loose flesh
+instances independently grasped/tasted/reused; actual first sample
+3223.30 → relief3259.60 → food-directed sample3260.8167 → relief3297.10;
+second instance first sample3467.00→relief3503.25→food sample3514.0167
+→relief3550.2667,42kcal/30g each. No hunting or causal memory ablation.
+74204 hunger content and energy recovered to waning/low by day end,
+74203 both faint hungry/depleted. All four dangerously cold; no recorded
+thermal-directed action after sampled dangerously cold onset.
+Physical consolidation live exact1424 checks,74204 40 influenced forecasts
+25 improved15 worse Brier .105218→.098772, oldest3437.05s (~22.9h) evidence;
+no policy rank. Separate body association archive live moderate1920
+1004 exact replay checks/88 full parity, recent64+archive128, one restored
+need channel from1192.28s old own feedback; long offline74204 six added
+channels max age3206.83s, all unresolved, no eligible changed action.
+New 64th experimental genome module448 guards. No archive policy.
+Activity/context and action body forecasts mixed/worse where important;
+energy-only capacity zero gate; preserve prototypes as negative diagnostics.
+
+NEXT HIGH PRIORITY ROUTE INTENTION DEADLOCK: 74203 after1440s 430
+food-directed moves (217/213),428 paid failures199 timeout/229 blocked
+and two horizon censored, zero later sample decisions.130 repeated same
+waypoint stalled pairs (66/64). First known repeated pairs Mira1497.52
+and1510.20, Aster1518.30 and1530.98; ~13-14px closing each vs long paid
+motion. Actual body sample near them depleted. Source review: native
+timeoutRouteBlocks and recoverySafe suspend old edge blocks/retreat
+during urgent/depleted state, and food run can expire/restart same
+technique. Plausible cause, not proven runtime branch. DO NOT weaken
+existing safety guard; instead instrument current own intended source,
+route, actual receipt/endpoint progress and existing known-safe offered
+alternatives; add bounded own nonprogress recognition to reconsider
+same source/route, preserve food need and learned technique, defer
+stale plan rather than endlessly retrigger. Matched actual 74203
+calibration from blank with exact pre-choice and control ordinary 3600s
+prefix; no hidden ecology, prescribed route, forced swim, new reward.
+If genuine alternative exists, test real arrival/new nourishment with
+short post-gate horizon and honest controls. Longer-term thermoregulation
+after diagnosing actual sensed shelter access; not inferred from cold.
+Do not repeat depleted gate tests that lacked qualifying conditions.

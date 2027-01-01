@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {deriveOwnNeedMismatch} from './own-need-mismatch.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},q={...s,at:20,needs:['energy'],protect:['hunger','energy'],held:[{id:'one',cue:'c'},{id:'two',cue:'c'}]},r=(i,x={})=>({...s,target:'old'+i,cue:'c',event:i,at:i,adverse:false,effects:{energy:'unchanged',hunger:'unchanged',thirst:'easing'},...x}),hist=[r(1),r(2)];
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++;},ok=x=>{a.ok(x);checks++;};
+const run=(qq=q,rs=hist)=>deriveOwnNeedMismatch(s,qq,rs);
+let z=run();eq(z.reason,'tentative-current-need-mismatch');eq(z.authority,false);ok(z.held.every(x=>x.redundant&&x.support.energy.length===2));
+eq(run(q,[hist[0]]).reason,'insufficient-explicit-own-mismatch');eq(run(q,[hist[0],hist[0]]).reason,'insufficient-explicit-own-mismatch');eq(run(q,[r(1,{effects:{hunger:'unchanged'}}),r(2,{effects:{hunger:'unchanged'}})]).reason,'insufficient-explicit-own-mismatch');
+eq(run(q,[...hist,r(3,{effects:{energy:'easing'}})]).reason,'protected-benefit-or-adverse');eq(run(q,[...hist,r(3,{effects:{hunger:'easing'}})]).reason,'protected-benefit-or-adverse');eq(run(q,[...hist,r(3,{adverse:true})]).reason,'protected-benefit-or-adverse');
+eq(run(q,hist.map(x=>({...x,actor:'B'}))).reason,'insufficient-explicit-own-mismatch');eq(run(q,hist.map(x=>({...x,session:'other'}))).reason,'insufficient-explicit-own-mismatch');eq(run(q,hist.map(x=>({...x,at:21}))).reason,'insufficient-explicit-own-mismatch');
+eq(run({...q,held:[{id:'one',cue:'c'},{id:'two',cue:'unknown'}]}).reason,'insufficient-explicit-own-mismatch');
+eq(run({...q,needs:['energy','thirst'],protect:['energy','thirst','hunger']}).reason,'protected-benefit-or-adverse');
+eq(run({...q,needs:['energy'],protect:['hunger']}).reason,'invalid');eq(run({...q,held:[q.held[0],q.held[0]]}).reason,'invalid');
+eq(run({...q,needs:[]}).reason,'invalid');eq(run({...q,actor:'B'}).reason,'invalid');eq(run({...q,at:Infinity}).reason,'invalid');
+console.log(checks+' own need-mismatch safeguards passed');

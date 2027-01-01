@@ -1441,6 +1441,29 @@
       "capabilities": [
         "peer-visible-no-change-memory"
       ]
+    },
+    {
+      "id": "consolidating-own-body-associations",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/consolidating-body-chain.mjs",
+        "dna/experimental/body-chain-memory.mjs"
+      ],
+      "factory": "createConsolidatingBodyChain",
+      "requires": [
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "recentLimit": 64,
+        "archiveLimit": 128,
+        "minDistinct": 2
+      },
+      "capabilities": [
+        "consolidating-own-body-associations"
+      ]
     }
   ],
   "experimentalRuntime": {

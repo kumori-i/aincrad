@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';import {createConsolidatingBodyChain,BODY_CHAIN_ARCHIVE_RULES as R} from '../experimental/consolidating-body-chain.mjs';
+const s={actor:'A',session:'s',epoch:0,scene:'w'},record=(i,target,extra={})=>({...s,sourceTarget:target,sourceCue:'source',firstMotor:'operate',firstEvent:3*i-2,acquiredAt:4*i-3,outputTarget:'out'+i,outputCue:'piece',secondMotor:'sample',secondEvent:3*i-1,sampledAt:4*i-2,ingestionId:'ing'+i,feedbackId:'fb'+i,recognitionEvent:3*i,recognizedAt:4*i-1,effect:'sustained',hunger:'easing',energy:'easing',thirst:'unchanged',pain:'none',...extra}),q=(at=9999,target='new')=>({...s,at,sourceTarget:target,sourceCue:'source',firstMotor:'operate'}),make=()=>createConsolidatingBodyChain('A','s',0,(_,r)=>r);
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++;},ok=x=>{a.ok(x);checks++;};const m=make();
+eq(m.expect(q()).consolidated.paths,[]);ok(m.receive(record(1,'x')));ok(m.receive(record(2,'x')));eq(m.expect(q()).consolidated.paths[0].effects.hunger.reason,'insufficient-evidence');
+ok(m.receive(record(3,'y')));eq(m.expect(q()).consolidated.paths[0].effects.hunger.reason,'conditional-relief');eq(m.expect(q(9999,'x')).consolidated.paths[0].effects.hunger.reason,'insufficient-evidence');
+eq(m.receive(record(3,'y')),null);eq(m.receive(record(4,'z',{actor:'B'})),null);eq(m.expect({...q(),session:'foreign'}),null);
+for(let i=4;i<=75;i++)ok(m.receive(record(i,'filler'+i,{sourceCue:'unrelated',hunger:'unchanged',energy:'unchanged'})));
+eq(m.inspect().length,64);eq(m.expect(q()).baseline.paths,[]);let p=m.expect(q()).consolidated.paths[0].effects.hunger;eq(p.reason,'conditional-relief');ok(p.archivedSupports.length===2);eq(p.archivedSupports.map(x=>x.sourceTarget).sort(),['x','y']);eq(m.expect(q(8)).consolidated.paths[0].effects.hunger.reason,'insufficient-evidence');
+ok(m.receive(record(76,'z',{effect:'discomfort',pain:'aching',hunger:'unchanged',energy:'unchanged'})));eq(m.expect(q()).consolidated.paths[0].effects.hunger.reason,'observed-adverse');
+ok(m.receive(record(77,'z')));eq(m.expect(q()).consolidated.paths[0].effects.hunger.reason,'observed-adverse');
+for(let i=78;i<=220;i++)ok(m.receive(record(i,'filler'+i,{sourceCue:'unrelated',hunger:'unchanged',energy:'unchanged'})));
+ok(m.stats().archived<=128);ok(m.stats().dropped>0);eq(m.stats().droppedAdverse,0);eq(m.expect(q()).consolidated.paths[0].effects.hunger.reason,'observed-adverse');
+const old=m.inspectArchive();old[0][0]='other';ok(m.inspectArchive()[0][0]!=='other');
+m.close();eq(m.expect(q()),null);eq(m.inspectArchive(),[]);eq(m.receive(record(221,'x')),null);
+const harm=make();for(let i=1;i<=199;i++)ok(harm.receive(record(i,'harm'+i,{sourceCue:'bad',effect:'discomfort',pain:'aching',hunger:'unchanged',energy:'unchanged'})));
+ok(harm.stats().droppedAdverse>0);ok(harm.receive(record(200,'new1')));ok(harm.receive(record(201,'new2')));const h=harm.expect(q());eq(h.consolidated.adverseEvidenceLost,true);eq(h.consolidated.paths[0].effects.hunger.reason,'archive-safety-unknown');eq(h.authority,false);
+console.log(checks+' compact body association safeguards passed');

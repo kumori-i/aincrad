@@ -1,0 +1,289 @@
+{
+  "checks": 515,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74203,
+      "seconds": 3600.0000000182276,
+      "actors": [
+        {
+          "actor": "aster",
+          "lateFoodDecisions": 217,
+          "lateFoodMoves": 217,
+          "lateFoodSampleDecisions": 0,
+          "paidMoves": 216,
+          "unknownMoves": 1,
+          "outcomes": {
+            "ACTION_TIMEOUT": 97,
+            "ROUTE_BLOCKED": 119
+          },
+          "stalled": 83,
+          "repeatedSameWaypoint": 66,
+          "distinctWaypoints": 21,
+          "firstRepeated": {
+            "first": {
+              "t": 91098,
+              "at": 1518.299999998948,
+              "completed": 1530.3166666656036,
+              "completedTick": 91819,
+              "event": 748,
+              "target": {
+                "x": -4800,
+                "y": -2560
+              },
+              "before": {
+                "x": -3964.856900895598,
+                "y": -2507.132879692281
+              },
+              "after": {
+                "x": -3976.6379950702044,
+                "y": -2518.808097986763
+              },
+              "progress": 12.422997604382772,
+              "net": 16.586286569776696,
+              "physicalDistance": 199.96827775799042,
+              "code": "ACTION_TIMEOUT",
+              "paid": 12.016666666655738,
+              "nearbyBodySample": {
+                "t": 90600,
+                "energy": "depleted",
+                "hunger": "faint with hunger",
+                "thermal": "comfortable",
+                "overall": "uncomfortable"
+              }
+            },
+            "second": {
+              "t": 91859,
+              "at": 1530.9833333322697,
+              "completed": 1542.9999999989254,
+              "completedTick": 92580,
+              "event": 752,
+              "target": {
+                "x": -4800,
+                "y": -2560
+              },
+              "before": {
+                "x": -3963.578434534838,
+                "y": -2505.7485374513967
+              },
+              "after": {
+                "x": -3976.7500950765702,
+                "y": -2518.7172235326043
+              },
+              "progress": 13.894791174665215,
+              "net": 18.48457357094112,
+              "physicalDistance": 200.72782851059813,
+              "code": "ACTION_TIMEOUT",
+              "paid": 12.016666666655738,
+              "nearbyBodySample": {
+                "t": 91800,
+                "energy": "depleted",
+                "hunger": "faint with hunger",
+                "thermal": "comfortable",
+                "overall": "uncomfortable"
+              }
+            }
+          },
+          "lateColdSamples": 59,
+          "firstDangerouslyColdAt": 3020,
+          "thermalDecisionsAfterCold": 0,
+          "paidHash": "16d40689eec860433e4e6f2d78480da793151c44d12a23679174fc62458991ea"
+        },
+        {
+          "actor": "mira",
+          "lateFoodDecisions": 213,
+          "lateFoodMoves": 213,
+          "lateFoodSampleDecisions": 0,
+          "paidMoves": 212,
+          "unknownMoves": 1,
+          "outcomes": {
+            "ACTION_TIMEOUT": 102,
+            "ROUTE_BLOCKED": 110
+          },
+          "stalled": 83,
+          "repeatedSameWaypoint": 64,
+          "distinctWaypoints": 26,
+          "firstRepeated": {
+            "first": {
+              "t": 89851,
+              "at": 1497.5166666656335,
+              "completed": 1509.5333333322892,
+              "completedTick": 90572,
+              "event": 775,
+              "target": {
+                "x": -6480,
+                "y": -3840
+              },
+              "before": {
+                "x": -5646.210464293714,
+                "y": -3788.1985508717476
+              },
+              "after": {
+                "x": -5659.363338497249,
+                "y": -3801.3199050628737
+              },
+              "progress": 13.849404651429268,
+              "net": 18.578698437269644,
+              "physicalDistance": 237.45618743690753,
+              "code": "ACTION_TIMEOUT",
+              "paid": 12.016666666655738,
+              "nearbyBodySample": {
+                "t": 89400,
+                "energy": "depleted",
+                "hunger": "hungry",
+                "thermal": "comfortable",
+                "overall": "uncomfortable"
+              }
+            },
+            "second": {
+              "t": 90612,
+              "at": 1510.1999999989553,
+              "completed": 1522.216666665611,
+              "completedTick": 91333,
+              "event": 777,
+              "target": {
+                "x": -6480,
+                "y": -3840
+              },
+              "before": {
+                "x": -5646.263917843069,
+                "y": -3788.2204844086937
+              },
+              "after": {
+                "x": -5659.3925631734355,
+                "y": -3801.320643570319
+              },
+              "progress": 13.823921150893057,
+              "net": 18.5465764568686,
+              "physicalDistance": 237.45225618953617,
+              "code": "ACTION_TIMEOUT",
+              "paid": 12.016666666655738,
+              "nearbyBodySample": {
+                "t": 90600,
+                "energy": "depleted",
+                "hunger": "hungry",
+                "thermal": "comfortable",
+                "overall": "uncomfortable"
+              }
+            }
+          },
+          "lateColdSamples": 60,
+          "firstDangerouslyColdAt": 3010,
+          "thermalDecisionsAfterCold": 0,
+          "paidHash": "37f32bf14b9ae6a8f747891ec218e14bf41d9d89b8f8faa5b8707383960721f8"
+        }
+      ]
+    },
+    {
+      "seed": 74204,
+      "seconds": 3600.0000000182276,
+      "actors": [
+        {
+          "actor": "aster",
+          "lateFoodDecisions": 93,
+          "lateFoodMoves": 17,
+          "lateFoodSampleDecisions": 61,
+          "paidMoves": 16,
+          "unknownMoves": 1,
+          "outcomes": {
+            "ARRIVED": 11,
+            "ACTION_TIMEOUT": 3,
+            "ROUTE_BLOCKED": 2
+          },
+          "stalled": 1,
+          "repeatedSameWaypoint": 0,
+          "distinctWaypoints": 5,
+          "firstRepeated": null,
+          "lateColdSamples": 28,
+          "firstDangerouslyColdAt": 3330,
+          "thermalDecisionsAfterCold": 0,
+          "paidHash": "53d5052bcf1dff4de72094272c1beb675bbe27802eb098c7f9d487e1c4796091"
+        },
+        {
+          "actor": "mira",
+          "lateFoodDecisions": 114,
+          "lateFoodMoves": 71,
+          "lateFoodSampleDecisions": 36,
+          "paidMoves": 71,
+          "unknownMoves": 0,
+          "outcomes": {
+            "ARRIVED": 5,
+            "ACTION_TIMEOUT": 9,
+            "ROUTE_BLOCKED": 57
+          },
+          "stalled": 7,
+          "repeatedSameWaypoint": 4,
+          "distinctWaypoints": 1,
+          "firstRepeated": {
+            "first": {
+              "t": 187915,
+              "at": 3131.9166666789342,
+              "completed": 3143.916666679087,
+              "completedTick": 188635,
+              "event": 1134,
+              "target": {
+                "x": 2960,
+                "y": -2800
+              },
+              "before": {
+                "x": 3137.3729539896844,
+                "y": -2290.0843457889173
+              },
+              "after": {
+                "x": 3125.033569704158,
+                "y": -2302.734314464773
+              },
+              "progress": 15.948080859437482,
+              "net": 17.67150565305719,
+              "physicalDistance": 305.3369725674482,
+              "code": "ACTION_TIMEOUT",
+              "paid": 12.000000000152795,
+              "nearbyBodySample": {
+                "t": 187800,
+                "energy": "waning",
+                "hunger": "content",
+                "thermal": "shivering",
+                "overall": "uncomfortable"
+              }
+            },
+            "second": {
+              "t": 188674,
+              "at": 3144.5666666790953,
+              "completed": 3156.566666679248,
+              "completedTick": 189394,
+              "event": 1138,
+              "target": {
+                "x": 2960,
+                "y": -2800
+              },
+              "before": {
+                "x": 3137.6310571393183,
+                "y": -2290.1368270296125
+              },
+              "after": {
+                "x": 3124.2875269317765,
+                "y": -2302.7321866242887
+              },
+              "progress": 16.21586813051556,
+              "net": 18.349192944617002,
+              "physicalDistance": 305.47243684487614,
+              "code": "ACTION_TIMEOUT",
+              "paid": 12.000000000152795,
+              "nearbyBodySample": {
+                "t": 188400,
+                "energy": "waning",
+                "hunger": "content",
+                "thermal": "shivering",
+                "overall": "uncomfortable"
+              }
+            }
+          },
+          "lateColdSamples": 33,
+          "firstDangerouslyColdAt": 3280,
+          "thermalDecisionsAfterCold": 0,
+          "paidHash": "95af8bd96ee69ff87d5cd6bcfd178e21440b342f12e3712a6dd27124a8b96c99"
+        }
+      ]
+    }
+  ]
+}

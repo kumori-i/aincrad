@@ -1,0 +1,44 @@
+{
+  "checks": 6,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74201,
+      "seconds": 1919.9999999985826,
+      "counts": {
+        "energy-not-matched": 492,
+        "capacity-not-full": 26,
+        "no-optional-strike": 19,
+        "already-experienced-source-or-output-cue": 4,
+        "no-visible-local-unknown": 2
+      },
+      "gates": []
+    },
+    {
+      "seed": 74202,
+      "seconds": 1919.9999999985826,
+      "counts": {
+        "energy-not-matched": 336,
+        "capacity-not-full": 228
+      },
+      "gates": []
+    },
+    {
+      "seed": 74203,
+      "seconds": 1439.999999999019,
+      "counts": {
+        "energy-not-matched": 317,
+        "capacity-not-full": 14
+      },
+      "gates": []
+    },
+    {
+      "seed": 74204,
+      "seconds": 1439.999999999019,
+      "counts": {
+        "energy-not-matched": 270
+      },
+      "gates": []
+    }
+  ]
+}

@@ -244,3 +244,30 @@ detachment 7.45s from formation, retired on own positive proof. No
 additional policy change or new causal improvement; short same-target
 retention through a nonphysical refusal only. 38 guards. Existing
 portable purpose module remains 63-member genome, not a new module.
+
+[Full simulated-day lives](../docs/research/bottom-up-2027-01-01-integrated-native-genome/full-day-lifetime-memory/RESULT.md):
+both static fresh sites reached3600s, 40 exact earlier prefix fields
+each,5782 body/ecology checks,195 paid samples,117 independent verified
+sustained chains,16 distinct naturally curious discoveries later sampled
+for food (7 after1440s). Aster two loose flesh instances in74204, actual
+42kcal/30g and later food-directed samples after own relief; no hunting
+or causal ablation. 74204 hunger content at end, depleted energy improved;
+74203 both faint hungry/depleted with430 later food-directed moves,
+428 paid failures,zero new samples,130 repeated stalled waypoint pairs.
+All four dangerously cold. Physical archive shadow evidence oldest age
+3437s (~22.9 world hours),40 influenced validation forecasts,25 improved
+15 worse. New priority: repeated own route-failure purpose reassessment,
+not weakened safety protection.
+
+[Compact own bodily association archive](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-association-archive/RESULT.md):
+64 recent exact receipts +128 distinct compact association summaries,
+448 guards, live1920s125 forecasts/1004 exact replay checks and88
+full native parity checks; one conditional channel restored using
+1192.28s-old own evidence. Full day offline6 more channels using up to
+3206.83s older personal evidence, all unresolved, no changed rank.
+64th experimental genome module; retain bodily associations without
+inventing older receipts, preserve adverse evidence and explicit safety
+loss abstention. [Other body judgment diagnostics](../docs/research/bottom-up-2027-01-01-integrated-native-genome/body-judgment-diagnostics/RESULT.md)
+remain unpromoted: energy-only no opportunity; activity-context mixed
+and energy-risk worse; action-conditioned bodily forecasts did not
+improve supported late endpoints.

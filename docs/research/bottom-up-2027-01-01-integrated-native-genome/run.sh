@@ -1601,4 +1601,69 @@ replay node dormant-inquiry-run.mjs 0 admission-withheld resource-gradient 1140 
 replay node audit-dormant-inquiry.mjs resource-gradient-dormant-active-0.json "$lab/prepared-inquiry-v1/fresh/resource-gradient-prepared-active-0.json" dormant-inquiry-results.json
 replay cmp dormant-inquiry-results.json "$dormant/dormant-inquiry-results.json"
 
+day="$integrated/full-day-lifetime-memory"
+arch="$integrated/body-association-archive"
+diag="$integrated/body-judgment-diagnostics"
+(cd "$day";sha256sum -c prepared-long-freeze.sha256;sha256sum -c results.sha256)
+cd "$lab/prepared-inquiry-v1/fresh"
+cp "$day/"*.mjs .
+replay node prepared-holdout-long-run.mjs 0 admission-withheld prepared-holdout 3600 shadow on active shadow
+replay node prepared-holdout-long-run.mjs 1 admission-withheld prepared-holdout 3600 shadow on active shadow
+replay node audit-exact-life-prefix.mjs prepared-holdout-prepared-shadow-0.json prepared-holdout-long-shadow-0.json full-day-prefix0.json
+replay cmp full-day-prefix0.json "$day/full-day-prefix0.json"
+replay node audit-exact-life-prefix.mjs prepared-holdout-prepared-shadow-1.json prepared-holdout-long-shadow-1.json full-day-prefix1.json
+replay cmp full-day-prefix1.json "$day/full-day-prefix1.json"
+replay node audit-full-day-life.mjs full-day-life.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp full-day-life.json "$day/full-day-life.json"
+replay node audit-day-physical-archive.mjs full-day-physical-archive.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp full-day-physical-archive.json "$day/full-day-physical-archive.json"
+replay node audit-peer-visible-no-change.mjs full-day-peer-no-change.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp full-day-peer-no-change.json "$day/full-day-peer-no-change.json"
+replay node audit-natural-nourishment-reuse.mjs full-day-nourishment.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp full-day-nourishment.json "$day/full-day-nourishment.json"
+replay node audit-full-day-route-stalls.mjs full-day-route-stalls.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp full-day-route-stalls.json "$day/full-day-route-stalls.json"
+
+(cd "$arch";sha256sum -c body-chain-archive-freeze.sha256;sha256sum -c body-archive-live-freeze.sha256;sha256sum -c results.sha256)
+cp "$arch/"*.mjs .
+cmp consolidating-body-chain.mjs "$repo/dna/experimental/consolidating-body-chain.mjs"
+node test-consolidating-body-chain.mjs
+replay node audit-body-chain-archive.mjs body-chain-archive-initial.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay cmp body-chain-archive-initial.json "$arch/body-chain-archive-initial.json"
+replay node audit-body-chain-archive.mjs body-chain-archive-long.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp body-chain-archive-long.json "$arch/body-chain-archive-long.json"
+replay node body-archive-live-run.mjs 1 admission-withheld resource-gradient 1920 shadow on
+replay node audit-exact-life-prefix.mjs "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" resource-gradient-body-archive-live-1.json body-archive-live-parity.json
+replay cmp body-archive-live-parity.json "$arch/body-archive-live-parity.json"
+replay node audit-body-chain-archive.mjs body-chain-archive-live.json resource-gradient-body-archive-live-1.json
+replay cmp body-chain-archive-live.json "$arch/body-chain-archive-live.json"
+replay node audit-body-archive-choice.mjs body-archive-choice-initial.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay cmp body-archive-choice-initial.json "$arch/body-archive-choice-initial.json"
+replay node audit-body-archive-choice.mjs body-archive-choice-long.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp body-archive-choice-long.json "$arch/body-archive-choice-long.json"
+replay node audit-body-archive-choice.mjs body-archive-choice-live.json resource-gradient-body-archive-live-1.json
+replay cmp body-archive-choice-live.json "$arch/body-archive-choice-live.json"
+
+(cd "$diag";sha256sum -c energy-capacity-freeze.sha256;sha256sum -c activity-forecast-freeze.sha256;sha256sum -c own-action-body-freeze.sha256;sha256sum -c results.sha256)
+cp "$diag/"*.mjs "$repo/dna/experimental/own-body-forecast.mjs" .
+node test-own-need-mismatch.mjs
+node test-own-activity-conditioned-forecast.mjs
+node test-own-action-body-memory.mjs
+replay node audit-energy-capacity.mjs energy-capacity-initial.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay cmp energy-capacity-initial.json "$diag/energy-capacity-initial.json"
+replay node audit-energy-capacity.mjs energy-capacity-long.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay cmp energy-capacity-long.json "$diag/energy-capacity-long.json"
+replay node audit-activity-conditioned-forecast.mjs activity-forecast-initial.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay node compact-diagnostic.mjs activity activity-forecast-initial.json activity-initial-compact.json
+replay cmp activity-initial-compact.json "$diag/activity-initial-compact.json"
+replay node audit-activity-conditioned-forecast.mjs activity-forecast-long.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay node compact-diagnostic.mjs activity activity-forecast-long.json activity-long-compact.json
+replay cmp activity-long-compact.json "$diag/activity-long-compact.json"
+replay node audit-own-action-body.mjs own-action-body-initial.json "$lab/native-residue-v1/fresh/resource-gradient-residue-on-0.json" "$lab/native-residue-v1/fresh/resource-gradient-residue-on-1.json" prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
+replay node compact-diagnostic.mjs action own-action-body-initial.json action-initial-compact.json
+replay cmp action-initial-compact.json "$diag/action-initial-compact.json"
+replay node audit-own-action-body.mjs own-action-body-long.json prepared-holdout-long-shadow-0.json prepared-holdout-long-shadow-1.json
+replay node compact-diagnostic.mjs action own-action-body-long.json action-long-compact.json
+replay cmp action-long-compact.json "$diag/action-long-compact.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

@@ -1,0 +1,277 @@
+{
+  "type": "activity",
+  "sha256": "d37f3a18619fa3b08ac90d3237e4574a8d6dcc0300edc4be73fe64b1bff8175b",
+  "checks": 41748,
+  "all": {
+    "all": {
+      "n": 18564,
+      "baseline": 0.121518225558355,
+      "context": 0.12144622553605809,
+      "selected": 0.12036939700547288,
+      "selectedCount": 10265,
+      "energy": {
+        "n": 811,
+        "events": 12,
+        "knownWindows": 378,
+        "knownEvents": 0,
+        "abstainedUnknownState": 433,
+        "unknownActualEvents": 12,
+        "baseline": 0.12216736883890017,
+        "context": 0.45916440969625893,
+        "selected": 0.1393162584671792
+      }
+    },
+    "nonoverlap": {
+      "n": 6188,
+      "baseline": 0.12020124906769204,
+      "context": 0.1205232113613732,
+      "selected": 0.11889169899309952,
+      "selectedCount": 3384,
+      "energy": {
+        "n": 268,
+        "events": 4,
+        "knownWindows": 125,
+        "knownEvents": 0,
+        "abstainedUnknownState": 143,
+        "unknownActualEvents": 4,
+        "baseline": 0.0404408970450752,
+        "context": 0.19125880177534302,
+        "selected": 0.06346161894266183
+      }
+    },
+    "afterInitial": {
+      "n": 11128,
+      "baseline": 0.08836041894841022,
+      "context": 0.08692373459083946,
+      "selected": 0.08648930958124833,
+      "selectedCount": 7341,
+      "energy": {
+        "n": 378,
+        "events": 0,
+        "knownWindows": 378,
+        "knownEvents": 0,
+        "abstainedUnknownState": 0,
+        "unknownActualEvents": 0,
+        "baseline": 0.12216736883890017,
+        "context": 0.45916440969625893,
+        "selected": 0.1393162584671792
+      }
+    },
+    "afterInitialNonoverlap": {
+      "n": 3692,
+      "baseline": 0.0904836583727199,
+      "context": 0.0887945617819096,
+      "selected": 0.0884171680957333,
+      "selectedCount": 2428,
+      "energy": {
+        "n": 125,
+        "events": 0,
+        "knownWindows": 125,
+        "knownEvents": 0,
+        "abstainedUnknownState": 0,
+        "unknownActualEvents": 0,
+        "baseline": 0.0404408970450752,
+        "context": 0.19125880177534302,
+        "selected": 0.06346161894266183
+      }
+    }
+  },
+  "sites": [
+    {
+      "seed": 74203,
+      "seconds": 3600.0000000182276,
+      "summary": {
+        "all": {
+          "n": 9282,
+          "baseline": 0.10383795569446205,
+          "context": 0.10441733607681372,
+          "selected": 0.10301244081976398,
+          "selectedCount": 5307,
+          "energy": {
+            "n": 244,
+            "events": 6,
+            "knownWindows": 0,
+            "knownEvents": 0,
+            "abstainedUnknownState": 244,
+            "unknownActualEvents": 6,
+            "baseline": 0,
+            "context": 0,
+            "selected": 0
+          }
+        },
+        "nonoverlap": {
+          "n": 3094,
+          "baseline": 0.10098202047287852,
+          "context": 0.10190000162999506,
+          "selected": 0.09947295959852727,
+          "selectedCount": 1755,
+          "energy": {
+            "n": 81,
+            "events": 2,
+            "knownWindows": 0,
+            "knownEvents": 0,
+            "abstainedUnknownState": 81,
+            "unknownActualEvents": 2,
+            "baseline": 0,
+            "context": 0,
+            "selected": 0
+          }
+        },
+        "afterInitial": {
+          "n": 5564,
+          "baseline": 0.06969524446138295,
+          "context": 0.07106545159462503,
+          "selected": 0.06895216174244495,
+          "selectedCount": 3739,
+          "energy": {
+            "n": 0,
+            "events": 0,
+            "knownWindows": 0,
+            "knownEvents": 0,
+            "abstainedUnknownState": 0,
+            "unknownActualEvents": 0,
+            "baseline": 0,
+            "context": 0,
+            "selected": 0
+          }
+        },
+        "afterInitialNonoverlap": {
+          "n": 1846,
+          "baseline": 0.06886762359333515,
+          "context": 0.06970323285032128,
+          "selected": 0.06738954257074764,
+          "selectedCount": 1246,
+          "energy": {
+            "n": 0,
+            "events": 0,
+            "knownWindows": 0,
+            "knownEvents": 0,
+            "abstainedUnknownState": 0,
+            "unknownActualEvents": 0,
+            "baseline": 0,
+            "context": 0,
+            "selected": 0
+          }
+        }
+      },
+      "actors": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "retained": {
+            "retained": 256,
+            "pending": 3
+          },
+          "resolvedHash": "905f5b12f1cc0d48286f84948badd862bdb831b329202a6b7f8acbd6aa14af8b"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "retained": {
+            "retained": 256,
+            "pending": 3
+          },
+          "resolvedHash": "f8bac10234ed06b3326b54f425159e17f46ab57d24c08948e235faa787661a3d"
+        }
+      ]
+    },
+    {
+      "seed": 74204,
+      "seconds": 3600.0000000182276,
+      "summary": {
+        "all": {
+          "n": 9282,
+          "baseline": 0.13919849542224796,
+          "context": 0.13847511499530243,
+          "selected": 0.1377263531911817,
+          "selectedCount": 4958,
+          "energy": {
+            "n": 567,
+            "events": 6,
+            "knownWindows": 378,
+            "knownEvents": 0,
+            "abstainedUnknownState": 189,
+            "unknownActualEvents": 6,
+            "baseline": 0.12216736883890017,
+            "context": 0.45916440969625893,
+            "selected": 0.1393162584671792
+          }
+        },
+        "nonoverlap": {
+          "n": 3094,
+          "baseline": 0.13942047766250557,
+          "context": 0.13914642109275124,
+          "selected": 0.13831043838767187,
+          "selectedCount": 1629,
+          "energy": {
+            "n": 187,
+            "events": 2,
+            "knownWindows": 125,
+            "knownEvents": 0,
+            "abstainedUnknownState": 62,
+            "unknownActualEvents": 2,
+            "baseline": 0.0404408970450752,
+            "context": 0.19125880177534302,
+            "selected": 0.06346161894266183
+          }
+        },
+        "afterInitial": {
+          "n": 5564,
+          "baseline": 0.10702559343543758,
+          "context": 0.1027820175870539,
+          "selected": 0.10402645742005169,
+          "selectedCount": 3602,
+          "energy": {
+            "n": 378,
+            "events": 0,
+            "knownWindows": 378,
+            "knownEvents": 0,
+            "abstainedUnknownState": 0,
+            "unknownActualEvents": 0,
+            "baseline": 0.12216736883890017,
+            "context": 0.45916440969625893,
+            "selected": 0.1393162584671792
+          }
+        },
+        "afterInitialNonoverlap": {
+          "n": 1846,
+          "baseline": 0.11209969315210462,
+          "context": 0.10788589071349787,
+          "selected": 0.10944479362071893,
+          "selectedCount": 1182,
+          "energy": {
+            "n": 125,
+            "events": 0,
+            "knownWindows": 125,
+            "knownEvents": 0,
+            "abstainedUnknownState": 0,
+            "unknownActualEvents": 0,
+            "baseline": 0.0404408970450752,
+            "context": 0.19125880177534302,
+            "selected": 0.06346161894266183
+          }
+        }
+      },
+      "actors": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "retained": {
+            "retained": 256,
+            "pending": 3
+          },
+          "resolvedHash": "aefc74cc17cf1b8331dfd5f2928a95af0a2df2b1c8cf19c6989701260e94040f"
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "retained": {
+            "retained": 256,
+            "pending": 3
+          },
+          "resolvedHash": "8bf95ee102fe5af205df9ab5f7706aaeca352ebb4c27f9e05ee1631ebc4a643d"
+        }
+      ]
+    }
+  ]
+}
