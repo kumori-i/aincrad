@@ -339,3 +339,7 @@ cp "$integrated/"{select-fresh-causal.mjs,audit-selected-causal.mjs,selected-fre
 cp "$integrated/integrated-selected-run.mjs" fresh/
 sha256sum -c selected-freeze.sha256
 node select-fresh-causal.mjs
+cmp integrated-fresh-results.json "$integrated/integrated-fresh-results.json"
+cmp appraisal-choice-results.json "$integrated/appraisal-choice-results.json"
+cmp fresh-social-validation-results.json "$integrated/fresh-social-validation-results.json"
+cmp fresh-causal-selection.json "$integrated/fresh-causal-selection.json"

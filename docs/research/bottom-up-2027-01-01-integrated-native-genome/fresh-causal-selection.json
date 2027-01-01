@@ -1,0 +1,55 @@
+{
+  "inputs": [
+    {
+      "site": 0,
+      "seconds": 900,
+      "proposals": 10,
+      "hash": "ea4c73c2e0f74556a05bbf3ee2c00ec676989ddd9a5217362c3ce4521132e56d"
+    },
+    {
+      "site": 1,
+      "seconds": 900,
+      "proposals": 22,
+      "hash": "83b7cb319d89c3a96d80a757fb64193aa06e7a7bb61e449cf91014967094b33f"
+    },
+    {
+      "site": 2,
+      "seconds": 480,
+      "proposals": 11,
+      "hash": "d5ade8af954139db428c9e1267375c8bd39c6924203ad5d7a4cb98fa25b24b5d"
+    },
+    {
+      "site": 3,
+      "seconds": 480,
+      "proposals": 10,
+      "hash": "eeff82d739dce258c9092641ec625425d901856a81971b1c14c88b23491d9902"
+    }
+  ],
+  "counts": {
+    "peer-inquiry": 0,
+    "peer-motion": 0,
+    "acquisition": 0,
+    "continuation": 0,
+    "intention": 0,
+    "predictive-curiosity": 21,
+    "agency": 1,
+    "custody-reuse": 15,
+    "detach-reuse": 14
+  },
+  "selected": {
+    "site": 0,
+    "t": 7456,
+    "actor": "mira",
+    "kind": "predictive-curiosity",
+    "base": {
+      "type": "pull",
+      "targetId": "object:727"
+    },
+    "offer": {
+      "type": "grasp",
+      "targetId": "object:727"
+    },
+    "evidenceHash": "b23e9afcdb4bd6b90f40686a501c82d6909e7eef8dc214c3fe9a273117056af1"
+  },
+  "horizon": 300
+}
