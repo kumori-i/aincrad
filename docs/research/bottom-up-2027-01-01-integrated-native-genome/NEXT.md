@@ -1465,3 +1465,12 @@ novelty and strict native priority. Two fresh statically selected
 54 exact native/sensory prefix fields required; later actual same-source
 contacts/body chains separately verified. See
 spatial-familiarity/generic-visual-holdout/PROTOCOL.md.
+
+## Jan1 18:18 UTC: combine personal curiosity and social observation
+New read-only private peer-visit memory notices a directly visible peer
+moving from outside to near a personally visible place, with continuous
+same identity, no self prior near encounter, no competing cue and two
+near frames. 29 guards. This is observed location geometry, not peer
+intent, private action label or benefit. Frozen retrospective native
+audit across the ongoing long and fresh broad runs; compare actual own
+option availability, no policy change. See peer-spatial-interest.

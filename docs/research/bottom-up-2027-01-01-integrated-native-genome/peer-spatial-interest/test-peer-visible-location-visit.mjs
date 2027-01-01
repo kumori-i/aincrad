@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';import {createPeerVisibleLocationVisit as create,PEER_LOCATION_VISIT_RULES as R} from './peer-visible-location-visit.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},c=(id='x',x=100,shape='form')=>({id,position:{x,y:0},appearance:{shape,texture:'rough',color:'gray'},motion:'still'}),p=x=>({id:'b',position:{x,y:0}}),f=(t,x,cues=[c()],observer={x:0,y:0},extra={})=>({...s,t,at:t/60,position:observer,awake:true,cues,peer:x===null?null:p(x),...extra}),q=(m,t,p={x:0,y:0},extra={})=>m.query({...s,t,at:t/60,position:p,...extra});let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+let m=create(s);m.receive(f(15,45));eq(m.receive(f(30,75)).reason,'entry-unconfirmed');let r=m.receive(f(45,100));eq(r.reason,'confirmed-visible-visit');eq(r.record.peer,'b');eq(r.record.cue.id,'x');eq(r.record.authority,false);eq(r.record.uncertain,true);eq(r.record.nearFrames,2);eq(q(m,46).candidates[0].id,'x');eq(q(m,46).authority,false);
+eq(q(m,45).reason,'scope-stale-or-moved');eq(q(m,46,{x:1,y:0}).reason,'scope-stale-or-moved');eq(q(m,61).reason,'scope-stale-or-moved');eq(q(m,46,{x:0,y:0},{actor:'b'}).reason,'scope-stale-or-moved');
+m.receive(f(60,110,[c()],{x:75,y:0}));eq(q(m,61,{x:75,y:0}).candidates.length,0);m.receive(f(75,100));eq(q(m,76).candidates.length,0);eq(m.inspect().length,1);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75));m.receive(f(60,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75));m.receive(f(45,null));m.receive(f(60,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75,[c(),c('y',105)]));m.receive(f(45,100,[c(),c('y',105)]));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75));m.receive(f(45,100,[c('x',101)]));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,-25));m.receive(f(30,100));m.receive(f(45,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45,[c()],{x:75,y:0}));m.receive(f(30,75));m.receive(f(45,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75,[]));m.receive(f(45,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75,[c()],{x:0,y:0},{peer:{id:'a',position:{x:75,y:0}}}));m.receive(f(45,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));m.receive(f(30,75,[c()],{x:0,y:0},{awake:false}));m.receive(f(45,100));eq(m.inspect().length,0);
+m=create(s);m.receive(f(15,45));eq(m.receive(f(15,75)).reason,'scope-or-clock');eq(m.receive(f(30,75,[c()],{x:0,y:0},{epoch:1})).reason,'scope-or-clock');
+m=create(s);m.receive(f(15,45));m.receive(f(30,75));m.receive(f(45,100));m.close();eq(m.inspect().length,0);eq(q(m,46).candidates.length,0);
+console.log(n+' private visible peer location observation safeguards passed');

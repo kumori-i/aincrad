@@ -2471,6 +2471,12 @@ sha256sum -c generic-spatial-run-freeze.sha256
 sha256sum -c generic-spatial-audit-freeze.sha256
 node --check generic-spatial-run.mjs
 node --check audit-generic-spatial.mjs
+peerSpatial="$integrated/peer-spatial-interest"
+cp "$peerSpatial/"*.mjs "$peerSpatial/"*.sha256 .
+sha256sum -c peer-location-freeze.sha256
+sha256sum -c peer-location-audit-freeze.sha256
+node test-peer-visible-location-visit.mjs
+node --check audit-peer-visible-location-visit.mjs
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"
