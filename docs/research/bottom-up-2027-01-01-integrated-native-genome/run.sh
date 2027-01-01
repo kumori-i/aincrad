@@ -350,3 +350,23 @@ cmp context-appraisal-results.json "$integrated/context-appraisal-results.json"
 (cd fresh;node integrated-selected-run.mjs 0 selected-active fresh 300 active)
 node audit-selected-causal.mjs
 cmp fresh-selected-causal-results.json "$integrated/fresh-selected-causal-results.json"
+
+contextLive="$integrated/context-live"
+packageFirst="$repo/docs/research/bottom-up-2027-01-01-package-first-genome"
+(cd "$packageFirst";sha256sum -c MANIFEST.sha256)
+mkdir "$lab/native-context-binding"
+cd "$lab/native-context-binding"
+mkdir fresh
+cp ../native-integrated-genome/native/*.mjs fresh/
+cp -aL ../native-integrated-genome/native/source fresh/source
+for f in developmental-genome modular-developmental-genome general-specific outcome-predictor body-chain-memory unified-arbitration agency-displacement functional-appraisal expression-association expression-pose expression-temporal radial-memory prefix-memory own-motion-calibration consolidating-predictor visual-context peer-anticipation delayed-social-memory context-appraisal;do cp "$repo/dna/experimental/$f.mjs" fresh/;done
+patch --batch fresh/native-social-anticipation-port.mjs < "$packageFirst/portable-social-adapter.patch"
+cp "$contextLive/"{PROTOCOL.md,native-context-appraisal-port.mjs,context-attention-gate.mjs,context-genome-port.patch,audit-live-context.mjs,guards-context-attention.mjs,freeze.sha256} .
+cp "$contextLive/"{native-context-appraisal-port.mjs,context-attention-gate.mjs,context-live-run.mjs} fresh/
+cp "$integrated/fresh-panel.json" fresh/
+patch --batch fresh/native-genome-port.mjs < context-genome-port.patch
+sha256sum -c freeze.sha256
+node guards-context-attention.mjs
+(cd fresh;node context-live-run.mjs 3 unified-shadow fresh 240 shadow)
+node audit-live-context.mjs
+cmp live-context-results.json "$contextLive/live-context-results.json"

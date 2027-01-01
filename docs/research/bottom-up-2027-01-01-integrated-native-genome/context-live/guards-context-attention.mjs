@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {contextAttentionGate as gate} from './fresh/context-attention-gate.mjs';
+const p={reason:'eligible',kind:'attention',assemblyModule:'attention',choice:{action:{type:'pull',targetId:'x'}}};
+const r={q:{target:'x',motor:'pull',at:50},state:{global:.8,target:{value:.3,count:1,lastAt:49,events:[1]},targetMotor:{count:0},cueOther:{value:.8,count:5,lastAt:49}}};
+a.equal(gate(p,r).reason,'eligible');
+for(const kind of ['custody-reuse','detach-reuse','acquisition','continuation','intention','predictive-curiosity','peer-inquiry','peer-motion','persistence'])a.equal(gate({...p,kind},r).reason,'existing-rank-retained');
+a.equal(gate({...p,reason:'no-proposal'},r).reason,'existing-rank-retained');
+a.equal(gate(p,null).reason,'no-context');
+for(const q of [{...r.q,target:'y'},{...r.q,motor:'strike'}])a.equal(gate(p,{...r,q}).reason,'no-context');
+for(const target of [{...r.state.target,count:0},{...r.state.target,value:0},{...r.state.target,lastAt:50},{...r.state.target,lastAt:29}])a.equal(gate(p,{...r,state:{...r.state,target}}).reason,'no-recent-source-bound-surprise');
+a.equal(gate(p,{...r,state:{...r.state,targetMotor:{count:1}}}).reason,'motor-already-experienced-on-source');
+console.log('19 gate/priority/source/recency/previous-motor guards passed');

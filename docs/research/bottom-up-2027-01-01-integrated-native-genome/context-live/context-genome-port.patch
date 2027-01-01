@@ -1,0 +1,14 @@
+--- ../native-package-first/native/native-genome-port.mjs	2026-12-31 17:52:07.580975237 -0600
++++ fresh/native-genome-port.mjs	2026-12-31 18:24:44.441173871 -0600
+@@ -1 +1,2 @@
++import {createNativeContextAppraisalPort} from './native-context-appraisal-port.mjs';
+ import {createNativeAppraisalPort} from './native-appraisal-port.mjs';
+@@ -13,3 +14,3 @@
+ // genome factory owns the individual construction and retirement boundary.
+-export function createNativeGenome({peerEnabled=true,agencyEnabled=false,radialEnabled=false,socialEnabled=false,appraisalEnabled=false,expressionEnabled=false,consolidationEnabled=false}={}){
++export function createNativeGenome({peerEnabled=true,agencyEnabled=false,radialEnabled=false,socialEnabled=false,appraisalEnabled=false,expressionEnabled=false,consolidationEnabled=false,contextAppraisalEnabled=false}={}){
+  const modules=[];
+@@ -20,2 +21,3 @@
+  if(expressionEnabled)modules.push({id:'expression',requires:['appraisal'],create:({scope})=>createNativeExpressionPort(scope)});
++ if(contextAppraisalEnabled)modules.push({id:'contextAppraisal',requires:['appraisal'],create:({scope})=>createNativeContextAppraisalPort(scope)});
+  if(consolidationEnabled)modules.push({id:'consolidation',requires:[],create:({scope})=>createNativeConsolidationPort(scope)});

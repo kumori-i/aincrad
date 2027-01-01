@@ -1,0 +1,550 @@
+{
+  "checks": 228,
+  "prefixHash": "a2c8ec14155576854f7fd5483eb063730e4f27787b7d136567cffd5e4d8ba1ed",
+  "fields": 28,
+  "contextStats": {
+    "aster": {
+      "accepted": 31,
+      "rejected": 1,
+      "pending": 1,
+      "scenes": 1
+    },
+    "mira": {
+      "accepted": 26,
+      "rejected": 0,
+      "pending": 0,
+      "scenes": 1
+    }
+  },
+  "accepted": 57,
+  "queries": 7,
+  "counts": {
+    "existing-rank-retained": 6,
+    "eligible": 1
+  },
+  "coeligible": [
+    {
+      "t": 6335,
+      "actor": "mira",
+      "kind": "attention",
+      "coeligible": [
+        {
+          "module": "lifetime",
+          "kind": "persistence",
+          "index": 3
+        },
+        {
+          "module": "attention",
+          "kind": "attention",
+          "index": 1
+        }
+      ],
+      "readings": [
+        {
+          "index": 0,
+          "reading": {
+            "q": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 105.58333333332862
+            },
+            "state": {
+              "global": 0.4125278930594615,
+              "target": {
+                "value": 0.1260616252038364,
+                "count": 1,
+                "events": [
+                  68
+                ],
+                "lastAt": 100.56666666666224
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0.09245447243689343,
+                "count": 4,
+                "events": [
+                  11,
+                  19,
+                  31,
+                  41
+                ],
+                "lastAt": 56.266666666664754
+              },
+              "cueMotorOther": {
+                "value": 0.0563970727798737,
+                "count": 2,
+                "events": [
+                  19,
+                  31
+                ],
+                "lastAt": 47.7833333333319
+              }
+            }
+          }
+        },
+        {
+          "index": 3,
+          "reading": {
+            "q": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 105.58333333332862
+            },
+            "state": {
+              "global": 0.4125278930594615,
+              "target": {
+                "value": 0.1260616252038364,
+                "count": 1,
+                "events": [
+                  68
+                ],
+                "lastAt": 100.56666666666224
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0.09245447243689343,
+                "count": 4,
+                "events": [
+                  11,
+                  19,
+                  31,
+                  41
+                ],
+                "lastAt": 56.266666666664754
+              },
+              "cueMotorOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              }
+            }
+          }
+        },
+        {
+          "index": 1,
+          "reading": {
+            "q": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:163",
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "motor": "pull",
+              "at": 105.58333333332862
+            },
+            "state": {
+              "global": 0.4125278930594615,
+              "target": {
+                "value": 0.15572526693330904,
+                "count": 2,
+                "events": [
+                  17,
+                  70
+                ],
+                "lastAt": 104.916666666662
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueMotorOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              }
+            }
+          }
+        }
+      ],
+      "gate": {
+        "reason": "eligible",
+        "targetEvents": [
+          17,
+          70
+        ],
+        "age": 0.6666666666666288,
+        "value": 0.15572526693330904
+      }
+    },
+    {
+      "t": 11035,
+      "actor": "aster",
+      "kind": "detach-reuse",
+      "coeligible": [
+        {
+          "module": "lifetime",
+          "kind": "detach-reuse",
+          "index": 1
+        },
+        {
+          "module": "attention",
+          "kind": "attention",
+          "index": 6
+        }
+      ],
+      "readings": [
+        {
+          "index": 0,
+          "reading": {
+            "q": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:652",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 183.91666666670517
+            },
+            "state": {
+              "global": 0.4550950115752672,
+              "target": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0.054415057568351854,
+                "count": 8,
+                "events": [
+                  15,
+                  30,
+                  71,
+                  73,
+                  82,
+                  95,
+                  97,
+                  107
+                ],
+                "lastAt": 125.16666666666084
+              },
+              "cueMotorOther": {
+                "value": 0.022829249860812258,
+                "count": 2,
+                "events": [
+                  71,
+                  95
+                ],
+                "lastAt": 107.48333333332852
+              }
+            }
+          }
+        },
+        {
+          "index": 1,
+          "reading": {
+            "q": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:652",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 183.91666666670517
+            },
+            "state": {
+              "global": 0.4550950115752672,
+              "target": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0.054415057568351854,
+                "count": 8,
+                "events": [
+                  15,
+                  30,
+                  71,
+                  73,
+                  82,
+                  95,
+                  97,
+                  107
+                ],
+                "lastAt": 125.16666666666084
+              },
+              "cueMotorOther": {
+                "value": 0.02645197257598824,
+                "count": 3,
+                "events": [
+                  15,
+                  73,
+                  97
+                ],
+                "lastAt": 112.94999999999487
+              }
+            }
+          }
+        },
+        {
+          "index": 6,
+          "reading": {
+            "q": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:658",
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "motor": "grasp",
+              "at": 183.91666666670517
+            },
+            "state": {
+              "global": 0.4550950115752672,
+              "target": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueMotorOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              }
+            }
+          }
+        }
+      ],
+      "gate": {
+        "reason": "existing-rank-retained"
+      }
+    }
+  ],
+  "gateOpportunities": [
+    {
+      "t": 6335,
+      "actor": "mira",
+      "kind": "attention",
+      "coeligible": [
+        {
+          "module": "lifetime",
+          "kind": "persistence",
+          "index": 3
+        },
+        {
+          "module": "attention",
+          "kind": "attention",
+          "index": 1
+        }
+      ],
+      "readings": [
+        {
+          "index": 0,
+          "reading": {
+            "q": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 105.58333333332862
+            },
+            "state": {
+              "global": 0.4125278930594615,
+              "target": {
+                "value": 0.1260616252038364,
+                "count": 1,
+                "events": [
+                  68
+                ],
+                "lastAt": 100.56666666666224
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0.09245447243689343,
+                "count": 4,
+                "events": [
+                  11,
+                  19,
+                  31,
+                  41
+                ],
+                "lastAt": 56.266666666664754
+              },
+              "cueMotorOther": {
+                "value": 0.0563970727798737,
+                "count": 2,
+                "events": [
+                  19,
+                  31
+                ],
+                "lastAt": 47.7833333333319
+              }
+            }
+          }
+        },
+        {
+          "index": 3,
+          "reading": {
+            "q": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:722",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 105.58333333332862
+            },
+            "state": {
+              "global": 0.4125278930594615,
+              "target": {
+                "value": 0.1260616252038364,
+                "count": 1,
+                "events": [
+                  68
+                ],
+                "lastAt": 100.56666666666224
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0.09245447243689343,
+                "count": 4,
+                "events": [
+                  11,
+                  19,
+                  31,
+                  41
+                ],
+                "lastAt": 56.266666666664754
+              },
+              "cueMotorOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              }
+            }
+          }
+        },
+        {
+          "index": 1,
+          "reading": {
+            "q": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:163",
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "motor": "pull",
+              "at": 105.58333333332862
+            },
+            "state": {
+              "global": 0.4125278930594615,
+              "target": {
+                "value": 0.15572526693330904,
+                "count": 2,
+                "events": [
+                  17,
+                  70
+                ],
+                "lastAt": 104.916666666662
+              },
+              "targetMotor": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              },
+              "cueMotorOther": {
+                "value": 0,
+                "count": 0,
+                "events": [],
+                "lastAt": null
+              }
+            }
+          }
+        }
+      ],
+      "gate": {
+        "reason": "eligible",
+        "targetEvents": [
+          17,
+          70
+        ],
+        "age": 0.6666666666666288,
+        "value": 0.15572526693330904
+      }
+    }
+  ]
+}
