@@ -1058,3 +1058,39 @@ causality. New identity-resolving positive custody/motor binder:
 Do not promote until independent holdout. Two new outcome-blind rich
 seeds74207/74208, 1200s ordinary shadow lives underway to evaluate
 both live generalized pose contrast and custody/motor association.
+Actual 1680s live social pose contrast replay: 24/40 correct,16 abstain,
+15 bodily relief,3/4 source cause hypotheses correct (not action authority);
+48 exact prior ordinary fields. Clean full previous source-only assembly
+passed. Candidate custody memory hardened fixed-argument mode, immutable
+scope and evidence projection,123 pure guards; earlier complete strict
+and identity reports byte-identical. Independent holdout underway.
+
+## Jan 1 14:47 UTC: independent rich holdout and 69th genome module
+74207/74208 fixed1200s independent lives completed. 4/8 actual live
+custody/motor associations verified and four abstained. Novel at966s:
+Aster observed Mira acquire an irregular dark red soft fibrous item,
+matched grasp with own motor calibration, stored tentative association
+before own successful same-cue custody. No later matching own success.
+Hardened optional factory source exact replay on all prior and fresh
+traces (no default/action authority). Scope frozen, record whitelist,123
+pure tests. Two sites35/82 correct live pose interpretations and all
+three source hypotheses wrong/incomplete visibility; do not promote
+source inference. Own sustained chains96,18 curiosity-to-food reused.
+One earlier exact negative-peer menu confounded by own-memory identical
+grasp, so no causal social-use claim.
+
+**Next cycle:** find a distinct actual native eligible social-choice
+opportunity from the new tentative records, compared with own-only
+agent, using fixed ordinary hypotheses, feasible alternatives, safety
+and no invented peer labels. Audit live binding records against later
+menus before own matching skill; preserve abstention, test positive
+and negative observation separately. Novel holdout cue may have no
+later opportunity; do not stage a target or weaken the gate. If none,
+investigate a general mechanism for seeking a personally unknown but
+observed possibility with an available native inquiry, rather than
+selecting a prescribed motor. Consider structured learning about
+what others actually do rather than temporal inferred cause (currently
+unreliable), and later active tests where information enables a choice
+not already proposed from one's own prior knowledge. Preserve same
+genome/individual memory separation, native body priorities, and rich
+environment diversity. Main unchanged.

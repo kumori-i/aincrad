@@ -100,3 +100,5 @@ export {ambientCareEligible,learnedAmbientApproach,learnedAmbientStay} from './e
 
 export {createOwnAmbientEffectMemory,AMBIENT_EFFECT_RULES} from './experimental/own-ambient-effect.mjs';
 export {assessOwnAmbientPersistence,AMBIENT_PERSISTENCE_RULES} from './experimental/own-ambient-persistence.mjs';
+
+export {bindVisibleCustodyMotor,bindVisibleCustodyMotorWithResolvedIdentity,createTentativeCustodyMotorMemory,CUSTODY_MOTOR_BINDING_RULES} from './experimental/bind-visible-custody-motor.mjs';

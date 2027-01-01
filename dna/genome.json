@@ -1562,6 +1562,31 @@
       "capabilities": [
         "own-ambient-persistence"
       ]
+    },
+    {
+      "id": "tentative-custody-motor-binding",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/bind-visible-custody-motor.mjs"
+      ],
+      "factory": "createTentativeCustodyMotorMemory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "frameStep": 15,
+        "maxRadius": 24,
+        "minFrames": 3,
+        "minOwnExamples": 2,
+        "limit": 64
+      },
+      "capabilities": [
+        "tentative-custody-motor-binding"
+      ]
     }
   ],
   "experimentalRuntime": {

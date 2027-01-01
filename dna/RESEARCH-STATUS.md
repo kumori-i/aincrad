@@ -378,3 +378,15 @@ pure guards. Independent same-context effect memory stored50 actual
 paid receipts and made49 prospective forecasts; previous-paid baseline
 equally precise, no forecast authority. The two exact tested portable
 research modules bring declarative genome to68, capabilities to84.
+
+### Jan 1 14:47 UTC: richer lives and portable social observation
+Two full ordinary rich sites26 visible object transitions,24 verified,
+four before own positive same-cue effect;16 independent discovered
+items reused for food. Generalized pose recognizer39/82 correct
+offline,24/40 correct in actual same-site live prefix; no source
+authority. Independent richer 1200s holdouts4 correct custody/motor
+bindings,4 abstentions, zero incorrect, one before own same-cue custody.
+New private tentative custody-motion evidence factory (69th genome
+module,85th capability) uses only observed identity and own calibrated
+movement. Hardened scope/mode/projection guard parity exact; no
+decision authority or independent application demonstrated.

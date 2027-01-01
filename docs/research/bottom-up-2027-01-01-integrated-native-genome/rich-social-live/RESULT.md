@@ -75,3 +75,20 @@ diagnostics passed.
 Full detailed intermediate reports reconstructed by run-rich-social.sh;
 rich-compact-results.json contains exact SHA-256 digests of all seven full
 audits and deduplicated evidence, plus actual full paired equality.
+
+## Additional actual live generalized pose replay and memory hardening
+1680s actual live shadow prefix at74206: 48 prior ordinary fields exactly
+equal (108 prefix checks); 24/40 correct visible pose classifications,
+16 abstentions, 15 correct bodily relief classifications. Old recognizer
+0/40. Four temporal hypotheses3 correct/1 wrong (one novel correct with
+incomplete visibility). All live generalized observations/calibrations
+exactly match independent chronological sensory replay. This is the
+same calibrated trajectory, not another independent site.
+Hardened binder candidate uses fixed six-argument wrapper (no extra
+argument can switch strict mode), immutable per-individual scope,
+validation and projection of stored record fields, preventing caller
+scope mutation and nonvisible private-field retention. 123 new pure
+safeguards. Hardened source reproduced the complete earlier strict and
+identity reports byte-for-byte, preserving every diagnostic. It has no
+action authority. Retain exact live-frozen source separately and test
+the hardened candidate against the independently generated holdout.

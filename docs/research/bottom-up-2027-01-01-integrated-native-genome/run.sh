@@ -1880,7 +1880,53 @@ sha256sum -c completed-audits-freeze.sha256
 sha256sum -c rich-social-custody-live-freeze.sha256
 node --check rich-social-custody-live-run.mjs
 replay bash run-rich-social.sh
+cp "$richLive/"{rich-social-pose-live-run.mjs,rich-social-pose-live-freeze.sha256} .
+sha256sum -c rich-social-pose-live-freeze.sha256
+node --check rich-social-pose-live-run.mjs
+replay node rich-social-pose-live-run.mjs 1 admission-withheld rich-social 1680 shadow on active shadow physical active
+replay node audit-rich-live-prefix.mjs rich-social-pose-live-active-1.json rich-social-rich-life-active-1.json rich-pose-live-prefix-1.json
+replay node audit-pose-contrast.mjs rich-pose-live-results.json rich-social-pose-live-active-1.json
 replay sha256sum -c results.sha256
+
+mkdir hardened
+cp "$richLive/hardened/"{bind-visible-custody-motor.mjs,test-custody-motor-binding.mjs,freeze.sha256} hardened/
+(cd hardened;sha256sum -c freeze.sha256;node test-custody-motor-binding.mjs)
+richHold="$integrated/rich-social-holdout"
+mkdir -p "$lab/rich-social-holdout-selection"
+cd "$lab/rich-social-holdout-selection"
+cp "$lab/rich-social-panel-v1/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json} .
+cp "$lab/rich-social-panel-v1/rich-social-panel.json" prior-rich-social-panel.json
+cp -aL "$lab/rich-social-panel-v1/source" source
+cp "$richHold/"{select-rich-social-holdout.mjs,rich-holdout-freeze.sha256} .
+node select-rich-social-holdout.mjs
+sha256sum -c rich-holdout-freeze.sha256
+cmp rich-social-holdout-panel.json "$richHold/rich-social-holdout-panel.json"
+cmp rich-social-holdout-selection.json "$richHold/rich-social-holdout-selection.json"
+mkdir -p "$lab/rich-social-holdout-v1/fresh"
+cd "$lab/rich-social-holdout-v1/fresh"
+cp "$lab/rich-social-live-v1/fresh/"*.mjs .
+cp -aL "$lab/rich-social-live-v1/fresh/source" source
+cp "$richHold/"{rich-social-holdout-run.mjs,rich-social-holdout-run-freeze.sha256,rich-social-holdout-panel.json,audit-holdout-custody-live.mjs,run-rich-holdout.sh,holdout-audit-freeze.sha256} .
+sha256sum -c rich-social-holdout-run-freeze.sha256
+sha256sum -c holdout-audit-freeze.sha256
+node --check rich-social-holdout-run.mjs
+
+cp "$richHold/results.sha256" .
+replay bash run-rich-holdout.sh
+replay sha256sum -c results.sha256
+cmp "$richLive/hardened/bind-visible-custody-motor.mjs" "$repo/dna/experimental/bind-visible-custody-motor.mjs"
+mkdir hardened-replay
+cp ./*.mjs hardened-replay/
+cp "$richLive/hardened/bind-visible-custody-motor.mjs" hardened-replay/
+ln -s ../source hardened-replay/source
+cd hardened-replay
+for mode in strict identity;do
+ if [ "$mode" = identity ];then modeEnv=(env CUSTODY_BINDING_IDENTITY=1);else modeEnv=(env -u CUSTODY_BINDING_IDENTITY);fi
+ replay "${modeEnv[@]}" node audit-custody-binding.mjs hardened-calibration-"$mode".json "$lab/rich-social-live-v1/fresh/rich-social-rich-life-active-0.json" "$lab/rich-social-live-v1/fresh/rich-social-rich-life-withheld-0.json" "$lab/rich-social-live-v1/fresh/rich-social-rich-life-active-1.json" "$lab/rich-social-live-v1/fresh/rich-social-rich-life-withheld-1.json"
+ replay cmp hardened-calibration-"$mode".json "$lab/rich-social-live-v1/fresh/rich-custody-$([ "$mode" = identity ] && echo identity || echo binding)-results.json"
+ replay "${modeEnv[@]}" node audit-custody-binding.mjs hardened-holdout-"$mode".json "../rich-social-holdout-custody-binding-live-active-0.json" "../rich-social-holdout-custody-binding-live-active-1.json"
+ replay cmp hardened-holdout-"$mode".json "../holdout-custody-$mode.json"
+done
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"

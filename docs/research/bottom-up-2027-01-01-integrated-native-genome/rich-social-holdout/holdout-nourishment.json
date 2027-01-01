@@ -1,0 +1,1123 @@
+{
+  "checks": 192,
+  "authority": false,
+  "out": [
+    {
+      "summary": {
+        "seed": 74207,
+        "seconds": 1199.9999999992374,
+        "verifiedSustainedChains": 60,
+        "rejections": {},
+        "paths": 5,
+        "distinctDiscoveredAndReused": 12,
+        "lateDistinct": 0
+      },
+      "recordsHash": "911928059f417854c6cf2b0bf45fdead436c1f37298f4fd78976b456fbfdb185",
+      "paths": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "distinctDiscoveredAndReused": 2,
+          "targets": [
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:723",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 82,
+                "acquiredAt": 116.483333333328,
+                "output": "object:723",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 117.14999999999463,
+                "need": "understanding",
+                "sampledAt": 120.43333333332778,
+                "recognitionAt": 165.91666666669084,
+                "recognizedEvent": 116,
+                "secondEvent": 85,
+                "ingestion": "ingestion:6",
+                "portion": {
+                  "energyKcal": 15.833333333333332,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:723"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:723",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 82,
+                "acquiredAt": 116.483333333328,
+                "output": "object:723",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 169.71666666669387,
+                "need": "food",
+                "sampledAt": 172.81666666669634,
+                "recognitionAt": 218.30000000006586,
+                "recognizedEvent": 149,
+                "secondEvent": 120,
+                "ingestion": "ingestion:13",
+                "portion": {
+                  "energyKcal": 15.833333333333336,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:723"
+                }
+              },
+              "laterFoodCount": 5
+            },
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:725",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 211,
+                "acquiredAt": 282.76666666673816,
+                "output": "object:725",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 283.4333333334042,
+                "need": "understanding",
+                "sampledAt": 285.9500000000686,
+                "recognitionAt": 331.43333333336057,
+                "recognizedEvent": 260,
+                "secondEvent": 214,
+                "ingestion": "ingestion:51",
+                "portion": {
+                  "energyKcal": 15.833333333333332,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:725"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:725",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 211,
+                "acquiredAt": 282.76666666673816,
+                "output": "object:725",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 332.9666666666925,
+                "need": "food",
+                "sampledAt": 335.4000000000236,
+                "recognitionAt": 380.8833333333156,
+                "recognizedEvent": 301,
+                "secondEvent": 264,
+                "ingestion": "ingestion:66",
+                "portion": {
+                  "energyKcal": 15.833333333333336,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:725"
+                }
+              },
+              "laterFoodCount": 5
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "distinctDiscoveredAndReused": 2,
+          "targets": [
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:724",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 118,
+                "acquiredAt": 160.60000000001995,
+                "output": "object:724",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 179.4000000000349,
+                "need": "understanding",
+                "sampledAt": 182.68333333337085,
+                "recognitionAt": 228.16666666674038,
+                "recognizedEvent": 167,
+                "secondEvent": 132,
+                "ingestion": "ingestion:6",
+                "portion": {
+                  "energyKcal": 15.833333333333332,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:724"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:724",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 118,
+                "acquiredAt": 160.60000000001995,
+                "output": "object:724",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 232.2166666667436,
+                "need": "food",
+                "sampledAt": 235.3833333334128,
+                "recognitionAt": 280.8666666667399,
+                "recognizedEvent": 210,
+                "secondEvent": 172,
+                "ingestion": "ingestion:11",
+                "portion": {
+                  "energyKcal": 15.833333333333336,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:724"
+                }
+              },
+              "laterFoodCount": 5
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 134,
+                "acquiredAt": 185.60000000003984,
+                "output": "object:727",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 186.25000000004036,
+                "need": "understanding",
+                "sampledAt": 189.46666666670959,
+                "recognitionAt": 234.95000000007911,
+                "recognizedEvent": 171,
+                "secondEvent": 136,
+                "ingestion": "ingestion:7",
+                "portion": {
+                  "energyKcal": 15.833333333333332,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:727"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 134,
+                "acquiredAt": 185.60000000003984,
+                "output": "object:727",
+                "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                "decisionAt": 236.0333333334133,
+                "need": "food",
+                "sampledAt": 239.13333333341578,
+                "recognitionAt": 284.6166666667365,
+                "recognizedEvent": 213,
+                "secondEvent": 175,
+                "ingestion": "ingestion:13",
+                "portion": {
+                  "energyKcal": 15.833333333333336,
+                  "waterMl": 25.5,
+                  "massGrams": 30,
+                  "digestHours": 2,
+                  "toxicity": 0,
+                  "objectId": "object:727"
+                }
+              },
+              "laterFoodCount": 5
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "distinctDiscoveredAndReused": 2,
+          "targets": [
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:736",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 297,
+                "acquiredAt": 378.4833333333178,
+                "output": "object:736",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 379.14999999998383,
+                "need": "understanding",
+                "sampledAt": 381.54999999998165,
+                "recognitionAt": 414.71666666661815,
+                "recognizedEvent": 322,
+                "secondEvent": 302,
+                "ingestion": "ingestion:68",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:736"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:736",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 297,
+                "acquiredAt": 378.4833333333178,
+                "output": "object:736",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 416.98333333328276,
+                "need": "food",
+                "sampledAt": 419.28333333328067,
+                "recognitionAt": 618.2333333330997,
+                "recognizedEvent": 447,
+                "secondEvent": 325,
+                "ingestion": "ingestion:75",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:736"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:743",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 397,
+                "acquiredAt": 493.8499999998795,
+                "output": "object:743",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 494.5166666665456,
+                "need": "understanding",
+                "sampledAt": 496.7333333332102,
+                "recognitionAt": 529.8999999998467,
+                "recognizedEvent": 430,
+                "secondEvent": 399,
+                "ingestion": "ingestion:91",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:743"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:743",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 397,
+                "acquiredAt": 493.8499999998795,
+                "output": "object:743",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 603.8166666664462,
+                "need": "food",
+                "sampledAt": 605.9999999997775,
+                "recognitionAt": 804.9499999995966,
+                "recognizedEvent": 530,
+                "secondEvent": 439,
+                "ingestion": "ingestion:100",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:743"
+                }
+              },
+              "laterFoodCount": 1
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "distinctDiscoveredAndReused": 5,
+          "targets": [
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:735",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 322,
+                "acquiredAt": 400.21666666663134,
+                "output": "object:735",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 400.8833333332974,
+                "need": "understanding",
+                "sampledAt": 403.3999999999618,
+                "recognitionAt": 436.5666666665983,
+                "recognizedEvent": 356,
+                "secondEvent": 324,
+                "ingestion": "ingestion:51",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:735"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:735",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 322,
+                "acquiredAt": 400.21666666663134,
+                "output": "object:735",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 437.6499999999306,
+                "need": "food",
+                "sampledAt": 440.04999999992845,
+                "recognitionAt": 638.9999999997475,
+                "recognizedEvent": 539,
+                "secondEvent": 359,
+                "ingestion": "ingestion:56",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:735"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:734",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 337,
+                "acquiredAt": 415.3833333332842,
+                "output": "object:734",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 416.0499999999503,
+                "need": "understanding",
+                "sampledAt": 418.53333333328135,
+                "recognitionAt": 451.69999999991785,
+                "recognizedEvent": 368,
+                "secondEvent": 339,
+                "ingestion": "ingestion:52",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:734"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:734",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 337,
+                "acquiredAt": 415.3833333332842,
+                "output": "object:734",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 452.41666666658386,
+                "need": "food",
+                "sampledAt": 454.7833333332484,
+                "recognitionAt": 653.7333333330674,
+                "recognizedEvent": 540,
+                "secondEvent": 371,
+                "ingestion": "ingestion:60",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:734"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:728",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 347,
+                "acquiredAt": 428.01666666660606,
+                "output": "object:728",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 428.6833333332721,
+                "need": "understanding",
+                "sampledAt": 431.11666666660324,
+                "recognitionAt": 464.28333333323974,
+                "recognizedEvent": 380,
+                "secondEvent": 349,
+                "ingestion": "ingestion:54",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:728"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:728",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 347,
+                "acquiredAt": 428.01666666660606,
+                "output": "object:728",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 465.2333333332389,
+                "need": "food",
+                "sampledAt": 467.54999999990343,
+                "recognitionAt": 666.4999999997225,
+                "recognizedEvent": 541,
+                "secondEvent": 383,
+                "ingestion": "ingestion:64",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:728"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:618",
+                "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                "firstMotor": "pull",
+                "firstEvent": 362,
+                "acquiredAt": 444.9833333332573,
+                "output": "object:739",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 445.64999999992335,
+                "need": "understanding",
+                "sampledAt": 448.0333333332545,
+                "recognitionAt": 481.199999999891,
+                "recognizedEvent": 406,
+                "secondEvent": 364,
+                "ingestion": "ingestion:58",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:739"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:618",
+                "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                "firstMotor": "pull",
+                "firstEvent": 362,
+                "acquiredAt": 444.9833333332573,
+                "output": "object:739",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 484.93333333322096,
+                "need": "food",
+                "sampledAt": 487.23333333321887,
+                "recognitionAt": 686.1833333330379,
+                "recognizedEvent": 542,
+                "secondEvent": 409,
+                "ingestion": "ingestion:67",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:739"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:738",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 378,
+                "acquiredAt": 461.56666666657554,
+                "output": "object:738",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 462.2333333332416,
+                "need": "understanding",
+                "sampledAt": 464.5666666665728,
+                "recognitionAt": 497.7333333332093,
+                "recognizedEvent": 427,
+                "secondEvent": 381,
+                "ingestion": "ingestion:63",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:738"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:738",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 378,
+                "acquiredAt": 461.56666666657554,
+                "output": "object:738",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 497.8333333332092,
+                "need": "food",
+                "sampledAt": 500.09999999987383,
+                "recognitionAt": 699.0499999996929,
+                "recognizedEvent": 551,
+                "secondEvent": 429,
+                "ingestion": "ingestion:71",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:738"
+                }
+              },
+              "laterFoodCount": 1
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+          "distinctDiscoveredAndReused": 1,
+          "targets": [
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:752",
+                "sourceCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 597,
+                "acquiredAt": 965.8833333327835,
+                "output": "object:752",
+                "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                "decisionAt": 981.8666666661023,
+                "need": "understanding",
+                "sampledAt": 983.9666666661004,
+                "recognitionAt": 1018.2666666660692,
+                "recognizedEvent": 640,
+                "secondEvent": 621,
+                "ingestion": "ingestion:123",
+                "portion": {
+                  "energyKcal": 42.00000000000001,
+                  "waterMl": 20.99999999999999,
+                  "massGrams": 30,
+                  "digestHours": 4,
+                  "toxicity": 0.025,
+                  "objectId": "object:752"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:752",
+                "sourceCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 597,
+                "acquiredAt": 965.8833333327835,
+                "output": "object:752",
+                "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                "decisionAt": 1095.9666666659987,
+                "need": "food",
+                "sampledAt": 1098.04999999933,
+                "recognitionAt": 1132.349999999299,
+                "recognizedEvent": 693,
+                "secondEvent": 650,
+                "ingestion": "ingestion:128",
+                "portion": {
+                  "energyKcal": 42.00000000000001,
+                  "waterMl": 20.999999999999993,
+                  "massGrams": 30,
+                  "digestHours": 4,
+                  "toxicity": 0.025,
+                  "objectId": "object:752"
+                }
+              },
+              "laterFoodCount": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": {
+        "seed": 74208,
+        "seconds": 1199.9999999992374,
+        "verifiedSustainedChains": 36,
+        "rejections": {},
+        "paths": 2,
+        "distinctDiscoveredAndReused": 6,
+        "lateDistinct": 0
+      },
+      "recordsHash": "0505b26b393a9fc2b2b59dc367dcbd8c841882e75c323d4271dc0cb9e8a09f14",
+      "paths": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "distinctDiscoveredAndReused": 3,
+          "targets": [
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:727",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 280,
+                "acquiredAt": 372.5666666666565,
+                "output": "object:727",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 379.48333333331686,
+                "need": "understanding",
+                "sampledAt": 382.03333333331454,
+                "recognitionAt": 415.19999999995105,
+                "recognizedEvent": 316,
+                "secondEvent": 287,
+                "ingestion": "ingestion:47",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:727"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:727",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 280,
+                "acquiredAt": 372.5666666666565,
+                "output": "object:727",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 422.79999999994413,
+                "need": "food",
+                "sampledAt": 425.09999999994204,
+                "recognitionAt": 624.0499999997611,
+                "recognizedEvent": 477,
+                "secondEvent": 323,
+                "ingestion": "ingestion:64",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:727"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:738",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 346,
+                "acquiredAt": 444.233333333258,
+                "output": "object:738",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 444.89999999992403,
+                "need": "understanding",
+                "sampledAt": 447.16666666658864,
+                "recognitionAt": 480.33333333322514,
+                "recognizedEvent": 393,
+                "secondEvent": 349,
+                "ingestion": "ingestion:73",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:738"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:738",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 346,
+                "acquiredAt": 444.233333333258,
+                "output": "object:738",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 481.5166666665574,
+                "need": "food",
+                "sampledAt": 483.7166666665554,
+                "recognitionAt": 682.6666666663745,
+                "recognizedEvent": 529,
+                "secondEvent": 396,
+                "ingestion": "ingestion:92",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:738"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:726",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 408,
+                "acquiredAt": 493.7166666665463,
+                "output": "object:726",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 497.2499999998764,
+                "need": "understanding",
+                "sampledAt": 499.43333333320777,
+                "recognitionAt": 532.5999999998443,
+                "recognizedEvent": 442,
+                "secondEvent": 413,
+                "ingestion": "ingestion:97",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:726"
+                }
+              },
+              "reuse": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "source": "object:726",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 408,
+                "acquiredAt": 493.7166666665463,
+                "output": "object:726",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 535.4999999998416,
+                "need": "food",
+                "sampledAt": 537.6166666665064,
+                "recognitionAt": 736.5666666663254,
+                "recognizedEvent": 572,
+                "secondEvent": 445,
+                "ingestion": "ingestion:106",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:726"
+                }
+              },
+              "laterFoodCount": 1
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "distinctDiscoveredAndReused": 3,
+          "targets": [
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:741",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 288,
+                "acquiredAt": 470.5166666665674,
+                "output": "object:741",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 471.18333333323346,
+                "need": "understanding",
+                "sampledAt": 474.28333333323064,
+                "recognitionAt": 507.44999999986715,
+                "recognizedEvent": 322,
+                "secondEvent": 292,
+                "ingestion": "ingestion:17",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:741"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:741",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 288,
+                "acquiredAt": 470.5166666665674,
+                "output": "object:741",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 508.5666666665328,
+                "need": "food",
+                "sampledAt": 511.61666666653,
+                "recognitionAt": 710.5666666663491,
+                "recognizedEvent": 425,
+                "secondEvent": 325,
+                "ingestion": "ingestion:19",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:741"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:746",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 391,
+                "acquiredAt": 666.2333333330561,
+                "output": "object:746",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 666.8999999997221,
+                "need": "understanding",
+                "sampledAt": 669.7499999997195,
+                "recognitionAt": 702.916666666356,
+                "recognizedEvent": 418,
+                "secondEvent": 393,
+                "ingestion": "ingestion:25",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:746"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:746",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 391,
+                "acquiredAt": 666.2333333330561,
+                "output": "object:746",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 703.1333333330225,
+                "need": "food",
+                "sampledAt": 705.88333333302,
+                "recognitionAt": 904.8333333328391,
+                "recognizedEvent": 520,
+                "secondEvent": 420,
+                "ingestion": "ingestion:28",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:746"
+                }
+              },
+              "laterFoodCount": 1
+            },
+            {
+              "first": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:747",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 410,
+                "acquiredAt": 692.6999999996987,
+                "output": "object:747",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 693.3666666663647,
+                "need": "understanding",
+                "sampledAt": 696.1666666663622,
+                "recognitionAt": 729.3333333329987,
+                "recognizedEvent": 446,
+                "secondEvent": 412,
+                "ingestion": "ingestion:26",
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:747"
+                }
+              },
+              "reuse": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "source": "object:747",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 410,
+                "acquiredAt": 692.6999999996987,
+                "output": "object:747",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "decisionAt": 730.8166666663307,
+                "need": "food",
+                "sampledAt": 733.383333332995,
+                "recognitionAt": 932.333333332814,
+                "recognizedEvent": 531,
+                "secondEvent": 449,
+                "ingestion": "ingestion:37",
+                "portion": {
+                  "energyKcal": 2.7142857142857153,
+                  "waterMl": 4,
+                  "massGrams": 5,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:747"
+                }
+              },
+              "laterFoodCount": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
