@@ -1026,6 +1026,48 @@
       "capabilities": [
         "ambient-observed-change"
       ]
+    },
+    {
+      "id": "directed-visual-prefix",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/directed-prefix.mjs"
+      ],
+      "factory": "directedPrefixWindows",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "frameStep": 15,
+        "minSamples": 4
+      },
+      "capabilities": [
+        "directed-peer-motion"
+      ]
+    },
+    {
+      "id": "observed-motor-source-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/observed-motor-source-memory.mjs"
+      ],
+      "factory": "createObservedMotorSourceMemory",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64,
+        "maxAgeTicks": 3600
+      },
+      "capabilities": [
+        "observed-motor-source-hypothesis"
+      ]
     }
   ],
   "experimentalRuntime": {

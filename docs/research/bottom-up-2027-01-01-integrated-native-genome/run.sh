@@ -794,6 +794,42 @@ cp "$directedLive/"{PROTOCOL.md,directed-radial.patch,freeze.sha256,select-direc
 cp "$directedLive/directed-run.mjs" fresh/
 patch --batch fresh/native-radial-port.mjs <directed-radial.patch
 sha256sum -c freeze.sha256
-# Actual directed live shadow preregistered.
+(cd fresh;replay node directed-run.mjs 1 directed-shadow seeded 480 shadow)
+replay node select-directed.mjs
+replay cmp directed-selection.json "$directedLive/directed-selection.json"
+replay cmp directed-shadow-results.json "$directedLive/directed-shadow-results.json"
+cp "$directedLive/selection-freeze.sha256" .
+if [ "$prepare_only" = 1 ];then cp "$directedLive/"{directed-selection.json,directed-shadow-results.json} .;fi
+sha256sum -c selection-freeze.sha256
+(cd fresh;replay node directed-run.mjs 1 directed-active seeded 480 shadow)
+replay node audit-directed-live.mjs
+replay cmp directed-live-results.json "$directedLive/directed-live-results.json"
+cd "$lab/native-directed-social"
+cp "$directedSocial/"{audit-directed-portable.mjs,portable-freeze.sha256,audit-directed-memory-portable.mjs,memory-portable-freeze.sha256} .
+cp "$repo/dna/experimental/directed-prefix.mjs" directed-prefix-portable.mjs
+cp "$repo/dna/experimental/observed-motor-source-memory.mjs" .
+sha256sum -c portable-freeze.sha256
+sha256sum -c memory-portable-freeze.sha256
+replay node audit-directed-portable.mjs seed0 seed1
+replay cmp directed-portable-seed0-seed1.json "$directedSocial/directed-social-seed0-seed1.json"
+replay node audit-directed-portable.mjs long
+replay cmp directed-portable-long.json "$directedSocial/directed-social-long.json"
+replay node audit-directed-memory-portable.mjs seed0 seed1 long
+replay cmp directed-memory-portable-seed0-seed1-long.json "$directedSocial/directed-inquiry-seed0-seed1-long.json"
+node "$repo/dna/tests/directed-prefix.mjs"
+node "$repo/dna/tests/observed-motor-source-memory.mjs"
+
+repeated="$integrated/repeated-source"
+mkdir "$lab/native-repeated-source"
+cd "$lab/native-repeated-source"
+mkdir fresh
+cp ../native-seeded-habitat/fresh/*.mjs fresh/
+ln -s ../../native-mixed-opportunity/fresh/source fresh/source
+cp "$repeated/"{PROTOCOL.md,select-repeated.mjs,prior-starts.json,old-habitat-panel.json,seeded-panel.json,freeze.sha256} .
+cp "$repeated/repeated-run.mjs" fresh/
+ln -s ../native-seeded-habitat/fresh/source .
+ln -s ../native-adaptive-use/fresh/peer-cue.mjs .
+sha256sum -c freeze.sha256
+# Repeated-source geometry selection preregistered.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

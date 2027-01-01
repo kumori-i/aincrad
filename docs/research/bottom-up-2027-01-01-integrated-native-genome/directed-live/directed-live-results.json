@@ -1,0 +1,473 @@
+{
+  "checks": 18,
+  "selection": {
+    "t": 6132,
+    "actor": "mira",
+    "at": 102.19999999999548,
+    "scope": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "steady",
+      "stamina": "easy breathing",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "proposal": {
+      "reason": "eligible",
+      "index": 5,
+      "gap": 0.912635906599462,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:503"
+        },
+        "score": 10.661438974551857,
+        "origin": null
+      },
+      "choice": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:503"
+        },
+        "score": 9.748803067952394,
+        "origin": null
+      },
+      "hypothesis": {
+        "reason": "visible-change-near-peer",
+        "observer": "mira",
+        "peer": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "t": 2745,
+        "at": 45.749999999998685,
+        "source": "object:503",
+        "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "anchor": {
+          "x": -2304.5149959924374,
+          "y": -741.3062177263332
+        },
+        "newVisible": [],
+        "provenance": "observed-not-experienced",
+        "uncertain": true,
+        "motor": "pull",
+        "recognition": {
+          "label": "pull",
+          "reason": "tentative-own-motion-match",
+          "distance": 0.017004365163388834,
+          "margin": 0.23780597873690684,
+          "ownEvent": 13,
+          "ownEnd": 1125,
+          "calibration": {
+            "bound": 0.020402371002683342,
+            "events": [
+              7,
+              13
+            ],
+            "distance": 0.017004365163388834
+          }
+        }
+      }
+    }
+  },
+  "prior": {
+    "decisions": "68d5808dfc87afe203d6f9b301748017a72a17553487352120a672de81d58d68",
+    "rows": "0e89d09411a4cc1623acab65febddecc8edea4fb258ce0ad1059fc5a84d39a21",
+    "contacts": "3a4ecd39246844d9cff3291681a28fafb6b453f90f6f526a4d3551bc2033f540",
+    "bodySamples": "e8991475bc71bd1ab513969268ae78b9565f2230a2008c4f74d70dd1926da9e7",
+    "frames": "15bcd887e28721d697a8c4b128113731133d3a6ef13f01f4b90fd83a32e14e02",
+    "chainReceipts": "6a064783fa9d24996aa8f2c525a6b25fe21cf65ccecd5a59f4ce6849d575a706",
+    "directedFull": "77b22aaa0d29d4de168f92ac8847a5b6a8f4a78d20678245436311ca7f661139",
+    "directedPrefix": "83c63a1e49ae357556ccb41a046ee376a05df39e21b09694fc0965420d3c3b2c",
+    "directedChanges": "9c8efbfec058e167ffdc45a863421bd106706b67fdb7e6f1bc8b48195325f7bc"
+  },
+  "first": {
+    "index": 73,
+    "shadow": {
+      "t": 6132,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 102.19999999999548,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    },
+    "active": {
+      "t": 6132,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 102.19999999999548,
+      "action": {
+        "type": "pull",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    }
+  },
+  "shadow": {
+    "gate": {
+      "t": 6132,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 102.19999999999548,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    },
+    "immediate": {
+      "physical": "unknown",
+      "paid": {
+        "startedAt": 102.19999999999548,
+        "endedAt": 103.79999999999539,
+        "wallSeconds": 1.599999999999909,
+        "paidSeconds": 1.5900627587521914,
+        "exactClockEquality": false
+      },
+      "result": {
+        "ok": true,
+        "code": "OBJECT_OBSERVED",
+        "durationSeconds": 1.5900627587521914
+      }
+    },
+    "trials": [
+      {
+        "t": 8062,
+        "at": 134.36666666666574,
+        "completion": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 49
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "pull",
+            "targetId": "object:503"
+          },
+          "result": {
+            "ok": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.686592946956381,
+            "materialId": "object:720"
+          },
+          "eventId": 108,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": -2317.4634321591275,
+              "y": -719.9975714079076
+            },
+            "at": 139.06666666666948,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 147
+        },
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 49,
+          "scene": "valley",
+          "target": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 139.06666666666948,
+          "event": 108,
+          "startedAt": 134.36666666666574,
+          "paid": 4.686592946956381,
+          "effect": "material-detached"
+        }
+      }
+    ],
+    "chains": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:503",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "pull",
+        "firstEvent": 108,
+        "acquiredAt": 139.06666666666948,
+        "outputTarget": "object:720",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 112,
+        "sampledAt": 145.1166666666743,
+        "ingestionId": "ingestion:7",
+        "feedbackId": "feedback:47",
+        "recognitionEvent": 342,
+        "recognizedAt": 415.13333333328444,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  },
+  "active": {
+    "gate": {
+      "t": 6132,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 102.19999999999548,
+      "action": {
+        "type": "pull",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    },
+    "immediate": {
+      "physical": "material-detached",
+      "paid": {
+        "startedAt": 102.19999999999548,
+        "endedAt": 106.89999999999522,
+        "wallSeconds": 4.699999999999733,
+        "paidSeconds": 4.686592946956381,
+        "exactClockEquality": false
+      },
+      "result": {
+        "ok": true,
+        "code": "piece_detached",
+        "durationSeconds": 4.686592946956381,
+        "materialId": "object:719"
+      }
+    },
+    "trials": [
+      {
+        "t": 6132,
+        "at": 102.19999999999548,
+        "completion": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 39
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "pull",
+            "targetId": "object:503"
+          },
+          "result": {
+            "ok": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.686592946956381,
+            "materialId": "object:719"
+          },
+          "eventId": 87,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": -2317.4634321591275,
+              "y": -719.9975714079076
+            },
+            "at": 106.89999999999522,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 117
+        },
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 39,
+          "scene": "valley",
+          "target": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 106.89999999999522,
+          "event": 87,
+          "startedAt": 102.19999999999548,
+          "paid": 4.686592946956381,
+          "effect": "material-detached"
+        }
+      },
+      {
+        "t": 9821,
+        "at": 163.68333333335573,
+        "completion": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 58
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "pull",
+            "targetId": "object:503"
+          },
+          "result": {
+            "ok": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.592144194425459,
+            "materialId": "object:722"
+          },
+          "eventId": 127,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": -2317.4634321591275,
+              "y": -719.9975714079076
+            },
+            "at": 168.2833333333594,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 174
+        },
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 58,
+          "scene": "valley",
+          "target": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "pull",
+          "at": 168.2833333333594,
+          "event": 127,
+          "startedAt": 163.68333333335573,
+          "paid": 4.592144194425459,
+          "effect": "material-detached"
+        }
+      }
+    ],
+    "chains": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:503",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "pull",
+        "firstEvent": 127,
+        "acquiredAt": 168.2833333333594,
+        "outputTarget": "object:722",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 131,
+        "sampledAt": 174.31666666669753,
+        "ingestionId": "ingestion:7",
+        "feedbackId": "feedback:45",
+        "recognitionEvent": 343,
+        "recognizedAt": 444.3333333332579,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "wet",
+          "overall": "settled",
+          "activity": "resting",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  }
+}

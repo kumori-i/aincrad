@@ -58,3 +58,7 @@ export {attestReachEnvelope} from "./experimental/reach-envelope.mjs";
 export {createAdaptiveCadence,CADENCE_RULES} from "./experimental/adaptive-cadence.mjs";
 
 export {createAmbientChangeMemory,AMBIENT_CHANGE_RULES} from './experimental/ambient-change-memory.mjs';
+
+export {directedPrefixWindows,DIRECTED_PREFIX_RULES} from './experimental/directed-prefix.mjs';
+
+export {createObservedMotorSourceMemory,OBSERVED_MOTOR_RULES} from './experimental/observed-motor-source-memory.mjs';

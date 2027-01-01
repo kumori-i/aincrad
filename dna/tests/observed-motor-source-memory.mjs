@@ -1,0 +1,8 @@
+import a from 'node:assert/strict';import {createObservedMotorSourceMemory,OBSERVED_MOTOR_RULES} from '../experimental.mjs';
+const scope={actor:'a',session:'s',epoch:0,scene:'v'},row=(t,source='one')=>({reason:'visible-change-near-peer',observer:'a',peer:'b',epoch:0,scene:'v',t,at:t/60,source,appearance:'cue',anchor:{x:1,y:2},newVisible:[],provenance:'observed-not-experienced',uncertain:true,motor:'m',recognition:{label:'m',reason:'tentative-own-motion-match',distance:.01,margin:.1,ownEvent:1,ownEnd:t-1}});
+const wrap=r=>({...scope,observation:r}),query=t=>({...scope,t,at:t/60});
+const m=createObservedMotorSourceMemory(scope,(_,x)=>x,{limit:2,maxAgeTicks:100});let r=row(10);a.deepEqual(m.receive(wrap(r)),r);r.anchor.x=99;a.equal(m.inspect()[0].anchor.x,1);
+a.deepEqual(m.available(query(10)),[]);a.equal(m.available(query(11)).length,1);a.equal(m.receive(wrap(row(10))),null);
+a.equal(m.receive({...wrap(row(11)),actor:'x'}),null);a.equal(m.receive(wrap({...row(11),peer:'a'})),null);a.equal(m.receive(wrap({...row(11),truth:{motor:'m'}})),null);a.equal(m.receive(wrap({...row(11),recognition:{...row(11).recognition,ownEnd:12}})),null);
+a(m.receive(wrap(row(20,'two'))));a(m.receive(wrap(row(30,'three'))));a.equal(m.inspect().length,2);a.deepEqual(m.inspect().map(x=>x.source),['two','three']);a.equal(m.available(query(30)).length,1);a.equal(m.available(query(121)).length,1);a.deepEqual(m.available(query(131)),[]);a.deepEqual(m.available({...query(31),epoch:1}),[]);a.equal(OBSERVED_MOTOR_RULES.limit,64);m.close();a.deepEqual(m.inspect(),[]);a.equal(m.receive(wrap(row(42))),null);
+console.log('Tentative observed motor/source memory: own scope, earlier calibration, no peer truth, deduplication, age/capacity and closure verified');

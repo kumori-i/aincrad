@@ -1,0 +1,10 @@
+import a from 'node:assert/strict';import {directedPrefixWindows,DIRECTED_PREFIX_RULES} from '../experimental.mjs';
+const f=(t,r,opts={})=>({t,actor:'a',epoch:0,scene:'x',awake:true,peer:{id:'b'},peerMotor:r===null?{visibility:'still'}:{visibility:'pose',geometry:{body:{x:0,y:0},hands:[{x:r,y:0},{x:r,y:0}]}},peerLocalContact:{visibility:'unknown'},...opts});
+const frames=[f(15,null),f(30,4),f(45,8),f(60,14),f(75,21),f(90,null)];
+const [w]=directedPrefixWindows(frames);a(w);a.equal(w.observer,'a');a.equal(w.peer,'b');a.equal(w.begin,15);a.equal(w.first,30);a.equal(w.last,75);a.equal(w.end,90);a.deepEqual(w.offsets,[0]);a.deepEqual(w.samples.map(s=>s.value),[4,8,14,21]);a(w.samples.every(s=>s.source==='directed'));
+a.deepEqual(directedPrefixWindows(frames.slice(1)),[]);a.deepEqual(directedPrefixWindows(frames.slice(0,4)),[]);
+a.deepEqual(directedPrefixWindows(frames.map(x=>x.t===45?{...x,awake:false}:x)),[]);a.deepEqual(directedPrefixWindows(frames.map(x=>x.t===45?{...x,epoch:1}:x)),[]);a.deepEqual(directedPrefixWindows(frames.map(x=>x.t===45?{...x,peer:{id:'c'}}:x)),[]);a.deepEqual(directedPrefixWindows(frames.filter(x=>x.t!==45)),[]);
+a.deepEqual(directedPrefixWindows(frames.map(x=>x.t===45?{...x,peerMotor:{visibility:'unknown'},peerLocalContact:{visibility:'radius',value:8}}:x)),[]);
+a.deepEqual(directedPrefixWindows(frames.map(x=>x.t===15?{...x,peerMotor:{visibility:'unknown'}}:x)),[]);
+a.equal(DIRECTED_PREFIX_RULES.frameStep,15);a.equal(DIRECTED_PREFIX_RULES.minSamples,4);
+console.log('Directed prefix: explicit still onset, continuous same-peer numeric pose, gaps, scope, mixed channel, and minimum sample guards passed');

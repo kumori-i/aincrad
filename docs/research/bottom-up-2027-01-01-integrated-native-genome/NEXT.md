@@ -1,6 +1,6 @@
 # Next development: use additional genuinely sensed opportunities
 
-The genome now has 45 modules, 55 tracked capabilities and
+The genome now has 47 modules, 57 tracked capabilities and
 five host interfaces; native/default and saved games remain
 unchanged. The full 41-module suite passed, later module
 guards passed and the full 44-module transcript reached both exact raw parity
@@ -132,9 +132,17 @@ final output; new targeted guards passed after reconnect.
     earlier own motor evidence, but hands were full at later
     menus. Seed1 has two actual safe inquiry alternatives.
 
-**Next**: [verify actual directed social live shadow](directed-live/PROTOCOL.md),
-then test the first qualifying retained peer motor/source
-association in a native matched choice. No cause/food labels.
+24. [Actual directed peer inquiry](directed-live/RESULT.md):
+    exact 48-field shadow and two actual offers; Mira retained
+    Aster’s observed motor/source for 56.45s then chose an
+    actual successful material detachment 32.1667s before
+    ordinary control. Later source water relief 29.2s later.
+    Two portable DNA modules reproduce actual trace audits.
+
+**Next**: [repeated natural source geometry](repeated-source/PROTOCOL.md)
+will use the remaining independent seeds to seek genuinely
+repeated visual source forms for new-object generalization.
+No source placement or food type instruction.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 
