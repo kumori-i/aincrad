@@ -1,0 +1,8 @@
+import a from 'node:assert/strict';import {createNativeInterventionInformationPort as make} from './native-intervention-information-port.mjs';
+const s={actor:'a',session:'c',epoch:0,scene:'v'},ctx={coarse:'contact',fine:'near'},p=make(s),act={type:'wait',seconds:5},q=t=>({scope:s,t,at:t/60,actor:'a',peer:{id:'b'},position:{x:0,y:0}}),learn=t=>({t,context:ctx,prediction:{reason:'no-earlier-complete-window'}}),f=t=>({...s,t,awake:true}),token={actor:'a',session:'c',epoch:0,sequence:1};let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+p.query(q(1),learn(1));p.decision({t:1,actor:'a',need:'understanding',action:act},true);
+p.capture(1,{kind:'request',token,start:{scene:'v',at:1/60,position:{x:0,y:0}},recordSequence:1});p.capture(1,{kind:'dispatch-return',token,admitted:true,threw:false,normalizedRequest:act,recordSequence:2});p.flush(1);
+for(let t=15;t<=300;t+=15){p.frame(f(t),t===90?[{source:'b',begin:75,end:90,types:['source-change']}]:[]);p.flush(t);}
+p.capture(301,{kind:'completion',token,request:act,link:'exact-active-or-synchronous-request',end:{scene:'v',epoch:0},result:{code:'WAITED',durationSeconds:5},recordSequence:3});p.flush(301);
+p.query(q(305),learn(305));p.decision({t:305,actor:'a',need:'understanding',action:act},true);const result=p.finish();eq(result.records.length,2);eq(result.records[0].record.eventOccurred,true);eq(result.records[1].record.eventOccurred,true);eq(result.records[1].record.recognizedTick,301);eq(result.predictions[0].prediction.reason,'no-prior-comparable-own-action');eq(result.predictions[2].prediction.general.p,2/3);eq(result.predictions[3].prediction.general.p,2/3);eq(result.exclusions.length,2);eq(result.stats.rejected,0);
+console.log(n+' live own completed-action information window safeguards passed');
