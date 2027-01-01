@@ -514,7 +514,9 @@ node audit-motion-effects.mjs;cmp motion-effects-results.json "$mixed/motion-eff
 cp "$mixed/"{ADMISSION-HOLDOUT-PROTOCOL.md,admission-holdout-freeze.sha256,audit-habitat-admission-active.mjs} .
 cp "$mixed/habitat-admission-active-run.mjs" fresh/
 sha256sum -c admission-holdout-freeze.sha256
-# Fresh holdout active result pending.
+(cd fresh;node habitat-admission-active-run.mjs 0 admission-active habitat 480 shadow)
+node audit-habitat-admission-active.mjs
+cmp habitat-admission-active-results.json "$mixed/habitat-admission-active-results.json"
 (cd fresh;node local-sense-run.mjs 0 admission-withheld habitat 480 shadow)
 node audit-local-sense.mjs
 cmp local-sense-results.json "$mixed/local-sense-results.json"

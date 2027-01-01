@@ -1,0 +1,247 @@
+{
+  "checks": 38,
+  "first": {
+    "actor": "aster",
+    "t": 24489,
+    "base": {
+      "type": "catch",
+      "targetId": "object:734"
+    },
+    "offer": {
+      "type": "grasp",
+      "targetId": "object:734"
+    },
+    "evidence": {
+      "reason": "eligible",
+      "index": 1,
+      "gap": 0.7083209701813757,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:734"
+        },
+        "score": 9.089236083906144,
+        "origin": null
+      },
+      "admission": {
+        "admitted": 3,
+        "denied": 0,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "grasp",
+            "sequence": 56,
+            "at": 167.66666666669224,
+            "effect": "admitted"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:727",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "grasp",
+            "sequence": 85,
+            "at": 241.71666666675117,
+            "effect": "admitted"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:725",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "grasp",
+            "sequence": 93,
+            "at": 256.8000000000951,
+            "effect": "admitted"
+          }
+        ],
+        "defer": false
+      },
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:734"
+        },
+        "score": 9.79755705408752,
+        "origin": null
+      },
+      "baseAdmission": {
+        "admitted": 0,
+        "denied": 3,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:721",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "catch",
+            "sequence": 14,
+            "at": 41.816666666665576,
+            "effect": "no-work-refused"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:725",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "catch",
+            "sequence": 32,
+            "at": 93.08333333332934,
+            "effect": "no-work-refused"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:727",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "catch",
+            "sequence": 83,
+            "at": 239.00000000008234,
+            "effect": "no-work-refused"
+          }
+        ],
+        "defer": true
+      },
+      "kind": "admission-reuse",
+      "assemblyModule": "admission"
+    }
+  },
+  "results": {
+    "ordinary": {
+      "admission": "no-work-refused",
+      "receipt": {
+        "t": 24489,
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:734",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motion": "still",
+        "motor": "catch",
+        "sequence": 138,
+        "at": 408.14999999995746,
+        "effect": "no-work-refused"
+      },
+      "physical": "unknown",
+      "proof": null,
+      "motion": null,
+      "paid": 0,
+      "code": null
+    },
+    "active": {
+      "admission": "admitted",
+      "receipt": {
+        "t": 24489,
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:734",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motion": "still",
+        "motor": "grasp",
+        "sequence": 138,
+        "at": 408.14999999995746,
+        "effect": "admitted"
+      },
+      "physical": "custody-acquired",
+      "proof": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "sequence": 138,
+        "scene": "valley",
+        "target": "object:734",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "grasp",
+        "at": 410.28333333328885,
+        "event": 304,
+        "startedAt": 408.14999999995746,
+        "paid": 2.1291100517900943,
+        "effect": "custody-acquired"
+      },
+      "motion": {
+        "ok": true,
+        "kind": "change",
+        "effect": "motion-observed-custody",
+        "actor": "aster",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 138
+        },
+        "eventId": 304,
+        "request": {
+          "type": "grasp",
+          "targetId": "object:734"
+        },
+        "clock": {
+          "startedAt": 408.14999999995746,
+          "endedAt": 410.28333333328885,
+          "wallSeconds": 2.133333333331393,
+          "paidSeconds": 2.1291100517900943,
+          "exactClockEquality": false
+        },
+        "reach": {
+          "ok": true,
+          "observations": 11,
+          "maxObserved": 0,
+          "reachUpperBound": 68.87499999993736,
+          "reach": 80,
+          "maxRelativeSpeed": 551
+        },
+        "displacement": 0,
+        "source": {
+          "id": "object:734",
+          "scene": "valley",
+          "position": {
+            "x": -8482.219616847533,
+            "y": -5676.333274817057
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        "inventoryBefore": [
+          "object:735"
+        ],
+        "inventoryAfter": [
+          "object:735",
+          "object:734"
+        ]
+      },
+      "paid": 2.1291100517900943,
+      "code": "object_held"
+    }
+  },
+  "prefix": "56646fa6e43839b667ea9b18ffe80192d827906bb05d38bf8c408c76da222250",
+  "activeOffers": 1
+}
