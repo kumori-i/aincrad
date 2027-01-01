@@ -998,6 +998,11 @@ cp ../native-repeated-source/{prior-starts.json,old-habitat-panel.json,seeded-pa
 sha256sum -c selection-freeze.sha256
 sha256sum -c birth-freeze.sha256
 node test-birth-clock.mjs
+cp "$mature/"{mature-resume.mjs,mature-run.mjs,audit-mature-context.mjs,RESUME-PROTOCOL.md,resume-parity.txt,resume-freeze.sha256} .
+sha256sum -c resume-freeze.sha256
+replay node mature-resume.mjs parity
+cp "$mature/"{mature-checkpoint-1200.json.gz,checkpoint-1200-results.json,checkpoint-1200.sha256} .
+sha256sum -c checkpoint-1200.sha256
 # Fixed whole-world natural maturation pending, no agents.
 # Site selection frozen before seeing any mature result.
 

@@ -220,3 +220,10 @@ outcomes exist, natural lifetime continuity, recovering
 opportunities for peer learning, and richer *observable*
 effect dimensions, not prescribed animal food knowledge,
 neural/subjective emotion claims, or hard-coded solutions.
+
+Cloud reset interrupted the first whole-world run before completion. The fixed
+native seed, unmodified world evolution and four-day horizon remain frozen.
+Resume protocol now has exact short continuation parity and the first 1200s
+snapshot, with synthetic environment checksum and compact result. It must
+continue from that snapshot to 14400s rather than retune or select early.
+The final fixed site-selection and 960s blank-agent entry audit are frozen.
