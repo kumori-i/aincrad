@@ -736,6 +736,8 @@ replay cmp ambient-shadow-results.json "$ambient/ambient-shadow-results.json"
 cp "$ambient/selection-freeze.sha256" .
 if [ "$prepare_only" = 1 ];then cp "$ambient/"{ambient-selection.json,ambient-shadow-results.json} .;fi
 sha256sum -c selection-freeze.sha256
-# First actual matched ambient route inquiry pending.
+(cd fresh;replay node ambient-run.mjs 0 ambient-active seeded 480 shadow)
+replay node audit-ambient-live.mjs
+replay cmp ambient-live-results.json "$ambient/ambient-live-results.json"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

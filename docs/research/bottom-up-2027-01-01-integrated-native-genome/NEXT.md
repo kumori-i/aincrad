@@ -112,9 +112,16 @@ final output; new targeted guards passed after reconnect.
     and five inquiry offers. First singleton mobile-object gate
     selected at Aster's tick 16368.
 
-**Next**: finish the matched first-gate ambient route trial
-against exact ordinary control. Test observation-driven inquiry
-without supplying another agent’s action or food meaning.
+20. [Actual matched ambient inquiry](ambient-change/RESULT.md):
+    Aster changed route at the selected gate, but both routes
+    timed out; same actual inspection and all five later
+    nourishment receipts at identical times. No advantage.
+
+**Next**: independently test the direct-contact ambient inquiry
+in the other frozen seed. Existing safe optional contact,
+no food/action meaning, same sensory evidence and margin.
+Do not keep tuning the same route. Then verify clean source-only
+reconstruction of this extended package.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

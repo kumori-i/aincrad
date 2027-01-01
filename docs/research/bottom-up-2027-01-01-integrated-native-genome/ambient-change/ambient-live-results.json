@@ -1,0 +1,519 @@
+{
+  "checks": 16,
+  "selection": {
+    "t": 16368,
+    "actor": "aster",
+    "at": 272.80000000008056,
+    "scope": {
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "proposal": {
+      "reason": "eligible",
+      "index": 3,
+      "gap": 0.8602293902487785,
+      "choice": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 6240,
+            "y": -720
+          }
+        },
+        "score": 4.910912853706085,
+        "origin": {
+          "objectId": "object:729",
+          "scene": "valley",
+          "position": {
+            "x": 6257.403254035782,
+            "y": -729.0092718759735
+          },
+          "observedAt": 272.21666666674776
+        }
+      },
+      "base": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 6160,
+            "y": -800
+          }
+        },
+        "score": 5.771142243954864,
+        "origin": {
+          "objectId": "object:586",
+          "scene": "valley",
+          "position": {
+            "x": 6187.786341679225,
+            "y": -761.1875429580725
+          },
+          "observedAt": 272.21666666674776
+        }
+      },
+      "prior": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 15855,
+          "at": 264.25000000008833,
+          "source": "object:729",
+          "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "before": 8,
+          "after": 7,
+          "nearby": [
+            "object:683"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        }
+      ],
+      "uncertain": true
+    }
+  },
+  "prior": {
+    "decisions": "369da9312966140fb0ddab6b6077cbd13783fa1b9ef2347d8d34051e5d4ae6ed",
+    "rows": "8b685eddcb08551997f11bd2edb9929b5b9ef185cbbcfb42a9e1c695e334ef6e",
+    "contacts": "f8aa30b9be960220a977ae652284fc170e2c99f47aab4a02288373e424177399",
+    "bodySamples": "19a692ceae8d6623965a036a9a6c7a133072703c7111e2c27630790dcb3bda6b",
+    "frames": "2523a58b1d0d98cf7f38cc501d45c38c62cd63fd6fcc94859f889c29afd617f9",
+    "chainReceipts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "ambientRecords": "36f5f2dbd4094fd5987695580f3af9668a99dfb12532082127cd0311e08c2136"
+  },
+  "first": {
+    "index": 190,
+    "shadow": {
+      "t": 16368,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 272.80000000008056,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6160,
+          "y": -800
+        }
+      },
+      "need": "understanding"
+    },
+    "active": {
+      "t": 16368,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 272.80000000008056,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6240,
+          "y": -720
+        }
+      },
+      "need": "understanding"
+    }
+  },
+  "shadow": {
+    "gate": {
+      "t": 16368,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 272.80000000008056,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6160,
+          "y": -800
+        }
+      },
+      "need": "understanding"
+    },
+    "route": {
+      "reason": "not-arrived",
+      "left": 168.58989611612037,
+      "progress": 145.90789848471468,
+      "visible": true,
+      "code": "ACTION_TIMEOUT"
+    },
+    "firstContact": {
+      "t": 19584,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 326.4000000000318,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:729"
+      },
+      "need": "understanding"
+    },
+    "physical": "unknown",
+    "chains": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 251,
+        "sampledAt": 349.8166666666772,
+        "ingestionId": "ingestion:17",
+        "feedbackId": "feedback:25",
+        "recognitionEvent": 278,
+        "recognizedAt": 384.116666666646,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 281,
+        "sampledAt": 389.9166666666407,
+        "ingestionId": "ingestion:26",
+        "feedbackId": "feedback:39",
+        "recognitionEvent": 323,
+        "recognizedAt": 424.2166666666095,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 327,
+        "sampledAt": 428.01666666660606,
+        "ingestionId": "ingestion:41",
+        "feedbackId": "feedback:45",
+        "recognitionEvent": 353,
+        "recognizedAt": 462.31666666657486,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 251,
+        "sampledAt": 349.8166666666772,
+        "ingestionId": "ingestion:17",
+        "feedbackId": "feedback:47",
+        "recognitionEvent": 361,
+        "recognizedAt": 469.8333333332347,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 335,
+        "acquiredAt": 441.69999999992694,
+        "outputTarget": "object:737",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 337,
+        "sampledAt": 444.8833333332574,
+        "ingestionId": "ingestion:44",
+        "feedbackId": "feedback:49",
+        "recognitionEvent": 368,
+        "recognizedAt": 479.1833333332262,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  },
+  "active": {
+    "gate": {
+      "t": 16368,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 272.80000000008056,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 6240,
+          "y": -720
+        }
+      },
+      "need": "understanding"
+    },
+    "route": {
+      "reason": "not-arrived",
+      "left": 159.05138195617164,
+      "progress": 108.50780523711288,
+      "visible": true,
+      "code": "ACTION_TIMEOUT"
+    },
+    "firstContact": {
+      "t": 19584,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 326.4000000000318,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:729"
+      },
+      "need": "understanding"
+    },
+    "physical": "unknown",
+    "chains": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 251,
+        "sampledAt": 349.8166666666772,
+        "ingestionId": "ingestion:17",
+        "feedbackId": "feedback:25",
+        "recognitionEvent": 278,
+        "recognizedAt": 384.116666666646,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 281,
+        "sampledAt": 389.9166666666407,
+        "ingestionId": "ingestion:26",
+        "feedbackId": "feedback:39",
+        "recognitionEvent": 323,
+        "recognizedAt": 424.2166666666095,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 327,
+        "sampledAt": 428.01666666660606,
+        "ingestionId": "ingestion:41",
+        "feedbackId": "feedback:45",
+        "recognitionEvent": 353,
+        "recognizedAt": 462.31666666657486,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 248,
+        "acquiredAt": 346.1666666666805,
+        "outputTarget": "object:732",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 251,
+        "sampledAt": 349.8166666666772,
+        "ingestionId": "ingestion:17",
+        "feedbackId": "feedback:47",
+        "recognitionEvent": 361,
+        "recognizedAt": 469.8333333332347,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:729",
+        "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "firstMotor": "pull",
+        "firstEvent": 335,
+        "acquiredAt": 441.69999999992694,
+        "outputTarget": "object:737",
+        "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 337,
+        "sampledAt": 444.8833333332574,
+        "ingestionId": "ingestion:44",
+        "feedbackId": "feedback:49",
+        "recognitionEvent": 368,
+        "recognizedAt": 479.1833333332262,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  }
+}
