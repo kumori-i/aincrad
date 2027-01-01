@@ -1,0 +1,281 @@
+{
+  "presets": [
+    {
+      "seed": 74221,
+      "band": "rich-three-shared-forms",
+      "low": 0.75,
+      "high": 1
+    },
+    {
+      "seed": 74222,
+      "band": "moderate-three-shared-forms",
+      "low": 0.35,
+      "high": 0.75
+    }
+  ],
+  "excludedStarts": 130,
+  "summaries": [
+    {
+      "seed": 74221,
+      "band": "rich-three-shared-forms",
+      "candidates": 4809,
+      "lowPlantCount": 7,
+      "highPlantCount": 10,
+      "densityQualified": 1519,
+      "diversityQualified": 741,
+      "minimumSharedForms": 3,
+      "selected": {
+        "mira": {
+          "x": -2200,
+          "y": 4920
+        },
+        "aster": {
+          "x": -2200,
+          "y": 4840
+        },
+        "ecologySeed": 74221,
+        "ecologyDigest": "f7a7901fa1c9cdbac70e759bed431849f68b92846e7a18c631ca42bf69abddec",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-27:60",
+            "x": -2160,
+            "y": 4800,
+            "distance": 126.49110640673518
+          },
+          "aster": {
+            "id": "ozark-water:-27:60",
+            "x": -2160,
+            "y": 4800,
+            "distance": 56.568542494923804
+          }
+        },
+        "unionPlantCount": 7,
+        "sharedSources": 7,
+        "sharedForms": [
+          "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+          "[\"low tangled stems\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "sharedVisibleWater": [
+          "ozark-water:-25:58",
+          "ozark-water:-26:59",
+          "ozark-water:-27:60",
+          "ozark-water:-28:60",
+          "ozark-water:-29:60",
+          "ozark-water:-30:60",
+          "ozark-water:-31:60",
+          "ozark-water:-32:60"
+        ],
+        "forms": [
+          "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+          "[\"low tangled stems\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "hash": "00700753675e23ed4ba83628b8ec0fd76c5d93a87b52b29e3d2a6935748220e3",
+        "band": "rich-three-shared-forms",
+        "seed": 76620,
+        "communication": 1510,
+        "initialMobileObservation": {
+          "aster": 2,
+          "mira": 2,
+          "shared": 2,
+          "forms": [
+            "[\"small furry body with long ears\",\"fur\"]"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 74222,
+      "band": "moderate-three-shared-forms",
+      "candidates": 5451,
+      "lowPlantCount": 4,
+      "highPlantCount": 6,
+      "densityQualified": 3097,
+      "diversityQualified": 470,
+      "minimumSharedForms": 3,
+      "selected": {
+        "mira": {
+          "x": -240,
+          "y": 2640
+        },
+        "aster": {
+          "x": -320,
+          "y": 2560
+        },
+        "ecologySeed": 74222,
+        "ecologyDigest": "480eee34feb28e0588a58d50c86611adf955aa4a78b6380745eeb7905f55ff89",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-2:34",
+            "x": -160,
+            "y": 2720,
+            "distance": 113.13708498984761
+          },
+          "aster": {
+            "id": "ozark-water:-2:34",
+            "x": -160,
+            "y": 2720,
+            "distance": 226.27416997969522
+          }
+        },
+        "unionPlantCount": 6,
+        "sharedSources": 6,
+        "sharedForms": [
+          "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+          "[\"low tangled stems\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "sharedVisibleWater": [
+          "ozark-water:-1:33",
+          "ozark-water:-2:34",
+          "ozark-water:-3:35",
+          "ozark-water:-4:35",
+          "ozark-water:-5:35",
+          "ozark-water:-6:35",
+          "ozark-water:-7:35",
+          "ozark-water:0:32"
+        ],
+        "forms": [
+          "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+          "[\"low tangled stems\",\"prickly stems\"]",
+          "[\"tuft of narrow blades\",\"fibrous\"]"
+        ],
+        "hash": "003a156b6bd288dbfc882c6e691471abc4a8347acaac6d8d3b516875c3ebdfd3",
+        "band": "moderate-three-shared-forms",
+        "seed": 76621,
+        "communication": 1511,
+        "initialMobileObservation": {
+          "aster": 2,
+          "mira": 2,
+          "shared": 2,
+          "forms": [
+            "[\"small furry body with long ears\",\"fur\"]"
+          ]
+        }
+      }
+    }
+  ],
+  "panel": [
+    {
+      "mira": {
+        "x": -2200,
+        "y": 4920
+      },
+      "aster": {
+        "x": -2200,
+        "y": 4840
+      },
+      "ecologySeed": 74221,
+      "ecologyDigest": "f7a7901fa1c9cdbac70e759bed431849f68b92846e7a18c631ca42bf69abddec",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-27:60",
+          "x": -2160,
+          "y": 4800,
+          "distance": 126.49110640673518
+        },
+        "aster": {
+          "id": "ozark-water:-27:60",
+          "x": -2160,
+          "y": 4800,
+          "distance": 56.568542494923804
+        }
+      },
+      "unionPlantCount": 7,
+      "sharedSources": 7,
+      "sharedForms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "sharedVisibleWater": [
+        "ozark-water:-25:58",
+        "ozark-water:-26:59",
+        "ozark-water:-27:60",
+        "ozark-water:-28:60",
+        "ozark-water:-29:60",
+        "ozark-water:-30:60",
+        "ozark-water:-31:60",
+        "ozark-water:-32:60"
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "00700753675e23ed4ba83628b8ec0fd76c5d93a87b52b29e3d2a6935748220e3",
+      "band": "rich-three-shared-forms",
+      "seed": 76620,
+      "communication": 1510,
+      "initialMobileObservation": {
+        "aster": 2,
+        "mira": 2,
+        "shared": 2,
+        "forms": [
+          "[\"small furry body with long ears\",\"fur\"]"
+        ]
+      }
+    },
+    {
+      "mira": {
+        "x": -240,
+        "y": 2640
+      },
+      "aster": {
+        "x": -320,
+        "y": 2560
+      },
+      "ecologySeed": 74222,
+      "ecologyDigest": "480eee34feb28e0588a58d50c86611adf955aa4a78b6380745eeb7905f55ff89",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-2:34",
+          "x": -160,
+          "y": 2720,
+          "distance": 113.13708498984761
+        },
+        "aster": {
+          "id": "ozark-water:-2:34",
+          "x": -160,
+          "y": 2720,
+          "distance": 226.27416997969522
+        }
+      },
+      "unionPlantCount": 6,
+      "sharedSources": 6,
+      "sharedForms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "sharedVisibleWater": [
+        "ozark-water:-1:33",
+        "ozark-water:-2:34",
+        "ozark-water:-3:35",
+        "ozark-water:-4:35",
+        "ozark-water:-5:35",
+        "ozark-water:-6:35",
+        "ozark-water:-7:35",
+        "ozark-water:0:32"
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "003a156b6bd288dbfc882c6e691471abc4a8347acaac6d8d3b516875c3ebdfd3",
+      "band": "moderate-three-shared-forms",
+      "seed": 76621,
+      "communication": 1511,
+      "initialMobileObservation": {
+        "aster": 2,
+        "mira": 2,
+        "shared": 2,
+        "forms": [
+          "[\"small furry body with long ears\",\"fur\"]"
+        ]
+      }
+    }
+  ]
+}

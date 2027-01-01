@@ -1454,3 +1454,14 @@ actual native choice, no invented arrival/benefit, distinct withheld
 research-only reservations, 153 guards. Independent prequential
 per-axis sensory transfer diagnostic, 96 guards, no action authority.
 Protocols in spatial-familiarity/repetition and ambient-axis-transfer.
+
+## Jan1 18:16 UTC: broaden actual visual opportunity, fresh independent sites
+First verified curiosity module only had arch-shaped sites. Expand
+adapter to personally visible stationary physical object appearances,
+not a supplied affordance/food category, exclude held and prior paid
+individual contact; same core familiarity, deterministic generic
+novelty and strict native priority. Two fresh statically selected
+74221 rich/74222 moderate ecologies, four 900s matched lives launched.
+54 exact native/sensory prefix fields required; later actual same-source
+contacts/body chains separately verified. See
+spatial-familiarity/generic-visual-holdout/PROTOCOL.md.

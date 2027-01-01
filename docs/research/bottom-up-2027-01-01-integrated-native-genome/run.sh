@@ -2452,6 +2452,25 @@ node --check audit-spatial-repetition.mjs
 node --check audit-ambient-axis-transfer.mjs
 cmp visible-location-familiarity.mjs "$repo/dna/experimental/visible-location-familiarity.mjs"
 cmp spatial-novelty-arbitration.mjs "$repo/dna/experimental/spatial-novelty-arbitration.mjs"
+genericSpatial="$spatialFamiliarity/generic-visual-holdout"
+mkdir -p "$lab/generic-spatial-panel"
+cd "$lab/generic-spatial-panel"
+cp "$lab/diverse-need-panel/"*.json "$lab/diverse-need-panel/peer-cue.mjs" .
+cp -aL "$lab/diverse-need-panel/source" source
+cp "$genericSpatial/"{select-generic-spatial.mjs,generic-spatial-selection-freeze.sha256} .
+sha256sum -c generic-spatial-selection-freeze.sha256
+node select-generic-spatial.mjs
+cmp generic-spatial-panel.json "$genericSpatial/generic-spatial-panel.json"
+cmp generic-spatial-selection.json "$genericSpatial/generic-spatial-selection.json"
+mkdir -p "$lab/generic-spatial-v1/fresh"
+cd "$lab/generic-spatial-v1/fresh"
+cp "$lab/spatial-novelty-v1/fresh/"*.mjs "$lab/generic-spatial-panel/generic-spatial-panel.json" .
+cp -aL "$lab/spatial-novelty-v1/fresh/source" source
+cp "$genericSpatial/"{generic-spatial-run.mjs,generic-spatial-run-freeze.sha256,audit-generic-spatial.mjs,generic-spatial-audit-freeze.sha256} .
+sha256sum -c generic-spatial-run-freeze.sha256
+sha256sum -c generic-spatial-audit-freeze.sha256
+node --check generic-spatial-run.mjs
+node --check audit-generic-spatial.mjs
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"
