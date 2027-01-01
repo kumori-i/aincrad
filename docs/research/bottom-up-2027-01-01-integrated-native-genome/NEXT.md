@@ -407,3 +407,16 @@ habitats; not a prescribed food recipe. Require exact conservation,
 strict native validation, guards and comparison, learn from
 observations only. Do not modify main/saves; if not warranted,
 continue with ordinary natural multi-stage opportunities instead.
+
+Research-only generic producer loose strike release: 84 strict native
+physical tests passed (finite stock, existing chemistry, no custody,
+capacity/reach/geometry refusal and ordinary pull). Native 74196
+physical-only run 9 actual releases but 0 eligible proof, because
+validResultObjectRow allowed carcass only and provenance projection
+omitted new resultObjectId; actual native event/visibility cannot
+substitute for exact receipt. 26 ordinary fields exact before first
+actual release at75.5s. Keep failure; fix exact narrow successor
+contract and capture for strike/piece_displaced only, no guard
+relaxation or physics change, 59 tests passed. Corrected 74196
+and then 74200 fixed ordinary 960s with final strict ecology validator
+pending. No learned path claim yet. Prior 53 modules unchanged.

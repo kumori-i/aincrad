@@ -1,0 +1,29 @@
+--- action-provenance-observer.js
++++ action-provenance-observer.js
+@@ -17,7 +17,16 @@
+   if(target)out.target=fields(target,['x','y']);
+   return out;
+ }
+-function outcomeMetadata(result){return result?fields(result,['ok','code','eventId','durationSeconds','distance','materialId','ingestionId','finishedMaterial']):null;}
++function outcomeMetadata(result,request=null){
++  if(!result)return null;
++  const out=fields(result,['ok','code','eventId','durationSeconds','distance','materialId','ingestionId','finishedMaterial']);
++  // Narrow research-only loose physical successor. Keep original capture
++  // projection for every other receipt; distinct identity is not custody.
++  const a=actionMetadata(request),id=scalar(result,'resultObjectId'),canonical=x=>typeof x==='string'&&/^object:[1-9][0-9]{0,8}$/.test(x);
++  if(out.ok===true&&out.code==='piece_displaced'&&a?.type==='strike'&&canonical(a.targetId)&&canonical(id)&&id!==a.targetId&&
++      !Object.hasOwn(result,'materialId')&&!Object.hasOwn(result,'ingestionId'))out.resultObjectId=id;
++  return out;
++}
+ export function hasActionProvenance(n){return observers.has(n);}
+ 
+ const position=n=>({scene:n.scene,position:{x:n.position?.x,y:n.position?.y},at:n.elapsed,epoch:n.epoch});
+@@ -61,7 +70,7 @@
+     if(owner&&(owner.epoch!==n.epoch||owner.discovery!==n.discovery||owner.physiology!==n.physiology)){censor(n,s,'completion crossed actor epoch or identity');}
+     else if(owner&&owner.s===s&&owner.actor===n){token=owner.token;owners.delete(active);if(s.active?.active===active)s.active=null;}
+     else if(!active){const pending=s.pending.at(-1);if(pending&&!pending.completed&&!s.suppressed&&!pending.before&&pending.epoch===n.epoch&&pending.discovery===n.discovery&&pending.physiology===n.physiology){pending.completed=true;token=pending.token;}}
+-    emit(s,{kind:'completion',token,link:token?'exact-active-or-synchronous-request':'unresolved-entry-path',request:actionMetadata(request),result:outcomeMetadata(result),eventId:scalar(event,'id')??null,end:position(n),route:active&&Array.isArray(active.route)?{length:active.route.length,index:active.index,endpoint:fields(active.route.at(-1),['x','y'])}:null,arrival:scalar(result,'code')==='ARRIVED'?{reported:true,position:fields(n.position,['x','y']),scene:n.scene}:null});
++    emit(s,{kind:'completion',token,link:token?'exact-active-or-synchronous-request':'unresolved-entry-path',request:actionMetadata(request),result:outcomeMetadata(result,request),eventId:scalar(event,'id')??null,end:position(n),route:active&&Array.isArray(active.route)?{length:active.route.length,index:active.index,endpoint:fields(active.route.at(-1),['x','y'])}:null,arrival:scalar(result,'code')==='ARRIVED'?{reported:true,position:fields(n.position,['x','y']),scene:n.scene}:null});
+   }catch{s.errors++;}
+ }
+ export function drainActionProvenance(n,session=null){

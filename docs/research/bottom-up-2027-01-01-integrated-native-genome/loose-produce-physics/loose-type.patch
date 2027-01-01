@@ -1,0 +1,11 @@
+--- discovery-result-object.js
++++ discovery-result-object.js
+@@ -4,7 +4,7 @@
+ const canonicalObjectId = value => typeof value === 'string' && /^object:[1-9][0-9]{0,8}$/.test(value);
+ export function validResultObjectRow(primitive, targetId, result) {
+   if (!has(result, 'resultObjectId')) return true;
+-  return primitive === 'strike' && result.ok === true && result.code === 'object_stopped_moving' &&
++  return primitive === 'strike' && result.ok === true && ['object_stopped_moving','piece_displaced'].includes(result.code) &&
+     canonicalObjectId(targetId) && canonicalObjectId(result.resultObjectId) && result.resultObjectId !== targetId &&
+     !has(result, 'materialId') && !has(result, 'ingestionId');
+ }

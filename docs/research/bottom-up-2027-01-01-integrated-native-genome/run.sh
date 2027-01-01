@@ -1282,4 +1282,30 @@ replay cmp route-distance1.json "$distanceControl/route-distance1.json"
 replay node audit-comparable-gate.mjs body-context-embodied-route-0.json route-records.json route-gate1.json
 replay cmp route-gate1.json "$distanceControl/route-gate1.json"
 
+loosePhysics="$integrated/loose-produce-physics"
+(cd "$loosePhysics";sha256sum -c freeze.sha256;sha256sum -c audit-freeze.sha256;sha256sum -c final-freeze.sha256;sha256sum -c receipt-freeze.sha256;sha256sum -c physical-result.sha256)
+mkdir "$lab/native-loose-produce"
+cd "$lab/native-loose-produce"
+mkdir fresh
+cp ../native-repeated-source/fresh/*.mjs ../native-repeated-source/fresh/repeated-panel.json fresh/
+cp ../native-body-context/fresh/body-context-panel.json fresh/
+cp -aL ../native-repeated-source/fresh/source fresh/source
+cp "$loosePhysics/"{loose-run.mjs,loose-validated-run.mjs,test-physics.mjs,test-receipt.mjs,audit-loose.mjs,audit-prefix.mjs} fresh/
+patch --batch fresh/source/src/ecology.js < "$loosePhysics/loose-release.patch"
+printf '%s  %s\n' 4950d03329df9f5748b38ba8a15aa72ba8290b6e77b7cde4bb33b18ac0d1f153 fresh/source/src/ecology.js | sha256sum -c
+cd fresh
+node test-physics.mjs >physics-results.json
+cmp physics-results.json "$loosePhysics/physics-results.json"
+replay node loose-run.mjs 0 admission-withheld repeated 960 shadow
+replay node audit-loose.mjs repeated-loose-0.json first-physical-only-results.json
+replay cmp first-physical-only-results.json "$loosePhysics/first-physical-only-results.json"
+replay node audit-prefix.mjs repeated-loose-0.json ../../native-interoceptive-episode/fresh/repeated-interoceptive-0.json first-physical-only-prefix.json
+replay cmp first-physical-only-prefix.json "$loosePhysics/first-physical-only-prefix.json"
+patch --batch source/src/discovery-result-object.js < "$loosePhysics/loose-type.patch"
+patch --batch source/src/action-provenance-observer.js < "$loosePhysics/loose-capture.patch"
+printf '%s  %s\n' 487aed368b55097921b5af100b2bb50acd294942b02ede97dbc719a9cbd51dde source/src/discovery-result-object.js | sha256sum -c
+printf '%s  %s\n' ce551743cfbda2da3a0db26b42cea50c0ca9431baffd5877f05fac01fabbfb5d source/src/action-provenance-observer.js | sha256sum -c
+node test-receipt.mjs
+# Corrected physical receipt runs underway.
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

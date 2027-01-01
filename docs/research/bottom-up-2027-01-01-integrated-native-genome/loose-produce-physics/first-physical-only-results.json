@@ -1,0 +1,162 @@
+{
+  "seed": 74196,
+  "checks": 90,
+  "counts": {
+    "native-loose-release": 9,
+    "unqualified-loose-proof": 9,
+    "laterDifferentSourceAfterOwnRelief": 0,
+    "laterCompletedPaths": 0
+  },
+  "origins": [],
+  "recoveries": [],
+  "paths": [],
+  "later": [],
+  "techniques": [
+    {
+      "actor": "aster",
+      "steps": [
+        {
+          "source": "object:634",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 9
+        },
+        {
+          "source": "object:734",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 6
+        },
+        {
+          "source": "object:740",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 6
+        },
+        {
+          "source": "object:737",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:746",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:735",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        },
+        {
+          "source": "object:164",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        },
+        {
+          "source": "object:733",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        },
+        {
+          "source": "object:736",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "steps": [
+        {
+          "source": "object:635",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 12
+        },
+        {
+          "source": "object:728",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        },
+        {
+          "source": "object:634",
+          "steps": [
+            "pull",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 1
+        },
+        {
+          "source": "object:741",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 5
+        },
+        {
+          "source": "object:748",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 6
+        },
+        {
+          "source": "object:735",
+          "steps": [
+            "grasp",
+            "sample"
+          ],
+          "effect": "sustained",
+          "successes": 2
+        }
+      ]
+    }
+  ],
+  "hash": "5ae1625b488b3935122d8dd627fe575b388a5aa360378fa4407aad08baaed1e2"
+}

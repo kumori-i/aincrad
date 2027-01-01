@@ -1,0 +1,25 @@
+--- ecology.js
++++ ecology.js
+@@ -458,6 +458,22 @@
+       }
+       return{ok:true,code:loss.terminal?'object_broken':'object_damaged',targetId:id};
+     }
++    // Research-only mechanical release: contact with a finite attached
++    // produce stock may dislodge one existing piece without taking custody.
++    // The same stock/chemistry/position transfer used for ordinary pulling
++    // supplies the loose successor. No body benefit or food label is added.
++    if(e.ozarkEcologyVersion===1&&['apple_tree','bramble'].includes(o.kind)&&
++        Number.isFinite(power)&&power>=1&&Number.isSafeInteger(o.quantity)&&o.quantity>0){
++      const ozark=geometryForOzarkEcology(e),pos=o.position;
++      if(!ozark||o.scene!=='valley'||!pos||!Number.isFinite(pos.x)||!Number.isFinite(pos.y)||!ozark.canOccupy(pos.x,pos.y,10))
++        return{ok:false,code:'object_out_of_reach',targetId:id};
++      if(e.materials.length>=R.maxMaterials||!Number.isSafeInteger(e.nextId)||e.nextId<1||e.nextId>=1e9||
++          [...e.plants,...e.animals,...e.materials,...(e.aquatic?.fish||[])].some(row=>Number(row.id.split(':')[1])>=e.nextId))
++        return{ok:false,code:'object_limit',targetId:id};
++      const m=detached(e,o,null);
++      if(!m)throw new Error('Preflighted physical release failed');
++      return{ok:true,code:'piece_displaced',targetId:id,resultObjectId:m.id};
++    }
+     if(o.species){
+       const ozark=geometryForOzarkEcology(e);
+       if(e.ozarkEcologyVersion===1&&!ozark)return{ok:false,code:'geometry_unavailable',targetId:id};
