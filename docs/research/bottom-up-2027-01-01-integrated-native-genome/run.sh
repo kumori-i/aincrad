@@ -2374,6 +2374,17 @@ sha256sum -c social-contingency-freeze.sha256
 node --check gesture-probe-run.mjs
 node --check audit-gesture-contingency.mjs
 node test-social-contingency-memory.mjs
+transformationProbe="$integrated/observable-replacement"
+mkdir -p "$lab/transformation-probe-v1/fresh"
+cd "$lab/transformation-probe-v1/fresh"
+cp "$lab/third-mobile-v1/fresh/"*.mjs "$lab/third-mobile-v1/fresh/third-mobile-panel.json" .
+cp -aL "$lab/third-mobile-v1/fresh/source" source
+cp "$transformationProbe/"{transformation-probe-run.mjs,transformation-probe-freeze.sha256,observed-replacement.mjs,test-observed-replacement.mjs,audit-transformation-probe.mjs,observed-replacement-freeze.sha256} .
+sha256sum -c transformation-probe-freeze.sha256
+sha256sum -c observed-replacement-freeze.sha256
+node --check transformation-probe-run.mjs
+node --check audit-transformation-probe.mjs
+node test-observed-replacement.mjs
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"

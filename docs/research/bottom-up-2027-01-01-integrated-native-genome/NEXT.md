@@ -1327,3 +1327,19 @@ or body priority change. Private temporal contingency learner
 sensed neutral/contact motor onset vs quiet, strict unknown/gap
 censoring and earlier within-distance prior. No policy activation.
 See gesture-contingency/PROTOCOL.md. No completed data yet.
+
+## Jan1 17:14 UTC: observable identity continuity beyond detachment
+Earlier independent social carcass tissue nourishment not evidence
+of learning living-to-stationary transition; engine replacement
+successor currently intentionally excluded from general receipt
+contract. Preserve existing guard. Frozen calibration 74218 first
+900s ordinary native lifetime, add read-only full local object
+observation plus personally remembered anchor visibility and
+separate exact offline host natural removal/new physical object
+adjudication. No private truth into actor input. Generic private
+tentative replacement memory32 safeguards: three earlier moving
+visual frames and unique nearby new persistent stationary cue,
+strict visibility, ambiguity and scope. Link later exact own
+acquisition→sample→bodily evidence only on same successor identity,
+never infer living antecedent edible or action caused change.
+No new action or rank. See observable-replacement/PROTOCOL.md.
