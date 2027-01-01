@@ -88,3 +88,15 @@ Native results:
 * [Adaptive live sensing](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/ADAPTIVE-LIVE-RESULT.md)
   made 43.75% fewer actual additional local sensor calls with original
   behavior exactly reproduced.
+
+## 47-module observational genome, 03:22 UTC
+
+The complete `npm test` suite exited zero at 03:22 UTC after
+adding ambient change memory, directed visual prefix and
+observed motor/source memory. [Transcript](verification-47-2027-01-01.txt).
+57 capability records and 47 modules, five ports; all
+existing bounded scope, physical receipt, dependent memory,
+experimental export and exact historical parity tests passed.
+Both travel raw result hashes were reproduced. No native
+production/default/save changes. Test success is software
+and frozen behavior verification, not general intelligence.

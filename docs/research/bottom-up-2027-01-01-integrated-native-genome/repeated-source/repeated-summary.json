@@ -1,0 +1,242 @@
+{
+  "seeds": [
+    74196,
+    74197
+  ],
+  "summaries": [
+    {
+      "seed": 74196,
+      "digest": "bd0811d3a46ce466c030cd41923f71bb08747f957bf5d9479ff304b6a4b9fd9c",
+      "plants": 643,
+      "animals": 47,
+      "beforeRepeated": 232,
+      "oneRepeated": 232,
+      "qualified": 138,
+      "selected": true
+    },
+    {
+      "seed": 74197,
+      "digest": "530ee7a9ca927958069640e218fb9c1c5779e2080a505c039105fb3d95fc4c34",
+      "plants": 641,
+      "animals": 47,
+      "beforeRepeated": 135,
+      "oneRepeated": 135,
+      "qualified": 85,
+      "selected": true
+    }
+  ],
+  "siteCount": 2,
+  "panel": [
+    {
+      "mira": {
+        "x": 6520,
+        "y": -2760
+      },
+      "aster": {
+        "x": 6440,
+        "y": -2760
+      },
+      "ecologySeed": 74196,
+      "ecologyDigest": "bd0811d3a46ce466c030cd41923f71bb08747f957bf5d9479ff304b6a4b9fd9c",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:79:-38",
+          "x": 6320,
+          "y": -3040,
+          "distance": 344.0930106817051
+        },
+        "aster": {
+          "id": "ozark-water:79:-38",
+          "x": 6320,
+          "y": -3040,
+          "distance": 304.63092423455635
+        }
+      },
+      "repeated": [
+        {
+          "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "form": "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+          "sources": [
+            {
+              "id": "object:634",
+              "position": {
+                "x": 6410.300774416429,
+                "y": -2859.9061378341344
+              }
+            },
+            {
+              "id": "object:635",
+              "position": {
+                "x": 6387.63186409848,
+                "y": -2480.349326384427
+              }
+            }
+          ]
+        },
+        {
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "form": "[\"tuft of narrow blades\",\"fibrous\"]",
+          "sources": [
+            {
+              "id": "object:163",
+              "position": {
+                "x": 6379.483944642623,
+                "y": -2401.7861064762947
+              }
+            },
+            {
+              "id": "object:629",
+              "position": {
+                "x": 6370.451867793749,
+                "y": -2678.5889527835966
+              }
+            },
+            {
+              "id": "object:630",
+              "position": {
+                "x": 6335.453563857917,
+                "y": -2792.553120777768
+              }
+            },
+            {
+              "id": "object:631",
+              "position": {
+                "x": 6404.548919721002,
+                "y": -2575.420855115676
+              }
+            },
+            {
+              "id": "object:632",
+              "position": {
+                "x": 6456.009945204319,
+                "y": -2761.639314747597
+              }
+            },
+            {
+              "id": "object:633",
+              "position": {
+                "x": 6498.103272691345,
+                "y": -2615.5369366243403
+              }
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "unionForms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "sharedSources": 9,
+      "hash": "098b5edd4c34814c48293d3f4c20786a07aba46975aab086ddf19fb12eebdf98",
+      "seed": 76500,
+      "communication": 1420
+    },
+    {
+      "mira": {
+        "x": 17760,
+        "y": -600
+      },
+      "aster": {
+        "x": 17760,
+        "y": -480
+      },
+      "ecologySeed": 74197,
+      "ecologyDigest": "530ee7a9ca927958069640e218fb9c1c5779e2080a505c039105fb3d95fc4c34",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:223:-8",
+          "x": 17840,
+          "y": -640,
+          "distance": 89.44271909999159
+        },
+        "aster": {
+          "id": "ozark-water:223:-8",
+          "x": 17840,
+          "y": -640,
+          "distance": 178.88543819998318
+        }
+      },
+      "repeated": [
+        {
+          "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "form": "[\"low tangled stems\",\"prickly stems\"]",
+          "sources": [
+            {
+              "id": "object:259",
+              "position": {
+                "x": 17815.208853656026,
+                "y": -204.92739794622867
+              }
+            },
+            {
+              "id": "object:584",
+              "position": {
+                "x": 17605.845923321405,
+                "y": -633.0259098725272
+              }
+            }
+          ]
+        },
+        {
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "form": "[\"tuft of narrow blades\",\"fibrous\"]",
+          "sources": [
+            {
+              "id": "object:258",
+              "position": {
+                "x": 17815.208853656026,
+                "y": -204.92739794622867
+              }
+            },
+            {
+              "id": "object:580",
+              "position": {
+                "x": 17714.159808306184,
+                "y": -642.8237344995748
+              }
+            },
+            {
+              "id": "object:581",
+              "position": {
+                "x": 17862.62466996826,
+                "y": -603.2022328477068
+              }
+            },
+            {
+              "id": "object:582",
+              "position": {
+                "x": 17642.566329912155,
+                "y": -731.3043975924062
+              }
+            },
+            {
+              "id": "object:583",
+              "position": {
+                "x": 17740.63887036886,
+                "y": -546.826326945236
+              }
+            }
+          ]
+        }
+      ],
+      "forms": [
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "unionForms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "sharedSources": 8,
+      "hash": "00f716f087fd6dffb1f22bef8d103b0633f5f8565ad5fddb975b6dc4fbaff631",
+      "seed": 76501,
+      "communication": 1421
+    }
+  ]
+}

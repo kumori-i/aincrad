@@ -2,10 +2,9 @@
 
 The genome now has 47 modules, 57 tracked capabilities and
 five host interfaces; native/default and saved games remain
-unchanged. The full 41-module suite passed, later module
-guards passed and the full 44-module transcript reached both exact raw parity
-hashes and all expected checks. The terminal detached after the
-final output; new targeted guards passed after reconnect.
+unchanged. The [complete 47-module suite](../../../dna/verification-47-2027-01-01.txt)
+passed with exit code zero at 03:22 UTC, including exact historical
+raw parity hashes and all new portable module guards.
 
 1. [Context attention](context-live/CAUSAL-RESULT.md):
    both active variants detached material, ordinary did not;
@@ -139,9 +138,13 @@ final output; new targeted guards passed after reconnect.
     ordinary control. Later source water relief 29.2s later.
     Two portable DNA modules reproduce actual trace audits.
 
-**Next**: [repeated natural source geometry](repeated-source/PROTOCOL.md)
-will use the remaining independent seeds to seek genuinely
-repeated visual source forms for new-object generalization.
+25. [Repeated natural source geometry](repeated-source/SELECTION-RESULT.md)
+    selected two remaining independent seeds with genuine repeated
+    matching tree/blade or bramble/blade forms, 138/85 qualifying
+    pairs, no seeded placements.
+
+**Next**: run two frozen 960s ordinary lives sequentially and
+check actual own new-source procedure transfer opportunities.
 No source placement or food type instruction.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.

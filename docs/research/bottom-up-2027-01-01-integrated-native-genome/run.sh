@@ -830,6 +830,15 @@ cp "$repeated/repeated-run.mjs" fresh/
 ln -s ../native-seeded-habitat/fresh/source .
 ln -s ../native-adaptive-use/fresh/peer-cue.mjs .
 sha256sum -c freeze.sha256
-# Repeated-source geometry selection preregistered.
+node select-repeated.mjs >repeated-selection.log
+cp "$repeated/selection-freeze.sha256" .
+sha256sum -c selection-freeze.sha256
+cmp repeated-panel.json "$repeated/repeated-panel.json"
+cmp repeated-summary.json "$repeated/repeated-summary.json"
+cmp repeated-animal-identities.json "$repeated/repeated-animal-identities.json"
+cp repeated-panel.json fresh/
+cp "$repeated/"{AUDIT-PROTOCOL.md,audit-repeated.mjs,audit-freeze.sha256} .
+sha256sum -c audit-freeze.sha256
+# Frozen repeated-source ordinary 960-second runs in progress.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
