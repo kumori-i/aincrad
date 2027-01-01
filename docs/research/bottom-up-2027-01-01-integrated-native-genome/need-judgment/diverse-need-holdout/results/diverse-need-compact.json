@@ -1,0 +1,241 @@
+{
+  "pairs": [
+    {
+      "checks": 75,
+      "fullAuditHash": "7412821014ab74e3423ae110666b73c15ca231f40c673847dd3a034710140544",
+      "seed": 74219,
+      "prefixFields": 50,
+      "prefixHash": "7bbccdf39aaf658f8c5f5a92ac0f133983de10b86c3456e8ae458070b013732d",
+      "arms": [
+        {
+          "arm": "active",
+          "counts": {
+            "no-present-mild-need": 42,
+            "not-optional-contact": 35,
+            "incumbent-not-held-visible": 305,
+            "insufficient-distinct-other-relief": 24,
+            "base-relevant-relief": 56,
+            "no-near-need-supported-held-sample": 30,
+            "body-veto": 210
+          },
+          "seconds": 3600.0000000182276,
+          "socialGates": 2,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "ravenous",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "faint with hunger",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            }
+          ],
+          "results": []
+        },
+        {
+          "arm": "withheld",
+          "counts": {
+            "no-present-mild-need": 42,
+            "not-optional-contact": 35,
+            "incumbent-not-held-visible": 305,
+            "insufficient-distinct-other-relief": 24,
+            "base-relevant-relief": 56,
+            "no-near-need-supported-held-sample": 30,
+            "body-veto": 210
+          },
+          "seconds": 3600.0000000182276,
+          "socialGates": 2,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "ravenous",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "faint with hunger",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            }
+          ],
+          "results": []
+        }
+      ]
+    },
+    {
+      "checks": 75,
+      "fullAuditHash": "c227087c90f1c34e6baaabd57aff69644b9f58310b0da7a4b1c26b7f2a5044d3",
+      "seed": 74220,
+      "prefixFields": 50,
+      "prefixHash": "9e30bc57bb10482b217ae1e9382067ef7719cdc2228bed537d28a6b42b1c6932",
+      "arms": [
+        {
+          "arm": "active",
+          "counts": {
+            "no-present-mild-need": 59,
+            "incumbent-not-held-visible": 83,
+            "insufficient-distinct-other-relief": 20,
+            "not-optional-contact": 33,
+            "base-relevant-relief": 5,
+            "body-veto": 2
+          },
+          "seconds": 3600.0000000182276,
+          "socialGates": 0,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "faint with hunger",
+                "thirst": "thirsty",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "easy breathing",
+                "fatigue": "tired",
+                "sleepiness": "struggling to stay awake",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "faint with hunger",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "exhausted",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ],
+          "results": []
+        },
+        {
+          "arm": "withheld",
+          "counts": {
+            "no-present-mild-need": 59,
+            "incumbent-not-held-visible": 83,
+            "insufficient-distinct-other-relief": 20,
+            "not-optional-contact": 33,
+            "base-relevant-relief": 5,
+            "body-veto": 2
+          },
+          "seconds": 3600.0000000182276,
+          "socialGates": 0,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "faint with hunger",
+                "thirst": "thirsty",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "easy breathing",
+                "fatigue": "tired",
+                "sleepiness": "struggling to stay awake",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "faint with hunger",
+                "thirst": "quenched",
+                "thermal": "dangerously cold",
+                "energy": "depleted",
+                "stamina": "exhausted",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "urgent",
+                "activity": "walking",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ],
+          "results": []
+        }
+      ]
+    }
+  ],
+  "authority": "one eligible native choice after earlier own, social and care priorities; no hardcoded food labels"
+}

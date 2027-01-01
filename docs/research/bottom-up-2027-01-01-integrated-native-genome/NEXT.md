@@ -1358,3 +1358,21 @@ generalization, control disabled. Mira correctly abstained following
 a sight gap. Independent 1440s holdout on preselected sites 74219/74220
 in progress, no outcomes inspected at freeze. See RESULTS.md in each
 of gesture-contingency, movement-awareness, observable-replacement.
+
+## Jan1 17:33 UTC: multi-context need holdout and cold-care replication
+Two independent ordinary full-life matched habitats (four trajectories)
+had no qualifying need-based optional choice; 150 evidence checks with
+50-field exact full parity in each pair. Fifteen actual travel/acquire/
+sample sustained episodes across two independent lives. End-of-life
+cold/depletion and 210 bodily vetoes in rich habitat 74219 identify
+a real limiting opportunity. Frozen feedback-driven thermal continuation
+replication (fixed vs prior verified portable paid-easing rule) now
+running; no new world arrangement or task-based reward. See
+need-judgment/diverse-need-holdout/results and diverse-ambient.
+
+## Jan1 17:34 UTC: independent identity-replacement exposure null
+Seven real natural physical replacements over two independently
+selected 1440s diverse runs; neither agent saw any before/after pair.
+All three frozen observer variants abstained. Both exact 50-field
+ordinary-life prefixes reproduced. No independent behavioral evidence,
+no rule relaxation. See observable-replacement/holdout/RESULT.md.

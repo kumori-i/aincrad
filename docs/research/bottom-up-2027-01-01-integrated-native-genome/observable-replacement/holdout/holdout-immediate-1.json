@@ -1,0 +1,145 @@
+{
+  "checks": 206968,
+  "seed": 74220,
+  "authority": false,
+  "counts": {
+    "no-new-pair": 11520,
+    "newly-observed-without-peer-samples": 3595
+  },
+  "hostTransforms": [
+    {
+      "t": 13471,
+      "at": 224.51666666673748,
+      "source": "object:555",
+      "scene": "valley",
+      "position": {
+        "x": -17111.246878986105,
+        "y": 1715.4992137363386
+      },
+      "health": 0,
+      "successor": "object:725",
+      "candidateCount": 1,
+      "confirmed": true
+    },
+    {
+      "t": 15661,
+      "at": 261.01666666675794,
+      "source": "object:617",
+      "scene": "valley",
+      "position": {
+        "x": -1397.2139066430882,
+        "y": 4023.5465960160527
+      },
+      "health": 0,
+      "successor": "object:727",
+      "candidateCount": 1,
+      "confirmed": true
+    },
+    {
+      "t": 70531,
+      "at": 1175.5166666659263,
+      "source": "object:554",
+      "scene": "valley",
+      "position": {
+        "x": -17446.61319586997,
+        "y": 1818.9946806120895
+      },
+      "health": 0,
+      "successor": "object:732",
+      "candidateCount": 1,
+      "confirmed": true
+    }
+  ],
+  "coverage": [
+    {
+      "actor": "aster",
+      "t": 13471,
+      "source": "object:555",
+      "successor": "object:725",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    },
+    {
+      "actor": "mira",
+      "t": 13471,
+      "source": "object:555",
+      "successor": "object:725",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    },
+    {
+      "actor": "aster",
+      "t": 15661,
+      "source": "object:617",
+      "successor": "object:727",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    },
+    {
+      "actor": "mira",
+      "t": 15661,
+      "source": "object:617",
+      "successor": "object:727",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    },
+    {
+      "actor": "aster",
+      "t": 70531,
+      "source": "object:554",
+      "successor": "object:732",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    },
+    {
+      "actor": "mira",
+      "t": 70531,
+      "source": "object:554",
+      "successor": "object:732",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    }
+  ],
+  "observations": [],
+  "links": [],
+  "potentialQueries": [],
+  "stats": [
+    {
+      "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+      "stats": {
+        "counts": {
+          "no-stable-mobile-track": 18,
+          "absent-source-anchor-not-visible": 88
+        },
+        "retained": 0,
+        "linked": 0,
+        "pending": 0
+      }
+    },
+    {
+      "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+      "stats": {
+        "counts": {
+          "no-stable-mobile-track": 18,
+          "absent-source-anchor-not-visible": 83
+        },
+        "retained": 0,
+        "linked": 0,
+        "pending": 0
+      }
+    }
+  ],
+  "interpretation": "tentative actor-local visible replacement, independently adjudicated natural host identity change, later exact personal sampled body evidence separate; no species/food law or causal hunting inference"
+}

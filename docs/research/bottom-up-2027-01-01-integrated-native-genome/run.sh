@@ -2363,6 +2363,32 @@ cp -aL "$lab/need-judgment-v1/fresh/source" source
 cp "$diverseNeed/"{diverse-need-run.mjs,diverse-need-run-freeze.sha256,diverse-need-panel.json} .
 sha256sum -c diverse-need-run-freeze.sha256
 node --check diverse-need-run.mjs
+(cd "$diverseNeed/results";sha256sum -c results.sha256)
+cp "$needJudgment/results/"{compact-need-results,compact-long-life}.mjs .
+for i in 0 1;do
+ for arm in active withheld;do
+  replay node diverse-need-run.mjs "$i" admission-withheld diverse-need 3600 shadow on active shadow physical active "$arm"
+  for job in mobile-visible-signal-audit audit-mobile-admission audit-social-lifetime audit-goal-interruptions audit-compound-own-procedures audit-deferred-own-goal audit-natural-nourishment-reuse audit-body-route-opportunity;do
+   replay node "$job.mjs" "$job-$arm-$i.json" "diverse-need-need-judgment-$arm-$i.json"
+  done
+ done
+ replay node audit-need-judgment.mjs "need-judgment-pair-$i.json" "diverse-need-need-judgment-active-$i.json" "diverse-need-need-judgment-withheld-$i.json"
+done
+replay node compact-need-results.mjs diverse-need-compact.json need-judgment-pair-0.json need-judgment-pair-1.json
+replay cmp diverse-need-compact.json "$diverseNeed/results/diverse-need-compact.json"
+replay node compact-long-life.mjs diverse-life-compact.json ".|active-0" ".|withheld-0" ".|active-1" ".|withheld-1"
+replay cmp diverse-life-compact.json "$diverseNeed/results/diverse-life-compact.json"
+diverseAmbient="$integrated/diverse-ambient"
+mkdir -p "$lab/diverse-ambient-v1/fresh"
+cd "$lab/diverse-ambient-v1/fresh"
+cp "$lab/diverse-need-v1/fresh/"*.mjs "$lab/diverse-need-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/diverse-need-v1/fresh/source" source
+cp "$diverseAmbient/"*.mjs "$diverseAmbient/"*.sha256 .
+sha256sum -c diverse-ambient-freeze.sha256
+sha256sum -c diverse-ambient-audit-freeze.sha256
+node --check diverse-ambient-run.mjs
+node test-own-ambient-persistence.mjs
+node test-own-ambient-effect.mjs
 gestureProbe="$integrated/gesture-contingency"
 mkdir -p "$lab/gesture-probe-v1/fresh"
 cd "$lab/gesture-probe-v1/fresh"
@@ -2430,6 +2456,19 @@ cp "$transformationProbe/"*.mjs "$transformationProbe/"{transformation-holdout-f
 sha256sum -c transformation-holdout-freeze.sha256
 sha256sum -c continuous-replacement-freeze.sha256
 node --check transformation-holdout-run.mjs
+cp "$transformationProbe/holdout-audit-freeze.sha256" .
+sha256sum -c holdout-audit-freeze.sha256
+(cd "$transformationProbe/holdout";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node transformation-holdout-run.mjs "$i" admission-withheld diverse-need 1440 shadow on active shadow physical active withheld
+ for model in immediate continuous persistent;do
+  case "$model" in persistent) audit=audit-persistent-transformation;; *) audit="audit-$model-holdout";;esac
+  replay node "$audit.mjs" "diverse-need-transformation-probe-withheld-$i.json" "holdout-$model-$i.json"
+  replay cmp "holdout-$model-$i.json" "$transformationProbe/holdout/holdout-$model-$i.json"
+ done
+ replay node verify-transformation-holdout-prefix.mjs "$lab/diverse-need-v1/fresh/diverse-need-need-judgment-withheld-$i.json" "diverse-need-transformation-probe-withheld-$i.json" "holdout-prefix-$i.json"
+ replay cmp "holdout-prefix-$i.json" "$transformationProbe/holdout/holdout-prefix-$i.json"
+done
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
