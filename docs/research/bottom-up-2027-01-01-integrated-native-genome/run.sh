@@ -2747,6 +2747,20 @@ cp -aL "$lab/joint-admission-v1/fresh/source" source
 cp "$freshJoint/"{joint-fresh-run.mjs,audit-joint-fresh.mjs} .
 node --check joint-fresh-run.mjs
 node --check audit-joint-fresh.mjs
+custodyConsequence="$jointEffects/custody-consequence"
+portableJoint="$jointEffects/portable-joint"
+peerHeldAppearance="$jointEffects/peer-held-appearance"
+freshFollowthrough="$freshJoint/followthrough"
+for pkg in "$custodyConsequence" "$portableJoint" "$peerHeldAppearance" "$freshFollowthrough";do
+ (cd "$pkg";sha256sum -c *freeze.sha256)
+ for stage in "$lab/joint-fresh-v1/fresh" "$lab/joint-admission-v1/fresh";do cp "$pkg/"*.mjs "$stage/";done
+done
+node test-own-evidence-dominance.mjs
+node test-joint-portable-parity.mjs
+node test-peer-new-held-appearance.mjs
+node --check native-own-custody-consequence.mjs
+node --check audit-custody-consequence.mjs
+node --check audit-joint-fresh-followthrough.mjs
 cd "$lab/broad-repetition-v1/fresh"
 inquiryRegulation="$spatialFamiliarity/inquiry-regulation"
 mkdir -p "$lab/inquiry-regulation-v1/fresh"

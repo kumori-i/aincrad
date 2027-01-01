@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';import {observePeerNewHeldAppearance as observe} from './peer-new-held-appearance.mjs';
+const p={x:1,y:1},actor='a',peer={id:'b',position:p},body={id:'object:4',appearance:{shape:'blade',color:'green',texture:'fibrous'}};
+const f={actor,epoch:0,scene:'v',position:{x:0,y:0},peer,awake:true,t:15,at:.25,grips:[{slot:0,position:p,visibility:'empty'},{slot:1,position:p,visibility:'empty'}],objects:[]},g={...structuredClone(f),t:30,at:.5,grips:[{slot:0,position:p,visibility:'occupied',body},{slot:1,position:p,visibility:'empty'}]};
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},run=(x=f,y=g,o=false)=>observe(x,y,o);
+let z=run();eq(z.reason,'new-visible-peer-held-item');eq(z.source,null);eq(z.motor,null);eq(z.authority,false);eq(z.uncertain,true);eq(z.provenance,'observed-not-experienced');
+eq(run(f,g,true).reason,'possible-own-contact');eq(run(f,g,null).reason,'possible-own-contact');
+eq(run({...f,awake:false},g).reason,'unobserved-or-moving');eq(run(f,{...g,t:45}).reason,'unobserved-or-moving');eq(run(f,{...g,scene:'other'}).reason,'unobserved-or-moving');eq(run(f,{...g,position:{x:50,y:0}}).reason,'unobserved-or-moving');
+eq(run({...f,grips:f.grips.slice(0,1)},g).reason,'grips-or-world-unseen');eq(run(f,{...g,grips:[g.grips[0],{...g.grips[0],slot:1}]}).reason,'no-unique-empty-to-held');
+eq(run({...f,objects:[{...body,scene:'v'}]},g).reason,'previously-visible-identical-source');eq(run(f,{...g,objects:[{...body,scene:'other'}]}).reason,'ambiguous-visible-object');
+eq(run(f,{...g,grips:[{...g.grips[0],position:{x:20,y:1}},g.grips[1]]}).reason,'ambiguous-transition');
+eq(run({...f,grips:[f.grips[0],{...f.grips[1],visibility:'occupied',body}]},{...g,grips:[g.grips[0],{...g.grips[1],visibility:'occupied',body}]}).reason,'ambiguous-transition');
+console.log(n+' peer held-item appearance and causal-uncertainty guards passed');
