@@ -557,3 +557,25 @@ uses (direct pull/sample, exploration, social learning), with a new fixed
 ordinary native habitat and no prior scene-specific knowledge. This is
 learning how to judge, not an authored reward. No user update until verified
 publication.
+
+09:33 UTC: retained-output choice calibration verified in two sites.
+Active 74196 selected own prior learned grip over paid inspection of exact
+own loose output, 2.60s earlier actual custody; later release/regrasp and
+sustained relief exact same as control (375.033s). 74200 actual own output
+268.75s since origin, used three prior grips and four prior distinct body
+benefit outputs; 16.3667s sooner paid custody, but baseline offered strike
+was physically refused HELD_BY_ANOTHER. Active released at492.833s with
+no sample; shadow sampled and relief536.783s. 172+165 assertions, shared
+49/51 original fields, 28 exact prechoice fields each; valid ecology and
+no proof diagnostics. Portable own relevance replay exact (24 checks),
+no earlier contradictory personal evidence in full history. No full-plan
+advantage. Specific next sequential calibration: active held target
+had a subsequent valid paid inspection alternative, sample actually
+offered with gap1.431649, inside fixed 1.5 margin. Maintain prospective
+goal only after verified prior successful own custody, require actual
+prior two distinct target bodily effects with learned second motor, current
+need and same target still held, protect other known successful/care
+choices. Compare same first-stage active run with goal shadow and active.
+Not an independent holdout; don't infer subjective intention or continuous
+ownership. Long independent local output observation in 74197 1920s also
+underway. Verify both before promoting modules.

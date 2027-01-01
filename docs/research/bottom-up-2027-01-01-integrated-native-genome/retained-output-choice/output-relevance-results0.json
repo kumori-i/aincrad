@@ -1,0 +1,323 @@
+{
+  "checks": 12,
+  "out": [
+    {
+      "seed": 74196,
+      "arm": "shadow",
+      "results": [
+        {
+          "actor": "aster",
+          "t": 17880,
+          "source": "object:634",
+          "target": "object:740",
+          "retained": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 85,
+                    "target": "object:731",
+                    "at": 115.84999999999471,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 203,
+                    "target": "object:734",
+                    "at": 270.1333333334163,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:731",
+                "event": 129,
+                "at": 171.16666666669502,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 168,
+                "at": 220.66666666673441,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 217,
+                "at": 279.0000000000749,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 223,
+                "at": 282.50000000007174,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 228,
+                "at": 285.9500000000686,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 232,
+                "at": 289.3500000000655,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "full": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 85,
+                    "target": "object:731",
+                    "at": 115.84999999999471,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 203,
+                    "target": "object:734",
+                    "at": 270.1333333334163,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:731",
+                "event": 129,
+                "at": 171.16666666669502,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 168,
+                "at": 220.66666666673441,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 217,
+                "at": 279.0000000000749,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 223,
+                "at": 282.50000000007174,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 228,
+                "at": 285.9500000000686,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 232,
+                "at": 289.3500000000655,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "noForgottenContradiction": true
+        }
+      ]
+    },
+    {
+      "seed": 74196,
+      "arm": "active",
+      "results": [
+        {
+          "actor": "aster",
+          "t": 17880,
+          "source": "object:634",
+          "target": "object:740",
+          "retained": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 85,
+                    "target": "object:731",
+                    "at": 115.84999999999471,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 203,
+                    "target": "object:734",
+                    "at": 270.1333333334163,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:731",
+                "event": 129,
+                "at": 171.16666666669502,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 168,
+                "at": 220.66666666673441,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 217,
+                "at": 279.0000000000749,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 223,
+                "at": 282.50000000007174,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 228,
+                "at": 285.9500000000686,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 232,
+                "at": 289.3500000000655,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "full": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 85,
+                    "target": "object:731",
+                    "at": 115.84999999999471,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 203,
+                    "target": "object:734",
+                    "at": 270.1333333334163,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:731",
+                "event": 129,
+                "at": 171.16666666669502,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 168,
+                "at": 220.66666666673441,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 217,
+                "at": 279.0000000000749,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 223,
+                "at": 282.50000000007174,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 228,
+                "at": 285.9500000000686,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:731",
+                "event": 232,
+                "at": 289.3500000000655,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "noForgottenContradiction": true
+        }
+      ]
+    }
+  ]
+}

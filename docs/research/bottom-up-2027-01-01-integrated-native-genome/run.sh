@@ -1395,4 +1395,25 @@ replay node audit-retention-opportunities.mjs prerequisite-holdout.json retentio
 replay node compact-prerequisite-results.mjs prerequisite-compact.json
 replay cmp prerequisite-compact.json "$readiness/prerequisite-compact.json"
 
+retainedOutput="$integrated/retained-output-choice"
+(cd "$retainedOutput";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+cp "$retainedOutput/"*.mjs .
+node test-output-continuation.mjs
+node test-derive-output-relevance.mjs
+replay node audit-output-continuation-gates.mjs output-continuation-gates-initial.json repeated-loose-0.json body-context-loose-0.json repeated-loose-1.json repeated-procedure-active-0.json
+replay node compact-output-gates.mjs output-continuation-gates-initial.json output-gates-compact.json
+replay cmp output-gates-compact.json "$retainedOutput/output-gates-compact.json"
+replay node output-continuation-run.mjs 0 admission-withheld repeated 960 shadow shadow
+replay node output-continuation-run.mjs 0 admission-withheld repeated 960 shadow active
+replay node output-continuation-run.mjs 0 admission-withheld body-context 960 shadow shadow
+replay node output-continuation-run.mjs 0 admission-withheld body-context 960 shadow active
+replay node audit-output-causal.mjs repeated-output-continuation-shadow-0.json repeated-output-continuation-active-0.json repeated-loose-0.json output-causal-results0.json
+replay cmp output-causal-results0.json "$retainedOutput/output-causal-results0.json"
+replay node audit-output-causal.mjs body-context-output-continuation-shadow-0.json body-context-output-continuation-active-0.json body-context-loose-0.json output-causal-results1.json
+replay cmp output-causal-results1.json "$retainedOutput/output-causal-results1.json"
+replay node audit-derived-relevance.mjs output-relevance-results0.json repeated-output-continuation-shadow-0.json repeated-output-continuation-active-0.json
+replay cmp output-relevance-results0.json "$retainedOutput/output-relevance-results0.json"
+replay node audit-derived-relevance.mjs output-relevance-results1.json body-context-output-continuation-shadow-0.json body-context-output-continuation-active-0.json
+replay cmp output-relevance-results1.json "$retainedOutput/output-relevance-results1.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

@@ -1,0 +1,356 @@
+{
+  "checks": 165,
+  "seed": 74200,
+  "exactShadowFields": 51,
+  "shadowHash": "da7a8e2b51ff2fc8233862f49e181ddf2d49ab2d921036940c57ec32893294b1",
+  "prefixFields": 28,
+  "prefixHash": "330b2c7a5684b72d806c6f99dcf0b451fe63118288bdfba014b1ce9f2ad48a88",
+  "outcome": {
+    "offer": {
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 28729,
+      "at": 478.81666666655985,
+      "originAge": 268.7499999998339,
+      "gate": {
+        "reason": "eligible-tentative",
+        "base": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:737"
+          },
+          "score": 9.977094200439751,
+          "origin": null
+        },
+        "needs": [
+          "energy"
+        ],
+        "index": 3,
+        "gap": 0.6315463660284877,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:728"
+          },
+          "score": 9.345547834411263,
+          "origin": null
+        },
+        "origin": {
+          "source": "object:300",
+          "output": "object:728",
+          "event": 160,
+          "at": 210.06666666672598,
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]"
+        },
+        "priorGrip": [
+          {
+            "event": 289,
+            "target": "object:740",
+            "at": 361.81666666666626,
+            "motor": "grasp"
+          },
+          {
+            "event": 302,
+            "target": "object:739",
+            "at": 371.99999999999034,
+            "motor": "grasp"
+          },
+          {
+            "event": 305,
+            "target": "object:738",
+            "at": 374.7999999999878,
+            "motor": "grasp"
+          }
+        ],
+        "priorBody": [
+          {
+            "event": 177,
+            "target": "object:727",
+            "at": 225.53333333340495,
+            "need": [
+              "energy"
+            ]
+          },
+          {
+            "event": 263,
+            "target": "object:736",
+            "at": 338.51666666668746,
+            "need": [
+              "energy"
+            ]
+          },
+          {
+            "event": 348,
+            "target": "object:742",
+            "at": 433.03333333326816,
+            "need": [
+              "energy"
+            ]
+          },
+          {
+            "event": 365,
+            "target": "object:738",
+            "at": 452.14999999991744,
+            "need": [
+              "energy"
+            ]
+          }
+        ],
+        "continuityGuaranteed": false
+      }
+    },
+    "shadow": {
+      "atGate": {
+        "request": {
+          "type": "strike",
+          "targetId": "object:737"
+        },
+        "result": {
+          "ok": false,
+          "code": "HELD_BY_ANOTHER"
+        },
+        "endAt": 478.81666666655985,
+        "event": 389
+      },
+      "grip": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:728",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "outputState": "held",
+        "event": 403,
+        "started": 495.18333333321164,
+        "at": 497.2499999998764,
+        "paid": 2.0573469921767127
+      },
+      "sample": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:728",
+        "motor": "sample",
+        "event": 408,
+        "started": 501.33333333320604,
+        "at": 503.6166666665373,
+        "paid": 2.276430002233777,
+        "ingestion": "ingestion:76"
+      },
+      "feedback": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:728",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 403,
+          "acquiredAt": 497.2499999998764,
+          "outputTarget": "object:728",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 408,
+          "sampledAt": 503.6166666665373,
+          "ingestionId": "ingestion:76",
+          "feedbackId": "feedback:80",
+          "recognitionEvent": 441,
+          "recognizedAt": 536.7833333331738,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:728",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 403,
+          "acquiredAt": 497.2499999998764,
+          "outputTarget": "object:728",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 408,
+          "sampledAt": 503.6166666665373,
+          "ingestionId": "ingestion:76",
+          "feedbackId": "feedback:82",
+          "recognitionEvent": 452,
+          "recognizedAt": 542.9999999998348,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ],
+      "conservative": [],
+      "allGrips": 1,
+      "allSamples": 2,
+      "allFeedback": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:728",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 403,
+          "acquiredAt": 497.2499999998764,
+          "outputTarget": "object:728",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 408,
+          "sampledAt": 503.6166666665373,
+          "ingestionId": "ingestion:76",
+          "feedbackId": "feedback:80",
+          "recognitionEvent": 441,
+          "recognizedAt": 536.7833333331738,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:728",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 403,
+          "acquiredAt": 497.2499999998764,
+          "outputTarget": "object:728",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 408,
+          "sampledAt": 503.6166666665373,
+          "ingestionId": "ingestion:76",
+          "feedbackId": "feedback:82",
+          "recognitionEvent": 452,
+          "recognizedAt": 542.9999999998348,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:728",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 403,
+          "acquiredAt": 497.2499999998764,
+          "outputTarget": "object:728",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 458,
+          "sampledAt": 620.5333333330976,
+          "ingestionId": "ingestion:83",
+          "feedbackId": "feedback:112",
+          "recognitionEvent": 621,
+          "recognizedAt": 819.4833333329167,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      ],
+      "allConservative": [],
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "ownOtherActions": 8
+    },
+    "active": {
+      "atGate": {
+        "request": {
+          "type": "grasp",
+          "targetId": "object:728"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_held",
+          "durationSeconds": 2.0573469921767127,
+          "materialId": "object:728"
+        },
+        "endAt": 480.88333333322464,
+        "event": 389
+      },
+      "grip": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:728",
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "motor": "grasp",
+        "outputState": "held",
+        "event": 389,
+        "started": 478.81666666655985,
+        "at": 480.88333333322464,
+        "paid": 2.0573469921767127
+      },
+      "sample": null,
+      "feedback": [],
+      "conservative": [],
+      "allGrips": 1,
+      "allSamples": 0,
+      "allFeedback": [],
+      "allConservative": [],
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "ownOtherActions": 1
+    },
+    "firstGripAdvance": 16.36666666665178,
+    "reliefAdvance": null
+  }
+}

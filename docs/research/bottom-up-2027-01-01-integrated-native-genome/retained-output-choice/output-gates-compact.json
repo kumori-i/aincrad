@@ -1,0 +1,321 @@
+{
+  "hash": "78e0eec532b4bc96d874bf75daa2a8291a64bd0c8bf16312f05aeeebda2de9f8",
+  "results": [
+    {
+      "seed": 74196,
+      "seconds": 960,
+      "counts": {
+        "no-prior-own-benefit-or-grip": 64,
+        "no-available-custody-option": 25,
+        "eligible": 2,
+        "protected-or-not-contact": 2,
+        "natural-custody-choice": 3,
+        "already-held-this-output": 66,
+        "not-close": 4,
+        "known-incumbent": 2
+      },
+      "gates": 2,
+      "natural": 3,
+      "first": {
+        "actor": "aster",
+        "t": 17880,
+        "at": 298.00000000005764,
+        "source": "object:634",
+        "target": "object:740",
+        "originAt": 297.3333333333916,
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "priorGrip": [
+          {
+            "event": 85,
+            "target": "object:731",
+            "at": 115.84999999999471
+          },
+          {
+            "event": 203,
+            "target": "object:734",
+            "at": 270.1333333334163
+          }
+        ],
+        "priorBody": [
+          {
+            "event": 129,
+            "target": "object:731",
+            "at": 171.16666666669502
+          },
+          {
+            "event": 168,
+            "target": "object:731",
+            "at": 220.66666666673441
+          },
+          {
+            "event": 217,
+            "target": "object:731",
+            "at": 279.0000000000749
+          },
+          {
+            "event": 223,
+            "target": "object:731",
+            "at": 282.50000000007174
+          },
+          {
+            "event": 228,
+            "target": "object:731",
+            "at": 285.9500000000686
+          },
+          {
+            "event": 232,
+            "target": "object:731",
+            "at": 289.3500000000655
+          }
+        ],
+        "index": 1,
+        "gap": 0.9457181938923895,
+        "base": {
+          "type": "inspect_object",
+          "targetId": "object:740"
+        },
+        "candidate": {
+          "type": "grasp",
+          "targetId": "object:740"
+        },
+        "needs": [
+          "energy"
+        ]
+      }
+    },
+    {
+      "seed": 74200,
+      "seconds": 960,
+      "counts": {
+        "no-prior-own-benefit-or-grip": 65,
+        "already-held-this-output": 39,
+        "no-available-custody-option": 8,
+        "not-close": 4,
+        "eligible": 2,
+        "protected-or-not-contact": 2,
+        "natural-custody-choice": 2
+      },
+      "gates": 2,
+      "natural": 2,
+      "first": {
+        "actor": "aster",
+        "t": 28729,
+        "at": 478.81666666655985,
+        "source": "object:300",
+        "target": "object:728",
+        "originAt": 210.06666666672598,
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "priorGrip": [
+          {
+            "event": 289,
+            "target": "object:740",
+            "at": 361.81666666666626
+          },
+          {
+            "event": 302,
+            "target": "object:739",
+            "at": 371.99999999999034
+          },
+          {
+            "event": 305,
+            "target": "object:738",
+            "at": 374.7999999999878
+          }
+        ],
+        "priorBody": [
+          {
+            "event": 177,
+            "target": "object:727",
+            "at": 225.53333333340495
+          },
+          {
+            "event": 263,
+            "target": "object:736",
+            "at": 338.51666666668746
+          },
+          {
+            "event": 348,
+            "target": "object:742",
+            "at": 433.03333333326816
+          },
+          {
+            "event": 365,
+            "target": "object:738",
+            "at": 452.14999999991744
+          }
+        ],
+        "index": 3,
+        "gap": 0.6315463660284877,
+        "base": {
+          "type": "strike",
+          "targetId": "object:737"
+        },
+        "candidate": {
+          "type": "grasp",
+          "targetId": "object:728"
+        },
+        "needs": [
+          "energy"
+        ]
+      }
+    },
+    {
+      "seed": 74197,
+      "seconds": 960,
+      "counts": {
+        "no-prior-own-benefit-or-grip": 62,
+        "no-available-custody-option": 3,
+        "protected-or-not-contact": 4,
+        "eligible": 5,
+        "natural-custody-choice": 2,
+        "already-held-this-output": 42,
+        "not-close": 1
+      },
+      "gates": 5,
+      "natural": 2,
+      "first": {
+        "actor": "aster",
+        "t": 22613,
+        "at": 376.88333333331923,
+        "source": "object:584",
+        "target": "object:734",
+        "originAt": 248.30000000008974,
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "priorGrip": [
+          {
+            "event": 184,
+            "target": "object:732",
+            "at": 237.55000000008118
+          }
+        ],
+        "priorBody": [
+          {
+            "event": 214,
+            "target": "object:732",
+            "at": 277.5666666667429
+          }
+        ],
+        "index": 4,
+        "gap": 1.0906976414844394,
+        "base": {
+          "type": "grasp",
+          "targetId": "object:584"
+        },
+        "candidate": {
+          "type": "grasp",
+          "targetId": "object:734"
+        },
+        "needs": [
+          "energy"
+        ]
+      }
+    },
+    {
+      "seed": 74196,
+      "seconds": 960,
+      "counts": {
+        "no-prior-own-benefit-or-grip": 36,
+        "no-available-custody-option": 81,
+        "eligible": 9,
+        "not-close": 7,
+        "natural-custody-choice": 1,
+        "already-held-this-output": 50,
+        "protected-or-not-contact": 9,
+        "known-incumbent": 9
+      },
+      "gates": 9,
+      "natural": 1,
+      "first": {
+        "actor": "aster",
+        "t": 19208,
+        "at": 320.13333333337084,
+        "source": "object:634",
+        "target": "object:741",
+        "originAt": 319.4666666667048,
+        "scope": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley"
+        },
+        "priorGrip": [
+          {
+            "event": 85,
+            "target": "object:731",
+            "at": 115.84999999999471
+          },
+          {
+            "event": 189,
+            "target": "object:735",
+            "at": 257.65000000009434
+          }
+        ],
+        "priorBody": [
+          {
+            "event": 129,
+            "target": "object:731",
+            "at": 171.16666666669502
+          },
+          {
+            "event": 165,
+            "target": "object:731",
+            "at": 220.66666666673441
+          },
+          {
+            "event": 215,
+            "target": "object:731",
+            "at": 278.40000000007547
+          },
+          {
+            "event": 220,
+            "target": "object:731",
+            "at": 281.9000000000723
+          },
+          {
+            "event": 224,
+            "target": "object:731",
+            "at": 285.35000000006914
+          },
+          {
+            "event": 229,
+            "target": "object:731",
+            "at": 288.75000000006605
+          },
+          {
+            "event": 241,
+            "target": "object:736",
+            "at": 297.4666666667248
+          }
+        ],
+        "index": 1,
+        "gap": 0.2174480678513646,
+        "base": {
+          "type": "strike",
+          "targetId": "object:741"
+        },
+        "candidate": {
+          "type": "grasp",
+          "targetId": "object:741"
+        },
+        "needs": [
+          "energy"
+        ]
+      }
+    }
+  ]
+}

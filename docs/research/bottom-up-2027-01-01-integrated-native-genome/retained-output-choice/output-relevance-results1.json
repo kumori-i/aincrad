@@ -1,0 +1,283 @@
+{
+  "checks": 12,
+  "out": [
+    {
+      "seed": 74200,
+      "arm": "shadow",
+      "results": [
+        {
+          "actor": "aster",
+          "t": 28729,
+          "source": "object:300",
+          "target": "object:728",
+          "retained": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 289,
+                    "target": "object:740",
+                    "at": 361.81666666666626,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 302,
+                    "target": "object:739",
+                    "at": 371.99999999999034,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 305,
+                    "target": "object:738",
+                    "at": 374.7999999999878,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:727",
+                "event": 177,
+                "at": 225.53333333340495,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:736",
+                "event": 263,
+                "at": 338.51666666668746,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 348,
+                "at": 433.03333333326816,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:738",
+                "event": 365,
+                "at": 452.14999999991744,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "full": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 289,
+                    "target": "object:740",
+                    "at": 361.81666666666626,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 302,
+                    "target": "object:739",
+                    "at": 371.99999999999034,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 305,
+                    "target": "object:738",
+                    "at": 374.7999999999878,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:727",
+                "event": 177,
+                "at": 225.53333333340495,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:736",
+                "event": 263,
+                "at": 338.51666666668746,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 348,
+                "at": 433.03333333326816,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:738",
+                "event": 365,
+                "at": 452.14999999991744,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "noForgottenContradiction": true
+        }
+      ]
+    },
+    {
+      "seed": 74200,
+      "arm": "active",
+      "results": [
+        {
+          "actor": "aster",
+          "t": 28729,
+          "source": "object:300",
+          "target": "object:728",
+          "retained": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 289,
+                    "target": "object:740",
+                    "at": 361.81666666666626,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 302,
+                    "target": "object:739",
+                    "at": 371.99999999999034,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 305,
+                    "target": "object:738",
+                    "at": 374.7999999999878,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:727",
+                "event": 177,
+                "at": 225.53333333340495,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:736",
+                "event": 263,
+                "at": 338.51666666668746,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 348,
+                "at": 433.03333333326816,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:738",
+                "event": 365,
+                "at": 452.14999999991744,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "full": {
+            "reason": "tentative-own-relevance",
+            "motors": [
+              {
+                "motor": "grasp",
+                "grips": [
+                  {
+                    "event": 289,
+                    "target": "object:740",
+                    "at": 361.81666666666626,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 302,
+                    "target": "object:739",
+                    "at": 371.99999999999034,
+                    "motor": "grasp"
+                  },
+                  {
+                    "event": 305,
+                    "target": "object:738",
+                    "at": 374.7999999999878,
+                    "motor": "grasp"
+                  }
+                ]
+              }
+            ],
+            "support": [
+              {
+                "target": "object:727",
+                "event": 177,
+                "at": 225.53333333340495,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:736",
+                "event": 263,
+                "at": 338.51666666668746,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:742",
+                "event": 348,
+                "at": 433.03333333326816,
+                "need": [
+                  "energy"
+                ]
+              },
+              {
+                "target": "object:738",
+                "event": 365,
+                "at": 452.14999999991744,
+                "need": [
+                  "energy"
+                ]
+              }
+            ],
+            "guaranteed": false
+          },
+          "noForgottenContradiction": true
+        }
+      ]
+    }
+  ]
+}

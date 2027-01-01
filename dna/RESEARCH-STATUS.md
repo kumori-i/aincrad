@@ -122,3 +122,12 @@ procedure queries rather than a failed choice. No instruction to release or
 rank a motor, no default changes. Study goal maintenance and own estimated
 cost/benefit with unfinished paths, not increasing a rank threshold just to
 force a successful story.
+
+[Retain a useful own output](../docs/research/bottom-up-2027-01-01-integrated-native-genome/retained-output-choice/RESULT.md):
+two native matched intermediate choice tests, earlier real custody by 2.60s
+(paid inspection control) and 16.3667s (offered but physically refused
+control, own output origin 268.75s earlier). No downstream relief
+improvement; first converged with control, second released item without
+sampling. No uninterrupted origin-to-outcome proof in those later cases.
+Portable independent relevance composition exact replay, no earlier own
+forgotten adverse contradiction. Research-only, no default rank.
