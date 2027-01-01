@@ -2445,6 +2445,14 @@ sha256sum -c diverse-ambient-audit-freeze.sha256
 node --check diverse-ambient-run.mjs
 node test-own-ambient-persistence.mjs
 node test-own-ambient-effect.mjs
+(cd "$diverseAmbient";sha256sum -c results.sha256)
+for arm in fixed feedback;do
+ replay node diverse-ambient-run.mjs 0 admission-withheld diverse-need 3600 shadow on active shadow physical "$arm" withheld
+done
+replay node --max-old-space-size=6144 audit-diverse-ambient.mjs diverse-need-adaptive-ambient-feedback-0.json diverse-need-adaptive-ambient-fixed-0.json "$lab/diverse-need-v1/fresh/diverse-need-need-judgment-withheld-0.json" diverse-ambient-result.json
+replay cmp diverse-ambient-result.json "$diverseAmbient/diverse-ambient-result.json"
+replay node --max-old-space-size=6144 audit-adaptive-ambient-intervals.mjs diverse-need-adaptive-ambient-feedback-0.json diverse-need-adaptive-ambient-fixed-0.json diverse-ambient-result.json diverse-ambient-intervals.json
+replay cmp diverse-ambient-intervals.json "$diverseAmbient/diverse-ambient-intervals.json"
 gestureProbe="$integrated/gesture-contingency"
 mkdir -p "$lab/gesture-probe-v1/fresh"
 cd "$lab/gesture-probe-v1/fresh"

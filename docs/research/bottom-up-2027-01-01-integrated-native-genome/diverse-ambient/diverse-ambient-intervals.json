@@ -1,0 +1,76 @@
+{
+  "splitAt": 3243.933333347027,
+  "out": [
+    {
+      "arm": "feedback",
+      "fullOverlappingCoveredSeconds": 74.56666666666372,
+      "coveredSecondsStrictlyAfterChoice": 39.766666666666666,
+      "endingWaterDeficitMl": 273.17541070900694,
+      "ordinaryStop": {
+        "at": 3283.483333347531,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 17760,
+            "y": -720
+          }
+        },
+        "need": "water",
+        "body": {
+          "hunger": "peckish",
+          "thirst": "dry mouth",
+          "thermal": "shivering",
+          "energy": "low",
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "waits": 13
+      }
+    },
+    {
+      "arm": "fixed",
+      "fullOverlappingCoveredSeconds": 35.01666666666596,
+      "coveredSecondsStrictlyAfterChoice": 0.21666666666666667,
+      "endingWaterDeficitMl": 233.4095790186378,
+      "ordinaryStop": {
+        "at": 3243.933333347027,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 18320,
+            "y": -80
+          }
+        },
+        "need": "food",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "shivering",
+          "energy": "low",
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "waits": 6
+      }
+    }
+  ],
+  "stopDelay": 39.55000000050359,
+  "sameResumedAction": false,
+  "scope": "Post-outcome interval correction and endpoint diagnostics only, no policy adjustment."
+}

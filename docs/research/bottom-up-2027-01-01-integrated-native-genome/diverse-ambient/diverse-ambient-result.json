@@ -1,0 +1,2088 @@
+{
+  "checks": 1846,
+  "seed": 74219,
+  "priorFixedFields": 50,
+  "prefixFields": 50,
+  "prefixHash": "144d31bd502549031c7d8164737f99d89af2584a2624403e418bf26fc3cb0e3d",
+  "first": {
+    "t": 194636,
+    "actor": "aster",
+    "epoch": 0,
+    "at": 3243.933333347027,
+    "action": {
+      "type": "wait",
+      "seconds": 5
+    },
+    "need": "thermal",
+    "fixed": {
+      "t": 194636,
+      "actor": "aster",
+      "epoch": 0,
+      "at": 3243.933333347027,
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 18320,
+          "y": -80
+        }
+      },
+      "need": "food"
+    },
+    "feedbackOffer": {
+      "t": 194636,
+      "actor": "aster",
+      "k": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+      "frame": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "t": 194636,
+        "at": 3243.933333347027,
+        "position": {
+          "x": 17521.24978679775,
+          "y": -480
+        },
+        "lifecycle": "AWAKE",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "shivering",
+          "energy": "low",
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "ambient": {
+          "timeOfDay": "dawn",
+          "weather": "rainy",
+          "warmth": "comfortable",
+          "wind": "calm",
+          "shelter": "sheltered",
+          "shade": "shaded",
+          "precipitation": "none"
+        },
+        "cues": [
+          {
+            "id": "recess:structure:176:-5",
+            "position": {
+              "x": 17520,
+              "y": -480
+            },
+            "appearance": {
+              "shape": "low arch",
+              "texture": "rough stone",
+              "color": "gray"
+            },
+            "motion": "still"
+          }
+        ],
+        "strain": 59.278536032918915,
+        "budget": {
+          "availableEnergyKcal": 382.4852365559127,
+          "waterDeficitMl": 332.0121578925238,
+          "wetness": 0
+        }
+      },
+      "choice": {
+        "reason": "eligible",
+        "authority": false,
+        "kind": "stay",
+        "mode": "cold",
+        "cue": {
+          "id": "recess:structure:176:-5",
+          "position": {
+            "x": 17520,
+            "y": -480
+          },
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ]
+        },
+        "expectation": {
+          "expected": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "support": 1,
+          "distinctFeatures": 1,
+          "authority": false
+        },
+        "waits": 6,
+        "strain": 59.278536032918915,
+        "regulation": {
+          "kind": "continue-from-own-paid-easing",
+          "rate": 0.07999999999907914,
+          "distinctPaid": 6,
+          "expectedEasing": 0.40000000000048885
+        }
+      },
+      "prior": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 3205.7500000132077,
+          "cue": {
+            "id": "recess:structure:176:-5",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "dawn"
+          ],
+          "before": {
+            "at": 3205.000000013198,
+            "position": {
+              "x": 17467.49978679775,
+              "y": -480.0000458470878
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          },
+          "inside": {
+            "at": 3205.2500000132013,
+            "position": {
+              "x": 17504.99978679775,
+              "y": -480.0000130993011
+            },
+            "ambient": [
+              "comfortable",
+              "calm",
+              "none"
+            ]
+          },
+          "after": {
+            "at": 3205.7500000132077,
+            "position": {
+              "x": 17577.49978679775,
+              "y": -480.00000059546915
+            },
+            "ambient": [
+              "cold",
+              "breezy",
+              "rain"
+            ]
+          }
+        }
+      ],
+      "goal": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "cue": {
+          "id": "recess:structure:176:-5",
+          "position": {
+            "x": 17520,
+            "y": -480
+          },
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ]
+        },
+        "expectation": {
+          "expected": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "support": 1,
+          "distinctFeatures": 1,
+          "authority": false
+        },
+        "mode": "cold",
+        "arrived": true,
+        "waits": 6,
+        "formedAt": 3208.5500000132433,
+        "paidWaits": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "action": "wait",
+            "code": "WAITED",
+            "originCue": "recess:structure:176:-5",
+            "mode": "cold",
+            "event": 1490,
+            "startedAt": 3210.0333333465956,
+            "endedAt": 3215.033333346659,
+            "paid": 5.000000000063665,
+            "startingStrain": 61.99053603292223,
+            "endingStrain": 61.59053603292174
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "action": "wait",
+            "code": "WAITED",
+            "originCue": "recess:structure:176:-5",
+            "mode": "cold",
+            "event": 1492,
+            "startedAt": 3215.6833333466675,
+            "endedAt": 3220.683333346731,
+            "paid": 5.000000000063665,
+            "startingStrain": 61.53853603292168,
+            "endingStrain": 61.13853603292119
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "action": "wait",
+            "code": "WAITED",
+            "originCue": "recess:structure:176:-5",
+            "mode": "cold",
+            "event": 1494,
+            "startedAt": 3221.3333333467394,
+            "endedAt": 3226.333333346803,
+            "paid": 5.000000000063665,
+            "startingStrain": 61.086536032921124,
+            "endingStrain": 60.686536032920635
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "action": "wait",
+            "code": "WAITED",
+            "originCue": "recess:structure:176:-5",
+            "mode": "cold",
+            "event": 1496,
+            "startedAt": 3226.9833333468114,
+            "endedAt": 3231.983333346875,
+            "paid": 5.000000000063665,
+            "startingStrain": 60.63453603292057,
+            "endingStrain": 60.23453603292008
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "action": "wait",
+            "code": "WAITED",
+            "originCue": "recess:structure:176:-5",
+            "mode": "cold",
+            "event": 1499,
+            "startedAt": 3232.6333333468833,
+            "endedAt": 3237.633333346947,
+            "paid": 5.000000000063665,
+            "startingStrain": 60.18253603292002,
+            "endingStrain": 59.78253603291953
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "action": "wait",
+            "code": "WAITED",
+            "originCue": "recess:structure:176:-5",
+            "mode": "cold",
+            "event": 1505,
+            "startedAt": 3238.2833333469553,
+            "endedAt": 3243.283333347019,
+            "paid": 5.000000000063665,
+            "startingStrain": 59.73053603291947,
+            "endingStrain": 59.33053603291898
+          }
+        ],
+        "arrival": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "endedAt": 3209.3833333465873,
+          "event": 1487,
+          "paid": 0.8333333333439441
+        },
+        "retired": false,
+        "arrivedAt": 3209.3833333465873,
+        "lastPaidWait": {
+          "endedAt": 3243.283333347019,
+          "startingStrain": 59.73053603291947,
+          "endingStrain": 59.33053603291898,
+          "event": 1505
+        }
+      },
+      "action": {
+        "type": "wait",
+        "seconds": 5
+      },
+      "arm": "feedback",
+      "actual": {
+        "type": "wait",
+        "seconds": 5
+      },
+      "need": "thermal",
+      "matched": true
+    }
+  },
+  "arms": [
+    {
+      "arm": "feedback",
+      "seconds": 3600.0000000182276,
+      "offers": 14,
+      "matched": 14,
+      "receipts": [
+        {
+          "actor": "aster",
+          "kind": "approach",
+          "at": 3208.5500000132433,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 17520,
+              "y": -480
+            }
+          },
+          "event": 1487,
+          "code": "ARRIVED",
+          "paid": 0.8333333333439441,
+          "endedAt": 3209.3833333465873,
+          "endingStrain": 62.04253603292229,
+          "startingStrain": 62.015755222436404,
+          "strainChange": 0.02678081048588865,
+          "expectedEasing": null,
+          "energyChange": -0.5399999999987131,
+          "waterDeficitChange": 1.6796296296307673,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3210.0333333465956,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1490,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3215.033333346659,
+          "endingStrain": 61.59053603292174,
+          "startingStrain": 61.99053603292223,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3215.6833333466675,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1492,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3220.683333346731,
+          "endingStrain": 61.13853603292119,
+          "startingStrain": 61.53853603292168,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3221.3333333467394,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1494,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3226.333333346803,
+          "endingStrain": 60.686536032920635,
+          "startingStrain": 61.086536032921124,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3226.9833333468114,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1496,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3231.983333346875,
+          "endingStrain": 60.23453603292008,
+          "startingStrain": 60.63453603292057,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3232.6333333468833,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1499,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3237.633333346947,
+          "endingStrain": 59.78253603291953,
+          "startingStrain": 60.18253603292002,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3238.2833333469553,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1505,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3243.283333347019,
+          "endingStrain": 59.33053603291898,
+          "startingStrain": 59.73053603291947,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3243.933333347027,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1507,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3248.933333347091,
+          "endingStrain": 58.878536032918426,
+          "startingStrain": 59.278536032918915,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3249.583333347099,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1509,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3254.583333347163,
+          "endingStrain": 58.42653603291787,
+          "startingStrain": 58.82653603291836,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3255.233333347171,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1511,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3260.2333333472347,
+          "endingStrain": 57.97453603291732,
+          "startingStrain": 58.37453603291781,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3260.883333347243,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1513,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3265.8833333473067,
+          "endingStrain": 57.52253603291677,
+          "startingStrain": 57.92253603291726,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3266.533333347315,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1516,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3271.5333333473786,
+          "endingStrain": 57.070536032916216,
+          "startingStrain": 57.470536032916705,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3272.183333347387,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1518,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3277.1833333474506,
+          "endingStrain": 56.618536032915664,
+          "startingStrain": 57.01853603291615,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3277.833333347459,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1522,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3282.8333333475225,
+          "endingStrain": 56.16653603291511,
+          "startingStrain": 56.5665360329156,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": 0.40000000000048885,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "peckish",
+            "thirst": "dry mouth",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ],
+      "afterDivergenceWaits": 7,
+      "afterDivergencePaid": 35.00000000044565,
+      "afterDivergenceStrainChange": -2.800000000003422,
+      "coveredSeconds": 74.56666666666372,
+      "afterDivergenceEnergyChange": 11.666666666616266,
+      "afterDivergenceWaterDeficitChange": 16.877777777727943,
+      "afterDivergenceWetnessChange": 0,
+      "interruptions": [
+        {
+          "t": 197009,
+          "actor": "aster",
+          "at": 3283.483333347531,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 17760,
+              "y": -720
+            }
+          },
+          "need": "water",
+          "body": {
+            "hunger": "peckish",
+            "thirst": "dry mouth",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "budget": {
+            "availableEnergyKcal": 395.6685698891891,
+            "waterDeficitMl": 351.0840467813564,
+            "wetness": 0
+          },
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "cue": {
+              "id": "recess:structure:176:-5",
+              "position": {
+                "x": 17520,
+                "y": -480
+              },
+              "appearance": [
+                "low arch",
+                "rough stone",
+                "gray"
+              ]
+            },
+            "expectation": {
+              "expected": [
+                "comfortable",
+                "calm",
+                "none"
+              ],
+              "support": 1,
+              "distinctFeatures": 1,
+              "authority": false
+            },
+            "mode": "cold",
+            "arrived": true,
+            "waits": 13,
+            "formedAt": 3208.5500000132433,
+            "paidWaits": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1505,
+                "startedAt": 3238.2833333469553,
+                "endedAt": 3243.283333347019,
+                "paid": 5.000000000063665,
+                "startingStrain": 59.73053603291947,
+                "endingStrain": 59.33053603291898
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1507,
+                "startedAt": 3243.933333347027,
+                "endedAt": 3248.933333347091,
+                "paid": 5.000000000063665,
+                "startingStrain": 59.278536032918915,
+                "endingStrain": 58.878536032918426
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1509,
+                "startedAt": 3249.583333347099,
+                "endedAt": 3254.583333347163,
+                "paid": 5.000000000063665,
+                "startingStrain": 58.82653603291836,
+                "endingStrain": 58.42653603291787
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1511,
+                "startedAt": 3255.233333347171,
+                "endedAt": 3260.2333333472347,
+                "paid": 5.000000000063665,
+                "startingStrain": 58.37453603291781,
+                "endingStrain": 57.97453603291732
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1513,
+                "startedAt": 3260.883333347243,
+                "endedAt": 3265.8833333473067,
+                "paid": 5.000000000063665,
+                "startingStrain": 57.92253603291726,
+                "endingStrain": 57.52253603291677
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1516,
+                "startedAt": 3266.533333347315,
+                "endedAt": 3271.5333333473786,
+                "paid": 5.000000000063665,
+                "startingStrain": 57.470536032916705,
+                "endingStrain": 57.070536032916216
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1518,
+                "startedAt": 3272.183333347387,
+                "endedAt": 3277.1833333474506,
+                "paid": 5.000000000063665,
+                "startingStrain": 57.01853603291615,
+                "endingStrain": 56.618536032915664
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1522,
+                "startedAt": 3277.833333347459,
+                "endedAt": 3282.8333333475225,
+                "paid": 5.000000000063665,
+                "startingStrain": 56.5665360329156,
+                "endingStrain": 56.16653603291511
+              }
+            ],
+            "arrival": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "endedAt": 3209.3833333465873,
+              "event": 1487,
+              "paid": 0.8333333333439441
+            },
+            "retired": false,
+            "arrivedAt": 3209.3833333465873,
+            "lastPaidWait": {
+              "endedAt": 3282.8333333475225,
+              "startingStrain": 56.5665360329156,
+              "endingStrain": 56.16653603291511,
+              "event": 1522
+            }
+          }
+        }
+      ],
+      "stopReasons": {},
+      "firstStopCheck": null,
+      "ambientEffect": {
+        "accepted": 13,
+        "missing": [],
+        "forecasts": [
+          {
+            "t": 192941,
+            "actor": "aster",
+            "event": 1492,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 1,
+              "distinctFeatures": 1,
+              "events": [
+                1490
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 193280,
+            "actor": "aster",
+            "event": 1494,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 2,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 193619,
+            "actor": "aster",
+            "event": 1496,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 3,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 193958,
+            "actor": "aster",
+            "event": 1499,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 4,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 194297,
+            "actor": "aster",
+            "event": 1505,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 5,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 194636,
+            "actor": "aster",
+            "event": 1507,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 6,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 194975,
+            "actor": "aster",
+            "event": 1509,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 7,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505,
+                1507
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 195314,
+            "actor": "aster",
+            "event": 1511,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 8,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505,
+                1507,
+                1509
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 195653,
+            "actor": "aster",
+            "event": 1513,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 9,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505,
+                1507,
+                1509,
+                1511
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 195992,
+            "actor": "aster",
+            "event": 1516,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 10,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505,
+                1507,
+                1509,
+                1511,
+                1513
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 196331,
+            "actor": "aster",
+            "event": 1518,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 11,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505,
+                1507,
+                1509,
+                1511,
+                1513,
+                1516
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 196670,
+            "actor": "aster",
+            "event": 1522,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 12,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499,
+                1505,
+                1507,
+                1509,
+                1511,
+                1513,
+                1516,
+                1518
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          }
+        ],
+        "meanError": 5.093148125467906e-12,
+        "neutralMeanError": 0.40000000000048885,
+        "lastPaidMeanError": 5.093148125467906e-12
+      },
+      "endingBody": {
+        "hunger": "faint with hunger",
+        "thirst": "quenched",
+        "thermal": "shivering",
+        "energy": "depleted",
+        "stamina": "exhausted",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "wet",
+        "overall": "uncomfortable",
+        "activity": "walking",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "endingEnergy": 121.74444889716213
+    },
+    {
+      "arm": "fixed",
+      "seconds": 3600.0000000182276,
+      "offers": 7,
+      "matched": 7,
+      "receipts": [
+        {
+          "actor": "aster",
+          "kind": "approach",
+          "at": 3208.5500000132433,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 17520,
+              "y": -480
+            }
+          },
+          "event": 1487,
+          "code": "ARRIVED",
+          "paid": 0.8333333333439441,
+          "endedAt": 3209.3833333465873,
+          "endingStrain": 62.04253603292229,
+          "startingStrain": 62.015755222436404,
+          "strainChange": 0.02678081048588865,
+          "expectedEasing": null,
+          "energyChange": -0.5399999999987131,
+          "waterDeficitChange": 1.6796296296307673,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3210.0333333465956,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1490,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3215.033333346659,
+          "endingStrain": 61.59053603292174,
+          "startingStrain": 61.99053603292223,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3215.6833333466675,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1492,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3220.683333346731,
+          "endingStrain": 61.13853603292119,
+          "startingStrain": 61.53853603292168,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3221.3333333467394,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1494,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3226.333333346803,
+          "endingStrain": 60.686536032920635,
+          "startingStrain": 61.086536032921124,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3226.9833333468114,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1496,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3231.983333346875,
+          "endingStrain": 60.23453603292008,
+          "startingStrain": 60.63453603292057,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3232.6333333468833,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1499,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3237.633333346947,
+          "endingStrain": 59.78253603291953,
+          "startingStrain": 60.18253603292002,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "aster",
+          "kind": "stay",
+          "at": 3238.2833333469553,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1505,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3243.283333347019,
+          "endingStrain": 59.33053603291898,
+          "startingStrain": 59.73053603291947,
+          "strainChange": -0.40000000000048885,
+          "expectedEasing": null,
+          "energyChange": 1.6666666666594665,
+          "waterDeficitChange": 2.411111111103992,
+          "wetnessChange": 0,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ],
+      "afterDivergenceWaits": 0,
+      "afterDivergencePaid": 0,
+      "afterDivergenceStrainChange": 0,
+      "coveredSeconds": 35.01666666666596,
+      "afterDivergenceEnergyChange": 0,
+      "afterDivergenceWaterDeficitChange": 0,
+      "afterDivergenceWetnessChange": 0,
+      "interruptions": [
+        {
+          "t": 194636,
+          "actor": "aster",
+          "at": 3243.933333347027,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 18320,
+              "y": -80
+            }
+          },
+          "need": "food",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "low",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "budget": {
+            "availableEnergyKcal": 382.4852365559127,
+            "waterDeficitMl": 332.0121578925238,
+            "wetness": 0
+          },
+          "goal": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "cue": {
+              "id": "recess:structure:176:-5",
+              "position": {
+                "x": 17520,
+                "y": -480
+              },
+              "appearance": [
+                "low arch",
+                "rough stone",
+                "gray"
+              ]
+            },
+            "expectation": {
+              "expected": [
+                "comfortable",
+                "calm",
+                "none"
+              ],
+              "support": 1,
+              "distinctFeatures": 1,
+              "authority": false
+            },
+            "mode": "cold",
+            "arrived": true,
+            "waits": 6,
+            "formedAt": 3208.5500000132433,
+            "paidWaits": [
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1490,
+                "startedAt": 3210.0333333465956,
+                "endedAt": 3215.033333346659,
+                "paid": 5.000000000063665,
+                "startingStrain": 61.99053603292223,
+                "endingStrain": 61.59053603292174
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1492,
+                "startedAt": 3215.6833333466675,
+                "endedAt": 3220.683333346731,
+                "paid": 5.000000000063665,
+                "startingStrain": 61.53853603292168,
+                "endingStrain": 61.13853603292119
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1494,
+                "startedAt": 3221.3333333467394,
+                "endedAt": 3226.333333346803,
+                "paid": 5.000000000063665,
+                "startingStrain": 61.086536032921124,
+                "endingStrain": 60.686536032920635
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1496,
+                "startedAt": 3226.9833333468114,
+                "endedAt": 3231.983333346875,
+                "paid": 5.000000000063665,
+                "startingStrain": 60.63453603292057,
+                "endingStrain": 60.23453603292008
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1499,
+                "startedAt": 3232.6333333468833,
+                "endedAt": 3237.633333346947,
+                "paid": 5.000000000063665,
+                "startingStrain": 60.18253603292002,
+                "endingStrain": 59.78253603291953
+              },
+              {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "scene": "valley",
+                "action": "wait",
+                "code": "WAITED",
+                "originCue": "recess:structure:176:-5",
+                "mode": "cold",
+                "event": 1505,
+                "startedAt": 3238.2833333469553,
+                "endedAt": 3243.283333347019,
+                "paid": 5.000000000063665,
+                "startingStrain": 59.73053603291947,
+                "endingStrain": 59.33053603291898
+              }
+            ],
+            "arrival": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "endedAt": 3209.3833333465873,
+              "event": 1487,
+              "paid": 0.8333333333439441
+            },
+            "retired": false,
+            "arrivedAt": 3209.3833333465873,
+            "lastPaidWait": {
+              "endedAt": 3243.283333347019,
+              "startingStrain": 59.73053603291947,
+              "endingStrain": 59.33053603291898,
+              "event": 1505
+            }
+          }
+        }
+      ],
+      "stopReasons": {
+        "body-or-goal": 66
+      },
+      "firstStopCheck": {
+        "t": 194636,
+        "actor": "aster",
+        "at": 3243.933333347027,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "shivering",
+          "energy": "low",
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "strain": 59.278536032918915,
+        "waits": 6,
+        "reason": "body-or-goal"
+      },
+      "ambientEffect": {
+        "accepted": 6,
+        "missing": [],
+        "forecasts": [
+          {
+            "t": 192941,
+            "actor": "aster",
+            "event": 1492,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 1,
+              "distinctFeatures": 1,
+              "events": [
+                1490
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 193280,
+            "actor": "aster",
+            "event": 1494,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 2,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 193619,
+            "actor": "aster",
+            "event": 1496,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 3,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 193958,
+            "actor": "aster",
+            "event": 1499,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 4,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          },
+          {
+            "t": 194297,
+            "actor": "aster",
+            "event": 1505,
+            "forecast": {
+              "reason": "forecast",
+              "authority": false,
+              "level": "exact-feature",
+              "direction": "easing",
+              "rate": 0.07999999999907914,
+              "expectedEasing": 0.3999999999953957,
+              "support": 5,
+              "distinctFeatures": 1,
+              "events": [
+                1490,
+                1492,
+                1494,
+                1496,
+                1499
+              ]
+            },
+            "actual": 0.40000000000048885,
+            "error": 5.093148125467906e-12,
+            "neutralError": 0.40000000000048885,
+            "lastPaidExpected": 0.3999999999953957,
+            "lastPaidError": 5.093148125467906e-12
+          }
+        ],
+        "meanError": 5.093148125467906e-12,
+        "neutralMeanError": 0.40000000000048885,
+        "lastPaidMeanError": 5.093148125467906e-12
+      },
+      "endingBody": {
+        "hunger": "ravenous",
+        "thirst": "quenched",
+        "thermal": "dangerously cold",
+        "energy": "depleted",
+        "stamina": "winded",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "urgent",
+        "activity": "walking",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "endingEnergy": 172.45218222629398
+    }
+  ],
+  "scope": "Body/ambient gated own paid persistence; fixed six-wait comparator. A measured positive rate is not a learned entire survival policy; ordinary competing decisions always retain authority."
+}

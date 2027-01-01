@@ -1432,3 +1432,12 @@ No preassigned effect, score reward, coordinate or actor/time rule.
 No thermal/food reward claim. Next: repeated same-life curiosity and
 actual later learned reuse; keep default unchanged. See
 spatial-familiarity/novelty-causal/RESULT.md.
+
+## Jan1 17:54 UTC: independent adaptive bodily-care replication
+Aster in diverse 74219 completed 7 additional paid waits (35 simulated
+seconds, -2.8 strain) beyond old fixed six, following prior own paid
+easing. He then switched to water care on dry mouth despite still
+shivering, 39.55s after paired split. 1,846 checks, 50 baseline and
+prechoice fields in exact pairs. Endpoint water deficit higher, no
+optimal survival claim. See diverse-ambient/RESULT.md. Next evaluate
+repeated curiosity and context-sensitive reuse across longer lives.
