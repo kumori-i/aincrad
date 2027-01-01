@@ -234,3 +234,13 @@ fields/79 checks. 63rd experimental genome module,41 safeguards.
 No causal social behavior or implied peer feelings. One later repeated
 strike with no qualified alternative; next find a genuine informative
 option. Fresh longer fixed lives ongoing.
+
+[Dormant prepared inquiry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/dormant-prepared-inquiry/RESULT.md):
+live 1140s calibration, 71 checks and all 37 ordinary fields exact
+to prior active. Own purpose suspended after paid nondetachment,
+then retained an exactly attested no-work refusal as availability
+evidence and recognized the next ordinary supported pull; actual
+detachment 7.45s from formation, retired on own positive proof. No
+additional policy change or new causal improvement; short same-target
+retention through a nonphysical refusal only. 38 guards. Existing
+portable purpose module remains 63-member genome, not a new module.

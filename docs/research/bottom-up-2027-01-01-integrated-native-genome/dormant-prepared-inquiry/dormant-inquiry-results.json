@@ -1,0 +1,292 @@
+{
+  "checks": 71,
+  "seed": 74201,
+  "ordinaryParityFields": 37,
+  "ordinaryParityHash": "2f829c26178cbe024ff0aa6331891b2217ddc00262c06ec2bcd6a4acc200e152",
+  "activeChoices": [
+    {
+      "t": 51365,
+      "actor": "aster",
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:588"
+      },
+      "goal": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "target": "object:588",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "need": "hunger",
+        "formedAt": 856.0833333328834,
+        "formedTick": 51365,
+        "preparedEvent": 463,
+        "preparedTick": 51325,
+        "preparedAt": 855.4166666662173,
+        "released": "object:740",
+        "inventory": [
+          "object:739",
+          "object:738",
+          "object:741"
+        ],
+        "motors": [
+          "grasp",
+          "pull",
+          "catch"
+        ],
+        "paths": [
+          {
+            "index": 3,
+            "target": "object:740",
+            "motor": "release",
+            "after": 3,
+            "transitionEvents": [
+              51,
+              78,
+              133,
+              154,
+              192,
+              224,
+              238,
+              246,
+              372,
+              391,
+              420
+            ],
+            "transitionTargets": 9,
+            "readinessMatched": 2,
+            "openedMotor": "grasp"
+          },
+          {
+            "index": 3,
+            "target": "object:740",
+            "motor": "release",
+            "after": 3,
+            "transitionEvents": [
+              51,
+              78,
+              133,
+              154,
+              192,
+              224,
+              238,
+              246,
+              372,
+              391,
+              420
+            ],
+            "transitionTargets": 9,
+            "readinessMatched": 2,
+            "openedMotor": "pull"
+          },
+          {
+            "index": 3,
+            "target": "object:740",
+            "motor": "release",
+            "after": 3,
+            "transitionEvents": [
+              51,
+              78,
+              133,
+              154,
+              192,
+              224,
+              238,
+              246,
+              372,
+              391,
+              420
+            ],
+            "transitionTargets": 9,
+            "readinessMatched": 2,
+            "openedMotor": "catch"
+          }
+        ],
+        "authority": false
+      },
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:740"
+        },
+        "score": 9.29863775987178,
+        "origin": null
+      },
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:588"
+        },
+        "score": 9.245968978852034,
+        "origin": null
+      },
+      "index": 1
+    }
+  ],
+  "lifecycle": [
+    {
+      "phase": "formed",
+      "t": 51365,
+      "at": 856.0833333328834
+    },
+    {
+      "phase": "query",
+      "t": 51365,
+      "at": 856.0833333328834,
+      "reason": "eligible",
+      "suspended": false,
+      "actual": {
+        "type": "grasp",
+        "targetId": "object:588"
+      },
+      "choice": {
+        "type": "grasp",
+        "targetId": "object:588"
+      },
+      "attempts": [],
+      "refusals": []
+    },
+    {
+      "phase": "query",
+      "t": 51525,
+      "at": 858.7499999995476,
+      "reason": "no-supported-near-tie",
+      "suspended": true,
+      "actual": {
+        "type": "catch",
+        "targetId": "object:588"
+      },
+      "choice": null,
+      "attempts": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 51365,
+          "at": 858.0833333328816,
+          "target": "object:588",
+          "motor": "grasp",
+          "event": 465,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "refusals": []
+    },
+    {
+      "phase": "query",
+      "t": 51565,
+      "at": 859.4166666662137,
+      "reason": "native-already-supported",
+      "suspended": false,
+      "actual": {
+        "type": "pull",
+        "targetId": "object:588"
+      },
+      "choice": {
+        "type": "pull",
+        "targetId": "object:588"
+      },
+      "attempts": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 51365,
+          "at": 858.0833333328816,
+          "target": "object:588",
+          "motor": "grasp",
+          "event": 465,
+          "effect": "observed-nondetachment"
+        }
+      ],
+      "refusals": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 51525,
+          "at": 858.7499999995476,
+          "target": "object:588",
+          "motor": "catch",
+          "event": 467,
+          "code": "fish_unavailable",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 200
+          },
+          "provenance": "own-no-work-refusal",
+          "physicalOutcome": null
+        }
+      ]
+    },
+    {
+      "phase": "query",
+      "t": 51852,
+      "at": 864.1999999995427,
+      "reason": "physical-purpose-achieved",
+      "suspended": false,
+      "actual": {
+        "type": "strike",
+        "targetId": "object:588"
+      },
+      "choice": null,
+      "attempts": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 51365,
+          "at": 858.0833333328816,
+          "target": "object:588",
+          "motor": "grasp",
+          "event": 465,
+          "effect": "observed-nondetachment"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 51565,
+          "at": 863.5333333328766,
+          "target": "object:588",
+          "motor": "pull",
+          "event": 471,
+          "effect": "material-detached"
+        }
+      ],
+      "refusals": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 51525,
+          "at": 858.7499999995476,
+          "target": "object:588",
+          "motor": "catch",
+          "event": 467,
+          "code": "fish_unavailable",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 200
+          },
+          "provenance": "own-no-work-refusal",
+          "physicalOutcome": null
+        }
+      ]
+    }
+  ],
+  "retainedAcrossNoWork": true,
+  "goalToPositiveSeconds": 7.449999999993224,
+  "additionalPolicyChange": false
+}

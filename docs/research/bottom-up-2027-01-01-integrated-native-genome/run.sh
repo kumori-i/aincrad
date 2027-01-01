@@ -1589,4 +1589,16 @@ replay cmp peer-no-change-live-results.json "$holdoutSocial/peer-no-change-live-
 replay node audit-peer-visible-no-change.mjs peer-no-change-holdouts.json prepared-holdout-prepared-shadow-0.json prepared-holdout-prepared-shadow-1.json
 replay cmp peer-no-change-holdouts.json "$holdoutSocial/peer-no-change-holdouts.json"
 
+dormant="$integrated/dormant-prepared-inquiry"
+(cd "$dormant";sha256sum -c freeze.sha256;sha256sum -c results.sha256)
+mkdir -p "$lab/dormant-prepared-v1/fresh"
+cd "$lab/dormant-prepared-v1/fresh"
+cp "$lab/prepared-inquiry-v1/fresh/"*.mjs "$lab/prepared-inquiry-v1/fresh/"*panel.json .
+cp -aL "$lab/prepared-inquiry-v1/fresh/source" source
+cp "$dormant/"*.mjs .
+node test-dormant-prepared-inquiry.mjs
+replay node dormant-inquiry-run.mjs 0 admission-withheld resource-gradient 1140 shadow on active active
+replay node audit-dormant-inquiry.mjs resource-gradient-dormant-active-0.json "$lab/prepared-inquiry-v1/fresh/resource-gradient-prepared-active-0.json" dormant-inquiry-results.json
+replay cmp dormant-inquiry-results.json "$dormant/dormant-inquiry-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
