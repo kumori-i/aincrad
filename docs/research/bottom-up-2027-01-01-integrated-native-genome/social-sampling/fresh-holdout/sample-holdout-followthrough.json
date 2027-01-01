@@ -1,0 +1,570 @@
+{
+  "checks": 36,
+  "out": [
+    {
+      "seed": 74211,
+      "arm": "active",
+      "actor": "aster",
+      "initial": {
+        "target": "object:720",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "sampledAt": 41.59999999999892,
+        "bodyFeedback": [
+          {
+            "t": 18697,
+            "at": 311.6166666666667,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "ownChain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:720",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 25,
+          "acquiredAt": 37.43333333333249,
+          "outputTarget": "object:720",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 27,
+          "sampledAt": 41.59999999999892,
+          "ingestionId": "ingestion:1",
+          "feedbackId": "feedback:31",
+          "recognitionEvent": 242,
+          "recognizedAt": 311.6166666667119,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      "later": [],
+      "firstFood": null
+    },
+    {
+      "seed": 74211,
+      "arm": "withheld",
+      "actor": "aster",
+      "initial": {
+        "target": "object:720",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "sampledAt": 48.49999999999853,
+        "bodyFeedback": [
+          {
+            "t": 19344,
+            "at": 322.4,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "ownChain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:720",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 25,
+          "acquiredAt": 37.43333333333249,
+          "outputTarget": "object:720",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 34,
+          "sampledAt": 48.49999999999853,
+          "ingestionId": "ingestion:2",
+          "feedbackId": "feedback:16",
+          "recognitionEvent": 218,
+          "recognizedAt": 322.40000000003545,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      },
+      "later": [],
+      "firstFood": null
+    },
+    {
+      "seed": 74212,
+      "arm": "active",
+      "actor": "mira",
+      "initial": {
+        "target": "object:717",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "sampledAt": 40.89999999999896,
+        "bodyFeedback": [
+          {
+            "t": 5183,
+            "at": 86.38333333333334,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "t": 5419,
+            "at": 90.31666666666666,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "ownChain": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:574",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "firstMotor": "pull",
+          "firstEvent": 23,
+          "acquiredAt": 34.33333333333267,
+          "outputTarget": "object:717",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 27,
+          "sampledAt": 40.89999999999896,
+          "ingestionId": "ingestion:1",
+          "feedbackId": "feedback:4",
+          "recognitionEvent": 59,
+          "recognizedAt": 86.38333333332972,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      },
+      "later": [
+        {
+          "t": 8563,
+          "at": 142.71666666667238,
+          "need": "food",
+          "target": "object:723",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:7",
+          "sampledAt": 146.08333333334173,
+          "recognizedAt": 191.56666666671126,
+          "sameOutput": false
+        },
+        {
+          "t": 11575,
+          "at": 192.91666666671233,
+          "need": "food",
+          "target": "object:723",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:13",
+          "sampledAt": 196.0166666667148,
+          "recognizedAt": 241.50000000008433,
+          "sameOutput": false
+        },
+        {
+          "t": 14497,
+          "at": 241.6166666667511,
+          "need": "food",
+          "target": "object:723",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:15",
+          "sampledAt": 244.6666666667535,
+          "recognizedAt": 290.1500000000648,
+          "sameOutput": false
+        },
+        {
+          "t": 14719,
+          "at": 245.31666666675403,
+          "need": "food",
+          "target": "object:723",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:17",
+          "sampledAt": 248.30000000008974,
+          "recognizedAt": 293.7833333333948,
+          "sameOutput": false
+        },
+        {
+          "t": 14976,
+          "at": 249.60000000009077,
+          "need": "food",
+          "target": "object:723",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:19",
+          "sampledAt": 252.53333333342644,
+          "recognizedAt": 298.0166666667243,
+          "sameOutput": false
+        },
+        {
+          "t": 15191,
+          "at": 253.18333333342696,
+          "need": "food",
+          "target": "object:723",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:20",
+          "sampledAt": 256.06666666676244,
+          "recognizedAt": 301.5500000000544,
+          "sameOutput": false
+        },
+        {
+          "t": 15822,
+          "at": 263.70000000008883,
+          "need": "food",
+          "target": "object:728",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:22",
+          "sampledAt": 266.55000000008624,
+          "recognizedAt": 312.0333333333782,
+          "sameOutput": false
+        },
+        {
+          "t": 16599,
+          "at": 276.65000000007706,
+          "need": "understanding",
+          "target": "object:715",
+          "source": "object:715",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:23",
+          "sampledAt": 279.4500000000745,
+          "recognizedAt": 324.9333333333665,
+          "sameOutput": false
+        },
+        {
+          "t": 19544,
+          "at": 325.73333333336575,
+          "need": "food",
+          "target": "object:715",
+          "source": "object:715",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:37",
+          "sampledAt": 328.41666666669664,
+          "recognizedAt": 373.8999999999886,
+          "sameOutput": false
+        },
+        {
+          "t": 21109,
+          "at": 351.81666666667536,
+          "need": "food",
+          "target": "object:730",
+          "source": "object:730",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:42",
+          "sampledAt": 354.416666666673,
+          "recognizedAt": 399.89999999996496,
+          "sameOutput": false
+        },
+        {
+          "t": 22628,
+          "at": 377.133333333319,
+          "need": "food",
+          "target": "object:715",
+          "source": "object:715",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:54",
+          "sampledAt": 379.5833333333168,
+          "recognizedAt": 425.06666666660874,
+          "sameOutput": false
+        },
+        {
+          "t": 22815,
+          "at": 380.24999999998283,
+          "need": "food",
+          "target": "object:715",
+          "source": "object:715",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:55",
+          "sampledAt": 382.68333333331395,
+          "recognizedAt": 428.1666666666059,
+          "sameOutput": false
+        },
+        {
+          "t": 23001,
+          "at": 383.34999999998,
+          "need": "food",
+          "target": "object:715",
+          "source": "object:715",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:56",
+          "sampledAt": 385.74999999997783,
+          "recognizedAt": 431.2333333332698,
+          "sameOutput": false
+        },
+        {
+          "t": 23185,
+          "at": 386.4166666666439,
+          "need": "food",
+          "target": "object:715",
+          "source": "object:715",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:57",
+          "sampledAt": 388.79999999997506,
+          "recognizedAt": 434.283333333267,
+          "sameOutput": false
+        },
+        {
+          "t": 24411,
+          "at": 406.84999999995864,
+          "need": "food",
+          "target": "object:730",
+          "source": "object:730",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:61",
+          "sampledAt": 409.18333333328985,
+          "recognizedAt": 454.6666666665818,
+          "sameOutput": false
+        },
+        {
+          "t": 24591,
+          "at": 409.8499999999559,
+          "need": "food",
+          "target": "object:730",
+          "source": "object:730",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:62",
+          "sampledAt": 412.1666666666205,
+          "recognizedAt": 457.64999999991244,
+          "sameOutput": false
+        },
+        {
+          "t": 24770,
+          "at": 412.83333333328653,
+          "need": "food",
+          "target": "object:730",
+          "source": "object:730",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:64",
+          "sampledAt": 415.13333333328444,
+          "recognizedAt": 460.6166666665764,
+          "sameOutput": false
+        },
+        {
+          "t": 24948,
+          "at": 415.7999999999505,
+          "need": "food",
+          "target": "object:730",
+          "source": "object:730",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:67",
+          "sampledAt": 418.08333333328176,
+          "recognizedAt": 463.5666666665737,
+          "sameOutput": false
+        }
+      ],
+      "firstFood": {
+        "t": 8563,
+        "at": 142.71666666667238,
+        "need": "food",
+        "target": "object:723",
+        "source": "object:574",
+        "firstMotor": "pull",
+        "ingestion": "ingestion:7",
+        "sampledAt": 146.08333333334173,
+        "recognizedAt": 191.56666666671126,
+        "sameOutput": false
+      }
+    },
+    {
+      "seed": 74212,
+      "arm": "withheld",
+      "actor": "mira",
+      "initial": {
+        "target": "object:717",
+        "cue": "[\"round\",\"red-green\",\"smooth\"]",
+        "sampledAt": 46.066666666665334,
+        "bodyFeedback": [
+          {
+            "t": 5493,
+            "at": 91.55,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "t": 5729,
+            "at": 95.48333333333333,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "ownChain": null
+      },
+      "later": [
+        {
+          "t": 5899,
+          "at": 98.31666666666237,
+          "need": "understanding",
+          "target": "object:716",
+          "source": "object:716",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:7",
+          "sampledAt": 101.68333333332885,
+          "recognizedAt": 147.16666666667592,
+          "sameOutput": false
+        },
+        {
+          "t": 8984,
+          "at": 149.73333333334463,
+          "need": "food",
+          "target": "object:716",
+          "source": "object:716",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:11",
+          "sampledAt": 152.95000000001386,
+          "recognizedAt": 198.4333333333834,
+          "sameOutput": false
+        },
+        {
+          "t": 11914,
+          "at": 198.56666666671683,
+          "need": "food",
+          "target": "object:716",
+          "source": "object:716",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:17",
+          "sampledAt": 201.61666666671925,
+          "recognizedAt": 247.10000000008878,
+          "sameOutput": false
+        },
+        {
+          "t": 12136,
+          "at": 202.26666666671977,
+          "need": "food",
+          "target": "object:716",
+          "source": "object:716",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:19",
+          "sampledAt": 205.25000000005548,
+          "recognizedAt": 250.733333333425,
+          "sameOutput": false
+        },
+        {
+          "t": 12354,
+          "at": 205.900000000056,
+          "need": "food",
+          "target": "object:716",
+          "source": "object:716",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:20",
+          "sampledAt": 208.83333333339166,
+          "recognizedAt": 254.3166666667612,
+          "sameOutput": false
+        },
+        {
+          "t": 13006,
+          "at": 216.7666666667313,
+          "need": "understanding",
+          "target": "object:718",
+          "source": "object:718",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:21",
+          "sampledAt": 219.65000000006694,
+          "recognizedAt": 265.13333333342086,
+          "sameOutput": false
+        },
+        {
+          "t": 16269,
+          "at": 271.15000000008206,
+          "need": "food",
+          "target": "object:718",
+          "source": "object:718",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:36",
+          "sampledAt": 273.83333333341295,
+          "recognizedAt": 319.3166666667049,
+          "sameOutput": false
+        },
+        {
+          "t": 20105,
+          "at": 335.08333333335725,
+          "need": "food",
+          "target": "object:718",
+          "source": "object:718",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:49",
+          "sampledAt": 337.6500000000216,
+          "recognizedAt": 383.13333333331354,
+          "sameOutput": false
+        },
+        {
+          "t": 20299,
+          "at": 338.31666666668764,
+          "need": "food",
+          "target": "object:718",
+          "source": "object:718",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:50",
+          "sampledAt": 340.8666666666853,
+          "recognizedAt": 386.3499999999773,
+          "sameOutput": false
+        },
+        {
+          "t": 20492,
+          "at": 341.5333333333514,
+          "need": "food",
+          "target": "object:718",
+          "source": "object:718",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:51",
+          "sampledAt": 344.05000000001576,
+          "recognizedAt": 389.5333333333077,
+          "sameOutput": false
+        },
+        {
+          "t": 20683,
+          "at": 344.7166666666818,
+          "need": "food",
+          "target": "object:718",
+          "source": "object:718",
+          "firstMotor": "grasp",
+          "ingestion": "ingestion:52",
+          "sampledAt": 347.2000000000129,
+          "recognizedAt": 392.68333333330486,
+          "sameOutput": false
+        },
+        {
+          "t": 21704,
+          "at": 361.733333333333,
+          "need": "food",
+          "target": "object:729",
+          "source": "object:574",
+          "firstMotor": "pull",
+          "ingestion": "ingestion:54",
+          "sampledAt": 364.1833333333308,
+          "recognizedAt": 409.66666666662275,
+          "sameOutput": false
+        }
+      ],
+      "firstFood": {
+        "t": 8984,
+        "at": 149.73333333334463,
+        "need": "food",
+        "target": "object:716",
+        "source": "object:716",
+        "firstMotor": "grasp",
+        "ingestion": "ingestion:11",
+        "sampledAt": 152.95000000001386,
+        "recognizedAt": 198.4333333333834,
+        "sameOutput": false
+      }
+    }
+  ],
+  "authority": false
+}

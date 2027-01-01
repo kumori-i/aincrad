@@ -1,0 +1,23 @@
+import a from 'node:assert/strict';import {observedSampleInquiry as q} from './observed-sample-inquiry.mjs';
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++};
+const s={actor:'a',session:'s',epoch:0,scene:'v'},appearance={shape:'a',color:'b',texture:'c'},cue=JSON.stringify(['a','b','c']);
+const w={...s,peer:'b',sourceTarget:'other',sourceCue:cue,t:100,at:2,provenance:'visible-peer-sample'};
+const e={t:200,at:4,lifecycle:'AWAKE',body:{overall:'settled',thirst:'quenched',hunger:'content',stamina:'fresh',fatigue:'fresh',sleepiness:'alert',sleep:'awake',energy:'waning',pain:'none',thermal:'comfortable'},view:{actor:'a',epoch:0,scene:'v',position:{x:0,y:0},inventory:['x'],objects:[{id:'x',scene:'v',appearance},{id:'base',scene:'v',appearance:{shape:'x',color:'y',texture:'z'}}]},trace:{choices:[{action:{type:'strike',targetId:'base'},score:5},{action:{type:'sample',targetId:'x'},score:4.5}],selected:0,sequence:-1,freeHand:-1}};
+const test=(entry=e,ws=[w],chains=[],samples=[],own=[],exists=false)=>q(s,entry,ws,chains,samples,own,exists);
+eq(test().reason,'eligible');eq(test().authority,false);eq(test().choice.action,{type:'sample',targetId:'x'});
+eq(test(e,[{...w,privatePeerEffect:'relief'}]).observation,w); // projection strips private extra
+eq(test(e,[w],[],[],[],true).reason,'own-only-eligible-or-unknown');
+eq(test({...e,body:{...e.body,thirst:'thirsty'}}).reason,'body-veto');
+eq(test({...e,view:{...e.view,inventory:[]}}).reason,'no-native-held-novel-sample');
+for(const z of [{...w,sourceTarget:'x'},{...w,sourceCue:'other'}])eq(test(e,[z]).reason,'no-native-held-novel-sample');
+for(const z of [{...w,peer:'a'},{...w,t:200},{...w,at:4},{...w,session:'other'},{...w,provenance:'private'}])eq(test(e,[z]).reason,'no-visible-prior-peer-sample');
+eq(test(e,[w],[{...s,recognizedAt:3,outputCue:cue,effect:'discomfort'}]).reason,'no-native-held-novel-sample');
+eq(test(e,[w],[],[{...s,t:120,cue,target:'other'}]).reason,'no-native-held-novel-sample');
+eq(test(e,[w],[],[{...s,t:120,target:'unknown',cue:null}]).reason,'no-native-held-novel-sample');
+eq(test(e,[w],[],[{...s,t:120,target:'x'}]).reason,'unqualified-own-sample-history');
+eq(test(e,[w],[],[],[{...s,at:3,cue:JSON.stringify(['x','y','z']),motor:'strike',effect:'material-detached'}]).reason,'preserve-known-base');
+eq(test({...e,trace:{...e.trace,choices:[e.trace.choices[0],{...e.trace.choices[1],score:3.5}]}}).reason,'no-native-held-novel-sample');
+eq(test({...e,trace:{...e.trace,sequence:1}}).reason,'no-native-held-novel-sample');
+for(const z of [{...w,peer:undefined},{...w,peer:''},{...w,sourceCue:''},{...w,sourceTarget:''}])eq(test(e,[z]).reason,'no-visible-prior-peer-sample');
+for(const z of [{...s,t:120,target:'other',cue:undefined},{...s,t:NaN,target:'other',cue:'d'},{...s,t:120,target:'',cue:'d'}])eq(test(e,[w],[],[z]).reason,'unqualified-own-sample-history');
+console.log(checks+' observed-sample inquiry safeguards passed');

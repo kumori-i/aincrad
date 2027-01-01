@@ -102,3 +102,5 @@ export {createOwnAmbientEffectMemory,AMBIENT_EFFECT_RULES} from './experimental/
 export {assessOwnAmbientPersistence,AMBIENT_PERSISTENCE_RULES} from './experimental/own-ambient-persistence.mjs';
 
 export {bindVisibleCustodyMotor,bindVisibleCustodyMotorWithResolvedIdentity,createTentativeCustodyMotorMemory,CUSTODY_MOTOR_BINDING_RULES} from './experimental/bind-visible-custody-motor.mjs';
+
+export {observedSampleInquiry,OBSERVED_SAMPLE_INQUIRY_RULES} from './experimental/observed-sample-inquiry.mjs';

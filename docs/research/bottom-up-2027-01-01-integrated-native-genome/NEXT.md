@@ -1141,3 +1141,36 @@ sample74210 confounds original gate; correct first later549s. User
 notified. Corrected live 480s pairs and independent 600s fresh seeds
 74211/74212 underway, prior buggy fresh runs stopped unread. Capture
 array prior visibility reconstructed from immutable event timestamps.
+
+## Jan1 15:37 UTC: independent causal personal sampling, 70th module
+Corrected 480s calibration74209 valid first sample Aster, same cue not
+previously sampled; water relief, control initially refused,1.33s
+earlier. 74210 fixed480s null. Independent fresh74211/74212 fixed600s
+matched, 47 exact ordinary prior fields each; both had zero earlier
+own sample attempts. Aster at38.10 chose sample rather than admitted
+paid unsuccessful pull, actual thirst relief, sample6.90s and bodily
+relief10.78s sooner. Mira at37.40 chose new cue sample, sustained
+hunger/energy relief independently verified; control initially refused,
+sample5.17s sooner. Later Mira active food-directed same-cue different
+source at142.72s vs149.73s withheld,18 subsequent same-cue sustained
+chains vs12; causal intervention affected trajectory but later effects
+not independently isolated. Earlier calibrated sites74207/08 repeated
+actual water-relief choice: latter real successful paid inspect control,
+sample2.4s sooner; former refusal, weaker. Hardened portable observed
+sample inquiry selector28 guards and exact independent reports, genome
+70 modules/86 capabilities, no default authority. Full package tests
+underway. 74210 extended900s calibrated late fruit opportunity and
+separate multi-vs-single-vs-withheld1200s same independent sites now
+underway; one first opportunity per distinct actor-scoped unfamiliar
+cue in multi, preserve all existing safety/own-memory vetoes.
+Late calibrated 74210 extension900s verified genuine successful paid
+strike control, Mira personally sampled new cue18.217s sooner and
+sustained hunger/energy easing18.217s earlier, other15 sample attempts
+only other cues. This meets distinct causal observation-directed
+inquiry with real paid alternative (not refused). 74208 paid successful
+inspection comparator2.4s earlier water discovery. Independent two
+sites remain strongest evidence of transfer across habitats.
+Full 70-module/86-capability package test passed, including existing
+exact travel parity. Correction-branch complete source-only replay
+passed. Main unchanged. Multi per-cue experimental runs still in
+progress, no second-gate outcome claimed.

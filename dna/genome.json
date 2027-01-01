@@ -1587,6 +1587,29 @@
       "capabilities": [
         "tentative-custody-motor-binding"
       ]
+    },
+    {
+      "id": "observed-sample-inquiry",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/observed-sample-inquiry.mjs"
+      ],
+      "factory": "observedSampleInquiry",
+      "requires": [
+        "senses",
+        "body",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "maxAgeTicks": 3600,
+        "nearTie": 1.5
+      },
+      "capabilities": [
+        "observed-sample-inquiry"
+      ]
     }
   ],
   "experimentalRuntime": {

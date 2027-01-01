@@ -2049,6 +2049,82 @@ sha256sum -c fresh-sample-run-freeze.sha256
 sha256sum -c corrected-holdout-run-freeze.sha256
 node --check sample-holdout-corrected-run.mjs
 
+# Corrected live calibration and independent sample observation trials.
+sampleHardened="$socialSampling/hardened"
+(cd "$sampleHardened";sha256sum -c freeze.sha256;node test-observed-sample-inquiry.mjs)
+cmp "$sampleHardened/observed-sample-inquiry.mjs" "$repo/dna/experimental/observed-sample-inquiry.mjs"
+cd "$lab/social-sample-choice-v1/fresh"
+for i in 0 1;do for arm in active withheld;do
+ replay node sample-choice-corrected-run.mjs "$i" admission-withheld social-choice-holdout 480 shadow on active shadow physical active "$arm"
+done;done
+old="$lab/social-choice-holdout-v1/fresh"
+replay node audit-sample-choice-corrected.mjs sample-corrected-results.json social-choice-holdout-sample-corrected-active-0.json social-choice-holdout-sample-corrected-withheld-0.json "$old/social-choice-holdout-social-choice-withheld-0.json" social-choice-holdout-sample-corrected-active-1.json social-choice-holdout-sample-corrected-withheld-1.json "$old/social-choice-holdout-social-choice-withheld-1.json"
+replay cmp sample-corrected-results.json "$sampleCorrected/sample-corrected-results.json"
+replay node audit-sample-choice-corrected-final.mjs sample-corrected-final-results.json social-choice-holdout-sample-corrected-active-0.json social-choice-holdout-sample-corrected-withheld-0.json "$old/social-choice-holdout-social-choice-withheld-0.json" social-choice-holdout-sample-corrected-active-1.json social-choice-holdout-sample-corrected-withheld-1.json "$old/social-choice-holdout-social-choice-withheld-1.json"
+replay cmp sample-corrected-final-results.json "$sampleCorrected/sample-corrected-final-results.json"
+
+cd "$lab/social-sample-holdout-v1/fresh"
+cp "$sampleFresh/"{audit-sample-followthrough.mjs,audit-sample-holdout-corrected-final.mjs} .
+for i in 0 1;do for arm in active withheld;do
+ replay node sample-holdout-corrected-run.mjs "$i" admission-withheld sample-holdout 600 shadow on active shadow physical active "$arm"
+done;done
+files=(sample-holdout-sample-corrected-active-0.json sample-holdout-sample-corrected-withheld-0.json sample-holdout-sample-corrected-active-1.json sample-holdout-sample-corrected-withheld-1.json)
+replay node audit-sample-holdout-corrected.mjs sample-holdout-corrected-results.json "${files[@]}"
+replay cmp sample-holdout-corrected-results.json "$sampleFresh/sample-holdout-corrected-results.json"
+replay node audit-sample-holdout-corrected-final.mjs sample-holdout-final-results.json "${files[@]}"
+replay cmp sample-holdout-final-results.json "$sampleFresh/sample-holdout-final-results.json"
+replay node audit-sample-followthrough.mjs sample-holdout-corrected-results.json sample-holdout-followthrough.json "${files[@]}"
+replay cmp sample-holdout-followthrough.json "$sampleFresh/sample-holdout-followthrough.json"
+# Hardened selector exact replay; separately retain frozen live sources.
+mkdir hardened-replay
+cp ./*.mjs hardened-replay/
+cp "$sampleHardened/observed-sample-inquiry.mjs" hardened-replay/
+ln -s ../source hardened-replay/source
+cd hardened-replay
+replay node audit-sample-holdout-corrected.mjs hardened-holdout-results.json "../${files[0]}" "../${files[1]}" "../${files[2]}" "../${files[3]}"
+replay cmp hardened-holdout-results.json ../sample-holdout-corrected-results.json
+base="$lab/social-sample-choice-v1/fresh"
+replay node audit-sample-choice-corrected.mjs hardened-calibration-results.json "$base/social-choice-holdout-sample-corrected-active-0.json" "$base/social-choice-holdout-sample-corrected-withheld-0.json" "$old/social-choice-holdout-social-choice-withheld-0.json" "$base/social-choice-holdout-sample-corrected-active-1.json" "$base/social-choice-holdout-sample-corrected-withheld-1.json" "$old/social-choice-holdout-social-choice-withheld-1.json"
+replay cmp hardened-calibration-results.json "$base/sample-corrected-results.json"
+
+sampleEarlier="$socialSampling/earlier-calibration"
+mkdir -p "$lab/social-sample-earlier-v1/fresh"
+cd "$lab/social-sample-earlier-v1/fresh"
+cp "$base/"*.mjs "$lab/social-choice-v1/fresh/rich-social-holdout-panel.json" .
+cp -aL "$base/source" source
+cp "$sampleEarlier/"*.mjs "$sampleEarlier/"*.sha256 .
+sha256sum -c earlier-sample-run-freeze.sha256
+for i in 0 1;do for arm in active withheld;do
+ replay node sample-earlier-run.mjs "$i" admission-withheld rich-social-holdout 480 shadow on active shadow physical active "$arm"
+done;done
+earlierOld="$lab/social-choice-v1/fresh"
+replay node audit-sample-choice-corrected-final.mjs sample-earlier-final-results.json rich-social-holdout-sample-corrected-active-0.json rich-social-holdout-sample-corrected-withheld-0.json "$earlierOld/rich-social-holdout-social-choice-withheld-0.json" rich-social-holdout-sample-corrected-active-1.json rich-social-holdout-sample-corrected-withheld-1.json "$earlierOld/rich-social-holdout-social-choice-withheld-1.json"
+replay cmp sample-earlier-final-results.json "$sampleEarlier/sample-earlier-final-results.json"
+
+sampleExtended="$socialSampling/extended-calibration"
+mkdir -p "$lab/social-sample-extended-v1/fresh"
+cd "$lab/social-sample-extended-v1/fresh"
+cp "$base/"*.mjs "$base/social-choice-holdout-panel.json" .
+cp -aL "$base/source" source
+cp "$sampleExtended/"*.mjs "$sampleExtended/"*.sha256 .
+sha256sum -c extended-sample-run-freeze.sha256
+node --check sample-extended-run.mjs
+for arm in active withheld;do
+ replay node sample-extended-run.mjs 1 admission-withheld social-choice-holdout 900 shadow on active shadow physical active "$arm"
+done
+replay node audit-sample-extended-final.mjs sample-extended-final-results.json social-choice-holdout-sample-corrected-active-1.json social-choice-holdout-sample-corrected-withheld-1.json "$old/social-choice-holdout-social-choice-withheld-1.json"
+replay cmp sample-extended-final-results.json "$sampleExtended/sample-extended-final-results.json"
+
+sampleMulti="$socialSampling/multi-choice"
+mkdir -p "$lab/social-sample-multi-v1/fresh"
+cd "$lab/social-sample-multi-v1/fresh"
+cp "$lab/social-sample-holdout-v1/fresh/"*.mjs "$lab/social-sample-holdout-v1/fresh/sample-holdout-panel.json" .
+cp -aL "$lab/social-sample-holdout-v1/fresh/source" source
+cp "$sampleMulti/"*.mjs "$sampleMulti/"*.sha256 .
+sha256sum -c multi-sample-run-freeze.sha256
+sha256sum -c multi-audit-freeze.sha256
+node --check sample-multi-run.mjs
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"

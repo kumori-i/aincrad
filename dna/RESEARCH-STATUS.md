@@ -390,3 +390,24 @@ New private tentative custody-motion evidence factory (69th genome
 module,85th capability) uses only observed identity and own calibrated
 movement. Hardened scope/mode/projection guard parity exact; no
 decision authority or independent application demonstrated.
+
+### Jan1 15:32 UTC: visible-sample personal inquiry
+Corrected native sampling history (raw request intentionally opaque;
+use normalized dispatch linked to decision),27 independently
+validated passive novel options across four habitats, not earlier
+106 counts. Independent 74211/12 matched 600s lives: two first
+social-guided actual paid samples, no earlier own sample attempts.
+Aster chose sample rather than admitted paid unsuccessful pull
+(6.90s earlier sample,10.78s earlier actual thirst relief);
+Mira discovered sustained hunger/energy relief (5.17s earlier
+sample, weaker comparison because baseline first inspection refused).
+Optional portable observed-sample inquiry selector, no action authority,
+70th genome module,86th capability. 28 hardened pure guards and exact
+live-audit parity. No general nourishment judgment/social benefit
+inherited or full survival claim.
+Calibrated late 74210 independent personal cue (prior15 samples other
+cues) observed a peer sample then chose native own sample instead of
+successful paid strike on same held item, hunger and energy relief
+18.217 simulated seconds earlier. Earlier 74208 against successful
+paid inspection had 2.4s earlier actual water-relief sample. These
+calibrated repetitions strengthen the real comparator evidence.
