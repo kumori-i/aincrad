@@ -121,3 +121,5 @@ export {createOwnPlannedApproachMemory,PLANNED_APPROACH_RULES} from './experimen
 
 export {createOwnObservedWindowPredictor,OBSERVED_WINDOW_RULES} from './experimental/own-observed-window-predictor.mjs';
 export {createOwnVisibilityContinuityMemory,VISIBILITY_CONTINUITY_RULES} from './experimental/own-visibility-continuity-memory.mjs';
+export {createOwnInterventionInformationMemory,INTERVENTION_INFORMATION_RULES} from './experimental/own-intervention-information.mjs';
+export {createScenePortRegistryFactory,SCENE_PORT_REGISTRY_RULES} from './experimental/scene-port-registry.mjs';

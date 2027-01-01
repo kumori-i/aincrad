@@ -1,0 +1,76 @@
+{
+  "checks": 1080,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74230,
+      "arm": "active",
+      "results": [
+        {
+          "actor": "aster",
+          "horizon": 120,
+          "counts": {
+            "menus": 42,
+            "safeMenus": 24,
+            "alternativeTypes": 181,
+            "attemptedAlternatives": 38,
+            "byReason": {
+              "no-comparable-prior-own-actions": 42,
+              "preserve-native-or-body-priority": 132,
+              "insufficient-comparable-context": 7
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "aster",
+          "horizon": 300,
+          "counts": {
+            "menus": 42,
+            "safeMenus": 24,
+            "alternativeTypes": 181,
+            "attemptedAlternatives": 0,
+            "byReason": {
+              "no-comparable-prior-own-actions": 49,
+              "preserve-native-or-body-priority": 132
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "mira",
+          "horizon": 120,
+          "counts": {
+            "menus": 32,
+            "safeMenus": 20,
+            "alternativeTypes": 115,
+            "attemptedAlternatives": 24,
+            "byReason": {
+              "no-comparable-prior-own-actions": 29,
+              "preserve-native-or-body-priority": 77,
+              "insufficient-comparable-context": 8,
+              "no-own-information-time-dominance": 1
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "mira",
+          "horizon": 300,
+          "counts": {
+            "menus": 32,
+            "safeMenus": 20,
+            "alternativeTypes": 115,
+            "attemptedAlternatives": 0,
+            "byReason": {
+              "no-comparable-prior-own-actions": 38,
+              "preserve-native-or-body-priority": 77
+            }
+          },
+          "opportunities": []
+        }
+      ]
+    }
+  ]
+}

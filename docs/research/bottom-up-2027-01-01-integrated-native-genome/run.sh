@@ -3133,7 +3133,125 @@ for i in 0 1;do
  replay node --max-old-space-size=4096 audit-pause-holdout-followthrough.mjs "pause-holdout-followthrough-$i.json" "learned-pause-holdout-result-$i.json" "observation-pause-holdout-learned-pause-active-$i.json" "observation-pause-holdout-learned-pause-withheld-$i.json" "observation-pause-holdout-learned-pause-general-only-$i.json"
  compareArchive "pause-holdout-followthrough-$i.json" "$pauseFollow/pause-holdout-followthrough-$i.json"
 done
-# INTERVENTION_INFORMATION_REPLAY
+# Own completed intervention information, independent private assembly,
+# actual positive/negative acquisition, numerical appraisal and null rank test.
+intInfo="$learnedPauseLive/intervention-information"
+intNative="$intInfo/native-live"
+intBase="$lab/intervention-information-live-v1/fresh"
+intCal="$lab/intervention-pause-calibration-v1/fresh"
+intAssembly="$lab/observer-genome-assembly-v1/fresh"
+intSurprise="$lab/intervention-surprise-live-v1/fresh"
+intPositive="$lab/intervention-positive-holdout-v1/fresh"
+intChoice="$lab/learned-intervention-choice-v1/fresh"
+intStage(){
+ local dst="$1" src="$2"
+ mkdir -p "$dst";cd "$dst"
+ cp "$src/"*.mjs "$src/"*panel.json .
+ cp -aL "$src/source" source
+}
+intOverlay(){
+ local archive="$1"
+ cp "$archive/"*.mjs "$archive/"*freeze.sha256 "$archive/PROTOCOL.md" .
+ (cd "$archive";for checksum in *freeze.sha256;do sha256sum -c "$checksum";done)
+}
+intStage "$intBase" "$lab/observation-pause-holdout-v1/baseline"
+intOverlay "$intInfo"
+intOverlay "$intNative"
+node test-own-intervention-information.mjs
+node test-native-intervention-information-port.mjs
+node --check intervention-information-live-run.mjs
+for i in 0 1;do
+ replay node --max-old-space-size=4096 intervention-information-live-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-own-intervention-information.mjs "holdout-intervention-replay-$i.json" "$lab/observation-pause-holdout-v1/baseline/observation-pause-holdout-dual-observed-window-live-$i.json"
+ compareArchive "holdout-intervention-replay-$i.json" "$intInfo/holdout-intervention-replay-$i.json"
+ replay node --max-old-space-size=4096 audit-intervention-information-live.mjs "holdout-intervention-live-result-$i.json" "observation-pause-holdout-intervention-information-live-$i.json" "$lab/observation-pause-holdout-v1/baseline/observation-pause-holdout-dual-observed-window-live-$i.json" "holdout-intervention-replay-$i.json"
+ compareArchive "holdout-intervention-live-result-$i.json" "$intNative/holdout-intervention-live-result-$i.json"
+done
+intOverlay "$intInfo/comparison"
+node test-compare-own-intervention-information.mjs
+intOverlay "$intInfo/appraisal"
+intOverlay "$intInfo/blend"
+intOverlay "$intInfo/physical-priority"
+for i in 0 1;do
+ d="observation-pause-holdout-intervention-information-live-$i.json";p="holdout-intervention-live-result-$i.json"
+ replay node --max-old-space-size=4096 audit-own-intervention-comparison.mjs "holdout-comparison-$i.json" "$d" "$p"
+ compareArchive "holdout-comparison-$i.json" "$intInfo/comparison/holdout-comparison-$i.json"
+ replay node --max-old-space-size=4096 audit-intervention-information-surprise.mjs "holdout-surprise-$i.json" "$d" "$p"
+ compareArchive "holdout-surprise-$i.json" "$intInfo/appraisal/holdout-surprise-$i.json"
+ replay node --max-old-space-size=4096 audit-intervention-information-surprise-short.mjs "holdout-surprise-short-$i.json" "$d" "$p"
+ compareArchive "holdout-surprise-short-$i.json" "$intInfo/appraisal/holdout-surprise-short-$i.json"
+ replay node --max-old-space-size=4096 audit-own-intervention-blend.mjs "holdout-blend-$i.json" "$d" "$p"
+ compareArchive "holdout-blend-$i.json" "$intInfo/blend/holdout-blend-$i.json"
+done
+replay node --max-old-space-size=4096 audit-intervention-physical-priority.mjs physical-priority-0.json observation-pause-holdout-intervention-information-live-0.json holdout-comparison-0.json
+compareArchive physical-priority-0.json "$intInfo/physical-priority/physical-priority-0.json"
+
+intStage "$intCal" "$lab/learned-pause-live-v1/fresh"
+intOverlay "$intInfo"
+intOverlay "$intNative"
+intOverlay "$intInfo/calibration"
+node --check intervention-pause-calibration-run.mjs
+replay node --max-old-space-size=4096 intervention-pause-calibration-run.mjs 1 admission-active peer-inquiry-holdout 420 shadow on active shadow physical active withheld multi active withheld active
+replay node --max-old-space-size=4096 audit-own-intervention-information.mjs calibration-intervention-replay.json "$lab/learned-pause-live-v1/fresh/peer-inquiry-holdout-learned-pause-active-1.json"
+compareArchive calibration-intervention-replay.json "$intInfo/calibration/calibration-intervention-replay.json"
+replay node --max-old-space-size=4096 audit-intervention-pause-calibration-live.mjs calibration-intervention-live-result.json peer-inquiry-holdout-intervention-pause-calibration-active-1.json "$lab/learned-pause-live-v1/fresh/peer-inquiry-holdout-learned-pause-active-1.json" calibration-intervention-replay.json
+compareArchive calibration-intervention-live-result.json "$intInfo/calibration/calibration-intervention-live-result.json"
+replay node --max-old-space-size=4096 audit-own-pause-intervention-acquisition.mjs pause-intervention-acquisition-result.json peer-inquiry-holdout-intervention-pause-calibration-active-1.json "$learnedPauseLive/learned-pause-live-result.json" calibration-intervention-live-result.json
+compareArchive pause-intervention-acquisition-result.json "$intInfo/calibration/pause-intervention-acquisition-result.json"
+
+intOverlay "$intInfo/comparison"
+intOverlay "$intInfo/appraisal"
+intOverlay "$intInfo/blend"
+replay node --max-old-space-size=4096 audit-own-intervention-comparison.mjs calibration-intervention-comparison.json peer-inquiry-holdout-intervention-pause-calibration-active-1.json calibration-intervention-live-result.json
+compareArchive calibration-intervention-comparison.json "$intInfo/comparison/calibration-intervention-comparison.json"
+replay node --max-old-space-size=4096 audit-intervention-information-surprise-short.mjs calibration-surprise-short.json peer-inquiry-holdout-intervention-pause-calibration-active-1.json calibration-intervention-live-result.json
+compareArchive calibration-surprise-short.json "$intInfo/appraisal/calibration-surprise-short.json"
+replay node --max-old-space-size=4096 audit-own-intervention-blend.mjs calibration-blend.json peer-inquiry-holdout-intervention-pause-calibration-active-1.json calibration-intervention-live-result.json
+compareArchive calibration-blend.json "$intInfo/blend/calibration-blend.json"
+
+intStage "$intAssembly" "$intBase"
+intOverlay "$intInfo/assembly"
+node test-scene-port-registry.mjs
+node test-observer-window-developmental-lifecycle.mjs
+node --check observer-genome-assembly-run.mjs
+for i in 0 1;do
+ replay node --max-old-space-size=4096 observer-genome-assembly-run.mjs "$i" admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld
+ replay node --max-old-space-size=4096 audit-observer-genome-assembly.mjs "assembly-proof-$i.json" "observation-pause-holdout-observer-genome-assembly-$i.json" "$intBase/observation-pause-holdout-intervention-information-live-$i.json"
+ compareArchive "assembly-proof-$i.json" "$intInfo/assembly/assembly-proof-$i.json"
+done
+intStage "$intSurprise" "$intCal"
+intOverlay "$intInfo/surprise-live"
+node --check information-surprise-live-run.mjs
+replay node --max-old-space-size=4096 information-surprise-live-run.mjs 1 admission-active peer-inquiry-holdout 420 shadow on active shadow physical active withheld multi active withheld active
+replay node --max-old-space-size=4096 audit-information-surprise-live.mjs calibration-live-surprise-proof.json peer-inquiry-holdout-information-surprise-live-active-1.json "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intCal/calibration-surprise-short.json"
+compareArchive calibration-live-surprise-proof.json "$intInfo/surprise-live/calibration-live-surprise-proof.json"
+
+intStage "$intPositive" "$lab/observation-pause-holdout-v1/active"
+intOverlay "$intInfo"
+intOverlay "$intNative"
+intOverlay "$intInfo/calibration"
+intOverlay "$intInfo/positive-holdout"
+node --check intervention-pause-holdout-run.mjs
+replay node --max-old-space-size=4096 intervention-pause-holdout-run.mjs 0 admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld active
+replay node --max-old-space-size=4096 audit-own-intervention-information.mjs pause-holdout-intervention-replay.json "$lab/observation-pause-holdout-v1/active/observation-pause-holdout-learned-pause-active-0.json"
+compareArchive pause-holdout-intervention-replay.json "$intInfo/positive-holdout/pause-holdout-intervention-replay.json"
+replay node --max-old-space-size=4096 audit-intervention-pause-calibration-live.mjs pause-holdout-intervention-live-proof.json observation-pause-holdout-intervention-pause-holdout-active-0.json "$lab/observation-pause-holdout-v1/active/observation-pause-holdout-learned-pause-active-0.json" pause-holdout-intervention-replay.json
+compareArchive pause-holdout-intervention-live-proof.json "$intInfo/positive-holdout/pause-holdout-intervention-live-proof.json"
+replay node --max-old-space-size=4096 audit-own-pause-holdout-acquisition.mjs pause-holdout-acquisition-proof.json observation-pause-holdout-intervention-pause-holdout-active-0.json "$lab/observation-pause-holdout-v1/active/learned-pause-holdout-result-0.json" pause-holdout-intervention-live-proof.json
+compareArchive pause-holdout-acquisition-proof.json "$intInfo/positive-holdout/pause-holdout-acquisition-proof.json"
+
+intStage "$intChoice" "$intBase"
+intOverlay "$intInfo/learned-choice"
+cp "$intInfo/learned-choice/learned-intervention-choice-native.patch" .
+(cd source;patch -p1 < ../learned-intervention-choice-native.patch)
+node test-choose-learned-intervention-alternative.mjs
+node --check source/src/discovery.js
+node --check learned-intervention-choice-run.mjs
+for arm in active withheld no-action-history;do
+ replay node --max-old-space-size=4096 learned-intervention-choice-run.mjs 0 admission-active observation-pause-holdout 360 shadow on active shadow physical active withheld multi active withheld "$arm"
+done
+replay node --max-old-space-size=4096 audit-learned-intervention-choice.mjs learned-intervention-choice-proof.json observation-pause-holdout-learned-intervention-choice-active-0.json observation-pause-holdout-learned-intervention-choice-withheld-0.json observation-pause-holdout-learned-intervention-choice-no-action-history-0.json "$intBase/observation-pause-holdout-intervention-information-live-0.json"
+compareArchive learned-intervention-choice-proof.json "$intInfo/learned-choice/learned-intervention-choice-proof.json"
 
 
 peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"

@@ -1,0 +1,66 @@
+{
+  "checks": 168,
+  "seed": 74230,
+  "authority": false,
+  "ordinaryFields": 64,
+  "ordinaryHash": "fd9c51a92b287756964af85bc539261fd90fae340bd97261b684138f64af3bab",
+  "identicalPriorMemories": true,
+  "arms": [
+    {
+      "actor": "mira",
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "counts": {
+        "complete": 18,
+        "abstain": 10,
+        "events": 8,
+        "witnessedEvents": 0,
+        "noneWitnessedEvents": 8
+      },
+      "eventHash": "5f5a226d8899a0ceb61699d910304b92b34e5fff27a77e61483e5edaed3c952f",
+      "queryHash": "d127755b09eb655c6b991bcd51d660f4a997e6f955dd069c17325322451b1593",
+      "final": {
+        "deduplicatedIdentities": 8,
+        "lastAt": 391
+      },
+      "lastSignal": {
+        "predictionSurprise": 0.19045531887607808,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0,
+        "bodilyConcern": 0
+      }
+    },
+    {
+      "actor": "aster",
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "counts": {
+        "complete": 17,
+        "abstain": 11,
+        "events": 6,
+        "witnessedEvents": 0,
+        "noneWitnessedEvents": 6
+      },
+      "eventHash": "75f7dcedbcb4becae5125aad239a40318bdf602141035b96d2bfbe07a7670b11",
+      "queryHash": "406f3a6cf9a58ca05df2db63ea0a0efbbf37633877839b17109a683ae47eb31e",
+      "final": {
+        "deduplicatedIdentities": 6,
+        "lastAt": 395.6333333333333
+      },
+      "lastSignal": {
+        "predictionSurprise": 0.2056686250307424,
+        "controlDiscrepancy": 0,
+        "bodilyRelief": 0,
+        "bodilyConcern": 0
+      }
+    }
+  ]
+}

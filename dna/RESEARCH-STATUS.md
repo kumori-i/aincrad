@@ -621,3 +621,23 @@ Remaining-life witness count lower and no body efficiency claim.
 74232 no gate/full parity. 9847 matched checks and19 followthrough
 checks. Independent actual wait now offers a positive own action-
 specific exposure in a separate fresh life, next verify memory.
+
+### Jan1 22:25 UTC: 79-module private completed-intervention information genome
+Two independently generated 900s ordinary lives confirm 62 whole ordinary
+fields, earlier sensory history and live own-intervention records exactly.
+143 completed short windows, four witnessed; five completed long windows,
+no supported prospective comparison. These sparse action forecasts do not
+beat a constant no-witness prediction. Declarative per-individual scene
+assembly reproduces all three private memory streams. Actual calibrated
+information-surprise signal reproduces 64 ordinary fields unchanged (14
+numerical pulses about missed events, no subjective emotion or action effect).
+Optional genome only; no changes to default behavior.
+
+The independent actual positive wait rerun also confirmed that an agent
+starts without wait knowledge and retains a verified personally witnessed
+change only after own paid completion: next query tentative general 2/3
+(one trial), rather than the separate calibration life with no observed
+change (1/3). No context support. A real separate short-window decision
+intervention changed pull to strike and took .969s less, but both controls
+and active witnessed no new peer change; no validated information or skill
+benefit. Preserve null, no policy promotion.

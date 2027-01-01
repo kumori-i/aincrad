@@ -1,0 +1,231 @@
+{
+  "checks": 2430,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74231,
+      "arm": "ordinary-baseline",
+      "results": [
+        {
+          "actor": "aster",
+          "horizon": 120,
+          "counts": {
+            "menus": 82,
+            "safeMenus": 50,
+            "alternativeTypes": 315,
+            "attemptedAlternatives": 77,
+            "byReason": {
+              "preserve-native-or-body-priority": 223,
+              "no-comparable-prior-own-actions": 63,
+              "insufficient-comparable-context": 16,
+              "candidate-own-information-dominance": 4,
+              "no-own-information-time-dominance": 9
+            }
+          },
+          "opportunities": [
+            {
+              "actor": "aster",
+              "t": 12670,
+              "horizon": 120,
+              "baseAction": {
+                "type": "pull",
+                "targetId": "object:730"
+              },
+              "candidateAction": {
+                "type": "strike",
+                "targetId": "object:724"
+              },
+              "z": {
+                "reason": "candidate-own-information-dominance",
+                "authority": false,
+                "level": "coarse",
+                "base": {
+                  "action": "pull",
+                  "estimatedWitness": {
+                    "p": 0.15,
+                    "count": 2
+                  },
+                  "meanElapsedSeconds": 4.814590332029546
+                },
+                "candidate": {
+                  "action": "strike",
+                  "estimatedWitness": {
+                    "p": 0.24000000000000005,
+                    "count": 2
+                  },
+                  "meanElapsedSeconds": 3.818407216731927
+                },
+                "nativeGap": 0.10627504764124751,
+                "uncertain": true
+              },
+              "incumbentWitness": false,
+              "authority": false
+            },
+            {
+              "actor": "aster",
+              "t": 13972,
+              "horizon": 120,
+              "baseAction": {
+                "type": "pull",
+                "targetId": "object:733"
+              },
+              "candidateAction": {
+                "type": "strike",
+                "targetId": "object:734"
+              },
+              "z": {
+                "reason": "candidate-own-information-dominance",
+                "authority": false,
+                "level": "coarse",
+                "base": {
+                  "action": "pull",
+                  "estimatedWitness": {
+                    "p": 0.125,
+                    "count": 3
+                  },
+                  "meanElapsedSeconds": 4.752132618005769
+                },
+                "candidate": {
+                  "action": "strike",
+                  "estimatedWitness": {
+                    "p": 0.3,
+                    "count": 2
+                  },
+                  "meanElapsedSeconds": 3.7709181468144544
+                },
+                "nativeGap": 0.06312321592122316,
+                "uncertain": true
+              },
+              "incumbentWitness": false,
+              "authority": false
+            },
+            {
+              "actor": "aster",
+              "t": 14492,
+              "horizon": 120,
+              "baseAction": {
+                "type": "pull",
+                "targetId": "object:615"
+              },
+              "candidateAction": {
+                "type": "strike",
+                "targetId": "object:728"
+              },
+              "z": {
+                "reason": "candidate-own-information-dominance",
+                "authority": false,
+                "level": "coarse",
+                "base": {
+                  "action": "pull",
+                  "estimatedWitness": {
+                    "p": 0.10714285714285714,
+                    "count": 4
+                  },
+                  "meanElapsedSeconds": 4.710494141989918
+                },
+                "candidate": {
+                  "action": "strike",
+                  "estimatedWitness": {
+                    "p": 0.3,
+                    "count": 2
+                  },
+                  "meanElapsedSeconds": 3.7709181468144544
+                },
+                "nativeGap": 1.215596841648221,
+                "uncertain": true
+              },
+              "incumbentWitness": null,
+              "authority": false
+            },
+            {
+              "actor": "aster",
+              "t": 14531,
+              "horizon": 120,
+              "baseAction": {
+                "type": "pull",
+                "targetId": "object:728"
+              },
+              "candidateAction": {
+                "type": "strike",
+                "targetId": "object:728"
+              },
+              "z": {
+                "reason": "candidate-own-information-dominance",
+                "authority": false,
+                "level": "coarse",
+                "base": {
+                  "action": "pull",
+                  "estimatedWitness": {
+                    "p": 0.10714285714285714,
+                    "count": 4
+                  },
+                  "meanElapsedSeconds": 4.710494141989918
+                },
+                "candidate": {
+                  "action": "strike",
+                  "estimatedWitness": {
+                    "p": 0.3,
+                    "count": 2
+                  },
+                  "meanElapsedSeconds": 3.7709181468144544
+                },
+                "nativeGap": 1.128709270618856,
+                "uncertain": true
+              },
+              "incumbentWitness": false,
+              "authority": false
+            }
+          ]
+        },
+        {
+          "actor": "aster",
+          "horizon": 300,
+          "counts": {
+            "menus": 82,
+            "safeMenus": 50,
+            "alternativeTypes": 315,
+            "attemptedAlternatives": 0,
+            "byReason": {
+              "preserve-native-or-body-priority": 223,
+              "no-comparable-prior-own-actions": 92
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "mira",
+          "horizon": 120,
+          "counts": {
+            "menus": 92,
+            "safeMenus": 54,
+            "alternativeTypes": 326,
+            "attemptedAlternatives": 91,
+            "byReason": {
+              "preserve-native-or-body-priority": 269,
+              "no-comparable-prior-own-actions": 42,
+              "insufficient-comparable-context": 8,
+              "no-own-information-time-dominance": 7
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "mira",
+          "horizon": 300,
+          "counts": {
+            "menus": 92,
+            "safeMenus": 54,
+            "alternativeTypes": 326,
+            "attemptedAlternatives": 0,
+            "byReason": {
+              "preserve-native-or-body-priority": 269,
+              "no-comparable-prior-own-actions": 57
+            }
+          },
+          "opportunities": []
+        }
+      ]
+    }
+  ]
+}

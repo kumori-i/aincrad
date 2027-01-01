@@ -1,0 +1,113 @@
+{
+  "checks": 14,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74231,
+      "arm": "ordinary-baseline",
+      "records": [
+        {
+          "actor": "aster",
+          "t": 12670,
+          "horizon": 120,
+          "baseAction": {
+            "type": "pull",
+            "targetId": "object:730"
+          },
+          "candidateAction": {
+            "type": "strike",
+            "targetId": "object:724"
+          },
+          "base": {
+            "known": false,
+            "appearance": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "positive": []
+          },
+          "candidate": {
+            "known": false,
+            "appearance": "[\"round\",\"red-green\",\"smooth\"]",
+            "positive": []
+          },
+          "reason": "no-earlier-physical-effect-support",
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 13972,
+          "horizon": 120,
+          "baseAction": {
+            "type": "pull",
+            "targetId": "object:733"
+          },
+          "candidateAction": {
+            "type": "strike",
+            "targetId": "object:734"
+          },
+          "base": {
+            "known": false,
+            "appearance": "[\"round\",\"red-green\",\"smooth\"]",
+            "positive": []
+          },
+          "candidate": {
+            "known": false,
+            "appearance": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "positive": []
+          },
+          "reason": "no-earlier-physical-effect-support",
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 14492,
+          "horizon": 120,
+          "baseAction": {
+            "type": "pull",
+            "targetId": "object:615"
+          },
+          "candidateAction": {
+            "type": "strike",
+            "targetId": "object:728"
+          },
+          "base": {
+            "known": false,
+            "appearance": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+            "positive": []
+          },
+          "candidate": {
+            "known": false,
+            "appearance": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "positive": []
+          },
+          "reason": "no-earlier-physical-effect-support",
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "t": 14531,
+          "horizon": 120,
+          "baseAction": {
+            "type": "pull",
+            "targetId": "object:728"
+          },
+          "candidateAction": {
+            "type": "strike",
+            "targetId": "object:728"
+          },
+          "base": {
+            "known": false,
+            "appearance": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "positive": []
+          },
+          "candidate": {
+            "known": false,
+            "appearance": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "positive": []
+          },
+          "reason": "no-earlier-physical-effect-support",
+          "authority": false
+        }
+      ]
+    }
+  ]
+}

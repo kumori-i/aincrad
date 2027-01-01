@@ -1,0 +1,76 @@
+{
+  "checks": 1152,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74232,
+      "arm": "ordinary-baseline",
+      "results": [
+        {
+          "actor": "aster",
+          "horizon": 120,
+          "counts": {
+            "menus": 36,
+            "safeMenus": 20,
+            "alternativeTypes": 105,
+            "attemptedAlternatives": 16,
+            "byReason": {
+              "preserve-native-or-body-priority": 83,
+              "no-comparable-prior-own-actions": 16,
+              "insufficient-comparable-context": 6
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "aster",
+          "horizon": 300,
+          "counts": {
+            "menus": 36,
+            "safeMenus": 20,
+            "alternativeTypes": 105,
+            "attemptedAlternatives": 0,
+            "byReason": {
+              "preserve-native-or-body-priority": 83,
+              "no-comparable-prior-own-actions": 22
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "mira",
+          "horizon": 120,
+          "counts": {
+            "menus": 52,
+            "safeMenus": 34,
+            "alternativeTypes": 179,
+            "attemptedAlternatives": 55,
+            "byReason": {
+              "preserve-native-or-body-priority": 117,
+              "no-comparable-prior-own-actions": 43,
+              "insufficient-comparable-context": 18,
+              "no-own-information-time-dominance": 1
+            }
+          },
+          "opportunities": []
+        },
+        {
+          "actor": "mira",
+          "horizon": 300,
+          "counts": {
+            "menus": 52,
+            "safeMenus": 34,
+            "alternativeTypes": 179,
+            "attemptedAlternatives": 0,
+            "byReason": {
+              "preserve-native-or-body-priority": 117,
+              "no-comparable-prior-own-actions": 62
+            }
+          },
+          "opportunities": []
+        }
+      ]
+    }
+  ]
+}

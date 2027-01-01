@@ -1,0 +1,73 @@
+{
+  "checks": 6,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74232,
+      "arm": "ordinary-baseline",
+      "scopes": [
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "evaluated": 0,
+          "witnesses": 0,
+          "errors": {
+            "actionGeneral": 0,
+            "actionCoarse": 0,
+            "passiveGeneral": 0,
+            "passiveCoarse": 0,
+            "blendGeneral": 0,
+            "blendCoarse": 0,
+            "noWitness": 0
+          },
+          "brier": {
+            "actionGeneral": null,
+            "actionCoarse": null,
+            "passiveGeneral": null,
+            "passiveCoarse": null,
+            "blendGeneral": null,
+            "blendCoarse": null,
+            "noWitness": null
+          },
+          "examples": []
+        },
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "evaluated": 0,
+          "witnesses": 0,
+          "errors": {
+            "actionGeneral": 0,
+            "actionCoarse": 0,
+            "passiveGeneral": 0,
+            "passiveCoarse": 0,
+            "blendGeneral": 0,
+            "blendCoarse": 0,
+            "noWitness": 0
+          },
+          "brier": {
+            "actionGeneral": null,
+            "actionCoarse": null,
+            "passiveGeneral": null,
+            "passiveCoarse": null,
+            "blendGeneral": null,
+            "blendCoarse": null,
+            "noWitness": null
+          },
+          "examples": []
+        }
+      ]
+    }
+  ]
+}

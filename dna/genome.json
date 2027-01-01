@@ -1796,6 +1796,29 @@
         "own-visibility-continuity-memory",
         "own-observed-window-predictor"
       ]
+    },
+    {
+      "id": "own-intervention-information",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-intervention-information.mjs",
+        "dna/experimental/scene-port-registry.mjs"
+      ],
+      "factory": "createOwnInterventionInformationMemory",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "actionLimit": 32,
+        "historyLimit": 64
+      },
+      "capabilities": [
+        "own-completed-intervention-information",
+        "private-scene-module-assembly"
+      ]
     }
   ],
   "experimentalRuntime": {
@@ -1818,7 +1841,20 @@
       "entry": "dna/experimental/modular-developmental-genome.mjs",
       "factory": "createModularDevelopmentalGenome",
       "defaultEnabled": false,
-      "hostContract": "trusted named factories, explicit dependencies, per-individual scope, read-only own outcome predictor, closable private modules"
+      "hostContract": "trusted named factories, explicit dependencies, per-individual scope, read-only own outcome predictor, closable private modules",
+      "sceneRegistry": {
+        "factory": "createScenePortRegistryFactory",
+        "parameters": {
+          "sceneLimit": 16
+        },
+        "defaultEnabled": false,
+        "scope": [
+          "actor",
+          "session",
+          "epoch",
+          "scene"
+        ]
+      }
     },
     "integratedNativeEvidence": {
       "path": "docs/research/bottom-up-2027-01-01-integrated-native-genome/RESULT.md",

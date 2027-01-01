@@ -1,0 +1,15 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';import {createFunctionalAppraisal} from './functional-appraisal.mjs';
+const [d,original,offline]=process.argv.slice(3,6).map(f=>JSON.parse(fs.readFileSync(f)));let checks=0;const eq=(x,y,k)=>{a.deepEqual(x,y,k);checks++},ok=x=>{a.ok(x);checks++},same=(x,y)=>JSON.stringify(x)===JSON.stringify(y),hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+eq(d.site,original.site);eq(d.pauseArm,original.pauseArm);eq(d.plannedSeconds,420);eq(d.proofDiagnostics.length,0);
+const fields=['decisions','rows','frames','menus','forecasts','contacts','bodySamples','chainReceipts','agencyOnsets','agencyOffers','accepted','socialPredictions','archiveForecasts','radialFull','radialPrefix','expressionObservations','expressionCalibrations','waterFeedback','waterEndpoints','menuBodies','stateHypotheses','admissionAccepted','motionReceipts','hypotheses','proposals','looseRecords','looseQueries','chainQueries','chainEnded','intentionEvents','agencyEnded','radialLearned','expressionWitnesses','metabolicReceipts','digestiveTransfers','authenticBodyFeedback','capacityOffers','preparedOffers','preparedEvents','recessFrames','recessTransitions','recessForecasts','noChangeObservations','bindingReports','contrastObservations','contrastCalibrations','goalSnapshots','sampleQueries','needQueries','locationFrames','noveltyQueries','noveltyDecisions','ownSelectionRecords','spatialQueries','spatialRoutes','jointChoices','peerAppearanceObserved','peerAppearanceSelections','appraisalEvents','peerRouteQueries','peerRouteCounts','moves','pauseAssessments','pauseChoices'];
+const digests={};for(const f of fields){eq(d[f],original[f],f);digests[f]=hash(d[f]);}
+eq(d.visibilityLive,original.visibilityLive);eq(d.observedChangeLive,original.observedChangeLive);
+eq(d.interventionLive.map(({informationSurprise,...x})=>x),original.interventionLive);
+const o=offline.out.find(x=>x.seed===d.site.ecologySeed&&x.arm===d.pauseArm);ok(o);const arms=[];
+for(const x of d.interventionLive){const y=o.scopes.find(k=>same(k.scope,x.scope));ok(y);const ss=x.informationSurprise;eq(ss.horizon,120);eq(ss.events,y.events);eq(ss.stats,y.final);
+ let permit=null;const app=createFunctionalAppraisal(x.scope,(_,z)=>permit===z?z:null);let i=0;
+ for(const q of ss.queries){while(i<ss.events.length&&ss.events[i].appraisal.at<q.t/60){const e=ss.events[i++],r=e.appraisal;const evidence={...x.scope,channel:r.channel,identity:r.identity,at:r.at,strength:r.strength};permit=evidence;eq(app.receive(evidence),r);permit=null;}eq(app.inspect(q.t/60),q.value);}
+ arms.push({actor:x.scope.actor,scope:x.scope,counts:y.counts,eventHash:hash(ss.events),queryHash:hash(ss.queries),final:ss.stats,lastSignal:ss.queries.at(-1)?.value??null});
+}
+const result={checks,seed:d.site.ecologySeed,authority:false,ordinaryFields:fields.length,ordinaryHash:hash(digests),identicalPriorMemories:true,arms};
+fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

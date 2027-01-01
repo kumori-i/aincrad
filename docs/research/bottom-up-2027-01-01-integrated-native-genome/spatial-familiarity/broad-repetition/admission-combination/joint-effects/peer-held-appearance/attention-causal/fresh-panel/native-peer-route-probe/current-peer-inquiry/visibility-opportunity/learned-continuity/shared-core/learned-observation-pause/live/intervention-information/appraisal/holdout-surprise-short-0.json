@@ -1,0 +1,2082 @@
+{
+  "checks": 795,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74231,
+      "arm": "ordinary-baseline",
+      "scopes": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "counts": {
+            "complete": 46,
+            "abstain": 10,
+            "events": 36,
+            "witnessedEvents": 1,
+            "noneWitnessedEvents": 35
+          },
+          "events": [
+            {
+              "decisionTick": 4096,
+              "recognizedTick": 4384,
+              "action": "pull",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":24}",
+                "at": 73.06666666666666,
+                "before": {
+                  "predictionSurprise": 0,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.125,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 4424,
+              "recognizedTick": 4626,
+              "action": "sample",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":25}",
+                "at": 77.1,
+                "before": {
+                  "predictionSurprise": 0.10869318056747461,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2201065329965403,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 4804,
+              "recognizedTick": 5034,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.5,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":27}",
+                "at": 83.9,
+                "before": {
+                  "predictionSurprise": 0.17389325407828632,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.38041994055871475,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.5
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 5074,
+              "recognizedTick": 5356,
+              "action": "pull",
+              "earlierCount": 3,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":28}",
+                "at": 89.26666666666667,
+                "before": {
+                  "predictionSurprise": 0.3158543709135152,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.38426893382216365,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 5396,
+              "recognizedTick": 5543,
+              "action": "grasp",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":29}",
+                "at": 92.38333333333334,
+                "before": {
+                  "predictionSurprise": 0.34492507527024047,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.42680944086146044,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 6152,
+              "recognizedTick": 6299,
+              "action": "grasp",
+              "earlierCount": 3,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":33}",
+                "at": 104.98333333333333,
+                "before": {
+                  "predictionSurprise": 0.27579419452005693,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3482147750680512,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 6339,
+              "recognizedTick": 6536,
+              "action": "sample",
+              "earlierCount": 2,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":34}",
+                "at": 108.93333333333334,
+                "before": {
+                  "predictionSurprise": 0.3036643230938647,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3732978907844782,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 6576,
+              "recognizedTick": 6801,
+              "action": "strike",
+              "earlierCount": 3,
+              "predictedWitness": 0.4,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":35}",
+                "at": 113.35,
+                "before": {
+                  "predictionSurprise": 0.3203155915350937,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.45625247322807494,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.4
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 9327,
+              "recognizedTick": 9468,
+              "action": "grasp",
+              "earlierCount": 4,
+              "predictedWitness": 0.16666666666666666,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":52}",
+                "at": 157.8,
+                "before": {
+                  "predictionSurprise": 0.0977610970139444,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.17294767226278235,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.16666666666666663
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 10207,
+              "recognizedTick": 10424,
+              "action": "strike",
+              "earlierCount": 4,
+              "predictedWitness": 0.3333333333333333,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":57}",
+                "at": 173.73333333333332,
+                "before": {
+                  "predictionSurprise": 0.09956212512379244,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.249635104269827,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.33333333333333326
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 12670,
+              "recognizedTick": 12941,
+              "action": "pull",
+              "earlierCount": 2,
+              "predictedWitness": 0.15,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":71}",
+                "at": 215.68333333333334,
+                "before": {
+                  "predictionSurprise": 0.05833043845208558,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.12895565556817917,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.15000000000000002
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 12980,
+              "recognizedTick": 13193,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.32,
+              "witnessed": true,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":72}",
+                "at": 219.88333333333333,
+                "before": {
+                  "predictionSurprise": 0.11148696542640435,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.41358139718142684,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.6799999999999999
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 13354,
+              "recognizedTick": 13515,
+              "action": "sample",
+              "earlierCount": 3,
+              "predictedWitness": 0.16666666666666666,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":74}",
+                "at": 225.25,
+                "before": {
+                  "predictionSurprise": 0.34338760433119375,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.39810530397026095,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.16666666666666663
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 13792,
+              "recognizedTick": 13933,
+              "action": "grasp",
+              "earlierCount": 2,
+              "predictedWitness": 0.12000000000000002,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":79}",
+                "at": 232.21666666666667,
+                "before": {
+                  "predictionSurprise": 0.31270813680050985,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.35394564859247923,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.12
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 13972,
+              "recognizedTick": 14243,
+              "action": "pull",
+              "earlierCount": 3,
+              "predictedWitness": 0.125,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":80}",
+                "at": 237.38333333333333,
+                "before": {
+                  "predictionSurprise": 0.2959173950654997,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.33992255787390596,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.125
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 14531,
+              "recognizedTick": 14802,
+              "action": "pull",
+              "earlierCount": 4,
+              "predictedWitness": 0.10714285714285714,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":84}",
+                "at": 246.7,
+                "before": {
+                  "predictionSurprise": 0.24612185506861897,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.28650818426137153,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.1071428571428571
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 16161,
+              "recognizedTick": 16370,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.3,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":93}",
+                "at": 272.8333333333333,
+                "before": {
+                  "predictionSurprise": 0.11582202969087335,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.24844872523724237,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.30000000000000004
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 16518,
+              "recognizedTick": 16784,
+              "action": "pull",
+              "earlierCount": 5,
+              "predictedWitness": 0.09375,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":95}",
+                "at": 279.73333333333335,
+                "before": {
+                  "predictionSurprise": 0.19560566314773103,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.23331164768768115,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.09375
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 16864,
+              "recognizedTick": 17130,
+              "action": "pull",
+              "earlierCount": 6,
+              "predictedWitness": 0.08333333333333333,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":97}",
+                "at": 285.5,
+                "before": {
+                  "predictionSurprise": 0.19104665524442957,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.22475304460924503,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.08333333333333337
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17170,
+              "recognizedTick": 17308,
+              "action": "grasp",
+              "earlierCount": 3,
+              "predictedWitness": 0.10000000000000002,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":98}",
+                "at": 288.46666666666664,
+                "before": {
+                  "predictionSurprise": 0.2027929257310051,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.24265327944445483,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.09999999999999998
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17348,
+              "recognizedTick": 17553,
+              "action": "strike",
+              "earlierCount": 3,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":99}",
+                "at": 292.55,
+                "before": {
+                  "predictionSurprise": 0.21063273859130252,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3093036462673897,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17593,
+              "recognizedTick": 17794,
+              "action": "strike",
+              "earlierCount": 4,
+              "predictedWitness": 0.21428571428571427,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":100}",
+                "at": 296.56666666666666,
+                "before": {
+                  "predictionSurprise": 0.26910897514566245,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3474187278086272,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.2142857142857143
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17941,
+              "recognizedTick": 18077,
+              "action": "grasp",
+              "earlierCount": 4,
+              "predictedWitness": 0.08571428571428573,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":102}",
+                "at": 301.28333333333336,
+                "before": {
+                  "predictionSurprise": 0.29502601850117344,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3252391891368374,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.08571428571428574
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 18117,
+              "recognizedTick": 18315,
+              "action": "strike",
+              "earlierCount": 5,
+              "predictedWitness": 0.1875,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":103}",
+                "at": 305.25,
+                "before": {
+                  "predictionSurprise": 0.28346444119088915,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3506396498292433,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.1875
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 18742,
+              "recognizedTick": 18893,
+              "action": "sample",
+              "earlierCount": 4,
+              "predictedWitness": 0.14285714285714285,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":106}",
+                "at": 314.8833333333333,
+                "before": {
+                  "predictionSurprise": 0.2511105211384235,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.30460262677139327,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.1428571428571428
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 18933,
+              "recognizedTick": 19199,
+              "action": "pull",
+              "earlierCount": 7,
+              "predictedWitness": 0.075,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":107}",
+                "at": 319.98333333333335,
+                "before": {
+                  "predictionSurprise": 0.2552530824204902,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.28318109182972184,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.07499999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 19319,
+              "recognizedTick": 19452,
+              "action": "grasp",
+              "earlierCount": 2,
+              "predictedWitness": 0.075,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":110}",
+                "at": 324.2,
+                "before": {
+                  "predictionSurprise": 0.24467922400110645,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.27300375310106495,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.07499999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 19597,
+              "recognizedTick": 19728,
+              "action": "grasp",
+              "earlierCount": 5,
+              "predictedWitness": 0.0625,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":112}",
+                "at": 328.8,
+                "before": {
+                  "predictionSurprise": 0.2327725254775723,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.25674838405639816,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.0625
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 20090,
+              "recognizedTick": 20285,
+              "action": "strike",
+              "earlierCount": 6,
+              "predictedWitness": 0.16666666666666666,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":115}",
+                "at": 338.0833333333333,
+                "before": {
+                  "predictionSurprise": 0.18611425115128055,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2539380635553405,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.16666666666666663
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 20441,
+              "recognizedTick": 20633,
+              "action": "strike",
+              "earlierCount": 7,
+              "predictedWitness": 0.15,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":117}",
+                "at": 343.8833333333333,
+                "before": {
+                  "predictionSurprise": 0.20769646492808955,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2671192300584828,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.15000000000000002
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 22980,
+              "recognizedTick": 23108,
+              "action": "grasp",
+              "earlierCount": 6,
+              "predictedWitness": 0.05555555555555555,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":132}",
+                "at": 385.1333333333333,
+                "before": {
+                  "predictionSurprise": 0.06394856276042005,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.08994999157263062,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.05555555555555558
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 23148,
+              "recognizedTick": 23286,
+              "action": "sample",
+              "earlierCount": 6,
+              "predictedWitness": 0.125,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":133}",
+                "at": 388.1,
+                "before": {
+                  "predictionSurprise": 0.08116117844902664,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.13858860479596247,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.125
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 25923,
+              "recognizedTick": 26097,
+              "action": "strike",
+              "earlierCount": 8,
+              "predictedWitness": 0.13636363636363635,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":148}",
+                "at": 434.95,
+                "before": {
+                  "predictionSurprise": 0.027325288618345225,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.09364401893982167,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.13636363636363635
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 26313,
+              "recognizedTick": 26511,
+              "action": "move",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":150}",
+                "at": 441.85,
+                "before": {
+                  "predictionSurprise": 0.07372668306931908,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.18951084768565418,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 27485,
+              "recognizedTick": 27655,
+              "action": "strike",
+              "earlierCount": 9,
+              "predictedWitness": 0.125,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":156}",
+                "at": 460.9166666666667,
+                "before": {
+                  "predictionSurprise": 0.09787057616594332,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.15425366515557187,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.125
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 30040,
+              "recognizedTick": 30205,
+              "action": "move",
+              "earlierCount": 3,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":173}",
+                "at": 503.4166666666667,
+                "before": {
+                  "predictionSurprise": 0.03536280865669973,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.13182652779102974,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            }
+          ],
+          "final": {
+            "deduplicatedIdentities": 36,
+            "lastAt": 503.4166666666667
+          }
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "counts": {
+            "complete": 49,
+            "abstain": 10,
+            "events": 39,
+            "witnessedEvents": 1,
+            "noneWitnessedEvents": 38
+          },
+          "events": [
+            {
+              "decisionTick": 4397,
+              "recognizedTick": 4679,
+              "action": "pull",
+              "earlierCount": 2,
+              "predictedWitness": 0.5,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":24}",
+                "at": 77.98333333333333,
+                "before": {
+                  "predictionSurprise": 0,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.25,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.5
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 4855,
+              "recognizedTick": 5085,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":26}",
+                "at": 84.75,
+                "before": {
+                  "predictionSurprise": 0.19773863269270292,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.29802130360611506,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 5125,
+              "recognizedTick": 5322,
+              "action": "sample",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":27}",
+                "at": 88.7,
+                "before": {
+                  "predictionSurprise": 0.25989258327541115,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.35240601036598473,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 5362,
+              "recognizedTick": 5587,
+              "action": "strike",
+              "earlierCount": 3,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":28}",
+                "at": 93.11666666666666,
+                "before": {
+                  "predictionSurprise": 0.30238890295813153,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3721500126623184,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 5761,
+              "recognizedTick": 5982,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.15,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":30}",
+                "at": 99.7,
+                "before": {
+                  "predictionSurprise": 0.29622997223569525,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3490127243180181,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.15000000000000002
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 9426,
+              "recognizedTick": 9702,
+              "action": "pull",
+              "earlierCount": 3,
+              "predictedWitness": 0.4,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":52}",
+                "at": 161.7,
+                "before": {
+                  "predictionSurprise": 0.04070504828185646,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2325640386254852,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.4
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 9741,
+              "recognizedTick": 9885,
+              "action": "grasp",
+              "earlierCount": 2,
+              "predictedWitness": 0.3,
+              "witnessed": true,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":53}",
+                "at": 164.75,
+                "before": {
+                  "predictionSurprise": 0.20923555547839964,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.4860031110609597,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.7
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 10936,
+              "recognizedTick": 11119,
+              "action": "sample",
+              "earlierCount": 3,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":58}",
+                "at": 185.31666666666666,
+                "before": {
+                  "predictionSurprise": 0.23827576384904312,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3144481874641388,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 11539,
+              "recognizedTick": 11744,
+              "action": "strike",
+              "earlierCount": 5,
+              "predictedWitness": 0.14285714285714285,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":62}",
+                "at": 195.73333333333332,
+                "before": {
+                  "predictionSurprise": 0.21916068018922358,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.27493491731856473,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.1428571428571428
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 11968,
+              "recognizedTick": 12112,
+              "action": "grasp",
+              "earlierCount": 3,
+              "predictedWitness": 0.4,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":66}",
+                "at": 201.86666666666667,
+                "before": {
+                  "predictionSurprise": 0.2222869844979984,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.37782958759839874,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.4
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 12151,
+              "recognizedTick": 12330,
+              "action": "sample",
+              "earlierCount": 2,
+              "predictedWitness": 0.15,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":67}",
+                "at": 205.5,
+                "before": {
+                  "predictionSurprise": 0.3331262441528069,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3831417758413464,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.15000000000000002
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 12819,
+              "recognizedTick": 13020,
+              "action": "strike",
+              "earlierCount": 3,
+              "predictedWitness": 0.10000000000000002,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":71}",
+                "at": 217,
+                "before": {
+                  "predictionSurprise": 0.25719780645549556,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.29433791613272076,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.09999999999999998
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 13435,
+              "recognizedTick": 13633,
+              "action": "strike",
+              "earlierCount": 7,
+              "predictedWitness": 0.1111111111111111,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":75}",
+                "at": 227.21666666666667,
+                "before": {
+                  "predictionSurprise": 0.20657133427470106,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2506507045927732,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.11111111111111116
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 13711,
+              "recognizedTick": 13852,
+              "action": "grasp",
+              "earlierCount": 4,
+              "predictedWitness": 0.3333333333333333,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":77}",
+                "at": 230.86666666666667,
+                "before": {
+                  "predictionSurprise": 0.22086706270702094,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.35072255225585075,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.33333333333333326
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 13891,
+              "recognizedTick": 14064,
+              "action": "sample",
+              "earlierCount": 5,
+              "predictedWitness": 0.14285714285714285,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":78}",
+                "at": 234.4,
+                "before": {
+                  "predictionSurprise": 0.3102999652864973,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3595642534803189,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.1428571428571428
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 14142,
+              "recognizedTick": 14337,
+              "action": "strike",
+              "earlierCount": 4,
+              "predictedWitness": 0.07142857142857142,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":80}",
+                "at": 238.95,
+                "before": {
+                  "predictionSurprise": 0.3071087464224295,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.33185486262162844,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.0714285714285714
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 14692,
+              "recognizedTick": 14953,
+              "action": "pull",
+              "earlierCount": 4,
+              "predictedWitness": 0.3333333333333333,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":83}",
+                "at": 249.21666666666667,
+                "before": {
+                  "predictionSurprise": 0.23249812485804308,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.3604151040483692,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.33333333333333326
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17026,
+              "recognizedTick": 17164,
+              "action": "grasp",
+              "earlierCount": 3,
+              "predictedWitness": 0.2916666666666667,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":97}",
+                "at": 286.06666666666666,
+                "before": {
+                  "predictionSurprise": 0.10049749017443078,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.23167493952399298,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.29166666666666674
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17204,
+              "recognizedTick": 17367,
+              "action": "sample",
+              "earlierCount": 6,
+              "predictedWitness": 0.125,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":98}",
+                "at": 289.45,
+                "before": {
+                  "predictionSurprise": 0.2060415543082633,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2556639571639968,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.125
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 17783,
+              "recognizedTick": 17975,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.06666666666666667,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":102}",
+                "at": 299.5833333333333,
+                "before": {
+                  "predictionSurprise": 0.17994825608424958,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.20728331421477458,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.06666666666666665
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 18132,
+              "recognizedTick": 18321,
+              "action": "strike",
+              "earlierCount": 5,
+              "predictedWitness": 0.05357142857142857,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":104}",
+                "at": 305.35,
+                "before": {
+                  "predictionSurprise": 0.16973341991791027,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.19197270331296626,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.0535714285714286
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 18361,
+              "recognizedTick": 18547,
+              "action": "strike",
+              "earlierCount": 2,
+              "predictedWitness": 0.05454545454545454,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":105}",
+                "at": 309.1166666666667,
+                "before": {
+                  "predictionSurprise": 0.1684788921271028,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.19115674052363635,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.054545454545454564
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 19123,
+              "recognizedTick": 19255,
+              "action": "move",
+              "earlierCount": 2,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":111}",
+                "at": 320.9166666666667,
+                "before": {
+                  "predictionSurprise": 0.12699362470134165,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.23611942161367394,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 19410,
+              "recognizedTick": 19546,
+              "action": "grasp",
+              "earlierCount": 4,
+              "predictedWitness": 0.25,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":113}",
+                "at": 325.76666666666665,
+                "before": {
+                  "predictionSurprise": 0.19958685590700817,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.29963849891863215,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.25
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 20809,
+              "recognizedTick": 20960,
+              "action": "sample",
+              "earlierCount": 3,
+              "predictedWitness": 0.08333333333333333,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":121}",
+                "at": 349.3333333333333,
+                "before": {
+                  "predictionSurprise": 0.13239876513589294,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.16854881658856408,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.08333333333333337
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 21000,
+              "recognizedTick": 21184,
+              "action": "strike",
+              "earlierCount": 3,
+              "predictedWitness": 0.04545454545454545,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":122}",
+                "at": 353.06666666666666,
+                "before": {
+                  "predictionSurprise": 0.14809262858701014,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.16745415975548716,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.045454545454545414
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 21264,
+              "recognizedTick": 21507,
+              "action": "pull",
+              "earlierCount": 2,
+              "predictedWitness": 0.24000000000000005,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":124}",
+                "at": 358.45,
+                "before": {
+                  "predictionSurprise": 0.13895324707975998,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2422788574301888,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.24
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 21547,
+              "recognizedTick": 21679,
+              "action": "move",
+              "earlierCount": 2,
+              "predictedWitness": 0.2,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":125}",
+                "at": 361.31666666666666,
+                "before": {
+                  "predictionSurprise": 0.2193652766587869,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2974287489929082,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.19999999999999996
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 22418,
+              "recognizedTick": 22599,
+              "action": "strike",
+              "earlierCount": 4,
+              "predictedWitness": 0.03896103896103896,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":130}",
+                "at": 376.65,
+                "before": {
+                  "predictionSurprise": 0.17482087157358323,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.19089578965981213,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.038961038961038974
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 22639,
+              "recognizedTick": 22772,
+              "action": "move",
+              "earlierCount": 3,
+              "predictedWitness": 0.16666666666666666,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":131}",
+                "at": 379.53333333333336,
+                "before": {
+                  "predictionSurprise": 0.17274196629203772,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.24168013576770123,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.16666666666666663
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 22924,
+              "recognizedTick": 23103,
+              "action": "strike",
+              "earlierCount": 5,
+              "predictedWitness": 0.03409090909090909,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":133}",
+                "at": 385.05,
+                "before": {
+                  "predictionSurprise": 0.19962128601242687,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.2132641050008514,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.03409090909090906
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 23143,
+              "recognizedTick": 23319,
+              "action": "strike",
+              "earlierCount": 6,
+              "predictedWitness": 0.0303030303030303,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":134}",
+                "at": 388.65,
+                "before": {
+                  "predictionSurprise": 0.1882488644854966,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.20054812411450423,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.030303030303030276
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 23359,
+              "recognizedTick": 23525,
+              "action": "move",
+              "earlierCount": 4,
+              "predictedWitness": 0.14285714285714285,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":135}",
+                "at": 392.0833333333333,
+                "before": {
+                  "predictionSurprise": 0.17804992214722973,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.23676064199385616,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.1428571428571428
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 25922,
+              "recognizedTick": 26065,
+              "action": "sample",
+              "earlierCount": 4,
+              "predictedWitness": 0.07142857142857142,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":149}",
+                "at": 434.4166666666667,
+                "before": {
+                  "predictionSurprise": 0.0545920435286841,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.08835661340265966,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.0714285714285714
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 26145,
+              "recognizedTick": 26313,
+              "action": "strike",
+              "earlierCount": 7,
+              "predictedWitness": 0.02727272727272727,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":151}",
+                "at": 438.55,
+                "before": {
+                  "predictionSurprise": 0.0765642787585854,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.08915658404824103,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.027272727272727226
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 29999,
+              "recognizedTick": 30162,
+              "action": "strike",
+              "earlierCount": 8,
+              "predictedWitness": 0.024793388429752063,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":174}",
+                "at": 502.7,
+                "before": {
+                  "predictionSurprise": 0.009651608771551454,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.021928654943804964,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.024793388429752095
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 37400,
+              "recognizedTick": 37526,
+              "action": "grasp",
+              "earlierCount": 2,
+              "predictedWitness": 0.17142857142857143,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":193}",
+                "at": 625.4333333333333,
+                "before": {
+                  "predictionSurprise": 0.00031166731082072453,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.08599923868417897,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.17142857142857149
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 40626,
+              "recognizedTick": 40957,
+              "action": "move",
+              "earlierCount": 5,
+              "predictedWitness": 0.125,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":213}",
+                "at": 682.6166666666667,
+                "before": {
+                  "predictionSurprise": 0.011852219266902105,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.07361145556272072,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.125
+              },
+              "authority": false
+            },
+            {
+              "decisionTick": 42562,
+              "recognizedTick": 42720,
+              "action": "strike",
+              "earlierCount": 9,
+              "predictedWitness": 0.022727272727272724,
+              "witnessed": false,
+              "appraisal": {
+                "channel": "predictionSurprise",
+                "identity": "own-information-window:{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":230}",
+                "at": 712,
+                "before": {
+                  "predictionSurprise": 0.026587785725614804,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "after": {
+                  "predictionSurprise": 0.03764928816055099,
+                  "controlDiscrepancy": 0,
+                  "bodilyRelief": 0,
+                  "bodilyConcern": 0
+                },
+                "strength": 0.022727272727272707
+              },
+              "authority": false
+            }
+          ],
+          "final": {
+            "deduplicatedIdentities": 39,
+            "lastAt": 712
+          }
+        }
+      ]
+    }
+  ]
+}

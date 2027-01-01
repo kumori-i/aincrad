@@ -1,0 +1,187 @@
+{
+  "checks": 207,
+  "authority": false,
+  "seed": 74231,
+  "gate": {
+    "t": 12670,
+    "actor": "aster",
+    "historyCount": 18,
+    "comparison": {
+      "reason": "candidate-own-information-dominance",
+      "authority": false,
+      "level": "coarse",
+      "base": {
+        "action": "pull",
+        "estimatedWitness": {
+          "p": 0.15,
+          "count": 2
+        },
+        "meanElapsedSeconds": 4.814590332029546
+      },
+      "candidate": {
+        "action": "strike",
+        "estimatedWitness": {
+          "p": 0.24000000000000005,
+          "count": 2
+        },
+        "meanElapsedSeconds": 3.818407216731927
+      },
+      "nativeGap": 0.10627504764124751,
+      "uncertain": true
+    }
+  },
+  "controlsIdenticalFullOrdinaryFields": 62,
+  "priorHashes": {
+    "decisions": "63e3956831dc836eaa03cc198c1c766498f8c62999318b9fad7342b2fbaeaaa5",
+    "rows": "b5e21ab6091e2eea8c2329b54d28172e6d641ad7e8dbc5dece1690753741c72b",
+    "frames": "c5d93aa8e75ffd06d9790d9bd475a285593c79c71a5c69b4a8ed705cf35b7684",
+    "menus": "c9b3cbe73f5ef1055c2eafbf4b9f5c4c28930d64ed921eac7108005342d6145d",
+    "forecasts": "fa6f5add1ff6614118fb58a2036bed467b996b36d796d33d4bd9ac30bc0eb00e",
+    "contacts": "289dae56f0a5d85d555cd5e5039d541bfb46dcbd23195cb9c098b6970ff4130f",
+    "bodySamples": "ee68531c79b70b0aab71e91db575c708814859511da17ddf84a2bdd9149628de",
+    "peerRouteQueries": "788508bab26899c366aa23d749cc67ee48dce26a70c9c3d7c1a1e9fc2474cb5b",
+    "appraisalEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "controlBaselinePrefix": {
+    "decisions": "189e7fe460b06b00a540f558d2f51dfcb68dd0e0c81412cd32e30462484e3c4e",
+    "rows": "04874b2763a03e7ccd3021fa6e4afba2d9dff9fb41565fe0835776600bdd7ae1",
+    "frames": "a7eeb173a6ec0efdc958d7d38b95271bf504bda779b4a6df0c9709590053fbc2",
+    "menus": "57e86fe7d03d3cefee591b6402f59052b4a54b714f42d721f6f3cd21b6794a5a",
+    "forecasts": "045001c71d71c89878083ce67a17941971866da58b5c240ae5782fbf23fa3a0a",
+    "contacts": "82b1d4d2f99d92e277d816b779d12f9b50354c87752dc160f5e2ab91d2f6d426",
+    "bodySamples": "397afc45575de3cd57a9779794d2d8151d790ed05983da9467d34290347ecaf6",
+    "peerRouteQueries": "c755e0be0cb484196c849ee3eb285ea2eda7a6e0527b8c5a8cccad339fd3a02c",
+    "appraisalEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "priorActionRecordsHash": "3954eb2ec92186616d4acf8161f94fbcf7d81122792ee74cb8eaa474aa7d7066",
+  "outcomes": [
+    {
+      "arm": "active",
+      "action": {
+        "type": "strike",
+        "targetId": "object:724"
+      },
+      "completion": "object_struck",
+      "elapsed": 3.533472797227092,
+      "witnesses": [],
+      "physicalResult": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 3.533472797227092
+      },
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":71}",
+        "action": "strike",
+        "source": "mira",
+        "completionCode": "object_struck",
+        "decisionTick": 12670,
+        "windowEndTick": 12790,
+        "completionTick": 12883,
+        "recognizedTick": 12883,
+        "admitted": true,
+        "completed": true,
+        "observedAtStart": true,
+        "completeWindow": true,
+        "eventOccurred": false,
+        "context": {
+          "coarse": "no-visible-contact-pose",
+          "fine": "inner"
+        },
+        "elapsedActionSeconds": 3.533472797227092,
+        "authority": false,
+        "provenance": "own-completed-information-intervention"
+      },
+      "finalHash": "712ef5352c76a4616125abffeb865d0b274bc70b61c2c3bc8b6602e7a03cb370"
+    },
+    {
+      "arm": "withheld",
+      "action": {
+        "type": "pull",
+        "targetId": "object:730"
+      },
+      "completion": "nothing_detached",
+      "elapsed": 4.502301761910661,
+      "witnesses": [],
+      "physicalResult": {
+        "ok": false,
+        "code": "nothing_detached",
+        "durationSeconds": 4.502301761910661
+      },
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":71}",
+        "action": "pull",
+        "source": "mira",
+        "completionCode": "nothing_detached",
+        "decisionTick": 12670,
+        "windowEndTick": 12790,
+        "completionTick": 12941,
+        "recognizedTick": 12941,
+        "admitted": true,
+        "completed": true,
+        "observedAtStart": true,
+        "completeWindow": true,
+        "eventOccurred": false,
+        "context": {
+          "coarse": "no-visible-contact-pose",
+          "fine": "inner"
+        },
+        "elapsedActionSeconds": 4.502301761910661,
+        "authority": false,
+        "provenance": "own-completed-information-intervention"
+      },
+      "finalHash": "6a4affcf53ca2fad9e9e276c23ce3f04c5169117f1bcec4cc6fe5ce66a537a35"
+    },
+    {
+      "arm": "no-action-history",
+      "action": {
+        "type": "pull",
+        "targetId": "object:730"
+      },
+      "completion": "nothing_detached",
+      "elapsed": 4.502301761910661,
+      "witnesses": [],
+      "physicalResult": {
+        "ok": false,
+        "code": "nothing_detached",
+        "durationSeconds": 4.502301761910661
+      },
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "id": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":71}",
+        "action": "pull",
+        "source": "mira",
+        "completionCode": "nothing_detached",
+        "decisionTick": 12670,
+        "windowEndTick": 12790,
+        "completionTick": 12941,
+        "recognizedTick": 12941,
+        "admitted": true,
+        "completed": true,
+        "observedAtStart": true,
+        "completeWindow": true,
+        "eventOccurred": false,
+        "context": {
+          "coarse": "no-visible-contact-pose",
+          "fine": "inner"
+        },
+        "elapsedActionSeconds": 4.502301761910661,
+        "authority": false,
+        "provenance": "own-completed-information-intervention"
+      },
+      "finalHash": "6a4affcf53ca2fad9e9e276c23ce3f04c5169117f1bcec4cc6fe5ce66a537a35"
+    }
+  ],
+  "additionalWitness": false,
+  "elapsedDifferenceSeconds": 0.9688289646835688
+}

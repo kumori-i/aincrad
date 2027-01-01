@@ -1,0 +1,10 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -837,2 +837,6 @@
+-      observePeerRouteOptional({phase:'route',result:option?structuredClone(option):null,alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target.x===option.target.x&&z.action.target.y===option.target.y)),base:{action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},protected:recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand,recoveryProtected,rngUnchanged:npc.rng===before});
++      const infoProtected=recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand,infoBase={action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},infoMenu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins?.get(c)??null})));
++      const info=observePeerRouteOptional({phase:'route',result:option?structuredClone(option):null,alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target.x===option.target.x&&z.action.target.y===option.target.y)),base:infoBase,choices:infoMenu,protected:infoProtected,recoveryProtected,rngUnchanged:npc.rng===before});
++      // No new action or score: private completed-action evidence may
++      // motivate one ordinary native alternative, not a scripted task.
++      if(info?.reason==='eligible-own-intervention-choice'&&info.authority===false&&!infoProtected&&npc.rng===before&&Number.isSafeInteger(info.index)&&info.index>0&&info.index<choices.length&&JSON.stringify(info.base)===JSON.stringify(infoBase)&&JSON.stringify(info.choice)===JSON.stringify(infoMenu[info.index])&&infoBase.score-info.choice.score>=0&&infoBase.score-info.choice.score<=1.5&&info.comparison?.reason==='candidate-own-information-dominance'&&info.comparison.authority===false)selected=choices[info.index];
+     }

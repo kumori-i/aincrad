@@ -1,0 +1,55 @@
+{
+  "checks": 11,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74231,
+      "arm": "ordinary-baseline",
+      "scopes": [
+        {
+          "actor": "aster",
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "counts": {
+            "complete": 1,
+            "abstain": 1,
+            "events": 0,
+            "witnessedEvents": 0,
+            "noneWitnessedEvents": 0
+          },
+          "events": [],
+          "final": {
+            "deduplicatedIdentities": 0,
+            "lastAt": null
+          }
+        },
+        {
+          "actor": "mira",
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "counts": {
+            "complete": 2,
+            "abstain": 2,
+            "events": 0,
+            "witnessedEvents": 0,
+            "noneWitnessedEvents": 0
+          },
+          "events": [],
+          "final": {
+            "deduplicatedIdentities": 0,
+            "lastAt": null
+          }
+        }
+      ]
+    }
+  ]
+}

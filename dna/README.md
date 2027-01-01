@@ -259,3 +259,11 @@ resetting the other agent. [Assembly test](tests/spatial-memory-assembly.mjs).
 [Independent joint judgement](../docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/RESULT.md) integrates an optional [world-neutral evidence comparator](experimental/own-evidence-dominance.mjs): actual admission and physical-effect experiences stay separate, but the actor can prefer a positively supported native alternative when its other admitted action has consistently produced no physical change. Aster independently replicated the resulting paid acquisition and later sampled the new owned object; verified water relief, not a reward supplied by the code. A separate [planned approach memory](experimental/own-planned-approach-memory.mjs) stores actual individual paths, earlier paid blockages and successes without treating past failure as an eternal rule. Neither module grants default decision or route authority.
 
 [Shared observed-window prediction](experimental/own-observed-window-predictor.mjs) is an optional modular memory for complete, nonoverlapping personally sensed binary-event windows, rather than task rewards. Its [visibility-continuity numerical adapter](experimental/own-visibility-continuity-memory.mjs) learns the likely persistence of available information from private earlier perception. Two independent actual native lives reproduced 476 earlier live learning windows and 271 prospective menu predictions exactly with ordinary behavior unchanged. The same shared core supports forecasting personally witnessed physical changes based on earlier visible contact poses; there is no new action authority or copied peer skill.
+
+The opt-in `own-intervention-information` module retains comparable private
+sensory outcomes only after a paid own action genuinely finishes. It differs
+from passive sensory forecasts and has no task reward or decision authority.
+A separately scoped scene registry allows the developmental genome to assemble
+and retire observer memory modules without sharing learned state across agents.
+Both were verified in two independent native 900-second lives with exact
+ordinary behavior and earlier-memory parity.
