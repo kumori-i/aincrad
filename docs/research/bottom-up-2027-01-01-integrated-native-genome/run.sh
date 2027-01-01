@@ -1009,6 +1009,9 @@ cp "$mature/"{mature-checkpoint-7200.json.gz,checkpoint-7200-results.json,checkp
 sha256sum -c checkpoint-7200.sha256
 cp "$mature/"{mature-checkpoint-10800.json.gz,checkpoint-10800-results.json,checkpoint-10800.sha256} .
 sha256sum -c checkpoint-10800.sha256
+cp "$mature/"{mature-checkpoint-14400.json.gz,audit-mature-invalid.mjs,mature-invalid-results.json,invalid-freeze.sha256} .
+sha256sum -c invalid-freeze.sha256
+replay node audit-mature-invalid.mjs
 # Fixed whole-world natural maturation pending, no agents.
 # Site selection frozen before seeing any mature result.
 

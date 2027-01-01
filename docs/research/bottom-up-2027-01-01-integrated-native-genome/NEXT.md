@@ -235,3 +235,12 @@ six natural materials, all fresh, no sensory contrast yet. Continue from
 the 7200s snapshot; the only selection gate is at the fixed 14400s horizon.
 At 10800s (three days): 628 plants, 22 animals and 25 natural materials,
 all fresh; no odor contrast. The final chunk continues without changes.
+The frozen 14400s maturation reached 628 plants, 17 animals, 58 materials;
+four fresh/spoiled carcass appearance contrasts existed globally, BUT
+the native validator refused the snapshot. Four naturally expired fish
+were converted to material specimens at positions too close to the world
+boundary for the larger material footprint. No site selection, no live
+agents, no learning result. Invalid synthetic state retained only to reproduce
+the native refusal; do not use it for live tests or repair a save. Investigate
+a general prospective native death-transition fix with actual conservation,
+or pivot to another development question if not safely resolved.

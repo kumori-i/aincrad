@@ -1,0 +1,130 @@
+{
+  "seed": 74198,
+  "elapsed": 14400,
+  "environmentHash": "12ad9b7eda455ce873f397ab3a80d969ad63f7036a1577f95cfeb01971380900",
+  "ecologyDigest": "8a5fad583ed449691eac9da50430c6b21ba641180f7874d55c7d4a1cb8e4990f",
+  "validation": "Protected Ozark ecology: invalid object position",
+  "invalid": [
+    {
+      "group": "materials",
+      "id": "object:681",
+      "kind": "fish_specimen",
+      "species": null,
+      "position": {
+        "x": 18996.878273617825,
+        "y": -40.75808107498767
+      },
+      "radius": 10,
+      "classification": {
+        "walkable": false,
+        "reason": "outside-approved-bounds",
+        "mode": "walk"
+      },
+      "occupiable": false,
+      "reason": "position",
+      "createdAt": 12022,
+      "fishOrigin": "shore_fish_v1"
+    },
+    {
+      "group": "materials",
+      "id": "object:683",
+      "kind": "fish_specimen",
+      "species": null,
+      "position": {
+        "x": 18996.92883911207,
+        "y": -40.82333244452534
+      },
+      "radius": 10,
+      "classification": {
+        "walkable": false,
+        "reason": "outside-approved-bounds",
+        "mode": "walk"
+      },
+      "occupiable": false,
+      "reason": "position",
+      "createdAt": 12108,
+      "fishOrigin": "shore_fish_v1"
+    },
+    {
+      "group": "materials",
+      "id": "object:680",
+      "kind": "fish_specimen",
+      "species": null,
+      "position": {
+        "x": 18996.956279665992,
+        "y": -40.879095956193794
+      },
+      "radius": 10,
+      "classification": {
+        "walkable": false,
+        "reason": "outside-approved-bounds",
+        "mode": "walk"
+      },
+      "occupiable": false,
+      "reason": "position",
+      "createdAt": 12110.5,
+      "fishOrigin": "shore_fish_v1"
+    },
+    {
+      "group": "materials",
+      "id": "object:682",
+      "kind": "fish_specimen",
+      "species": null,
+      "position": {
+        "x": 18996.920788586467,
+        "y": -40.755219954021705
+      },
+      "radius": 10,
+      "classification": {
+        "walkable": false,
+        "reason": "outside-approved-bounds",
+        "mode": "walk"
+      },
+      "occupiable": false,
+      "reason": "position",
+      "createdAt": 12155,
+      "fishOrigin": "shore_fish_v1"
+    }
+  ],
+  "counts": {
+    "plants": 628,
+    "animals": 17,
+    "materials": 58
+  },
+  "lastCheckpoint": {
+    "elapsed": 14400,
+    "plants": 628,
+    "animals": 17,
+    "materials": 58,
+    "materialFresh": 54,
+    "materialSpoiled": 4,
+    "views": {
+      "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]": {
+        "odors": {
+          "sharp and unpleasant": 4,
+          "strong": 26
+        },
+        "fresh": 26,
+        "spoiled": 4
+      },
+      "[\"still scaled body\",\"silver-grey and pale pink\",\"scales and exposed soft tissue\"]": {
+        "odors": {
+          "strong": 28
+        },
+        "fresh": 28,
+        "spoiled": 0
+      }
+    },
+    "contrastingAppearance": [
+      {
+        "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "odors": {
+          "sharp and unpleasant": 4,
+          "strong": 26
+        },
+        "fresh": 26,
+        "spoiled": 4
+      }
+    ]
+  }
+}
