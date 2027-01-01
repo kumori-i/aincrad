@@ -1,0 +1,129 @@
+{
+  "checks": 16,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74226,
+      "arm": "active",
+      "observed": 4,
+      "reasons": {
+        "no-novel-native-inspection": 7,
+        "no-optional-native-contact": 19,
+        "tentative-native-inspection-near-tie": 1,
+        "ordinary-already-investigates-cue": 3,
+        "own-already-knows-appearance": 9,
+        "preserve-own-known-base": 5,
+        "base-not-visible": 26,
+        "preserve-priority": 1
+      },
+      "distinctOffers": 1,
+      "offers": [
+        {
+          "actor": "mira",
+          "t": 3719,
+          "at": 61.983333333331096,
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:516"
+          },
+          "option": {
+            "index": 1,
+            "gap": 0.3889176221564412,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:717"
+            },
+            "object": "object:717",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "hypothesis": {
+              "reason": "new-visible-peer-held-item",
+              "authority": false,
+              "observer": "mira",
+              "peer": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 1920,
+              "t": 1935,
+              "at": 32.24999999999945,
+              "target": "object:718",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "slot": 0,
+              "appearance": {
+                "shape": "round",
+                "color": "red-green",
+                "texture": "smooth"
+              },
+              "source": null,
+              "motor": null,
+              "provenance": "observed-not-experienced",
+              "uncertain": true,
+              "previouslySeenInCapturedPeerFrames": false
+            }
+          },
+          "authority": false
+        }
+      ]
+    },
+    {
+      "seed": 74226,
+      "arm": "withheld",
+      "observed": 4,
+      "reasons": {
+        "no-novel-native-inspection": 7,
+        "no-optional-native-contact": 10,
+        "tentative-native-inspection-near-tie": 1,
+        "ordinary-already-investigates-cue": 3,
+        "own-already-knows-appearance": 7,
+        "preserve-own-known-base": 2,
+        "base-not-visible": 13
+      },
+      "distinctOffers": 1,
+      "offers": [
+        {
+          "actor": "mira",
+          "t": 3719,
+          "at": 61.983333333331096,
+          "base": {
+            "type": "inspect_object",
+            "targetId": "object:516"
+          },
+          "option": {
+            "index": 1,
+            "gap": 0.3889176221564412,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:717"
+            },
+            "object": "object:717",
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "hypothesis": {
+              "reason": "new-visible-peer-held-item",
+              "authority": false,
+              "observer": "mira",
+              "peer": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "begin": 1920,
+              "t": 1935,
+              "at": 32.24999999999945,
+              "target": "object:718",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "slot": 0,
+              "appearance": {
+                "shape": "round",
+                "color": "red-green",
+                "texture": "smooth"
+              },
+              "source": null,
+              "motor": null,
+              "provenance": "observed-not-experienced",
+              "uncertain": true,
+              "previouslySeenInCapturedPeerFrames": false
+            }
+          },
+          "authority": false
+        }
+      ]
+    }
+  ]
+}

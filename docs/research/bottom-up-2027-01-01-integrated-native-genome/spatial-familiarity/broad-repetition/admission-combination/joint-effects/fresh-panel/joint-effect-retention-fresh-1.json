@@ -1,0 +1,252 @@
+{
+  "checks": 2716,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74226,
+      "arm": "active",
+      "seconds": 1199.9999999992374,
+      "counts": {
+        "both-abstain": 7,
+        "same-supported-choice": 1
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 12435,
+          "at": 207.25000000005707,
+          "retainedCount": 26,
+          "fullCount": 26,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 14790,
+          "at": 246.5000000000883,
+          "retainedCount": 23,
+          "fullCount": 23,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 22103,
+          "at": 368.38333333332696,
+          "retainedCount": 29,
+          "fullCount": 29,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-dominating-own-effect",
+          "fullReason": "no-dominating-own-effect",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 24392,
+          "at": 406.53333333329226,
+          "retainedCount": 33,
+          "fullCount": 33,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 25019,
+          "at": 416.98333333328276,
+          "retainedCount": 35,
+          "fullCount": 35,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 25413,
+          "at": 423.54999999994345,
+          "retainedCount": 37,
+          "fullCount": 37,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 42700,
+          "at": 711.6666666663481,
+          "retainedCount": 49,
+          "fullCount": 49,
+          "omittedOwnRecords": 0,
+          "retainedReason": "eligible",
+          "fullReason": "eligible",
+          "comparison": "same-supported-choice",
+          "retainedChoice": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "fullChoice": {
+            "type": "pull",
+            "targetId": "object:511"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 52039,
+          "at": 867.3166666662065,
+          "retainedCount": 57,
+          "fullCount": 57,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        }
+      ],
+      "maxFull": 57,
+      "maxRetained": 57
+    },
+    {
+      "seed": 74226,
+      "arm": "withheld",
+      "seconds": 1199.9999999992374,
+      "counts": {
+        "both-abstain": 7,
+        "same-supported-choice": 1
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 12435,
+          "at": 207.25000000005707,
+          "retainedCount": 26,
+          "fullCount": 26,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 14790,
+          "at": 246.5000000000883,
+          "retainedCount": 23,
+          "fullCount": 23,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 22103,
+          "at": 368.38333333332696,
+          "retainedCount": 29,
+          "fullCount": 29,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-dominating-own-effect",
+          "fullReason": "no-dominating-own-effect",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 24392,
+          "at": 406.53333333329226,
+          "retainedCount": 33,
+          "fullCount": 33,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 25019,
+          "at": 416.98333333328276,
+          "retainedCount": 35,
+          "fullCount": 35,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "mira",
+          "t": 25413,
+          "at": 423.54999999994345,
+          "retainedCount": 37,
+          "fullCount": 37,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 42700,
+          "at": 711.6666666663481,
+          "retainedCount": 49,
+          "fullCount": 49,
+          "omittedOwnRecords": 0,
+          "retainedReason": "eligible",
+          "fullReason": "eligible",
+          "comparison": "same-supported-choice",
+          "retainedChoice": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "fullChoice": {
+            "type": "pull",
+            "targetId": "object:511"
+          }
+        },
+        {
+          "actor": "aster",
+          "t": 43804,
+          "at": 730.0666666663313,
+          "retainedCount": 52,
+          "fullCount": 52,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        }
+      ],
+      "maxFull": 52,
+      "maxRetained": 52
+    }
+  ]
+}

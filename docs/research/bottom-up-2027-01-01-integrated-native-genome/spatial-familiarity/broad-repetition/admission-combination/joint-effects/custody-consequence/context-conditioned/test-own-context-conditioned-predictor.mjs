@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {createOwnContextConditionedPredictor as make} from './own-context-conditioned-predictor.mjs';
+const actor='a',session='s',epoch=0,labels=['acquired','unchanged'],q={actor,session,epoch,scene:'v',target:'q',cue:'opaque',motor:'operation',at:100,sequence:100,context:[2]};
+const fixture=(n,target,context,effect,cue='opaque')=>{const r={actor,session,epoch,scene:'v',target,cue,motor:'operation',sequence:n,event:n,startedAt:n*2,at:n*2+1,paid:1,effect,context};return {completion:{token:{actor,session,epoch,sequence:n},eventId:n},request:{targetId:target,type:r.motor},r};};
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;},ok=x=>{a.ok(x);n++;};let m=make(actor,session,epoch,labels,(_,x)=>x.r);
+let p=m.predict(q);eq(p.hierarchyContext.conditioned,false);eq(p.hierarchyContext.probabilities,p.hierarchical.probabilities);
+for(const r of [fixture(1,'a1',[2],'acquired'),fixture(2,'a2',[2],'acquired'),fixture(3,'b1',[9],'unchanged'),fixture(4,'b2',[9],'unchanged'),fixture(5,'c1',[2],'acquired','other')])ok(m.receive(r));
+p=m.predict(q);eq(p.hierarchyContext.conditioned,true);eq(p.hierarchyContext.contextCount,2);eq(p.hierarchyContext.otherContextCount,2);eq(p.hierarchyContext.otherCueCount,1);eq(p.hierarchyContext.contextEvents,[1,2]);eq(p.hierarchyContext.otherContextEvents,[3,4]);eq(p.hierarchyContext.otherCueEvents,[5]);
+ok(p.hierarchyContext.probabilities[0]>p.hierarchical.probabilities[0]);ok(m.predict({...q,context:[9]}).hierarchyContext.probabilities[0]<p.hierarchyContext.probabilities[0]);eq(m.predict({...q,context:[100]}).hierarchyContext.conditioned,false);eq(m.predict({...q,context:[NaN]}).hierarchyContext.conditioned,false);eq(m.predict({...q,context:null}).hierarchyContext.conditioned,false);
+eq(m.predict({...q,target:'a1'}).hierarchyContext.contextEvents,[2]);eq(m.predict({...q,actor:'peer'}),null);eq(m.predict({...q,scene:'other'}).hierarchyContext.conditioned,false);eq(m.predict({...q,at:4,sequence:2}).hierarchyContext.contextEvents,[1]);
+eq(m.receive(fixture(5,'duplicate',[2],'acquired')),null);ok(m.receive(fixture(6,'a1',[2],'unchanged')));p=m.predict(q);eq(p.hierarchyContext.contextEvents,[6,2]);eq(p.hierarchyContext.contextCount,2);m.close();eq(m.predict(q),null);
+console.log(n+' context-conditioned prior-only, distinct-source and fallback guards passed');

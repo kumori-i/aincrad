@@ -1,0 +1,233 @@
+{
+  "checks": 36,
+  "authority": false,
+  "meaning": "observed appearance of new item in peer grip, not own production or identified source/motor",
+  "out": [
+    {
+      "seed": 74226,
+      "arm": "active",
+      "seconds": 1199.9999999992374,
+      "reasons": {
+        "unobserved-or-moving": 6307,
+        "no-unique-empty-to-held": 1541,
+        "possible-own-contact": 1689,
+        "new-visible-peer-held-item": 4,
+        "previously-visible-identical-source": 5,
+        "grips-or-world-unseen": 52
+      },
+      "events": [
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 1920,
+          "t": 1935,
+          "at": 32.24999999999945,
+          "target": "object:718",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        },
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 14085,
+          "t": 14100,
+          "at": 235.00000000007915,
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "slot": 1,
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        },
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 41430,
+          "t": 41445,
+          "at": 690.7499999997004,
+          "target": "object:739",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "small round clusters",
+            "color": "purple",
+            "texture": "soft"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        },
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 50160,
+          "t": 50175,
+          "at": 836.2499999995681,
+          "target": "object:743",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "small round clusters",
+            "color": "purple",
+            "texture": "soft"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        }
+      ],
+      "distinctObservedItems": 4,
+      "notPreviouslyInCapturedFrames": 4
+    },
+    {
+      "seed": 74226,
+      "arm": "withheld",
+      "seconds": 1199.9999999992374,
+      "reasons": {
+        "unobserved-or-moving": 6378,
+        "no-unique-empty-to-held": 1701,
+        "possible-own-contact": 1494,
+        "new-visible-peer-held-item": 4,
+        "previously-visible-identical-source": 2,
+        "grips-or-world-unseen": 19
+      },
+      "events": [
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 1920,
+          "t": 1935,
+          "at": 32.24999999999945,
+          "target": "object:718",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        },
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 14085,
+          "t": 14100,
+          "at": 235.00000000007915,
+          "target": "object:726",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "slot": 1,
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        },
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 41430,
+          "t": 41445,
+          "at": 690.7499999997004,
+          "target": "object:739",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "small round clusters",
+            "color": "purple",
+            "texture": "soft"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        },
+        {
+          "reason": "new-visible-peer-held-item",
+          "authority": false,
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "begin": 53730,
+          "t": 53745,
+          "at": 895.749999999514,
+          "target": "object:745",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "slot": 0,
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "source": null,
+          "motor": null,
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "previouslySeenInCapturedPeerFrames": false
+        }
+      ],
+      "distinctObservedItems": 4,
+      "notPreviouslyInCapturedFrames": 4
+    }
+  ]
+}

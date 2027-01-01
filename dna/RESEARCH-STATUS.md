@@ -471,3 +471,26 @@ prediction guards. Multi scored 8/8 same-identity changed-condition
 axes (baseline 5); single 6/6 (baseline 4), partly common matched
 history. No action authority in optional exported modules; no claim
 of independently replicated repeated second choice or subjective emotion.
+
+### Jan1 20:25 UTC: independent joint judgment and portable approach memory
+77 optional genome modules, 99 capability records, five host ports.
+Independent native74226 matched first joint evidence choice (56
+exact prefix fields, 543 checks): Aster combined earlier distinct
+own admission and physical effects, chose pull rather than grasp,
+detached and held a verified piece (visible count49→48), later
+sampled it and independently experienced water relief. 74225 full
+56-field parity, genuine null. Extracted world-neutral comparator
+preserves exact earlier native decisions and evidence (3,001 fresh
+plus244 calibrated checks); no live default or new weights.
+Optional private planned-approach memory distinguishes a new native
+attested path from prior paid blocked segments (35 pure guards,
+35 earlier and66 independent fresh paid movement receipts, 5+9
+actual later distinct path projections); no new route authority.
+The narrow directly visible own custody endpoint, contextual forecast,
+unattributed peer appearance and actual retention diagnostics are
+indexed separately without active-policy promotion.
+Complete package test passed at20:25 UTC (including exact dependency
+travel-continuation and travel-holdout replay parity, original native
+core tests, all prior optional guards, 99 capability and77 module
+manifest verification and both new pure tests). No production or
+normal-game activation; version 0.3.0 remains the same research package.

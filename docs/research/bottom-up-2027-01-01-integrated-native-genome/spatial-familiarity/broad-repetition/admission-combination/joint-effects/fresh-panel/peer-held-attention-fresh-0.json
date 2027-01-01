@@ -1,0 +1,38 @@
+{
+  "checks": 4,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74225,
+      "arm": "active",
+      "observed": 5,
+      "reasons": {
+        "no-optional-native-contact": 12,
+        "no-novel-native-inspection": 6,
+        "preserve-priority": 4,
+        "base-not-visible": 5,
+        "ordinary-already-investigates-cue": 3,
+        "own-already-knows-appearance": 6,
+        "preserve-own-known-base": 1
+      },
+      "distinctOffers": 0,
+      "offers": []
+    },
+    {
+      "seed": 74225,
+      "arm": "withheld",
+      "observed": 5,
+      "reasons": {
+        "no-optional-native-contact": 12,
+        "no-novel-native-inspection": 6,
+        "preserve-priority": 4,
+        "base-not-visible": 5,
+        "ordinary-already-investigates-cue": 3,
+        "own-already-knows-appearance": 6,
+        "preserve-own-known-base": 1
+      },
+      "distinctOffers": 0,
+      "offers": []
+    }
+  ]
+}

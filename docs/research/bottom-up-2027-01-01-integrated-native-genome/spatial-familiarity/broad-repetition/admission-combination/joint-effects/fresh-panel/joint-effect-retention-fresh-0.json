@@ -1,0 +1,160 @@
+{
+  "checks": 1004,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74225,
+      "arm": "active",
+      "seconds": 1199.9999999992374,
+      "counts": {
+        "both-abstain": 5
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 3886,
+          "at": 64.76666666666428,
+          "retainedCount": 7,
+          "fullCount": 7,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 4410,
+          "at": 73.49999999999712,
+          "retainedCount": 9,
+          "fullCount": 9,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 7613,
+          "at": 126.88333333332741,
+          "retainedCount": 16,
+          "fullCount": 16,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 12855,
+          "at": 214.25000000006264,
+          "retainedCount": 24,
+          "fullCount": 24,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-dominating-own-effect",
+          "fullReason": "no-dominating-own-effect",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 15625,
+          "at": 260.4166666667585,
+          "retainedCount": 31,
+          "fullCount": 31,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        }
+      ],
+      "maxFull": 31,
+      "maxRetained": 31
+    },
+    {
+      "seed": 74225,
+      "arm": "withheld",
+      "seconds": 1199.9999999992374,
+      "counts": {
+        "both-abstain": 5
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 3886,
+          "at": 64.76666666666428,
+          "retainedCount": 7,
+          "fullCount": 7,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 4410,
+          "at": 73.49999999999712,
+          "retainedCount": 9,
+          "fullCount": 9,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 7613,
+          "at": 126.88333333332741,
+          "retainedCount": 16,
+          "fullCount": 16,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 12855,
+          "at": 214.25000000006264,
+          "retainedCount": 24,
+          "fullCount": 24,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-dominating-own-effect",
+          "fullReason": "no-dominating-own-effect",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        },
+        {
+          "actor": "aster",
+          "t": 15625,
+          "at": 260.4166666667585,
+          "retainedCount": 31,
+          "fullCount": 31,
+          "omittedOwnRecords": 0,
+          "retainedReason": "no-consistent-prior-nondetachment",
+          "fullReason": "no-consistent-prior-nondetachment",
+          "comparison": "both-abstain",
+          "retainedChoice": null,
+          "fullChoice": null
+        }
+      ],
+      "maxFull": 31,
+      "maxRetained": 31
+    }
+  ]
+}

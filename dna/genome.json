@@ -1728,6 +1728,49 @@
       "capabilities": [
         "own-ambient-axis-transfer"
       ]
+    },
+    {
+      "id": "own-evidence-dominance",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-evidence-dominance.mjs"
+      ],
+      "factory": "compareOwnEvidence",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "minDistinct": 2
+      },
+      "capabilities": [
+        "own-evidence-dominance"
+      ]
+    },
+    {
+      "id": "own-planned-approach-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-planned-approach-memory.mjs"
+      ],
+      "factory": "createOwnPlannedApproachMemory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "records": 64,
+        "pathLimit": 128
+      },
+      "capabilities": [
+        "own-planned-approach-memory"
+      ]
     }
   ],
   "experimentalRuntime": {

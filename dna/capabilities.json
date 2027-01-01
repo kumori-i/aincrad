@@ -8,8 +8,15 @@
       "id": "body-needs",
       "name": "Bodily drives and care",
       "status": "authored-native",
-      "implementation": ["src/biology-config.js", "src/interoception.js", "src/cognition.js"],
-      "evidence": ["docs/food-balance/README.md", "docs/architecture.md"],
+      "implementation": [
+        "src/biology-config.js",
+        "src/interoception.js",
+        "src/cognition.js"
+      ],
+      "evidence": [
+        "docs/food-balance/README.md",
+        "docs/architecture.md"
+      ],
       "finding": "Hunger, thirst, fatigue and thermal state are modeled; urgent care precedes optional exploration.",
       "limit": "Supplied biology and priority rules, not learned survival goals or reliable autonomous survival. Not portable yet."
     },
@@ -17,8 +24,16 @@
       "id": "local-perception-action",
       "name": "Local sensing and primitive action",
       "status": "authored-native",
-      "implementation": ["src/perception.js", "src/discovery-config.js", "src/discovery-actions.js", "src/npc-effort-funding.js"],
-      "evidence": ["docs/NPC-EFFORT-FUNDING.md", "docs/architecture.md"],
+      "implementation": [
+        "src/perception.js",
+        "src/discovery-config.js",
+        "src/discovery-actions.js",
+        "src/npc-effort-funding.js"
+      ],
+      "evidence": [
+        "docs/NPC-EFFORT-FUNDING.md",
+        "docs/architecture.md"
+      ],
       "finding": "Local observation and paid actions support physical feedback without prescribing a complete recipe.",
       "limit": "World-specific senses and motor affordances are authored. Inventing a new motor primitive is not demonstrated."
     },
@@ -26,8 +41,16 @@
       "id": "personal-experience",
       "name": "Individual experience and proof retention",
       "status": "native-scaffold",
-      "implementation": ["src/discovery-state.js", "src/npc-memory.js", "src/proof-retention.js", "src/ozark-save.js"],
-      "evidence": ["docs/architecture.md", "docs/HANDLING-CURIOSITY.md"],
+      "implementation": [
+        "src/discovery-state.js",
+        "src/npc-memory.js",
+        "src/proof-retention.js",
+        "src/ozark-save.js"
+      ],
+      "evidence": [
+        "docs/architecture.md",
+        "docs/HANDLING-CURIOSITY.md"
+      ],
       "finding": "Actor-owned observations, experiments, effects and earned techniques are distinct from reports; validated persistent knowledge resumes in a save.",
       "limit": "Memory has fixed budgets. Fresh individuals do not inherit another individual's learned skill. Not a portable persistence format."
     },
@@ -35,8 +58,17 @@
       "id": "firsthand-outcome-association",
       "name": "Firsthand physical outcome association and reuse",
       "status": "portable-research-verified",
-      "implementation": ["dna/experience-learner.mjs", "dna/adapters/relation.mjs", "dna/adapters/relation-evidence.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-29-relation/README.md", "docs/research/bottom-up-2026-12-29-mixed-relation/README.md", "docs/research/bottom-up-2026-12-25/README.md", "dna/tests/parity.mjs"],
+      "implementation": [
+        "dna/experience-learner.mjs",
+        "dna/adapters/relation.mjs",
+        "dna/adapters/relation-evidence.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-29-relation/README.md",
+        "docs/research/bottom-up-2026-12-29-mixed-relation/README.md",
+        "docs/research/bottom-up-2026-12-25/README.md",
+        "dna/tests/parity.mjs"
+      ],
       "finding": "Toy relation learner causally reused both context-specific physical discoveries in 69/128 matched trials. Earlier separate native lab had three successful distinct-source physical reuse cases before nutrition from the source.",
       "limit": "Portable core extracted from relational workbench, not wired into the native game. Native detachment research uses its own separate evidence contract. Cross-world generalization not established."
     },
@@ -44,8 +76,14 @@
       "id": "context-and-revision",
       "name": "Context-specific expectation and revision",
       "status": "portable-research-verified",
-      "implementation": ["dna/experience-learner.mjs", "dna/adapters/relation-evidence.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-29-mixed-relation/README.md", "docs/research/bottom-up-2026-12-29-reversal-relation/README.md"],
+      "implementation": [
+        "dna/experience-learner.mjs",
+        "dna/adapters/relation-evidence.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-29-mixed-relation/README.md",
+        "docs/research/bottom-up-2026-12-29-reversal-relation/README.md"
+      ],
       "finding": "In the relational workbench 455/455 ranked choices changed the relation; dropping context yielded 207/349 nonchanges. Two strict reversal cases learned and reused a new motor; no stale memory ranks followed actual contrary evidence.",
       "limit": "Physical relationship representation is supplied. A failed attested outcome revises guidance, but no universal causal model or all-context adaptation."
     },
@@ -53,8 +91,14 @@
       "id": "surprise-curiosity",
       "name": "Curiosity after contradicted expectation",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-25/curiosity/curiosity.mjs", "src/handling-inquiry.js"],
-      "evidence": ["docs/research/bottom-up-2026-12-25/README.md", "docs/research/bottom-up-2026-12-28-opportunity/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-25/curiosity/curiosity.mjs",
+        "src/handling-inquiry.js"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-25/README.md",
+        "docs/research/bottom-up-2026-12-28-opportunity/README.md"
+      ],
       "finding": "Toy reversal curiosity recovered 17 previously missed discoveries; 256 unchanged-world comparisons unchanged. Separate native audit found blindly switching away after two unsuccessful contacts would have interrupted 8/11 actual detachments.",
       "limit": "Not extracted into the public core yet. Do not promote indiscriminate retry or exploration."
     },
@@ -62,8 +106,15 @@
       "id": "exploration-and-recovery",
       "name": "Experience-guided exploration and movement recovery",
       "status": "research-verified",
-      "implementation": ["src/movement-recovery.js", "docs/research/bottom-up-2026-12-27/aincrad-native-route-active-20261226", "docs/research/bottom-up-2026-12-27/aincrad-native-stall-curiosity-20261226"],
-      "evidence": ["docs/research/bottom-up-2026-12-27/README.md", "docs/research/bottom-up-2026-12-28-opportunity/README.md"],
+      "implementation": [
+        "src/movement-recovery.js",
+        "docs/research/bottom-up-2026-12-27/aincrad-native-route-active-20261226",
+        "docs/research/bottom-up-2026-12-27/aincrad-native-stall-curiosity-20261226"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-27/README.md",
+        "docs/research/bottom-up-2026-12-28-opportunity/README.md"
+      ],
       "finding": "One native lab route reached an unfamiliar object and obtained material 69.23 simulated seconds earlier. One Mira case tried swimming after paid walking stalled and then swam three more times independently.",
       "limit": "Other starts timed out or had no opportunity. Body primitives and native route scoring are authored; not a general navigation learner."
     },
@@ -71,8 +122,14 @@
       "id": "peer-motion-learning",
       "name": "Observation and direct imitation",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-28/motion-memory.mjs", "docs/research/bottom-up-2026-12-28/social-observer.mjs", "docs/research/bottom-up-2026-12-28/direct-rank.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-28/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-28/motion-memory.mjs",
+        "docs/research/bottom-up-2026-12-28/social-observer.mjs",
+        "docs/research/bottom-up-2026-12-28/direct-rank.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-28/README.md"
+      ],
       "finding": "63/85 observed motions recognized from own movement experience, 22 abstained, zero incorrect. One Mira causal same-source imitation saved 26.63 simulated seconds compared with two controls.",
       "limit": "Simplified supplied body movement presentation; no invented motor or cross-object imitation proof; four sites no qualifying opportunity. Research-only."
     },
@@ -80,8 +137,14 @@
       "id": "retained-social-transfer",
       "name": "Retained peer observation and new-target transfer",
       "status": "research-diagnostic",
-      "implementation": ["docs/research/bottom-up-2026-12-28-retention/retained-social.mjs", "docs/research/bottom-up-2026-12-28-deferred/deferred-recognition.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-28-retention/README.md", "docs/research/bottom-up-2026-12-28-deferred/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-28-retention/retained-social.mjs",
+        "docs/research/bottom-up-2026-12-28-deferred/deferred-recognition.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-28-retention/README.md",
+        "docs/research/bottom-up-2026-12-28-deferred/README.md"
+      ],
       "finding": "Two retained observations later superseded by individual success; one deferred recognition was correct before later own success (offline). No eligible causal distinct-target decision.",
       "limit": "No demonstrated transfer to a different object or autonomous retrospective recognition in native policy."
     },
@@ -89,8 +152,14 @@
       "id": "sequence-composition",
       "name": "Linking personally discovered actions",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-25/connection/connection.mjs", "docs/research/bottom-up-2026-12-25/prospective/prospective.mjs", "src/connected-sequence.js"],
-      "evidence": ["docs/research/bottom-up-2026-12-25/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-25/connection/connection.mjs",
+        "docs/research/bottom-up-2026-12-25/prospective/prospective.mjs",
+        "src/connected-sequence.js"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-25/README.md"
+      ],
       "finding": "Toy detached-successor sequence improved second action in 31/128 comparisons; one prospective initiation completed 7 simulated seconds sooner; two room-transition cases.",
       "limit": "Not linked relational prerequisites, arbitrary plans, native construction or portable sequence engine."
     },
@@ -98,8 +167,14 @@
       "id": "context-aware-novelty",
       "name": "Reconsidering a failed action after observed local change",
       "status": "portable-research-verified",
-      "implementation": ["dna/adapters/context-novelty.mjs", "dna/experimental.mjs", "docs/research/bottom-up-2026-12-29-context-novelty/context-novelty.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-29-context-novelty/README.md"],
+      "implementation": [
+        "dna/adapters/context-novelty.mjs",
+        "dna/experimental.mjs",
+        "docs/research/bottom-up-2026-12-29-context-novelty/context-novelty.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-29-context-novelty/README.md"
+      ],
       "finding": "112/1,184 selected retries made actual physical changes after previously unchanged paid action, including 103 new dependency records; 64 stable control pairs exact with no restored novelty.",
       "limit": "Most retries unchanged; active total physical changes fell from 2,050 to 1,856 under fixed budget. Experimental opt-in adapter only; broad cross-world and native validation unestablished. The selective follow-up reduces futile retries."
     },
@@ -107,8 +182,14 @@
       "id": "selective-curiosity",
       "name": "Learning which unsuccessful actions are worth reconsidering",
       "status": "portable-research-verified",
-      "implementation": ["dna/experimental/selective-curiosity.mjs", "dna/experimental.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-29-selective-curiosity/README.md", "dna/VERIFICATION-0.2.md"],
+      "implementation": [
+        "dna/experimental/selective-curiosity.mjs",
+        "dna/experimental.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-29-selective-curiosity/README.md",
+        "dna/VERIFICATION-0.2.md"
+      ],
       "finding": "Fresh matched toy-world trials: 141 dependency records in 89/128 selective trials versus 93 in 66 blanket trials and zero shadow; futile retries 208 versus 1,015 and 2,140 physical changes versus 1,910 blanket and 2,072 shadow. Forty-eight exact first-divergence cases formed a dependency unavailable to shadow on that choice.",
       "limit": "Opt-in research extension, not a universal safe exploration policy. Fixed four-distinct-body evidence threshold, context adapter supplied; no native game or prospective learned sequence intervention."
     },
@@ -116,26 +197,50 @@
       "id": "relational-prerequisite",
       "name": "Learning a physical prerequisite",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-29-linked-relation/chain-memory.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-29-linked-relation/README.md", "docs/research/bottom-up-2026-12-29-context-novelty/README.md"],
-      "finding": "Prior 256 runs formed no dependency; after restoring novelty in observed changed contexts, 76/128 fresh paired trials formed 103 firsthand failure→prerequisite change→success records, versus zero in controls. Four matched first divergences formed a dependency immediately.",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-29-linked-relation/chain-memory.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-29-linked-relation/README.md",
+        "docs/research/bottom-up-2026-12-29-context-novelty/README.md"
+      ],
+      "finding": "Prior 256 runs formed no dependency; after restoring novelty in observed changed contexts, 76/128 fresh paired trials formed 103 firsthand failure\u2192prerequisite change\u2192success records, versus zero in controls. Four matched first divergences formed a dependency immediately.",
       "limit": "Research-only physical prerequisite hypothesis, not planned multi-step skill. No sequence choice activated; 1,072 unproductive retries and fewer total changes."
     },
     {
       "id": "retained-learning-across-travel",
       "name": "Retaining learned prerequisites after exploring a new area",
       "status": "portable-research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-30-travel-retention/travel-proof.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/chain-memory.mjs", "docs/research/bottom-up-2026-12-30-travel-retention/context-novelty.mjs", "docs/research/bottom-up-2026-12-30-travel-continuation/choice.mjs", "dna/experimental/dependency-learner.mjs", "dna/adapters/relational-dependency.mjs", "dna/experimental/continuation-gate.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-30-travel-retention/README.md", "docs/research/bottom-up-2026-12-30-travel-continuation/README.md", "docs/research/bottom-up-2026-12-30-travel-holdout/README.md", "dna/VERIFICATION-0.3.md"],
-      "finding": "Calibration 78/128 and fresh holdout 85/128 qualifying first continuations after voluntary travel; all 163 caused paid changes on untouched new-area targets while controls did not. In holdout 79 controls later succeeded 4–194 simulated seconds later (mean 46.03); six censored, 43 no gate. Exact extraction parity across 768 trajectories.",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-30-travel-retention/travel-proof.mjs",
+        "docs/research/bottom-up-2026-12-30-travel-retention/chain-memory.mjs",
+        "docs/research/bottom-up-2026-12-30-travel-retention/context-novelty.mjs",
+        "docs/research/bottom-up-2026-12-30-travel-continuation/choice.mjs",
+        "dna/experimental/dependency-learner.mjs",
+        "dna/adapters/relational-dependency.mjs",
+        "dna/experimental/continuation-gate.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-30-travel-retention/README.md",
+        "docs/research/bottom-up-2026-12-30-travel-continuation/README.md",
+        "docs/research/bottom-up-2026-12-30-travel-holdout/README.md",
+        "dna/VERIFICATION-0.3.md"
+      ],
+      "finding": "Calibration 78/128 and fresh holdout 85/128 qualifying first continuations after voluntary travel; all 163 caused paid changes on untouched new-area targets while controls did not. In holdout 79 controls later succeeded 4\u2013194 simulated seconds later (mean 46.03); six censored, 43 no gate. Exact extraction parity across 768 trajectories.",
       "limit": "Opt-in shared-anchor dependency algorithm and relational adapter, not arbitrary plans or cross-world learning. First prerequisite chosen natively; zero initiation gates. Global holdout changes/moves slightly lower. No native integration, body controller or persistence."
     },
     {
       "id": "typed-native-outcomes",
       "name": "Distinguishing custody acquisition from material detachment",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-30-native-custody/typed-outcome.mjs", "docs/research/bottom-up-2026-12-30-native-custody/custody-opportunity.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-30-native-custody/README.md", "docs/research/bottom-up-2026-12-31-native-custody-holdout/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-30-native-custody/typed-outcome.mjs",
+        "docs/research/bottom-up-2026-12-30-native-custody/custody-opportunity.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-30-native-custody/README.md",
+        "docs/research/bottom-up-2026-12-31-native-custody-holdout/README.md"
+      ],
       "finding": "49 ordinary calibration and 32 fresh native custody receipts newly admitted without altering earlier proofs. Calibration 2/9 and fresh 2/6 sites offered qualifying first custody choices; all four actual paid acquisitions while controls did not hold the target on that choice. Fresh Mira control censored, Aster later held target 7.20 simulated seconds later.",
       "limit": "Research-only typed custody adapter and bounded preference; limited native fresh panel, 11/15 sites no gate. Not arbitrary physical outcomes, task reward, broad utility or stable native integration. Fresh active detachments 18 vs19 controls; no general efficiency claim."
     },
@@ -143,8 +248,13 @@
       "id": "adaptive-persistence-regulation",
       "name": "Experience-sensitive regulation of persistence and exploration",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-30-native-regulation/README.md", "docs/research/bottom-up-2026-12-31-native-holdout/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-30-native-regulation/README.md",
+        "docs/research/bottom-up-2026-12-31-native-holdout/README.md"
+      ],
       "finding": "Calibration: three of 851 menus (nine ordinary native runs) offered a different untried same-source near-tie motor after distinct firsthand paid non-detachments; two active actions detached, third held (secondary). Fresh holdout: four of six sites qualified, zero of four first interventions detached or acquired custody; two no gate. All controls exactly matched native behavior.",
       "limit": "Authored bounded experience-sensitive pressure, not subjective frustration or learned internal dynamics. Fresh null: changing actions alone does not reliably help, more evidence-sensitive arbitration needed. No aggregate efficiency claim, native integration, or portable genome integration."
     },
@@ -152,8 +262,12 @@
       "id": "native-decision-arbitration",
       "name": "Coordinating motivational pressure with learned physical expectations",
       "status": "research-diagnostic",
-      "implementation": ["docs/research/bottom-up-2026-12-31-native-arbitration/arbitrate.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-native-arbitration/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-native-arbitration/arbitrate.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-native-arbitration/README.md"
+      ],
       "finding": "One previously audited co-eligible disagreement in six ordinary sites. Combined selected Mira's own evidence-supported grasp, attained actual custody 18.55 simulated seconds before pressure-only and evidence-withheld, and 15.58 before native shadow. All four matched prefixes, complete controls and 23 guards verified.",
       "limit": "Selected single diagnostic, not fresh holdout, generalized emotion or learned utility. Five sites lacked disagreement; combined and pressure-only had identical total custody/detachment. No native integration."
     },
@@ -161,8 +275,13 @@
       "id": "physical-outcome-prediction",
       "name": "Predicting physical outcomes from individual experience",
       "status": "research-diagnostic",
-      "implementation": ["dna/experimental/outcome-predictor.mjs", "docs/research/bottom-up-2026-12-31-outcome-prediction/native-prediction-port.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-outcome-prediction/README.md"],
+      "implementation": [
+        "dna/experimental/outcome-predictor.mjs",
+        "docs/research/bottom-up-2026-12-31-outcome-prediction/native-prediction-port.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-outcome-prediction/README.md"
+      ],
       "finding": "613 prequential forecasts, 552 certified outcomes on 15 ordinary native streams; both learned models beat uniform. Visual cue+motor did not beat motor-only overall log loss; on supported distinct-target subsets it improved calibration 0.63736 vs 0.68811 (112) and holdout 0.62309 vs 0.70976 (103). 2452 independent probability checks and 41 guards, exact repeat.",
       "limit": "Retrospective prequential audit with no choice influence; 61 unknowns unscored. Prior cohorts used for other experiments; no new causal holdout, learned value, uncertainty-directed action or global utility."
     },
@@ -170,8 +289,12 @@
       "id": "general-specific-prediction",
       "name": "General expectations adapted by specific firsthand evidence",
       "status": "research-verified",
-      "implementation": ["dna/experimental/general-specific.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-general-specific/README.md"],
+      "implementation": [
+        "dna/experimental/general-specific.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-general-specific/README.md"
+      ],
       "finding": "Six new native ordinary simulations frozen before outcomes: 278 motor forecasts, 224 certified outcomes. Hierarchical log loss 0.79467 vs motor-only 0.85245 and cue+motor 0.87875; improved over motor-only at each site and both agents, and over fallback 0.82253 overall. 100 supported cases 0.54372 vs 0.60612 cue+motor. 1668 checks, 26 guards, exact repeat.",
       "limit": "Prequential prediction only, no causal choice effect. All sites start near grassy cues; 54 unknown outcomes excluded. Top-label accuracy favors simple fallback. No reward, learned value, neural system or native integration."
     },
@@ -179,8 +302,12 @@
       "id": "predictive-curiosity",
       "name": "Curiosity guided by competing learned expectations",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-31-predictive-curiosity/predictive-curiosity.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-predictive-curiosity/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-predictive-curiosity/predictive-curiosity.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-predictive-curiosity/README.md"
+      ],
       "finding": "61 qualifying disagreements across 18/21 ordinary native sites; latest cohort 5/6 first gates tested in 15 matched runs. All five yielded certified observations, including two non-detachments. Two later comparable new-target contacts improved actual-outcome probability 0.40 to 0.52 when the intervention observation was retained; three lacked later comparable outcome. Fresh integrated native panel: the preregistered first predictive-curiosity rank acquired custody 5.25 simulated seconds earlier, avoiding one pull, in an otherwise exactly matched prior trajectory.",
       "limit": "Authored optional near-tie decision rule, individual learned predictions; selected diagnostic cohort. Same-active-path memory omission tests evidence effect, not counterfactual later choice. No subjective curiosity, global utility, or native integration."
     },
@@ -188,8 +315,14 @@
       "id": "peer-custody-observation",
       "name": "Recognizing physical state changes in another individual",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-31-peer-custody/peer-custody.mjs", "docs/research/bottom-up-2026-12-31-peer-custody/visible-custody-transition.mjs", "docs/research/bottom-up-2026-12-31-peer-custody/peer-custody-memory.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-peer-custody/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-peer-custody/peer-custody.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-custody/visible-custody-transition.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-custody/peer-custody-memory.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-peer-custody/README.md"
+      ],
       "finding": "21 ordinary native streams: strict complete-motion perception found two certified custody observations, both correctly recognized from own exemplars, one before matching firsthand custody. State-only rule found 38 tentative transitions, 37 certified and one unverified, 35 additional certified, 17 before matching firsthand custody. Private memory replay retained all 38; 30240 checks, 35 guards.",
       "limit": "No observed motor inferred from state-only evidence; 76/113 peer custody contacts undetected. Not unbiased firsthand data, no decision effect, new-target transfer, learned technique or native integration."
     },
@@ -197,8 +330,14 @@
       "id": "peer-outcome-inquiry",
       "name": "Peer outcome-directed personal inquiry",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-31-peer-inquiry/peer-inquiry.mjs", "docs/research/bottom-up-2026-12-31-peer-inquiry/peer-attention.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-peer-inquiry/README.md", "docs/research/bottom-up-2026-12-31-peer-inquiry-holdout/RESULT.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-peer-inquiry/peer-inquiry.mjs",
+        "docs/research/bottom-up-2026-12-31-peer-inquiry/peer-attention.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-peer-inquiry/README.md",
+        "docs/research/bottom-up-2026-12-31-peer-inquiry-holdout/RESULT.md"
+      ],
       "finding": "No same-source motor gate across 1,992 optional menus in 21 sites. A distinct route attention rule found one first gate; Aster used remembered peer state with own unresolved observations to approach a different visible item at the same location, first paid contact completed 32.33 simulated seconds earlier than matched controls. Three new native runs, exact prefixes and controls, 35 guards. Fresh site1 later yielded a genuine peer-inquiry motor gate: Mira observed another source custody without a peer motor label, then used earlier own paid grasp successes on other cues rather than strike on a new visible cluster; zero same-cue earlier custody in full own history. Active custody at756.933s, both ordinary and use-disabled control first nondetachment then custody760.250s, 51 checks, 3.317s less trial/error.",
       "limit": "One fresh matched causal social inquiry case; no later distinct same-cue reuse in active horizon, direct imitation or peer knowledge copying, long-range skill retention, utility generalization, moral behavior or default integration."
     },
@@ -206,8 +345,12 @@
       "id": "recurrent-individual-development",
       "name": "Integrated recurrent individual development",
       "status": "research-diagnostic",
-      "implementation": ["docs/research/bottom-up-2026-12-31-native-lifetime/lifetime-learner.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-native-lifetime/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-native-lifetime/lifetime-learner.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-native-lifetime/README.md"
+      ],
       "finding": "42 guards and exact 180s no-use parity. Two fresh ordinary 480s sites, 6 matched long simulations: recurrent active assembly applied 11 choices, 9 certified positive physical outcomes, 2 nondetachments. Both first divergences yielded active physical success, one control certified nondetachment, other ambiguous. 208 scored active forecasts, log loss 0.55968 vs motor 0.66421.",
       "limit": "Hand-authored arbitration, limited grassy-start cohort. Later choices not matched causal comparisons. Peer-withheld exactly matches active; no peer influence. Overall custody 36 active versus 40 shadow, identical detachment 39. No general utility, subjective emotion, neural learning, native integration or full lifetime memory claim."
     },
@@ -215,8 +358,13 @@
       "id": "feature-level-generalization",
       "name": "Feature-level perceptual generalization (negative diagnostic)",
       "status": "research-diagnostic",
-      "implementation": ["dna/experimental/feature-predictor.mjs", "docs/research/bottom-up-2026-12-31-feature-prediction/appearance-port.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-feature-prediction/README.md"],
+      "implementation": [
+        "dna/experimental/feature-predictor.mjs",
+        "docs/research/bottom-up-2026-12-31-feature-prediction/appearance-port.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-feature-prediction/README.md"
+      ],
       "finding": "Prequential audit 25 ordinary native streams, 1339 forecasts, 1182 certified outcomes, 615 partially supported, 19845 independent checks and 30 safeguards. Adaptive relative-reliability mixture improved on fixed feature mixture across all cohorts but both underperformed the unchanged general-specific baseline, including unseen full cues with partial feature support.",
       "limit": "No improvement or decision activation established. Retrospective reused trajectories, native descriptive appearance not learned raw perception, partially shared features may be misleading. Opt-in only; not used by integrated lifetime or production."
     },
@@ -224,8 +372,12 @@
       "id": "selective-feature-relevance",
       "name": "Selective learned feature-value relevance",
       "status": "research-diagnostic",
-      "implementation": ["dna/experimental/selective-feature.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-selective-feature/README.md"],
+      "implementation": [
+        "dna/experimental/selective-feature.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-selective-feature/README.md"
+      ],
       "finding": "Two genuinely fresh 480-second mixed-appearance native shadow simulations, 204 forecasts, 186 certified. 15 activated, 12 scored; 174 scored abstentions exactly equal incumbent. Log loss 0.570728 selective vs 0.570859 incumbent and 0.591518 broad adaptive. 5288 independent checks, 26 guards.",
       "limit": "Tiny improvement, 5 better/5 worse/2 tied among activations, all familiar cue strike nondetachment and no novel full cue activated. No proven generalization, social transfer or causal choice influence. Strictly opt-in research; not integrated."
     },
@@ -233,8 +385,13 @@
       "id": "body-effect-chain",
       "name": "Firsthand physical-to-bodily conditional procedure memory",
       "status": "research-diagnostic",
-      "implementation": ["dna/experimental/body-chain-memory.mjs", "docs/research/bottom-up-2026-12-31-body-chain/native-body-chain-port.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-body-chain/README.md"],
+      "implementation": [
+        "dna/experimental/body-chain-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-body-chain/native-body-chain-port.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-body-chain/README.md"
+      ],
       "finding": "Six retained ordinary 480-second native streams: 178 exact paid direct samples, 205 recognized feedbacks on 120 ingestion episodes. 403 prequential acquisition queries, 7 with conditionally supported own body-relief chains, all acquired custody; no later matching retained relief feedback. 621 checks, 33 safeguards, exact repeat.",
       "limit": "Retrospective final retained ledger lower bound, not live decision influence. Four query follow-throughs physically interrupted, two swallowed with no retained feedback, one no sample. No proven new-source relief transfer, bodily adequacy, global reward or subjective emotion."
     },
@@ -242,17 +399,28 @@
       "id": "live-body-effect-memory",
       "name": "Live retention of individual physical-to-body procedure knowledge",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-31-live-body-chain/live-body-chain.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-live-body-chain/README.md", "docs/research/bottom-up-2027-01-01-integrated-native-genome/seeded-habitat/RESULT.md", "docs/research/bottom-up-2027-01-01-integrated-native-genome/food-memory-choice/RESULT.md"],
-      "finding": "Two native 960-second extensions, exact first 480-second prefixes. 107 valid live body feedback chains retained, 79 unavailable to final native reconstruction and all 79 had missing canonical continuity or recognition events. 183 admitted queries, 15 supported; two later own matched conditional relief confirmations, four need paths. 370 replay/parity checks, 17 guards. Two independent natural ecology-seed 480s runs, 96 cross-linked own acquisition/sample/body feedback chains, 46 sustained relief and 50 water relief. Seven carcass-derived sustained relief receipts in one site; both agents formed native supported pull/sample techniques. Second site 31 sustained plant-material relief, no carcass. All research ranks withheld; no hunting claim. Native learned-technique retrieval matched test, exact 48-field shadow and 251 gated checks: one-turn withholding changed Aster’s food move to exploration, delayed actual new material and sample 2.8667s; ordinary confirmed subsequent relief, withheld feedback unobserved by horizon.",
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-live-body-chain/live-body-chain.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-live-body-chain/README.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/seeded-habitat/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/food-memory-choice/RESULT.md"
+      ],
+      "finding": "Two native 960-second extensions, exact first 480-second prefixes. 107 valid live body feedback chains retained, 79 unavailable to final native reconstruction and all 79 had missing canonical continuity or recognition events. 183 admitted queries, 15 supported; two later own matched conditional relief confirmations, four need paths. 370 replay/parity checks, 17 guards. Two independent natural ecology-seed 480s runs, 96 cross-linked own acquisition/sample/body feedback chains, 46 sustained relief and 50 water relief. Seven carcass-derived sustained relief receipts in one site; both agents formed native supported pull/sample techniques. Second site 31 sustained plant-material relief, no carcass. All research ranks withheld; no hunting claim. Native learned-technique retrieval matched test, exact 48-field shadow and 251 gated checks: one-turn withholding changed Aster\u2019s food move to exploration, delayed actual new material and sample 2.8667s; ordinary confirmed subsequent relief, withheld feedback unobserved by horizon.",
       "limit": "The experimental live collector remains diagnostic; the separate native retrieval ablation establishes one source-specific causal choice, not transfer to a new carcass, sufficient long-term nourishment or subjective emotion. Earlier 960s extension: 35 recognized signals unqualified, no proof of relief on other 17 need paths. Research only."
     },
     {
       "id": "body-relevant-choice",
       "name": "Need-relevant individual body-effect appraisal",
       "status": "research-verified",
-      "implementation": ["dna/experimental/body-relevance.mjs", "docs/research/bottom-up-2026-12-31-body-relevance/body-relevance-opportunity.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-body-relevance/README.md"],
+      "implementation": [
+        "dna/experimental/body-relevance.mjs",
+        "docs/research/bottom-up-2026-12-31-body-relevance/body-relevance-opportunity.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-body-relevance/README.md"
+      ],
       "finding": "727 optional menus from two reproduced native shadows, 2 eligible decisions on one site/source. Three matched 960s variants: acquisition 29.43 simulated seconds sooner but sampling 17.93 seconds later with no recognized relief by horizon; continuation alone produced paid sampling and own recognized energy easing 22.32 seconds sooner than both controls. 1558 audit checks, 146 causal/endpoint checks.",
       "limit": "One calibrated site, second site no gate, same previously handled object. Authored need appraisal and native menu; individual learned source/motor/outcome associations. No generalization, improved overall survival, subjective emotion or default production activation."
     },
@@ -260,8 +428,13 @@
       "id": "conditional-body-intention",
       "name": "Conditional learned intention after verified acquisition",
       "status": "research-verified",
-      "implementation": ["docs/research/bottom-up-2026-12-31-body-intention/body-intention.mjs", "docs/research/bottom-up-2026-12-31-body-intention/intent-opportunity.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-body-intention/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-body-intention/body-intention.mjs",
+        "docs/research/bottom-up-2026-12-31-body-intention/intent-opportunity.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-body-intention/README.md"
+      ],
       "finding": "Two matched native 960s runs on calibrated site: exact prior body-active path reproduced with intention influence withheld; active follows prior learned grasp-to-sample path at next ordinary menu, paid swallow 70.33 seconds earlier than same acquisition controls, own energy recognition 52.40 seconds earlier than original shadow. 91 trace/receipt/recognition checks, 23 guards.",
       "limit": "One previously handled calibration source/site; three completed frozen fresh sites had no qualifying intention opportunity and the fourth original host aborted in both modes. Authored retention and arbitration, acquired conditional association. No holdout generalization, subjective intention or feelings, or global bodily utility claim. Native host interruption semantics, not portable or default-integrated."
     },
@@ -269,8 +442,14 @@
       "id": "route-contextual-failure",
       "name": "Actor-owned contextual warning of repeated route blockage",
       "status": "research-diagnostic",
-      "implementation": ["docs/research/bottom-up-2026-12-31-route-frontier/route-memory/route-failure-memory.mjs", "docs/research/bottom-up-2026-12-31-route-frontier/route-memory/native-route-port.mjs", "docs/research/bottom-up-2026-12-31-route-frontier/frontier-preference.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-route-frontier/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-route-frontier/route-memory/route-failure-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-route-frontier/route-memory/native-route-port.mjs",
+        "docs/research/bottom-up-2026-12-31-route-frontier/frontier-preference.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-route-frontier/README.md"
+      ],
       "finding": "One native calibration site: 49 of 55 scored prequential warned routes blocked, 6 arrived, 1 additional unknown. Two matched 180s replays: first alternate frontier had exactly same blocked waypoint, completion time and physical position as incumbent; 5 actual alternatives, 50 versus 47 blocked routes, 53 arrivals in both. No relief or opportunity improvement.",
       "limit": "Endpoint correlation is not a causal component model; no permanent avoidance, map knowledge, generalization, improvement or default activation. Negative result motivates learning path components rather than just endpoints."
     },
@@ -278,8 +457,14 @@
       "id": "route-component-evidence",
       "name": "Personally experienced directed route component evidence",
       "status": "research-diagnostic",
-      "implementation": ["docs/research/bottom-up-2026-12-31-route-components/route-component-memory.mjs", "docs/research/bottom-up-2026-12-31-route-components/native-component-port.mjs", "docs/research/bottom-up-2026-12-31-route-components/component-preference.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-route-components/README.md"],
+      "implementation": [
+        "docs/research/bottom-up-2026-12-31-route-components/route-component-memory.mjs",
+        "docs/research/bottom-up-2026-12-31-route-components/native-component-port.mjs",
+        "docs/research/bottom-up-2026-12-31-route-components/component-preference.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-route-components/README.md"
+      ],
       "finding": "Two exact matched 360s native prefixes, 126 certified ordinary route receipts per run, 546 passed and 98 blocked components, zero proof errors. 97 unique exact blocked component keys, just one repeated. 220 survey menus, no qualifying warning or new choice; exact trajectory parity.",
       "limit": "Verified component observation and bounded memory, no causal choice or survival improvement; native local edge recovery already limits repeats. One calibration region, no default activation or generalization."
     },
@@ -287,17 +472,27 @@
       "id": "predictive-learning-attention",
       "name": "Curiosity-driven choice of visible object using expected predictive change",
       "status": "research-verified",
-      "implementation": ["dna/experimental/predictive-change.mjs", "docs/research/bottom-up-2026-12-31-curiosity-attention/curiosity-attention.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-curiosity-attention/README.md"],
-      "finding": "Frozen same-object progress gate zero opportunities; separate different-object attention audit found 5 opportunities across 5 completed streams. Matched calibration chose paid nondetachment observation 20.75 simulated seconds before control later obtained it. Three subsequent distinct-target forecasts more accurate with first event (0.60 vs 0.50, 0.6667 vs 0.60, 0.7429 vs 0.70). 61 paired checks. Same unchanged rule on fresh site2 selected Aster’s novel tree grasp 20.87 simulated seconds before native control; certified nondetachment, no later comparable forecast in 360s (58 checks).",
+      "implementation": [
+        "dna/experimental/predictive-change.mjs",
+        "docs/research/bottom-up-2026-12-31-curiosity-attention/curiosity-attention.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-curiosity-attention/README.md"
+      ],
+      "finding": "Frozen same-object progress gate zero opportunities; separate different-object attention audit found 5 opportunities across 5 completed streams. Matched calibration chose paid nondetachment observation 20.75 simulated seconds before control later obtained it. Three subsequent distinct-target forecasts more accurate with first event (0.60 vs 0.50, 0.6667 vs 0.60, 0.7429 vs 0.70). 61 paired checks. Same unchanged rule on fresh site2 selected Aster\u2019s novel tree grasp 20.87 simulated seconds before native control; certified nondetachment, no later comparable forecast in 360s (58 checks).",
       "limit": "Same-active-path event omission in calibration, not global policy improvement; controls eventually discovered same results. One qualifying fresh site of three completed, no later fresh prediction confirmation or new physical success. Broader attention score allows cross-object selection but observed gaps remain within 1.5. No subjective curiosity, generalization or production/default activation."
     },
     {
       "id": "unified-development-assembly",
       "name": "Coordinated individual developmental genome assembly",
       "status": "research-diagnostic",
-      "implementation": ["dna/experimental/unified-arbitration.mjs", "docs/research/bottom-up-2026-12-31-unified-genome/unified-run.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-unified-genome/README.md"],
+      "implementation": [
+        "dna/experimental/unified-arbitration.mjs",
+        "docs/research/bottom-up-2026-12-31-unified-genome/unified-run.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-unified-genome/README.md"
+      ],
       "finding": "Single opt-in assembly shares native individual outcome model across lifetime and broader attention, live body feedback, intention and peer modules, authored scoped arbitration. Two frozen sparse 960s matched pairs completed exact parity with 64 optional menus and zero qualifying proposals. Two naturally water-accessible enriched sites: 24 enacted experience-guided choices (14 physical successes, 7 nondetachment, 3 unknown), one intention formed but interrupted, 115 live body feedbacks. Matched site1 first decision acquired custody vs native strike nondetachment. Both modes independently collected/drank water and recognized easing before research divergence; 498 trace checks and 744 water-proof checks.",
       "limit": "Water care dominated both sparse sites; two enriched sites demonstrate active assembly, not causal superiority on subsequent differing paths or generalization to sparse sites. No peer-driven choice or follow-through benefit yet. Initial authored arbitration, not learned value or neural weights; no default activation or assumed human intelligence."
     },
@@ -305,17 +500,29 @@
       "id": "developmental-runtime",
       "name": "Executable private developmental genome lifecycle",
       "status": "research-verified",
-      "implementation": ["dna/experimental/developmental-genome.mjs", "docs/research/bottom-up-2026-12-31-developmental-genome-runtime/native-genome-port.mjs"],
-      "evidence": ["docs/research/bottom-up-2026-12-31-developmental-genome-runtime/README.md"],
-      "finding": "Portable factory provisions each individual’s own shared outcome predictor, body memory, lifetime/peer and proof adapters, intention, idempotent scope open and retirement. Native 480s replay exactly matches enriched active prefix, including 308 decisions, 156 contacts, 102 forecasts, 44 body feedback records, 10 activated choices and one formed intention. 22 exact prefix checks plus scope/injection/privacy/cleanup guards.",
+      "implementation": [
+        "dna/experimental/developmental-genome.mjs",
+        "docs/research/bottom-up-2026-12-31-developmental-genome-runtime/native-genome-port.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2026-12-31-developmental-genome-runtime/README.md"
+      ],
+      "finding": "Portable factory provisions each individual\u2019s own shared outcome predictor, body memory, lifetime/peer and proof adapters, intention, idempotent scope open and retirement. Native 480s replay exactly matches enriched active prefix, including 308 decisions, 156 contacts, 102 forecasts, 44 body feedback records, 10 activated choices and one formed intention. 22 exact prefix checks plus scope/injection/privacy/cleanup guards.",
       "limit": "Host-specific port behavior remains supplied; same capture scope only, previous scope memory retired. Architectural parity not new learned capability, neural weights, cross-world generalization or default activation."
     },
     {
       "id": "communication",
       "name": "Emergent communication and teaching",
       "status": "native-scaffold",
-      "implementation": ["src/character-message-core.js", "src/character-message-runtime.js", "src/observational-learning.js"],
-      "evidence": ["docs/architecture.md", "docs/OBSERVATIONAL-LEARNING.md"],
+      "implementation": [
+        "src/character-message-core.js",
+        "src/character-message-runtime.js",
+        "src/observational-learning.js"
+      ],
+      "evidence": [
+        "docs/architecture.md",
+        "docs/OBSERVATIONAL-LEARNING.md"
+      ],
       "finding": "Current game has untrained character sequence models, supplied paid visual-reference protocol and firsthand observation-to-inquiry mechanisms.",
       "limit": "No stable autonomous vocabulary, intentional shared signal meaning, novel grammar, or reliably transferred skill demonstrated."
     },
@@ -323,9 +530,15 @@
       "id": "cross-world-learning",
       "name": "Learning from scratch across distinct experimental hosts",
       "status": "research-verified",
-      "implementation": ["dna/experience-learner.mjs", "docs/research/bottom-up-2026-12-30-actuator-host/hinge-adapter.mjs"],
-      "evidence": ["dna/README.md", "docs/research/bottom-up-2026-12-30-actuator-host/README.md"],
-      "finding": "Unchanged stable experience DNA from relational workbench learned actuator pulses in a distinct joint simulation. All 128 matched first divergences changed an untouched hinge with no change to that target in either control; same-target opposite-pulse alternatives in 12. All 876 ranks produced displacement. Controls later achieved same direction 3–66 simulated seconds later (mean 29.30).",
+      "implementation": [
+        "dna/experience-learner.mjs",
+        "docs/research/bottom-up-2026-12-30-actuator-host/hinge-adapter.mjs"
+      ],
+      "evidence": [
+        "dna/README.md",
+        "docs/research/bottom-up-2026-12-30-actuator-host/README.md"
+      ],
+      "finding": "Unchanged stable experience DNA from relational workbench learned actuator pulses in a distinct joint simulation. All 128 matched first divergences changed an untouched hinge with no change to that target in either control; same-target opposite-pulse alternatives in 12. All 876 ranks produced displacement. Controls later achieved same direction 3\u201366 simulated seconds later (mean 29.30).",
       "limit": "One-step learning from blank state in two internally designed workbenches; not third-party implementation, knowledge transfer, full generalization, arbitrary plans or native game. Both controls eventually moved every hinge; active spent more model energy."
     },
     {
@@ -391,7 +604,7 @@
         "docs/research/bottom-up-2026-12-31-expression-fresh/RESULT.md"
       ],
       "finding": "Controlled 480s native apple-variant actual live appraisal trajectory, read-only synthetic outward pose port. 29 consecutive visible peer pose changes: 11 tentative own-prototype matches all validated, 18 abstentions, zero wrong; 3918 checks. Aster abstained from two early concern expressions without own calibration; Mira matched one later Aster concern change only after two own concern experiences, cosine .99999. No private peer label used for inference. Live opt-in replay reproduced all matches and exact behavior (67 checks). Second geometry-selected site matched 3 relief-like changes, 13 abstentions, zero wrong, 54 checks and exact behavioral parity; no qualifying late concern observation.",
-      "limit": "Authored nonsemantic virtual pose projection on one calibration, not rendered body motion; no subjective emotion, empathy, categorical proof of another body’s state, causal behavioral transfer, reproduced concern in fresh geometry, or default activation."
+      "limit": "Authored nonsemantic virtual pose projection on one calibration, not rendered body motion; no subjective emotion, empathy, categorical proof of another body\u2019s state, causal behavioral transfer, reproduced concern in fresh geometry, or default activation."
     },
     {
       "id": "own-variation-calibration",
@@ -771,112 +984,112 @@
       "finding": "Two native ordinary 960s habitats with research-only finite-stock loose-produce physics: 16 attested loose releases, 11 clean own grasps, five sustained three-action paths. 30 conservative exact bodily records, 78 adapter assertions, 95 portable guards. Second live shadow 17 endpoint records exact replay, 14 conservative; 53 actual menu queries, 15 clean-supported, 38 ambiguous-only. First site one later complete different-source path after earlier own relief. Matched one-shot first-motor calibration 166 checks, 28 exact prefix fields: own earlier full-path evidence selected available strike and produced the loose successor 9.85s earlier. Both controls later completed; active did not.",
       "limit": "Same-actor/session/epoch/scene identity and actual paid endpoint receipts only; uninterrupted visibility/custody explicitly not claimed. Three live records had intervening peer handling and are uncertain; do not use ambiguous-only records as behavior proof. Authored physical affordance separate from acquired memory. No default or choice authority; first-motor calibration separate, full-path causal null. At choice hands full (4/4), grasp not offered for 248.12s; capacity and further intention bottleneck remain."
     },
-      {
-        "id": "own-opportunity-readiness",
-        "name": "Learn body-state-dependent action availability",
-        "status": "portable-research-verified",
-        "implementation": [
-          "dna/experimental/own-readiness.mjs",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/native-readiness-port.mjs"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md",
-          "dna/tests/own-readiness.mjs"
-        ],
-        "finding": "Three ordinary native 960s habitats. 2260 distinct target/appearance/body-state/motor opportunity observations; 702 paired predictions, 673 correct, no false unavailable predictions. The first encounter of a different identity yielded 297 correct of 297 tentative predictions; remaining cases abstained. Fresh holdout 174/178 correct: selective Brier reduction grasp 36.62%, pull 47.34%, catch 30.51%. No fixed occupancy threshold.",
-        "limit": "Actual local optional menu availability, not underlying physical feasibility or guaranteed success. Only own prior evidence from different targets; ambiguous evidence abstains; original early causal gate remained insufficient. No action authority."
-      },
-      {
-        "id": "learned-own-state-transition",
-        "name": "Learn the change in own numerical state after paid actions",
-        "status": "portable-research-verified",
-        "implementation": [
-          "dna/experimental/own-state-transition.mjs",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/audit-state-transitions.mjs"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md",
-          "dna/tests/own-state-transition.mjs"
-        ],
-        "finding": "Actual paid success and failure observations linked to before/after own sensory menus with no intervening own decision/request. Forecasts learn direction and magnitude from distinct prior objects, not action names. Fresh holdout includes 18/18 release-transition predictions correct; failures and uncertain transitions retained.",
-        "limit": "Endpoint observation is not uninterrupted causal proof for all body changes. Do not infer item value from missing evidence. Mixed results and abstentions, no authority."
-      },
-      {
-        "id": "learned-state-prerequisite-composition",
-        "name": "Compose learned readiness with possible preparatory state changes",
-        "status": "portable-research-verified",
-        "implementation": [
-          "dna/experimental/compose-prerequisite.mjs",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/audit-prerequisite-plan.mjs"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md",
-          "dna/tests/compose-prerequisite.mjs"
-        ],
-        "finding": "In ordinary control lives, prospectively composed choices identified 28 and 6 distinct menus with possible preparatory actions. Six naturally selected state changes had exact predicted occupied-count endpoint, and the corresponding source remained visible, nonempty and offered afterward. No later first action or qualifying near-tie was selected.",
-        "limit": "Shadow composition only; no claim naturally selected preparation was intentional, nor that the agent learned a full plan. Unknown or beneficial held items must not be released on this basis. No policy activation."
-      },
-      {
-        "id": "own-output-continuity",
-        "name": "Track an own witnessed output through actual visible, held and unknown states",
-        "status": "portable-research-verified",
-        "implementation": [
-          "dna/experimental/own-output-continuity.mjs",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/own-output-continuity/native-own-output-port.mjs"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/own-output-continuity/RESULT.md",
-          "dna/tests/own-output-continuity.mjs"
-        ],
-        "finding": "Same fixed native ordinary 960s habitat extended to 1920s, exact original 36 fields and prior final agent state. 202552 checks, 57053 output-state samples represented by 163 retained segments / 24996 serialized bytes. 3056 unheld samples independently recorded when peer invisible, 69 reappearances after unknown. One own output created at340.683s acquired at1552.55s and sampled with sustained relief; conservative receipt ancestry verified.",
-        "limit": "Observation and bounded individual record only, no rank, no continuously visible/held claim. Longer episode revealed genuine opportunity; no causal claim that native policy remembered intended goal. 29 later nonempty-source procedure offers not chosen."
-      },
-      {
-        "id": "own-output-relevance-composition",
-        "name": "Connect an own physical output with learned relevant prior custody and body effects",
-        "status": "portable-research-verified",
-        "implementation": [
-          "dna/experimental/derive-output-relevance.mjs",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/retained-output-choice/output-continuation-opportunity.mjs"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/retained-output-choice/RESULT.md",
-          "dna/tests/derive-output-relevance.mjs"
-        ],
-        "finding": "Two native matched custody experiments with exact 28-field prefixes; actual own earlier distinct bodily/grip experience supported a selected custody action 2.60s and 16.3667s earlier. The second output originated 268.75s earlier. Portable derivation exact 24 checks; full prior own evidence no contradiction.",
-        "limit": "One control real paid inspection, second offered strike refused HELD_BY_ANOTHER. No downstream benefit (first identical, second no sample); not uninterrupted ownership or full independent goal. Pure portable hypothesis, research rank isolated and default off."
-      },
-      {
-        "id": "learned-output-goal-continuation",
-        "name": "Maintain a prospective goal from verified own bodily experiences after physical preparation",
-        "status": "portable-research-verified",
-        "implementation": [
-          "dna/experimental/learned-output-goal.mjs",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/learned-output-goal/output-goal.mjs"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/learned-output-goal/RESULT.md",
-          "dna/tests/learned-output-goal.mjs",
+    {
+      "id": "own-opportunity-readiness",
+      "name": "Learn body-state-dependent action availability",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/own-readiness.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/native-readiness-port.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md",
+        "dna/tests/own-readiness.mjs"
+      ],
+      "finding": "Three ordinary native 960s habitats. 2260 distinct target/appearance/body-state/motor opportunity observations; 702 paired predictions, 673 correct, no false unavailable predictions. The first encounter of a different identity yielded 297 correct of 297 tentative predictions; remaining cases abstained. Fresh holdout 174/178 correct: selective Brier reduction grasp 36.62%, pull 47.34%, catch 30.51%. No fixed occupancy threshold.",
+      "limit": "Actual local optional menu availability, not underlying physical feasibility or guaranteed success. Only own prior evidence from different targets; ambiguous evidence abstains; original early causal gate remained insufficient. No action authority."
+    },
+    {
+      "id": "learned-own-state-transition",
+      "name": "Learn the change in own numerical state after paid actions",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/own-state-transition.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/audit-state-transitions.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md",
+        "dna/tests/own-state-transition.mjs"
+      ],
+      "finding": "Actual paid success and failure observations linked to before/after own sensory menus with no intervening own decision/request. Forecasts learn direction and magnitude from distinct prior objects, not action names. Fresh holdout includes 18/18 release-transition predictions correct; failures and uncertain transitions retained.",
+      "limit": "Endpoint observation is not uninterrupted causal proof for all body changes. Do not infer item value from missing evidence. Mixed results and abstentions, no authority."
+    },
+    {
+      "id": "learned-state-prerequisite-composition",
+      "name": "Compose learned readiness with possible preparatory state changes",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/compose-prerequisite.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/audit-prerequisite-plan.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/readiness-prerequisites/RESULT.md",
+        "dna/tests/compose-prerequisite.mjs"
+      ],
+      "finding": "In ordinary control lives, prospectively composed choices identified 28 and 6 distinct menus with possible preparatory actions. Six naturally selected state changes had exact predicted occupied-count endpoint, and the corresponding source remained visible, nonempty and offered afterward. No later first action or qualifying near-tie was selected.",
+      "limit": "Shadow composition only; no claim naturally selected preparation was intentional, nor that the agent learned a full plan. Unknown or beneficial held items must not be released on this basis. No policy activation."
+    },
+    {
+      "id": "own-output-continuity",
+      "name": "Track an own witnessed output through actual visible, held and unknown states",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/own-output-continuity.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/own-output-continuity/native-own-output-port.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/own-output-continuity/RESULT.md",
+        "dna/tests/own-output-continuity.mjs"
+      ],
+      "finding": "Same fixed native ordinary 960s habitat extended to 1920s, exact original 36 fields and prior final agent state. 202552 checks, 57053 output-state samples represented by 163 retained segments / 24996 serialized bytes. 3056 unheld samples independently recorded when peer invisible, 69 reappearances after unknown. One own output created at340.683s acquired at1552.55s and sampled with sustained relief; conservative receipt ancestry verified.",
+      "limit": "Observation and bounded individual record only, no rank, no continuously visible/held claim. Longer episode revealed genuine opportunity; no causal claim that native policy remembered intended goal. 29 later nonempty-source procedure offers not chosen."
+    },
+    {
+      "id": "own-output-relevance-composition",
+      "name": "Connect an own physical output with learned relevant prior custody and body effects",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/derive-output-relevance.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/retained-output-choice/output-continuation-opportunity.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/retained-output-choice/RESULT.md",
+        "dna/tests/derive-output-relevance.mjs"
+      ],
+      "finding": "Two native matched custody experiments with exact 28-field prefixes; actual own earlier distinct bodily/grip experience supported a selected custody action 2.60s and 16.3667s earlier. The second output originated 268.75s earlier. Portable derivation exact 24 checks; full prior own evidence no contradiction.",
+      "limit": "One control real paid inspection, second offered strike refused HELD_BY_ANOTHER. No downstream benefit (first identical, second no sample); not uninterrupted ownership or full independent goal. Pure portable hypothesis, research rank isolated and default off."
+    },
+    {
+      "id": "learned-output-goal-continuation",
+      "name": "Maintain a prospective goal from verified own bodily experiences after physical preparation",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/learned-output-goal.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/learned-output-goal/output-goal.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/learned-output-goal/RESULT.md",
+        "dna/tests/learned-output-goal.mjs",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/NATIVE-RESULT.md"
-        ],
-        "finding": "Sequential causal calibration: actual paid custody formed a tentative goal from four distinct prior own body-benefit targets; retained 9.0833s, selected learned sampling over viable paid inspection. 165 checks, 53 exact shadow fields, 28 prefix fields, 18 portable formation/query replay checks. With the separately verified corrected body, a fresh same-seed trajectory formed Mira\u2019s learned goal after actual custody and selected sample over a valid paid strike, yielding 30g actual finite intake and authenticated sustained/water relief; matched shadow never sampled this output. 157 checks, 31 exact pre-choice fields; portable support replay exact.",
-        "limit": "Earlier sequential calibration failed due false bookkeeping fullness. Corrected-body matched causal proof is a new natural trajectory in fixed 74200, not an independent world replication. Actual own custody/sample/relief verified, peer previously grasped/released the same output, no uninterrupted origin-to-outcome or global survival claim. Experimental authority isolated; no default, subjective or neural claim."
-      },
-      {
-        "id": "native-bounded-digestive-residue",
-        "name": "Separate physical digestion from bounded pending evidence",
-        "status": "research-verified",
-        "implementation": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/native-residue.patch",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/research-digestive-residues.js"
-        ],
-        "evidence": [
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/UNIT-RESULT.md",
-          "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/NATIVE-RESULT.md"
-        ],
-        "finding": "Fresh native opt-in only. 2227 unit guards, 20 mock save guards; two ordinary matched sites had first TOO_FULL replaced with exact finite 30g true ingestion and authentic later personal relief, 118+118 checks, exact 31 pre-change fields; disabled audits byte-identical to archived results. Off had 11 TOO_FULL vs on zero and one accounting-backpressure outcome. Actual goal experiment 26 physical entries and only7 pending before sample, preserving 24 pending/128 closed physical bounds.",
-        "limit": "World/body port research change, not learned innate knowledge; no production/default/main/save change or relaxation of pending proof. Existing targeted 70 pass, one unchanged prior research controller-fixture seam fails equally on baseline. Different later trajectories and coarse bodily outcomes are not global survival efficacy."
-      },
+      ],
+      "finding": "Sequential causal calibration: actual paid custody formed a tentative goal from four distinct prior own body-benefit targets; retained 9.0833s, selected learned sampling over viable paid inspection. 165 checks, 53 exact shadow fields, 28 prefix fields, 18 portable formation/query replay checks. With the separately verified corrected body, a fresh same-seed trajectory formed Mira\u2019s learned goal after actual custody and selected sample over a valid paid strike, yielding 30g actual finite intake and authenticated sustained/water relief; matched shadow never sampled this output. 157 checks, 31 exact pre-choice fields; portable support replay exact.",
+      "limit": "Earlier sequential calibration failed due false bookkeeping fullness. Corrected-body matched causal proof is a new natural trajectory in fixed 74200, not an independent world replication. Actual own custody/sample/relief verified, peer previously grasped/released the same output, no uninterrupted origin-to-outcome or global survival claim. Experimental authority isolated; no default, subjective or neural claim."
+    },
+    {
+      "id": "native-bounded-digestive-residue",
+      "name": "Separate physical digestion from bounded pending evidence",
+      "status": "research-verified",
+      "implementation": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/native-residue.patch",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/research-digestive-residues.js"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/UNIT-RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/NATIVE-RESULT.md"
+      ],
+      "finding": "Fresh native opt-in only. 2227 unit guards, 20 mock save guards; two ordinary matched sites had first TOO_FULL replaced with exact finite 30g true ingestion and authentic later personal relief, 118+118 checks, exact 31 pre-change fields; disabled audits byte-identical to archived results. Off had 11 TOO_FULL vs on zero and one accounting-backpressure outcome. Actual goal experiment 26 physical entries and only7 pending before sample, preserving 24 pending/128 closed physical bounds.",
+      "limit": "World/body port research change, not learned innate knowledge; no production/default/main/save change or relaxation of pending proof. Existing targeted 70 pass, one unchanged prior research controller-fixture seam fails equally on baseline. Different later trajectories and coarse bodily outcomes are not global survival efficacy."
+    },
     {
       "id": "own-pose-contrast",
       "name": "Recognize visible functional posture from contrasting own prior experiences",
@@ -1244,6 +1457,108 @@
       ],
       "finding": "Corrected native full-life replays: multi 8/8 tentative same-identity changed-condition axis predictions correct vs5 persistence; single-first 6/6 vs4, matched shared evidence not independent. Aster prospectively predicted calm wind before actual natural re-entry at1458.25s, persistence predicted breezy; one observed event across common matched path. 96 prior-only, scope, contradiction and bounded-memory guards. Original site74220 had insufficient distinct earlier evidence.",
       "limit": "Read-only independent physical sensory axes, no cross-identity generalization demonstrated, no bodily value, semantic purpose, task reward, subjective emotion or action authority. Actual prospective evidence is one matched shared event, not two independent confirmations."
+    },
+    {
+      "id": "own-evidence-dominance",
+      "name": "Compare independently learned admission and physical-effect evidence",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/own-evidence-dominance.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/joint-admission-effect.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/portable-joint/joint-admission-effect-portable.mjs"
+      ],
+      "evidence": [
+        "dna/tests/own-evidence-dominance.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/joint-fresh-result-1.json",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/portable-joint-fresh-0.json",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/portable-joint-fresh-1.json"
+      ],
+      "finding": "The unchanged native combined-memory near-tie comparator causally selected a pull instead of admitted nondetaching grasp in independently frozen 74226, actual paid strict source decrement and new owned visible output; later water relief independently linked. 74225 no qualifying rank, full ordinary parity. Extracted world-neutral comparator exactly matches original on 26 actual fresh admission proposals and three calibrated proposals; 22 pure and 35 fixture/parity guards.",
+      "limit": "Core comparator returns tentative candidate evidence only, not action authority, no default activation, no body reward or hidden label. Host must attest current admissibility and earlier distinct own effects. Later nourishment timing not causally matched. Independent multi-rank reuse not yet verified."
+    },
+    {
+      "id": "own-planned-approach-memory",
+      "name": "Private evidence of actually paid planned paths and earlier blocked segments",
+      "status": "portable-research-verified",
+      "implementation": [
+        "dna/experimental/own-planned-approach-memory.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/inquiry-regulation/planned-approach/fresh-native/audit-fresh-route-witness.mjs"
+      ],
+      "evidence": [
+        "dna/tests/own-planned-approach-memory.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/inquiry-regulation/planned-approach/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/inquiry-regulation/planned-approach/fresh-native/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/inquiry-regulation/planned-approach/fresh-native/fresh-planned-approach-history.json"
+      ],
+      "finding": "35 pure guards and two actual native retrospective path-projection replays: 35 earlier paid moves and 66 independent fresh paid moves. 5 and 9 later same-goal attempts after prior exact blockage all used different personally planned paths avoiding exact prior blocked directed segments; actual later arrivals and blocked outcomes remained distinct. Fresh 57-field exact observer-only parity.",
+      "limit": "Memory compares actual attested opaque route plan before completion, not generic navigation, new hidden map knowledge, optimality or causal policy authority. Past blocks are tentative historical evidence, not permanent laws. Body care and native recovery unchanged."
+    },
+    {
+      "id": "own-visible-custody-endpoint",
+      "name": "Distinct directly observed held-item consequence without quantitative source depletion",
+      "status": "research-verified",
+      "implementation": [
+        "dna/experimental/general-specific.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/custody-consequence/native-own-custody-consequence.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/custody-consequence/CALIBRATION.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/custody-consequence-fresh-0.json.gz",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/custody-consequence-fresh-1.json.gz"
+      ],
+      "finding": "Expanded read-only world port adds directly observed new own custody, even when coarse source count stays unchanged. In independent 74225 ordinary matched lives three added records; 19 changed later forecasts, strict-only Brier0.30335 vs expanded0.26932 in that subset. 74226 one extra control forecast slightly worse, active none. Identical existing generic predictor,66 native mutation/scope guards.",
+      "limit": "Distinct from strict material detachment, nourishment, action authority or behavioral improvement. Ambiguous receipt and contradictory visible custody abstain; no default or predictor-label replacement."
+    },
+    {
+      "id": "context-conditioned-custody-forecast",
+      "name": "Own prior conditional outcome forecast from personally visible numeric attributes",
+      "status": "research-diagnostic",
+      "implementation": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/custody-consequence/context-conditioned/own-context-conditioned-predictor.mjs",
+        "dna/experimental/general-specific.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/custody-consequence/context-conditioned/PROTOCOL.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/context-conditioned-fresh-0.json.gz",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/context-conditioned-fresh-1.json.gz"
+      ],
+      "finding": "Additional exact visible-count context on same earlier own distinct-source custody evidence. Independent74225 supported49 forecasts but no changes;74226 one active and two control forecasts changed and improved on tiny subset. 28 pure prior/fallback guards.",
+      "limit": "No reliable active benefit or robust context generalization established; no activation or export."
+    },
+    {
+      "id": "peer-new-held-appearance",
+      "name": "Unattributed observer-visible new held-item appearance",
+      "status": "research-diagnostic",
+      "implementation": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/peer-new-held-appearance.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/audit-peer-held-attention.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/peer-held-appearance/CALIBRATION.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/peer-held-appearance-fresh-0.json",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/peer-held-appearance-fresh-1.json",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/peer-held-attention-fresh-1.json"
+      ],
+      "finding": "Actual new peer-held item appearance without identifiable prior source, five in identical74225 lives and four each in74226 divergent lives. One early existing near-tie novel inspection opportunity for Mira at61.9833s in both74226 arms from observing Aster new held appearance at32.25s. 18 visibility/uncertainty guards.",
+      "limit": "No known peer source, action, bodily value, causal production, or teaching; shadow opportunity only, not actual choice yet."
+    },
+    {
+      "id": "effect-memory-retention-joint",
+      "name": "Read-only bounded effect memory comparison at actual joint decision menus",
+      "status": "research-diagnostic",
+      "implementation": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/joint-repetition/audit-joint-effect-retention.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/joint-effect-retention-fresh-0.json",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/joint-effect-retention-fresh-1.json",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/spatial-familiarity/broad-repetition/admission-combination/joint-effects/fresh-panel/RESULT.md"
+      ],
+      "finding": "1004+2716 proof assertions comparing full earlier actor-owned paid effects with actual retained memory at all26 fresh admission proposals. Same abstentions or same supported choice; largest prior retained/full31 and57.",
+      "limit": "No actual post-limit gate here. Full history may retain outdated contradictory effects; no unbounded memory activation or causal benefit claim."
     }
   ]
 }

@@ -114,3 +114,7 @@ export {createPeerVisibleLocationVisit,PEER_LOCATION_VISIT_RULES} from './experi
 export {createOwnLocationInquiryHistory,LOCATION_INQUIRY_RULES} from './experimental/own-location-inquiry-history.mjs';
 
 export {createOwnAmbientAxisTransfer,AMBIENT_AXIS_TRANSFER_RULES} from './experimental/own-ambient-axis-transfer.mjs';
+
+export {compareOwnEvidence,OWN_EVIDENCE_DOMINANCE_RULES} from './experimental/own-evidence-dominance.mjs';
+
+export {createOwnPlannedApproachMemory,PLANNED_APPROACH_RULES} from './experimental/own-planned-approach-memory.mjs';

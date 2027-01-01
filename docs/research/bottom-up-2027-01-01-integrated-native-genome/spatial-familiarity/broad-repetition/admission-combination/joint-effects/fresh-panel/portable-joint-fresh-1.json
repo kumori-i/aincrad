@@ -1,0 +1,246 @@
+{
+  "checks": 2161,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74226,
+      "arm": "active",
+      "seconds": 1199.9999999992374,
+      "evaluated": 8,
+      "reasons": {
+        "no-consistent-prior-nondetachment": 6,
+        "no-dominating-own-effect": 1,
+        "eligible": 1
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 12435,
+          "at": 207.25000000005707,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:721"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 14790,
+          "at": 246.5000000000883,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:725"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 22103,
+          "at": 368.38333333332696,
+          "actual": {
+            "type": "strike",
+            "targetId": "object:360"
+          },
+          "candidate": null,
+          "reason": "no-dominating-own-effect",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 24392,
+          "at": 406.53333333329226,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:732"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 25019,
+          "at": 416.98333333328276,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:360"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 25413,
+          "at": 423.54999999994345,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:730"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 42700,
+          "at": 711.6666666663481,
+          "actual": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "candidate": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "reason": "eligible",
+          "actualJointGate": true,
+          "activate": true
+        },
+        {
+          "actor": "mira",
+          "t": 52039,
+          "at": 867.3166666662065,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:744"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        }
+      ]
+    },
+    {
+      "seed": 74226,
+      "arm": "withheld",
+      "seconds": 1199.9999999992374,
+      "evaluated": 8,
+      "reasons": {
+        "no-consistent-prior-nondetachment": 6,
+        "no-dominating-own-effect": 1,
+        "eligible": 1
+      },
+      "records": [
+        {
+          "actor": "aster",
+          "t": 12435,
+          "at": 207.25000000005707,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:721"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 14790,
+          "at": 246.5000000000883,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:725"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 22103,
+          "at": 368.38333333332696,
+          "actual": {
+            "type": "strike",
+            "targetId": "object:360"
+          },
+          "candidate": null,
+          "reason": "no-dominating-own-effect",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 24392,
+          "at": 406.53333333329226,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:732"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 25019,
+          "at": 416.98333333328276,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:360"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "mira",
+          "t": 25413,
+          "at": 423.54999999994345,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:730"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        },
+        {
+          "actor": "aster",
+          "t": 42700,
+          "at": 711.6666666663481,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:511"
+          },
+          "candidate": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "reason": "eligible",
+          "actualJointGate": true,
+          "activate": false
+        },
+        {
+          "actor": "aster",
+          "t": 43804,
+          "at": 730.0666666663313,
+          "actual": {
+            "type": "grasp",
+            "targetId": "object:740"
+          },
+          "candidate": null,
+          "reason": "no-consistent-prior-nondetachment",
+          "actualJointGate": false,
+          "activate": null
+        }
+      ]
+    }
+  ]
+}

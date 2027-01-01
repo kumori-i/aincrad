@@ -1,0 +1,318 @@
+{
+  "checks": 543,
+  "seed": 74226,
+  "prefixFields": 56,
+  "prefixHash": "ffeb11bcc31e0350f0b02a8e78d7293cf591ca36f2294c89a6e4909216b1be9b",
+  "gate": {
+    "actor": "aster",
+    "t": 42700,
+    "at": 711.6666666663481,
+    "z": {
+      "reason": "eligible",
+      "authority": false,
+      "original": {
+        "reason": "eligible",
+        "index": 1,
+        "gap": 0.0676284902729094,
+        "choice": {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:511"
+          },
+          "score": 9.815685549285263,
+          "origin": null
+        },
+        "admission": {
+          "admitted": 2,
+          "denied": 0,
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:514",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motion": "still",
+              "motor": "grasp",
+              "sequence": 25,
+              "at": 70.03333333333065,
+              "effect": "admitted"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:512",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motion": "still",
+              "motor": "grasp",
+              "sequence": 36,
+              "at": 102.59999999999546,
+              "effect": "admitted"
+            }
+          ],
+          "defer": false
+        },
+        "base": {
+          "action": {
+            "type": "catch",
+            "targetId": "object:511"
+          },
+          "score": 9.883314039558172,
+          "origin": null
+        },
+        "baseAdmission": {
+          "admitted": 0,
+          "denied": 2,
+          "evidence": [
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:514",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motion": "still",
+              "motor": "catch",
+              "sequence": 26,
+              "at": 73.09999999999714,
+              "effect": "no-work-refused"
+            },
+            {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:512",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motion": "still",
+              "motor": "catch",
+              "sequence": 34,
+              "at": 97.58333333332908,
+              "effect": "no-work-refused"
+            }
+          ],
+          "defer": true
+        }
+      },
+      "index": 2,
+      "gap": 1.4222540417686105,
+      "choice": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:511"
+        },
+        "score": 8.461059997789562,
+        "origin": null
+      },
+      "admission": {
+        "admitted": 1,
+        "denied": 0,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:514",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motion": "still",
+            "motor": "pull",
+            "sequence": 27,
+            "at": 73.76666666666377,
+            "effect": "admitted"
+          }
+        ],
+        "defer": false
+      },
+      "prior": {
+        "distinct": 2,
+        "allPositive": false,
+        "allNegative": true,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 25,
+            "scene": "valley",
+            "target": "object:514",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 72.43333333333051,
+            "event": 60,
+            "startedAt": 70.03333333333065,
+            "paid": 2.3929420952904543,
+            "effect": "observed-nondetachment"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 36,
+            "scene": "valley",
+            "target": "object:512",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 104.99999999999532,
+            "event": 85,
+            "startedAt": 102.59999999999546,
+            "paid": 2.3929420952904543,
+            "effect": "observed-nondetachment"
+          }
+        ]
+      },
+      "alternativeEffects": {
+        "distinct": 2,
+        "allPositive": true,
+        "allNegative": false,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 27,
+            "scene": "valley",
+            "target": "object:514",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 78.66666666666349,
+            "event": 64,
+            "startedAt": 73.76666666666377,
+            "paid": 4.890266205126607,
+            "effect": "material-detached"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 37,
+            "scene": "valley",
+            "target": "object:512",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "pull",
+            "at": 110.46666666666168,
+            "event": 88,
+            "startedAt": 105.66666666666195,
+            "paid": 4.785884190580909,
+            "effect": "material-detached"
+          }
+        ]
+      }
+    }
+  },
+  "arms": [
+    {
+      "arm": "active",
+      "action": {
+        "type": "pull",
+        "targetId": "object:511"
+      },
+      "admitted": true,
+      "code": "piece_detached",
+      "paid": 4.335548201867105,
+      "typed": "material-detached",
+      "ownVisibleOutput": {
+        "ok": true,
+        "effect": "new-visible-owned-output",
+        "authority": false,
+        "actor": "aster",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 222
+        },
+        "eventId": 576,
+        "request": {
+          "type": "pull",
+          "targetId": "object:511"
+        },
+        "clock": {
+          "startedAt": 711.6666666663481,
+          "endedAt": 716.0166666663441,
+          "wallSeconds": 4.349999999996044,
+          "paidSeconds": 4.335548201867105,
+          "exactClockEquality": false
+        },
+        "sourceBefore": {
+          "id": "object:511",
+          "scene": "valley",
+          "position": {
+            "x": -9241.30436184185,
+            "y": 9436.809915793767
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 49
+        },
+        "sourceAfter": {
+          "id": "object:511",
+          "scene": "valley",
+          "position": {
+            "x": -9241.30436184185,
+            "y": 9436.809915793767
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 48
+        },
+        "output": {
+          "id": "object:740",
+          "scene": "valley",
+          "position": {
+            "x": -9241.30436184185,
+            "y": 9436.809915793767
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        "visibleCountDelta": -1,
+        "inventoryBefore": [
+          "object:739",
+          "object:738"
+        ],
+        "inventoryAfter": [
+          "object:739",
+          "object:738",
+          "object:740"
+        ]
+      }
+    },
+    {
+      "arm": "withheld",
+      "action": {
+        "type": "grasp",
+        "targetId": "object:511"
+      },
+      "admitted": true,
+      "code": "object_still_attached",
+      "paid": 2.0240685366780475,
+      "typed": "observed-nondetachment",
+      "ownVisibleOutput": null
+    }
+  ],
+  "admissionRankCounts": {
+    "active": 8,
+    "withheld": 8
+  },
+  "authority": "first matched generic joint causal rank only; absence is genuine opportunity null; new visible output is separate from quantitative detachment"
+}

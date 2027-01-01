@@ -1,0 +1,1465 @@
+{
+  "checks": 928,
+  "seed": 74226,
+  "authority": false,
+  "scope": "actual admitted path projection preceding exact paid completion; retrospective, no decision influence",
+  "inputRecords": 66,
+  "unavailable": 0,
+  "zeroPaid": 0,
+  "complete": 66,
+  "afterFailure": 9,
+  "counts": {
+    "different-plan-no-exact-prior-blocked-segment": 9
+  },
+  "afterFailureActual": [
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "priorFailed": [
+        254
+      ],
+      "priorArrived": [],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "other",
+      "paid": 12.000000000000176
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "priorFailed": [
+        254
+      ],
+      "priorArrived": [],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "other",
+      "paid": 11.983333333333508
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "priorFailed": [
+        254
+      ],
+      "priorArrived": [],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "blocked",
+      "paid": 1.0000000000000013
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "priorFailed": [
+        356
+      ],
+      "priorArrived": [
+        49,
+        164
+      ],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "blocked",
+      "paid": 2.583333333333329
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "priorFailed": [
+        356,
+        360
+      ],
+      "priorArrived": [
+        49,
+        164
+      ],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "blocked",
+      "paid": 1.9999999999999978
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "priorFailed": [
+        356,
+        360,
+        364
+      ],
+      "priorArrived": [
+        49,
+        164
+      ],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "blocked",
+      "paid": 4.149999999999991
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "priorFailed": [
+        356,
+        360,
+        364,
+        370
+      ],
+      "priorArrived": [
+        49,
+        164
+      ],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "arrived",
+      "paid": 3.7499999999999916
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "priorFailed": [
+        405
+      ],
+      "priorArrived": [],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "other",
+      "paid": 12.000000000000176
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9440}]",
+      "priorFailed": [
+        421
+      ],
+      "priorArrived": [
+        263,
+        320
+      ],
+      "reason": "different-plan-no-exact-prior-blocked-segment",
+      "exactBlockedEdges": [],
+      "ambiguousInitial": [],
+      "actual": "other",
+      "paid": 12.000000000000176
+    }
+  ],
+  "reports": [
+    {
+      "actor": "aster",
+      "goal": "[\"swim\",{\"x\":-9040,\"y\":9280}]",
+      "startedAt": 0.016666666666666666,
+      "event": 4,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.6666666666666671,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 1.3833333333333333,
+      "event": 7,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.4166666666666665,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9280,\"y\":9360}]",
+      "startedAt": 38.38333333333244,
+      "event": 27,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.566666666666666,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9360}]",
+      "startedAt": 52.366666666664976,
+      "event": 40,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.5166666666666666,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 54.9333333333315,
+      "event": 49,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.7999999999999985,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9280,\"y\":9200}]",
+      "startedAt": 61.46666666666446,
+      "event": 53,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.0500000000000012,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9280,\"y\":9360}]",
+      "startedAt": 85.76666666666308,
+      "event": 70,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.0500000000000012,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9280,\"y\":9440}]",
+      "startedAt": 119.36666666666117,
+      "event": 95,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 2.633333333333329,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9280,\"y\":9440}]",
+      "startedAt": 153.81666666668121,
+      "event": 118,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.5333333333333333,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9520}]",
+      "startedAt": 160.01666666668615,
+      "event": 122,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.0333333333333345,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 181.61666666670334,
+      "event": 139,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 1,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          7
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.0666666666666607,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 211.8000000000607,
+      "event": 164,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 1,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          49
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.1499999999999937,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9280,\"y\":9520}]",
+      "startedAt": 229.2333333334079,
+      "event": 179,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.1666666666666603,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 241.15000000008405,
+      "event": 187,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 2,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          7,
+          139
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.683333333333325,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9040,\"y\":9760}]",
+      "startedAt": 280.05000000007396,
+      "event": 245,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "other",
+      "paidSeconds": 11.96666666666684,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 295.8833333333929,
+      "event": 252,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "other",
+      "paidSeconds": 11.983333333333508,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":8880}]",
+      "startedAt": 296.41666666672575,
+      "event": 241,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 2.633333333333329,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9040}]",
+      "startedAt": 299.8333333333893,
+      "event": 243,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.0333333333333345,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9760}]",
+      "startedAt": 301.60000000005437,
+      "event": 245,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 4.799999999999988,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9120}]",
+      "startedAt": 307.2500000000492,
+      "event": 247,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.9999999999999978,
+      "blockedSegment": {
+        "from": "[-9199.999999999996,9757.580799441523]",
+        "to": "[-9280,9760]",
+        "initial": true
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 308.5666666667147,
+      "event": 254,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 1,
+        "priorFailedEvents": [],
+        "priorArrivals": [],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.0000000000000013,
+      "blockedSegment": {
+        "from": "[-8997.680867052884,9255.946039861834]",
+        "to": "[-9040,9280]",
+        "initial": true
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 310.23333333337985,
+      "event": 258,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 2,
+        "priorFailedEvents": [
+          254
+        ],
+        "priorArrivals": [],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "other",
+      "paidSeconds": 12.000000000000176,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9440,\"y\":9120}]",
+      "startedAt": 311.88333333337835,
+      "event": 251,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 3.6166666666666587,
+      "blockedSegment": {
+        "from": "[-9360,9680]",
+        "to": "[-9360,9600]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 326.0333333333655,
+      "event": 264,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 3,
+        "priorFailedEvents": [
+          254
+        ],
+        "priorArrivals": [],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "other",
+      "paidSeconds": 11.983333333333508,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9440}]",
+      "startedAt": 329.38333333336243,
+      "event": 263,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 2.749999999999995,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 333.60000000002526,
+      "event": 267,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 3,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          7,
+          139,
+          187
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.599999999999992,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9520,\"y\":10000}]",
+      "startedAt": 338.6666666666873,
+      "event": 271,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 9.400000000000047,
+      "blockedSegment": {
+        "from": "[-9520,9920]",
+        "to": "[-9520,10000]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 338.7166666666873,
+      "event": 266,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 4,
+        "priorFailedEvents": [
+          254
+        ],
+        "priorArrivals": [],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.0000000000000013,
+      "blockedSegment": {
+        "from": "[-8837.759705571989,9095.956320184529]",
+        "to": "[-8880,9120]",
+        "initial": true
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9519.999999942878,\"y\":9934.958482702383}]",
+      "startedAt": 348.96666666667795,
+      "event": 273,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":10000}]",
+      "startedAt": 349.7333333333439,
+      "event": 275,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 2.0999999999999974,
+      "blockedSegment": {
+        "from": "[-9520,9920]",
+        "to": "[-9440,9920]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9480.018874554555,\"y\":9921.229821385878}]",
+      "startedAt": 352.5166666666747,
+      "event": 277,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8560,\"y\":8720}]",
+      "startedAt": 352.6333333333413,
+      "event": 282,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.0833333333333344,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9280}]",
+      "startedAt": 353.2833333333407,
+      "event": 280,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 2.2999999999999967,
+      "blockedSegment": {
+        "from": "[-9440,9840]",
+        "to": "[-9360,9840]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9454.95209380633,\"y\":9840.485912221138}]",
+      "startedAt": 356.3000000000046,
+      "event": 282,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9680,\"y\":9360}]",
+      "startedAt": 357.0666666666706,
+      "event": 284,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 2.5666666666666624,
+      "blockedSegment": {
+        "from": "[-9520,9840]",
+        "to": "[-9600,9840]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9514.956415911574,\"y\":9840.005019420827}]",
+      "startedAt": 360.3333333333343,
+      "event": 286,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9840}]",
+      "startedAt": 361.10000000000025,
+      "event": 288,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.4999999999999996,
+      "blockedSegment": {
+        "from": "[-9440,9840]",
+        "to": "[-9440,9920]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9454.956415547173,\"y\":9840.000776848476}]",
+      "startedAt": 363.2833333333316,
+      "event": 290,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.08333333333333333,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9760,\"y\":9520}]",
+      "startedAt": 364.0666666666642,
+      "event": 293,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 3.1166666666666605,
+      "blockedSegment": {
+        "from": "[-9520,9760]",
+        "to": "[-9600,9760]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9519.96874108001,\"y\":9762.506029321827}]",
+      "startedAt": 367.89999999999407,
+      "event": 296,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.08333333333333333,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8960,\"y\":10000}]",
+      "startedAt": 368.6833333333267,
+      "event": 300,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 2.533333333333329,
+      "blockedSegment": {
+        "from": "[-9440,9760]",
+        "to": "[-9360,9760]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9376.441203545493,\"y\":9760.008025868941}]",
+      "startedAt": 371.8999999999904,
+      "event": 303,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8800,\"y\":9200}]",
+      "startedAt": 372.6666666666564,
+      "event": 307,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 2.4333333333333296,
+      "blockedSegment": {
+        "from": "[-9440,9760]",
+        "to": "[-9440,9680]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9428.941202713786,\"y\":9760.001074878188}]",
+      "startedAt": 375.78333333332023,
+      "event": 309,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9200,\"y\":9520}]",
+      "startedAt": 376.5499999999862,
+      "event": 312,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 3.099999999999994,
+      "blockedSegment": {
+        "from": "[-9520,9680]",
+        "to": "[-9440,9680]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9477.479991155249,\"y\":9681.175189411915}]",
+      "startedAt": 380.3666666666494,
+      "event": 314,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":8800}]",
+      "startedAt": 381.13333333331536,
+      "event": 316,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 6.516666666666649,
+      "blockedSegment": {
+        "from": "[-9440,9280]",
+        "to": "[-9440,9200]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9452.539091780816,\"y\":9280.0122508177}]",
+      "startedAt": 388.466666666642,
+      "event": 318,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.08333333333333333,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9440}]",
+      "startedAt": 389.24999999997465,
+      "event": 320,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 1,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          263
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 1.649999999999999,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 430.7499999999369,
+      "event": 356,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 2,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          49,
+          164
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 4.649999999999989,
+      "blockedSegment": {
+        "from": "[-8960,8720]",
+        "to": "[-8960,8800]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-8957.628013746245,\"y\":8727.49598968164}]",
+      "startedAt": 436.149999999932,
+      "event": 358,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 436.91666666659796,
+      "event": 360,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 3,
+        "priorFailedEvents": [
+          356
+        ],
+        "priorArrivals": [
+          49,
+          164
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 2.583333333333329,
+      "blockedSegment": {
+        "from": "[-9040,8720]",
+        "to": "[-9120,8720]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9034.44246105304,\"y\":8720.192389923694}]",
+      "startedAt": 440.1999999999283,
+      "event": 362,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.06666666666666667,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 440.9666666665943,
+      "event": 364,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 4,
+        "priorFailedEvents": [
+          356,
+          360
+        ],
+        "priorArrivals": [
+          49,
+          164
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.9999999999999978,
+      "blockedSegment": {
+        "from": "[-9036.940648657259,8720.153990481987]",
+        "to": "[-9040,8800]",
+        "initial": true
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 443.6333333332585,
+      "event": 370,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 5,
+        "priorFailedEvents": [
+          356,
+          360,
+          364
+        ],
+        "priorArrivals": [
+          49,
+          164
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 4.149999999999991,
+      "blockedSegment": {
+        "from": "[-9120,8800]",
+        "to": "[-9120,8880]",
+        "initial": false
+      }
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9119.998063301977,\"y\":8812.517151156702}]",
+      "startedAt": 448.53333333325406,
+      "event": 372,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.08333333333333333,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 449.3166666665867,
+      "event": 377,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 6,
+        "priorFailedEvents": [
+          356,
+          360,
+          364,
+          370
+        ],
+        "priorArrivals": [
+          49,
+          164
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.7499999999999916,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9120,\"y\":9200}]",
+      "startedAt": 467.1499999999038,
+      "event": 385,
+      "forecast": {
+        "reason": "previously-arrived-via-plan",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 4,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          7,
+          139,
+          187,
+          267
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [
+          267
+        ],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.599999999999992,
+      "blockedSegment": null
+    },
+    {
+      "actor": "mira",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9440}]",
+      "startedAt": 470.7666666665672,
+      "event": 395,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 3.1666666666666603,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8800,\"y\":9280}]",
+      "startedAt": 477.4166666665611,
+      "event": 403,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "other",
+      "paidSeconds": 11.96666666666684,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 490.0999999998829,
+      "event": 405,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.0000000000000013,
+      "blockedSegment": {
+        "from": "[-8917.745225211254,9175.954430567283]",
+        "to": "[-8960,9200]",
+        "initial": true
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8640,\"y\":9280}]",
+      "startedAt": 491.7666666665481,
+      "event": 411,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 1,
+        "priorFailedEvents": [
+          405
+        ],
+        "priorArrivals": [],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "other",
+      "paidSeconds": 12.000000000000176,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"swim\",{\"x\":-8800,\"y\":9040}]",
+      "startedAt": 507.51666666653375,
+      "event": 416,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "arrived",
+      "paidSeconds": 0.11666666666666665,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-8560,\"y\":8720}]",
+      "startedAt": 508.3333333331997,
+      "event": 419,
+      "forecast": {
+        "reason": "no-own-comparable-approach",
+        "authority": false,
+        "uncertain": true,
+        "retainedPriorAttempts": 0,
+        "historyIncomplete": false
+      },
+      "actual": "other",
+      "paidSeconds": 11.983333333333508,
+      "blockedSegment": null
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9440}]",
+      "startedAt": 521.0166666665215,
+      "event": 421,
+      "forecast": {
+        "reason": "own-goal-approach-history",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 2,
+        "priorFailedEvents": [],
+        "priorArrivals": [
+          263,
+          320
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "blocked",
+      "paidSeconds": 1.0000000000000013,
+      "blockedSegment": {
+        "from": "[-8757.805036844526,9015.962239828817]",
+        "to": "[-8800,9040]",
+        "initial": true
+      }
+    },
+    {
+      "actor": "aster",
+      "goal": "[\"move\",{\"x\":-9360,\"y\":9440}]",
+      "startedAt": 522.6833333331866,
+      "event": 426,
+      "forecast": {
+        "reason": "different-plan-no-exact-prior-blocked-segment",
+        "authority": false,
+        "uncertain": true,
+        "historyIncomplete": false,
+        "retainedPriorAttempts": 3,
+        "priorFailedEvents": [
+          421
+        ],
+        "priorArrivals": [
+          263,
+          320
+        ],
+        "samePlanFailed": [],
+        "samePlanArrived": [],
+        "exactPreviousBlockage": [],
+        "ambiguousInitialBlockage": []
+      },
+      "actual": "other",
+      "paidSeconds": 12.000000000000176,
+      "blockedSegment": null
+    }
+  ]
+}
