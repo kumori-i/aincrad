@@ -1593,3 +1593,36 @@ water and density band. Seed74223 zero eligible starts (retained null);
 Fresh matched context-route trial prepared for when concurrent
 calibration results permit. No new world placements, no prior private
 knowledge. See contextual-revisit/fresh-holdout/PROTOCOL.md.
+
+## Jan1 21:41 UTC: live learned information awareness and next independent holdout
+
+Genome78 shared own observed-window predictor and visibility adapter
+are optional research-only; complete package regression passed.
+The live simultaneous observer ports exactly reproduced 476 earlier
+own sensory windows and271 actual predictions in two independent
+900s native lives, ordinary62 fields intact. Learned contact-pose
+change forecast outperformed constant no-witness in overall and
+fresh aggregate actual query Brier, but action-specific information
+benefit must not be assumed. Three matched social approach choices
+(two actual arrivals, one same executed prefix timeout) provided
+no incremental witnessed information in fixed matched comparisons.
+The first live learned pause was actual paid WAITED in74230 using
+own earlier probability .275758 vs general .109375; no new physical
+change in the immediate 5s. Later private same-context estimate
+declined to .263705 after additional own no-witness sensory windows.
+This is actual independent sensory prediction, decision and update,
+not better overall survival or a subjective feeling.
+
+Next: independent pause worlds74231 and74232 (fixed static panel,
+all older starts excluded, code frozen). Source-only runner now
+prepares `observation-pause-holdout-v1/baseline` and `active`.
+Run baseline: `node dual-observed-window-holdout-baseline-run.mjs i admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld`.
+Run each active/withheld/general-only:
+`node learned-pause-holdout-run.mjs i admission-active observation-pause-holdout 900 shadow on active shadow physical active withheld multi active withheld ARM`.
+Audit `audit-learned-pause-holdout.mjs OUT ACTIVE WITHHELD GENERAL BASELINE`.
+All current module/policy guards frozen. Include no-opportunities and
+actual paid no-witness windows; do not retune score. If no incremental
+witness outcome, shift to private intervention-specific information
+value from own paid choices (distinct from passive sensory estimate),
+and actual context/care costs; no repeated chasing or imposed task
+reward. Preserve raw receipt and matched observer evidence.

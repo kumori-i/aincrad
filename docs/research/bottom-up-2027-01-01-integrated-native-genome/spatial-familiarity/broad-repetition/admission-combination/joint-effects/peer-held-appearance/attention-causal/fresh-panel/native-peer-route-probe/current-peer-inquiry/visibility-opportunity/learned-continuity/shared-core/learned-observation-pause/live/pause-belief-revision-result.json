@@ -1,0 +1,320 @@
+{
+  "checks": 222,
+  "authority": false,
+  "seed": 74230,
+  "interpretation": "actual earlier own observer windows revise the private sensory forecast; no causal attribution to the pause and no reward",
+  "out": [
+    {
+      "arm": "active",
+      "before": {
+        "at": 314.90000000004227,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "middle"
+        },
+        "probability": 0.27575757575757576,
+        "count": 19,
+        "general": {
+          "p": 0.109375,
+          "count": 62
+        }
+      },
+      "after": {
+        "at": 324.333333333367,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "middle"
+        },
+        "probability": 0.2637051039697543,
+        "count": 20,
+        "general": {
+          "p": 0.10606060606060606,
+          "count": 64
+        }
+      },
+      "addedOwnWindows": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 18615,
+          "recognizedTick": 18915,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 18915,
+          "recognizedTick": 19215,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        }
+      ],
+      "authority": false
+    },
+    {
+      "arm": "withheld",
+      "before": {
+        "at": 314.90000000004227,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "middle"
+        },
+        "probability": 0.27575757575757576,
+        "count": 19,
+        "general": {
+          "p": 0.109375,
+          "count": 62
+        }
+      },
+      "after": {
+        "at": 359.3333333333352,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "inner"
+        },
+        "probability": 0.2526041666666667,
+        "count": 21,
+        "general": {
+          "p": 0.10144927536231885,
+          "count": 67
+        }
+      },
+      "addedOwnWindows": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 18615,
+          "recognizedTick": 18915,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 18915,
+          "recognizedTick": 19215,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 19215,
+          "recognizedTick": 19515,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 20715,
+          "recognizedTick": 21015,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 21015,
+          "recognizedTick": 21315,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "inner"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        }
+      ],
+      "authority": false
+    },
+    {
+      "arm": "general-only",
+      "before": {
+        "at": 314.90000000004227,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "middle"
+        },
+        "probability": 0.27575757575757576,
+        "count": 19,
+        "general": {
+          "p": 0.109375,
+          "count": 62
+        }
+      },
+      "after": {
+        "at": 359.3333333333352,
+        "context": {
+          "coarse": "visible-contact-pose",
+          "fine": "inner"
+        },
+        "probability": 0.2526041666666667,
+        "count": 21,
+        "general": {
+          "p": 0.10144927536231885,
+          "count": 67
+        }
+      },
+      "addedOwnWindows": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 18615,
+          "recognizedTick": 18915,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 18915,
+          "recognizedTick": 19215,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 19215,
+          "recognizedTick": 19515,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 20715,
+          "recognizedTick": 21015,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "visible-contact-pose",
+            "fine": "middle"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "source": "mira",
+          "startTick": 21015,
+          "recognizedTick": 21315,
+          "observedAtStart": true,
+          "complete": true,
+          "eventOccurred": false,
+          "context": {
+            "coarse": "no-visible-contact-pose",
+            "fine": "inner"
+          },
+          "authority": false,
+          "provenance": "own-observed-window"
+        }
+      ],
+      "authority": false
+    }
+  ]
+}

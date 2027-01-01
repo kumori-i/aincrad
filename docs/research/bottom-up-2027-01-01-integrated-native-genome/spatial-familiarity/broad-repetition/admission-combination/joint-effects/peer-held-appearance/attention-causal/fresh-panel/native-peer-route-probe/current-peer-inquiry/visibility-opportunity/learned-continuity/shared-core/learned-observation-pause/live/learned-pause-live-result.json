@@ -1,0 +1,269 @@
+{
+  "checks": 2710,
+  "authority": "first learned optional pause only; no generalized skill claim",
+  "seed": 74230,
+  "gate": {
+    "actor": "aster",
+    "t": 18894,
+    "at": 314.90000000004227,
+    "choice": {
+      "reason": "eligible-observation-pause",
+      "authority": false,
+      "choice": {
+        "type": "wait",
+        "seconds": 5
+      },
+      "base": {
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 5680,
+            "y": -3120
+          }
+        },
+        "score": 5.312371973810682,
+        "origin": {
+          "objectId": "object:737",
+          "scene": "valley",
+          "position": {
+            "x": 5680.002704442685,
+            "y": -3117.4540313409075
+          },
+          "observedAt": 311.71666666671183
+        }
+      },
+      "baseline": 5.1640625,
+      "score": 5.413636363636364,
+      "forecast": {
+        "t": 18894,
+        "horizonSeconds": 5,
+        "general": 0.109375,
+        "conditioned": 0.27575757575757576,
+        "generalCount": 62,
+        "contextCount": 19,
+        "authority": false
+      }
+    },
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "damp",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "none"
+    }
+  },
+  "prefixFields": 60,
+  "prefixHash": "05aaa3bb0d29a1143d8c76fc32d9bde85377ec214a14cfcae94ad4831110687c",
+  "controlPrefixHash": "ba07bed9c1c0c083e9a815a52eaadf0cd4dabee02b5a58c6c903a57e13174225",
+  "arms": [
+    {
+      "arm": "active",
+      "actual": {
+        "type": "wait",
+        "seconds": 5
+      },
+      "paid": {
+        "admitted": true,
+        "result": {
+          "ok": true,
+          "code": "WAITED",
+          "durationSeconds": 5.016666666662104
+        },
+        "endAt": 319.9166666667044
+      },
+      "window": {
+        "frames": 20,
+        "visible": 20,
+        "witnesses": []
+      },
+      "laterWitnesses": 3,
+      "finalBodies": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "withheld",
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 5680,
+          "y": -3120
+        }
+      },
+      "paid": {
+        "admitted": true,
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 2.9999999999972715,
+          "distance": 429.99999999999994
+        },
+        "endAt": 317.90000000003954
+      },
+      "window": {
+        "frames": 20,
+        "visible": 20,
+        "witnesses": []
+      },
+      "laterWitnesses": 2,
+      "finalBodies": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "general-only",
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": 5680,
+          "y": -3120
+        }
+      },
+      "paid": {
+        "admitted": true,
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 2.9999999999972715,
+          "distance": 429.99999999999994
+        },
+        "endAt": 317.90000000003954
+      },
+      "window": {
+        "frames": 20,
+        "visible": 20,
+        "witnesses": []
+      },
+      "laterWitnesses": 2,
+      "finalBodies": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ]
+    }
+  ]
+}

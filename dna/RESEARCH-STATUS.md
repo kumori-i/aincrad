@@ -578,3 +578,18 @@ including11/29 vs4/76 without prior held appearance. A single candidate
 for bounded native five-second observation pause (Aster314.9s) was
 found from unchanged learned probability and score bounds; actual
 live matched test underway. Full78-module package tests passed.
+
+### Jan1 21:40 UTC: actual learned information-directed observation decision
+Aster74230 used his live private62 earlier sensory windows (19 contact
+context) to choose an actual paid5s observation pause at314.9s, while
+both controls moved. Prior fields60 exact;2710 matched checks.
+WAITED5.0167s; no new qualifying witness in same5s in any branch.
+222 independent chronological checks reproduce later same-context
+actual private estimate .275758 to .263705 after two more complete
+no-witness windows (20 context records,64 total). Controls also
+updated their own estimates. Real perception/expectation/choice/
+observed outcome/revision loop, but not causal information gain.
+Fresh74231/74232 held-out geometry and source frozen, no behavior
+run yet. Next measure independent actual learned pause opportunities
+and own paid intervention-specific information yield without
+changing curiosity coefficients or forcing social following.

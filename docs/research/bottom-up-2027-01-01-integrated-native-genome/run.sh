@@ -3070,7 +3070,52 @@ node test-learned-observation-pause.mjs
 node --check audit-learned-observation-pause.mjs
 replay node --max-old-space-size=4096 audit-learned-observation-pause.mjs learned-observation-pause-result.json observed-change-window-result.json "$cv/peer-fresh-peer-current-inquiry-withheld-0.json" "$cv/peer-fresh-peer-current-inquiry-withheld-1.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-0.json" "$hv/peer-inquiry-holdout-peer-route-probe-withheld-1.json"
 compareArchive learned-observation-pause-result.json "$learnedPause/learned-observation-pause-result.json"
-# LEARNED_PAUSE_LIVE_REPLAY
+learnedPauseLive="$learnedPause/live"
+mkdir -p "$lab/learned-pause-live-v1/fresh"
+cd "$lab/learned-pause-live-v1/fresh"
+cp "$lab/dual-observed-window-live-v1/fresh/"*.mjs "$lab/current-peer-holdout-panel/peer-inquiry-holdout-panel.json" .
+cp -aL "$lab/dual-observed-window-live-v1/fresh/source" source
+cp "$learnedPauseLive/"{PROTOCOL.md,learned-pause-run.mjs,learned-pause-native.patch,learned-observation-pause.mjs,test-learned-observation-pause.mjs,learned-pause-live-freeze.sha256,audit-learned-pause-live.mjs,learned-pause-live-audit-freeze.sha256,audit-pause-belief-revision.mjs,belief-revision-audit-freeze.sha256} .
+sha256sum -c learned-pause-live-freeze.sha256
+sha256sum -c learned-pause-live-audit-freeze.sha256
+sha256sum -c belief-revision-audit-freeze.sha256
+node test-learned-observation-pause.mjs
+(cd source;patch -p1 < ../learned-pause-native.patch)
+node --check source/src/discovery.js
+node --check learned-pause-run.mjs
+node --check audit-learned-pause-live.mjs
+node --check audit-pause-belief-revision.mjs
+(cd "$learnedPauseLive";sha256sum -c results.sha256)
+for arm in active withheld general-only;do
+ replay node learned-pause-run.mjs 1 admission-active peer-inquiry-holdout 420 shadow on active shadow physical active withheld multi active withheld "$arm"
+done
+replay node --max-old-space-size=4096 audit-learned-pause-live.mjs learned-pause-live-result.json peer-inquiry-holdout-learned-pause-active-1.json peer-inquiry-holdout-learned-pause-withheld-1.json peer-inquiry-holdout-learned-pause-general-only-1.json "$lab/dual-observed-window-live-v1/fresh/peer-inquiry-holdout-dual-observed-window-live-1.json" "$learnedPause/learned-observation-pause-result.json"
+compareArchive learned-pause-live-result.json "$learnedPauseLive/learned-pause-live-result.json"
+replay node --max-old-space-size=4096 audit-pause-belief-revision.mjs pause-belief-revision-result.json learned-pause-live-result.json peer-inquiry-holdout-learned-pause-active-1.json peer-inquiry-holdout-learned-pause-withheld-1.json peer-inquiry-holdout-learned-pause-general-only-1.json
+compareArchive pause-belief-revision-result.json "$learnedPauseLive/pause-belief-revision-result.json"
+# Independent holdout sources are frozen; behavior runs still pending.
+learnedPauseHoldout="$learnedPauseLive/independent-holdout"
+mkdir -p "$lab/observation-pause-holdout-panel"
+cd "$lab/observation-pause-holdout-panel"
+cp "$lab/current-peer-holdout-panel/"*.json "$lab/current-peer-holdout-panel/peer-cue.mjs" .
+cp -aL "$lab/current-peer-holdout-panel/source" source
+cp "$learnedPauseHoldout/"{PROTOCOL.md,select-observation-pause-holdout.mjs,observation-pause-holdout-panel.json,observation-pause-holdout-selection.json,learned-pause-holdout-run.mjs,dual-observed-window-holdout-baseline-run.mjs,audit-learned-pause-holdout.mjs,observation-pause-holdout-freeze.sha256} .
+sha256sum -c observation-pause-holdout-freeze.sha256
+node select-observation-pause-holdout.mjs
+cmp observation-pause-holdout-panel.json "$learnedPauseHoldout/observation-pause-holdout-panel.json"
+cmp observation-pause-holdout-selection.json "$learnedPauseHoldout/observation-pause-holdout-selection.json"
+mkdir -p "$lab/observation-pause-holdout-v1/"{baseline,active}
+cd "$lab/observation-pause-holdout-v1/baseline"
+cp "$lab/dual-observed-window-live-v1/fresh/"*.mjs "$lab/observation-pause-holdout-panel/observation-pause-holdout-panel.json" "$learnedPauseHoldout/dual-observed-window-holdout-baseline-run.mjs" .
+cp -aL "$lab/dual-observed-window-live-v1/fresh/source" source
+node --check dual-observed-window-holdout-baseline-run.mjs
+cd "$lab/observation-pause-holdout-v1/active"
+cp "$lab/learned-pause-live-v1/fresh/"*.mjs "$lab/observation-pause-holdout-panel/observation-pause-holdout-panel.json" "$learnedPauseHoldout/"{learned-pause-holdout-run.mjs,audit-learned-pause-holdout.mjs} .
+cp -aL "$lab/learned-pause-live-v1/fresh/source" source
+node --check learned-pause-holdout-run.mjs
+node --check audit-learned-pause-holdout.mjs
+# PENDING_INDEPENDENT_OBSERVATION_PAUSE_REPLAY
+
 peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"
 mkdir -p "$lab/peer-current-route-witness-v1/fresh"
 cd "$lab/peer-current-route-witness-v1/fresh"
