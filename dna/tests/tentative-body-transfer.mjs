@@ -1,0 +1,15 @@
+import a from 'node:assert/strict';import {tentativeBodyTransfer,TENTATIVE_TRANSFER_RULES} from '../experimental.mjs';
+const q={actor:'a',session:'s',scene:'v',epoch:0,sourceTarget:'new',sourceCue:'cue',secondMotor:'test',needs:['energy'],acquireMotors:['take','pull'],at:100};
+const r=(i,over={})=>({actor:'a',session:'s',scene:'v',epoch:0,sourceTarget:'old',sourceCue:'cue',firstMotor:'take',secondMotor:'test',recognizedAt:i+1,ingestionId:'i'+i,effect:'sustained',energy:'easing',pain:'none',...over});
+a.equal(tentativeBodyTransfer([],q).reason,'no-single-source-support');
+const one=tentativeBodyTransfer([r(1)],q);a.equal(one.reason,'single-source-hypothesis');a.deepEqual(one.supportedMotors,[]);
+const two=tentativeBodyTransfer([r(1),r(2)],q);a.deepEqual(two.supportedMotors,['take']);a.equal(two.uncertain,true);a.equal(two.evidence.length,2);
+a.deepEqual(tentativeBodyTransfer([r(1),r(1)],q).supportedMotors,[]);
+a.equal(tentativeBodyTransfer([r(1),r(2,{sourceTarget:'new'})],q).reason,'already-known-source');
+a.equal(tentativeBodyTransfer([r(1),r(2,{effect:'discomfort'})],q).reason,'own-adverse');
+a.equal(tentativeBodyTransfer([r(1),r(2,{sourceTarget:'different'})],q).reason,'no-single-source-support');
+a.deepEqual(tentativeBodyTransfer([r(1),r(2,{actor:'b'}),r(3,{recognizedAt:100}),r(4,{scene:'y'})],q).supportedMotors,[]);
+a.deepEqual(tentativeBodyTransfer([r(1),r(2,{energy:'unchanged'})],q).supportedMotors,[]);
+a.equal(tentativeBodyTransfer([r(1),r(2)],{...q,needs:[]}).reason,'invalid-query');
+a.equal(TENTATIVE_TRANSFER_RULES.minimumDistinctIngestions,2);
+console.log('Tentative own bodily transfer: single prior source, independent ingestions, need relevance, scope/time, harm, known-source and uncertainty guards passed');

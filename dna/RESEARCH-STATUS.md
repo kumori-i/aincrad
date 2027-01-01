@@ -1,0 +1,52 @@
+# Aincrad genome: demonstrated learning and next questions
+*January 1, 2027 research checkpoint. No production or default save changes.*
+
+The aim is a shared inherited learning process, not a world-specific
+policy or a pretrained agent. A fresh individual has senses, physical
+actions, body needs and learning mechanisms, but no acquired recipes,
+food labels, social knowledge or world-specific skill memory. Learned
+experiences belong to the individual, not the shared genome.
+
+## Verified actual behavioral milestones
+
+| Capability | Evidence and important limit |
+|---|---|
+| Individual native nourishment discovery | [Two independent richer ecological seeds](../docs/research/bottom-up-2027-01-01-integrated-native-genome/seeded-habitat/RESULT.md): both agents in one world independently extracted and sampled carcass-derived material; seven sustained bodily relief receipts. They formed their own source-specific pull→sample procedure. The second world produced plant nourishment instead. No hunting or species/diet instruction established. |
+| Learned procedure changes choice | [One-turn native technique withholding](../docs/research/bottom-up-2027-01-01-integrated-native-genome/food-memory-choice/RESULT.md): exact prior behavior; Aster's learned food-motivated movement changed to exploration with retrieval withheld, then acquisition/sample occurred 2.8667s later. The record itself remained stored. Only the ordinary arm had recorded later relief before the horizon. |
+| Social observation changes physical choice | [Matched peer motion inquiry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/directed-live/RESULT.md): Mira recognized Aster's movement from earlier own paid motion exemplars, retained a tentative source-change hypothesis for 56.45s, and chose the matching motor. Her own paid detachment occurred 32.1667s earlier than the ordinary control. Later source-specific bodily relief was 29.2s later, not an overall survival advantage. |
+| Curiosity from observing environmental change | [Direct contact](../docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-contact/RESULT.md): an actual prior observed count change prompted a new earlier contact; the first grasp failed, but later own acquisition/water relief occurred sooner. [Route case](../docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-change/RESULT.md): route changed but both timed out; no discovery advantage. No inherited meaning of the observed change. |
+| Long-term private evidence | [Natural 1920s temporal holdout](../docs/research/bottom-up-2027-01-01-integrated-native-genome/retention-diversity/NATURAL-RESULT.md): old archive supported 63 of 90 later predictions, aggregate Brier error 71.34% lower than recent-only, mostly nondetachment. Both agents still had urgent hunger; memory improvement alone is not a survival result. |
+| Sustained ordinary learning and new-instance transfer | [Two separate 960s repeated-source lives](../docs/research/bottom-up-2027-01-01-integrated-native-genome/repeated-source/RESULT.md): 44 temporal different-target physical reuse associations; three distinct new similar-looking material instances caused sustained bodily relief after earlier own same-cue/motor relief. [Matched new-instance inquiry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/partial-live/RESULT.md) caused actual earlier acquisition, sample and first sustained relief by 7.4667s, from earlier own body feedback on a different matching source. Same final coarse body state. |
+
+## Mechanisms versus demonstrations
+
+The genome includes the initial ability to learn from own paid
+physical outcomes, conditional bodily feedback, limited private
+observation memory, learned prediction, curiosity and motion
+recognition. Native bodies and host interfaces supply actual local
+sensations, action availability, consequences and bounded receipt
+proofs. Functional appraisal signals and nonverbal expression are
+experimental numerical regulation, not evidence of subjective
+emotion. No world labels or other actors' acquired memory should
+be copied into an individual.
+
+The previous 47-module research package and 57 capability records passed
+the full test suite with exact historical parity ([verification](verification-47-2027-01-01.txt)).
+This is a structured experience/association architecture, not a
+trained neural network or completed general intelligence.
+
+## Next proof
+
+The current genome is 48 modules and 58 capability records; the
+new tentative source helper passed targeted tests and actual adapter
+parity. The outstanding distinction is extending transfer across
+different appearances and composing longer useful plans without
+being told the plan. Interrupted material ancestry
+and delayed bodily feedback are separate memory problems; their
+read-only verification is frozen before use.
+
+The strongest eventual evidence will be the same inherited genome
+starting blank in meaningfully different environments, constructing
+different useful skills without environment-specific instructions.
+Portable controlled workbenches and native Aincrad studies are
+progress toward that goal, not proof it has been achieved.

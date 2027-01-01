@@ -22,7 +22,7 @@ export function createPendingCapsule(scope){
   const out=p.effect==='material-detached'?p.evidence.successor:p.evidence.sourceAfter;if(!out||out.id!==e.materialId||!cue(out)||!cue(p.evidence.sourceBefore))return reject();
   const q={...scope,sourceTarget:p.request.targetId,sourceCue:cue(p.evidence.sourceBefore),firstMotor:p.request.type,firstEvent:p.eventId,acquiredAt:p.clock.endedAt,outputTarget:e.materialId,outputCue:cue(out),secondMotor:'sample',secondEvent:c.completion.eventId,sampledAt:v.clock.endedAt,ingestionId:id,experiment:structuredClone(c.liveExperiment),event:structuredClone(c.liveEvent)};
   pending.set(id,q);if(pending.size>64){const old=pending.keys().next().value;pending.delete(old);for(const k of seen)if(k.startsWith(old+'|'))seen.delete(k);stats.evicted++;}
-  stats.registered++;stats.peak=Math.max(stats.peak,pending.size);stats.peakBytes=Math.max(stats.peakBytes,JSON.stringify([...pending.values()]).length);return Object.fromEntries(Object.entries(q).filter(([k])=>!['experiment','event'].includes(k)));
+  stats.registered++;stats.peak=Math.max(stats.peak,pending.size);stats.peakBytes=Math.max(stats.peakBytes,JSON.stringify([...pending.values()]).length);return {record:Object.fromEntries(Object.entries(q).filter(([k])=>!['experiment','event'].includes(k))),proof:{acquisition:structuredClone(ac[0]),sample:structuredClone(c),bridge:structuredClone(n.memory.experience.filter(e=>e.id>=p.eventId&&e.id<=c.completion.eventId)),acquisitionExperiment:structuredClone(n.discovery.experiments.find(e=>e.actionId===p.eventId)),sampleExperiment:structuredClone(c.liveExperiment)}};
  }
  function observe(n){
   if(closed||n.id!==scope.actor||n.epoch!==scope.epoch||n.scene!==scope.scene)return [];
@@ -36,7 +36,7 @@ export function createPendingCapsule(scope){
    const r={...Object.fromEntries(Object.entries(q).filter(([k])=>!['experiment','event'].includes(k))),feedbackId:effect.id,recognitionEvent:receipt.id,recognizedAt:receipt.at,effect:effect.effect,hunger:effect.hunger,thirst:effect.thirst,energy:effect.energy,pain:effect.pain};
    const raw={acquisitionExperiment:n.discovery.experiments.some(e=>e.actionId===q.firstEvent),acquisitionEvent:n.memory.experience.some(e=>e.id===q.firstEvent),sampleExperiment:n.discovery.experiments.some(e=>e.actionId===q.secondEvent),sampleEvent:n.memory.experience.some(e=>e.id===q.secondEvent)};
    const ids=new Set(n.memory.experience.map(e=>e.id));raw.bridgeComplete=q.secondEvent-q.firstEvent<=400&&Array.from({length:q.secondEvent-q.firstEvent+1},(_,i)=>q.firstEvent+i).every(id=>ids.has(id));
-   seen.add(k);stats.recognized++;out.push({record:structuredClone(r),raw});
+   seen.add(k);stats.recognized++;out.push({record:structuredClone(r),raw,proof:{effect:structuredClone(effect),recognition:structuredClone(receipt)}});
   }
   return out;
  }

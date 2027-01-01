@@ -62,3 +62,5 @@ export {createAmbientChangeMemory,AMBIENT_CHANGE_RULES} from './experimental/amb
 export {directedPrefixWindows,DIRECTED_PREFIX_RULES} from './experimental/directed-prefix.mjs';
 
 export {createObservedMotorSourceMemory,OBSERVED_MOTOR_RULES} from './experimental/observed-motor-source-memory.mjs';
+
+export {tentativeBodyTransfer,TENTATIVE_TRANSFER_RULES} from './experimental/tentative-body-transfer.mjs';

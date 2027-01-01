@@ -37,3 +37,13 @@ to original live collector at the same actual trajectory;
 no choice authority. A new capsule confirmation after
 old raw proof became unavailable is evidence of memory
 preservation, not new behavioral learning.
+
+Independent raw audit witness: at registration, separately
+log actual sample/acquisition receipts and the retained
+canonical event bridge used by the existing continuity
+validator. At recognition log exact current effect/event.
+These raw verification logs are not stored in the compact
+working capsule and are not inputs to decisions. Audit
+revalidates both exact paths from these actual witnesses;
+compact results retain hashes/counts. No missing proof
+is reconstructed.

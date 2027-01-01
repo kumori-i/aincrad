@@ -1,10 +1,11 @@
 # Next development: use additional genuinely sensed opportunities
 
-The genome now has 47 modules, 57 tracked capabilities and
+The genome now has 48 modules, 58 tracked capabilities and
 five host interfaces; native/default and saved games remain
 unchanged. The [complete 47-module suite](../../../dna/verification-47-2027-01-01.txt)
 passed with exit code zero at 03:22 UTC, including exact historical
-raw parity hashes and all new portable module guards.
+raw parity hashes and all then-new portable module guards. New
+48th module targeted guards and exact actual adapter parity passed.
 
 1. [Context attention](context-live/CAUSAL-RESULT.md):
    both active variants detached material, ordinary did not;
@@ -164,10 +165,13 @@ raw parity hashes and all new portable module guards.
 
 29. [Exact actual source-inquiry shadow](partial-live/SELECTION-RESULT.md)
     reproduced all 48 fields, one eligible native choice in
-    repeated seed1 at tick 27800. Active matched trial running.
+    repeated seed1 at tick 27800. [Matched active result](partial-live/RESULT.md):
+    Mira acquired a different matching material instance,
+    sampled and recognized first sustained hunger/energy relief
+    7.4667s earlier from her own previous evidence. Core
+    tentative transfer helper exact parity, module 48.
 
-**Next**: complete first actual eligibility trial, plus stored ancestry and
-delayed feedback preservation. The next extended ordinary
+**Next**: execute stored ancestry and delayed feedback preservation. The next extended ordinary
 source life is frozen separately. No learned food label.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.

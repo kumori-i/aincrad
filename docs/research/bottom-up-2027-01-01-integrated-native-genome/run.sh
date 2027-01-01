@@ -873,7 +873,18 @@ replay cmp partial-shadow-results.json "$partialLive/partial-shadow-results.json
 cp "$partialLive/selection-freeze.sha256" .
 if [ "$prepare_only" = 1 ];then cp "$partialLive/"{partial-selection.json,partial-shadow-results.json} .;fi
 sha256sum -c selection-freeze.sha256
-# Selected active matched transfer pending.
+(cd fresh;replay node partial-run.mjs 1 partial-active repeated 960 shadow)
+replay node audit-partial-live.mjs
+replay cmp partial-live-results.json "$partialLive/partial-live-results.json"
+cd "$lab/native-source-inquiry"
+cp "$partial/"{partial-source-portable.mjs,audit-partial-portable.mjs,portable-freeze.sha256} .
+cp "$repo/dna/experimental/tentative-body-transfer.mjs" .
+sha256sum -c portable-freeze.sha256
+replay node audit-partial-portable.mjs repeated0 seed0 seed1
+replay cmp partial-portable-repeated0-seed0-seed1.json "$partial/partial-source-repeated0-seed0-seed1.json"
+replay node audit-partial-portable.mjs repeated1
+replay cmp partial-portable-repeated1.json "$partial/partial-source-repeated1.json"
+node "$repo/dna/tests/tentative-body-transfer.mjs"
 
 repeatedExtension="$integrated/repeated-extension"
 mkdir "$lab/native-repeated-extension"

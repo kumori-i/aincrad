@@ -1,0 +1,541 @@
+{
+  "checks": 16,
+  "selection": {
+    "t": 27800,
+    "actor": "mira",
+    "at": 463.3333333332406,
+    "scope": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "comfortable",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "proposal": {
+      "reason": "eligible",
+      "index": 3,
+      "gap": 1.4381442973390222,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:741"
+        },
+        "score": 8.421870251186192,
+        "origin": null
+      },
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:741"
+        },
+        "score": 9.860014548525214,
+        "origin": null
+      },
+      "needs": [
+        "energy"
+      ],
+      "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+      "prior": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 132,
+          "acquiredAt": 198.45000000005007,
+          "outputTarget": "object:729",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 134,
+          "sampledAt": 202.26666666671977,
+          "ingestionId": "ingestion:8",
+          "feedbackId": "feedback:10",
+          "recognitionEvent": 162,
+          "recognizedAt": 235.43333333341283,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:729",
+          "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 132,
+          "acquiredAt": 198.45000000005007,
+          "outputTarget": "object:729",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 164,
+          "sampledAt": 238.91666666674894,
+          "ingestionId": "ingestion:11",
+          "feedbackId": "feedback:31",
+          "recognitionEvent": 328,
+          "recognizedAt": 437.8666666665971,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        }
+      ],
+      "uncertain": true
+    }
+  },
+  "prior": {
+    "decisions": "d0e02706fea85fbb106a9e6d41afa9131683e91fb72f765ec0265691251b011c",
+    "rows": "e923461f51243ba0310a9576d746f1bf4cc1dac8a6df58a0555e79b42f2d998e",
+    "contacts": "23ed142128bc7152d46eb19ce9781047afb2db796dfff0ff5e18437d5a214672",
+    "bodySamples": "c7f7f97b541da09aeb8a15988d3b0da62edcd100e9cb508f9190f0ced3fabbc0",
+    "frames": "eb08f59185a63fe589abfd8382b48750ddfa168231b75d0ef6d7a211fa6e0070",
+    "chainReceipts": "145a9cd8e1a438f22c9ff0edf3cc0326233c62062440fc23b15148ef9892abc0",
+    "proposals": "0b9ff7fcca936a8348b0ee0fe99666afa040c3140f6cd3622d312b807432ef76"
+  },
+  "first": {
+    "index": 313,
+    "shadow": {
+      "t": 27800,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 463.3333333332406,
+      "action": {
+        "type": "strike",
+        "targetId": "object:741"
+      },
+      "need": "understanding"
+    },
+    "active": {
+      "t": 27800,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 463.3333333332406,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:741"
+      },
+      "need": "understanding"
+    }
+  },
+  "shadow": {
+    "gate": {
+      "t": 27800,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 463.3333333332406,
+      "action": {
+        "type": "strike",
+        "targetId": "object:741"
+      },
+      "need": "understanding"
+    },
+    "immediate": {
+      "physical": "unknown",
+      "paid": {
+        "startedAt": 463.3333333332406,
+        "endedAt": 466.0833333332381,
+        "wallSeconds": 2.749999999997499,
+        "paidSeconds": 2.742149581441964,
+        "exactClockEquality": false
+      },
+      "result": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 2.742149581441964
+      }
+    },
+    "trials": [
+      {
+        "t": 28248,
+        "at": 470.7999999999005,
+        "completion": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 163
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "grasp",
+            "targetId": "object:741"
+          },
+          "result": {
+            "ok": true,
+            "code": "object_held",
+            "durationSeconds": 2.0573469921767127,
+            "materialId": "object:741"
+          },
+          "eventId": 358,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": 17839.999930538022,
+              "y": -237.54093591732857
+            },
+            "at": 472.86666666656527,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 489
+        },
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 163,
+          "scene": "valley",
+          "target": "object:741",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "at": 472.86666666656527,
+          "event": 358,
+          "startedAt": 470.7999999999005,
+          "paid": 2.0573469921767127,
+          "effect": "custody-acquired"
+        }
+      }
+    ],
+    "chains": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:741",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 358,
+        "acquiredAt": 472.86666666656527,
+        "outputTarget": "object:741",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 360,
+        "sampledAt": 476.13333333322896,
+        "ingestionId": "ingestion:33",
+        "feedbackId": "feedback:37",
+        "recognitionEvent": 389,
+        "recognizedAt": 509.29999999986546,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:741",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 358,
+        "acquiredAt": 472.86666666656527,
+        "outputTarget": "object:741",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 360,
+        "sampledAt": 476.13333333322896,
+        "ingestionId": "ingestion:33",
+        "feedbackId": "feedback:38",
+        "recognitionEvent": 390,
+        "recognizedAt": 515.5166666665265,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:741",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 358,
+        "acquiredAt": 472.86666666656527,
+        "outputTarget": "object:741",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 397,
+        "sampledAt": 576.7166666664708,
+        "ingestionId": "ingestion:41",
+        "feedbackId": "feedback:54",
+        "recognitionEvent": 524,
+        "recognizedAt": 775.6666666662899,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "low",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "low",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "uncomfortable",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  },
+  "active": {
+    "gate": {
+      "t": 27800,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 463.3333333332406,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:741"
+      },
+      "need": "understanding"
+    },
+    "immediate": {
+      "physical": "custody-acquired",
+      "paid": {
+        "startedAt": 463.3333333332406,
+        "endedAt": 465.3999999999054,
+        "wallSeconds": 2.066666666664787,
+        "paidSeconds": 2.0573469921767127,
+        "exactClockEquality": false
+      },
+      "result": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 2.0573469921767127,
+        "materialId": "object:741"
+      }
+    },
+    "trials": [
+      {
+        "t": 27800,
+        "at": 463.3333333332406,
+        "completion": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 160
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "grasp",
+            "targetId": "object:741"
+          },
+          "result": {
+            "ok": true,
+            "code": "object_held",
+            "durationSeconds": 2.0573469921767127,
+            "materialId": "object:741"
+          },
+          "eventId": 352,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": 17839.999930538022,
+              "y": -237.54093591732857
+            },
+            "at": 465.3999999999054,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 480
+        },
+        "proof": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "sequence": 160,
+          "scene": "valley",
+          "target": "object:741",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "motor": "grasp",
+          "at": 465.3999999999054,
+          "event": 352,
+          "startedAt": 463.3333333332406,
+          "paid": 2.0573469921767127,
+          "effect": "custody-acquired"
+        }
+      }
+    ],
+    "chains": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:741",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 352,
+        "acquiredAt": 465.3999999999054,
+        "outputTarget": "object:741",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 354,
+        "sampledAt": 468.6666666665691,
+        "ingestionId": "ingestion:33",
+        "feedbackId": "feedback:37",
+        "recognitionEvent": 384,
+        "recognizedAt": 501.8333333332056,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:741",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 352,
+        "acquiredAt": 465.3999999999054,
+        "outputTarget": "object:741",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 354,
+        "sampledAt": 468.6666666665691,
+        "ingestionId": "ingestion:33",
+        "feedbackId": "feedback:41",
+        "recognitionEvent": 393,
+        "recognizedAt": 508.0499999998666,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:741",
+        "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 352,
+        "acquiredAt": 465.3999999999054,
+        "outputTarget": "object:741",
+        "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "secondMotor": "sample",
+        "secondEvent": 388,
+        "sampledAt": 505.5666666665355,
+        "ingestionId": "ingestion:40",
+        "feedbackId": "feedback:53",
+        "recognitionEvent": 503,
+        "recognizedAt": 704.5166666663546,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "low",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "low",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "uncomfortable",
+          "activity": "resting",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  }
+}

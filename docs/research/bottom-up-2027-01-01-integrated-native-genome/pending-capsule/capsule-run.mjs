@@ -170,7 +170,7 @@ try{
       const c={...x,endTick:t,end:view(n),completion:row,liveExperiment:structuredClone(n.discovery.experiments.find(e=>e.actionId===row.eventId)??null),liveEvent:structuredClone(n.memory.experience.find(e=>e.id===row.eventId)??null)};
       const sc={actor:actorId,session:row.token.session,epoch:row.token.epoch,scene:n.scene},ck=key(sc);
       const q=capsuleFor(sc).register(n,c,contacts);
-      if(q)capsuleRegistered.push({t,record:q});
+      if(q)capsuleRegistered.push({t,...q});
      }
      if(['fill_flask','drink'].includes(row.request?.type)){
       const e=structuredClone(n.memory.experience.find(x=>x.id===row.eventId)??null);
