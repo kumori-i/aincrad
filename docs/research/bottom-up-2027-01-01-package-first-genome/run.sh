@@ -324,3 +324,5 @@ patch --batch native/native-social-anticipation-port.mjs < portable-social-adapt
 sha256sum -c freeze.sha256
 (cd native;node integrated-genome-run.mjs 0 unified-shadow unified 240 shadow)
 node audit-package-first.mjs
+
+cmp package-first-results.json "$packageFirst/package-first-results.json"
