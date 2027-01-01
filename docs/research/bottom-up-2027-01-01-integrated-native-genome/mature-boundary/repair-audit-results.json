@@ -1,0 +1,91 @@
+{
+  "validated": true,
+  "originalStillRejected": true,
+  "sourceStart": 10800,
+  "elapsed": 14400,
+  "environmentHash": "fc3c0b2db52e8cc2db24951b0e9902ae9e1ada5510e9b9d62ea99d1146057d0a",
+  "ecologyDigest": "3bdbfc16276f0afe33a022af8f25f02c81fab870b92a6e7b52cbc78995dae036",
+  "excluded": [
+    "object:681",
+    "object:683",
+    "object:680",
+    "object:682"
+  ],
+  "differences": [],
+  "added": [],
+  "sameThrough": [
+    600,
+    1200,
+    1800,
+    2400,
+    3000,
+    3600,
+    4200,
+    4800,
+    5400,
+    6000,
+    6600,
+    7200,
+    7800,
+    8400,
+    9000,
+    9600,
+    10200,
+    10800,
+    11400,
+    12000
+  ],
+  "ledgerChanges": {
+    "detritusTransferredMassGrams": {
+      "before": 0,
+      "after": 720,
+      "difference": 720
+    },
+    "detritusTransferredKcal": {
+      "before": 0,
+      "after": 440,
+      "difference": 440
+    },
+    "detritusTransferredWaterMl": {
+      "before": 0,
+      "after": 464,
+      "difference": 464
+    }
+  },
+  "final": {
+    "elapsed": 14400,
+    "plants": 628,
+    "animals": 17,
+    "materials": 54,
+    "materialFresh": 50,
+    "materialSpoiled": 4,
+    "views": {
+      "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]": {
+        "odors": {
+          "sharp and unpleasant": 4,
+          "strong": 26
+        },
+        "fresh": 26,
+        "spoiled": 4
+      },
+      "[\"still scaled body\",\"silver-grey and pale pink\",\"scales and exposed soft tissue\"]": {
+        "odors": {
+          "strong": 24
+        },
+        "fresh": 24,
+        "spoiled": 0
+      }
+    },
+    "contrastingAppearance": [
+      {
+        "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "odors": {
+          "sharp and unpleasant": 4,
+          "strong": 26
+        },
+        "fresh": 26,
+        "spoiled": 4
+      }
+    ]
+  }
+}

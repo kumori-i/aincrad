@@ -1,0 +1,18 @@
+import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import {createHash} from 'node:crypto';import a from 'node:assert/strict';
+import {createOzarkWorldGeometry} from './source/src/ozark-world-geometry.js';import {validateOzarkEcology} from './source/src/ozark-ecology.js';
+const read=p=>JSON.parse(gunzipSync(fs.readFileSync(p))),hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex'),g=createOzarkWorldGeometry();
+const bad=read('../native-mature-ecology/mature-checkpoint-14400.json.gz'),good=read('mature-checkpoint-14400.json.gz'),prior=read('mature-checkpoint-10800.json.gz');
+for(const x of [bad,good,prior])a.equal(hash(x.env),x.environmentHash);
+a.throws(()=>validateOzarkEcology(bad.env.ecology,g,{seed:74198,elapsed:14400,finiteAquatic:true}),/invalid object position/);
+validateOzarkEcology(prior.env.ecology,g,{seed:74198,elapsed:10800,finiteAquatic:true});validateOzarkEcology(good.env.ecology,g,{seed:74198,elapsed:14400,finiteAquatic:true});
+for(const x of [bad,good,prior])a.equal(hash(x.env),x.environmentHash);
+const b=bad.env.ecology,e=good.env.ecology;const invalid=b.materials.filter(m=>!g.canOccupy(m.position.x,m.position.y,10));
+a.ok(invalid.length);a.ok(invalid.every(m=>m.kind==='fish_specimen'&&m.heldBy===null));const excluded=new Set(invalid.map(m=>m.id));
+a.ok(invalid.every(m=>!e.materials.some(n=>n.id===m.id)));a.ok(e.materials.every(m=>g.canOccupy(m.position.x,m.position.y,10)));
+const byID=(xs)=>new Map(xs.map(x=>[x.id,x])),bm=byID(b.materials),em=byID(e.materials);
+const differences=[...bm].filter(([id,x])=>!excluded.has(id)&&(!em.has(id)||hash(em.get(id))!==hash(x))).map(([id])=>id);
+const added=[...em.keys()].filter(id=>!bm.has(id));
+const sameThrough=bad.checkpoints.filter((p,i)=>hash(good.checkpoints[i])===hash(p)).map(p=>p.elapsed);
+const bq=b.aquatic.ledger,eq=e.aquatic.ledger,ledgerChanges=Object.fromEntries(Object.keys(bq).filter(k=>bq[k]!==eq[k]).map(k=>[k,{before:bq[k],after:eq[k],difference:eq[k]-bq[k]}]));
+a.equal(bq.naturalDeaths,eq.naturalDeaths);const report={validated:true,originalStillRejected:true,sourceStart:prior.elapsed,elapsed:good.elapsed,environmentHash:good.environmentHash,ecologyDigest:hash(e),excluded:[...excluded],differences,added,sameThrough,ledgerChanges,final:good.checkpoints.at(-1)};
+fs.writeFileSync('repair-audit-results.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

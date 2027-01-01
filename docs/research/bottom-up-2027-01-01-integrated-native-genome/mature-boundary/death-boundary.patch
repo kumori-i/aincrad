@@ -1,0 +1,26 @@
+--- aquatic-ecology.js
++++ aquatic-ecology.js
+@@ -123,9 +123,12 @@
+  // provenance ledger detritus is an export, never a second global loss.
+  deposit(s.massGrams,s.energyKcal,position);addExport(e,'detritusTransferred',retained);addExport(e,'overflowLost',overflow);
+ }
+-function naturalDeath(e,f,deposit){
++function naturalDeath(e,f,deposit,geometry){
+  if(!e.aquatic.fish.includes(f))return;
+- if(e.materials.length<R.maxMaterials)e.materials.push(wholeSpecimen(e,f));
++ // A live fish fits a smaller footprint than a loose specimen. If the
++ // specimen cannot physically occupy this position, transfer its stock
++ // through the existing detritus pathway instead of creating an invalid object.
++ if(e.materials.length<R.maxMaterials&&geometry.canOccupy(f.position.x,f.position.y,10))e.materials.push(wholeSpecimen(e,f));
+  else toDetritus(e,fishStock(f),f.position,deposit);
+  e.aquatic.fish.splice(e.aquatic.fish.indexOf(f),1);e.aquatic.ledger.naturalDeaths++;e.deaths++;changed(e);
+ }
+@@ -236,7 +239,7 @@
+    for(const k of STOCK)f.reserve[k]=Math.max(0,f.reserve[k]-debit[k]);
+    f.spentMassGrams+=debit.massGrams;f.spentKcal+=debit.energyKcal;f.releasedWaterMl+=debit.waterMl;f.ageHours+=hours(active);
+    e.aquatic.ledger.respirationMassGrams+=debit.massGrams;e.aquatic.ledger.metabolizedKcal+=debit.energyKcal;e.aquatic.ledger.releasedWaterMl+=debit.waterMl;e.ledger.metabolizedKcal+=debit.energyKcal;
+-   if(f.reserve.energyKcal<=1e-12||f.ageHours>=A.lifespanHours-1e-9){naturalDeath(e,f,deposit);continue;}
++   if(f.reserve.energyKcal<=1e-12||f.ageHours>=A.lifespanHours-1e-9){naturalDeath(e,f,deposit,geometry);continue;}
+   }
+   feedPopulation(e,h,geometry);
+   for(const f of [...e.aquatic.fish]){grow(e,f,h,deposit);reproduce(e,f,geometry);}

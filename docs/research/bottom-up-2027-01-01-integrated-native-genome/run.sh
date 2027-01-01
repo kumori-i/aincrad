@@ -1012,7 +1012,26 @@ sha256sum -c checkpoint-10800.sha256
 cp "$mature/"{mature-checkpoint-14400.json.gz,audit-mature-invalid.mjs,mature-invalid-results.json,invalid-freeze.sha256} .
 sha256sum -c invalid-freeze.sha256
 replay node audit-mature-invalid.mjs
-# Fixed whole-world natural maturation pending, no agents.
-# Site selection frozen before seeing any mature result.
+# Original fixed maturation reached 14400s but failed native validation.
+# Verify the immutable failed snapshot above; repair the future transition only.
+repair="$integrated/mature-boundary"
+mkdir "$lab/native-mature-boundary"
+cd "$lab/native-mature-boundary"
+cp -aL ../native-mature-ecology/source source
+cp ../native-mature-ecology/{mature-resume.mjs,select-mature.mjs,SITE-PROTOCOL.md,selection-freeze.sha256,prior-starts.json,old-habitat-panel.json,seeded-panel.json,repeated-panel.json,mature-checkpoint-10800.json.gz} .
+(cd "$repair";sha256sum -c freeze.sha256)
+cp "$repair/"{death-boundary.patch,audit-repair.mjs} .
+patch --batch source/src/aquatic-ecology.js <death-boundary.patch
+printf '%s  %s\n' 53ceaf3eb1d21f3e687b3be9b3b5de3689cef1e3a3801239134f31ad8e20de39 source/src/aquatic-ecology.js | sha256sum -c
+replay node mature-resume.mjs 14400 mature-checkpoint-10800.json.gz
+replay cmp mature-results.json "$repair/mature-results.json"
+replay cmp mature-checkpoint-14400.json.gz "$repair/mature-checkpoint-14400.json.gz"
+replay node audit-repair.mjs
+replay cmp repair-audit-results.json "$repair/repair-audit-results.json"
+sha256sum -c selection-freeze.sha256
+replay node select-mature.mjs
+replay cmp mature-selection-results.json "$repair/mature-selection-results.json"
+replay cmp mature-panel.json "$repair/mature-panel.json"
+# Frozen panel is empty. No live actor test is implied or executed.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

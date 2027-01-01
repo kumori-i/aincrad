@@ -244,3 +244,11 @@ agents, no learning result. Invalid synthetic state retained only to reproduce
 the native refusal; do not use it for live tests or repair a save. Investigate
 a general prospective native death-transition fix with actual conservation,
 or pivot to another development question if not safely resolved.
+Research-only future transition repair (not save editing) succeeded. From the
+native-valid 10800s world, the same remaining 3600s passed original validation;
+four otherwise-invalid fish deaths transferred existing finite stocks to
+detritus, all 54 other material records exact. The natural contrast remains
+26 vs 4, but the frozen search found zero qualifying shared habitats
+(488 dry candidate points, 4 local, 39 pair candidates). No actors added.
+Stop this gate instead of tuning. Pivot to naturally observed bodily consequence
+and judgment, with existing genome and actual native experiences.
