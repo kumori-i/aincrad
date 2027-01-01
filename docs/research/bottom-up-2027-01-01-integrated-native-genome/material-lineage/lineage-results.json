@@ -1,0 +1,452 @@
+{
+  "checks": 74,
+  "exactFields": 53,
+  "parityHash": "32315cf05d8fafb1c3068dab9433dc18de5b62aefaa79fafbafd2e68ef3bf7e9",
+  "origins": 16,
+  "releaseSampleReceipts": 63,
+  "windows": 13,
+  "qualified": [
+    {
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:504",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "event": 58,
+        "at": 68.41666666666407,
+        "output": "object:717",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+      },
+      "release": {
+        "event": 66,
+        "t": 4661,
+        "end": 4730,
+        "paid": 1.1486122057394181
+      },
+      "samples": 46,
+      "regrasp": {
+        "event": 76,
+        "t": 5418,
+        "end": 5565,
+        "paid": 2.4451331025633034
+      },
+      "sample": {
+        "event": 78,
+        "t": 5605,
+        "end": 5807,
+        "ingestion": "ingestion:5",
+        "paid": 3.3501189334066366
+      },
+      "feedback": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:717",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 76,
+          "acquiredAt": 92.74999999999602,
+          "outputTarget": "object:717",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 78,
+          "sampledAt": 96.78333333332913,
+          "ingestionId": "ingestion:5",
+          "feedbackId": "feedback:23",
+          "recognitionEvent": 290,
+          "recognizedAt": 366.79999999999507,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ],
+      "provenance": "own-origin-with-sampled-visible-interruption",
+      "uninterrupted": false
+    },
+    {
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:507",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "event": 13,
+        "at": 15.96666666666704,
+        "output": "object:714",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]"
+      },
+      "release": {
+        "event": 75,
+        "t": 5545,
+        "end": 5616,
+        "paid": 1.1736638892303854
+      },
+      "samples": 3,
+      "regrasp": {
+        "event": 77,
+        "t": 5656,
+        "end": 5803,
+        "paid": 2.4451331025633034
+      },
+      "sample": {
+        "event": 90,
+        "t": 7200,
+        "end": 7402,
+        "ingestion": "ingestion:7",
+        "paid": 3.3501189334066366
+      },
+      "feedback": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 90,
+          "sampledAt": 123.36666666666095,
+          "ingestionId": "ingestion:7",
+          "feedbackId": "feedback:10",
+          "recognitionEvent": 125,
+          "recognizedAt": 168.8500000000265,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:714",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 77,
+          "acquiredAt": 96.71666666666246,
+          "outputTarget": "object:714",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 90,
+          "sampledAt": 123.36666666666095,
+          "ingestionId": "ingestion:7",
+          "feedbackId": "feedback:11",
+          "recognitionEvent": 128,
+          "recognizedAt": 172.78333333336298,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ],
+      "provenance": "own-origin-with-sampled-visible-interruption",
+      "uninterrupted": false
+    },
+    {
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:504",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "event": 85,
+        "at": 114.06666666666148,
+        "output": "object:720",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+      },
+      "release": {
+        "event": 94,
+        "t": 7574,
+        "end": 7643,
+        "paid": 1.1486122057394181
+      },
+      "samples": 38,
+      "regrasp": {
+        "event": 102,
+        "t": 8218,
+        "end": 8362,
+        "paid": 2.3929420952904543
+      },
+      "sample": {
+        "event": 104,
+        "t": 8401,
+        "end": 8594,
+        "ingestion": "ingestion:9",
+        "paid": 3.2145009360978216
+      },
+      "feedback": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:720",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 102,
+          "acquiredAt": 139.36666666666972,
+          "outputTarget": "object:720",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 104,
+          "sampledAt": 143.23333333333946,
+          "ingestionId": "ingestion:9",
+          "feedbackId": "feedback:50",
+          "recognitionEvent": 319,
+          "recognizedAt": 413.2499999999528,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ],
+      "provenance": "own-origin-with-sampled-visible-interruption",
+      "uninterrupted": false
+    },
+    {
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:503",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "pull",
+        "event": 87,
+        "at": 106.89999999999522,
+        "output": "object:719",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+      },
+      "release": {
+        "event": 107,
+        "t": 8043,
+        "end": 8111,
+        "paid": 1.1247823072695313
+      },
+      "samples": 36,
+      "regrasp": {
+        "event": 113,
+        "t": 8648,
+        "end": 8792,
+        "paid": 2.3929420952904543
+      },
+      "sample": {
+        "event": 119,
+        "t": 9050,
+        "end": 9247,
+        "ingestion": "ingestion:6",
+        "paid": 3.280615062869466
+      },
+      "feedback": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:719",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 113,
+          "acquiredAt": 146.53333333334209,
+          "outputTarget": "object:719",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 119,
+          "sampledAt": 154.11666666668145,
+          "ingestionId": "ingestion:6",
+          "feedbackId": "feedback:37",
+          "recognitionEvent": 331,
+          "recognizedAt": 424.13333333327625,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ],
+      "provenance": "own-origin-with-sampled-visible-interruption",
+      "uninterrupted": false
+    },
+    {
+      "origin": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:507",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "motor": "pull",
+        "event": 235,
+        "at": 295.8166666667263,
+        "output": "object:727",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]"
+      },
+      "release": {
+        "event": 239,
+        "t": 17906,
+        "end": 17968,
+        "paid": 1.0219728248592452
+      },
+      "samples": 20,
+      "regrasp": {
+        "event": 245,
+        "t": 18264,
+        "end": 18400,
+        "paid": 2.2511508809553304
+      },
+      "sample": {
+        "event": 247,
+        "t": 18440,
+        "end": 18619,
+        "ingestion": "ingestion:14",
+        "paid": 2.980754072506132
+      },
+      "feedback": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 245,
+          "acquiredAt": 306.6666666667164,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 247,
+          "sampledAt": 310.3166666667131,
+          "ingestionId": "ingestion:14",
+          "feedbackId": "feedback:20",
+          "recognitionEvent": 280,
+          "recognizedAt": 355.80000000000507,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:727",
+          "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 245,
+          "acquiredAt": 306.6666666667164,
+          "outputTarget": "object:727",
+          "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+          "secondMotor": "sample",
+          "secondEvent": 247,
+          "sampledAt": 310.3166666667131,
+          "ingestionId": "ingestion:14",
+          "feedbackId": "feedback:21",
+          "recognitionEvent": 284,
+          "recognizedAt": 359.7333333333348,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ],
+      "provenance": "own-origin-with-sampled-visible-interruption",
+      "uninterrupted": false
+    }
+  ],
+  "unknown": [
+    {
+      "actor": "aster",
+      "source": "object:503",
+      "output": "object:716",
+      "origin": 33,
+      "release": 35,
+      "reason": "loose-visibility-or-appearance-gap"
+    },
+    {
+      "actor": "mira",
+      "source": "object:505",
+      "output": "object:713",
+      "origin": 7,
+      "release": 62,
+      "reason": "no-later-own-regrasp"
+    },
+    {
+      "actor": "aster",
+      "source": "object:503",
+      "output": "object:721",
+      "origin": 120,
+      "release": 141,
+      "reason": "no-matched-retained-sampled-feedback"
+    },
+    {
+      "actor": "mira",
+      "source": "object:503",
+      "output": "object:719",
+      "origin": 87,
+      "release": 166,
+      "reason": "no-later-own-regrasp"
+    },
+    {
+      "actor": "mira",
+      "source": "object:503",
+      "output": "object:722",
+      "origin": 127,
+      "release": 172,
+      "reason": "no-matched-retained-sampled-feedback"
+    },
+    {
+      "actor": "mira",
+      "source": "object:504",
+      "output": "object:728",
+      "origin": 251,
+      "release": 310,
+      "reason": "no-later-own-regrasp"
+    },
+    {
+      "actor": "aster",
+      "source": "object:505",
+      "output": "object:731",
+      "origin": 344,
+      "release": 350,
+      "reason": "no-matched-retained-sampled-feedback"
+    },
+    {
+      "actor": "aster",
+      "source": "object:505",
+      "output": "object:730",
+      "origin": 317,
+      "release": 364,
+      "reason": "sample-missing"
+    }
+  ],
+  "counts": {
+    "loose-visibility-or-appearance-gap": 1,
+    "no-later-own-regrasp": 3,
+    "no-matched-retained-sampled-feedback": 3,
+    "sample-missing": 1
+  }
+}

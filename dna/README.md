@@ -52,6 +52,8 @@ The current research package uses structured associations and individual private
 
 [Tentative own procedure transfer](experimental/tentative-body-transfer.mjs) uses earlier own source/sample/body consequences to offer an uncertain hypothesis for a distinct similar-looking source. In the [matched repeated-source native trial](../docs/research/bottom-up-2027-01-01-integrated-native-genome/partial-live/RESULT.md), the individual's earlier bodily evidence caused Mira to acquire and sample a new matching material instance and recognize sustained hunger/energy relief 7.47 simulated seconds sooner than ordinary control. The core returns evidence, not a choice, task reward or guaranteed food knowledge.
 
+[Interrupted material lineage memory](experimental/interrupted-lineage-memory.mjs) preserves actual own origin, release, sampled visual continuity, reacquisition and later sample/body feedback as an explicitly interrupted experience. [Exact actual native replay](../docs/research/bottom-up-2027-01-01-integrated-native-genome/material-lineage/RESULT.md) qualified five paths and seven bodily feedback receipts, including the first socially discovered piece's earlier source ancestry. No hidden continuity or imposed shorter recipe is assumed.
+
 These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs

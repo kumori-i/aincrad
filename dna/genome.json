@@ -1089,6 +1089,27 @@
       "capabilities": [
         "tentative-new-source-transfer"
       ]
+    },
+    {
+      "id": "interrupted-material-lineage",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/interrupted-lineage-memory.mjs"
+      ],
+      "factory": "createInterruptedLineageMemory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64
+      },
+      "capabilities": [
+        "interrupted-material-origin"
+      ]
     }
   ],
   "experimentalRuntime": {

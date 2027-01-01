@@ -1,11 +1,11 @@
 # Next development: use additional genuinely sensed opportunities
 
-The genome now has 48 modules, 58 tracked capabilities and
+The genome now has 49 modules, 59 tracked capabilities and
 five host interfaces; native/default and saved games remain
 unchanged. The [complete 47-module suite](../../../dna/verification-47-2027-01-01.txt)
 passed with exit code zero at 03:22 UTC, including exact historical
 raw parity hashes and all then-new portable module guards. New
-48th module targeted guards and exact actual adapter parity passed.
+48th/49th module targeted guards and exact actual adapter evidence passed.
 
 1. [Context attention](context-live/CAUSAL-RESULT.md):
    both active variants detached material, ordinary did not;
@@ -171,7 +171,13 @@ raw parity hashes and all then-new portable module guards. New
     7.4667s earlier from her own previous evidence. Core
     tentative transfer helper exact parity, module 48.
 
-**Next**: execute stored ancestry and delayed feedback preservation. The next extended ordinary
+30. [Actual interrupted material ancestry](material-lineage/RESULT.md)
+    exact 53-field replay, five qualified visually sampled
+    interruptions and seven bodily effects, eight unknown.
+    Portable lineage memory retains the explicit observed path
+    without assuming uninterrupted direct procedure (module49).
+
+**Next**: complete delayed feedback capsule preservation. The next extended ordinary
 source life is frozen separately. No learned food label.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.

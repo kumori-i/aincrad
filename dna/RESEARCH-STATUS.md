@@ -37,13 +37,14 @@ trained neural network or completed general intelligence.
 
 ## Next proof
 
-The current genome is 48 modules and 58 capability records; the
-new tentative source helper passed targeted tests and actual adapter
-parity. The outstanding distinction is extending transfer across
+The current genome is 49 modules and 59 capability records; the
+new tentative source helper and interrupted lineage memory passed
+targeted tests and actual adapter checks. The outstanding distinction is extending transfer across
 different appearances and composing longer useful plans without
-being told the plan. Interrupted material ancestry
-and delayed bodily feedback are separate memory problems; their
-read-only verification is frozen before use.
+being told the plan. [Interrupted material ancestry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/material-lineage/RESULT.md)
+retained actual earlier source proof through five sampled-visible
+release/regrasp paths. Delayed bodily feedback is another memory
+problem; its read-only capsule verification is frozen before use.
 
 The strongest eventual evidence will be the same inherited genome
 starting blank in meaningfully different environments, constructing

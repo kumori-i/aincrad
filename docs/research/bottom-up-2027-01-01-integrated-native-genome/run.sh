@@ -906,7 +906,15 @@ ln -s ../../native-directed-live/fresh/source fresh/source
 cp "$lineage/"{PROTOCOL.md,directed-selection.json,audit-lineage.mjs,freeze.sha256} .
 cp "$lineage/lineage-run.mjs" fresh/
 sha256sum -c freeze.sha256
-# Exact prior active replay with read-only interrupted-material capture preregistered.
+(cd fresh;replay node lineage-run.mjs 1 directed-active seeded 480 shadow)
+replay node audit-lineage.mjs
+replay cmp lineage-results.json "$lineage/lineage-results.json"
+cp "$lineage/"{audit-lineage-portable.mjs,portable-freeze.sha256} .
+cp "$repo/dna/experimental/interrupted-lineage-memory.mjs" .
+sha256sum -c portable-freeze.sha256
+replay node audit-lineage-portable.mjs
+replay cmp lineage-portable-results.json "$lineage/lineage-portable-results.json"
+node "$repo/dna/tests/interrupted-lineage-memory.mjs"
 
 capsule="$integrated/pending-capsule"
 mkdir "$lab/native-pending-capsule"
