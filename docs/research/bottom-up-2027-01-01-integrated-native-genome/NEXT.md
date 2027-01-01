@@ -1094,3 +1094,14 @@ unreliable), and later active tests where information enables a choice
 not already proposed from one's own prior knowledge. Preserve same
 genome/individual memory separation, native body priorities, and rich
 environment diversity. Main unchanged.
+
+## Jan 1 15:05 UTC: preregister longer-lived social decision opportunity
+Two prior static richer holdout sites74207/74208 extended to2400s in
+matched active/withheld, first naturally eligible independent social
+choice only, all own-only proposals/protected needs veto. Binding
+candidate before own positive cue and on distinct untouched visible
+source, same-target existing motor alternative within fixed1.5 cap
+and60s earlier observation. A second motor-independent inspection
+inquiry passive audit is frozen before outcomes. 43+22 unit guards,
+no actual result claimed yet. Source-only previous 69-module branch
+fully recovered from clean checkout.

@@ -1928,6 +1928,19 @@ for mode in strict identity;do
  replay cmp hardened-holdout-"$mode".json "../holdout-custody-$mode.json"
 done
 
+socialChoice="$integrated/social-choice"
+mkdir -p "$lab/social-choice-v1/fresh"
+cd "$lab/social-choice-v1/fresh"
+cp "$lab/rich-social-holdout-v1/fresh/"*.mjs "$lab/rich-social-holdout-v1/fresh/rich-social-holdout-panel.json" .
+cp -aL "$lab/rich-social-holdout-v1/fresh/source" source
+cp "$socialChoice/"*.mjs "$socialChoice/"*.sha256 .
+cp "$repo/dna/experimental/bind-visible-custody-motor.mjs" .
+sha256sum -c social-choice-freeze.sha256
+sha256sum -c inquiry-freeze.sha256
+node test-observed-custody-choice.mjs
+node test-observed-possibility-inquiry.mjs
+node --check social-choice-run.mjs
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"
