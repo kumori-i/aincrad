@@ -2541,6 +2541,15 @@ node --check source/src/controller.js
 node --check context-route-run.mjs
 node test-context-revisit-arbitration.mjs
 node test-own-context-revisit-inquiry.mjs
+contextScopeCorrection="$contextRoute/scope-correction"
+(cd "$contextScopeCorrection";sha256sum -c scope-correction-freeze.sha256)
+mkdir -p "$lab/context-route-v2/fresh"
+cd "$lab/context-route-v2/fresh"
+cp "$lab/context-route-v1/fresh/"*.mjs "$lab/context-route-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/context-route-v1/fresh/source" source
+cp "$contextScopeCorrection/"{context-route-v2-run.mjs,audit-context-route-v2.mjs} .
+node --check context-route-v2-run.mjs
+node --check audit-context-route-v2.mjs
 genericSpatial="$spatialFamiliarity/generic-visual-holdout"
 mkdir -p "$lab/generic-spatial-panel"
 cd "$lab/generic-spatial-panel"
@@ -2570,6 +2579,9 @@ cp "$contextHoldout/"{context-holdout-run.mjs,audit-context-holdout.mjs,context-
 sha256sum -c context-holdout-run-freeze.sha256
 node --check context-holdout-run.mjs
 node --check audit-context-holdout.mjs
+cp "$contextHoldout/"{context-holdout-v2-run.mjs,scope-corrected-run-freeze.sha256} .
+sha256sum -c scope-corrected-run-freeze.sha256
+node --check context-holdout-v2-run.mjs
 mkdir -p "$lab/generic-spatial-v1/fresh"
 cd "$lab/generic-spatial-v1/fresh"
 cp "$lab/spatial-novelty-v1/fresh/"*.mjs "$lab/generic-spatial-panel/generic-spatial-panel.json" .
