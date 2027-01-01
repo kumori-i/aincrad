@@ -1,0 +1,116 @@
+{
+  "checks": 316,
+  "counts": {
+    "menus": 113,
+    "no-feasible-incumbent-motor": 88,
+    "near-tie-motor": 9,
+    "candidate:no-matching-history": 5,
+    "latest-history-not-positive": 1,
+    "already-tried-current-target": 12,
+    "preserve-current-success": 5,
+    "candidate:current-experience-present": 2,
+    "priority": 2,
+    "eligible-menu": 1
+  },
+  "candidates": [
+    {
+      "actor": "mira",
+      "t": 16830,
+      "baseAction": {
+        "type": "pull",
+        "targetId": "object:728"
+      },
+      "base": {
+        "query": {
+          "actor": "mira",
+          "life": "fixture-body:mira",
+          "session": "capture-2",
+          "epoch": 3,
+          "scene": "valley",
+          "state": "awake",
+          "target": "object:728",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "motor": "pull",
+          "at": 280.50000000007356,
+          "sequence": 81
+        },
+        "z": {
+          "reason": "historical-own-evidence",
+          "evidence": [
+            {
+              "actor": "mira",
+              "life": "fixture-body:mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:726",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "pull",
+              "effect": "observed-nondetachment",
+              "event": 86,
+              "at": 132.59999999999766
+            }
+          ],
+          "provenance": "historical-only"
+        },
+        "prob": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "positive": 0.5
+      },
+      "options": [
+        {
+          "index": 2,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:728"
+          },
+          "gap": 1.0074604614637792,
+          "expectation": {
+            "query": {
+              "actor": "mira",
+              "life": "fixture-body:mira",
+              "session": "capture-2",
+              "epoch": 3,
+              "scene": "valley",
+              "state": "awake",
+              "target": "object:728",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "grasp",
+              "at": 280.50000000007356,
+              "sequence": 81
+            },
+            "z": {
+              "reason": "historical-own-evidence",
+              "evidence": [
+                {
+                  "actor": "mira",
+                  "life": "fixture-body:mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:726",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "motor": "grasp",
+                  "effect": "custody-acquired",
+                  "event": 102,
+                  "at": 153.13333333334734
+                }
+              ],
+              "provenance": "historical-only"
+            },
+            "prob": [
+              0.25,
+              0.5,
+              0.25
+            ],
+            "positive": 0.75
+          }
+        }
+      ],
+      "existingGenome": null
+    }
+  ]
+}

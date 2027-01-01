@@ -409,3 +409,7 @@ sha256sum -c freeze.sha256
 (cd fresh;node lifetime-continuation-run.mjs 3 unified-shadow fresh 480 shadow)
 node audit-continuation.mjs
 cmp continuation-audit-results.json "$lifetimeContinuation/continuation-audit-results.json"
+cp "$lifetimeContinuation/"{OPTIONS-PROTOCOL.md,audit-history-options.mjs,options-freeze.sha256} .
+sha256sum -c options-freeze.sha256
+node audit-history-options.mjs
+cmp history-options-results.json "$lifetimeContinuation/history-options-results.json"
