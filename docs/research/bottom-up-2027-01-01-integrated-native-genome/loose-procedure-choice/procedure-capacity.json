@@ -1,0 +1,53 @@
+{
+  "active": {
+    "output": "object:734",
+    "looseAt": 179.13333333336803,
+    "gateInventory": 4,
+    "capacity": 4,
+    "visibleMenus": 167,
+    "fullVisibleMenus": 87,
+    "graspOfferedMenus": 10,
+    "firstGraspOfferedAt": 427.2499999999401,
+    "delayToFirstOffered": 248.11666666657206,
+    "graspSelected": 0,
+    "custody": [
+      {
+        "actor": "mira",
+        "at": 669.3833333330532,
+        "event": 504
+      }
+    ],
+    "earlyFullMenus": 11
+  },
+  "shadow": {
+    "output": "object:735",
+    "looseAt": 188.98333333337587,
+    "gateInventory": 4,
+    "capacity": 4,
+    "visibleMenus": 134,
+    "fullVisibleMenus": 60,
+    "graspOfferedMenus": 11,
+    "firstGraspOfferedAt": 650.4499999997371,
+    "delayToFirstOffered": 461.4666666663612,
+    "graspSelected": 1,
+    "custody": [
+      {
+        "actor": "aster",
+        "at": 662.599999999726,
+        "event": 495
+      },
+      {
+        "actor": "mira",
+        "at": 759.016666666305,
+        "event": 601
+      },
+      {
+        "actor": "mira",
+        "at": 942.4833333328048,
+        "event": 724
+      }
+    ],
+    "earlyFullMenus": 10
+  },
+  "interpretation": "Own native hand capacity and optional menu availability are observed; absence is not inferred as a learned cause. No claim capacity was the only later bottleneck."
+}

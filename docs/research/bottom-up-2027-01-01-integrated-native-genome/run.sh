@@ -1349,6 +1349,15 @@ replay node audit-shadow.mjs repeated-procedure-shadow-0.json repeated-loose-0.j
 replay cmp procedure-shadow-results.json "$looseChoice/procedure-shadow-results.json"
 replay node audit-live.mjs repeated-procedure-shadow-0.json loose-shadow-live-audit.json
 replay cmp loose-shadow-live-audit.json "$looseProcedure/loose-shadow-live-audit.json"
-# Matched withheld and one global active override underway.
+(cd "$looseChoice";sha256sum -c capacity-freeze.sha256;sha256sum -c causal-results.sha256)
+cp "$looseChoice/audit-capacity.mjs" .
+replay node choice-run.mjs 0 admission-withheld repeated 960 shadow withheld
+replay node choice-run.mjs 0 admission-withheld repeated 960 shadow active
+replay node audit-controls.mjs repeated-procedure-shadow-0.json repeated-procedure-withheld-0.json repeated-procedure-active-0.json repeated-loose-0.json procedure-causal-results.json
+replay cmp procedure-causal-results.json "$looseChoice/procedure-causal-results.json"
+replay node audit-loose.mjs repeated-procedure-active-0.json active-loose-results.json
+replay cmp active-loose-results.json "$looseChoice/active-loose-results.json"
+replay node audit-capacity.mjs repeated-procedure-active-0.json repeated-procedure-shadow-0.json procedure-causal-results.json procedure-capacity.json
+replay cmp procedure-capacity.json "$looseChoice/procedure-capacity.json"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

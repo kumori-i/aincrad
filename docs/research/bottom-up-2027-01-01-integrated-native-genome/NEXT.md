@@ -474,3 +474,33 @@ Check exact prefix and actual gate-support conservative path before
 claiming causal effect. Candidate module 54 source/guards prepared
 but not published until full test; latest durable research branch
 has shadow evidence.
+Matched 74196 causal test completed: 166 assertions, 28 exact prefix
+fields, 49 shared original fields/control behavior exact, independent
+clean prior support. Active only once first motor at175.833 selects strike
+over inspect, actual new visible piece179.133 vs188.983 both controls
+(9.85s sooner). Controls completed grasp/sample/relief726.65s, active
+never grasped the output; no full path, no survival advantage. Actual
+physical capacity bottleneck: actor had 4/4 inventory at gate, 87/167
+later visible menus full, none offered grasp while full, first offered
+at427.25 (248.12s after dislodge), ten opportunities eventually, zero
+selected. Peer Mira later held/released. This is not forgotten skill
+proof; early stage precondition unavailable and subsequent intent
+not completed. User updated 08:51 with partial effect and bottleneck.
+
+NEXT learning focus: **learn procedural prerequisites before starting**.
+Audit own previous actual menu availability and paid custody across
+different observed held-count states, exact same visual object/action
+context and prior failed/available evidence, separate no opportunity
+from inability. Existing native learned-capacity-release and free_hand
+are supplied guarded mechanisms; don't override protected native
+capacity or arbitrarily release food. Optional readiness expectation
+of later custody when hands full could abstain on starting a long
+procedure if own history supports it; retain tentative self-chosen
+goal through actual existing available capacity-changing actions,
+then check later opportunity. Need actual matched outcomes, distinguish
+learned prerequisite from simply hardcoding host capacity. Investigate
+which earlier individual completed procedure had free hand context.
+Consider ordinary fresh seed74197 loose-affordance (preexisting fixed
+repeat-source site1) or independent seed chosen by frozen geometry,
+no staged placements. Keep module54 experimental endpoint ancestry,
+choice rank not promoted, 3 ambiguous live records clearly marked.

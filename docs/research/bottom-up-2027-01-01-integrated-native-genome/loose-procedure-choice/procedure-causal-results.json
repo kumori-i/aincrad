@@ -1,0 +1,327 @@
+{
+  "checks": 166,
+  "prefixFields": 28,
+  "prefixHash": "77c064357445df265f3ead21f6350631862c5359efbe26ce6a0a4177a27861c6",
+  "gate": {
+    "t": 10550,
+    "actor": "aster",
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "at": 175.8333333333654,
+    "gate": {
+      "reason": "eligible-tentative",
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:635"
+        },
+        "score": 10.227028390858322,
+        "origin": null
+      },
+      "target": "object:635",
+      "visual": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "needs": [
+        "energy"
+      ],
+      "index": 1,
+      "gap": 0.3225989961065352,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:635"
+        },
+        "score": 9.904429394751787,
+        "origin": null
+      },
+      "support": [
+        {
+          "source": "object:634",
+          "output": "object:731",
+          "steps": [
+            "strike",
+            "grasp",
+            "sample"
+          ],
+          "at": 171.16666666669502,
+          "need": [
+            "energy"
+          ]
+        }
+      ]
+    },
+    "arm": "shadow",
+    "actual": {
+      "type": "inspect_object",
+      "targetId": "object:635"
+    }
+  },
+  "intervention": {
+    "t": 10550,
+    "actor": "aster",
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "at": 175.8333333333654,
+    "gate": {
+      "reason": "eligible-tentative",
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:635"
+        },
+        "score": 10.227028390858322,
+        "origin": null
+      },
+      "target": "object:635",
+      "visual": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "needs": [
+        "energy"
+      ],
+      "index": 1,
+      "gap": 0.3225989961065352,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:635"
+        },
+        "score": 9.904429394751787,
+        "origin": null
+      },
+      "support": [
+        {
+          "source": "object:634",
+          "output": "object:731",
+          "steps": [
+            "strike",
+            "grasp",
+            "sample"
+          ],
+          "at": 171.16666666669502,
+          "need": [
+            "energy"
+          ]
+        }
+      ]
+    },
+    "arm": "active",
+    "actual": {
+      "type": "strike",
+      "targetId": "object:635"
+    }
+  },
+  "support": [
+    {
+      "source": "object:634",
+      "output": "object:731",
+      "at": 171.16666666669502,
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ]
+    }
+  ],
+  "selectedPhysical": {
+    "request": {
+      "type": "strike",
+      "targetId": "object:635"
+    },
+    "result": {
+      "ok": true,
+      "code": "piece_displaced",
+      "durationSeconds": 3.29175518748274,
+      "resultObjectId": "object:734"
+    },
+    "at": 179.13333333336803,
+    "qualifiedLooseOrigin": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "source": "object:635",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:734",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "motor": "strike",
+      "outputState": "loose",
+      "event": 135,
+      "started": 175.8333333333654,
+      "at": 179.13333333336803,
+      "paid": 3.29175518748274
+    }
+  },
+  "results": {
+    "shadow": {
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:635",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:735",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 141,
+        "started": 185.78333333337332,
+        "at": 188.98333333337587,
+        "paid": 3.187860944969248
+      },
+      "path": {
+        "originAt": 188.98333333337587,
+        "custodyAt": 662.599999999726,
+        "sampleAt": 681.1666666663758,
+        "reliefAt": 726.6499999996678,
+        "steps": [
+          "strike",
+          "grasp",
+          "sample"
+        ],
+        "output": "object:735"
+      }
+    },
+    "withheld": {
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:635",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:735",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 141,
+        "started": 185.78333333337332,
+        "at": 188.98333333337587,
+        "paid": 3.187860944969248
+      },
+      "path": {
+        "originAt": 188.98333333337587,
+        "custodyAt": 662.599999999726,
+        "sampleAt": 681.1666666663758,
+        "reliefAt": 726.6499999996678,
+        "steps": [
+          "strike",
+          "grasp",
+          "sample"
+        ],
+        "output": "object:735"
+      }
+    },
+    "active": {
+      "origin": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:635",
+        "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "output": "object:734",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "motor": "strike",
+        "outputState": "loose",
+        "event": 135,
+        "started": 175.8333333333654,
+        "at": 179.13333333336803,
+        "paid": 3.29175518748274
+      },
+      "path": null
+    }
+  },
+  "final": {
+    "shadow": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "lifecycle": "AWAKE"
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "lifecycle": "AWAKE"
+      }
+    ],
+    "active": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "resting",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "lifecycle": "AWAKE"
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "winded",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "resting",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "lifecycle": "AWAKE"
+      }
+    ]
+  }
+}
