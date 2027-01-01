@@ -536,4 +536,6 @@ cp "$mixed/adaptive-live-run.mjs" fresh/
 cp "$repo/dna/experimental/adaptive-cadence.mjs" fresh/
 cmp adaptive-cadence.mjs fresh/adaptive-cadence.mjs
 sha256sum -c adaptive-live-freeze.sha256
-# Actual live adaptive port result pending.
+(cd fresh;node adaptive-live-run.mjs 1 admission-withheld habitat 480 shadow)
+node audit-adaptive-live.mjs
+cmp adaptive-live-results.json "$mixed/adaptive-live-results.json"
