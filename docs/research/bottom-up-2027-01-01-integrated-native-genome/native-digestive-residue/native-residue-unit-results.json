@@ -1,0 +1,48 @@
+{
+  "checks": 2227,
+  "beforeFirstChange": {
+    "rows": 24,
+    "priorMass": 359.9999999999977,
+    "elapsed": 150
+  },
+  "actualNewIngestion": {
+    "id": "ingestion:73",
+    "paidPhysicalMass": 30,
+    "feedback": [
+      {
+        "id": "feedback:74",
+        "ingestionId": "ingestion:73",
+        "at": 186,
+        "objectId": "new-test-portion",
+        "actionId": 25,
+        "provenance": "unit-diagnostic",
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "id": "feedback:75",
+        "ingestionId": "ingestion:73",
+        "at": 213,
+        "objectId": "new-test-portion",
+        "actionId": 25,
+        "provenance": "unit-diagnostic",
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ]
+  },
+  "physicalMassAfter": 389.9999999999977,
+  "unresolvedBound": 24,
+  "residueBound": 128,
+  "oldDefaultExact": true,
+  "pendingAndMassControls": true,
+  "copyAndSaveRejected": true,
+  "energyAccount": 249.99999999998929,
+  "waterAccount": 249.99999999998929
+}

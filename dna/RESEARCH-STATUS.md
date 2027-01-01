@@ -153,3 +153,14 @@ physiological fullness caused by record bookkeeping. No full-path
 advantage; no rank default; preserve physical/proof bounds, design
 separate digestive physiology and provenance representation before further
 goal learning tests.
+
+[Separate native digestive residue prototype](../docs/research/bottom-up-2027-01-01-integrated-native-genome/native-digestive-residue/UNIT-RESULT.md):
+bounded fresh-life research opt-in, default physical/body behavior exact
+until old admission cap binds, original unresolved evidence bound 24,
+closed physical residues independently bounded 128. Exact row identity,
+physical digestion/order and native ingress/feedback witnesses; actual
+isolated native 25th intake succeeded at low mass and produced authentic
+sustained/hydration feedback. 2227 native unit assertions, 20 mock
+save boundary checks; 70 original tests pass and one unchanged prior
+research controller-fixture seam failure independently reproduced.
+No native learned behavior claim yet; ordinary matched experiments pending.

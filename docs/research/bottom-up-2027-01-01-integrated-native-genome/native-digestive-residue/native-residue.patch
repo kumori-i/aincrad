@@ -1,0 +1,106 @@
+--- src/biology.js
++++ src/biology.js
+@@ -11,0 +12,7 @@
++import { createResearchDigestiveRuntime } from './research-digestive-residues.js';
++const { enableResearchDigestiveResidues,assertResearchDigestiveActor,physicalDigestiveRows,researchDigestiveSaveMarker,researchDigestiveIntegrityError,
++  researchDigestiveAdmission,prepareResearchDigestiveAdmission,registerResearchDigestiveInput,
++  beginResearchPhysicalDigest,endResearchPhysicalDigest,isResearchClosedResidue }=createResearchDigestiveRuntime();
++// Only fresh opt-in, sensing and validation cross the native body boundary.
++// Mutation capabilities live in this biology singleton, not exported.
++export {enableResearchDigestiveResidues,physicalDigestiveRows,researchDigestiveSaveMarker,researchDigestiveIntegrityError};
+@@ -36,0 +44 @@
++  if(researchDigestiveSaveMarker(raw))throw new Error('RESEARCH_DIGESTIVE_RESIDUE_FORMAT_NOT_PERSISTABLE');
+@@ -66,0 +75 @@
++  assertResearchDigestiveActor(actor);
+@@ -69 +78 @@
+-  const fullness=f.stomach.reduce((sum,v)=>sum+v.remainingMassGrams,0)/p.stomachCapacityGrams;
++  const fullness=physicalDigestiveRows(f).reduce((sum,v)=>sum+v.remainingMassGrams,0)/p.stomachCapacityGrams;
+@@ -104,0 +114 @@
++  assertResearchDigestiveActor(actor);
+@@ -108 +118,3 @@
+-  const mass=material.massGrams,occupied=f.stomach.reduce((sum,v)=>sum+v.remainingMassGrams,0);
++  const mass=material.massGrams, research=researchDigestiveAdmission(actor,mass);
++  if(research)return research;
++  const occupied=f.stomach.reduce((sum,v)=>sum+v.remainingMassGrams,0);
+@@ -115,0 +128 @@
++  prepareResearchDigestiveAdmission(actor,mass);
+@@ -117,0 +131 @@
++  registerResearchDigestiveInput(actor,input);
+@@ -142 +156,2 @@
+-  for(const item of f.stomach){
++  const physical=beginResearchPhysicalDigest(f);
++  for(const item of physical){
+@@ -157,0 +173 @@
++      if(isResearchClosedResidue(f,item))throw new Error('RESEARCH_DIGESTION_CLOSED_EFFECT_CONTRADICTION');
+@@ -166 +182 @@
+-  f.stomach=f.stomach.filter(v=>{
++  const remaining=physical.filter(v=>{
+@@ -172,0 +189 @@
++  endResearchPhysicalDigest(f,remaining);
+@@ -176,0 +194 @@
++  assertResearchDigestiveActor(actor);
+--- src/interoception.js
++++ src/interoception.js
+@@ -3,0 +4 @@
++import { physicalDigestiveRows } from './biology.js';
+@@ -33 +34 @@
+-  const gut=f.stomach.reduce((sum,item)=>sum+item.remainingMassGrams,0)/p.stomachCapacityGrams,fast=f.hoursSinceMeal;
++  const gut=physicalDigestiveRows(f).reduce((sum,item)=>sum+item.remainingMassGrams,0)/p.stomachCapacityGrams,fast=f.hoursSinceMeal;
+--- src/npc.js
++++ src/npc.js
+@@ -21,0 +22 @@
++import { physicalDigestiveRows } from './biology.js';
+@@ -249 +250 @@
+-      const p=BIOLOGY_PROFILES[npc.physiology.profile],gut=npc.physiology.stomach.reduce((sum,v)=>sum+v.remainingMassGrams,0),room=Math.max(0,p.stomachCapacityGrams-gut),consumed=Math.min(npc.flask.water,.5,room/1000);
++      const p=BIOLOGY_PROFILES[npc.physiology.profile],gut=physicalDigestiveRows(npc.physiology).reduce((sum,v)=>sum+v.remainingMassGrams,0),room=Math.max(0,p.stomachCapacityGrams-gut),consumed=Math.min(npc.flask.water,.5,room/1000);
+--- src/cardinal-metrics.js
++++ src/cardinal-metrics.js
+@@ -2,0 +3 @@
++import { physicalDigestiveRows } from './biology.js';
+@@ -13 +14 @@
+-const physiologyEnergy = body => positive(body?.availableEnergyKcal) + positive(body?.storedEnergyKcal) + sum(body?.stomach || [], item => positive(item.remainingKcal));
++const physiologyEnergy = body => positive(body?.availableEnergyKcal) + positive(body?.storedEnergyKcal) + sum(physicalDigestiveRows(body), item => positive(item.remainingKcal));
+--- src/ecology.js
++++ src/ecology.js
+@@ -6,0 +7,2 @@
++import { physicalDigestiveRows } from './biology.js';
++import { researchTransferObserved,observeResearchDigestiveTransfer } from './research-digestive-transfer.js';
+@@ -258 +260 @@
+-function bodyEnergy(p){return Math.max(0,finite(p?.availableEnergyKcal))+Math.max(0,finite(p?.storedEnergyKcal))+(p?.stomach||[]).reduce((n,v)=>n+Math.max(0,finite(v.remainingKcal)),0);}
++function bodyEnergy(p){return Math.max(0,finite(p?.availableEnergyKcal))+Math.max(0,finite(p?.storedEnergyKcal))+physicalDigestiveRows(p).reduce((n,v)=>n+Math.max(0,finite(v.remainingKcal)),0);}
+@@ -500,0 +503 @@
++  const before=researchTransferObserved(e)?{massGrams:m.massGrams,energyKcal:m.energyKcal,waterMl:m.waterMl,humanRemovedKcal:e.ledger.humanRemovedKcal,discardedKcal:e.ledger.discardedKcal}:null;
+@@ -502 +505,4 @@
+-  if(ingestion&&ingestion.ok!==true)return{ok:false,code:ingestion.code||'cannot_swallow',ingestion};
++  if(ingestion&&ingestion.ok!==true){
++    if(before)observeResearchDigestiveTransfer(e,{actorId,target:id,before,portion:material,removed:false,after:{massGrams:m.massGrams,energyKcal:m.energyKcal,waterMl:m.waterMl,humanRemovedKcal:e.ledger.humanRemovedKcal,discardedKcal:e.ledger.discardedKcal},ingestion});
++    return{ok:false,code:ingestion.code||'cannot_swallow',ingestion};
++  }
+@@ -505,0 +512 @@
++  if(before)observeResearchDigestiveTransfer(e,{actorId,target:id,before,portion:material,removed:!lookupEcologyObject(e,id),after:{massGrams:m.massGrams,energyKcal:m.energyKcal,waterMl:m.waterMl,humanRemovedKcal:e.ledger.humanRemovedKcal,discardedKcal:e.ledger.discardedKcal},ingestion});
+--- src/ozark-ecology.js
++++ src/ozark-ecology.js
+@@ -8,0 +9 @@
++import { physicalDigestiveRows } from './biology.js';
+@@ -207 +208 @@
+-    ecology.animals.reduce((sum,a)=>sum+a.structureKcal+a.physiology.availableEnergyKcal+a.physiology.storedEnergyKcal+a.physiology.stomach.reduce((v,s)=>v+s.remainingKcal,0),0)+
++    ecology.animals.reduce((sum,a)=>sum+a.structureKcal+a.physiology.availableEnergyKcal+a.physiology.storedEnergyKcal+physicalDigestiveRows(a.physiology).reduce((v,s)=>v+s.remainingKcal,0),0)+
+@@ -571 +572 @@
+-    a.physiology.stomach.reduce((sum,row)=>sum+row.remainingKcal,0);
++    physicalDigestiveRows(a.physiology).reduce((sum,row)=>sum+row.remainingKcal,0);
+--- src/proof-retention.js
++++ src/proof-retention.js
+@@ -9,0 +10 @@
++import { researchDigestiveIntegrityError, researchDigestiveSaveMarker } from './biology.js';
+@@ -299,0 +301 @@
++  if(researchDigestiveSaveMarker(npc?.physiology))return 'research-digestive-format-not-persistable';
+@@ -418,0 +421 @@
++  if(researchDigestiveIntegrityError(npc.physiology))return fail('invalid-research-digestive-integrity');
+--- src/discovery.js
++++ src/discovery.js
+@@ -106 +106 @@
+-  if(d.run?.awaiting){if(d.run.expectedType===action.type&&d.run.expectedId===action.targetId){d.run.awaiting=false;if(!result.ok){const t=d.techniques.find(t=>t.id===d.run.techniqueId);if(t&&!['TOO_FULL','OBJECT_GONE','nothing_detached'].includes(result.code))t.failures++;endFoodRun(npc,d.run,'action-failed');d.run=null;}else{if(result.materialId||action.type==='grasp')d.run.materialId=result.materialId||action.targetId;d.run.cursor++;}}}
++  if(d.run?.awaiting){if(d.run.expectedType===action.type&&d.run.expectedId===action.targetId){d.run.awaiting=false;if(!result.ok){const t=d.techniques.find(t=>t.id===d.run.techniqueId);if(t&&!['TOO_FULL','DIGESTIVE_EVIDENCE_BUSY','OBJECT_GONE','nothing_detached'].includes(result.code))t.failures++;endFoodRun(npc,d.run,'action-failed');d.run=null;}else{if(result.materialId||action.type==='grasp')d.run.materialId=result.materialId||action.targetId;d.run.cursor++;}}}
+@@ -383 +383 @@
+-  return ['full','overfull'].includes(body.digestion)||Object.entries(d.trials||{}).some(([key,t])=>key.endsWith('|sample')&&t.lastOk===false&&t.lastCode==='TOO_FULL'&&npc.elapsed-t.lastAt<60)||d.experiments.some(e=>e.primitive==='sample'&&!e.ok&&e.code==='TOO_FULL'&&npc.elapsed-e.at<60);
++  return ['full','overfull'].includes(body.digestion)||Object.entries(d.trials||{}).some(([key,t])=>key.endsWith('|sample')&&t.lastOk===false&&['TOO_FULL','DIGESTIVE_EVIDENCE_BUSY'].includes(t.lastCode)&&npc.elapsed-t.lastAt<60)||d.experiments.some(e=>e.primitive==='sample'&&!e.ok&&['TOO_FULL','DIGESTIVE_EVIDENCE_BUSY'].includes(e.code)&&npc.elapsed-e.at<60);

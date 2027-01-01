@@ -1449,4 +1449,20 @@ node test-digestive-partition.mjs
 replay node audit-digestive-partition.mjs digestive-bottleneck.json body-context-output-goal-active-0.json digestive-partition.json
 replay cmp digestive-partition.json "$outputGoal/digestive-partition.json"
 
+nativeResidue="$integrated/native-digestive-residue"
+(cd "$nativeResidue";sha256sum -c freeze.sha256;sha256sum -c unit-results.sha256)
+mkdir -p "$lab/native-residue-v1/fresh"
+cd "$lab/native-residue-v1/fresh"
+cp "$lab/native-loose-produce/fresh/"*.mjs "$lab/native-loose-produce/fresh/"*panel.json .
+cp -aL "$lab/native-loose-produce/fresh/source" source
+(cd source;sha256sum -c "$nativeResidue/source-before.sha256"
+ cp "$nativeResidue/"research-digestive-{residues,closure,transfer}.js src/
+ patch --batch --fuzz=0 -p0 < "$nativeResidue/native-residue.patch"
+ sha256sum -c "$nativeResidue/source-after.sha256")
+cp "$nativeResidue/"*.mjs .
+node test-native-residue.mjs "$lab/native-loose-produce/fresh/source/src" > native-residue-unit-results.json
+cmp native-residue-unit-results.json "$nativeResidue/native-residue-unit-results.json"
+node test-residue-save-boundary.mjs > native-residue-save-results.json
+cmp native-residue-save-results.json "$nativeResidue/native-residue-save-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

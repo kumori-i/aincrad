@@ -674,3 +674,21 @@ and ordinary feedback per step. 26 guards. Next actual integration must
 retain authentic native WeakMap receipt identities and exact order,
 separate residue persistence and pending proof bounds with explicit
 strict new research schema, no native save conversion/relaxed limit.
+
+Jan 1 10:09 UTC: isolated fresh native residue integration unit checkpoint
+complete, source exact replay verified. Runtime opt-in only, default
+unchanged; existing pending evidence bound24 preserved with closed physical
+residue128, no old save migration and explicit marker rejects both old
+loader and writer. Private biology singleton owns mutation/authentic
+input registration; original row identities/order and exact physical
+processing, all contents sensed by body rather than pending count.
+2227 native unit assertions: old source/default/opt-in state exact until
+old cap, after actual 24 closed rows at360g, 25th native committed30g
+with authentic sustained/water proof, exact all earlier identity/physical
+energy-water accounting, pending-full and physical-full distinct refusal.
+Stale/copy/removal/mutation/fake runtime and nonpersistent save guards.
+20 mock save assertions. Original targeted tests70 pass, one preexisting
+controller fixture seam identical baseline fail. Six actual 960s native
+matched lives running: ordinary 74196/74197 on+off; goal 74200 shadow
+and active both new body. Do not claim their results until actual exact
+prefix, transaction stock/energy and authentic feedback checks complete.
