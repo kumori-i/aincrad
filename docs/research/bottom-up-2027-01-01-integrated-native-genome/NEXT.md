@@ -1390,3 +1390,11 @@ contexts lacked a matching native movement offer. Next independent
 step is legal native candidate exposure for generic unfamiliar visual
 locations, not a stronger hand-coded action preference or shelter
 instruction. See spatial-familiarity/RESULT.md.
+
+## Jan1 17:42 UTC: native route feasibility observer
+Freeze existing observed-map route planner access for visible
+unvisited positions after native arbitration, observer-only. Two earlier
+independent sites, first 600s with 50-field exact ordinary prefixes
+required. Readiness only: route calculation is not a real movement
+or a learned benefit. No default, score, RNG or choice changes. See
+spatial-familiarity/native-route-probe/PROTOCOL.md. Two probes ongoing.

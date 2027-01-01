@@ -2387,6 +2387,19 @@ replay node audit-unknown-spatial-cues.mjs unknown-spatial-cues.json diverse-nee
 replay cmp unknown-spatial-cues.json "$spatialFamiliarity/unknown-spatial-cues.json"
 replay node audit-visible-location-familiarity.mjs visible-location-familiarity.json diverse-need-need-judgment-withheld-0.json diverse-need-need-judgment-withheld-1.json
 replay cmp visible-location-familiarity.json "$spatialFamiliarity/visible-location-familiarity.json"
+spatialRoute="$spatialFamiliarity/native-route-probe"
+mkdir -p "$lab/spatial-route-probe-v1/fresh"
+cd "$lab/spatial-route-probe-v1/fresh"
+cp "$lab/diverse-need-v1/fresh/"*.mjs "$lab/diverse-need-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/diverse-need-v1/fresh/source" source
+cp "$spatialRoute/"*.mjs "$spatialRoute/"*.sha256 "$spatialRoute/spatial-native-observer.patch" .
+sha256sum -c spatial-route-freeze.sha256
+sha256sum -c spatial-route-audit-freeze.sha256
+(cd source;patch -p1 < ../spatial-native-observer.patch)
+node --check source/src/discovery.js
+node --check source/src/controller.js
+node --check spatial-route-run.mjs
+node --check audit-spatial-route-probe.mjs
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

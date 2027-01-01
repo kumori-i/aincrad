@@ -1,0 +1,46 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -513,7 +513,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null,choosePreparedGoalOptional=null,chooseThermalOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null,choosePreparedGoalOptional=null,chooseThermalOptional=null,observeSpatialOptional=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -789,6 +789,24 @@
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,
+     // save, scores or random draw stream. Observer sees only detached copies.
+     if(routeOrigins)observeLateOptional(structuredClone({choices:choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})),selected:choices.indexOf(selected),sequence:choices.indexOf(sequence),freeHand:choices.indexOf(freeHand)}));
++    // Experimental observer-only route exposure. Use currently personally
++    // visible locations and existing observed route admission; no new choice,
++    // score, random draw, priority change or physical action.
++    if(typeof observeSpatialOptional==='function'){
++      const before=npc.rng;
++      const raw=observeSpatialOptional({phase:'query',selected:structuredClone(selected.action)});
++      const candidates=Array.isArray(raw)?raw.slice(0,16):[];
++      const result=[];
++      for(const c of candidates){
++        if(!c||typeof c.id!=='string'||!Number.isFinite(c.position?.x)||!Number.isFinite(c.position?.y)||
++           distance(npc.position,c.position)<=DISCOVERY_RULES.reach||distance(npc.position,c.position)>NPC_RULES.visionRadius||
++           !actorLineOfSight(npc,npc.position,c.position))continue;
++        const option=routeTarget(npc,c.position);
++        result.push({id:c.id,position:{...c.position},option:option?structuredClone(option):null,
++          direct:!!(option&&distance(option.target,c.position)<=DISCOVERY_RULES.reach),alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target?.x===option.target.x&&z.action.target?.y===option.target.y))});
++      }
++      observeSpatialOptional({phase:'routes',result,selected:structuredClone(selected.action),rngUnchanged:npc.rng===before});
++    }
+     if(selected===sequence&&issueConnectedSequence(npc,selected.action))return wrap(selected.action,CONNECTED_SEQUENCE_REASON);
+     return wrap(selected.action,selected.reason||'An unfamiliar object and an untested body operation offer an experiment; I do not yet know the consequence.');}
+   return wrap({type:'wait',seconds:5},'I am allowing time for changes and sensations before another bounded experiment.');
+--- a/src/controller.js
++++ b/src/controller.js
+@@ -291,6 +291,6 @@
+       }
+     }
+     captureDiscoveryCandidates(this,n);
+-    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null,chooseAgencyOptional:this.experimentalDiscovery?.chooseAgency?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAgency(n,choices,sequenceIndex,freeHandIndex)):null,chooseAdmissionOptional:this.experimentalDiscovery?.chooseAdmission?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAdmission(n,choices,sequenceIndex,freeHandIndex)):null,choosePreparedGoalOptional:this.experimentalDiscovery?.choosePreparedGoal?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.choosePreparedGoal(n,choices,sequenceIndex,freeHandIndex)):null,chooseThermalOptional:this.experimentalDiscovery?.chooseThermal?(data=>this.experimentalDiscovery.chooseThermal(n,data)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
++    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null,chooseAgencyOptional:this.experimentalDiscovery?.chooseAgency?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAgency(n,choices,sequenceIndex,freeHandIndex)):null,chooseAdmissionOptional:this.experimentalDiscovery?.chooseAdmission?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAdmission(n,choices,sequenceIndex,freeHandIndex)):null,choosePreparedGoalOptional:this.experimentalDiscovery?.choosePreparedGoal?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.choosePreparedGoal(n,choices,sequenceIndex,freeHandIndex)):null,chooseThermalOptional:this.experimentalDiscovery?.chooseThermal?(data=>this.experimentalDiscovery.chooseThermal(n,data)):null,observeSpatialOptional:this.experimentalDiscovery?.observeSpatial?(data=>this.experimentalDiscovery.observeSpatial(n,data)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
+   }
+ }
