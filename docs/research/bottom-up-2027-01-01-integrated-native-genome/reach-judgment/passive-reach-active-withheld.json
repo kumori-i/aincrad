@@ -1,0 +1,393 @@
+{
+  "checks": 8807,
+  "results": {
+    "active": {
+      "cutoff": -1,
+      "counts": {
+        "window-start": 652,
+        "window-unknown": 480
+      },
+      "passive": {
+        "n": 172,
+        "prior": 159,
+        "local": 136,
+        "outside": 1,
+        "defers": 0,
+        "falseDefers": 0,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.07627736744578703,
+          "motion": 0.044315982727622744,
+          "context": 0.038616944508237674
+        },
+        "outsideMean": {
+          "uniform": 0.5,
+          "general": 0.14285714285714285,
+          "motion": 0.11428571428571428,
+          "context": 0.09142857142857143
+        }
+      },
+      "paid": {
+        "n": 9,
+        "prior": 3,
+        "local": 1,
+        "outside": 1,
+        "defers": 0,
+        "falseDefers": 0,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.2145679012345679,
+          "motion": 0.19490919067215365,
+          "context": 0.19081319067215363
+        },
+        "outsideMean": {
+          "uniform": 0.5,
+          "general": 0.5,
+          "motion": 0.5,
+          "context": 0.5
+        }
+      },
+      "byHorizon": {
+        "150": {
+          "passive": {
+            "n": 115,
+            "prior": 109,
+            "local": 95,
+            "outside": 1,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.06681464974495858,
+              "motion": 0.03689743827953893,
+              "context": 0.0324300356166212
+            },
+            "outsideMean": {
+              "uniform": 0.5,
+              "general": 0.14285714285714285,
+              "motion": 0.11428571428571428,
+              "context": 0.09142857142857143
+            }
+          },
+          "paid": {
+            "n": 5,
+            "prior": 3,
+            "local": 1,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.18622222222222223,
+              "motion": 0.15083654320987655,
+              "context": 0.14346374320987657
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          }
+        },
+        "240": {
+          "passive": {
+            "n": 38,
+            "prior": 34,
+            "local": 28,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.08042328521794236,
+              "motion": 0.04845013971374155,
+              "context": 0.04198712222591185
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          },
+          "paid": {
+            "n": 1,
+            "prior": 0,
+            "local": 0,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.25,
+              "motion": 0.25,
+              "context": 0.25
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          }
+        },
+        "300": {
+          "passive": {
+            "n": 19,
+            "prior": 16,
+            "local": 13,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.12525987588017667,
+              "motion": 0.08094938515168171,
+              "context": 0.0693236692063574
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          },
+          "paid": {
+            "n": 3,
+            "prior": 0,
+            "local": 0,
+            "outside": 1,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.25,
+              "motion": 0.25,
+              "context": 0.25
+            },
+            "outsideMean": {
+              "uniform": 0.5,
+              "general": 0.5,
+              "motion": 0.5,
+              "context": 0.5
+            }
+          }
+        }
+      },
+      "losses": [
+        {
+          "endpoint": "outside",
+          "p": {
+            "uniform": 0.5,
+            "general": 0.5,
+            "motion": 0.5,
+            "context": 0.5,
+            "counts": {
+              "global": {
+                "outside": 0,
+                "within": 0
+              },
+              "motion": {
+                "outside": 0,
+                "within": 0
+              },
+              "local": {
+                "outside": 0,
+                "within": 0
+              }
+            },
+            "defer": false
+          },
+          "t": 228,
+          "actor": "aster",
+          "epoch": 0,
+          "target": "object:611",
+          "h": 300,
+          "geometry": {
+            "start": 59.75682883062251,
+            "end": 97.2568288306155,
+            "reach": 80,
+            "paid": 4.999999999999988
+          }
+        }
+      ]
+    },
+    "withheld": {
+      "cutoff": -1,
+      "counts": {
+        "window-start": 769,
+        "window-unknown": 576
+      },
+      "passive": {
+        "n": 193,
+        "prior": 182,
+        "local": 136,
+        "outside": 3,
+        "defers": 0,
+        "falseDefers": 0,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.08384965381706114,
+          "motion": 0.05392150456167218,
+          "context": 0.04773183039420296
+        },
+        "outsideMean": {
+          "uniform": 0.5,
+          "general": 0.2518518518518518,
+          "motion": 0.2518518518518518,
+          "context": 0.2518518518518518
+        }
+      },
+      "paid": {
+        "n": 7,
+        "prior": 3,
+        "local": 2,
+        "outside": 0,
+        "defers": 0,
+        "falseDefers": 0,
+        "score": {
+          "uniform": 0.25,
+          "general": 0.1890379008746356,
+          "motion": 0.1651015886237877,
+          "context": 0.16235987386208128
+        },
+        "outsideMean": {
+          "uniform": null,
+          "general": null,
+          "motion": null,
+          "context": null
+        }
+      },
+      "byHorizon": {
+        "150": {
+          "passive": {
+            "n": 119,
+            "prior": 114,
+            "local": 89,
+            "outside": 1,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.06838472102179338,
+              "motion": 0.0412825375916128,
+              "context": 0.035832793594080425
+            },
+            "outsideMean": {
+              "uniform": 0.5,
+              "general": 0.2,
+              "motion": 0.2,
+              "context": 0.2
+            }
+          },
+          "paid": {
+            "n": 4,
+            "prior": 3,
+            "local": 2,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.14331632653061224,
+              "motion": 0.10142778009162849,
+              "context": 0.09662977925864223
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          }
+        },
+        "240": {
+          "passive": {
+            "n": 59,
+            "prior": 55,
+            "local": 40,
+            "outside": 1,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.09223692535565692,
+              "motion": 0.05839129374425614,
+              "context": 0.052221531256485355
+            },
+            "outsideMean": {
+              "uniform": 0.5,
+              "general": 0.2222222222222222,
+              "motion": 0.2222222222222222,
+              "context": 0.2222222222222222
+            }
+          },
+          "paid": {
+            "n": 1,
+            "prior": 0,
+            "local": 0,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.25,
+              "motion": 0.25,
+              "context": 0.25
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          }
+        },
+        "300": {
+          "passive": {
+            "n": 15,
+            "prior": 13,
+            "local": 7,
+            "outside": 1,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.17354818594104313,
+              "motion": 0.136609471739313,
+              "context": 0.12447136561686405
+            },
+            "outsideMean": {
+              "uniform": 0.5,
+              "general": 0.3333333333333333,
+              "motion": 0.3333333333333333,
+              "context": 0.3333333333333333
+            }
+          },
+          "paid": {
+            "n": 2,
+            "prior": 0,
+            "local": 0,
+            "outside": 0,
+            "defers": 0,
+            "falseDefers": 0,
+            "score": {
+              "uniform": 0.25,
+              "general": 0.25,
+              "motion": 0.25,
+              "context": 0.25
+            },
+            "outsideMean": {
+              "uniform": null,
+              "general": null,
+              "motion": null,
+              "context": null
+            }
+          }
+        }
+      },
+      "losses": []
+    }
+  }
+}

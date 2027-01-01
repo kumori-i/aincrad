@@ -45,10 +45,14 @@ final output; new targeted guards passed after reconnect.
    work ended out of reach, while control detached material.
    Awareness alone did not establish better judgment.
 
-**Next**: distinguish continued reach from start admission and
-physical consequence using only firsthand observable geometry
-and exact paid work. Do not learn from hidden refusal labels or
-relabel absent outcomes as failure. In parallel, the fixed
+7. [Endpoint-reach and passive temporal diagnostics](reach-judgment/DEVELOPMENT-RESULT.md) separated
+   geometry from admission and effect. Both learned frequent
+   retained endpoints better than uniform but underpredicted
+   rare losses; no defer gate and no authority.
+
+**Next**: evaluate the frozen diagnostics on later observations.
+Do not learn from hidden refusal labels or relabel absent outcomes
+as failure. In parallel, the fixed
 [natural lifetime extension](natural-life/PROTOCOL.md) tests
 an unchanged ordinary trajectory through 1920 seconds, with
 the full 480-second prefix required to match. All ranks withheld.

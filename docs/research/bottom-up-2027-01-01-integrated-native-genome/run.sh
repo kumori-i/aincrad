@@ -576,4 +576,18 @@ cp "$natural/natural-life-run.mjs" fresh/
 sha256sum -c freeze.sha256
 # Natural life extension preregistered; result pending.
 
+reachJudgment="$integrated/reach-judgment"
+mkdir "$lab/native-reach-judgment"
+cd "$lab/native-reach-judgment"
+cp "$reachJudgment/"{PROTOCOL.md,PASSIVE-PROTOCOL.md,endpoint-reach-memory.mjs,native-endpoint-reach.mjs,audit-endpoint-reach.mjs,audit-passive-reach.mjs,freeze.sha256,passive-freeze.sha256} .
+ln -s ../native-adaptive-use/fresh/paid-receipt.mjs .
+ln -s ../native-adaptive-use/fresh/peer-cue.mjs .
+ln -s ../native-adaptive-use/fresh/source .
+sha256sum -c freeze.sha256
+sha256sum -c passive-freeze.sha256
+replay node audit-endpoint-reach.mjs active withheld
+replay cmp endpoint-reach-active-withheld.json "$reachJudgment/endpoint-reach-active-withheld.json"
+replay node audit-passive-reach.mjs active withheld
+replay cmp passive-reach-active-withheld.json "$reachJudgment/passive-reach-active-withheld.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
