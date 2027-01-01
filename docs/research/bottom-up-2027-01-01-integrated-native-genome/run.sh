@@ -1970,6 +1970,14 @@ for dest in "$lab/social-choice-v1/fresh" "$lab/social-choice-holdout-v1/fresh";
  node test-social-association-memory.mjs
 done
 
+socialSampling="$integrated/social-sampling"
+for dest in "$lab/social-choice-v1/fresh" "$lab/social-choice-holdout-v1/fresh";do
+ cd "$dest"
+ cp "$socialSampling/"*.mjs "$socialSampling/sample-inquiry-freeze.sha256" .
+ sha256sum -c sample-inquiry-freeze.sha256
+ node test-observed-sample-inquiry.mjs
+done
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"

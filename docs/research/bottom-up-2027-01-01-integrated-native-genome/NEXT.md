@@ -1116,3 +1116,8 @@ can retain a cue/motor association beyond prior single-observation60s
 gate, with bounded immutable private memory, separate own concept
 confirmation/counterevidence surviving recent receipts and conservative
 overflow. 393 guards. No action authority or empirical claim.
+Separate visible-sample curiosity shadow audit frozen: observed peer
+sampling only (not inferred nourishment), current distinct same-cue
+held item and actual native optional sample, prior personal sample/
+bodily evidence and unknown own cue conservatively veto,21 pure guards.
+No outcome or authority yet.
