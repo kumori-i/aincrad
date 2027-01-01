@@ -2378,6 +2378,15 @@ replay node compact-need-results.mjs diverse-need-compact.json need-judgment-pai
 replay cmp diverse-need-compact.json "$diverseNeed/results/diverse-need-compact.json"
 replay node compact-long-life.mjs diverse-life-compact.json ".|active-0" ".|withheld-0" ".|active-1" ".|withheld-1"
 replay cmp diverse-life-compact.json "$diverseNeed/results/diverse-life-compact.json"
+spatialFamiliarity="$integrated/spatial-familiarity"
+cp "$spatialFamiliarity/"*.mjs "$spatialFamiliarity/spatial-familiarity-freeze.sha256" .
+sha256sum -c spatial-familiarity-freeze.sha256
+node test-visible-location-familiarity.mjs
+(cd "$spatialFamiliarity";sha256sum -c results.sha256)
+replay node audit-unknown-spatial-cues.mjs unknown-spatial-cues.json diverse-need-need-judgment-withheld-0.json diverse-need-need-judgment-withheld-1.json
+replay cmp unknown-spatial-cues.json "$spatialFamiliarity/unknown-spatial-cues.json"
+replay node audit-visible-location-familiarity.mjs visible-location-familiarity.json diverse-need-need-judgment-withheld-0.json diverse-need-need-judgment-withheld-1.json
+replay cmp visible-location-familiarity.json "$spatialFamiliarity/visible-location-familiarity.json"
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

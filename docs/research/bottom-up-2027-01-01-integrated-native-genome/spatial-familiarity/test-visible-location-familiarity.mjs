@@ -1,0 +1,16 @@
+import a from 'node:assert/strict';import {createVisibleLocationFamiliarity as make,VISIBLE_LOCATION_RULES as R} from './visible-location-familiarity.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'x'},c=(id='x',x=100,shape='form')=>({id,position:{x,y:0},appearance:{shape,texture:'t',color:'c'},motion:'still'}),f=(t,cues=[c()],p={x:0,y:0},extra={})=>({...s,t,at:t/60,position:p,cues,awake:true,...extra}),q=(m,t=31,p={x:0,y:0},extra={})=>m.query({...s,t,at:t/60,position:p,...extra});
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++;};
+let m=make(s);m.receive(f(15));eq(q(m,16).candidates.length,0);m.receive(f(30));let v=q(m);eq(v.reason,'personally-visible-unvisited');eq(v.candidates[0].id,'x');eq(v.candidates[0].continuousWitnesses,2);eq(v.candidates[0].sightings,2);eq(v.authority,false);eq(v.candidates[0].authority,false);
+eq(q(m,30).reason,'scope-stale-or-moved');eq(q(m,46).reason,'scope-stale-or-moved');eq(q(m,31,{x:1,y:0}).reason,'scope-stale-or-moved');eq(q(m,31,{x:0,y:0},{actor:'b'}).reason,'scope-stale-or-moved');eq(q(m,31,{x:0,y:0},{epoch:1}).reason,'scope-stale-or-moved');
+m.receive(f(45,[c()],{x:75,y:0}));eq(q(m,46,{x:75,y:0}).candidates.length,0);m.receive(f(60));m.receive(f(75));eq(q(m,76).candidates.length,0);eq(m.inspect()[0].nearTick,45);eq(m.stats()['first-near-observation'],1);
+m=make(s);m.receive(f(15));m.receive(f(45));eq(q(m,46).candidates.length,0);m.receive(f(60));eq(q(m,61).candidates.length,1);m.receive(f(75,[],{x:0,y:0}));eq(q(m,76).candidates.length,0);
+m=make(s);m.receive(f(15));m.receive(f(30,[c('x',101)]));m.receive(f(45,[c('x',101)]));eq(q(m,46).candidates.length,0);eq(m.inspect()[0].ambiguous,true);
+m=make(s);m.receive(f(15));m.receive(f(30,[c('x',100,'changed')]));eq(m.inspect()[0].ambiguous,true);
+m=make(s);m.receive(f(15));eq(m.receive(f(30,[c(),c()])).reason,'unknown-frame');m.receive(f(45));eq(q(m,46).candidates.length,0);
+m=make(s);m.receive(f(15));m.receive(f(30,[c()],{x:0,y:0},{awake:false}));m.receive(f(45));eq(q(m,46).candidates.length,0);
+m=make(s);m.receive(f(15));eq(m.receive(f(15)).reason,'scope-or-clock');eq(m.receive(f(30,[c()],{x:0,y:0},{scene:'z'})).reason,'scope-or-clock');eq(m.inspect()[0].sightings,1);
+m=make(s);m.receive(f(15,[c('far',401)]));eq(m.inspect().length,0);
+m=make(s);m.receive(f(15,Array.from({length:R.limit},(_,i)=>c('x'+i))));m.receive(f(30,[c('new')]));eq(m.stats().saturated,true);eq(q(m).reason,'record-limit');
+m=make(s);m.receive(f(15));m.receive(f(30));m.close();eq(q(m).candidates.length,0);eq(m.inspect().length,0);
+console.log(n+' visible location familiarity safeguards passed');

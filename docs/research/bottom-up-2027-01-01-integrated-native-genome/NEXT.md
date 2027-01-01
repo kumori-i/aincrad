@@ -1376,3 +1376,17 @@ selected 1440s diverse runs; neither agent saw any before/after pair.
 All three frozen observer variants abstained. Both exact 50-field
 ordinary-life prefixes reproduced. No independent behavioral evidence,
 no rule relaxation. See observable-replacement/holdout/RESULT.md.
+
+## Jan1 17:39 UTC: spatial familiarity and native action exposure
+General actor-local record of observed stationary feature locations,
+distinct from effect or semantic knowledge. 33 tested scope,
+continuity, ambiguous identity, near encounter and saturation guards.
+Read-only exact-menu audit of the two 3600s diverse lives: 331 safe
+optional visible-unvisited-context menus; 18 distinct combinations;
+only four native moves to one physical feature across two combinations,
+none selected. Three incumbents performed useful paid operations, one
+failed before work; no forced exploration. Five cold-safe feature
+contexts lacked a matching native movement offer. Next independent
+step is legal native candidate exposure for generic unfamiliar visual
+locations, not a stronger hand-coded action preference or shelter
+instruction. See spatial-familiarity/RESULT.md.

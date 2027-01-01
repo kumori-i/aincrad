@@ -1,0 +1,797 @@
+{
+  "checks": 2779,
+  "authority": false,
+  "interpretation": "strict prior actor-local cue/context, exact own menu/body, existing native move only; no knowledge that a feature has any effect",
+  "out": [
+    {
+      "seed": 74219,
+      "seconds": 3600.0000000182276,
+      "authority": false,
+      "counts": {
+        "no-fresh-exact-own-frame": 757,
+        "optional-unknown-feature-menu": 330,
+        "non-optional-or-unmatched": 1,
+        "body-veto": 10
+      },
+      "distinctFeatureContexts": 17,
+      "withNativeMove": 2,
+      "withSelectedMove": 0,
+      "coldSafeFeatureContexts": 5,
+      "offers": [
+        {
+          "actor": "mira",
+          "t": 4829,
+          "at": 80.48333333333005,
+          "cue": "recess:structure:181:3",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:256"
+          },
+          "options": [
+            {
+              "i": 20,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": 240
+                }
+              },
+              "nativeScore": 3.463171455077827,
+              "incumbentScore": 10.00504576554522,
+              "origin": null
+            }
+          ],
+          "selected": false,
+          "actualReceipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.620828634287838,
+            "ingestionId": null
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5237,
+          "at": 87.28333333332967,
+          "cue": "recess:structure:181:3",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "actual": {
+            "type": "catch",
+            "targetId": "object:256"
+          },
+          "options": [
+            {
+              "i": 13,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": 240
+                }
+              },
+              "nativeScore": 5.287876034476818,
+              "incumbentScore": 9.916349306702614,
+              "origin": {
+                "objectId": "object:645",
+                "scene": "valley",
+                "position": {
+                  "x": 18125.18322059307,
+                  "y": 242.88255457981634
+                },
+                "observedAt": 85.24999999999645
+              }
+            }
+          ],
+          "selected": false,
+          "actualReceipt": {
+            "admitted": false,
+            "paid": false,
+            "code": "fish_unavailable",
+            "durationSeconds": 0,
+            "ingestionId": null
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 5277,
+          "at": 87.9499999999963,
+          "cue": "recess:structure:181:3",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 18000.080501956363,
+            "y": -82.53892528786325
+          },
+          "actual": {
+            "type": "pull",
+            "targetId": "object:255"
+          },
+          "options": [
+            {
+              "i": 10,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": 240
+                }
+              },
+              "nativeScore": 5.694067688048841,
+              "incumbentScore": 9.975897210650146,
+              "origin": {
+                "objectId": "object:645",
+                "scene": "valley",
+                "position": {
+                  "x": 18125.18322059307,
+                  "y": 242.88255457981634
+                },
+                "observedAt": 85.24999999999645
+              }
+            }
+          ],
+          "selected": false,
+          "actualReceipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "piece_detached",
+            "durationSeconds": 4.686592946956381,
+            "ingestionId": null
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 70060,
+          "at": 1167.6666666659335,
+          "cue": "recess:structure:181:3",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "position": {
+            "x": 18319.997604470183,
+            "y": -2.5365347852093674
+          },
+          "actual": {
+            "type": "sample",
+            "targetId": "object:778"
+          },
+          "options": [
+            {
+              "i": 9,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": 240
+                }
+              },
+              "nativeScore": 2.5366915384452224,
+              "incumbentScore": 9.95510624628514,
+              "origin": {
+                "objectId": "object:645",
+                "scene": "valley",
+                "position": {
+                  "x": 18168.65536241968,
+                  "y": 237.37560609670595
+                },
+                "observedAt": 1166.8833333326008
+              }
+            }
+          ],
+          "selected": false,
+          "actualReceipt": {
+            "admitted": true,
+            "paid": true,
+            "code": "SWALLOWED",
+            "durationSeconds": 2.016104805377871,
+            "ingestionId": "ingestion:144"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "sensation": [
+            "comfortable",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 2.4833333333333294,
+          "lastAt": 458.5166666665783,
+          "menus": 80,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "sensation": [
+            "comfortable",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 2.4833333333333294,
+          "lastAt": 427.88333333327284,
+          "menus": 81,
+          "matchingNativeMoves": 3,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "sensation": [
+            "warm",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 318.1500000000393,
+          "lastAt": 599.6999999997832,
+          "menus": 8,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "sensation": [
+            "warm",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 466.1166666665714,
+          "lastAt": 600.1999999997828,
+          "menus": 19,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "sensation": [
+            "warm",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 600.3666666664493,
+          "lastAt": 704.7499999996877,
+          "menus": 23,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "sensation": [
+            "warm",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 600.8666666664489,
+          "lastAt": 703.5666666663554,
+          "menus": 8,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "sensation": [
+            "hot",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 634.7499999997514,
+          "lastAt": 1207.6499999992304,
+          "menus": 44,
+          "matchingNativeMoves": 1,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "windy",
+            "afternoon"
+          ],
+          "sensation": [
+            "comfortable",
+            "gusty",
+            "none"
+          ],
+          "firstAt": 1024.0833333327307,
+          "lastAt": 1024.0833333327307,
+          "menus": 1,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "sensation": [
+            "hot",
+            "gusty",
+            "none"
+          ],
+          "firstAt": 1087.7166666660062,
+          "lastAt": 1087.7166666660062,
+          "menus": 1,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "sensation": [
+            "hot",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 1091.9666666660023,
+          "lastAt": 1153.3499999992798,
+          "menus": 24,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "evening"
+          ],
+          "sensation": [
+            "hot",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 1370.0999999990827,
+          "lastAt": 1421.5166666657026,
+          "menus": 19,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "evening"
+          ],
+          "sensation": [
+            "warm",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 1393.8666666657277,
+          "lastAt": 1415.466666665708,
+          "menus": 11,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        },
+        {
+          "actor": "mira",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "sensation": [
+            "cold",
+            "breezy",
+            "rain"
+          ],
+          "firstAt": 3078.833333344925,
+          "lastAt": 3078.833333344925,
+          "menus": 1,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 1,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:181:3",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "sensation": [
+            "cold",
+            "breezy",
+            "rain"
+          ],
+          "firstAt": 3090.3000000117377,
+          "lastAt": 3098.783333345179,
+          "menus": 5,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 5,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:177:7",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "sensation": [
+            "cold",
+            "breezy",
+            "rain"
+          ],
+          "firstAt": 3105.266666678595,
+          "lastAt": 3109.6166666786503,
+          "menus": 3,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 3,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:176:-5",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "rainy",
+            "night"
+          ],
+          "sensation": [
+            "cold",
+            "breezy",
+            "rain"
+          ],
+          "firstAt": 3138.166666679014,
+          "lastAt": 3138.166666679014,
+          "menus": 1,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 1,
+          "selected": 0
+        },
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:177:7",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "rainy",
+            "dawn"
+          ],
+          "sensation": [
+            "cold",
+            "breezy",
+            "rain"
+          ],
+          "firstAt": 3151.7000000125195,
+          "lastAt": 3151.7000000125195,
+          "menus": 1,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 1,
+          "selected": 0
+        }
+      ],
+      "ownTransitions": [
+        {
+          "actor": "aster",
+          "t": 192345,
+          "observedAt": 3205.7500000132077,
+          "cue": {
+            "id": "recess:structure:176:-5",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "rainy",
+            "dawn"
+          ],
+          "before": [
+            "cold",
+            "breezy",
+            "rain"
+          ],
+          "inside": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "after": [
+            "cold",
+            "breezy",
+            "rain"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74220,
+      "seconds": 3600.0000000182276,
+      "authority": false,
+      "counts": {
+        "no-fresh-exact-own-frame": 282,
+        "non-optional-or-unmatched": 1,
+        "optional-unknown-feature-menu": 1
+      },
+      "distinctFeatureContexts": 1,
+      "withNativeMove": 0,
+      "withSelectedMove": 0,
+      "coldSafeFeatureContexts": 0,
+      "offers": [],
+      "entries": [
+        {
+          "actor": "aster",
+          "scene": "valley",
+          "id": "recess:structure:141:-11",
+          "appearance": [
+            "low arch",
+            "rough stone",
+            "gray"
+          ],
+          "context": [
+            "clear",
+            "morning"
+          ],
+          "sensation": [
+            "comfortable",
+            "breezy",
+            "none"
+          ],
+          "firstAt": 446.54999999992253,
+          "lastAt": 446.54999999992253,
+          "menus": 1,
+          "matchingNativeMoves": 0,
+          "coldSafeMenus": 0,
+          "selected": 0
+        }
+      ],
+      "ownTransitions": [
+        {
+          "actor": "mira",
+          "t": 44205,
+          "observedAt": 736.7499999996586,
+          "cue": {
+            "id": "recess:structure:158:-21",
+            "appearance": [
+              "low arch",
+              "rough stone",
+              "gray"
+            ]
+          },
+          "context": [
+            "clear",
+            "afternoon"
+          ],
+          "before": [
+            "hot",
+            "breezy",
+            "none"
+          ],
+          "inside": [
+            "comfortable",
+            "calm",
+            "none"
+          ],
+          "after": [
+            "hot",
+            "breezy",
+            "none"
+          ]
+        }
+      ]
+    }
+  ]
+}
