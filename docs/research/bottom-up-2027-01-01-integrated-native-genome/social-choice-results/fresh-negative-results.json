@@ -1,0 +1,56 @@
+{
+  "checks": 252,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74209,
+      "arm": "active",
+      "counts": {
+        "not-motor": 22,
+        "no-current-observed-no-change": 3,
+        "previous-own-motor-target": 2,
+        "own-only-eligible-or-unknown": 1,
+        "not-visible-available": 2,
+        "preserve-known-own-success": 1
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74209,
+      "arm": "withheld",
+      "counts": {
+        "not-motor": 22,
+        "no-current-observed-no-change": 3,
+        "previous-own-motor-target": 2,
+        "own-only-eligible-or-unknown": 1,
+        "not-visible-available": 2,
+        "preserve-known-own-success": 1
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74210,
+      "arm": "active",
+      "counts": {
+        "not-motor": 46,
+        "not-visible-available": 19,
+        "own-only-eligible-or-unknown": 12,
+        "preserve-known-own-success": 10,
+        "previous-own-motor-target": 8
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74210,
+      "arm": "withheld",
+      "counts": {
+        "not-motor": 46,
+        "not-visible-available": 19,
+        "own-only-eligible-or-unknown": 12,
+        "preserve-known-own-success": 10,
+        "previous-own-motor-target": 8
+      },
+      "eligible": []
+    }
+  ]
+}

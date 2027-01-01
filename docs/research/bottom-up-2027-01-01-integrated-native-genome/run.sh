@@ -1978,6 +1978,40 @@ for dest in "$lab/social-choice-v1/fresh" "$lab/social-choice-holdout-v1/fresh";
  node test-observed-sample-inquiry.mjs
 done
 
+choiceResults="$integrated/social-choice-results"
+for mode in long fresh;do
+ if [ "$mode" = long ];then
+  cd "$lab/social-choice-v1/fresh"
+  driver=social-choice-run.mjs;panel=rich-social-holdout;horizon=2400;audit=audit-social-choice.mjs
+ else
+  cd "$lab/social-choice-holdout-v1/fresh"
+  driver=social-choice-holdout-run.mjs;panel=social-choice-holdout;horizon=1440;audit=audit-social-choice-holdout.mjs
+ fi
+ cp "$socialSampling/"{compact-sample-opportunities.mjs,compact-sample-freeze.sha256} .
+ sha256sum -c compact-sample-freeze.sha256
+ for i in 0 1;do for arm in active withheld;do
+  replay node "$driver" "$i" admission-withheld "$panel" "$horizon" shadow on active shadow physical active "$arm"
+ done;done
+ files=("$panel-social-choice-active-0.json" "$panel-social-choice-withheld-0.json" "$panel-social-choice-active-1.json" "$panel-social-choice-withheld-1.json")
+ replay node "$audit" "$mode-choice-results.json" "${files[@]}"
+ replay node audit-observed-inquiry.mjs "$mode-inquiry-results.json" "${files[@]}"
+ replay node audit-observed-no-change-choice.mjs "$mode-negative-results.json" "${files[@]}"
+ replay node audit-social-association.mjs "$mode-consolidation-results.json" "${files[@]}"
+ replay node audit-observed-sample-inquiry.mjs "$mode-sample-results.json" "${files[@]}"
+ replay node compact-sample-opportunities.mjs "$mode-sample-results.json" "$mode-sample-compact.json" "${files[@]}"
+ cp "$choiceResults/$mode-audits.sha256" .
+ replay sha256sum -c "$mode-audits.sha256"
+done
+sampleLive="$socialSampling/live-choice"
+mkdir -p "$lab/social-sample-choice-v1/fresh"
+cd "$lab/social-sample-choice-v1/fresh"
+cp "$lab/social-choice-holdout-v1/fresh/"*.mjs "$lab/social-choice-holdout-v1/fresh/social-choice-holdout-panel.json" .
+cp -aL "$lab/social-choice-holdout-v1/fresh/source" source
+cp "$sampleLive/"*.mjs "$sampleLive/"*.sha256 .
+sha256sum -c sample-choice-live-freeze.sha256
+sha256sum -c sample-live-audit-freeze.sha256
+node --check sample-choice-run.mjs
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"

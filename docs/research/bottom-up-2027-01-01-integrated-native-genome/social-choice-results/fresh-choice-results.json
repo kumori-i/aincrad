@@ -1,0 +1,236 @@
+{
+  "checks": 141,
+  "pairs": [
+    {
+      "seed": 74209,
+      "prefixFields": 47,
+      "prefixHash": "f680fa5e49653ffb9fd16e63f9a861e3d77b9b7ef01f7a0eae87763eb2276a0a",
+      "arm": [
+        {
+          "arm": "active",
+          "counts": {
+            "already-own-positive-cue": 102,
+            "not-visible-available": 103,
+            "no-prior-distinct-observed-cue": 9,
+            "not-motor-or-inquiry": 20,
+            "previous-own-motor-target": 5,
+            "body-veto": 10
+          },
+          "seconds": 1439.999999999019,
+          "bindings": 6,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "depleted",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ]
+        },
+        {
+          "arm": "withheld",
+          "counts": {
+            "already-own-positive-cue": 102,
+            "not-visible-available": 103,
+            "no-prior-distinct-observed-cue": 9,
+            "not-motor-or-inquiry": 20,
+            "previous-own-motor-target": 5,
+            "body-veto": 10
+          },
+          "seconds": 1439.999999999019,
+          "bindings": 6,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "depleted",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74210,
+      "prefixFields": 47,
+      "prefixHash": "f21762d8a1731d5658403007a253f09dd9fff2e392fa76f238d8fba790ff5d08",
+      "arm": [
+        {
+          "arm": "active",
+          "counts": {
+            "not-visible-available": 128,
+            "already-own-positive-cue": 82,
+            "not-motor-or-inquiry": 10,
+            "no-prior-distinct-observed-cue": 4,
+            "previous-own-motor-target": 2,
+            "priority-or-scope": 4
+          },
+          "seconds": 1439.999999999019,
+          "bindings": 4,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "comfortable",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "tired",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "resting",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            }
+          ]
+        },
+        {
+          "arm": "withheld",
+          "counts": {
+            "not-visible-available": 128,
+            "already-own-positive-cue": 82,
+            "not-motor-or-inquiry": 10,
+            "no-prior-distinct-observed-cue": 4,
+            "previous-own-motor-target": 2,
+            "priority-or-scope": 4
+          },
+          "seconds": 1439.999999999019,
+          "bindings": 4,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "comfortable",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "tired",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "resting",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "one first eligible intervention per matched pair, no target/time supplied, no label from peer private receipts; all-life own receipt veto and all existing own-only proposals preserved"
+}

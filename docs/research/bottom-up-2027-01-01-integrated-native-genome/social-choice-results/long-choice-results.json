@@ -1,0 +1,222 @@
+{
+  "checks": 141,
+  "pairs": [
+    {
+      "seed": 74207,
+      "prefixFields": 47,
+      "prefixHash": "408b2b6b3692289e50038f6eb028a418d55be764e69c05cecc958b82b96742af",
+      "arm": [
+        {
+          "arm": "active",
+          "counts": {
+            "not-visible-available": 73,
+            "not-motor-or-inquiry": 11,
+            "no-prior-distinct-observed-cue": 13,
+            "already-own-positive-cue": 49,
+            "previous-own-motor-target": 8,
+            "priority-or-scope": 7
+          },
+          "seconds": 2400.000000002948,
+          "bindings": 4,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "cold",
+                "energy": "waning",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "hungry",
+                "thirst": "dry mouth",
+                "thermal": "cold",
+                "energy": "waning",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            }
+          ]
+        },
+        {
+          "arm": "withheld",
+          "counts": {
+            "not-visible-available": 73,
+            "not-motor-or-inquiry": 11,
+            "no-prior-distinct-observed-cue": 13,
+            "already-own-positive-cue": 49,
+            "previous-own-motor-target": 8,
+            "priority-or-scope": 7
+          },
+          "seconds": 2400.000000002948,
+          "bindings": 4,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "peckish",
+                "thirst": "quenched",
+                "thermal": "cold",
+                "energy": "waning",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "hungry",
+                "thirst": "dry mouth",
+                "thermal": "cold",
+                "energy": "waning",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74208,
+      "prefixFields": 47,
+      "prefixHash": "007bcc813000f7a30c89923d028e9261b79bc6e5670fd34c09a2502a0864906d",
+      "arm": [
+        {
+          "arm": "active",
+          "counts": {},
+          "seconds": 2400.000000002948,
+          "bindings": 0,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "ravenous",
+                "thirst": "dry mouth",
+                "thermal": "cold",
+                "energy": "low",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "uncomfortable",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "hungry",
+                "thirst": "dry mouth",
+                "thermal": "cold",
+                "energy": "low",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            }
+          ]
+        },
+        {
+          "arm": "withheld",
+          "counts": {},
+          "seconds": 2400.000000002948,
+          "bindings": 0,
+          "results": [],
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "ravenous",
+                "thirst": "dry mouth",
+                "thermal": "cold",
+                "energy": "low",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "uncomfortable",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "hungry",
+                "thirst": "dry mouth",
+                "thermal": "cold",
+                "energy": "low",
+                "stamina": "easy breathing",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "sleeping",
+                "digestion": "empty",
+                "sleep": "deep sleep",
+                "relief": "none"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "one first eligible intervention per matched pair, no target/time supplied, no label from peer private receipts; all-life own receipt veto and all existing own-only proposals preserved"
+}

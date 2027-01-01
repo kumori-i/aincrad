@@ -1121,3 +1121,14 @@ sampling only (not inferred nourishment), current distinct same-cue
 held item and actual native optional sample, prior personal sample/
 bodily evidence and unknown own cue conservatively veto,21 pure guards.
 No outcome or authority yet.
+
+## Jan1 15:22 UTC: grasp-choice null, visible sampling opportunities
+Four ordinary matched pairs complete, no distinct eligible direct social
+custody choice,47 fields exact each pair. Passive curiosity/negative/
+consolidated older associations no novel eligible menu. 106 genuine
+native optional sample alternatives (35 distinct actor/target pairs)
+after visible peer sample, all106 independently linked to actual paid
+peer sampling. 60 in fresh sites74209/74210. Live first eligible
+sample inquiry 480s matched runs underway on those two sites;
+no peer-body relief or food label; await paid physical consequences.
+Source-only frozen previous branch recovered completely.

@@ -1,0 +1,56 @@
+{
+  "checks": 188,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74207,
+      "arm": "active",
+      "counts": {
+        "base-not-visible": 23,
+        "not-optional-contact": 15,
+        "own-only-eligible-or-unknown": 3,
+        "no-unknown-observed-possibility": 17,
+        "preserve-known-base": 3
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74207,
+      "arm": "withheld",
+      "counts": {
+        "base-not-visible": 23,
+        "not-optional-contact": 15,
+        "own-only-eligible-or-unknown": 3,
+        "no-unknown-observed-possibility": 17,
+        "preserve-known-base": 3
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74208,
+      "arm": "active",
+      "counts": {
+        "base-not-visible": 7,
+        "not-optional-contact": 12,
+        "own-only-eligible-or-unknown": 6,
+        "native-already-investigating-possibility": 2,
+        "no-unknown-observed-possibility": 4,
+        "preserve-known-base": 2
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74208,
+      "arm": "withheld",
+      "counts": {
+        "base-not-visible": 7,
+        "not-optional-contact": 12,
+        "own-only-eligible-or-unknown": 6,
+        "native-already-investigating-possibility": 2,
+        "no-unknown-observed-possibility": 4,
+        "preserve-known-base": 2
+      },
+      "eligible": []
+    }
+  ]
+}

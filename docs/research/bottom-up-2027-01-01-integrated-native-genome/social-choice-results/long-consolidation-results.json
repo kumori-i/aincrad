@@ -1,0 +1,342 @@
+{
+  "checks": 0,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74207,
+      "arm": "active",
+      "counts": {
+        "own-retained": 155,
+        "social-retained": 4,
+        "visible-matching-association-menu": 10,
+        "insufficient-or-personal-evidence": 10,
+        "consolidated-after-60s-menu": 8
+      },
+      "consolidations": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 4425,
+          "at": 73.7499999999971,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "distinctSources": 2,
+          "firstAt": 47.74999999999857,
+          "lastAt": 73.7499999999971,
+          "query": {
+            "reason": "insufficient-or-personal-evidence",
+            "authority": false,
+            "associations": [
+              {
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "sources": [
+                  {
+                    "source": "object:719",
+                    "peer": "aster",
+                    "t": 2865,
+                    "at": 47.74999999999857,
+                    "ownMotionEvent": 13
+                  },
+                  {
+                    "source": "object:717",
+                    "peer": "aster",
+                    "t": 4425,
+                    "at": 73.7499999999971,
+                    "ownMotionEvent": 13
+                  }
+                ],
+                "distinctSources": 2,
+                "personallyConfirmed": true,
+                "personallyContradicted": false,
+                "personalHistoryIncomplete": false,
+                "ownEvidence": [
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:720",
+                    "event": 25,
+                    "sequence": 12,
+                    "at": 41.01666666666562,
+                    "effect": "custody-acquired"
+                  }
+                ],
+                "provenance": "tentative-social-consolidation",
+                "uncertain": true
+              }
+            ],
+            "supported": []
+          }
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 19800,
+          "at": 330.00000000002854,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "distinctSources": 3,
+          "firstAt": 47.74999999999857,
+          "lastAt": 330.00000000002854,
+          "query": {
+            "reason": "insufficient-or-personal-evidence",
+            "authority": false,
+            "associations": [
+              {
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "sources": [
+                  {
+                    "source": "object:719",
+                    "peer": "aster",
+                    "t": 2865,
+                    "at": 47.74999999999857,
+                    "ownMotionEvent": 13
+                  },
+                  {
+                    "source": "object:717",
+                    "peer": "aster",
+                    "t": 4425,
+                    "at": 73.7499999999971,
+                    "ownMotionEvent": 13
+                  },
+                  {
+                    "source": "object:730",
+                    "peer": "aster",
+                    "t": 19800,
+                    "at": 330.00000000002854,
+                    "ownMotionEvent": 13
+                  }
+                ],
+                "distinctSources": 3,
+                "personallyConfirmed": true,
+                "personallyContradicted": false,
+                "personalHistoryIncomplete": false,
+                "ownEvidence": [
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:720",
+                    "event": 25,
+                    "sequence": 12,
+                    "at": 41.01666666666562,
+                    "effect": "custody-acquired"
+                  },
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:721",
+                    "event": 236,
+                    "sequence": 97,
+                    "at": 311.53333333337866,
+                    "effect": "custody-acquired"
+                  },
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:733",
+                    "event": 251,
+                    "sequence": 101,
+                    "at": 322.20000000003563,
+                    "effect": "custody-acquired"
+                  }
+                ],
+                "provenance": "tentative-social-consolidation",
+                "uncertain": true
+              }
+            ],
+            "supported": []
+          }
+        }
+      ],
+      "opportunities": [],
+      "finalHash": "decff0c8c835a51776d7d9f30cc7cd0851ad3209c08d10c94d137b063a831a03"
+    },
+    {
+      "seed": 74207,
+      "arm": "withheld",
+      "counts": {
+        "own-retained": 155,
+        "social-retained": 4,
+        "visible-matching-association-menu": 10,
+        "insufficient-or-personal-evidence": 10,
+        "consolidated-after-60s-menu": 8
+      },
+      "consolidations": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 4425,
+          "at": 73.7499999999971,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "distinctSources": 2,
+          "firstAt": 47.74999999999857,
+          "lastAt": 73.7499999999971,
+          "query": {
+            "reason": "insufficient-or-personal-evidence",
+            "authority": false,
+            "associations": [
+              {
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "sources": [
+                  {
+                    "source": "object:719",
+                    "peer": "aster",
+                    "t": 2865,
+                    "at": 47.74999999999857,
+                    "ownMotionEvent": 13
+                  },
+                  {
+                    "source": "object:717",
+                    "peer": "aster",
+                    "t": 4425,
+                    "at": 73.7499999999971,
+                    "ownMotionEvent": 13
+                  }
+                ],
+                "distinctSources": 2,
+                "personallyConfirmed": true,
+                "personallyContradicted": false,
+                "personalHistoryIncomplete": false,
+                "ownEvidence": [
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:720",
+                    "event": 25,
+                    "sequence": 12,
+                    "at": 41.01666666666562,
+                    "effect": "custody-acquired"
+                  }
+                ],
+                "provenance": "tentative-social-consolidation",
+                "uncertain": true
+              }
+            ],
+            "supported": []
+          }
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 19800,
+          "at": 330.00000000002854,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "motor": "grasp",
+          "distinctSources": 3,
+          "firstAt": 47.74999999999857,
+          "lastAt": 330.00000000002854,
+          "query": {
+            "reason": "insufficient-or-personal-evidence",
+            "authority": false,
+            "associations": [
+              {
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "sources": [
+                  {
+                    "source": "object:719",
+                    "peer": "aster",
+                    "t": 2865,
+                    "at": 47.74999999999857,
+                    "ownMotionEvent": 13
+                  },
+                  {
+                    "source": "object:717",
+                    "peer": "aster",
+                    "t": 4425,
+                    "at": 73.7499999999971,
+                    "ownMotionEvent": 13
+                  },
+                  {
+                    "source": "object:730",
+                    "peer": "aster",
+                    "t": 19800,
+                    "at": 330.00000000002854,
+                    "ownMotionEvent": 13
+                  }
+                ],
+                "distinctSources": 3,
+                "personallyConfirmed": true,
+                "personallyContradicted": false,
+                "personalHistoryIncomplete": false,
+                "ownEvidence": [
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:720",
+                    "event": 25,
+                    "sequence": 12,
+                    "at": 41.01666666666562,
+                    "effect": "custody-acquired"
+                  },
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:721",
+                    "event": 236,
+                    "sequence": 97,
+                    "at": 311.53333333337866,
+                    "effect": "custody-acquired"
+                  },
+                  {
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "motor": "grasp",
+                    "target": "object:733",
+                    "event": 251,
+                    "sequence": 101,
+                    "at": 322.20000000003563,
+                    "effect": "custody-acquired"
+                  }
+                ],
+                "provenance": "tentative-social-consolidation",
+                "uncertain": true
+              }
+            ],
+            "supported": []
+          }
+        }
+      ],
+      "opportunities": [],
+      "finalHash": "decff0c8c835a51776d7d9f30cc7cd0851ad3209c08d10c94d137b063a831a03"
+    },
+    {
+      "seed": 74208,
+      "arm": "active",
+      "counts": {
+        "own-retained": 175
+      },
+      "consolidations": [],
+      "opportunities": [],
+      "finalHash": "4fa5a6c0e8d1bb313748588afa2f026ed40c191fd925cb85af243a6a4547f059"
+    },
+    {
+      "seed": 74208,
+      "arm": "withheld",
+      "counts": {
+        "own-retained": 175
+      },
+      "consolidations": [],
+      "opportunities": [],
+      "finalHash": "4fa5a6c0e8d1bb313748588afa2f026ed40c191fd925cb85af243a6a4547f059"
+    }
+  ]
+}

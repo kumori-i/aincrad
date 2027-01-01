@@ -1,0 +1,44 @@
+{
+  "checks": 106,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74207,
+      "arm": "active",
+      "counts": {
+        "not-motor": 30,
+        "not-visible-available": 9,
+        "no-current-observed-no-change": 6,
+        "own-only-eligible-or-unknown": 1,
+        "preserve-known-own-success": 2,
+        "previous-own-motor-target": 5
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74207,
+      "arm": "withheld",
+      "counts": {
+        "not-motor": 30,
+        "not-visible-available": 9,
+        "no-current-observed-no-change": 6,
+        "own-only-eligible-or-unknown": 1,
+        "preserve-known-own-success": 2,
+        "previous-own-motor-target": 5
+      },
+      "eligible": []
+    },
+    {
+      "seed": 74208,
+      "arm": "active",
+      "counts": {},
+      "eligible": []
+    },
+    {
+      "seed": 74208,
+      "arm": "withheld",
+      "counts": {},
+      "eligible": []
+    }
+  ]
+}
