@@ -1,0 +1,14 @@
+--- source/src/discovery.js
++++ source/src/discovery.js
+@@ -767,7 +767,10 @@
+       const menu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})));
+       const index=chooseAmbientOptional(menu,choices.indexOf(sequence),choices.indexOf(freeHand));
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+-      if(candidate&&candidate!==sequence&&candidate!==freeHand&&((admissionContact(selected)&&admissionContact(candidate))||(selected.action.type==='move'&&candidate.action.type==='move'&&routeOrigins.has(selected)&&routeOrigins.has(candidate))))selected=candidate;
++      // Composition may consider the existing eligible held-material sample,
++      // same target only, after all previous optional ranks. No new action,
++      // native sample eligibility or care/sequence override.
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&((admissionContact(selected)&&admissionContact(candidate))||(selected.action.type==='move'&&candidate.action.type==='move'&&routeOrigins.has(selected)&&routeOrigins.has(candidate))||(['inspect_object','strike'].includes(selected.action.type)&&candidate.action.type==='sample'&&candidate.action.targetId===selected.action.targetId&&npc.inventory.items.includes(candidate.action.targetId))))selected=candidate;
+     }
+     // Read-only lab trace. Neither choice identity nor metadata enters the action,
+     // save, scores or random draw stream. Observer sees only detached copies.

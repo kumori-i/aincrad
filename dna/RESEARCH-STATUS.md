@@ -30,8 +30,8 @@ experimental numerical regulation, not evidence of subjective
 emotion. No world labels or other actors' acquired memory should
 be copied into an individual.
 
-The previous 47-module research package and 57 capability records passed
-the full test suite with exact historical parity ([verification](verification-47-2027-01-01.txt)).
+The current 50-module research package and 60 capability records passed
+the full test suite with exact historical parity ([verification](verification-50-2027-01-01.txt)). A clean source-only reconstruction of 39 lab directories passed 1,761 checksum checks (January 1 04:02 UTC) after restoring the originally frozen compact directed-social audit; both compact result files reproduced exactly.
 This is a structured experience/association architecture, not a
 trained neural network or completed general intelligence.
 
@@ -39,7 +39,7 @@ trained neural network or completed general intelligence.
 
 The current genome is 50 modules and 60 capability records; the
 new tentative source helper, interrupted lineage and pending episode memory passed
-targeted tests and actual adapter checks. The outstanding distinction is extending transfer across
+targeted tests, full regression and actual adapter checks. The outstanding distinction is extending transfer across
 different appearances and composing longer useful plans without
 being told the plan. [Interrupted material ancestry](../docs/research/bottom-up-2027-01-01-integrated-native-genome/material-lineage/RESULT.md)
 retained actual earlier source proof through five sampled-visible

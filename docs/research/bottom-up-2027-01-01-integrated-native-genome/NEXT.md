@@ -182,6 +182,12 @@ raw parity hashes and all then-new portable module guards. New
     raw event bridge was incomplete; 49 exact fields and 793 checks,
     portable parity 697 assertions (module 50).
 
+32. [Separate material learning composition](material-composition/RESULT.md):
+    one actual eligible new held-material sample choice, combining
+    earlier own relief on independently acquired similar materials
+    and later own paid acquisition from a different source appearance.
+    Live matched test frozen in composition-live; not yet causal.
+
 **Next**: the extended ordinary
 source life is frozen separately. No learned food label.
 Retain the successful archive mechanism. Do not promote

@@ -935,4 +935,28 @@ replay node audit-portable.mjs
 replay cmp portable-results.json "$capsule/portable-results.json"
 node "$repo/dna/tests/pending-body-episode.mjs"
 
+composition="$integrated/material-composition"
+mkdir "$lab/native-material-composition"
+cd "$lab/native-material-composition"
+for f in typed-outcome.mjs paid-receipt.mjs peer-cue.mjs body-relevance.mjs native-counterevidence.mjs native-evidence.mjs;do ln -s "../native-repeated-source/fresh/$f" "$f";done
+ln -s ../native-repeated-source/fresh/source source
+cp "$composition/"{PROTOCOL.md,composition.mjs,composition-opportunity.mjs,freeze.sha256,audit-composition.mjs,audit-initial-schema.mjs,audit-final-retention-schema.mjs,test-composition.mjs} .
+sha256sum -c freeze.sha256
+node test-composition.mjs
+replay node audit-composition.mjs
+replay cmp results.json "$composition/results.json"
+
+compositionLive="$integrated/composition-live"
+mkdir "$lab/native-composition-live"
+cd "$lab/native-composition-live"
+mkdir fresh
+cp ../native-partial-live/fresh/*.mjs ../native-partial-live/fresh/{repeated-panel.json,seeded-panel.json} fresh/
+cp -aL ../native-partial-live/fresh/source fresh/source
+cp "$composition/"{composition.mjs,composition-opportunity.mjs} fresh/
+cp "$compositionLive/"{PROTOCOL.md,composition-selection.json,composition-held-hook.patch,audit-shadow.mjs,audit-active.mjs,freeze.sha256} .
+cp "$compositionLive/composition-run.mjs" fresh/
+patch --batch fresh/source/src/discovery.js <composition-held-hook.patch
+sha256sum -c freeze.sha256
+# Native composition shadow and active preregistered.
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
