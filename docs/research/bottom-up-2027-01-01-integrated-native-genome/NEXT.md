@@ -1264,3 +1264,23 @@ extending active timeout. Motion-context prior admission shadow
 found first genuine fish-like appearance gate in fresh74213;
 freeze one near-tied native choice calibration (960s) after all
 earlier ranks abstain. Body-route shadow16 guards, no gate.
+
+## Jan1 16:44 UTC: retained purpose causality and independent repeated social discovery
+Paid rest retained held-output intention: actual run-only forgetting
+made Aster sample a different 5g object first (no recognized effect
+by750s), then exact intended 30g object2.8s later; retaining produced
+its same sustained relief2.8s sooner. Prior 50 fields exact.
+Before-acquisition drink interruption null: same route/action/paid
+sample/feedback reselected identical method with fresh run identity.
+No new persistent-purpose module. [Evidence](need-judgment/purpose-ablation/RESULT.md).
+Mobile admission causal 74213: distinct prior moving-refused receipts,
+existing alternative paid object_struck, withheld SHORE_REQUIRED;
+402 checks, no useful physical result/capture/nutrition claim.
+Two fresh higher-mobile sites142 sustained own chains,20 distinct
+learned-and-reused targets,15 known-source travel acquisition
+sample relief loops. Both individuals in74218 independently used
+social inquiry twice each; Mira's second cue irregular dark-red
+soft fibrous material actual sustained relief, no inherent food label.
+Freeze same earlier first-only and first-three matched 900s
+controls to isolate second and fourth gates. Both new need gates
+null, keep prototype experimental; mobile gate also null.

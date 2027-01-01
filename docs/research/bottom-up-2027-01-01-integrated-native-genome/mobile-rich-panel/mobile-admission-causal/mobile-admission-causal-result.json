@@ -1,0 +1,152 @@
+{
+  "checks": 402,
+  "baseline": {
+    "fields": 50,
+    "records": 19343,
+    "hash": "b2d15f1381e122aef28d266106b6bc9dbb37c19f6114bb1f9b46dc32c60b0176"
+  },
+  "matched": {
+    "fields": 50,
+    "records": 17538,
+    "hash": "2495e724f8cc9f290fecd83c641d4ecde75c1fd440ade2d6e182fe3ff58e1750"
+  },
+  "gate": {
+    "t": 48745,
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "at": 812.4166666662564,
+    "z": {
+      "reason": "eligible",
+      "authority": false,
+      "index": 2,
+      "gap": 0.29852318903431296,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:696"
+        },
+        "score": 9.430279062595218,
+        "origin": null
+      },
+      "admission": {
+        "admitted": 1,
+        "denied": 0,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:697",
+            "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+            "motion": "moving",
+            "motor": "strike",
+            "sequence": 228,
+            "at": 789.049999999611,
+            "effect": "admitted"
+          }
+        ],
+        "defer": false
+      },
+      "base": {
+        "action": {
+          "type": "catch",
+          "targetId": "object:696"
+        },
+        "score": 9.728802251629531,
+        "origin": null
+      },
+      "baseAdmission": {
+        "admitted": 0,
+        "denied": 2,
+        "evidence": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:694",
+            "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+            "motion": "moving",
+            "motor": "catch",
+            "sequence": 229,
+            "at": 792.4666666662746,
+            "effect": "no-work-refused"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "target": "object:697",
+            "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+            "motion": "moving",
+            "motor": "catch",
+            "sequence": 233,
+            "at": 804.3666666662638,
+            "effect": "no-work-refused"
+          }
+        ],
+        "defer": true
+      },
+      "target": "object:696",
+      "motion": "moving",
+      "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]"
+    },
+    "body": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "warm",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "soaked",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "none"
+    }
+  },
+  "arms": [
+    {
+      "arm": "active",
+      "actual": {
+        "type": "strike",
+        "targetId": "object:696"
+      },
+      "receipt": {
+        "admitted": true,
+        "ok": true,
+        "code": "object_struck",
+        "paid": true,
+        "duration": 2.715708634348342,
+        "event": 585,
+        "endAt": 815.1333333329206
+      }
+    },
+    {
+      "arm": "withheld",
+      "actual": {
+        "type": "catch",
+        "targetId": "object:696"
+      },
+      "receipt": {
+        "admitted": false,
+        "ok": false,
+        "code": "SHORE_REQUIRED",
+        "paid": false,
+        "duration": 0,
+        "event": 585,
+        "endAt": 812.4166666662564
+      }
+    }
+  ],
+  "interpretation": "choice between native available inquiry actions from own admission evidence; admission and paid contact do not imply useful material or nutritional relief"
+}

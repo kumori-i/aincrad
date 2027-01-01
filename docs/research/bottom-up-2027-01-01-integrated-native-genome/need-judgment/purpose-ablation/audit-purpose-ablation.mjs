@@ -19,14 +19,17 @@ if(retain.purposeEvents.length){
   function receipt(s){let rq=d.rows.filter(x=>x.actorId===g.actor&&x.t===s.t&&x.row.kind==='request'&&x.row.token.session===g.scope.session&&x.row.token.epoch===g.scope.epoch);if(rq.length!==1)return null;const rs=d.rows.filter(x=>x.actorId===g.actor&&same(x.row.token,rq[0].row.token)),di=rs.find(x=>x.row.kind==='dispatch-return'),end=rs.find(x=>x.row.kind==='completion');if(!di||!end)return null;eq(end.row.request,s.action);if(di.row.admitted)eq(di.row.normalizedRequest,s.action);return{admitted:di.row.admitted,code:end.row.result?.code,ok:end.row.result?.ok,paid:!!(di.row.admitted&&!di.row.threw&&end.row.result?.durationSeconds>0),event:end.row.eventId,endAt:end.row.end.at,target:end.row.request.targetId,ingestion:end.row.result.ingestionId??null};}
   const ds=d.goalSnapshots.filter(z=>z.actor===g.actor&&z.epoch===g.scope.epoch&&z.scene===g.scope.scene&&z.phase==='decision'&&z.t>g.t);
   const decisions=ds.slice(0,12).map(z=>({t:z.t,at:z.at,need:z.need,action:z.action,run:z.run,retained:sameRun(z),receipt:receipt(z)}));
-  const samples=[];for(const z of ds.filter(z=>z.action.type==='sample')){
+  const samples=[];let firstAnyPaidSample=null;for(const z of ds.filter(z=>z.action.type==='sample')){
    const p=receipt(z);if(!p?.paid||!p.ok||p.code!=='SWALLOWED')continue;
    const chain=d.chainReceipts.find(x=>x.t>g.t&&x.record.actor===g.actor&&x.record.session===g.scope.session&&x.record.epoch===g.scope.epoch&&x.record.secondEvent===p.event&&x.record.ingestionId===p.ingestion&&x.record.sourceTarget===g.technique.sourceId&&x.record.outputTarget===p.target)?.record;
+   const anyTransfer=d.digestiveTransfers.filter(x=>x.event.actorId===g.actor&&x.event.target===p.target&&x.event.ingestion?.ingestionId===p.ingestion&&x.event.ingestion.ok);
+   if(!firstAnyPaidSample){ok(anyTransfer.length===1&&anyTransfer[0].event.portion.massGrams>0);const actualFeedback=d.authenticBodyFeedback.filter(x=>x.actor===g.actor&&x.epoch===g.scope.epoch&&x.authentic&&x.feedback.ingestionId===p.ingestion&&x.feedback.actionId===p.event);
+    firstAnyPaidSample={t:z.t,at:z.at,receipt:p,portion:anyTransfer[0].event.portion,feedback:actualFeedback.map(x=>({at:x.feedback.at,effect:x.feedback.effect,hunger:x.feedback.hunger,energy:x.feedback.energy,thirst:x.feedback.thirst}))};}
    if(g.before.materialId&&p.target!==g.before.materialId||!g.before.materialId&&!chain)continue;
    const transfer=d.digestiveTransfers.filter(x=>x.event.actorId===g.actor&&x.event.target===p.target&&x.event.ingestion?.ingestionId===p.ingestion&&x.event.ingestion.ok);ok(transfer.length===1&&transfer[0].event.portion.massGrams>0);
    const feedback=d.authenticBodyFeedback.filter(x=>x.actor===g.actor&&x.epoch===g.scope.epoch&&x.authentic&&x.feedback.ingestionId===p.ingestion&&x.feedback.actionId===p.event);samples.push({decision:{t:z.t,at:z.at,need:z.need,run:z.run,retained:sameRun(z)},receipt:p,chain:chain??null,feedback:feedback.map(x=>({at:x.feedback.at,effect:x.feedback.effect,hunger:x.feedback.hunger,energy:x.feedback.energy,thirst:x.feedback.thirst})),portion:transfer[0].event.portion});
   }
-  arms.push({arm:d.purposeArm,decisions,firstPaid:samples[0]??null,firstSustained:samples.find(z=>z.feedback.some(f=>f.effect==='sustained'&&f.energy==='easing'))??null});
+  arms.push({arm:d.purposeArm,decisions,firstAnyPaidSample,firstPaid:samples[0]??null,firstSustained:samples.find(z=>z.feedback.some(f=>f.effect==='sustained'&&f.energy==='easing'))??null});
  }
 }else matched=prefix(retain,forget,H,retain.seconds);
 fs.writeFileSync(process.argv[5],JSON.stringify({checks,originalPrefix,matched,gate,arms,interpretation:'calibrated transient native run identity withheld once after successful care; skills, body and custody not erased; any later native re-selection recorded separately'},null,2)+'\n');

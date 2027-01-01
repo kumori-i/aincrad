@@ -1,0 +1,1359 @@
+{
+  "checks": 185,
+  "originalPrefix": {
+    "fields": 50,
+    "records": 14592,
+    "hash": "a3d08358b11dc7f32b920b183787962ad47576a6f28df04eccf718068e180a63"
+  },
+  "matched": {
+    "fields": 50,
+    "records": 13047,
+    "hash": "468f1cf80e7653a6fecc8adb962346c02446d498cf32dc93c9c4ce8911876b0c"
+  },
+  "gate": {
+    "t": 49736,
+    "actor": "aster",
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "at": 828.9333333329081,
+    "before": {
+      "techniqueId": "technique:aster:112",
+      "cursor": 0,
+      "materialId": null,
+      "awaiting": false,
+      "startedAt": 816.2499999995863
+    },
+    "after": {
+      "techniqueId": "technique:aster:112",
+      "cursor": 0,
+      "materialId": null,
+      "awaiting": false,
+      "startedAt": 816.2499999995863
+    },
+    "technique": {
+      "id": "technique:aster:112",
+      "sourceId": "object:573",
+      "steps": [
+        {
+          "type": "pull",
+          "targetId": "$source"
+        },
+        {
+          "type": "sample",
+          "targetId": "$material"
+        }
+      ],
+      "evidence": [
+        104,
+        107,
+        129,
+        130,
+        115,
+        175,
+        176,
+        152
+      ],
+      "at": 398.5499999999662,
+      "effect": "sustained",
+      "confidence": "supported",
+      "successes": 5,
+      "failures": 0
+    },
+    "prior": [
+      {
+        "actor": "aster",
+        "sourceTarget": "object:573",
+        "recognitionEvent": 399,
+        "recognizedAt": 501.7999999998723
+      },
+      {
+        "actor": "aster",
+        "sourceTarget": "object:573",
+        "recognitionEvent": 522,
+        "recognizedAt": 693.7999999996977
+      }
+    ],
+    "previous": {
+      "t": 48975,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 816.2499999995863,
+      "phase": "decision",
+      "action": {
+        "type": "move",
+        "target": {
+          "x": 14480,
+          "y": -2480
+        }
+      },
+      "need": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "run": {
+        "techniqueId": "technique:aster:112",
+        "cursor": 0,
+        "materialId": null,
+        "awaiting": false,
+        "startedAt": 816.2499999995863
+      },
+      "technique": {
+        "id": "technique:aster:112",
+        "sourceId": "object:573",
+        "steps": [
+          {
+            "type": "pull",
+            "targetId": "$source"
+          },
+          {
+            "type": "sample",
+            "targetId": "$material"
+          }
+        ],
+        "successes": 5,
+        "failures": 0,
+        "confidence": "supported"
+      },
+      "ambient": null,
+      "inventory": [],
+      "receipt": null
+    },
+    "current": {
+      "t": 49736,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 828.9333333329081,
+      "phase": "decision",
+      "action": {
+        "type": "drink"
+      },
+      "need": "water",
+      "body": {
+        "hunger": "content",
+        "thirst": "dry mouth",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "run": {
+        "techniqueId": "technique:aster:112",
+        "cursor": 0,
+        "materialId": null,
+        "awaiting": false,
+        "startedAt": 816.2499999995863
+      },
+      "technique": {
+        "id": "technique:aster:112",
+        "sourceId": "object:573",
+        "steps": [
+          {
+            "type": "pull",
+            "targetId": "$source"
+          },
+          {
+            "type": "sample",
+            "targetId": "$material"
+          }
+        ],
+        "successes": 5,
+        "failures": 0,
+        "confidence": "supported"
+      },
+      "ambient": null,
+      "inventory": [],
+      "receipt": null
+    },
+    "drink": {
+      "request": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 218
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 14120.39889082961,
+            "y": -2343.8072969288055
+          },
+          "at": 828.9333333329081,
+          "epoch": 0
+        },
+        "recordSequence": 652
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 218
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "drink"
+        },
+        "result": {
+          "ok": true,
+          "code": "DRANK",
+          "ingestionId": "ingestion:132"
+        },
+        "eventId": 548,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 14120.39889082961,
+            "y": -2343.8072969288055
+          },
+          "at": 828.9333333329081,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 653
+      },
+      "dispatch": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 218
+        },
+        "result": {
+          "ok": true,
+          "code": "DRANK",
+          "eventId": 548,
+          "ingestionId": "ingestion:132"
+        },
+        "threw": false,
+        "admitted": false,
+        "synchronousCompletion": true,
+        "normalizedRequest": null,
+        "route": null,
+        "recordSequence": 654
+      }
+    },
+    "unchanged": true
+  },
+  "arms": [
+    {
+      "arm": "retain",
+      "decisions": [
+        {
+          "t": 49776,
+          "at": 829.5999999995742,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ACTION_TIMEOUT",
+            "ok": false,
+            "paid": true,
+            "event": 552,
+            "endAt": 841.6166666662299,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 50537,
+          "at": 842.283333332896,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 556,
+            "endAt": 846.8999999995584,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 50854,
+          "at": 847.5666666662245,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 558,
+            "endAt": 848.5666666662236,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 50954,
+          "at": 849.2333333328896,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 560,
+            "endAt": 850.2333333328887,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51054,
+          "at": 850.8999999995548,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 562,
+            "endAt": 851.8999999995539,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51154,
+          "at": 852.5666666662199,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 564,
+            "endAt": 853.566666666219,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51254,
+          "at": 854.2333333328851,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 566,
+            "endAt": 855.2333333328842,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51354,
+          "at": 855.8999999995502,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 568,
+            "endAt": 856.8999999995493,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51454,
+          "at": 857.5666666662154,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 570,
+            "endAt": 858.5666666662145,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51554,
+          "at": 859.2333333328805,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 572,
+            "endAt": 860.2333333328796,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51654,
+          "at": 860.8999999995457,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 574,
+            "endAt": 861.8999999995448,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51754,
+          "at": 862.5666666662108,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 816.2499999995863
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 576,
+            "endAt": 863.5666666662099,
+            "ingestion": null
+          }
+        }
+      ],
+      "firstAnyPaidSample": {
+        "t": 52414,
+        "at": 873.5666666662008,
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 584,
+          "endAt": 875.6333333328656,
+          "target": "object:750",
+          "ingestion": "ingestion:137"
+        },
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:750"
+        },
+        "feedback": [
+          {
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 915.0166666661631,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ]
+      },
+      "firstPaid": {
+        "decision": {
+          "t": 52414,
+          "at": 873.5666666662008,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 1,
+            "materialId": "object:750",
+            "awaiting": true,
+            "startedAt": 816.2499999995863,
+            "expectedType": "sample",
+            "expectedId": "object:750"
+          },
+          "retained": true
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 584,
+          "endAt": 875.6333333328656,
+          "target": "object:750",
+          "ingestion": "ingestion:137"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 581,
+          "acquiredAt": 872.8999999995348,
+          "outputTarget": "object:750",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 584,
+          "sampledAt": 875.6333333328656,
+          "ingestionId": "ingestion:137",
+          "feedbackId": "feedback:139",
+          "recognitionEvent": 596,
+          "recognizedAt": 908.7999999995021,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 915.0166666661631,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:750"
+        }
+      },
+      "firstSustained": {
+        "decision": {
+          "t": 52414,
+          "at": 873.5666666662008,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 1,
+            "materialId": "object:750",
+            "awaiting": true,
+            "startedAt": 816.2499999995863,
+            "expectedType": "sample",
+            "expectedId": "object:750"
+          },
+          "retained": true
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 584,
+          "endAt": 875.6333333328656,
+          "target": "object:750",
+          "ingestion": "ingestion:137"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 581,
+          "acquiredAt": 872.8999999995348,
+          "outputTarget": "object:750",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 584,
+          "sampledAt": 875.6333333328656,
+          "ingestionId": "ingestion:137",
+          "feedbackId": "feedback:139",
+          "recognitionEvent": 596,
+          "recognizedAt": 908.7999999995021,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 915.0166666661631,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:750"
+        }
+      }
+    },
+    {
+      "arm": "forget",
+      "decisions": [
+        {
+          "t": 49776,
+          "at": 829.5999999995742,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ACTION_TIMEOUT",
+            "ok": false,
+            "paid": true,
+            "event": 552,
+            "endAt": 841.6166666662299,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 50537,
+          "at": 842.283333332896,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 556,
+            "endAt": 846.8999999995584,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 50854,
+          "at": 847.5666666662245,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 558,
+            "endAt": 848.5666666662236,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 50954,
+          "at": 849.2333333328896,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 560,
+            "endAt": 850.2333333328887,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51054,
+          "at": 850.8999999995548,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 562,
+            "endAt": 851.8999999995539,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51154,
+          "at": 852.5666666662199,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 564,
+            "endAt": 853.566666666219,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51254,
+          "at": 854.2333333328851,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 566,
+            "endAt": 855.2333333328842,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51354,
+          "at": 855.8999999995502,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 568,
+            "endAt": 856.8999999995493,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51454,
+          "at": 857.5666666662154,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 570,
+            "endAt": 858.5666666662145,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51554,
+          "at": 859.2333333328805,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 572,
+            "endAt": 860.2333333328796,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51654,
+          "at": 860.8999999995457,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 574,
+            "endAt": 861.8999999995448,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 51754,
+          "at": 862.5666666662108,
+          "need": "food",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 14480,
+              "y": -2480
+            }
+          },
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": false,
+            "startedAt": 829.5999999995742
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 576,
+            "endAt": 863.5666666662099,
+            "ingestion": null
+          }
+        }
+      ],
+      "firstAnyPaidSample": {
+        "t": 52414,
+        "at": 873.5666666662008,
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 584,
+          "endAt": 875.6333333328656,
+          "target": "object:750",
+          "ingestion": "ingestion:137"
+        },
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:750"
+        },
+        "feedback": [
+          {
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 915.0166666661631,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ]
+      },
+      "firstPaid": {
+        "decision": {
+          "t": 52414,
+          "at": 873.5666666662008,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 1,
+            "materialId": "object:750",
+            "awaiting": true,
+            "startedAt": 829.5999999995742,
+            "expectedType": "sample",
+            "expectedId": "object:750"
+          },
+          "retained": false
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 584,
+          "endAt": 875.6333333328656,
+          "target": "object:750",
+          "ingestion": "ingestion:137"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 581,
+          "acquiredAt": 872.8999999995348,
+          "outputTarget": "object:750",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 584,
+          "sampledAt": 875.6333333328656,
+          "ingestionId": "ingestion:137",
+          "feedbackId": "feedback:139",
+          "recognitionEvent": 596,
+          "recognizedAt": 908.7999999995021,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 915.0166666661631,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:750"
+        }
+      },
+      "firstSustained": {
+        "decision": {
+          "t": 52414,
+          "at": 873.5666666662008,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:112",
+            "cursor": 1,
+            "materialId": "object:750",
+            "awaiting": true,
+            "startedAt": 829.5999999995742,
+            "expectedType": "sample",
+            "expectedId": "object:750"
+          },
+          "retained": false
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 584,
+          "endAt": 875.6333333328656,
+          "target": "object:750",
+          "ingestion": "ingestion:137"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:573",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 581,
+          "acquiredAt": 872.8999999995348,
+          "outputTarget": "object:750",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 584,
+          "sampledAt": 875.6333333328656,
+          "ingestionId": "ingestion:137",
+          "feedbackId": "feedback:139",
+          "recognitionEvent": 596,
+          "recognizedAt": 908.7999999995021,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 908.7999999995021,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 915.0166666661631,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:750"
+        }
+      }
+    }
+  ],
+  "interpretation": "calibrated transient native run identity withheld once after successful care; skills, body and custody not erased; any later native re-selection recorded separately"
+}

@@ -1,0 +1,1197 @@
+{
+  "checks": 200,
+  "originalPrefix": {
+    "fields": 50,
+    "records": 12654,
+    "hash": "680fbf84847c9b2f78f957547c7a8f62d1f40690daf2992c98e0d03ba24a3b4d"
+  },
+  "matched": {
+    "fields": 50,
+    "records": 11292,
+    "hash": "d6f54f86fefe772fb72c02cdbff8e24eae118f4b0ec5bd62b7feb059eab13e8d"
+  },
+  "gate": {
+    "t": 39511,
+    "actor": "aster",
+    "scope": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "at": 658.5166666663964,
+    "before": {
+      "techniqueId": "technique:aster:159",
+      "cursor": 1,
+      "materialId": "object:754",
+      "awaiting": false,
+      "startedAt": 578.7833333331356,
+      "expectedType": "pull",
+      "expectedId": "object:661"
+    },
+    "after": {
+      "techniqueId": "technique:aster:159",
+      "cursor": 1,
+      "materialId": "object:754",
+      "awaiting": false,
+      "startedAt": 578.7833333331356,
+      "expectedType": "pull",
+      "expectedId": "object:661"
+    },
+    "technique": {
+      "id": "technique:aster:159",
+      "sourceId": "object:661",
+      "steps": [
+        {
+          "type": "pull",
+          "targetId": "$source"
+        },
+        {
+          "type": "sample",
+          "targetId": "$material"
+        }
+      ],
+      "evidence": [
+        145,
+        146
+      ],
+      "at": 468.46666666656927,
+      "effect": "sustained",
+      "confidence": "tentative",
+      "successes": 1,
+      "failures": 0
+    },
+    "prior": [
+      {
+        "actor": "aster",
+        "sourceTarget": "object:661",
+        "recognitionEvent": 380,
+        "recognizedAt": 468.46666666656927
+      }
+    ],
+    "previous": {
+      "t": 34727,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 578.7833333331356,
+      "phase": "decision",
+      "action": {
+        "type": "pull",
+        "targetId": "object:661"
+      },
+      "need": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "run": {
+        "techniqueId": "technique:aster:159",
+        "cursor": 0,
+        "materialId": null,
+        "awaiting": true,
+        "startedAt": 578.7833333331356,
+        "expectedType": "pull",
+        "expectedId": "object:661"
+      },
+      "technique": {
+        "id": "technique:aster:159",
+        "sourceId": "object:661",
+        "steps": [
+          {
+            "type": "pull",
+            "targetId": "$source"
+          },
+          {
+            "type": "sample",
+            "targetId": "$material"
+          }
+        ],
+        "successes": 1,
+        "failures": 0,
+        "confidence": "tentative"
+      },
+      "ambient": null,
+      "inventory": [
+        "object:752"
+      ],
+      "receipt": null
+    },
+    "current": {
+      "t": 35010,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 583.499999999798,
+      "phase": "decision",
+      "action": {
+        "type": "rest",
+        "seconds": 75
+      },
+      "need": "rest",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "winded",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "run": {
+        "techniqueId": "technique:aster:159",
+        "cursor": 1,
+        "materialId": "object:754",
+        "awaiting": false,
+        "startedAt": 578.7833333331356,
+        "expectedType": "pull",
+        "expectedId": "object:661"
+      },
+      "technique": {
+        "id": "technique:aster:159",
+        "sourceId": "object:661",
+        "steps": [
+          {
+            "type": "pull",
+            "targetId": "$source"
+          },
+          {
+            "type": "sample",
+            "targetId": "$material"
+          }
+        ],
+        "successes": 1,
+        "failures": 0,
+        "confidence": "tentative"
+      },
+      "ambient": null,
+      "inventory": [
+        "object:752",
+        "object:754"
+      ],
+      "receipt": null
+    },
+    "rest": {
+      "request": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 210
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 9520.00007624504,
+            "y": -1517.46103693844
+          },
+          "at": 583.499999999798,
+          "epoch": 0
+        },
+        "recordSequence": 628
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 210
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "rest",
+          "seconds": 75
+        },
+        "result": {
+          "ok": true,
+          "code": "RESTED",
+          "durationSeconds": 75.01666666659844
+        },
+        "eventId": 490,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 9520.00007624504,
+            "y": -1517.46103693844
+          },
+          "at": 658.5166666663964,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 630
+      },
+      "dispatch": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 210
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "rest",
+          "seconds": 75
+        },
+        "route": null,
+        "recordSequence": 629
+      }
+    },
+    "unchanged": true,
+    "held": [
+      "object:752",
+      "object:754"
+    ]
+  },
+  "arms": [
+    {
+      "arm": "retain",
+      "decisions": [
+        {
+          "t": 39551,
+          "at": 659.1833333330625,
+          "need": "food",
+          "action": {
+            "type": "sample",
+            "targetId": "object:754"
+          },
+          "run": {
+            "techniqueId": "technique:aster:159",
+            "cursor": 1,
+            "materialId": "object:754",
+            "awaiting": true,
+            "startedAt": 578.7833333331356,
+            "expectedType": "sample",
+            "expectedId": "object:754"
+          },
+          "retained": true,
+          "receipt": {
+            "admitted": true,
+            "code": "SWALLOWED",
+            "ok": true,
+            "paid": true,
+            "event": 492,
+            "endAt": 661.3166666663939,
+            "target": "object:754",
+            "ingestion": "ingestion:104"
+          }
+        },
+        {
+          "t": 39719,
+          "at": 661.9833333330599,
+          "need": "food",
+          "action": {
+            "type": "sample",
+            "targetId": "object:752"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "SWALLOWED",
+            "ok": true,
+            "paid": true,
+            "event": 494,
+            "endAt": 664.1166666663913,
+            "target": "object:752",
+            "ingestion": "ingestion:105"
+          }
+        },
+        {
+          "t": 39887,
+          "at": 664.7833333330574,
+          "need": "food",
+          "action": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "run": {
+            "techniqueId": "technique:aster:183",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": true,
+            "startedAt": 664.7833333330574,
+            "expectedType": "grasp",
+            "expectedId": "object:739"
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": false,
+            "code": "OBJECT_GONE",
+            "ok": false,
+            "paid": false,
+            "event": 496,
+            "endAt": 664.7833333330574,
+            "target": "object:739",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 39927,
+          "at": 665.4499999997234,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:754"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 498,
+            "endAt": 666.5666666663891,
+            "target": "object:754",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40034,
+          "at": 667.2333333330552,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:754"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 500,
+            "endAt": 668.3499999997208,
+            "target": "object:754",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40141,
+          "at": 669.0166666663869,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 502,
+            "endAt": 670.1166666663859,
+            "target": "object:757",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40247,
+          "at": 670.7833333330519,
+          "need": "understanding",
+          "action": {
+            "type": "strike",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "object_struck",
+            "ok": true,
+            "paid": true,
+            "event": 505,
+            "endAt": 673.4499999997162,
+            "target": "object:757",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40447,
+          "at": 674.1166666663822,
+          "need": "understanding",
+          "action": {
+            "type": "grasp",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "object_held",
+            "ok": true,
+            "paid": true,
+            "event": 508,
+            "endAt": 676.0333333330472,
+            "target": "object:757",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40602,
+          "at": 676.6999999997132,
+          "need": "understanding",
+          "action": {
+            "type": "release",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "object_released",
+            "ok": true,
+            "paid": true,
+            "event": 510,
+            "endAt": 677.6833333330457,
+            "target": "object:757",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40701,
+          "at": 678.3499999997117,
+          "need": "understanding",
+          "action": {
+            "type": "pull",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "nothing_detached",
+            "ok": false,
+            "paid": true,
+            "event": 512,
+            "endAt": 682.3499999997081,
+            "target": "object:757",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40981,
+          "at": 683.0166666663741,
+          "need": "understanding",
+          "action": {
+            "type": "catch",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": false,
+            "code": "fish_unavailable",
+            "ok": false,
+            "paid": false,
+            "event": 514,
+            "endAt": 683.0166666663741,
+            "target": "object:757",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 41021,
+          "at": 683.6833333330402,
+          "need": "understanding",
+          "action": {
+            "type": "grasp",
+            "targetId": "object:757"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "object_held",
+            "ok": true,
+            "paid": true,
+            "event": 516,
+            "endAt": 685.5666666663718,
+            "target": "object:757",
+            "ingestion": null
+          }
+        }
+      ],
+      "firstAnyPaidSample": {
+        "t": 39551,
+        "at": 659.1833333330625,
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 492,
+          "endAt": 661.3166666663939,
+          "target": "object:754",
+          "ingestion": "ingestion:104"
+        },
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:754"
+        },
+        "feedback": [
+          {
+            "at": 694.4833333330304,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 700.6999999996914,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ]
+      },
+      "firstPaid": {
+        "decision": {
+          "t": 39551,
+          "at": 659.1833333330625,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:159",
+            "cursor": 1,
+            "materialId": "object:754",
+            "awaiting": true,
+            "startedAt": 578.7833333331356,
+            "expectedType": "sample",
+            "expectedId": "object:754"
+          },
+          "retained": true
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 492,
+          "endAt": 661.3166666663939,
+          "target": "object:754",
+          "ingestion": "ingestion:104"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 484,
+          "acquiredAt": 582.8333333331319,
+          "outputTarget": "object:754",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 492,
+          "sampledAt": 661.3166666663939,
+          "ingestionId": "ingestion:104",
+          "feedbackId": "feedback:110",
+          "recognitionEvent": 523,
+          "recognizedAt": 694.4833333330304,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 694.4833333330304,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 700.6999999996914,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:754"
+        }
+      },
+      "firstSustained": {
+        "decision": {
+          "t": 39551,
+          "at": 659.1833333330625,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:159",
+            "cursor": 1,
+            "materialId": "object:754",
+            "awaiting": true,
+            "startedAt": 578.7833333331356,
+            "expectedType": "sample",
+            "expectedId": "object:754"
+          },
+          "retained": true
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 492,
+          "endAt": 661.3166666663939,
+          "target": "object:754",
+          "ingestion": "ingestion:104"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 484,
+          "acquiredAt": 582.8333333331319,
+          "outputTarget": "object:754",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 492,
+          "sampledAt": 661.3166666663939,
+          "ingestionId": "ingestion:104",
+          "feedbackId": "feedback:110",
+          "recognitionEvent": 523,
+          "recognizedAt": 694.4833333330304,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 694.4833333330304,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 700.6999999996914,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:754"
+        }
+      }
+    },
+    {
+      "arm": "forget",
+      "decisions": [
+        {
+          "t": 39551,
+          "at": 659.1833333330625,
+          "need": "food",
+          "action": {
+            "type": "sample",
+            "targetId": "object:752"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "SWALLOWED",
+            "ok": true,
+            "paid": true,
+            "event": 492,
+            "endAt": 661.3166666663939,
+            "target": "object:752",
+            "ingestion": "ingestion:104"
+          }
+        },
+        {
+          "t": 39719,
+          "at": 661.9833333330599,
+          "need": "food",
+          "action": {
+            "type": "sample",
+            "targetId": "object:754"
+          },
+          "run": {
+            "techniqueId": "technique:aster:159",
+            "cursor": 1,
+            "materialId": "object:754",
+            "awaiting": true,
+            "startedAt": 661.9833333330599,
+            "expectedType": "sample",
+            "expectedId": "object:754"
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "SWALLOWED",
+            "ok": true,
+            "paid": true,
+            "event": 494,
+            "endAt": 664.1166666663913,
+            "target": "object:754",
+            "ingestion": "ingestion:105"
+          }
+        },
+        {
+          "t": 39887,
+          "at": 664.7833333330574,
+          "need": "food",
+          "action": {
+            "type": "grasp",
+            "targetId": "object:739"
+          },
+          "run": {
+            "techniqueId": "technique:aster:183",
+            "cursor": 0,
+            "materialId": null,
+            "awaiting": true,
+            "startedAt": 664.7833333330574,
+            "expectedType": "grasp",
+            "expectedId": "object:739"
+          },
+          "retained": false,
+          "receipt": {
+            "admitted": false,
+            "code": "OBJECT_GONE",
+            "ok": false,
+            "paid": false,
+            "event": 496,
+            "endAt": 664.7833333330574,
+            "target": "object:739",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 39927,
+          "at": 665.4499999997234,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:754"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 498,
+            "endAt": 666.5666666663891,
+            "target": "object:754",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40034,
+          "at": 667.2333333330552,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:754"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 500,
+            "endAt": 668.3499999997208,
+            "target": "object:754",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40141,
+          "at": 669.0166666663869,
+          "need": "understanding",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 9280,
+              "y": -1360
+            }
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ARRIVED",
+            "ok": true,
+            "paid": true,
+            "event": 502,
+            "endAt": 671.7666666663844,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 40346,
+          "at": 672.4333333330504,
+          "need": "understanding",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 10080,
+              "y": -1680
+            }
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ACTION_TIMEOUT",
+            "ok": false,
+            "paid": true,
+            "event": 508,
+            "endAt": 684.4499999997062,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 41107,
+          "at": 685.1166666663722,
+          "need": "understanding",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 10160,
+              "y": -1200
+            }
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ROUTE_BLOCKED",
+            "ok": false,
+            "paid": true,
+            "event": 510,
+            "endAt": 686.1166666663713,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 41207,
+          "at": 686.7833333330374,
+          "need": "understanding",
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 10160,
+              "y": -1200
+            }
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "ACTION_TIMEOUT",
+            "ok": false,
+            "paid": true,
+            "event": 514,
+            "endAt": 698.7999999996931,
+            "ingestion": null
+          }
+        },
+        {
+          "t": 41968,
+          "at": 699.4666666663592,
+          "need": "food",
+          "action": {
+            "type": "sample",
+            "targetId": "object:754"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "SWALLOWED",
+            "ok": true,
+            "paid": true,
+            "event": 516,
+            "endAt": 701.5833333330239,
+            "target": "object:754",
+            "ingestion": "ingestion:110"
+          }
+        },
+        {
+          "t": 42135,
+          "at": 702.24999999969,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:693"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 518,
+            "endAt": 703.349999999689,
+            "target": "object:693",
+            "ingestion": null
+          }
+        },
+        {
+          "t": 42241,
+          "at": 704.016666666355,
+          "need": "understanding",
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:692"
+          },
+          "run": null,
+          "retained": false,
+          "receipt": {
+            "admitted": true,
+            "code": "OBJECT_OBSERVED",
+            "ok": true,
+            "paid": true,
+            "event": 521,
+            "endAt": 705.116666666354,
+            "target": "object:692",
+            "ingestion": null
+          }
+        }
+      ],
+      "firstAnyPaidSample": {
+        "t": 39551,
+        "at": 659.1833333330625,
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 492,
+          "endAt": 661.3166666663939,
+          "target": "object:752",
+          "ingestion": "ingestion:104"
+        },
+        "portion": {
+          "energyKcal": 2.7142857142857153,
+          "waterMl": 4,
+          "massGrams": 5,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:752"
+        },
+        "feedback": []
+      },
+      "firstPaid": {
+        "decision": {
+          "t": 39719,
+          "at": 661.9833333330599,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:159",
+            "cursor": 1,
+            "materialId": "object:754",
+            "awaiting": true,
+            "startedAt": 661.9833333330599,
+            "expectedType": "sample",
+            "expectedId": "object:754"
+          },
+          "retained": false
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 494,
+          "endAt": 664.1166666663913,
+          "target": "object:754",
+          "ingestion": "ingestion:105"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 484,
+          "acquiredAt": 582.8333333331319,
+          "outputTarget": "object:754",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 494,
+          "sampledAt": 664.1166666663913,
+          "ingestionId": "ingestion:105",
+          "feedbackId": "feedback:109",
+          "recognitionEvent": 513,
+          "recognizedAt": 697.2833333330278,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 697.2833333330278,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 703.4999999996888,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:754"
+        }
+      },
+      "firstSustained": {
+        "decision": {
+          "t": 39719,
+          "at": 661.9833333330599,
+          "need": "food",
+          "run": {
+            "techniqueId": "technique:aster:159",
+            "cursor": 1,
+            "materialId": "object:754",
+            "awaiting": true,
+            "startedAt": 661.9833333330599,
+            "expectedType": "sample",
+            "expectedId": "object:754"
+          },
+          "retained": false
+        },
+        "receipt": {
+          "admitted": true,
+          "code": "SWALLOWED",
+          "ok": true,
+          "paid": true,
+          "event": 494,
+          "endAt": 664.1166666663913,
+          "target": "object:754",
+          "ingestion": "ingestion:105"
+        },
+        "chain": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:661",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "firstMotor": "pull",
+          "firstEvent": 484,
+          "acquiredAt": 582.8333333331319,
+          "outputTarget": "object:754",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "secondMotor": "sample",
+          "secondEvent": 494,
+          "sampledAt": 664.1166666663913,
+          "ingestionId": "ingestion:105",
+          "feedbackId": "feedback:109",
+          "recognitionEvent": 513,
+          "recognizedAt": 697.2833333330278,
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "feedback": [
+          {
+            "at": 697.2833333330278,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          {
+            "at": 703.4999999996888,
+            "effect": "water relief",
+            "hunger": "unchanged",
+            "energy": "unchanged",
+            "thirst": "easing"
+          }
+        ],
+        "portion": {
+          "energyKcal": 16.285714285714285,
+          "waterMl": 24,
+          "massGrams": 30,
+          "digestHours": 1.5,
+          "toxicity": 0,
+          "objectId": "object:754"
+        }
+      }
+    }
+  ],
+  "interpretation": "calibrated transient native run identity withheld once after successful care; skills, body and custody not erased; any later native re-selection recorded separately"
+}
