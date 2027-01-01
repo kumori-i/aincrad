@@ -6,11 +6,10 @@ capabilities and five host interfaces. Both complete
 Native research prototypes are separate from main/default
 and saved games.
 
-1. First, run the [already frozen context-attention comparison](context-live/CAUSAL-PROTOCOL.md).
-   Compare source-bound optional attention and ungated existing
-   attention with the exact recorded shadow. If both behave
-   identically, the state was not necessary for choosing that
-   action. Report paid result and nulls, not just choice.
+1. [Completed contextual attention comparison](context-live/CAUSAL-RESULT.md):
+   both active arms detached material where ordinary pull did not.
+   Context and ungated behavior were identical; no incremental
+   regulation benefit. A fresh selectivity gate is needed.
 2. Then run the [historical own-reuse comparison](lifetime-continuation/CAUSAL-PROTOCOL.md).
    The existing retrospective 113-menu audit found precisely
    one qualifying gate without a competing genome proposal.

@@ -373,7 +373,13 @@ cmp live-context-results.json "$contextLive/live-context-results.json"
 cp "$contextLive/"{CAUSAL-PROTOCOL.md,audit-context-causal.mjs,causal-freeze.sha256} .
 cp "$contextLive/context-causal-run.mjs" fresh/
 sha256sum -c causal-freeze.sha256
-# The next matched active context test is preregistered; no result yet.
+(cd fresh;node context-causal-run.mjs 3 context-active fresh 240 shadow)
+(cd fresh;node context-causal-run.mjs 3 attention-active fresh 240 shadow)
+node audit-context-causal.mjs
+cmp context-causal-results.json "$contextLive/context-causal-results.json"
+cp "$contextLive/audit-context-retention.mjs" .
+node audit-context-retention.mjs
+cmp context-retention-results.json "$contextLive/context-retention-results.json"
 
 delayed="$integrated/delayed-opportunities"
 mkdir "$lab/native-delayed-opportunity"

@@ -1,0 +1,71 @@
+{
+  "checks": 16,
+  "records": [
+    {
+      "mode": "context-active",
+      "own": {
+        "t": 6623,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "event": 73,
+        "sequence": 32,
+        "at": 110.38333333332835,
+        "paidSeconds": 4.785884190580909,
+        "wallSeconds": 4.799999999999727,
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "verb": "pull",
+        "target": "object:163",
+        "successor": "object:725",
+        "kind": "change"
+      },
+      "context": {
+        "t": 6623,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "target": "object:163",
+        "motor": "pull",
+        "event": 73,
+        "sequence": 32,
+        "at": 110.38333333332835,
+        "strength": 0.6666666666666667
+      }
+    },
+    {
+      "mode": "attention-active",
+      "own": {
+        "t": 6623,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "event": 73,
+        "sequence": 32,
+        "at": 110.38333333332835,
+        "paidSeconds": 4.785884190580909,
+        "wallSeconds": 4.799999999999727,
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "verb": "pull",
+        "target": "object:163",
+        "successor": "object:725",
+        "kind": "change"
+      },
+      "context": {
+        "t": 6623,
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "target": "object:163",
+        "motor": "pull",
+        "event": 73,
+        "sequence": 32,
+        "at": 110.38333333332835,
+        "strength": 0.6666666666666667
+      }
+    }
+  ]
+}
