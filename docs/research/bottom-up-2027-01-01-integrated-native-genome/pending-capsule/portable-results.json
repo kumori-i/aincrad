@@ -1,0 +1,40 @@
+{
+  "checks": 697,
+  "registrationCount": 56,
+  "recognitionCount": 88,
+  "projectionHash": "e52abd349232d68574ae3dc100b576dfb56b477f5459281dcfdfdbd34a878af1",
+  "scopes": [
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "stats": {
+        "registered": 22,
+        "recognized": 35,
+        "evicted": 0,
+        "peak": 22,
+        "peakBytes": 30402,
+        "pending": 22
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "stats": {
+        "registered": 34,
+        "recognized": 53,
+        "evicted": 0,
+        "peak": 34,
+        "peakBytes": 47536,
+        "pending": 34
+      }
+    }
+  ]
+}

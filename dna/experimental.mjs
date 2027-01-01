@@ -66,3 +66,5 @@ export {createObservedMotorSourceMemory,OBSERVED_MOTOR_RULES} from './experiment
 export {tentativeBodyTransfer,TENTATIVE_TRANSFER_RULES} from './experimental/tentative-body-transfer.mjs';
 
 export {createInterruptedLineageMemory,INTERRUPTED_LINEAGE_RULES} from './experimental/interrupted-lineage-memory.mjs';
+
+export {createPendingBodyEpisodeMemory,PENDING_BODY_RULES} from './experimental/pending-body-episode.mjs';

@@ -1110,6 +1110,28 @@
       "capabilities": [
         "interrupted-material-origin"
       ]
+    },
+    {
+      "id": "pending-body-episode",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/pending-body-episode.mjs"
+      ],
+      "factory": "createPendingBodyEpisodeMemory",
+      "requires": [
+        "body",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64,
+        "maxEffectsPerEpisode": 16,
+        "maxProofBytes": 32768
+      },
+      "capabilities": [
+        "pending-body-capsule"
+      ]
     }
   ],
   "experimentalRuntime": {

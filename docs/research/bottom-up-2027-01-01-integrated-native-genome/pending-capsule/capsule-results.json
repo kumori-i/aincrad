@@ -1,0 +1,184 @@
+{
+  "checks": 793,
+  "exactFields": 49,
+  "parityHash": "6d06e34ba1cf022bc1ecbbbbc4c76b22286f3e5c72766160ffb634990d5c429b",
+  "registrationProofHash": "be602bbbb6b42f83f39267a1cb805abcca8df8e806cc4a93ad67781e626bc18d",
+  "recognitionProofHash": "6baeb514b06819282d1f532dad4d722254cb51619f78ca4931b38e7302f80d82",
+  "registered": 56,
+  "recognized": 88,
+  "ordinary": 86,
+  "matched": 86,
+  "newRecords": [
+    {
+      "t": 39751,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:717",
+        "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 83,
+        "acquiredAt": 118.46666666666123,
+        "outputTarget": "object:717",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 85,
+        "sampledAt": 122.49999999999433,
+        "ingestionId": "ingestion:5",
+        "feedbackId": "feedback:60",
+        "recognitionEvent": 493,
+        "recognizedAt": 662.5166666663928,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      "raw": {
+        "acquisitionExperiment": true,
+        "acquisitionEvent": true,
+        "sampleExperiment": true,
+        "sampleEvent": true,
+        "bridgeComplete": false
+      },
+      "proofHash": "7ba192ec03a4a17848a62d80a847a439e8da1993d6f7acbb6b5f4164dfb86294"
+    },
+    {
+      "t": 57304,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:723",
+        "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 313,
+        "acquiredAt": 411.7499999999542,
+        "outputTarget": "object:723",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 316,
+        "sampledAt": 415.0499999999512,
+        "ingestionId": "ingestion:37",
+        "feedbackId": "feedback:118",
+        "recognitionEvent": 682,
+        "recognizedAt": 955.0666666661267,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      "raw": {
+        "acquisitionExperiment": true,
+        "acquisitionEvent": true,
+        "sampleExperiment": true,
+        "sampleEvent": true,
+        "bridgeComplete": false
+      },
+      "proofHash": "f886b601272eab61586fa39414d9c933e70277910b37033054fb5f677287e650"
+    }
+  ],
+  "oldOnly": [],
+  "missingRaw": [
+    {
+      "t": 39751,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:717",
+        "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 83,
+        "acquiredAt": 118.46666666666123,
+        "outputTarget": "object:717",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 85,
+        "sampledAt": 122.49999999999433,
+        "ingestionId": "ingestion:5",
+        "feedbackId": "feedback:60",
+        "recognitionEvent": 493,
+        "recognizedAt": 662.5166666663928,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      "raw": {
+        "acquisitionExperiment": true,
+        "acquisitionEvent": true,
+        "sampleExperiment": true,
+        "sampleEvent": true,
+        "bridgeComplete": false
+      },
+      "proofHash": "7ba192ec03a4a17848a62d80a847a439e8da1993d6f7acbb6b5f4164dfb86294"
+    },
+    {
+      "t": 57304,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:723",
+        "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 313,
+        "acquiredAt": 411.7499999999542,
+        "outputTarget": "object:723",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 316,
+        "sampledAt": 415.0499999999512,
+        "ingestionId": "ingestion:37",
+        "feedbackId": "feedback:118",
+        "recognitionEvent": 682,
+        "recognizedAt": 955.0666666661267,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      },
+      "raw": {
+        "acquisitionExperiment": true,
+        "acquisitionEvent": true,
+        "sampleExperiment": true,
+        "sampleEvent": true,
+        "bridgeComplete": false
+      },
+      "proofHash": "f886b601272eab61586fa39414d9c933e70277910b37033054fb5f677287e650"
+    }
+  ],
+  "stats": {
+    "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}": {
+      "registered": 34,
+      "rejected": 12,
+      "duplicate": 0,
+      "evicted": 0,
+      "recognized": 53,
+      "unqualified": 16,
+      "peak": 34,
+      "peakBytes": 45908,
+      "pending": 34
+    },
+    "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}": {
+      "registered": 22,
+      "rejected": 13,
+      "duplicate": 0,
+      "evicted": 0,
+      "recognized": 35,
+      "unqualified": 16,
+      "peak": 22,
+      "peakBytes": 29405,
+      "pending": 22
+    }
+  }
+}

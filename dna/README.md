@@ -125,3 +125,14 @@ When adding or changing a capability:
 The context-aware curiosity experiment now produces actual firsthand dependency records, but it also generates many unproductive retries. The [selective-curiosity follow-up](../docs/research/bottom-up-2026-12-29-selective-curiosity/README.md) reduced futile retries and increased dependency discoveries by using own prior motor outcomes. This is now an opt-in research extension, not a production policy. A [travel-retention audit](../docs/research/bottom-up-2026-12-30-travel-retention/README.md) identified genuine new-area continuation opportunities. Matched [calibration](../docs/research/bottom-up-2026-12-30-travel-continuation/README.md) and [fresh holdout](../docs/research/bottom-up-2026-12-30-travel-holdout/README.md) tests verified the specific second action in all 163 qualifying trials across 256 matched trials; 93 had no gate. The [v0.3 dependency learner](experimental/dependency-learner.mjs) now separates this specific experience-to-dependency rule from the [relational adapter](adapters/relational-dependency.mjs) with exact replay parity in both panels. The opt-in [continuation gate](experimental/continuation-gate.mjs) only reorders existing choices within its verified constraints. The holdout had fewer total physical changes, so the local advantage is not a global efficiency claim. See [v0.3 verification](VERIFICATION-0.3.md) and [v0.2 verification](VERIFICATION-0.2.md). The first [independent joint-host experiment](../docs/research/bottom-up-2026-12-30-actuator-host/README.md) reused the unchanged stable experience learner with 128 matched trials and a new sensor/receipt adapter. This is restricted one-step cross-host learning from blank state, not acquired-skill transfer, generalization to arbitrary worlds, or third-party integration. Social teaching, self-directed planning, autonomous communication and broad cross-world generalization remain research goals, not shipped DNA.
 
 The native [typed physical outcome study](../docs/research/bottom-up-2026-12-30-native-custody/README.md) adds custody acquisition to the research ledger separately from material detachment, with two matched successful uses in ordinary Aincrad. It is indexed in the genome manifest as research-only, not an active stable module.
+
+### Pending sample-time body episodes
+
+The opt-in `createPendingBodyEpisodeMemory` accepts individual,
+host-attested acquisition and sample evidence while the direct proof
+is present, then joins independently attested later bodily feedback.
+It retained two additional actual delayed water-relief relations after
+raw continuity gaps, matching all 86 ordinary links. See
+[actual research result](../docs/research/bottom-up-2027-01-01-integrated-native-genome/pending-capsule/RESULT.md).
+It stores bounded individual evidence, not innate food knowledge or
+a decision policy.

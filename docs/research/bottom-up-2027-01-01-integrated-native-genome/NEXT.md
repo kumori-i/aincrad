@@ -177,7 +177,12 @@ raw parity hashes and all then-new portable module guards. New
     Portable lineage memory retains the explicit observed path
     without assuming uninterrupted direct procedure (module49).
 
-**Next**: complete delayed feedback capsule preservation. The next extended ordinary
+31. [Actual delayed body episode capsules](pending-capsule/RESULT.md)
+    reproduced all 86 ordinary links and retained two more after the
+    raw event bridge was incomplete; 49 exact fields and 793 checks,
+    portable parity 697 assertions (module 50).
+
+**Next**: the extended ordinary
 source life is frozen separately. No learned food label.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.

@@ -925,6 +925,14 @@ ln -s ../../native-seeded-long/fresh/source fresh/source
 cp "$capsule/"{PROTOCOL.md,audit-capsule.mjs,freeze.sha256} .
 cp "$capsule/"{capsule-run.mjs,pending-capsule.mjs} fresh/
 sha256sum -c freeze.sha256
-# Read-only sample-time episode capsule replay preregistered.
+(cd fresh;replay node capsule-run.mjs 0 admission-withheld seeded 960 shadow)
+replay node audit-capsule.mjs
+replay cmp capsule-results.json "$capsule/capsule-results.json"
+cp "$capsule/"{audit-portable.mjs,portable-freeze.sha256} .
+cp "$repo/dna/experimental/pending-body-episode.mjs" .
+sha256sum -c portable-freeze.sha256
+replay node audit-portable.mjs
+replay cmp portable-results.json "$capsule/portable-results.json"
+node "$repo/dna/tests/pending-body-episode.mjs"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
