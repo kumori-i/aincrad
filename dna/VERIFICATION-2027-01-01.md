@@ -111,3 +111,19 @@ parity tests. [Transcript](verification-72-2027-01-01.txt). No change
 to stable exports, native defaults, saves, or main. Actual native
 evidence and limitations are indexed in capabilities rather than
 embedded as inherited agent knowledge.
+
+## 73-module observer-only social spatial memory, 18:37 UTC
+Full `npm test` returned exit 0 after adding the exact frozen peer-visible
+location memory export and its 29 pure guards. 73 inherited modules,
+91 capability records, five ports; earlier raw dependency/travel parity
+unchanged. [Full transcript](verification-73-2027-01-01.txt).
+
+A separate subsequent targeted [actual module assembly fixture](verification-73-spatial-assembly-2027-01-01.txt)
+passed 21 checks: the existing developmental factory assembles actual
+private familiarity and peer-visit instances for Aster and Mira,
+separates observed and experienced location memory, closes an old
+individual epoch, and starts a fresh epoch blank without changing the
+other individual's memory. This test was added to the future package
+suite after the completed full regression; no actual module source
+was changed. This is software assembly and lifetime isolation proof,
+not new native learning behavior.

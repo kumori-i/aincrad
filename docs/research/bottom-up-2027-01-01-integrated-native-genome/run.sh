@@ -2465,6 +2465,14 @@ sha256sum -c spatial-repetition-v2-audit-freeze.sha256
 node --check source/src/movement-recovery.js
 node --check source/src/discovery.js
 node --check spatial-repetition-v2-run.mjs
+cp "$recoveryProtection/recovery-observer-protection.test.mjs" "$recoveryProtection/recovery-observer-test-freeze.sha256" .
+sha256sum -c recovery-observer-test-freeze.sha256
+cp "$recoveryProtection/verify-recovery-guard-withheld-parity.mjs" "$recoveryProtection/recovery-withheld-parity-freeze.sha256" .
+sha256sum -c recovery-withheld-parity-freeze.sha256
+node --check verify-recovery-guard-withheld-parity.mjs
+mkdir -p source/tests
+cp recovery-observer-protection.test.mjs source/tests/
+(cd source;node --test tests/recovery-observer-protection.test.mjs)
 genericSpatial="$spatialFamiliarity/generic-visual-holdout"
 mkdir -p "$lab/generic-spatial-panel"
 cd "$lab/generic-spatial-panel"
@@ -2514,6 +2522,13 @@ for i in 0 1;do
  replay node audit-generic-spatial.mjs "generic-spatial-result-$i.json" "generic-spatial-generic-novelty-active-$i.json" "generic-spatial-generic-novelty-withheld-$i.json"
  replay cmp "generic-spatial-result-$i.json" "$genericSpatial/generic-spatial-result-$i.json"
 done
+peerInquiry="$peerSpatial/inquiry-shadow"
+cp "$peerInquiry/"*.mjs "$peerInquiry/"*.sha256 .
+sha256sum -c peer-inquiry-freeze.sha256
+(cd "$peerInquiry";sha256sum -c shadow-result-freeze.sha256)
+node test-peer-location-inquiry.mjs
+replay node audit-peer-location-inquiry-shadow.mjs peer-location-inquiry-shadow-replay.json generic-spatial-generic-novelty-active-0.json peer-generic-0-active.json generic-spatial-generic-novelty-withheld-0.json peer-generic-0-withheld.json generic-spatial-generic-novelty-active-1.json peer-generic-1-active.json generic-spatial-generic-novelty-withheld-1.json peer-generic-1-withheld.json
+replay cmp peer-location-inquiry-shadow-replay.json "$peerInquiry/peer-location-inquiry-shadow.json"
 diverseAmbient="$integrated/diverse-ambient"
 mkdir -p "$lab/diverse-ambient-v1/fresh"
 cd "$lab/diverse-ambient-v1/fresh"

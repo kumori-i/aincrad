@@ -108,3 +108,5 @@ export {observedSampleInquiry,OBSERVED_SAMPLE_INQUIRY_RULES} from './experimenta
 export {createVisibleLocationFamiliarity,VISIBLE_LOCATION_RULES} from './experimental/visible-location-familiarity.mjs';
 
 export {assessSpatialNovelty,SPATIAL_NOVELTY_RULES} from './experimental/spatial-novelty-arbitration.mjs';
+
+export {createPeerVisibleLocationVisit,PEER_LOCATION_VISIT_RULES} from './experimental/peer-visible-location-visit.mjs';

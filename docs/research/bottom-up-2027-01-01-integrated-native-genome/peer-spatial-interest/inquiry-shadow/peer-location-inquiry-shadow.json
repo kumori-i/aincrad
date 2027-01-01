@@ -1,0 +1,45 @@
+{
+  "checks": 542,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74221,
+      "arm": "active",
+      "counts": {
+        "preserve-prior-protection": 10,
+        "no-matching-prior-peer-visit": 15,
+        "no-social-near-tie": 8
+      },
+      "offers": []
+    },
+    {
+      "seed": 74221,
+      "arm": "withheld",
+      "counts": {
+        "preserve-prior-protection": 10,
+        "no-matching-prior-peer-visit": 15,
+        "no-social-near-tie": 8
+      },
+      "offers": []
+    },
+    {
+      "seed": 74222,
+      "arm": "active",
+      "counts": {
+        "no-social-near-tie": 14,
+        "preserve-prior-protection": 6
+      },
+      "offers": []
+    },
+    {
+      "seed": 74222,
+      "arm": "withheld",
+      "counts": {
+        "no-social-near-tie": 14,
+        "preserve-prior-protection": 6
+      },
+      "offers": []
+    }
+  ],
+  "interpretation": "read-only peer visit near-tie hypothetical differences, actual incumbent receipts only; no selected social route or effect"
+}

@@ -1509,3 +1509,14 @@ Compact memory exact on 1,222 real menus, 3,537 verified candidates;
 no existing detailed cap reached (24–40 identities), synthetic stress
 only. See generic-visual-holdout/RESULT.md, peer-spatial-interest/
 GENERIC-RESULT.md and location-memory-consolidation/GENERIC-RESULT.md.
+
+## Jan1 18:32 UTC: bounded peer-directed location curiosity shadow
+26 scoped guard tests and 542 retrospective checks over four broad
+visual lives. Generic route comparator with prior established
+social near-tie bound 1.5, previous visible peer approach only as
+tentative attention. No qualifying new choice: 16 protected,
+15 unmatched and 22 no-near-tie across independent active sites
+(matched duplicates not double-counted). No threshold tuning or
+action authority. Peer-visible location recognition perception-only
+candidate can enter optional genome; actual social-directed curiosity
+is not yet demonstrated. See peer-spatial-interest/inquiry-shadow.

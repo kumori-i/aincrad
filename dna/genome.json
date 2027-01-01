@@ -1659,6 +1659,33 @@
       "capabilities": [
         "spatial-novelty-arbitration"
       ]
+    },
+    {
+      "id": "peer-visible-location-visit",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/peer-visible-location-visit.mjs"
+      ],
+      "factory": "createPeerVisibleLocationVisit",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "step": 15,
+        "near": 40,
+        "outsideMargin": 8,
+        "vision": 400,
+        "maxStep": 80,
+        "minNearFrames": 2,
+        "limit": 64,
+        "locationLimit": 128
+      },
+      "capabilities": [
+        "peer-visible-location-visit"
+      ]
     }
   ],
   "experimentalRuntime": {

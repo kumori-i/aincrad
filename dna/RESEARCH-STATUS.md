@@ -438,3 +438,22 @@ The capability index also retains the nonreplicated visible identity
 replacement, need-conditioned sample evidence/holdout null, and independent
 feedback-driven ambient persistence replication, not promoting those
 diagnostics beyond actual evidence.
+
+### Jan1 18:33 UTC: generic object transfer and private peer location perception
+
+An independent rich visual habitat demonstrates the same spatial curiosity
+module causing exploration of a different ordinary blade appearance:
+paid move1.65s, then actual nondetachment and grasp/custody, no bodily
+relief claim. Matched control never approached the selected source. The
+moderate habitat had no qualifying choice. 297,017 checks, 54 exact
+native/sensory prefix fields per pair; no programmed semantic category.
+
+Portable optional peer-visible location visit (73rd module, 91 capability
+records) retains confirmed actor-local geometry from natural approaches
+in both independent habitats, without peer-private action/benefit. The
+separate bounded social near-tie comparator had zero eligible choices
+(542 retrospective checks); no causal social-directed inquiry claim.
+The compact private retired-location memory variant exceeds the original
+128 detailed-memory capacity in explicit synthetic stress, but in the
+actual 900s fresh lives only 24–40 identities were personally observed.
+No native postlimit evidence yet, not promoted.
