@@ -10,14 +10,16 @@ and saved games.
    both active arms detached material where ordinary pull did not.
    Context and ungated behavior were identical; no incremental
    regulation benefit. A fresh selectivity gate is needed.
-2. Then run the [historical own-reuse comparison](lifetime-continuation/CAUSAL-PROTOCOL.md).
+2. [Completed historical own-reuse comparison](lifetime-continuation/CAUSAL-RESULT.md).
+   One native history-guided choice generated earlier inventory
+   gain, but strict typed custody was unknown because the body
+   drifted; strengthen movement-aware observation proof without
+   retroactively promoting this result.
    The existing retrospective 113-menu audit found precisely
    one qualifying gate without a competing genome proposal.
    The separately extracted rule exactly reproduced this
-   gate in 318 diagnostic assertions. Its consequence has
-   not been tested. Activate only the generic rule, protect
-   existing native priority and use a same-sensing/history
-   withheld control. No target/tick filter.
+   gate in 318 diagnostic assertions, followed by the exact
+   matched active test. No target/tick filter.
 3. Continue independent native ordinary holdouts rather than
    optimizing known cases. Verify robustness to new context,
    current contradictions, and longer genuine opportunity

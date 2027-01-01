@@ -1,0 +1,127 @@
+{
+  "checks": 21,
+  "observedInventoryGainEarlierSeconds": 5.183333333333334,
+  "strictUnknown": true,
+  "result": {
+    "ordinary": {
+      "t": 17141,
+      "endTick": 17277,
+      "paid": 2.2511508809553304,
+      "typed": {
+        "ok": false,
+        "reason": "observation-or-position"
+      },
+      "startInventory": [],
+      "endInventory": [
+        "object:728"
+      ],
+      "source": {
+        "id": "object:728",
+        "scene": "valley",
+        "position": {
+          "x": 2731.217083448461,
+          "y": -2761.1085809766173
+        },
+        "appearance": {
+          "shape": "round",
+          "color": "red-green",
+          "texture": "smooth",
+          "smell": "sweet"
+        },
+        "motion": "still",
+        "count": 2
+      },
+      "startPosition": {
+        "x": 2734.272302524906,
+        "y": -2761.1085809766173
+      },
+      "endPosition": {
+        "x": 2734.510528005051,
+        "y": -2761.1085809766173
+      },
+      "displacement": 0.23822548014504719,
+      "ownFrameCount": 9,
+      "maxObservedDistance": 3.2934445565902024
+    },
+    "active": {
+      "t": 16830,
+      "endTick": 16966,
+      "paid": 2.2511508809553304,
+      "typed": {
+        "ok": false,
+        "reason": "observation-or-position"
+      },
+      "startInventory": [],
+      "endInventory": [
+        "object:728"
+      ],
+      "source": {
+        "id": "object:728",
+        "scene": "valley",
+        "position": {
+          "x": 2731.217083448461,
+          "y": -2761.1085809766173
+        },
+        "appearance": {
+          "shape": "round",
+          "color": "red-green",
+          "texture": "smooth",
+          "smell": "sweet"
+        },
+        "motion": "still",
+        "count": 2
+      },
+      "startPosition": {
+        "x": 2731.9552019344333,
+        "y": -2761.1085809766173
+      },
+      "endPosition": {
+        "x": 2733.481293097981,
+        "y": -2761.1085809766173
+      },
+      "displacement": 1.5260911635477896,
+      "ownFrameCount": 10,
+      "maxObservedDistance": 2.264209649520126
+    },
+    "withheld": {
+      "t": 17141,
+      "endTick": 17277,
+      "paid": 2.2511508809553304,
+      "typed": {
+        "ok": false,
+        "reason": "observation-or-position"
+      },
+      "startInventory": [],
+      "endInventory": [
+        "object:728"
+      ],
+      "source": {
+        "id": "object:728",
+        "scene": "valley",
+        "position": {
+          "x": 2731.217083448461,
+          "y": -2761.1085809766173
+        },
+        "appearance": {
+          "shape": "round",
+          "color": "red-green",
+          "texture": "smooth",
+          "smell": "sweet"
+        },
+        "motion": "still",
+        "count": 2
+      },
+      "startPosition": {
+        "x": 2734.272302524906,
+        "y": -2761.1085809766173
+      },
+      "endPosition": {
+        "x": 2734.510528005051,
+        "y": -2761.1085809766173
+      },
+      "displacement": 0.23822548014504719,
+      "ownFrameCount": 9,
+      "maxObservedDistance": 3.2934445565902024
+    }
+  }
+}
