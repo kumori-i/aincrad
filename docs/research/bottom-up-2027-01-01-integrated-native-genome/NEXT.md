@@ -915,3 +915,23 @@ and compare independent bounded inquiry to preserving the incumbent.
 Concurrent long matched thermal-intention experiment is testing whether a
 learned sensory association can guide an actual return and sustained own
 physical relief; separate from this null.
+
+## Jan 1 12:54 UTC: first actual return and sustained thermal relief
+
+[Matched actual learned ambient intention](thermal-choice/RESULT.md):
+native Mira used her earlier own sensory association to choose an existing
+route back to a visible previously experienced rock recess (0.55s paid,
+ARRIVED within1.33px). She made six paid 5s waits, each with actual
+cold-strain easing (2.4 total during paid waits, 2.66 across the sequence).
+Post-choice exposure 46.35s protected versus0.433s matched physical
+withheld; final condition still shivering vs dangerously cold. 44 exact
+pre-choice and withheld earlier fields,315 independent checks,35 guards.
+This is a causal return and bounded repeat experiment, not complete
+independent survival or subjective emotion. The mechanism is research-only,
+pending promotion to the next experimental DNA module and a fresh holdout.
+Next: same shared rule on genuinely different features/sensory context and
+later self-selected care without a fixed stay loop; maintain field/body
+feedback provenance. Parallel broader priority is the five naturally
+visible out-of-reach opportunities in the purpose audit: only probe
+existing legal approaches and actual local curiosity, never force an
+object/recipe or abandon learned source solely from timeouts.

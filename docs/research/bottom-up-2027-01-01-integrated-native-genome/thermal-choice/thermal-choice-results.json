@@ -1,0 +1,641 @@
+{
+  "checks": 315,
+  "seed": 74204,
+  "horizon": 3300,
+  "withheldPriorExactFields": 44,
+  "prefixFields": 44,
+  "prefixHash": "599f412771f9e119533ecbeb8ce753d59425aaa92f5df570e1931f36c49931f3",
+  "first": {
+    "t": 186718,
+    "actor": "mira",
+    "frame": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "t": 186718,
+      "at": 3111.96666667868,
+      "position": {
+        "x": 3356.324123284511,
+        "y": -2880.0000000000027
+      },
+      "lifecycle": "AWAKE",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "shivering",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "damp",
+        "overall": "uncomfortable",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "ambient": {
+        "timeOfDay": "night",
+        "weather": "rainy",
+        "warmth": "cold",
+        "wind": "breezy",
+        "shelter": "open air",
+        "shade": "exposed",
+        "precipitation": "rain"
+      },
+      "cues": [
+        {
+          "id": "recess:structure:33:-29",
+          "position": {
+            "x": 3280,
+            "y": -2880
+          },
+          "appearance": {
+            "shape": "low arch",
+            "texture": "rough stone",
+            "color": "gray"
+          },
+          "motion": "still"
+        }
+      ],
+      "strain": 62.207632555995474
+    },
+    "choice": {
+      "reason": "eligible",
+      "authority": false,
+      "kind": "approach",
+      "mode": "cold",
+      "cue": {
+        "id": "recess:structure:33:-29",
+        "position": {
+          "x": 3280,
+          "y": -2880
+        },
+        "appearance": [
+          "low arch",
+          "rough stone",
+          "gray"
+        ]
+      },
+      "query": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "at": 3111.96666667868,
+        "appearance": [
+          "low arch",
+          "rough stone",
+          "gray"
+        ],
+        "context": [
+          "rainy",
+          "night"
+        ],
+        "ambient": [
+          "cold",
+          "breezy",
+          "rain"
+        ]
+      },
+      "expectation": {
+        "expected": [
+          "comfortable",
+          "calm",
+          "none"
+        ],
+        "support": 1,
+        "distinctFeatures": 1,
+        "authority": false
+      },
+      "distance": 76.32412328451119
+    },
+    "action": {
+      "type": "move",
+      "target": {
+        "x": 3280,
+        "y": -2880
+      }
+    },
+    "ordinaryAction": {
+      "type": "move",
+      "target": {
+        "x": 3360,
+        "y": -2560
+      }
+    }
+  },
+  "armed": [
+    {
+      "arm": "active",
+      "offers": 7,
+      "eligibleQueries": 7,
+      "matched": 7,
+      "receipts": [
+        {
+          "kind": "approach",
+          "at": 3111.96666667868,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": 3280,
+              "y": -2880
+            }
+          },
+          "event": 1122,
+          "code": "ARRIVED",
+          "paid": 0.5500000000070031,
+          "endedAt": 3112.516666678687,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 62.207632555995474,
+          "endingStrain": 62.21608542824716,
+          "strainChange": 0.008452872251687893,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        },
+        {
+          "kind": "stay",
+          "at": 3113.1666666786955,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1124,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3118.166666678759,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 62.1640854282471,
+          "endingStrain": 61.76408542824661,
+          "strainChange": -0.40000000000048885,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        },
+        {
+          "kind": "stay",
+          "at": 3118.8166666787674,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1129,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3123.816666678831,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 61.712085428246546,
+          "endingStrain": 61.31208542824606,
+          "strainChange": -0.40000000000048885,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        },
+        {
+          "kind": "stay",
+          "at": 3124.4666666788394,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1131,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3129.466666678903,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 61.26008542824599,
+          "endingStrain": 60.860085428245505,
+          "strainChange": -0.40000000000048885,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        },
+        {
+          "kind": "stay",
+          "at": 3130.1166666789113,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1133,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3135.116666678975,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 60.80808542824544,
+          "endingStrain": 60.40808542824495,
+          "strainChange": -0.40000000000048885,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        },
+        {
+          "kind": "stay",
+          "at": 3135.7666666789833,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1135,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3140.766666679047,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 60.35608542824489,
+          "endingStrain": 59.9560854282444,
+          "strainChange": -0.40000000000048885,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        },
+        {
+          "kind": "stay",
+          "at": 3141.416666679055,
+          "action": {
+            "type": "wait",
+            "seconds": 5
+          },
+          "event": 1137,
+          "code": "WAITED",
+          "paid": 5.000000000063665,
+          "endedAt": 3146.416666679119,
+          "position": {
+            "x": 3281.324123284511,
+            "y": -2880
+          },
+          "featureDistance": 1.324123284511188,
+          "startingStrain": 59.904085428244336,
+          "endingStrain": 59.50408542824385,
+          "strainChange": -0.40000000000048885,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "shivering",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "uncomfortable",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "actualAmbient": {
+            "timeOfDay": "night",
+            "weather": "rainy",
+            "warmth": "comfortable",
+            "wind": "calm",
+            "shelter": "sheltered",
+            "shade": "shaded",
+            "precipitation": "none"
+          }
+        }
+      ],
+      "coveredSeconds": 46.34999999999865,
+      "actualEpisodes": [
+        {
+          "roof": "recess:structure:33:-29",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "firstAt": 3112.283333345351,
+          "lastAt": 3158.616666679274,
+          "entry": {
+            "x": 3311.324123284511,
+            "y": -2880.0000000000027
+          },
+          "exit": {
+            "x": 3248.824123284511,
+            "y": -2880
+          },
+          "ticks": 2781,
+          "seconds": 46.34999999999865,
+          "before": {
+            "hot": 0,
+            "cold": 62.236085428247186,
+            "wetness": 12.375111111118796
+          },
+          "after": {
+            "hot": 0,
+            "cold": 58.528085428242655,
+            "wetness": 0
+          },
+          "firstClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          },
+          "firstOutsideClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 4.504619240246553,
+            "temperature": 4.504619240246553,
+            "feltTemperature": 2.153365906912989,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "lastClimate": {
+            "hour": 5.057444444528496,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          }
+        }
+      ],
+      "endingBody": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "shivering",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "uncomfortable",
+        "activity": "walking",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "endingEnergy": 528.0189080492728
+    },
+    {
+      "arm": "withheld",
+      "offers": 1,
+      "eligibleQueries": 1,
+      "matched": 0,
+      "receipts": [],
+      "coveredSeconds": 0.4333333333333333,
+      "actualEpisodes": [
+        {
+          "roof": "recess:structure:33:-29",
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "firstAt": 3112.283333345351,
+          "lastAt": 3112.700000012023,
+          "entry": {
+            "x": 3311.324123284511,
+            "y": -2880.0000000000027
+          },
+          "exit": {
+            "x": 3280.827645054139,
+            "y": -2850.0041084585428
+          },
+          "ticks": 26,
+          "seconds": 0.4333333333333333,
+          "before": {
+            "hot": 0,
+            "cold": 62.236085428247186,
+            "wetness": 12.375111111118796
+          },
+          "after": {
+            "hot": 0,
+            "cold": 62.20141876158048,
+            "wetness": 11.47244444445214
+          },
+          "firstClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          },
+          "firstOutsideClimate": {
+            "hour": 4.748555555635672,
+            "weather": "rainy",
+            "airTemperature": 4.504619240246553,
+            "temperature": 4.504619240246553,
+            "feltTemperature": 2.153365906912989,
+            "wind": 1.8,
+            "sheltered": false,
+            "shade": false,
+            "raining": true,
+            "rain": true,
+            "rainfall": 1
+          },
+          "lastClimate": {
+            "hour": 4.751333333413488,
+            "weather": "rainy",
+            "airTemperature": 18,
+            "temperature": 18,
+            "feltTemperature": 18,
+            "wind": 0,
+            "sheltered": true,
+            "shade": true,
+            "raining": false,
+            "rain": false,
+            "rainfall": 0
+          }
+        }
+      ],
+      "endingBody": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "dangerously cold",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "urgent",
+        "activity": "walking",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "endingEnergy": 517.0145446475427
+    }
+  ],
+  "policyChanged": true,
+  "scope": "One earlier firsthand sensory association plus innate thermal regulation; actual admitted motion and own feedback only. No supplied feature utility or subjective emotion."
+}

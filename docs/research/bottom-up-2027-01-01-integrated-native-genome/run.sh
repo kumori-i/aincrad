@@ -1770,4 +1770,22 @@ replay node purpose-opportunity-run.mjs 0 admission-withheld prepared-holdout 14
 replay node audit-purpose-opportunity.mjs prepared-holdout-purpose-opportunity-0.json "$lab/route-choice-v1/fresh/prepared-holdout-route-choice-shadow-0.json" "$lab/purpose-progress-v1/purpose-progress-audit.json" purpose-opportunity-results.json
 replay cmp purpose-opportunity-results.json "$purposeOpportunity/purpose-opportunity-results.json"
 
+thermalChoice="$integrated/thermal-choice"
+mkdir -p "$lab/thermal-choice-v1/fresh"
+cd "$lab/thermal-choice-v1/fresh"
+cp "$lab/thermal-recess-v1/live/"*.mjs "$lab/thermal-recess-v1/live/"*panel.json .
+cp -aL "$lab/thermal-recess-v1/live/source" source
+cp "$thermalChoice/"*.mjs "$thermalChoice/"*.patch "$thermalChoice/"*.sha256 .
+sha256sum -c thermal-choice-freeze.sha256
+sha256sum -c thermal-choice-audit-freeze.sha256
+sha256sum -c thermal-choice-before.sha256
+patch --batch --fuzz=0 -p0 < thermal-choice-host.patch
+sha256sum -c thermal-choice-after.sha256
+node test-learned-ambient-intention.mjs
+(cd "$thermalChoice";sha256sum -c results.sha256)
+replay node thermal-choice-run.mjs 1 admission-withheld prepared-holdout 3300 shadow on active shadow physical active
+replay node thermal-choice-run.mjs 1 admission-withheld prepared-holdout 3300 shadow on active shadow physical withheld
+replay node audit-thermal-choice.mjs prepared-holdout-thermal-choice-active-1.json prepared-holdout-thermal-choice-withheld-1.json "$lab/thermal-recess-v1/live/prepared-holdout-recess-physical-1.json" thermal-choice-results.json
+replay cmp thermal-choice-results.json "$thermalChoice/thermal-choice-results.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

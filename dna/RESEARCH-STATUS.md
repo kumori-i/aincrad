@@ -323,3 +323,13 @@ Visible farther stationary and moving features provide possible future
 approach experiments, not known feasible or nourishing targets. No
 automatic source abandonment or gate relaxation. 45 exact earlier fields
 and 1,979 independent checks.
+
+[Learned ambient intention](../docs/research/bottom-up-2027-01-01-integrated-native-genome/thermal-choice/RESULT.md):
+matched native Mira used her own earlier ambient association under an
+innate thermal need to return to a currently visible feature, real paid
+arrival, then six paid waits each easing measured cold strain. Active
+protected exposure 46.35s vs 0.433s withheld with same physical host.
+44-field exact pre-choice parity and prior withheld reproduction,315
+checks and35 pure guards. One genuine causal location return and bounded
+care continuation, experimental research adapter only; pending portable
+module promotion and new-feature holdout. Main/default/save unchanged.

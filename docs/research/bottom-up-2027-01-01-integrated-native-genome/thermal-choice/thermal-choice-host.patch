@@ -1,0 +1,42 @@
+--- source/src/discovery.js
++++ source/src/discovery.js
+@@ -513,7 +513,7 @@
+   return null;
+ }
+ /** A generic novelty/outcome learner. It never looks up an object's species or nutrients. */
+-export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null,choosePreparedGoalOptional=null}={}){
++export function discoveryDecision(npc,{foodLearning=true,handlingCuriosity=true,chooseOptional=null,optionalAction=null,chooseLateOptional=null,observeLateOptional=null,chooseAgencyOptional=null,chooseAdmissionOptional=null,choosePreparedGoalOptional=null,chooseThermalOptional=null}={}){
+   let survivalScope=null;
+   try{
+   processDiscoveryFeedback(npc,{foodLearning});availabilityScans.set(npc,new Map());const d=memory(npc),body=bodySignals(npc),senses=sensedEnvironment(npc);
+@@ -549,6 +549,20 @@
+   const dangerous=body.thermal.startsWith('dangerously')||['overheated','shivering'].includes(body.thermal);
+   if(dangerous&&npc.scene==='valley'){
+     const refuge=Object.values(npc.memory.shelters).sort((a,b)=>distance(a,npc.position)-distance(b,npc.position))[0];if(refuge){if(distance(refuge,npc.position)<=100)return wrap({type:'enter_shelter',shelterId:refuge.id},'Exposure hurts; the observed opening may provide cover.','thermal');const move=routeTarget(npc,refuge);if(move)return wrap(move,'I am moving toward an observed opening.','thermal');}
++    // Research-only learned sensory association. Direct existing care and
++    // contact/traversal safety remain prior. Existing move/wait motors only.
++    if(typeof chooseThermalOptional==='function'){
++      const offer=chooseThermalOptional({phase:'query'});
++      if(offer&&['approach','stay'].includes(offer.kind)){
++        const safety=terrainTraversalDecision(npc);
++        if(safety?.need!=='safety'){
++          const action=offer.kind==='stay'?{type:'wait',seconds:5}:
++            (offer.cue?.position&&actorLineOfSight(npc,npc.position,offer.cue.position)?routeTarget(npc,offer.cue.position):null);
++          if(action&&chooseThermalOptional({phase:'native-option',offer:structuredClone(offer),action:structuredClone(action)})===true)
++            return wrap(action,'My own earlier local sensations suggest an opportunity to relieve the current exposure. I can test it again.','thermal');
++        }
++      }
++    }
+   }
+   if(npc.scene!=='valley'&&(!dangerous||body.thirst==='desperate thirst'||body.hunger==='faint with hunger')&&(thirsty||['hungry','ravenous','faint with hunger'].includes(body.hunger))){const exit=npc.memory.caveExits?.[npc.scene];if(exit){if(distance(npc.position,exit)<100)return wrap({type:'exit_shelter'},'My body needs something outside this refuge.','survival');const move=routeTarget(npc,exit);if(move)return wrap(move,'I remember this route toward the opening.','survival');}}
+   const waterEscape=terrainTraversalDecision(npc);
+--- source/src/controller.js
++++ source/src/controller.js
+@@ -291,6 +291,6 @@
+       }
+     }
+     captureDiscoveryCandidates(this,n);
+-    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null,chooseAgencyOptional:this.experimentalDiscovery?.chooseAgency?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAgency(n,choices,sequenceIndex,freeHandIndex)):null,chooseAdmissionOptional:this.experimentalDiscovery?.chooseAdmission?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAdmission(n,choices,sequenceIndex,freeHandIndex)):null,choosePreparedGoalOptional:this.experimentalDiscovery?.choosePreparedGoal?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.choosePreparedGoal(n,choices,sequenceIndex,freeHandIndex)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
++    const decision=discoveryDecision(n,{foodLearning:this.discoveryFoodLearning,chooseOptional:this.experimentalDiscovery?.choose?choices=>this.experimentalDiscovery.choose(n,choices):null,optionalAction:this.experimentalDiscovery?.optionalAction?()=>this.experimentalDiscovery.optionalAction(n):null,chooseLateOptional:this.experimentalDiscovery?.chooseLate?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseLate(n,choices,sequenceIndex,freeHandIndex)):null,observeLateOptional:this.experimentalDiscovery?.observeLate?(trace=>this.experimentalDiscovery.observeLate(n,trace)):null,chooseAgencyOptional:this.experimentalDiscovery?.chooseAgency?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAgency(n,choices,sequenceIndex,freeHandIndex)):null,chooseAdmissionOptional:this.experimentalDiscovery?.chooseAdmission?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.chooseAdmission(n,choices,sequenceIndex,freeHandIndex)):null,choosePreparedGoalOptional:this.experimentalDiscovery?.choosePreparedGoal?((choices,sequenceIndex,freeHandIndex)=>this.experimentalDiscovery.choosePreparedGoal(n,choices,sequenceIndex,freeHandIndex)):null,chooseThermalOptional:this.experimentalDiscovery?.chooseThermal?(data=>this.experimentalDiscovery.chooseThermal(n,data)):null});n.decision=decision.reason;recordEvent(n,'decision',{provider:'discovery-learner',summary:decision.reason});this.experimentalDiscovery?.decision?.(n,decision);const performed=this.experimentalDiscovery?.performOptional?.(n,decision.action)??this.perform(decision.action);dispatchFoodRunChoice(n,decision.action,performed,n.active);this.experimentalDiscovery?.performed?.(n,decision.action,performed,n.active);if(contact&&n.active&&decision.need==='safety')n.active.goal='escape-contact';
+   }
+ }
