@@ -1051,5 +1051,37 @@ if [ "$prepare_only" != 1 ];then
  (cd fresh;node verify-parity.mjs ../repeated-results.json "$integrated/repeated-source/repeated-results.json" episode-results.json)
  cmp fresh/episode-parity-results.json "$episode/episode-parity-results.json"
 fi
+(cd fresh;replay node episode-run.mjs 1 admission-withheld repeated 960 shadow)
+if [ "$prepare_only" != 1 ];then
+ ln -s repeated-interoceptive-1.json fresh/repeated-admission-withheld-1.json
+ node audit-repeated.mjs
+ cmp repeated-results.json "$integrated/repeated-source/repeated-results.json"
+fi
+predBody="$integrated/interoceptive-prediction"
+horizon="$integrated/interoceptive-horizon"
+arbitration="$integrated/interoceptive-arbitration"
+for pkg in "$predBody" "$horizon" "$arbitration";do (cd "$pkg";sha256sum -c freeze.sha256;sha256sum -c guards.sha256;sha256sum -c results.sha256);done
+cp "$predBody/"{extract.mjs,evaluate.mjs,body-transition.mjs,test-body-transition.mjs} fresh/
+cp "$horizon/"{horizon.mjs,test-horizon.mjs} fresh/
+cp "$horizon/evaluate.mjs" fresh/evaluate-horizon.mjs
+cp "$arbitration/"{mixture.mjs,evaluate-mixture.mjs,test-mixture.mjs} fresh/
+cd fresh
+node test-body-transition.mjs
+node test-horizon.mjs
+node test-mixture.mjs
+for i in 0 1;do
+ replay node extract.mjs repeated-interoceptive-$i.json transition$i.json
+ replay node evaluate.mjs transition$i.json prediction$i.json
+ replay cmp prediction$i.json "$predBody/prediction$i.json"
+ replay node evaluate-horizon.mjs repeated-interoceptive-$i.json horizon$i.json
+ replay cmp horizon$i.json "$horizon/horizon$i.json"
+ replay node evaluate-mixture.mjs action transition$i.json mixture-action$i.json
+ replay cmp mixture-action$i.json "$arbitration/mixture-action$i.json"
+ replay node evaluate-mixture.mjs horizon repeated-interoceptive-$i.json mixture-horizon$i.json
+ replay cmp mixture-horizon$i.json "$arbitration/mixture-horizon$i.json"
+done
+liveHorizon="$integrated/interoceptive-horizon-live"
+(cd "$liveHorizon";sha256sum -c freeze.sha256)
+# Fixed third-site live run pending.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

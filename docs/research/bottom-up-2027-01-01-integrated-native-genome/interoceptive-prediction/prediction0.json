@@ -1,0 +1,724 @@
+{
+  "source": {
+    "tokens": 495,
+    "qualified": 425,
+    "unchanged": 329,
+    "unqualified-completion": 68,
+    "changed": 96,
+    "incomplete-capture": 2
+  },
+  "episodes": 425,
+  "metrics": {
+    "n": 5525,
+    "changes": 59,
+    "score": {
+      "persistence": 59,
+      "general": 58.39528315533603,
+      "state": 57.03874210864309,
+      "control": 57.22885021507687,
+      "action": 57.64578042266506
+    },
+    "changedScore": {
+      "persistence": 59,
+      "general": 55.49974881935241,
+      "state": 55.23352409454428,
+      "control": 54.981239387325566,
+      "action": 54.88697310850719
+    },
+    "unchangedScore": {
+      "persistence": 0,
+      "general": 2.8955343359834673,
+      "state": 1.8052180140984964,
+      "control": 2.2476108277511733,
+      "action": 2.7588073141578335
+    },
+    "directional": 0,
+    "correct": 0,
+    "wrong": 0,
+    "actualUnchanged": 0
+  },
+  "actors": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "episodes": 250,
+      "metrics": {
+        "n": 3250,
+        "changes": 32,
+        "score": {
+          "persistence": 32,
+          "general": 31.92602112028872,
+          "state": 31.136069590164848,
+          "control": 31.385043140092158,
+          "action": 31.76804348747319
+        },
+        "changedScore": {
+          "persistence": 32,
+          "general": 29.814161170535943,
+          "state": 29.836240567883646,
+          "control": 29.739806123163234,
+          "action": 29.728922629591224
+        },
+        "unchangedScore": {
+          "persistence": 0,
+          "general": 2.11185994975288,
+          "state": 1.2998290222811624,
+          "control": 1.6452370169288473,
+          "action": 2.0391208578818953
+        },
+        "directional": 0,
+        "correct": 0,
+        "wrong": 0,
+        "actualUnchanged": 0
+      }
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "episodes": 175,
+      "metrics": {
+        "n": 2275,
+        "changes": 27,
+        "score": {
+          "persistence": 27,
+          "general": 26.469262035047123,
+          "state": 25.902672518478067,
+          "control": 25.843807074984685,
+          "action": 25.877736935191926
+        },
+        "changedScore": {
+          "persistence": 27,
+          "general": 25.685587648816487,
+          "state": 25.397283526660647,
+          "control": 25.24143326416233,
+          "action": 25.158050478915968
+        },
+        "unchangedScore": {
+          "persistence": 0,
+          "general": 0.783674386230588,
+          "state": 0.5053889918173308,
+          "control": 0.602373810822336,
+          "action": 0.7196864562759224
+        },
+        "directional": 0,
+        "correct": 0,
+        "wrong": 0,
+        "actualUnchanged": 0
+      }
+    }
+  ],
+  "byDimension": {
+    "hunger": {
+      "n": 425,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "thirst": {
+      "n": 425,
+      "changes": 5,
+      "score": {
+        "persistence": 5,
+        "general": 5.08558891329923,
+        "state": 5.119837855167974,
+        "control": 5.193749419712812,
+        "action": 5.276254700325379
+      },
+      "changedScore": {
+        "persistence": 5,
+        "general": 4.819697519691998,
+        "state": 4.882721531605777,
+        "control": 4.858745544872409,
+        "action": 4.845399906900527
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.26589139360722847,
+        "state": 0.2371163235621961,
+        "control": 0.33500387484039895,
+        "action": 0.43085479342485167
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "thermal": {
+      "n": 425,
+      "changes": 5,
+      "score": {
+        "persistence": 5,
+        "general": 5.0630292113818065,
+        "state": 4.968254888727251,
+        "control": 4.979953193626983,
+        "action": 5.012584774032687
+      },
+      "changedScore": {
+        "persistence": 5,
+        "general": 4.771953833003116,
+        "state": 4.848734676699145,
+        "control": 4.862112754887714,
+        "action": 4.862480783057267
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.2910753783786887,
+        "state": 0.11952021202810513,
+        "control": 0.11784043873926796,
+        "action": 0.1501039909754238
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "energy": {
+      "n": 425,
+      "changes": 2,
+      "score": {
+        "persistence": 2,
+        "general": 2.0554783211321794,
+        "state": 2.0189013945708782,
+        "control": 2.0158699011367296,
+        "action": 2.0160679751603245
+      },
+      "changedScore": {
+        "persistence": 2,
+        "general": 1.9746186655723128,
+        "state": 1.9953325521752667,
+        "control": 1.9987131868433636,
+        "action": 1.9990401010426875
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.08085965555986756,
+        "state": 0.023568842395611102,
+        "control": 0.017156714293367594,
+        "action": 0.017027874117638467
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "stamina": {
+      "n": 425,
+      "changes": 15,
+      "score": {
+        "persistence": 15,
+        "general": 14.546842286731462,
+        "state": 13.963278092227917,
+        "control": 13.671055221778778,
+        "action": 13.785589188915221
+      },
+      "changedScore": {
+        "persistence": 15,
+        "general": 14.362272865605812,
+        "state": 13.757017846446354,
+        "control": 13.324711375352958,
+        "action": 13.39063119370401
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.18456942112565736,
+        "state": 0.20626024578156055,
+        "control": 0.34634384642581423,
+        "action": 0.3949579952112127
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "fatigue": {
+      "n": 425,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "sleepiness": {
+      "n": 425,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "pain": {
+      "n": 425,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "wetness": {
+      "n": 425,
+      "changes": 11,
+      "score": {
+        "persistence": 11,
+        "general": 10.901071105566414,
+        "state": 10.483956991602769,
+        "control": 10.661971972692374,
+        "action": 10.731192969003517
+      },
+      "changedScore": {
+        "persistence": 11,
+        "general": 10.063280457043145,
+        "state": 10.055455881979373,
+        "control": 10.126059866111573,
+        "action": 9.888681318549164
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.8377906485232769,
+        "state": 0.42850110962339255,
+        "control": 0.5359121065807938,
+        "action": 0.8425116504543535
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "overall": {
+      "n": 425,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "digestion": {
+      "n": 425,
+      "changes": 2,
+      "score": {
+        "persistence": 2,
+        "general": 2.1587420034756053,
+        "state": 2.019128745688737,
+        "control": 2.0155316200023305,
+        "action": 2.015037772847134
+      },
+      "changedScore": {
+        "persistence": 2,
+        "general": 1.8867860618014465,
+        "state": 1.9342465355390517,
+        "control": 1.9510605372927647,
+        "action": 1.9510605372927647
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.2719559416741598,
+        "state": 0.08488221014968403,
+        "control": 0.06447108270956696,
+        "action": 0.06397723555436965
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "sleep": {
+      "n": 425,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.04110577612447877,
+        "state": 0.01603931037886587,
+        "control": 0.012313810384183228,
+        "action": 0.012260749707987217
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "relief": {
+      "n": 425,
+      "changes": 19,
+      "score": {
+        "persistence": 19,
+        "general": 18.33789665700232,
+        "state": 18.369148278384067,
+        "control": 18.61683602382167,
+        "action": 18.735488544132824
+      },
+      "changedScore": {
+        "persistence": 19,
+        "general": 17.621139416634602,
+        "state": 17.760015070099325,
+        "control": 17.859836121964776,
+        "action": 17.94967926796077
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.7167572403677214,
+        "state": 0.60913320828475,
+        "control": 0.7569999018568843,
+        "action": 0.7858092761720514
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    }
+  },
+  "byVerb": {
+    "inspect_object": {
+      "n": 1222,
+      "changes": 5,
+      "score": {
+        "persistence": 5,
+        "general": 5.347760881314834,
+        "state": 5.006861905856843,
+        "control": 4.981182387959254,
+        "action": 5.010577606565632
+      },
+      "changedScore": {
+        "persistence": 5,
+        "general": 4.66670789637507,
+        "state": 4.506734059258757,
+        "control": 4.580314451836714,
+        "action": 4.601106488274288
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.6810529849397691,
+        "state": 0.5001278465980834,
+        "control": 0.4008679361225482,
+        "action": 0.40947111829133237
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "pull": {
+      "n": 676,
+      "changes": 8,
+      "score": {
+        "persistence": 8,
+        "general": 7.984560523936016,
+        "state": 7.975643124104507,
+        "control": 8.042985745671038,
+        "action": 8.083162730886983
+      },
+      "changedScore": {
+        "persistence": 8,
+        "general": 7.616611974725702,
+        "state": 7.788159046068862,
+        "control": 7.798133035070824,
+        "action": 7.860671762227699
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.36794854921031445,
+        "state": 0.1874840780356427,
+        "control": 0.24485271060019978,
+        "action": 0.22249096865926643
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "grasp": {
+      "n": 533,
+      "changes": 5,
+      "score": {
+        "persistence": 5,
+        "general": 5.024510082129045,
+        "state": 4.909225863201663,
+        "control": 5.025225686778827,
+        "action": 5.130476652486773
+      },
+      "changedScore": {
+        "persistence": 5,
+        "general": 4.679042822398509,
+        "state": 4.727746303921564,
+        "control": 4.74673733616113,
+        "action": 4.78262555911799
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.3454672597305409,
+        "state": 0.1814795592801006,
+        "control": 0.278488350617688,
+        "action": 0.3478510933687906
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "strike": {
+      "n": 793,
+      "changes": 11,
+      "score": {
+        "persistence": 11,
+        "general": 10.662133039632982,
+        "state": 10.527326614788672,
+        "control": 10.676727477184368,
+        "action": 10.777745306456076
+      },
+      "changedScore": {
+        "persistence": 11,
+        "general": 10.238035003135932,
+        "state": 10.233934557731507,
+        "control": 10.172163218761018,
+        "action": 10.098190724204732
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.42409803649705824,
+        "state": 0.2933920570571948,
+        "control": 0.5045642584233132,
+        "action": 0.679554582251316
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "sample": {
+      "n": 1118,
+      "changes": 6,
+      "score": {
+        "persistence": 6,
+        "general": 5.984633849060812,
+        "state": 5.958630680605473,
+        "control": 6.163304509727701,
+        "action": 6.0874696095528025
+      },
+      "changedScore": {
+        "persistence": 6,
+        "general": 5.498589687457057,
+        "state": 5.654367676191673,
+        "control": 5.694424910095604,
+        "action": 5.726769447013402
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.48604416160375946,
+        "state": 0.304263004413799,
+        "control": 0.46887959963206327,
+        "action": 0.3607001625393815
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "release": {
+      "n": 338,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.19342056217820938,
+        "state": 0.09266509986331001,
+        "control": 0.03815171800143545,
+        "action": 0.034865315899742545
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "control": 0,
+        "action": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.19342056217820938,
+        "state": 0.09266509986331001,
+        "control": 0.03815171800143545,
+        "action": 0.034865315899742545
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "move": {
+      "n": 780,
+      "changes": 17,
+      "score": {
+        "persistence": 17,
+        "general": 16.579191118521603,
+        "state": 16.648695551306993,
+        "control": 16.892825725379844,
+        "action": 17.11303623644268
+      },
+      "changedScore": {
+        "persistence": 17,
+        "general": 16.194229081910052,
+        "state": 16.411088541960737,
+        "control": 16.6099113579695,
+        "action": 16.438054050238314
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.3849620366115696,
+        "state": 0.23760700934621512,
+        "control": 0.28291436741033615,
+        "action": 0.6749821862043895
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "rest": {
+      "n": 65,
+      "changes": 7,
+      "score": {
+        "persistence": 7,
+        "general": 6.619073098562365,
+        "state": 5.919693268915331,
+        "control": 5.408446964374378,
+        "action": 5.408446964374378
+      },
+      "changedScore": {
+        "persistence": 7,
+        "general": 6.606532353350112,
+        "state": 5.911493909411185,
+        "control": 5.379555077430769,
+        "action": 5.379555077430769
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.012540745212247118,
+        "state": 0.008199359504148991,
+        "control": 0.02889188694360523,
+        "action": 0.02889188694360523
+      },
+      "directional": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    }
+  },
+  "directional": []
+}

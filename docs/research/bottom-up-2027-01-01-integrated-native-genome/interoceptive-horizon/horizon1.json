@@ -1,0 +1,851 @@
+{
+  "observations": 192,
+  "accepted": 192,
+  "resolved": 186,
+  "nonawake": 0,
+  "dimensions": [
+    "hunger",
+    "thirst",
+    "thermal",
+    "energy",
+    "stamina",
+    "fatigue",
+    "sleepiness",
+    "pain",
+    "wetness",
+    "overall",
+    "digestion",
+    "sleep",
+    "relief"
+  ],
+  "metrics": {
+    "n": 2418,
+    "changes": 205,
+    "score": {
+      "persistence": 205,
+      "general": 173.67579191232412,
+      "state": 165.55891450153374,
+      "dwell": 166.05447211433457,
+      "history": 169.11441820521412
+    },
+    "changedScore": {
+      "persistence": 205,
+      "general": 146.67996976306966,
+      "state": 142.30120600966916,
+      "dwell": 139.66768564591194,
+      "history": 139.7774073934333
+    },
+    "unchangedScore": {
+      "persistence": 0,
+      "general": 26.995822149254497,
+      "state": 23.257708491864623,
+      "dwell": 26.386786468422212,
+      "history": 29.337010811780722
+    },
+    "directions": 30,
+    "correct": 12,
+    "wrong": 18,
+    "actualUnchanged": 18
+  },
+  "byDimension": {
+    "hunger": {
+      "n": 186,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "dwell": 0,
+        "history": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "thirst": {
+      "n": 186,
+      "changes": 10,
+      "score": {
+        "persistence": 10,
+        "general": 10.16742159652662,
+        "state": 8.702289030416013,
+        "dwell": 8.134369939497086,
+        "history": 7.8038284879263395
+      },
+      "changedScore": {
+        "persistence": 10,
+        "general": 8.755365054234906,
+        "state": 7.8592392633167645,
+        "dwell": 7.3459183685558305,
+        "history": 7.03614413044153
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 1.4120565422917122,
+        "state": 0.8430497670992526,
+        "dwell": 0.7884515709412594,
+        "history": 0.7676843574848075
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "thermal": {
+      "n": 186,
+      "changes": 45,
+      "score": {
+        "persistence": 45,
+        "general": 36.19927087213252,
+        "state": 37.98757235249291,
+        "dwell": 38.73404323316065,
+        "history": 40.027378865655244
+      },
+      "changedScore": {
+        "persistence": 45,
+        "general": 32.97624003873307,
+        "state": 33.17881734543789,
+        "dwell": 32.760205286186675,
+        "history": 33.09761760283026
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 3.223030833399463,
+        "state": 4.808755007055023,
+        "dwell": 5.973837946973963,
+        "history": 6.929761262824987
+      },
+      "directions": 4,
+      "correct": 0,
+      "wrong": 4,
+      "actualUnchanged": 4
+    },
+    "energy": {
+      "n": 186,
+      "changes": 16,
+      "score": {
+        "persistence": 16,
+        "general": 16.17516758343642,
+        "state": 17.22768042360784,
+        "dwell": 17.199544259712777,
+        "history": 17.409264036349906
+      },
+      "changedScore": {
+        "persistence": 16,
+        "general": 13.921753555498707,
+        "state": 15.143834081086109,
+        "dwell": 15.11204412343692,
+        "history": 15.143427124999853
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 2.253414027937715,
+        "state": 2.0838463425217344,
+        "dwell": 2.087500136275854,
+        "history": 2.265836911350051
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "stamina": {
+      "n": 186,
+      "changes": 24,
+      "score": {
+        "persistence": 24,
+        "general": 21.757083696320574,
+        "state": 19.140823765820052,
+        "dwell": 18.156529789483578,
+        "history": 17.960975584430614
+      },
+      "changedScore": {
+        "persistence": 24,
+        "general": 20.1817341023842,
+        "state": 18.475877575889243,
+        "dwell": 17.379124945838647,
+        "history": 17.17205756241604
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 1.575349593936356,
+        "state": 0.6649461899308107,
+        "dwell": 0.7774048436449351,
+        "history": 0.7889180220145705
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "fatigue": {
+      "n": 186,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "dwell": 0,
+        "history": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "sleepiness": {
+      "n": 186,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "dwell": 0,
+        "history": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "pain": {
+      "n": 186,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "dwell": 0,
+        "history": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "wetness": {
+      "n": 186,
+      "changes": 38,
+      "score": {
+        "persistence": 38,
+        "general": 32.20966653179054,
+        "state": 30.5698145877921,
+        "dwell": 29.94497449373535,
+        "history": 29.977672725356584
+      },
+      "changedScore": {
+        "persistence": 38,
+        "general": 31.023681419581695,
+        "state": 29.580104856211538,
+        "dwell": 28.903136816622176,
+        "history": 28.863886661769595
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 1.1859851122088503,
+        "state": 0.9897097315805599,
+        "dwell": 1.041837677113168,
+        "history": 1.1137860635869845
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "overall": {
+      "n": 186,
+      "changes": 3,
+      "score": {
+        "persistence": 3,
+        "general": 3.121025168711264,
+        "state": 3.097141896961281,
+        "dwell": 3.0976419034331375,
+        "history": 3.0975506664946506
+      },
+      "changedScore": {
+        "persistence": 3,
+        "general": 2.973682228162094,
+        "state": 2.998840551762334,
+        "dwell": 2.999944102559718,
+        "history": 2.9999973051384217
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.14734294054916955,
+        "state": 0.09830134519894691,
+        "dwell": 0.09769780087341905,
+        "history": 0.09755336135622891
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "digestion": {
+      "n": 186,
+      "changes": 5,
+      "score": {
+        "persistence": 5,
+        "general": 7.030963606234352,
+        "state": 5.285254774612013,
+        "dwell": 5.2603606991184755,
+        "history": 5.254706709050016
+      },
+      "changedScore": {
+        "persistence": 5,
+        "general": 4.050000000000001,
+        "state": 4.050000000000001,
+        "dwell": 4.050000000000001,
+        "history": 4.050000000000001
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 2.9809636062343583,
+        "state": 1.2352547746120162,
+        "dwell": 1.2103606991184785,
+        "history": 1.2047067090500163
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "sleep": {
+      "n": 186,
+      "changes": 0,
+      "score": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "changedScore": {
+        "persistence": 0,
+        "general": 0,
+        "state": 0,
+        "dwell": 0,
+        "history": 0
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 0.14740091856527437,
+        "state": 0.09828299225712867,
+        "dwell": 0.09767930196131763,
+        "history": 0.09753486210853476
+      },
+      "directions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "actualUnchanged": 0
+    },
+    "relief": {
+      "n": 186,
+      "changes": 64,
+      "score": {
+        "persistence": 64,
+        "general": 46.27818826434545,
+        "state": 43.05692270854601,
+        "dwell": 45.038611286386676,
+        "history": 47.0953668194081
+      },
+      "changedScore": {
+        "persistence": 64,
+        "general": 32.79751336447502,
+        "state": 31.01449233596531,
+        "dwell": 31.117312002712026,
+        "history": 31.414277005837636
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 13.480674899870415,
+        "state": 12.042430372580723,
+        "dwell": 13.921299283674651,
+        "history": 15.681089813570475
+      },
+      "directions": 26,
+      "correct": 12,
+      "wrong": 14,
+      "actualUnchanged": 14
+    }
+  },
+  "byActor": {
+    "aster": {
+      "n": 1209,
+      "changes": 97,
+      "score": {
+        "persistence": 97,
+        "general": 80.48746248334068,
+        "state": 75.0649514618183,
+        "dwell": 74.85217806646352,
+        "history": 75.64092611417682
+      },
+      "changedScore": {
+        "persistence": 97,
+        "general": 66.61660673499814,
+        "state": 64.05224482652459,
+        "dwell": 62.62753046861293,
+        "history": 62.341152518748906
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 13.870855748342667,
+        "state": 11.012706635293645,
+        "dwell": 12.224647597850598,
+        "history": 13.299773595427586
+      },
+      "directions": 18,
+      "correct": 9,
+      "wrong": 9,
+      "actualUnchanged": 9
+    },
+    "mira": {
+      "n": 1209,
+      "changes": 108,
+      "score": {
+        "persistence": 108,
+        "general": 93.18832942898302,
+        "state": 90.4939630397158,
+        "dwell": 91.20229404787095,
+        "history": 93.47349209103784
+      },
+      "changedScore": {
+        "persistence": 108,
+        "general": 80.06336302807152,
+        "state": 78.24896118314462,
+        "dwell": 77.04015517729904,
+        "history": 77.43625487468442
+      },
+      "unchangedScore": {
+        "persistence": 0,
+        "general": 13.124966400911752,
+        "state": 12.245001856571074,
+        "dwell": 14.162138870571782,
+        "history": 16.037237216353144
+      },
+      "directions": 12,
+      "correct": 3,
+      "wrong": 9,
+      "actualUnchanged": 9
+    }
+  },
+  "directional": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 460,
+      "ended": 490,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "none",
+      "historyP": 0.875400595020617,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 470,
+      "ended": 500,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "easing",
+      "historyP": 0.8764169497586269,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 520,
+      "ended": 550,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.46973755656108596,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 530,
+      "ended": 560,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.46995338512763596,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 590,
+      "ended": 620,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.591607513641412,
+      "changes": 5
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 600,
+      "ended": 630,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.5917188983855651,
+      "changes": 5
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 650,
+      "ended": 680,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.4201365498406918,
+      "changes": 4
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 660,
+      "ended": 690,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.41969778473274977,
+      "changes": 4
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 670,
+      "ended": 700,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.41927953918769073,
+      "changes": 4
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 700,
+      "ended": 730,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "easing",
+      "historyP": 0.7175857142857143,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 710,
+      "ended": 740,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "easing",
+      "historyP": 0.7647894279255782,
+      "changes": 4
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 740,
+      "ended": 770,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.4842228783405254,
+      "changes": 5
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 750,
+      "ended": 780,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.4842731759370415,
+      "changes": 5
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 750,
+      "ended": 780,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.560935,
+      "changes": 7
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 760,
+      "ended": 790,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.5606391898864809,
+      "changes": 7
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 770,
+      "ended": 800,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.5603552697302697,
+      "changes": 7
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 780,
+      "ended": 810,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.5600825471698113,
+      "changes": 7
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 800,
+      "ended": 830,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.37112142857142855,
+      "changes": 6
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 810,
+      "ended": 840,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "none",
+      "historyP": 0.37091271388347413,
+      "changes": 6
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 820,
+      "ended": 850,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.37071152228763665,
+      "changes": 6
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 830,
+      "ended": 860,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "easing",
+      "historyP": 0.6120864410021036,
+      "changes": 3
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 830,
+      "ended": 860,
+      "dimension": "thermal",
+      "from": "hot",
+      "predicted": "warm",
+      "actual": "hot",
+      "historyP": 0.6523450946643717,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 840,
+      "ended": 870,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "easing",
+      "historyP": 0.7727891156462585,
+      "changes": 4
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 840,
+      "ended": 870,
+      "dimension": "thermal",
+      "from": "hot",
+      "predicted": "warm",
+      "actual": "hot",
+      "historyP": 0.6461507936507936,
+      "changes": 3
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 850,
+      "ended": 880,
+      "dimension": "thermal",
+      "from": "hot",
+      "predicted": "warm",
+      "actual": "hot",
+      "historyP": 0.6407352941176471,
+      "changes": 3
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 860,
+      "ended": 890,
+      "dimension": "thermal",
+      "from": "hot",
+      "predicted": "warm",
+      "actual": "hot",
+      "historyP": 0.6359610123119015,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 870,
+      "ended": 900,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.40834839636633297,
+      "changes": 5
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 870,
+      "ended": 900,
+      "dimension": "relief",
+      "from": "none",
+      "predicted": "easing",
+      "actual": "none",
+      "historyP": 0.6838436385255648,
+      "changes": 3
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 880,
+      "ended": 910,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.4083760997067449,
+      "changes": 5
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 930,
+      "ended": 960,
+      "dimension": "relief",
+      "from": "easing",
+      "predicted": "none",
+      "actual": "easing",
+      "historyP": 0.4162277823638682,
+      "changes": 8
+    }
+  ]
+}

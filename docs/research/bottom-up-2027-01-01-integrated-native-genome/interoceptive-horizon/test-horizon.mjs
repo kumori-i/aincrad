@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {createBodyHorizon,RULES} from './horizon.mjs';
+const m=createBodyHorizon('aster',0,['stamina']),at=(t,state='easy')=>({actor:'aster',epoch:0,lifecycle:'AWAKE',at:t,body:{stamina:state,hidden:'ignored'}});
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++;};const ok=x=>{a.ok(x);checks++;};
+let p=m.observe(at(10));eq(p.resolved,[]);eq(p.forecast.estimates.stamina.state,RULES.prior);eq(p.forecast.estimates.stamina.previous,null);
+eq(m.observe(at(10)),null);eq(m.observe({...at(20),actor:'mira'}),null);eq(m.observe({...at(20),epoch:1}),null);
+for(let t=20;t<=30;t+=10)eq(m.observe(at(t)).resolved,[]);
+p=m.observe(at(40,'winded'));eq(p.resolved.length,1);eq(p.resolved[0].at,10);eq(p.resolved[0].dimensions.stamina.after,'winded');eq(p.forecast.estimates.stamina.state,RULES.prior);eq(p.forecast.estimates.stamina.previous,'easy');
+p=m.observe(at(50,'easy'));ok(p.forecast.estimates.stamina.state>RULES.prior);eq(p.forecast.estimates.stamina.previous,'winded');eq(p.forecast.estimates.stamina.tenure,1);
+const r=m.inspect();r[0].dimensions.stamina.after='faked';ok(m.inspect()[0].dimensions.stamina.after!=='faked');
+p=m.observe(at(100));eq(p.resolved,[]);eq(m.inspect(),[]);eq(p.forecast.estimates.stamina.previous,null);eq(p.forecast.estimates.stamina.state,RULES.prior);
+for(let i=1;i<=RULES.limit+8;i++)ok(m.observe(at(100+10*i)));
+eq(m.inspect().length,RULES.limit);m.reset();eq(m.inspect(),[]);m.close();eq(m.observe(at(9999)),null);
+console.log(JSON.stringify({checks},null,2));

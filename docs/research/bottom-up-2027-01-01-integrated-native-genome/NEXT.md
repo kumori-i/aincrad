@@ -258,3 +258,12 @@ with original ordinary life. No causal attribution/ranking. Next evaluate
 actor-local predictive learning prospectively vs context/time-only,
 using previous own experience, with warranted abstention; no forced body
 actions. 51 genome modules remain unchanged.
+Prospective body prediction across first two fixed native sites: 836 paid
+episodes, original full repeated audit exact. Action-specific inference
+inconsistent; no directional action forecasts. 30s body state change
+prediction from earlier own same-state history improved Brier loss over
+persistence 11.91%/19.24% and learned general 8.44%/4.67%, both actors
+each site. Detailed history directions unreliable (14/41); no rank.
+Expert mixture inconsistent, retain simpler state incumbent. Third
+fixed native habitat shadow predictor running; live/independent replay
+and original compact parity required. 51 modules unchanged.
