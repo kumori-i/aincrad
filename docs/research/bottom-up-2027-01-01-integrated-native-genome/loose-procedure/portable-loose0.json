@@ -1,0 +1,300 @@
+{
+  "seed": 74196,
+  "checks": 45,
+  "counts": {
+    "origins": 9,
+    "proceduralFeedback": 16,
+    "sustained": 8,
+    "water": 8,
+    "other": 0,
+    "laterSources": 2,
+    "completedLater": 1
+  },
+  "recordHash": "abcdc274de0ee7ffdb8e69dd488e990e83ff9c9c48d66f085a99982f373156e4",
+  "availability": [
+    {
+      "actor": "aster",
+      "source": "object:635",
+      "at": 185.78333333337332,
+      "output": "object:735",
+      "prior": [
+        {
+          "source": "object:634",
+          "at": 171.16666666669502,
+          "output": "object:731"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "source": "object:635",
+      "at": 698.2166666663603,
+      "output": "object:754",
+      "prior": [
+        {
+          "source": "object:634",
+          "at": 289.3500000000655,
+          "output": "object:731"
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 125.68333333332748,
+      "feedbackAt": 171.16666666669502,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 125.68333333332748,
+      "feedbackAt": 175.10000000003149,
+      "effect": "water relief"
+    },
+    {
+      "actor": "mira",
+      "source": "object:635",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:727",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 75.499999999997,
+      "custodyAt": 129.79999999999544,
+      "sampleAt": 153.8333333333479,
+      "feedbackAt": 199.31666666671742,
+      "effect": "sustained"
+    },
+    {
+      "actor": "mira",
+      "source": "object:635",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:727",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 75.499999999997,
+      "custodyAt": 129.79999999999544,
+      "sampleAt": 153.8333333333479,
+      "feedbackAt": 203.2500000000539,
+      "effect": "water relief"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 175.18333333336489,
+      "feedbackAt": 220.66666666673441,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 175.18333333336489,
+      "feedbackAt": 224.60000000007088,
+      "effect": "water relief"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 233.51666666674464,
+      "feedbackAt": 279.0000000000749,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 237.01666666674743,
+      "feedbackAt": 282.50000000007174,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 233.51666666674464,
+      "feedbackAt": 282.9333333334047,
+      "effect": "water relief"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 240.46666666675017,
+      "feedbackAt": 285.9500000000686,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 237.01666666674743,
+      "feedbackAt": 286.4333333334015,
+      "effect": "water relief"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 243.86666666675288,
+      "feedbackAt": 289.3500000000655,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 240.46666666675017,
+      "feedbackAt": 290.8000000000642,
+      "effect": "water relief"
+    },
+    {
+      "actor": "aster",
+      "source": "object:634",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:731",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 106.18333333332859,
+      "custodyAt": 115.84999999999471,
+      "sampleAt": 243.86666666675288,
+      "feedbackAt": 296.3000000000592,
+      "effect": "water relief"
+    },
+    {
+      "actor": "aster",
+      "source": "object:635",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:735",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 188.98333333337587,
+      "custodyAt": 662.599999999726,
+      "sampleAt": 681.1666666663758,
+      "feedbackAt": 726.6499999996678,
+      "effect": "sustained"
+    },
+    {
+      "actor": "aster",
+      "source": "object:635",
+      "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "output": "object:735",
+      "steps": [
+        "strike",
+        "grasp",
+        "sample"
+      ],
+      "originAt": 188.98333333337587,
+      "custodyAt": 662.599999999726,
+      "sampleAt": 681.1666666663758,
+      "feedbackAt": 730.5833333329975,
+      "effect": "water relief"
+    }
+  ]
+}

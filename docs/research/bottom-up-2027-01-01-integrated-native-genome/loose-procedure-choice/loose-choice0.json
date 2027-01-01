@@ -1,0 +1,60 @@
+{
+  "checks": 16,
+  "counts": {
+    "no-earlier-procedure": 112,
+    "eligible-tentative": 1,
+    "protected-or-scope": 176,
+    "not-current-feasible-source": 46,
+    "not-object-incumbent": 51,
+    "no-supported-alternative": 40,
+    "preserve-available-simpler-path": 16,
+    "preserve-known-incumbent": 21
+  },
+  "gates": [
+    {
+      "actor": "aster",
+      "t": 10550,
+      "at": 175.8333333333654,
+      "reason": "eligible-tentative",
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:635"
+        },
+        "score": 10.227028390858322,
+        "origin": null
+      },
+      "target": "object:635",
+      "visual": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+      "needs": [
+        "energy"
+      ],
+      "index": 1,
+      "gap": 0.3225989961065352,
+      "choice": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:635"
+        },
+        "score": 9.904429394751787,
+        "origin": null
+      },
+      "support": [
+        {
+          "source": "object:634",
+          "output": "object:731",
+          "steps": [
+            "strike",
+            "grasp",
+            "sample"
+          ],
+          "at": 171.16666666669502,
+          "need": [
+            "energy"
+          ]
+        }
+      ]
+    }
+  ],
+  "natural": []
+}

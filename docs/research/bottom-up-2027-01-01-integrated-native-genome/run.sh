@@ -1306,6 +1306,23 @@ patch --batch source/src/action-provenance-observer.js < "$loosePhysics/loose-ca
 printf '%s  %s\n' 487aed368b55097921b5af100b2bb50acd294942b02ede97dbc719a9cbd51dde source/src/discovery-result-object.js | sha256sum -c
 printf '%s  %s\n' ce551743cfbda2da3a0db26b42cea50c0ca9431baffd5877f05fac01fabbfb5d source/src/action-provenance-observer.js | sha256sum -c
 node test-receipt.mjs
-# Corrected physical receipt runs underway.
+(cd "$loosePhysics";sha256sum -c corrected0.sha256)
+replay node loose-validated-run.mjs 0 admission-withheld repeated 960 shadow
+replay node audit-loose.mjs repeated-loose-0.json loose-corrected-results0.json
+replay cmp loose-corrected-results0.json "$loosePhysics/loose-corrected-results0.json"
+replay node audit-prefix.mjs repeated-loose-0.json ../../native-interoceptive-episode/fresh/repeated-interoceptive-0.json corrected-prefix0.json
+replay cmp corrected-prefix0.json "$loosePhysics/corrected-prefix0.json"
+looseProcedure="$integrated/loose-procedure"
+looseChoice="$integrated/loose-procedure-choice"
+(cd "$looseProcedure";sha256sum -c freeze.sha256;sha256sum -c adapter-freeze.sha256;sha256sum -c live-freeze.sha256;sha256sum -c live-audit-freeze.sha256;sha256sum -c first-results.sha256)
+(cd "$looseChoice";sha256sum -c freeze.sha256;sha256sum -c causal-freeze.sha256;sha256sum -c control-audit-freeze.sha256;sha256sum -c first-results.sha256)
+cp "$looseProcedure/"{own-loose-procedure.mjs,native-loose-port.mjs,audit-portable.mjs,test-procedure.mjs,loose-live-run.mjs,audit-live.mjs} .
+cp "$looseChoice/"{opportunity.mjs,audit-choice.mjs,choice-run.mjs,audit-controls.mjs} .
+node test-procedure.mjs
+replay node audit-portable.mjs repeated-loose-0.json loose-corrected-results0.json portable-loose0.json
+replay cmp portable-loose0.json "$looseProcedure/portable-loose0.json"
+replay node audit-choice.mjs repeated-loose-0.json loose-choice0.json
+replay cmp loose-choice0.json "$looseChoice/loose-choice0.json"
+# Second independent native live procedure run, then matched choice calibration pending.
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

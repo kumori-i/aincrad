@@ -420,3 +420,21 @@ contract and capture for strike/piece_displaced only, no guard
 relaxation or physics change, 59 tests passed. Corrected 74196
 and then 74200 fixed ordinary 960s with final strict ecology validator
 pending. No learned path claim yet. Prior 53 modules unchanged.
+Corrected first site 74196 exact native final ecology validation (digest
+333854e8...), all 9 actual releases now certified visible unheld, 6 own
+grasps and 3 natural three-action paths with actual sustained relief.
+Two later different-source strikes after earlier own chain relief,
+one later completed. Portable generic ancestry 16 exact body receipts
+(8 sustained, 8 water), 45 adapter checks, 95 guards. One fixed
+tentative choice gate retrospectively: Aster at175.833, current
+native base inspect, actual strike available near tie .323,
+same source cue and different-tree earlier own energy relief
+at171.167. Ordinary strike at185.783, later relief726.65. No
+cause claim yet. Generic same-target one-shot gate code frozen
+before second independent native live site output; preserve bodily
+care/sequence/other rank/known simpler path/known adverse. Run
+matched shadow/withheld/active 74196 next, first motor only, no
+forced later steps. Active proof must be actual full path timing vs
+controls; report partial/null. Second fixed 74200 live shadow
+procedure module underway, no rank. 53 genome modules unchanged pending
+actual live proof and regression.
