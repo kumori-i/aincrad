@@ -1,0 +1,174 @@
+{
+  "checks": 110,
+  "seed": 74205,
+  "seconds": 180.00000000003539,
+  "prefixFields": 48,
+  "prefixHash": "5ed8b9d1e28506b1687678b1f7c0187ad379557ccffefa2d19524f0e6a405c34",
+  "lastBodyHash": "3f639236b0e0042a6bb3444a546782a0883bb204f39c5aa6535e63309ee256ab",
+  "bindingReports": [
+    {
+      "h": {
+        "reason": "visible-custody-transition",
+        "observer": "mira",
+        "peer": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "begin": 2925,
+        "t": 2940,
+        "at": 48.9999999999985,
+        "source": "object:729",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "anchor": {
+          "x": -960,
+          "y": -640
+        },
+        "slot": 0,
+        "body": {
+          "id": "object:729",
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          }
+        },
+        "sourceStillVisible": false,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "motor": null
+      },
+      "recognition": {
+        "actor": "mira",
+        "peer": "aster",
+        "scene": "valley",
+        "t": 2940,
+        "begin": 2775,
+        "all": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 1.6153967560061147e-15,
+            "margin": 0.22292191165054331,
+            "ownEvent": 31,
+            "ownEnd": 2580
+          },
+          "calibrated": {
+            "label": null,
+            "reason": "insufficient-own-variation",
+            "events": [
+              31
+            ]
+          }
+        },
+        "directed": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 1.6153967560061147e-15,
+            "margin": 0.22292191165054331,
+            "ownEvent": 31,
+            "ownEnd": 2580
+          },
+          "calibrated": {
+            "label": null,
+            "reason": "insufficient-own-variation",
+            "events": [
+              31
+            ]
+          }
+        }
+      },
+      "result": {
+        "reason": "unqualified-motion",
+        "authority": false
+      },
+      "record": null
+    },
+    {
+      "h": {
+        "reason": "visible-custody-transition",
+        "observer": "mira",
+        "peer": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "begin": 5520,
+        "t": 5535,
+        "at": 92.24999999999605,
+        "source": "object:731",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "anchor": {
+          "x": -960,
+          "y": -640
+        },
+        "slot": 1,
+        "body": {
+          "id": "object:731",
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          }
+        },
+        "sourceStillVisible": false,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "motor": null
+      },
+      "recognition": {
+        "actor": "mira",
+        "peer": "aster",
+        "scene": "valley",
+        "t": 5535,
+        "begin": 5370,
+        "all": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.06490137943215742,
+            "margin": 0.13891226607434354,
+            "ownEvent": 31,
+            "ownEnd": 2580
+          },
+          "calibrated": {
+            "label": null,
+            "reason": "outside-own-variation",
+            "bound": 0.04997497712923476,
+            "events": [
+              31,
+              52
+            ],
+            "distance": 0.06490137943215742
+          }
+        },
+        "directed": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.06490137943215742,
+            "margin": 0.13891226607434354,
+            "ownEvent": 31,
+            "ownEnd": 2580
+          },
+          "calibrated": {
+            "label": null,
+            "reason": "outside-own-variation",
+            "bound": 0.04997497712923476,
+            "events": [
+              31,
+              52
+            ],
+            "distance": 0.06490137943215742
+          }
+        }
+      },
+      "result": {
+        "reason": "unqualified-motion",
+        "authority": false
+      },
+      "record": null
+    }
+  ],
+  "bindingStats": {
+    "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}": []
+  },
+  "policyChanged": false
+}

@@ -1,0 +1,262 @@
+{
+  "checks": 6,
+  "authority": false,
+  "rows": [
+    {
+      "seed": 74206,
+      "arm": "active",
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "source": "object:755",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "begin": 67170,
+        "t": 67350,
+        "at": 1122.4999999993079,
+        "ownMotionEvent": 435,
+        "ownMotionEnd": 36135,
+        "sourceCount": 1,
+        "sourcePosition": {
+          "x": 17440.000002337016,
+          "y": -880.718061661208
+        },
+        "visibleFrames": 13,
+        "provenance": "observed-not-experienced",
+        "effect": "no-visible-change",
+        "uncertain": true
+      },
+      "validation": {
+        "target": "object:755",
+        "motor": "strike",
+        "effect": "observed-nondetachment",
+        "event": 809,
+        "correct": true
+      },
+      "menu": {
+        "t": 67982,
+        "at": 1133.0333333326316,
+        "actual": {
+          "type": "strike",
+          "targetId": "object:755"
+        },
+        "offeredAlternatives": [
+          {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:755"
+            },
+            "gap": 0.3664276907220483
+          }
+        ],
+        "occupied": 3
+      },
+      "options": [
+        {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:755"
+          },
+          "gap": 0.3664276907220483,
+          "sameExistingProposal": true,
+          "proposalKind": "custody-reuse",
+          "priorOwn": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 324,
+            "scene": "valley",
+            "target": "object:744",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 1119.0833333326443,
+            "event": 840,
+            "startedAt": 1117.333333332646,
+            "paid": 1.7494799691603395,
+            "effect": "custody-acquired",
+            "verb": "grasp",
+            "kind": "change",
+            "paidSeconds": 1.7494799691603395
+          },
+          "base": {
+            "request": {
+              "type": "strike",
+              "targetId": "object:755"
+            },
+            "result": "object_struck",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 330,
+              "scene": "valley",
+              "target": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "at": 1135.4333333326294,
+              "event": 856,
+              "startedAt": 1133.0333333326316,
+              "paid": 2.3994456850522012,
+              "effect": "observed-nondetachment"
+            }
+          },
+          "later": {
+            "t": 68246,
+            "request": {
+              "type": "grasp",
+              "targetId": "object:755"
+            },
+            "result": "object_held",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 333,
+              "scene": "valley",
+              "target": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 1139.1666666659594,
+              "event": 862,
+              "startedAt": 1137.4333333326276,
+              "paid": 1.7312163655514352,
+              "effect": "custody-acquired"
+            }
+          }
+        }
+      ],
+      "distinctSocialOpportunity": false
+    },
+    {
+      "seed": 74206,
+      "arm": "withheld",
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "source": "object:755",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "motor": "strike",
+        "begin": 67170,
+        "t": 67350,
+        "at": 1122.4999999993079,
+        "ownMotionEvent": 435,
+        "ownMotionEnd": 36135,
+        "sourceCount": 1,
+        "sourcePosition": {
+          "x": 17440.000002337016,
+          "y": -880.718061661208
+        },
+        "visibleFrames": 13,
+        "provenance": "observed-not-experienced",
+        "effect": "no-visible-change",
+        "uncertain": true
+      },
+      "validation": {
+        "target": "object:755",
+        "motor": "strike",
+        "effect": "observed-nondetachment",
+        "event": 809,
+        "correct": true
+      },
+      "menu": {
+        "t": 67982,
+        "at": 1133.0333333326316,
+        "actual": {
+          "type": "strike",
+          "targetId": "object:755"
+        },
+        "offeredAlternatives": [
+          {
+            "action": {
+              "type": "grasp",
+              "targetId": "object:755"
+            },
+            "gap": 0.3664276907220483
+          }
+        ],
+        "occupied": 3
+      },
+      "options": [
+        {
+          "action": {
+            "type": "grasp",
+            "targetId": "object:755"
+          },
+          "gap": 0.3664276907220483,
+          "sameExistingProposal": true,
+          "proposalKind": "custody-reuse",
+          "priorOwn": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "sequence": 324,
+            "scene": "valley",
+            "target": "object:744",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "motor": "grasp",
+            "at": 1119.0833333326443,
+            "event": 840,
+            "startedAt": 1117.333333332646,
+            "paid": 1.7494799691603395,
+            "effect": "custody-acquired",
+            "verb": "grasp",
+            "kind": "change",
+            "paidSeconds": 1.7494799691603395
+          },
+          "base": {
+            "request": {
+              "type": "strike",
+              "targetId": "object:755"
+            },
+            "result": "object_struck",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 330,
+              "scene": "valley",
+              "target": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "at": 1135.4333333326294,
+              "event": 856,
+              "startedAt": 1133.0333333326316,
+              "paid": 2.3994456850522012,
+              "effect": "observed-nondetachment"
+            }
+          },
+          "later": {
+            "t": 68246,
+            "request": {
+              "type": "grasp",
+              "targetId": "object:755"
+            },
+            "result": "object_held",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 333,
+              "scene": "valley",
+              "target": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 1139.1666666659594,
+              "event": 862,
+              "startedAt": 1137.4333333326276,
+              "paid": 1.7312163655514352,
+              "effect": "custody-acquired"
+            }
+          }
+        }
+      ],
+      "distinctSocialOpportunity": false
+    }
+  ]
+}

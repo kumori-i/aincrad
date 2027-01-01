@@ -1,0 +1,403 @@
+{
+  "checks": 110,
+  "seed": 74206,
+  "seconds": 180.00000000003539,
+  "prefixFields": 48,
+  "prefixHash": "e3fec3577d454135df465a45b94f7d4d24b8fc92fe87bc46c2b349e18d573b83",
+  "lastBodyHash": "2ced2c9b8e2f44c6e08d6be41c477c3eaa52b016c30892889847a103458361db",
+  "bindingReports": [
+    {
+      "h": {
+        "reason": "visible-custody-transition",
+        "observer": "aster",
+        "peer": "mira",
+        "epoch": 0,
+        "scene": "valley",
+        "begin": 3750,
+        "t": 3765,
+        "at": 62.74999999999772,
+        "source": "object:719",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "anchor": {
+          "x": 17560,
+          "y": -1640
+        },
+        "slot": 0,
+        "body": {
+          "id": "object:719",
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          }
+        },
+        "sourceStillVisible": false,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "motor": null
+      },
+      "recognition": {
+        "actor": "aster",
+        "peer": "mira",
+        "scene": "valley",
+        "t": 3765,
+        "begin": 3600,
+        "all": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 3.735648981750398e-14,
+            "margin": 0.21879386103320955,
+            "ownEvent": 21,
+            "ownEnd": 1620
+          },
+          "calibrated": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 3.735648981750398e-14,
+            "margin": 0.21879386103320955,
+            "ownEvent": 21,
+            "ownEnd": 1620,
+            "calibration": {
+              "bound": 0.020013974157760954,
+              "events": [
+                17,
+                21
+              ],
+              "distance": 3.735648981750398e-14
+            }
+          }
+        },
+        "directed": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 3.735648981750398e-14,
+            "margin": 0.21879386103320955,
+            "ownEvent": 21,
+            "ownEnd": 1620
+          },
+          "calibrated": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 3.735648981750398e-14,
+            "margin": 0.21879386103320955,
+            "ownEvent": 21,
+            "ownEnd": 1620,
+            "calibration": {
+              "bound": 0.020013974157760954,
+              "events": [
+                17,
+                21
+              ],
+              "distance": 3.735648981750398e-14
+            }
+          }
+        }
+      },
+      "result": {
+        "reason": "tentative-custody-motor-binding",
+        "authority": false,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "source": "object:719",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 3600,
+          "t": 3765,
+          "at": 62.74999999999772,
+          "sourceCount": 1,
+          "sourcePosition": {
+            "x": 17560,
+            "y": -1640
+          },
+          "motor": "grasp",
+          "ownMotionEvent": 21,
+          "ownMotionEnd": 1620,
+          "calibrationEvents": [
+            17,
+            21
+          ],
+          "visibleFrames": 12,
+          "resolvedCompetitors": [
+            "object:721"
+          ],
+          "effect": "custody-observed",
+          "provenance": "observed-not-experienced",
+          "uncertain": true
+        }
+      },
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "source": "object:719",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 3600,
+        "t": 3765,
+        "at": 62.74999999999772,
+        "sourceCount": 1,
+        "sourcePosition": {
+          "x": 17560,
+          "y": -1640
+        },
+        "motor": "grasp",
+        "ownMotionEvent": 21,
+        "ownMotionEnd": 1620,
+        "calibrationEvents": [
+          17,
+          21
+        ],
+        "visibleFrames": 12,
+        "resolvedCompetitors": [
+          "object:721"
+        ],
+        "effect": "custody-observed",
+        "provenance": "observed-not-experienced",
+        "uncertain": true
+      }
+    },
+    {
+      "h": {
+        "reason": "visible-custody-transition",
+        "observer": "aster",
+        "peer": "mira",
+        "epoch": 0,
+        "scene": "valley",
+        "begin": 7650,
+        "t": 7665,
+        "at": 127.74999999999403,
+        "source": "object:724",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "anchor": {
+          "x": 17560,
+          "y": -1640
+        },
+        "slot": 1,
+        "body": {
+          "id": "object:724",
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          }
+        },
+        "sourceStillVisible": false,
+        "effect": "custody-observed",
+        "provenance": "tentative-observation",
+        "motor": null
+      },
+      "recognition": {
+        "actor": "aster",
+        "peer": "mira",
+        "scene": "valley",
+        "t": 7665,
+        "begin": 7500,
+        "all": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.014091070711030487,
+            "margin": 0.20335715183476633,
+            "ownEvent": 54,
+            "ownEnd": 4080
+          },
+          "calibrated": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.014091070711030487,
+            "margin": 0.20335715183476633,
+            "ownEvent": 54,
+            "ownEnd": 4080,
+            "calibration": {
+              "bound": 0.05879487834057236,
+              "events": [
+                17,
+                21,
+                54,
+                62,
+                74
+              ],
+              "distance": 0.014091070711030487
+            }
+          }
+        },
+        "directed": {
+          "baseline": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0371414499494094,
+            "margin": 0.18030677259638742,
+            "ownEvent": 74,
+            "ownEnd": 6225
+          },
+          "calibrated": {
+            "label": "grasp",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0371414499494094,
+            "margin": 0.18030677259638742,
+            "ownEvent": 74,
+            "ownEnd": 6225,
+            "calibration": {
+              "bound": 0.05879487834057236,
+              "events": [
+                17,
+                21,
+                62,
+                74
+              ],
+              "distance": 0.0371414499494094
+            }
+          }
+        }
+      },
+      "result": {
+        "reason": "tentative-custody-motor-binding",
+        "authority": false,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "source": "object:724",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 7500,
+          "t": 7665,
+          "at": 127.74999999999403,
+          "sourceCount": 1,
+          "sourcePosition": {
+            "x": 17560,
+            "y": -1640
+          },
+          "motor": "grasp",
+          "ownMotionEvent": 54,
+          "ownMotionEnd": 4080,
+          "calibrationEvents": [
+            17,
+            21,
+            54,
+            62,
+            74
+          ],
+          "visibleFrames": 12,
+          "resolvedCompetitors": [
+            "object:723"
+          ],
+          "effect": "custody-observed",
+          "provenance": "observed-not-experienced",
+          "uncertain": true
+        }
+      },
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "source": "object:724",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 7500,
+        "t": 7665,
+        "at": 127.74999999999403,
+        "sourceCount": 1,
+        "sourcePosition": {
+          "x": 17560,
+          "y": -1640
+        },
+        "motor": "grasp",
+        "ownMotionEvent": 54,
+        "ownMotionEnd": 4080,
+        "calibrationEvents": [
+          17,
+          21,
+          54,
+          62,
+          74
+        ],
+        "visibleFrames": 12,
+        "resolvedCompetitors": [
+          "object:723"
+        ],
+        "effect": "custody-observed",
+        "provenance": "observed-not-experienced",
+        "uncertain": true
+      }
+    }
+  ],
+  "bindingStats": {
+    "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "source": "object:719",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 3600,
+        "t": 3765,
+        "at": 62.74999999999772,
+        "sourceCount": 1,
+        "sourcePosition": {
+          "x": 17560,
+          "y": -1640
+        },
+        "motor": "grasp",
+        "ownMotionEvent": 21,
+        "ownMotionEnd": 1620,
+        "calibrationEvents": [
+          17,
+          21
+        ],
+        "visibleFrames": 12,
+        "resolvedCompetitors": [
+          "object:721"
+        ],
+        "effect": "custody-observed",
+        "provenance": "observed-not-experienced",
+        "uncertain": true
+      },
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "peer": "mira",
+        "source": "object:724",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 7500,
+        "t": 7665,
+        "at": 127.74999999999403,
+        "sourceCount": 1,
+        "sourcePosition": {
+          "x": 17560,
+          "y": -1640
+        },
+        "motor": "grasp",
+        "ownMotionEvent": 54,
+        "ownMotionEnd": 4080,
+        "calibrationEvents": [
+          17,
+          21,
+          54,
+          62,
+          74
+        ],
+        "visibleFrames": 12,
+        "resolvedCompetitors": [
+          "object:723"
+        ],
+        "effect": "custody-observed",
+        "provenance": "observed-not-experienced",
+        "uncertain": true
+      }
+    ]
+  },
+  "policyChanged": false
+}

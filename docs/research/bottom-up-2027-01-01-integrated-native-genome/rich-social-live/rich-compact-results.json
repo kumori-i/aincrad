@@ -1,0 +1,5223 @@
+{
+  "checks": 14,
+  "sourceAudits": {
+    "rich-social-results": {
+      "checks": 194,
+      "sha256": "b6f2d0e673b656102129ef32cc9da9dce239fafcb60c943bf58855eed246f6f0"
+    },
+    "rich-retained-results": {
+      "checks": 0,
+      "sha256": "076596b7bdf7f2358f508cea1d512ad75e7210e7fa038d311ea20fbfe747c082"
+    },
+    "rich-temporal-results": {
+      "checks": 2882,
+      "sha256": "38cf891d048b3ee507233b2b3ddb64d43f34b7bbc5b9692fc1ea068a382ade90"
+    },
+    "rich-pose-results": {
+      "checks": 15112,
+      "sha256": "a74c3aafbb4ac2d60fd75529263d1a50c6fb6bf06252956ced06c92ec90abf87"
+    },
+    "rich-nourishment-results": {
+      "checks": 432,
+      "sha256": "544e046987d9e1b5261209a92fa55c9159a0fc088fd7f7b1712f6eafdb88de0f"
+    },
+    "rich-nochange-results": {
+      "checks": 108,
+      "sha256": "1ec2d246047fadf574f0a045c65bb26a3429967b1c8155138c88c2d46730a055"
+    },
+    "rich-thermal-results": {
+      "checks": 252,
+      "sha256": "f48dffba6cc246b0e66338900964b1ebe8fe5a84ad9ef478f9ce1f59d4ea0e02"
+    }
+  },
+  "independentSites": 2,
+  "pairedArmsAreNotIndependent": true,
+  "cases": [
+    {
+      "seed": 74205,
+      "seconds": 3600.0000000182276,
+      "pairedThermalIdentical": true,
+      "prefixFields": 44,
+      "thermalChecks": 120,
+      "actors": [
+        {
+          "actor": "aster",
+          "seconds": 3600.0000000182276,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "low",
+            "stamina": "winded",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "urgent",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "decisions": 690,
+          "visibleFrames": 1845,
+          "totalFrames": 14400,
+          "certifiedContacts": 129,
+          "paidPositive": 46,
+          "distinctPositiveTargets": 32,
+          "certifiedHungerRelief": 36,
+          "storedObservationStats": {
+            "predicted": 6,
+            "registered": 3,
+            "observed": 1,
+            "contradictions": 0,
+            "frames": 14400,
+            "scopeRejected": 0,
+            "memory": {
+              "registered": 3,
+              "observed": 1,
+              "contradictions": 0,
+              "retired:target-remained-visible": 2,
+              "rejected:unavailable-own-or-duplicate": 1,
+              "rejected:scope-or-ambiguous": 2,
+              "pending": 0
+            }
+          },
+          "crossTargetReuse": 34,
+          "firstThreeReuse": [
+            {
+              "prior": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 18,
+                "scene": "valley",
+                "target": "object:729",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 48.899999999998506,
+                "event": 39,
+                "startedAt": 46.39999999999865,
+                "paid": 2.499999999999996,
+                "effect": "custody-acquired",
+                "t": 2784,
+                "endTick": 2934
+              },
+              "actual": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 26,
+                "scene": "valley",
+                "target": "object:733",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 67.31666666666413,
+                "event": 57,
+                "startedAt": 64.86666666666427,
+                "paid": 2.4451331025633034,
+                "effect": "custody-acquired",
+                "t": 3892,
+                "endTick": 4039
+              }
+            },
+            {
+              "prior": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 18,
+                "scene": "valley",
+                "target": "object:729",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 48.899999999998506,
+                "event": 39,
+                "startedAt": 46.39999999999865,
+                "paid": 2.499999999999996,
+                "effect": "custody-acquired",
+                "t": 2784,
+                "endTick": 2934
+              },
+              "actual": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 29,
+                "scene": "valley",
+                "target": "object:730",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 77.69999999999688,
+                "event": 63,
+                "startedAt": 75.29999999999701,
+                "paid": 2.3929420952904543,
+                "effect": "custody-acquired",
+                "t": 4518,
+                "endTick": 4662
+              }
+            },
+            {
+              "prior": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 18,
+                "scene": "valley",
+                "target": "object:729",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 48.899999999998506,
+                "event": 39,
+                "startedAt": 46.39999999999865,
+                "paid": 2.499999999999996,
+                "effect": "custody-acquired",
+                "t": 2784,
+                "endTick": 2934
+              },
+              "actual": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 33,
+                "scene": "valley",
+                "target": "object:731",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 92.0333333333294,
+                "event": 71,
+                "startedAt": 89.68333333332953,
+                "paid": 2.3432964734781905,
+                "effect": "custody-acquired",
+                "t": 5381,
+                "endTick": 5522
+              }
+            }
+          ],
+          "proposalCounts": {
+            "custody-reuse": 3,
+            "detach-reuse": 4,
+            "admission-reuse": 11,
+            "predictive-curiosity": 4,
+            "attention": 2
+          }
+        },
+        {
+          "actor": "mira",
+          "seconds": 3600.0000000182276,
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "depleted",
+            "stamina": "winded",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "decisions": 493,
+          "visibleFrames": 1845,
+          "totalFrames": 14400,
+          "certifiedContacts": 115,
+          "paidPositive": 41,
+          "distinctPositiveTargets": 27,
+          "certifiedHungerRelief": 13,
+          "storedObservationStats": {
+            "predicted": 7,
+            "registered": 4,
+            "observed": 0,
+            "contradictions": 0,
+            "frames": 14400,
+            "scopeRejected": 0,
+            "memory": {
+              "registered": 4,
+              "observed": 0,
+              "contradictions": 0,
+              "retired:target-remained-visible": 4,
+              "own-nonphysical-refusal": 1,
+              "rejected:scope-or-ambiguous": 3,
+              "pending": 0
+            }
+          },
+          "crossTargetReuse": 33,
+          "firstThreeReuse": [
+            {
+              "prior": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 8,
+                "scene": "valley",
+                "target": "object:627",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 27.349999999999728,
+                "event": 19,
+                "startedAt": 22.450000000000006,
+                "paid": 4.890266205126607,
+                "effect": "material-detached",
+                "t": 1347,
+                "endTick": 1641
+              },
+              "actual": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 15,
+                "scene": "valley",
+                "target": "object:236",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 48.3666666666652,
+                "event": 33,
+                "startedAt": 43.566666666665476,
+                "paid": 4.785884190580909,
+                "effect": "material-detached",
+                "t": 2614,
+                "endTick": 2902
+              }
+            },
+            {
+              "prior": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 15,
+                "scene": "valley",
+                "target": "object:236",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 48.3666666666652,
+                "event": 33,
+                "startedAt": 43.566666666665476,
+                "paid": 4.785884190580909,
+                "effect": "material-detached",
+                "t": 2614,
+                "endTick": 2902
+              },
+              "actual": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 25,
+                "scene": "valley",
+                "target": "object:627",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 65.09999999999759,
+                "event": 55,
+                "startedAt": 60.39999999999785,
+                "paid": 4.686592946956381,
+                "effect": "material-detached",
+                "t": 3624,
+                "endTick": 3906
+              }
+            },
+            {
+              "prior": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 35,
+                "scene": "valley",
+                "target": "object:733",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 103.0666666666621,
+                "event": 75,
+                "startedAt": 100.56666666666224,
+                "paid": 2.499999999999996,
+                "effect": "custody-acquired",
+                "t": 6034,
+                "endTick": 6184
+              },
+              "actual": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 45,
+                "scene": "valley",
+                "target": "object:732",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 134.43333333333246,
+                "event": 97,
+                "startedAt": 131.9833333333305,
+                "paid": 2.4451331025633034,
+                "effect": "custody-acquired",
+                "t": 7919,
+                "endTick": 8066
+              }
+            }
+          ],
+          "proposalCounts": {
+            "custody-reuse": 5,
+            "admission-reuse": 6,
+            "predictive-curiosity": 1
+          }
+        }
+      ],
+      "physicalSocial": {
+        "events": [
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 2940,
+            "at": 48.9999999999985,
+            "source": "object:729",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 18,
+              "scene": "valley",
+              "target": "object:729",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 48.899999999998506,
+              "event": 39,
+              "startedAt": 46.39999999999865,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired",
+              "t": 2784,
+              "endTick": 2934
+            },
+            "known": false,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 35,
+              "scene": "valley",
+              "target": "object:733",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 103.0666666666621,
+              "event": 75,
+              "startedAt": 100.56666666666224,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired",
+              "t": 6034,
+              "endTick": 6184
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 16,
+              "options": 62,
+              "selected": 3,
+              "first": {
+                "t": 3022,
+                "at": 50.36666666666509,
+                "actual": {
+                  "type": "inspect_object",
+                  "targetId": "object:733"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 4,
+                    "type": "contact",
+                    "target": "object:733",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 1.3378479136154056,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 5,
+                    "type": "contact",
+                    "target": "object:733",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 1.3798669409006834,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 5535,
+            "at": 92.24999999999605,
+            "source": "object:731",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 33,
+              "scene": "valley",
+              "target": "object:731",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 92.0333333333294,
+              "event": 71,
+              "startedAt": 89.68333333332953,
+              "paid": 2.3432964734781905,
+              "effect": "custody-acquired",
+              "t": 5381,
+              "endTick": 5522
+            },
+            "known": false,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 35,
+              "scene": "valley",
+              "target": "object:733",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 103.0666666666621,
+              "event": 75,
+              "startedAt": 100.56666666666224,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired",
+              "t": 6034,
+              "endTick": 6184
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 2,
+              "options": 7,
+              "selected": 1,
+              "first": {
+                "t": 5718,
+                "at": 95.29999999999588,
+                "actual": {
+                  "type": "pull",
+                  "targetId": "object:733"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 0,
+                    "type": "contact",
+                    "target": "object:733",
+                    "motor": "pull",
+                    "selected": true,
+                    "gap": 0,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 1,
+                    "type": "contact",
+                    "target": "object:732",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 0.32840670039877295,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 3,
+                    "type": "contact",
+                    "target": "object:732",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 0.6287202243693173,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 5,
+                    "type": "contact",
+                    "target": "object:733",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 1.1897640735842288,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 6,
+                    "type": "contact",
+                    "target": "object:733",
+                    "motor": "grasp",
+                    "selected": false,
+                    "gap": 1.5694356109015644,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 33765,
+            "at": 562.7499999998169,
+            "source": "object:737",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 160,
+              "scene": "valley",
+              "target": "object:737",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 562.599999999817,
+              "event": 423,
+              "startedAt": 560.2999999998191,
+              "paid": 2.2960720972127295,
+              "effect": "custody-acquired",
+              "t": 33618,
+              "endTick": 33756
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 170,
+              "scene": "valley",
+              "target": "object:735",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 563.0499999998166,
+              "event": 383,
+              "startedAt": 560.9499999998185,
+              "paid": 2.0923316705744948,
+              "effect": "custody-acquired",
+              "t": 33657,
+              "endTick": 33783
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 36075,
+            "at": 601.2499999997818,
+            "source": "object:753",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 175,
+              "scene": "valley",
+              "target": "object:753",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 601.0333333331154,
+              "event": 457,
+              "startedAt": 598.8166666664507,
+              "paid": 2.2084204982669324,
+              "effect": "custody-acquired",
+              "t": 35929,
+              "endTick": 36062
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 256,
+              "scene": "valley",
+              "target": "object:758",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 942.5499999994714,
+              "event": 667,
+              "startedAt": 940.4833333328066,
+              "paid": 2.0573469921767127,
+              "effect": "custody-acquired",
+              "t": 56429,
+              "endTick": 56553
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 645,
+            "at": 10.750000000000114,
+            "source": "object:236",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": null,
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 6,
+              "scene": "valley",
+              "target": "object:236",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 19.25000000000019,
+              "event": 15,
+              "startedAt": 14.350000000000293,
+              "paid": 4.890266205126607,
+              "effect": "material-detached",
+              "t": 861,
+              "endTick": 1155
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 1,
+              "options": 2,
+              "selected": 0,
+              "first": {
+                "t": 672,
+                "at": 11.200000000000136,
+                "actual": {
+                  "type": "grasp",
+                  "targetId": "object:236"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 6,
+                    "type": "approach",
+                    "target": "object:629",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.016362224390062,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 9,
+                    "type": "approach",
+                    "target": "object:627",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.76404059792056,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1155,
+            "at": 19.25000000000019,
+            "source": "object:236",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 6,
+              "scene": "valley",
+              "target": "object:236",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 19.25000000000019,
+              "event": 15,
+              "startedAt": 14.350000000000293,
+              "paid": 4.890266205126607,
+              "effect": "material-detached",
+              "t": 861,
+              "endTick": 1155
+            },
+            "known": false,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 8,
+              "scene": "valley",
+              "target": "object:627",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 27.349999999999728,
+              "event": 19,
+              "startedAt": 22.450000000000006,
+              "paid": 4.890266205126607,
+              "effect": "material-detached",
+              "t": 1347,
+              "endTick": 1641
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 1,
+              "options": 2,
+              "selected": 0,
+              "first": {
+                "t": 1347,
+                "at": 22.450000000000006,
+                "actual": {
+                  "type": "pull",
+                  "targetId": "object:627"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 5,
+                    "type": "approach",
+                    "target": "object:628",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 3.9373064243534435,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 7,
+                    "type": "approach",
+                    "target": "object:630",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.024353182562941,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1650,
+            "at": 27.49999999999972,
+            "source": "object:627",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 8,
+              "scene": "valley",
+              "target": "object:627",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 27.349999999999728,
+              "event": 19,
+              "startedAt": 22.450000000000006,
+              "paid": 4.890266205126607,
+              "effect": "material-detached",
+              "t": 1347,
+              "endTick": 1641
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 40,
+              "scene": "valley",
+              "target": "object:630",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 112.91666666666154,
+              "event": 86,
+              "startedAt": 108.11666666666181,
+              "paid": 4.785884190580909,
+              "effect": "material-detached",
+              "t": 6487,
+              "endTick": 6775
+            },
+            "firstOwnIsNewTarget": true,
+            "menuCandidates": {
+              "count": 18,
+              "options": 28,
+              "selected": 0,
+              "first": {
+                "t": 1957,
+                "at": 32.6166666666661,
+                "actual": {
+                  "type": "strike",
+                  "targetId": "object:236"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 6,
+                    "type": "approach",
+                    "target": "object:629",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.356955902335497,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 32760,
+            "at": 545.9999999998321,
+            "source": "object:740",
+            "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 149,
+              "scene": "valley",
+              "target": "object:740",
+              "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+              "motor": "pull",
+              "at": 545.7833333331656,
+              "event": 401,
+              "startedAt": 541.5833333331694,
+              "paid": 4.1846633411489895,
+              "effect": "material-detached",
+              "t": 32495,
+              "endTick": 32747
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 183,
+              "scene": "valley",
+              "target": "object:740",
+              "cue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+              "motor": "pull",
+              "at": 593.1499999997892,
+              "event": 413,
+              "startedAt": 588.949999999793,
+              "paid": 4.1846633411489895,
+              "effect": "material-detached",
+              "t": 35337,
+              "endTick": 35589
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          }
+        ],
+        "validated": 7,
+        "novel": 3,
+        "novelLaterOwn": 3,
+        "novelLaterNewTarget": 0,
+        "radialFull": 13,
+        "radialPrefix": 154,
+        "socialPredictions": 13,
+        "socialRegistered": 7,
+        "socialObserved": 1
+      },
+      "retained": {
+        "counts": {
+          "menus": 790,
+          "receipt:unchanged": 307,
+          "receipt:change": 44,
+          "receipt:no-proven-completed-contact": 56,
+          "observation:invalid-or-unrecognized-observation": 2,
+          "observation:already-firsthand-known": 2,
+          "receipt:ambiguous-observed-change": 14,
+          "receipt:changed-or-unusable-source": 16
+        },
+        "admissions": [
+          {
+            "t": 645,
+            "actor": "aster",
+            "ok": false,
+            "reason": "invalid-or-unrecognized-observation",
+            "validation": null
+          },
+          {
+            "t": 1155,
+            "actor": "mira",
+            "ok": false,
+            "reason": "invalid-or-unrecognized-observation",
+            "validation": null
+          },
+          {
+            "t": 1650,
+            "actor": "aster",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          },
+          {
+            "t": 32760,
+            "actor": "aster",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          }
+        ],
+        "results": []
+      },
+      "shadowTemporal": {
+        "seed": 74205,
+        "arm": "active",
+        "counts": {
+          "visible-pose": 32,
+          "witness": 101
+        },
+        "ownAccepted": {
+          "bodilyRelief": 54
+        },
+        "reports": []
+      },
+      "pose": {
+        "stats": {
+          "seed": 74205,
+          "arm": "on",
+          "seconds": 3600.0000000182276,
+          "oldObservations": 32,
+          "oldCalibrations": 65,
+          "oldMatches": 0,
+          "newCalibrations": 65,
+          "counts": {
+            "insufficient-own-contrast": 19,
+            "tentative-own-pose-match": 10,
+            "ambiguous-or-low-match": 3
+          },
+          "classified": 10,
+          "correct": 10,
+          "wrong": 0,
+          "uncertain": 0,
+          "bodyMatches": 7,
+          "bodyCorrect": 7,
+          "bodyWrong": 0,
+          "bodyUncertain": 0,
+          "bodySourceHypotheses": 2,
+          "sourceCorrect": 0,
+          "sourceWrong": 2,
+          "sourceUncertain": 0,
+          "correctSourceWithoutOwnBenefit": 0,
+          "coverageQualified": 1,
+          "coverageCorrect": 0,
+          "coverageWrong": 1,
+          "actualLive": false
+        },
+        "forecasts": [
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 19845,
+            "at": 330.75000000002785,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 21300,
+            "at": 355.0000000000058,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": {
+              "ground": {
+                "target": "object:742",
+                "sampledAt": 320.5666666667038,
+                "effect": "sustained",
+                "recognizedAt": 354.8666666666726,
+                "event": 233,
+                "ingestionId": "ingestion:18"
+              },
+              "correct": false,
+              "exactReceiptTick": null,
+              "observerClockOffset": -209.11666666670882,
+              "priorOwnBenefit": false,
+              "priorOwnAdverse": false,
+              "sampledPeerCoverage": {
+                "expected": 233,
+                "visible": 233,
+                "complete": true
+              }
+            },
+            "hypothesis": {
+              "reason": "tentative-visible-source",
+              "category": "bodilyRelief",
+              "low": 242.81416666672143,
+              "high": 301.2358333333676,
+              "sources": [
+                {
+                  "source": "object:731",
+                  "low": 270.0166666667259,
+                  "high": 270.0166666667259,
+                  "median": 270.0166666667259
+                },
+                {
+                  "source": "object:729",
+                  "low": 274.03333333336315,
+                  "high": 274.03333333336315,
+                  "median": 274.03333333336315
+                }
+              ],
+              "candidates": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "peer": "mira",
+                  "sourceTarget": "object:733",
+                  "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "identity": "witness:3",
+                  "at": 111.44999999999496
+                }
+              ],
+              "guaranteed": false
+            }
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 32760,
+            "at": 545.9999999998321,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 33060,
+            "at": 550.9999999998275,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": {
+              "ground": {
+                "target": "object:749",
+                "sampledAt": 516.6833333331921,
+                "effect": "sustained",
+                "recognizedAt": 550.9833333331609,
+                "event": 347,
+                "ingestionId": "ingestion:28"
+              },
+              "correct": false,
+              "exactReceiptTick": null,
+              "observerClockOffset": -152.0166666665284,
+              "priorOwnBenefit": false,
+              "priorOwnAdverse": false,
+              "sampledPeerCoverage": {
+                "expected": 1064,
+                "visible": 409,
+                "complete": false
+              }
+            },
+            "hypothesis": {
+              "reason": "tentative-visible-source",
+              "category": "bodilyRelief",
+              "low": 19.084166666637103,
+              "high": 285.2325000000502,
+              "sources": [
+                {
+                  "source": "object:742",
+                  "low": 34.299999999968804,
+                  "high": 102.86666666657311,
+                  "median": 34.29999999998053
+                },
+                {
+                  "source": "object:732",
+                  "low": 270.0166666667185,
+                  "high": 270.0166666667185,
+                  "median": 270.0166666667185
+                },
+                {
+                  "source": "object:747",
+                  "low": 34.299999999968804,
+                  "high": 34.299999999968804,
+                  "median": 34.299999999968804
+                },
+                {
+                  "source": "object:733",
+                  "low": 270.01666666665346,
+                  "high": 270.01666666665346,
+                  "median": 270.01666666665346
+                }
+              ],
+              "candidates": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "peer": "aster",
+                  "sourceTarget": "object:734",
+                  "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "identity": "witness:15",
+                  "at": 364.6666666666637
+                }
+              ],
+              "guaranteed": false
+            }
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 34080,
+            "at": 567.9999999998121,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 35010,
+            "at": 583.499999999798,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 35310,
+            "at": 588.4999999997934,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 35595,
+            "at": 593.2499999997891,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 36315,
+            "at": 605.2499999997782,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 36330,
+            "at": 605.499999999778,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          }
+        ]
+      },
+      "nourishment": {
+        "summary": {
+          "seed": 74205,
+          "seconds": 3600.0000000182276,
+          "verifiedSustainedChains": 34,
+          "rejections": {},
+          "paths": 3,
+          "distinctDiscoveredAndReused": 3,
+          "lateDistinct": 0
+        },
+        "paths": [
+          {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+            "distinctDiscoveredAndReused": 1,
+            "targets": [
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:740",
+                  "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 168,
+                  "acquiredAt": 238.48333333341526,
+                  "output": "object:742",
+                  "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                  "decisionAt": 239.13333333341578,
+                  "need": "understanding",
+                  "sampledAt": 242.23333333341824,
+                  "recognitionAt": 276.5333333334105,
+                  "recognizedEvent": 198,
+                  "secondEvent": 171,
+                  "ingestion": "ingestion:11",
+                  "portion": {
+                    "energyKcal": 42,
+                    "waterMl": 21,
+                    "massGrams": 30,
+                    "digestHours": 4,
+                    "toxicity": 0.025,
+                    "objectId": "object:742"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:740",
+                  "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 168,
+                  "acquiredAt": 238.48333333341526,
+                  "output": "object:742",
+                  "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                  "decisionAt": 279.71666666674093,
+                  "need": "food",
+                  "sampledAt": 282.76666666673816,
+                  "recognitionAt": 317.06666666670696,
+                  "recognizedEvent": 231,
+                  "secondEvent": 202,
+                  "ingestion": "ingestion:13",
+                  "portion": {
+                    "energyKcal": 42,
+                    "waterMl": 21,
+                    "massGrams": 30,
+                    "digestHours": 4,
+                    "toxicity": 0.025,
+                    "objectId": "object:742"
+                  }
+                },
+                "laterFoodCount": 3
+              }
+            ]
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+            "distinctDiscoveredAndReused": 1,
+            "targets": [
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:740",
+                  "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 282,
+                  "acquiredAt": 378.3666666666512,
+                  "output": "object:749",
+                  "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                  "decisionAt": 380.9499999999822,
+                  "need": "understanding",
+                  "sampledAt": 384.0499999999794,
+                  "recognitionAt": 418.3499999999482,
+                  "recognizedEvent": 320,
+                  "secondEvent": 286,
+                  "ingestion": "ingestion:13",
+                  "portion": {
+                    "energyKcal": 42,
+                    "waterMl": 21,
+                    "massGrams": 30,
+                    "digestHours": 4,
+                    "toxicity": 0.025,
+                    "objectId": "object:749"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:740",
+                  "sourceCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 282,
+                  "acquiredAt": 378.3666666666512,
+                  "output": "object:749",
+                  "cue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+                  "decisionAt": 420.366666666613,
+                  "need": "food",
+                  "sampledAt": 423.2999999999437,
+                  "recognitionAt": 457.5999999999125,
+                  "recognizedEvent": 341,
+                  "secondEvent": 323,
+                  "ingestion": "ingestion:18",
+                  "portion": {
+                    "energyKcal": 42,
+                    "waterMl": 21,
+                    "massGrams": 30,
+                    "digestHours": 4,
+                    "toxicity": 0.025,
+                    "objectId": "object:749"
+                  }
+                },
+                "laterFoodCount": 3
+              }
+            ]
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "distinctDiscoveredAndReused": 1,
+            "targets": [
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:746",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 299,
+                  "acquiredAt": 398.9166666666325,
+                  "output": "object:746",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 399.5833333332986,
+                  "need": "understanding",
+                  "sampledAt": 402.5666666666292,
+                  "recognitionAt": 448.04999999992117,
+                  "recognizedEvent": 338,
+                  "secondEvent": 301,
+                  "ingestion": "ingestion:15",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:746"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:746",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 299,
+                  "acquiredAt": 398.9166666666325,
+                  "output": "object:746",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 520.7666666665217,
+                  "need": "food",
+                  "sampledAt": 523.4833333331859,
+                  "recognitionAt": 568.9666666664779,
+                  "recognizedEvent": 392,
+                  "secondEvent": 351,
+                  "ingestion": "ingestion:30",
+                  "portion": {
+                    "energyKcal": 15.833333333333336,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:746"
+                  }
+                },
+                "laterFoodCount": 5
+              }
+            ]
+          }
+        ]
+      },
+      "noChange": {
+        "summary": {
+          "actualLive": true,
+          "seed": 74205,
+          "counts": {
+            "visible-no-change": 5,
+            "scope-or-no-complete-own-motion": 2,
+            "overlapping-own-action": 1,
+            "ambiguous-contact-envelope": 4,
+            "source-changed-or-not-visible": 1
+          },
+          "observations": 5,
+          "correct": 4,
+          "wrong": 0,
+          "uncertain": 1,
+          "newExactTarget": 3,
+          "newCueMotor": 0,
+          "matchingMenus": 0,
+          "supportedAlternativeMenus": 0
+        },
+        "records": [
+          {
+            "record": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "source": "object:729",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "begin": 2505,
+              "t": 2745,
+              "at": 45.749999999998685,
+              "ownMotionEvent": 29,
+              "ownMotionEnd": 2385,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": -960,
+                "y": -640
+              },
+              "visibleFrames": 17,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": null,
+            "priorOwnMatching": [],
+            "priorSameTarget": 0,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "mira",
+              "source": "object:730",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "begin": 4185,
+              "t": 4425,
+              "at": 73.7499999999971,
+              "ownMotionEvent": 50,
+              "ownMotionEnd": 3675,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": -960,
+                "y": -560
+              },
+              "visibleFrames": 17,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:730",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 61,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:733",
+                "event": 50,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 0,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "source": "object:735",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "begin": 7845,
+              "t": 8085,
+              "at": 134.74999999999937,
+              "ownMotionEvent": 15,
+              "ownMotionEnd": 1065,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": -960,
+                "y": -717.5
+              },
+              "visibleFrames": 17,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:735",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 100,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:730",
+                "event": 61,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:734",
+                "event": 71,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:732",
+                "event": 77,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 0,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "source": "object:735",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "begin": 8565,
+              "t": 8850,
+              "at": 147.50000000000952,
+              "ownMotionEvent": 11,
+              "ownMotionEnd": 645,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": -960,
+                "y": -717.5
+              },
+              "visibleFrames": 20,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:735",
+              "motor": "pull",
+              "effect": "observed-nondetachment",
+              "event": 110,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:731",
+                "event": 69,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:733",
+                "event": 73,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:732",
+                "event": 87,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 0,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "mira",
+              "source": "object:750",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "begin": 36855,
+              "t": 37020,
+              "at": 616.9999999997675,
+              "ownMotionEvent": 37,
+              "ownMotionEnd": 2745,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": -959.9973664415802,
+                "y": -722.6196380233853
+              },
+              "visibleFrames": 12,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:750",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 472,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:733",
+                "event": 50,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:735",
+                "event": 100,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:736",
+                "event": 104,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:737",
+                "event": 207,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:734",
+                "event": 211,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:736",
+                "event": 303,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:750",
+                "event": 371,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 1,
+            "menus": []
+          }
+        ]
+      }
+    },
+    {
+      "seed": 74206,
+      "seconds": 3600.0000000182276,
+      "pairedThermalIdentical": true,
+      "prefixFields": 44,
+      "thermalChecks": 132,
+      "actors": [
+        {
+          "actor": "aster",
+          "seconds": 3600.0000000182276,
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "depleted",
+            "stamina": "exhausted",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "decisions": 618,
+          "visibleFrames": 3383,
+          "totalFrames": 14400,
+          "certifiedContacts": 117,
+          "paidPositive": 52,
+          "distinctPositiveTargets": 29,
+          "certifiedHungerRelief": 56,
+          "storedObservationStats": {
+            "predicted": 20,
+            "registered": 11,
+            "observed": 3,
+            "contradictions": 0,
+            "frames": 14400,
+            "scopeRejected": 0,
+            "memory": {
+              "registered": 11,
+              "observed": 3,
+              "contradictions": 0,
+              "rejected:scope-or-ambiguous": 9,
+              "retired:target-remained-visible": 4,
+              "own-nonphysical-refusal": 3,
+              "retired:own-intervention": 1,
+              "retired:visibility-gap": 1,
+              "retired:unqualified-disappearance": 2,
+              "pending": 0
+            }
+          },
+          "crossTargetReuse": 31,
+          "firstThreeReuse": [
+            {
+              "prior": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 24,
+                "scene": "valley",
+                "target": "object:718",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 67.83333333333077,
+                "event": 54,
+                "startedAt": 65.33333333333091,
+                "paid": 2.499999999999996,
+                "effect": "custody-acquired",
+                "t": 3920,
+                "endTick": 4070
+              },
+              "actual": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 28,
+                "scene": "valley",
+                "target": "object:721",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 83.7166666666632,
+                "event": 62,
+                "startedAt": 81.26666666666334,
+                "paid": 2.4451331025633034,
+                "effect": "custody-acquired",
+                "t": 4876,
+                "endTick": 5023
+              }
+            },
+            {
+              "prior": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 7,
+                "scene": "valley",
+                "target": "object:530",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 18.283333333333577,
+                "event": 15,
+                "startedAt": 13.283333333333573,
+                "paid": 4.999999999999988,
+                "effect": "material-detached",
+                "t": 797,
+                "endTick": 1097
+              },
+              "actual": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 35,
+                "scene": "valley",
+                "target": "object:532",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 108.98333333332843,
+                "event": 77,
+                "startedAt": 104.2833333333287,
+                "paid": 4.686592946956381,
+                "effect": "material-detached",
+                "t": 6257,
+                "endTick": 6539
+              }
+            },
+            {
+              "prior": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 7,
+                "scene": "valley",
+                "target": "object:530",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 18.283333333333577,
+                "event": 15,
+                "startedAt": 13.283333333333573,
+                "paid": 4.999999999999988,
+                "effect": "material-detached",
+                "t": 797,
+                "endTick": 1097
+              },
+              "actual": {
+                "actor": "aster",
+                "session": "capture-1",
+                "epoch": 0,
+                "sequence": 49,
+                "scene": "valley",
+                "target": "object:531",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 154.1500000000148,
+                "event": 110,
+                "startedAt": 149.55000000001115,
+                "paid": 4.592144194425459,
+                "effect": "material-detached",
+                "t": 8973,
+                "endTick": 9249
+              }
+            }
+          ],
+          "proposalCounts": {
+            "detach-reuse": 6,
+            "predictive-curiosity": 1,
+            "custody-reuse": 3,
+            "admission-reuse": 8,
+            "acquisition": 2,
+            "continuation": 2,
+            "persistence": 1
+          }
+        },
+        {
+          "actor": "mira",
+          "seconds": 3600.0000000182276,
+          "body": {
+            "hunger": "faint with hunger",
+            "thirst": "quenched",
+            "thermal": "dangerously cold",
+            "energy": "depleted",
+            "stamina": "exhausted",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "urgent",
+            "activity": "walking",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "decisions": 606,
+          "visibleFrames": 3383,
+          "totalFrames": 14400,
+          "certifiedContacts": 96,
+          "paidPositive": 42,
+          "distinctPositiveTargets": 21,
+          "certifiedHungerRelief": 40,
+          "storedObservationStats": {
+            "predicted": 10,
+            "registered": 5,
+            "observed": 2,
+            "contradictions": 0,
+            "frames": 14400,
+            "scopeRejected": 0,
+            "memory": {
+              "registered": 5,
+              "observed": 2,
+              "contradictions": 0,
+              "retired:own-intervention": 1,
+              "own-nonphysical-refusal": 2,
+              "retired:expired": 1,
+              "rejected:scope-or-ambiguous": 5,
+              "retired:target-remained-visible": 1,
+              "pending": 0
+            }
+          },
+          "crossTargetReuse": 25,
+          "firstThreeReuse": [
+            {
+              "prior": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 7,
+                "scene": "valley",
+                "target": "object:532",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 18.283333333333577,
+                "event": 15,
+                "startedAt": 13.283333333333573,
+                "paid": 4.999999999999988,
+                "effect": "material-detached",
+                "t": 797,
+                "endTick": 1097
+              },
+              "actual": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 24,
+                "scene": "valley",
+                "target": "object:530",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 70.49999999999729,
+                "event": 53,
+                "startedAt": 65.69999999999756,
+                "paid": 4.785884190580909,
+                "effect": "material-detached",
+                "t": 3942,
+                "endTick": 4230
+              }
+            },
+            {
+              "prior": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 7,
+                "scene": "valley",
+                "target": "object:532",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 18.283333333333577,
+                "event": 15,
+                "startedAt": 13.283333333333573,
+                "paid": 4.999999999999988,
+                "effect": "material-detached",
+                "t": 797,
+                "endTick": 1097
+              },
+              "actual": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 37,
+                "scene": "valley",
+                "target": "object:530",
+                "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "pull",
+                "at": 100.94999999999555,
+                "event": 79,
+                "startedAt": 96.24999999999582,
+                "paid": 4.686592946956381,
+                "effect": "material-detached",
+                "t": 5775,
+                "endTick": 6057
+              }
+            },
+            {
+              "prior": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 22,
+                "scene": "valley",
+                "target": "object:719",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 62.73333333333105,
+                "event": 49,
+                "startedAt": 60.233333333331196,
+                "paid": 2.499999999999996,
+                "effect": "custody-acquired",
+                "t": 3614,
+                "endTick": 3764
+              },
+              "actual": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "sequence": 50,
+                "scene": "valley",
+                "target": "object:724",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "motor": "grasp",
+                "at": 127.58333333332737,
+                "event": 107,
+                "startedAt": 125.13333333332751,
+                "paid": 2.4451331025633034,
+                "effect": "custody-acquired",
+                "t": 7508,
+                "endTick": 7655
+              }
+            }
+          ],
+          "proposalCounts": {
+            "detach-reuse": 3,
+            "custody-reuse": 5,
+            "predictive-curiosity": 2,
+            "admission-reuse": 8,
+            "attention": 1,
+            "persistence": 1
+          }
+        }
+      ],
+      "physicalSocial": {
+        "events": [
+          {
+            "kind": "custody",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 3765,
+            "at": 62.74999999999772,
+            "source": "object:719",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 22,
+              "scene": "valley",
+              "target": "object:719",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 62.73333333333105,
+              "event": 49,
+              "startedAt": 60.233333333331196,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired",
+              "t": 3614,
+              "endTick": 3764
+            },
+            "known": false,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 24,
+              "scene": "valley",
+              "target": "object:718",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 67.83333333333077,
+              "event": 54,
+              "startedAt": 65.33333333333091,
+              "paid": 2.499999999999996,
+              "effect": "custody-acquired",
+              "t": 3920,
+              "endTick": 4070
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 1,
+              "options": 3,
+              "selected": 0,
+              "first": {
+                "t": 3920,
+                "at": 65.33333333333091,
+                "actual": {
+                  "type": "grasp",
+                  "targetId": "object:718"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 7,
+                    "type": "contact",
+                    "target": "object:721",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 0.6342734917998314,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 17,
+                    "type": "contact",
+                    "target": "object:721",
+                    "motor": "grasp",
+                    "selected": false,
+                    "gap": 1.4712261906825006,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 21,
+                    "type": "contact",
+                    "target": "object:721",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 1.9431658168323338,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 7665,
+            "at": 127.74999999999403,
+            "source": "object:724",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 50,
+              "scene": "valley",
+              "target": "object:724",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 127.58333333332737,
+              "event": 107,
+              "startedAt": 125.13333333332751,
+              "paid": 2.4451331025633034,
+              "effect": "custody-acquired",
+              "t": 7508,
+              "endTick": 7655
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 56,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 173.5833333333636,
+              "event": 125,
+              "startedAt": 171.1833333333617,
+              "paid": 2.3929420952904543,
+              "effect": "custody-acquired",
+              "t": 10271,
+              "endTick": 10415
+            },
+            "firstOwnIsNewTarget": true,
+            "menuCandidates": {
+              "count": 7,
+              "options": 15,
+              "selected": 2,
+              "first": {
+                "t": 8436,
+                "at": 140.60000000000403,
+                "actual": {
+                  "type": "catch",
+                  "targetId": "object:531"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 2,
+                    "type": "contact",
+                    "target": "object:720",
+                    "motor": "grasp",
+                    "selected": false,
+                    "gap": 0.08938600635156035,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 3,
+                    "type": "contact",
+                    "target": "object:720",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 0.1811448447406292,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 7,
+                    "type": "contact",
+                    "target": "object:720",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 1.0616144095547497,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 20805,
+            "at": 346.7500000000133,
+            "source": "object:725",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 118,
+              "scene": "valley",
+              "target": "object:725",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 346.7500000000133,
+              "event": 272,
+              "startedAt": 344.4833333333487,
+              "paid": 2.2511508809553304,
+              "effect": "custody-acquired",
+              "t": 20669,
+              "endTick": 20805
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 261,
+              "scene": "valley",
+              "target": "object:742",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 903.3833333328404,
+              "event": 674,
+              "startedAt": 901.249999999509,
+              "paid": 2.1291100517900943,
+              "effect": "custody-acquired",
+              "t": 54075,
+              "endTick": 54203
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 21180,
+            "at": 353.0000000000076,
+            "source": "object:718",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 120,
+              "scene": "valley",
+              "target": "object:718",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 352.9000000000077,
+              "event": 281,
+              "startedAt": 350.68333333334306,
+              "paid": 2.2084204982669324,
+              "effect": "custody-acquired",
+              "t": 21041,
+              "endTick": 21174
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 261,
+              "scene": "valley",
+              "target": "object:742",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 903.3833333328404,
+              "event": 674,
+              "startedAt": 901.249999999509,
+              "paid": 2.1291100517900943,
+              "effect": "custody-acquired",
+              "t": 54075,
+              "endTick": 54203
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 21795,
+            "at": 363.2499999999983,
+            "source": "object:727",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 124,
+              "scene": "valley",
+              "target": "object:727",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 363.1166666666651,
+              "event": 293,
+              "startedAt": 360.93333333333374,
+              "paid": 2.1677741009335527,
+              "effect": "custody-acquired",
+              "t": 21656,
+              "endTick": 21787
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 261,
+              "scene": "valley",
+              "target": "object:742",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 903.3833333328404,
+              "event": 674,
+              "startedAt": 901.249999999509,
+              "paid": 2.1291100517900943,
+              "effect": "custody-acquired",
+              "t": 54075,
+              "endTick": 54203
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 63645,
+            "at": 1060.749999999364,
+            "source": "object:749",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 293,
+              "scene": "valley",
+              "target": "object:749",
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "motor": "grasp",
+              "at": 1060.5833333326975,
+              "event": 750,
+              "startedAt": 1058.549999999366,
+              "paid": 2.0240685366780475,
+              "effect": "custody-acquired",
+              "t": 63513,
+              "endTick": 63635
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 297,
+              "scene": "valley",
+              "target": "object:750",
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "motor": "grasp",
+              "at": 1071.2833333326878,
+              "event": 774,
+              "startedAt": 1069.4499999993561,
+              "paid": 1.832390867208174,
+              "effect": "custody-acquired",
+              "t": 64167,
+              "endTick": 64277
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 64290,
+            "at": 1071.4999999993543,
+            "source": "object:750",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 297,
+              "scene": "valley",
+              "target": "object:750",
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "motor": "grasp",
+              "at": 1071.2833333326878,
+              "event": 774,
+              "startedAt": 1069.4499999993561,
+              "paid": 1.832390867208174,
+              "effect": "custody-acquired",
+              "t": 64167,
+              "endTick": 64277
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 361,
+              "scene": "valley",
+              "target": "object:759",
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "motor": "grasp",
+              "at": 1286.8333333324917,
+              "event": 899,
+              "startedAt": 1284.9499999991601,
+              "paid": 1.8804950846318744,
+              "effect": "custody-acquired",
+              "t": 77097,
+              "endTick": 77210
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 6,
+              "options": 14,
+              "selected": 2,
+              "first": {
+                "t": 64313,
+                "at": 1071.8833333326872,
+                "actual": {
+                  "type": "inspect_object",
+                  "targetId": "object:753"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 6,
+                    "type": "contact",
+                    "target": "object:752",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 0.33568241726607084,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 17,
+                    "type": "contact",
+                    "target": "object:752",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 1.875140268355608,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 64980,
+            "at": 1082.9999999993438,
+            "source": "object:744",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 302,
+              "scene": "valley",
+              "target": "object:744",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 1082.9833333326771,
+              "event": 785,
+              "startedAt": 1081.1666666660121,
+              "paid": 1.8100836513863139,
+              "effect": "custody-acquired",
+              "t": 64870,
+              "endTick": 64979
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 334,
+              "scene": "valley",
+              "target": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 1152.333333332614,
+              "event": 839,
+              "startedAt": 1150.333333332616,
+              "paid": 1.99241309060578,
+              "effect": "custody-acquired",
+              "t": 69020,
+              "endTick": 69140
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 14,
+              "options": 27,
+              "selected": 2,
+              "first": {
+                "t": 65044,
+                "at": 1084.0666666660095,
+                "actual": {
+                  "type": "strike",
+                  "targetId": "object:752"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 3,
+                    "type": "contact",
+                    "target": "object:753",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 0.5162702761590481,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 4,
+                    "type": "contact",
+                    "target": "object:753",
+                    "motor": "strike",
+                    "selected": false,
+                    "gap": 0.9166148668155074,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "custody",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 75360,
+            "at": 1255.9999999991865,
+            "source": "object:755",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 348,
+              "scene": "valley",
+              "target": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 1255.88333333252,
+              "event": 872,
+              "startedAt": 1253.9333333325217,
+              "paid": 1.9336584667653358,
+              "effect": "custody-acquired",
+              "t": 75236,
+              "endTick": 75353
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 452,
+              "scene": "valley",
+              "target": "object:764",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "grasp",
+              "at": 1688.36666666546,
+              "event": 1166,
+              "startedAt": 1686.6499999987948,
+              "paid": 1.7138434884012275,
+              "effect": "custody-acquired",
+              "t": 101199,
+              "endTick": 101302
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1110,
+            "at": 18.50000000000023,
+            "source": "object:530",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 7,
+              "scene": "valley",
+              "target": "object:530",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 18.283333333333577,
+              "event": 15,
+              "startedAt": 13.283333333333573,
+              "paid": 4.999999999999988,
+              "effect": "material-detached",
+              "t": 797,
+              "endTick": 1097
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 11,
+              "scene": "valley",
+              "target": "object:532",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 32.549999999999436,
+              "event": 23,
+              "startedAt": 27.64999999999971,
+              "paid": 4.890266205126607,
+              "effect": "material-detached",
+              "t": 1659,
+              "endTick": 1953
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 3,
+              "options": 7,
+              "selected": 0,
+              "first": {
+                "t": 1137,
+                "at": 18.950000000000205,
+                "actual": {
+                  "type": "grasp",
+                  "targetId": "object:536"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 13,
+                    "type": "approach",
+                    "target": "object:531",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.063260839176367,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 15,
+                    "type": "approach",
+                    "target": "object:529",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.942549576827955,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 1965,
+            "at": 32.749999999999424,
+            "source": "object:530",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 11,
+              "scene": "valley",
+              "target": "object:530",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 32.549999999999436,
+              "event": 23,
+              "startedAt": 27.64999999999971,
+              "paid": 4.890266205126607,
+              "effect": "material-detached",
+              "t": 1659,
+              "endTick": 1953
+            },
+            "known": true,
+            "exactPrior": false,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 24,
+              "scene": "valley",
+              "target": "object:530",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 70.49999999999729,
+              "event": 53,
+              "startedAt": 65.69999999999756,
+              "paid": 4.785884190580909,
+              "effect": "material-detached",
+              "t": 3942,
+              "endTick": 4230
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 11,
+              "options": 25,
+              "selected": 0,
+              "first": {
+                "t": 1993,
+                "at": 33.216666666666065,
+                "actual": {
+                  "type": "inspect_object",
+                  "targetId": "object:721"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 16,
+                    "type": "approach",
+                    "target": "object:531",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.971279684309851,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 17,
+                    "type": "approach",
+                    "target": "object:533",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 5.318790769606093,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 4230,
+            "at": 70.49999999999729,
+            "source": "object:530",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 24,
+              "scene": "valley",
+              "target": "object:530",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 70.49999999999729,
+              "event": 53,
+              "startedAt": 65.69999999999756,
+              "paid": 4.785884190580909,
+              "effect": "material-detached",
+              "t": 3942,
+              "endTick": 4230
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 35,
+              "scene": "valley",
+              "target": "object:532",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 108.98333333332843,
+              "event": 77,
+              "startedAt": 104.2833333333287,
+              "paid": 4.686592946956381,
+              "effect": "material-detached",
+              "t": 6257,
+              "endTick": 6539
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 9,
+              "options": 30,
+              "selected": 1,
+              "first": {
+                "t": 4360,
+                "at": 72.66666666666383,
+                "actual": {
+                  "type": "strike",
+                  "targetId": "object:532"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 0,
+                    "type": "contact",
+                    "target": "object:532",
+                    "motor": "strike",
+                    "selected": true,
+                    "gap": 0,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 5,
+                    "type": "contact",
+                    "target": "object:532",
+                    "motor": "pull",
+                    "selected": false,
+                    "gap": 0.43172065494582057,
+                    "sameMotor": true
+                  },
+                  {
+                    "index": 7,
+                    "type": "contact",
+                    "target": "object:532",
+                    "motor": "grasp",
+                    "selected": false,
+                    "gap": 0.7689558612182736,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 14,
+                    "type": "approach",
+                    "target": "object:533",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.044522201678616,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 16,
+                    "type": "approach",
+                    "target": "object:529",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.392376419733796,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 17,
+                    "type": "approach",
+                    "target": "object:531",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.618123790360115,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 6060,
+            "at": 100.99999999999555,
+            "source": "object:530",
+            "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 37,
+              "scene": "valley",
+              "target": "object:530",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 100.94999999999555,
+              "event": 79,
+              "startedAt": 96.24999999999582,
+              "paid": 4.686592946956381,
+              "effect": "material-detached",
+              "t": 5775,
+              "endTick": 6057
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 35,
+              "scene": "valley",
+              "target": "object:532",
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "at": 108.98333333332843,
+              "event": 77,
+              "startedAt": 104.2833333333287,
+              "paid": 4.686592946956381,
+              "effect": "material-detached",
+              "t": 6257,
+              "endTick": 6539
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 1,
+              "options": 3,
+              "selected": 0,
+              "first": {
+                "t": 6073,
+                "at": 101.2166666666622,
+                "actual": {
+                  "type": "grasp",
+                  "targetId": "object:532"
+                },
+                "protected": false,
+                "options": [
+                  {
+                    "index": 8,
+                    "type": "approach",
+                    "target": "object:529",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.3511473025377425,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 9,
+                    "type": "approach",
+                    "target": "object:531",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.4520996572627345,
+                    "sameMotor": false
+                  },
+                  {
+                    "index": 11,
+                    "type": "approach",
+                    "target": "object:533",
+                    "motor": "move",
+                    "selected": false,
+                    "gap": 4.957286561409843,
+                    "sameMotor": false
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 63030,
+            "at": 1050.4999999993734,
+            "source": "object:262",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 288,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 1050.2999999993735,
+              "event": 740,
+              "startedAt": 1046.0333333327108,
+              "paid": 4.2582201035801885,
+              "effect": "material-detached",
+              "t": 62762,
+              "endTick": 63018
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 325,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 1123.5666666659736,
+              "event": 843,
+              "startedAt": 1119.7499999993104,
+              "paid": 3.812824743667283,
+              "effect": "material-detached",
+              "t": 67185,
+              "endTick": 67414
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 68190,
+            "at": 1136.4999999992951,
+            "source": "object:262",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 328,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 1136.4999999992951,
+              "event": 827,
+              "startedAt": 1132.4499999992988,
+              "paid": 4.048137073356095,
+              "effect": "material-detached",
+              "t": 67947,
+              "endTick": 68190
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 361,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 1276.8499999991675,
+              "event": 936,
+              "startedAt": 1273.0833333325043,
+              "paid": 3.760990169263749,
+              "effect": "material-detached",
+              "t": 76385,
+              "endTick": 76611
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 77490,
+            "at": 1291.4999999991542,
+            "source": "object:262",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "truth": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "sequence": 362,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 1291.4999999991542,
+              "event": 901,
+              "startedAt": 1287.4999999991578,
+              "paid": 3.98482618121156,
+              "effect": "material-detached",
+              "t": 77250,
+              "endTick": 77490
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": null,
+            "motorConfirmed": null,
+            "firstOwn": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 398,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 1440.0333333323524,
+              "event": 1031,
+              "startedAt": 1436.3166666656891,
+              "paid": 3.711683596884635,
+              "effect": "material-detached",
+              "t": 86179,
+              "endTick": 86402
+            },
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "mira",
+            "peer": "aster",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 184350,
+            "at": 3072.500000011511,
+            "source": "object:262",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "truth": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "sequence": 497,
+              "scene": "valley",
+              "target": "object:262",
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "motor": "pull",
+              "at": 3072.483333344844,
+              "event": 1342,
+              "startedAt": 3068.933333344799,
+              "paid": 3.5373599355000995,
+              "effect": "material-detached",
+              "t": 184136,
+              "endTick": 184349
+            },
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": "pull",
+            "motorConfirmed": true,
+            "firstOwn": null,
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          },
+          {
+            "kind": "detachment",
+            "observer": "aster",
+            "peer": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "t": 190860,
+            "at": 3181.0000000128925,
+            "source": "object:262",
+            "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+            "truth": null,
+            "known": true,
+            "exactPrior": true,
+            "matchMotor": "pull",
+            "motorConfirmed": null,
+            "firstOwn": null,
+            "firstOwnIsNewTarget": false,
+            "menuCandidates": {
+              "count": 0,
+              "options": 0,
+              "selected": 0,
+              "first": null
+            }
+          }
+        ],
+        "validated": 17,
+        "novel": 1,
+        "novelLaterOwn": 1,
+        "novelLaterNewTarget": 0,
+        "radialFull": 35,
+        "radialPrefix": 328,
+        "socialPredictions": 30,
+        "socialRegistered": 16,
+        "socialObserved": 5
+      },
+      "retained": {
+        "counts": {
+          "menus": 838,
+          "receipt:unchanged": 274,
+          "receipt:change": 50,
+          "observation:invalid-or-unrecognized-observation": 3,
+          "observation:already-firsthand-known": 6,
+          "receipt:ambiguous-observed-change": 11,
+          "receipt:no-proven-completed-contact": 54,
+          "receipt:changed-or-unusable-source": 5
+        },
+        "admissions": [
+          {
+            "t": 1110,
+            "actor": "mira",
+            "ok": false,
+            "reason": "invalid-or-unrecognized-observation",
+            "validation": null
+          },
+          {
+            "t": 1965,
+            "actor": "mira",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          },
+          {
+            "t": 4230,
+            "actor": "aster",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          },
+          {
+            "t": 6060,
+            "actor": "aster",
+            "ok": false,
+            "reason": "invalid-or-unrecognized-observation",
+            "validation": null
+          },
+          {
+            "t": 63030,
+            "actor": "aster",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          },
+          {
+            "t": 68190,
+            "actor": "aster",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          },
+          {
+            "t": 77490,
+            "actor": "aster",
+            "ok": false,
+            "reason": "invalid-or-unrecognized-observation",
+            "validation": null
+          },
+          {
+            "t": 184350,
+            "actor": "mira",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          },
+          {
+            "t": 190860,
+            "actor": "aster",
+            "ok": false,
+            "reason": "already-firsthand-known",
+            "validation": null
+          }
+        ],
+        "results": []
+      },
+      "shadowTemporal": {
+        "seed": 74206,
+        "arm": "active",
+        "counts": {
+          "visible-pose": 50,
+          "witness": 87
+        },
+        "ownAccepted": {
+          "bodilyRelief": 91
+        },
+        "reports": []
+      },
+      "pose": {
+        "stats": {
+          "seed": 74206,
+          "arm": "on",
+          "seconds": 3600.0000000182276,
+          "oldObservations": 50,
+          "oldCalibrations": 89,
+          "oldMatches": 0,
+          "newCalibrations": 89,
+          "counts": {
+            "insufficient-own-contrast": 12,
+            "ambiguous-or-low-match": 9,
+            "tentative-own-pose-match": 29
+          },
+          "classified": 29,
+          "correct": 29,
+          "wrong": 0,
+          "uncertain": 0,
+          "bodyMatches": 18,
+          "bodyCorrect": 18,
+          "bodyWrong": 0,
+          "bodyUncertain": 0,
+          "bodySourceHypotheses": 4,
+          "sourceCorrect": 3,
+          "sourceWrong": 1,
+          "sourceUncertain": 0,
+          "correctSourceWithoutOwnBenefit": 1,
+          "coverageQualified": 2,
+          "coverageCorrect": 2,
+          "coverageWrong": 0,
+          "actualLive": false
+        },
+        "forecasts": [
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 17430,
+            "at": 290.50000000006446,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": {
+              "ground": {
+                "target": "object:726",
+                "sampledAt": 244.850000000087,
+                "effect": "sustained",
+                "recognizedAt": 290.33333333339795,
+                "event": 201,
+                "ingestionId": "ingestion:11"
+              },
+              "correct": true,
+              "exactReceiptTick": 14691,
+              "observerClockOffset": 0,
+              "priorOwnBenefit": true,
+              "priorOwnAdverse": false,
+              "sampledPeerCoverage": {
+                "expected": 37,
+                "visible": 37,
+                "complete": true
+              }
+            },
+            "hypothesis": {
+              "reason": "tentative-visible-source",
+              "category": "bodilyRelief",
+              "low": 40.93499999999573,
+              "high": 50.031666666704545,
+              "sources": [
+                {
+                  "source": "object:722",
+                  "low": 45.48333333333075,
+                  "high": 45.48333333333075,
+                  "median": 45.48333333333075
+                },
+                {
+                  "source": "object:729",
+                  "low": 45.48333333336953,
+                  "high": 45.48333333336953,
+                  "median": 45.48333333336953
+                }
+              ],
+              "candidates": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "peer": "mira",
+                  "sourceTarget": "object:726",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "identity": "witness:5",
+                  "at": 244.850000000087
+                }
+              ],
+              "guaranteed": false
+            }
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 19320,
+            "at": 322.0000000000358,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 20460,
+            "at": 341.00000000001853,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": {
+              "ground": {
+                "target": "object:726",
+                "sampledAt": 295.35000000006005,
+                "effect": "sustained",
+                "recognizedAt": 340.833333333352,
+                "event": 236,
+                "ingestionId": "ingestion:20"
+              },
+              "correct": true,
+              "exactReceiptTick": 17721,
+              "observerClockOffset": 0,
+              "priorOwnBenefit": true,
+              "priorOwnAdverse": false,
+              "sampledPeerCoverage": {
+                "expected": 37,
+                "visible": 37,
+                "complete": true
+              }
+            },
+            "hypothesis": {
+              "reason": "tentative-visible-source",
+              "category": "bodilyRelief",
+              "low": 40.93499999999573,
+              "high": 50.031666666704545,
+              "sources": [
+                {
+                  "source": "object:722",
+                  "low": 45.48333333333075,
+                  "high": 45.48333333333075,
+                  "median": 45.48333333333075
+                },
+                {
+                  "source": "object:729",
+                  "low": 45.48333333336953,
+                  "high": 45.48333333336953,
+                  "median": 45.48333333336953
+                }
+              ],
+              "candidates": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "peer": "mira",
+                  "sourceTarget": "object:726",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "identity": "witness:8",
+                  "at": 295.35000000006005
+                }
+              ],
+              "guaranteed": false
+            }
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 21045,
+            "at": 350.75000000000966,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 21240,
+            "at": 354.0000000000067,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 21600,
+            "at": 360.00000000000125,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 22980,
+            "at": 382.99999999998033,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 62100,
+            "at": 1034.9999999993875,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 62250,
+            "at": 1037.4999999993852,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 62730,
+            "at": 1045.499999999378,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 63030,
+            "at": 1050.4999999993734,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 65955,
+            "at": 1099.249999999329,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 66900,
+            "at": 1114.9999999993147,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": {
+              "ground": {
+                "target": "object:742",
+                "sampledAt": 844.7499999995604,
+                "effect": "water relief",
+                "recognizedAt": 1114.7666666659816,
+                "event": 615,
+                "ingestionId": "ingestion:85"
+              },
+              "correct": false,
+              "exactReceiptTick": null,
+              "observerClockOffset": 247.499999999775,
+              "priorOwnBenefit": false,
+              "priorOwnAdverse": false,
+              "sampledPeerCoverage": {
+                "expected": 1056,
+                "visible": 263,
+                "complete": false
+              }
+            },
+            "hypothesis": {
+              "reason": "tentative-visible-source",
+              "category": "bodilyRelief",
+              "low": 21.560833333313724,
+              "high": 285.6058333330736,
+              "sources": [
+                {
+                  "source": "object:722",
+                  "low": 45.48333333333075,
+                  "high": 45.48333333333075,
+                  "median": 45.48333333333075
+                },
+                {
+                  "source": "object:729",
+                  "low": 45.48333333336953,
+                  "high": 45.48333333336953,
+                  "median": 45.48333333336953
+                },
+                {
+                  "source": "object:718",
+                  "low": 270.0166666666797,
+                  "high": 270.0166666666797,
+                  "median": 270.0166666666797
+                },
+                {
+                  "source": "object:720",
+                  "low": 270.01666666667177,
+                  "high": 270.01666666667177,
+                  "median": 270.01666666667177
+                },
+                {
+                  "source": "object:725",
+                  "low": 270.01666666665216,
+                  "high": 270.01666666665216,
+                  "median": 270.01666666665216
+                },
+                {
+                  "source": "object:734",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:735",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:738",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:739",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:736",
+                  "low": 270.0166666664211,
+                  "high": 270.0166666664211,
+                  "median": 270.0166666664211
+                },
+                {
+                  "source": "object:737",
+                  "low": 270.0166666664211,
+                  "high": 270.0166666664211,
+                  "median": 270.0166666664211
+                },
+                {
+                  "source": "object:745",
+                  "low": 45.48333333329197,
+                  "high": 45.48333333329208,
+                  "median": 45.48333333329208
+                },
+                {
+                  "source": "object:746",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981917,
+                  "median": 116.05833333322784
+                },
+                {
+                  "source": "object:743",
+                  "low": 45.48333333329197,
+                  "high": 45.48333333329208,
+                  "median": 45.48333333329197
+                },
+                {
+                  "source": "object:740",
+                  "low": 273.9999999997508,
+                  "high": 273.9999999997508,
+                  "median": 273.9999999997508
+                },
+                {
+                  "source": "object:751",
+                  "low": 33.1666666666365,
+                  "high": 33.1666666666365,
+                  "median": 33.1666666666365
+                }
+              ],
+              "candidates": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "peer": "mira",
+                  "sourceTarget": "object:753",
+                  "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "identity": "witness:28",
+                  "at": 1092.2499999993354
+                }
+              ],
+              "guaranteed": false
+            }
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 67425,
+            "at": 1123.7499999993067,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 67755,
+            "at": 1129.2499999993017,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 68190,
+            "at": 1136.4999999992951,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 70365,
+            "at": 1172.7499999992622,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 76380,
+            "at": 1272.999999999171,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 76620,
+            "at": 1276.9999999991674,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 77490,
+            "at": 1291.4999999991542,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 78765,
+            "at": 1312.7499999991348,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 79650,
+            "at": 1327.4999999991214,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 80625,
+            "at": 1343.7499999991066,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "aster",
+            "peer": "mira",
+            "t": 95640,
+            "at": 1593.999999998879,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": {
+              "ground": {
+                "target": "object:761",
+                "sampledAt": 1323.8666666657914,
+                "effect": "water relief",
+                "recognizedAt": 1593.8833333322125,
+                "event": 927,
+                "ingestionId": "ingestion:113"
+              },
+              "correct": true,
+              "exactReceiptTick": 79432,
+              "observerClockOffset": -0.01666666666665151,
+              "priorOwnBenefit": false,
+              "priorOwnAdverse": false,
+              "sampledPeerCoverage": {
+                "expected": 1056,
+                "visible": 265,
+                "complete": false
+              }
+            },
+            "hypothesis": {
+              "reason": "tentative-visible-source",
+              "category": "bodilyRelief",
+              "low": 21.560833333313724,
+              "high": 285.6058333330736,
+              "sources": [
+                {
+                  "source": "object:722",
+                  "low": 45.48333333333075,
+                  "high": 45.48333333333075,
+                  "median": 45.48333333333075
+                },
+                {
+                  "source": "object:729",
+                  "low": 45.48333333336953,
+                  "high": 45.48333333336953,
+                  "median": 45.48333333336953
+                },
+                {
+                  "source": "object:718",
+                  "low": 270.0166666666797,
+                  "high": 270.0166666666797,
+                  "median": 270.0166666666797
+                },
+                {
+                  "source": "object:720",
+                  "low": 270.01666666667177,
+                  "high": 270.01666666667177,
+                  "median": 270.01666666667177
+                },
+                {
+                  "source": "object:725",
+                  "low": 270.01666666665216,
+                  "high": 270.01666666665216,
+                  "median": 270.01666666665216
+                },
+                {
+                  "source": "object:734",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:735",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:738",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:739",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:736",
+                  "low": 270.0166666664211,
+                  "high": 270.0166666664211,
+                  "median": 270.0166666664211
+                },
+                {
+                  "source": "object:737",
+                  "low": 270.0166666664211,
+                  "high": 270.0166666664211,
+                  "median": 270.0166666664211
+                },
+                {
+                  "source": "object:745",
+                  "low": 45.48333333329197,
+                  "high": 45.48333333329208,
+                  "median": 45.48333333329208
+                },
+                {
+                  "source": "object:746",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981917,
+                  "median": 116.05833333322784
+                },
+                {
+                  "source": "object:743",
+                  "low": 45.48333333329197,
+                  "high": 45.48333333329208,
+                  "median": 45.48333333329197
+                },
+                {
+                  "source": "object:740",
+                  "low": 273.9999999997508,
+                  "high": 273.9999999997508,
+                  "median": 273.9999999997508
+                },
+                {
+                  "source": "object:751",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:744",
+                  "low": 270.0166666664212,
+                  "high": 270.0166666664212,
+                  "median": 270.0166666664212
+                },
+                {
+                  "source": "object:754",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:756",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:758",
+                  "low": 33.1666666666365,
+                  "high": 198.94999999981906,
+                  "median": 116.05833333322778
+                },
+                {
+                  "source": "object:762",
+                  "low": 33.1666666666365,
+                  "high": 33.1666666666365,
+                  "median": 33.1666666666365
+                }
+              ],
+              "candidates": [
+                {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "peer": "mira",
+                  "sourceTarget": "object:761",
+                  "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "identity": "witness:38",
+                  "at": 1323.8499999991247
+                }
+              ],
+              "guaranteed": false
+            }
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 179625,
+            "at": 2993.7500000105083,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 184350,
+            "at": 3072.500000011511,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 190650,
+            "at": 3177.500000012848,
+            "category": "predictionSurprise",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 192390,
+            "at": 3206.5000000132172,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          },
+          {
+            "actor": "mira",
+            "peer": "aster",
+            "t": 192840,
+            "at": 3214.0000000133127,
+            "category": "bodilyRelief",
+            "categoryCorrect": true,
+            "sourceValidation": null
+          }
+        ]
+      },
+      "nourishment": {
+        "summary": {
+          "seed": 74206,
+          "seconds": 3600.0000000182276,
+          "verifiedSustainedChains": 74,
+          "rejections": {},
+          "paths": 4,
+          "distinctDiscoveredAndReused": 13,
+          "lateDistinct": 0
+        },
+        "paths": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "distinctDiscoveredAndReused": 2,
+            "targets": [
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:745",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 593,
+                  "acquiredAt": 819.3166666662502,
+                  "output": "object:745",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 819.9833333329162,
+                  "need": "understanding",
+                  "sampledAt": 822.2166666662475,
+                  "recognitionAt": 867.6999999995395,
+                  "recognizedEvent": 642,
+                  "secondEvent": 595,
+                  "ingestion": "ingestion:77",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:745"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:745",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 593,
+                  "acquiredAt": 819.3166666662502,
+                  "output": "object:745",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 868.8833333328718,
+                  "need": "food",
+                  "sampledAt": 871.0833333328698,
+                  "recognitionAt": 916.5666666661617,
+                  "recognizedEvent": 683,
+                  "secondEvent": 645,
+                  "ingestion": "ingestion:86",
+                  "portion": {
+                    "energyKcal": 15.833333333333336,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:745"
+                  }
+                },
+                "laterFoodCount": 5
+              },
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:743",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 659,
+                  "acquiredAt": 885.3333333328568,
+                  "output": "object:743",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 889.5166666661863,
+                  "need": "understanding",
+                  "sampledAt": 891.683333332851,
+                  "recognitionAt": 937.166666666143,
+                  "recognizedEvent": 687,
+                  "secondEvent": 667,
+                  "ingestion": "ingestion:92",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:743"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:743",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 659,
+                  "acquiredAt": 885.3333333328568,
+                  "output": "object:743",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 1001.0666666660849,
+                  "need": "food",
+                  "sampledAt": 1003.166666666083,
+                  "recognitionAt": 1048.649999999375,
+                  "recognizedEvent": 752,
+                  "secondEvent": 703,
+                  "ingestion": "ingestion:106",
+                  "portion": {
+                    "energyKcal": 15.833333333333336,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:743"
+                  }
+                },
+                "laterFoodCount": 5
+              }
+            ]
+          },
+          {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "cue": "[\"round\",\"red-green\",\"smooth\"]",
+            "distinctDiscoveredAndReused": 4,
+            "targets": [
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:534",
+                  "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 125,
+                  "acquiredAt": 159.93333333335275,
+                  "output": "object:728",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 162.7166666666883,
+                  "need": "understanding",
+                  "sampledAt": 166.00000000002424,
+                  "recognitionAt": 211.48333333339377,
+                  "recognizedEvent": 163,
+                  "secondEvent": 129,
+                  "ingestion": "ingestion:6",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:728"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:534",
+                  "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 125,
+                  "acquiredAt": 159.93333333335275,
+                  "output": "object:728",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 212.98333333339497,
+                  "need": "food",
+                  "sampledAt": 216.2000000000642,
+                  "recognitionAt": 261.683333333424,
+                  "recognizedEvent": 214,
+                  "secondEvent": 167,
+                  "ingestion": "ingestion:9",
+                  "portion": {
+                    "energyKcal": 15.833333333333336,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:728"
+                  }
+                },
+                "laterFoodCount": 1
+              },
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:726",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 198,
+                  "acquiredAt": 241.0333333334173,
+                  "output": "object:726",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 241.6833333334178,
+                  "need": "understanding",
+                  "sampledAt": 244.850000000087,
+                  "recognitionAt": 290.33333333339795,
+                  "recognizedEvent": 233,
+                  "secondEvent": 201,
+                  "ingestion": "ingestion:11",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:726"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:726",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 198,
+                  "acquiredAt": 241.0333333334173,
+                  "output": "object:726",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 292.46666666672934,
+                  "need": "food",
+                  "sampledAt": 295.35000000006005,
+                  "recognitionAt": 340.833333333352,
+                  "recognizedEvent": 281,
+                  "secondEvent": 236,
+                  "ingestion": "ingestion:20",
+                  "portion": {
+                    "energyKcal": 15.833333333333336,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:726"
+                  }
+                },
+                "laterFoodCount": 5
+              },
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:732",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 258,
+                  "acquiredAt": 314.90000000004227,
+                  "output": "object:732",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 315.56666666670833,
+                  "need": "understanding",
+                  "sampledAt": 318.41666666670574,
+                  "recognitionAt": 363.8999999999977,
+                  "recognizedEvent": 305,
+                  "secondEvent": 262,
+                  "ingestion": "ingestion:26",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:732"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:732",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 258,
+                  "acquiredAt": 314.90000000004227,
+                  "output": "object:732",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 412.58333333328676,
+                  "need": "food",
+                  "sampledAt": 415.06666666661783,
+                  "recognitionAt": 460.5499999999098,
+                  "recognizedEvent": 406,
+                  "secondEvent": 367,
+                  "ingestion": "ingestion:58",
+                  "portion": {
+                    "energyKcal": 15.833333333333334,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:732"
+                  }
+                },
+                "laterFoodCount": 4
+              },
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:730",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 274,
+                  "acquiredAt": 328.5666666666965,
+                  "output": "object:730",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 329.23333333336257,
+                  "need": "understanding",
+                  "sampledAt": 331.98333333336006,
+                  "recognitionAt": 377.46666666665203,
+                  "recognizedEvent": 315,
+                  "secondEvent": 276,
+                  "ingestion": "ingestion:32",
+                  "portion": {
+                    "energyKcal": 15.833333333333332,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:730"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:730",
+                  "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 274,
+                  "acquiredAt": 328.5666666666965,
+                  "output": "object:730",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]",
+                  "decisionAt": 380.2999999999828,
+                  "need": "food",
+                  "sampledAt": 382.81666666664717,
+                  "recognitionAt": 428.29999999993913,
+                  "recognizedEvent": 379,
+                  "secondEvent": 320,
+                  "ingestion": "ingestion:46",
+                  "portion": {
+                    "energyKcal": 15.833333333333336,
+                    "waterMl": 25.5,
+                    "massGrams": 30,
+                    "digestHours": 2,
+                    "toxicity": 0,
+                    "objectId": "object:730"
+                  }
+                },
+                "laterFoodCount": 5
+              }
+            ]
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "distinctDiscoveredAndReused": 5,
+            "targets": [
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:734",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 390,
+                  "acquiredAt": 466.8833333332374,
+                  "output": "object:734",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 472.56666666656554,
+                  "need": "understanding",
+                  "sampledAt": 475.0833333332299,
+                  "recognitionAt": 508.2499999998664,
+                  "recognizedEvent": 401,
+                  "secondEvent": 394,
+                  "ingestion": "ingestion:53",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:734"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:734",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 390,
+                  "acquiredAt": 466.8833333332374,
+                  "output": "object:734",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 556.4499999998226,
+                  "need": "food",
+                  "sampledAt": 558.9333333331537,
+                  "recognitionAt": 757.8833333329727,
+                  "recognizedEvent": 551,
+                  "secondEvent": 406,
+                  "ingestion": "ingestion:56",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:734"
+                  }
+                },
+                "laterFoodCount": 1
+              },
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:735",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 431,
+                  "acquiredAt": 595.7333333331202,
+                  "output": "object:735",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 596.3999999997862,
+                  "need": "understanding",
+                  "sampledAt": 598.7999999997841,
+                  "recognitionAt": 631.9666666664206,
+                  "recognizedEvent": 466,
+                  "secondEvent": 433,
+                  "ingestion": "ingestion:59",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:735"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:735",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 431,
+                  "acquiredAt": 595.7333333331202,
+                  "output": "object:735",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 633.666666666419,
+                  "need": "food",
+                  "sampledAt": 635.9999999997502,
+                  "recognitionAt": 834.9499999995693,
+                  "recognizedEvent": 608,
+                  "secondEvent": 469,
+                  "ingestion": "ingestion:63",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:735"
+                  }
+                },
+                "laterFoodCount": 1
+              },
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:738",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 445,
+                  "acquiredAt": 611.1999999997728,
+                  "output": "object:738",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 617.4333333331004,
+                  "need": "understanding",
+                  "sampledAt": 619.8166666664316,
+                  "recognitionAt": 652.9833333330681,
+                  "recognizedEvent": 483,
+                  "secondEvent": 453,
+                  "ingestion": "ingestion:60",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:738"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:738",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 445,
+                  "acquiredAt": 611.1999999997728,
+                  "output": "object:738",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 653.5666666664009,
+                  "need": "food",
+                  "sampledAt": 655.8666666663988,
+                  "recognitionAt": 854.8166666662179,
+                  "recognizedEvent": 629,
+                  "secondEvent": 485,
+                  "ingestion": "ingestion:67",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:738"
+                  }
+                },
+                "laterFoodCount": 1
+              },
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:262",
+                  "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 478,
+                  "acquiredAt": 646.3166666664075,
+                  "output": "object:739",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 657.199999999731,
+                  "need": "understanding",
+                  "sampledAt": 659.4833333330622,
+                  "recognitionAt": 692.6499999996987,
+                  "recognizedEvent": 520,
+                  "secondEvent": 490,
+                  "ingestion": "ingestion:69",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:739"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:262",
+                  "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 478,
+                  "acquiredAt": 646.3166666664075,
+                  "output": "object:739",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 773.5833333329584,
+                  "need": "food",
+                  "sampledAt": 775.8333333329564,
+                  "recognitionAt": 974.7833333327754,
+                  "recognizedEvent": 691,
+                  "secondEvent": 555,
+                  "ingestion": "ingestion:76",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:739"
+                  }
+                },
+                "laterFoodCount": 1
+              },
+              {
+                "first": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:754",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 822,
+                  "acquiredAt": 1106.616666665989,
+                  "output": "object:754",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 1107.283333332655,
+                  "need": "understanding",
+                  "sampledAt": 1109.3333333326532,
+                  "recognitionAt": 1142.4999999992897,
+                  "recognizedEvent": 869,
+                  "secondEvent": 826,
+                  "ingestion": "ingestion:135",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:754"
+                  }
+                },
+                "reuse": {
+                  "actor": "aster",
+                  "session": "capture-1",
+                  "epoch": 0,
+                  "source": "object:754",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 822,
+                  "acquiredAt": 1106.616666665989,
+                  "output": "object:754",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 1142.7333333326228,
+                  "need": "food",
+                  "sampledAt": 1144.7499999992876,
+                  "recognitionAt": 1343.6999999991067,
+                  "recognizedEvent": 1008,
+                  "secondEvent": 871,
+                  "ingestion": "ingestion:146",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:754"
+                  }
+                },
+                "laterFoodCount": 1
+              }
+            ]
+          },
+          {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "distinctDiscoveredAndReused": 2,
+            "targets": [
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:262",
+                  "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 827,
+                  "acquiredAt": 1136.4999999992951,
+                  "output": "object:757",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 1137.1666666659612,
+                  "need": "understanding",
+                  "sampledAt": 1139.3666666659592,
+                  "recognitionAt": 1172.5333333325957,
+                  "recognizedEvent": 855,
+                  "secondEvent": 829,
+                  "ingestion": "ingestion:103",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:757"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:262",
+                  "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+                  "firstMotor": "pull",
+                  "firstEvent": 827,
+                  "acquiredAt": 1136.4999999992951,
+                  "output": "object:757",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 1240.3166666658674,
+                  "need": "food",
+                  "sampledAt": 1242.483333332532,
+                  "recognitionAt": 1441.4333333323511,
+                  "recognizedEvent": 982,
+                  "secondEvent": 860,
+                  "ingestion": "ingestion:108",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:757"
+                  }
+                },
+                "laterFoodCount": 1
+              },
+              {
+                "first": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:759",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 899,
+                  "acquiredAt": 1286.8333333324917,
+                  "output": "object:759",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 1294.9666666658177,
+                  "need": "understanding",
+                  "sampledAt": 1297.099999999149,
+                  "recognitionAt": 1330.2666666657856,
+                  "recognizedEvent": 937,
+                  "secondEvent": 905,
+                  "ingestion": "ingestion:112",
+                  "portion": {
+                    "energyKcal": 16.285714285714285,
+                    "waterMl": 24,
+                    "massGrams": 30,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:759"
+                  }
+                },
+                "reuse": {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "source": "object:759",
+                  "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "firstMotor": "grasp",
+                  "firstEvent": 899,
+                  "acquiredAt": 1286.8333333324917,
+                  "output": "object:759",
+                  "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                  "decisionAt": 1332.7666666657833,
+                  "need": "food",
+                  "sampledAt": 1334.8666666657814,
+                  "recognitionAt": 1533.8166666656005,
+                  "recognizedEvent": 1054,
+                  "secondEvent": 942,
+                  "ingestion": "ingestion:119",
+                  "portion": {
+                    "energyKcal": 2.7142857142857153,
+                    "waterMl": 4,
+                    "massGrams": 5,
+                    "digestHours": 1.5,
+                    "toxicity": 0,
+                    "objectId": "object:759"
+                  }
+                },
+                "laterFoodCount": 1
+              }
+            ]
+          }
+        ]
+      },
+      "noChange": {
+        "summary": {
+          "actualLive": true,
+          "seed": 74206,
+          "counts": {
+            "scope-or-no-complete-own-motion": 3,
+            "ambiguous-contact-envelope": 16,
+            "overlapping-own-action": 3,
+            "visible-no-change": 4,
+            "source-changed-or-not-visible": 9
+          },
+          "observations": 4,
+          "correct": 4,
+          "wrong": 0,
+          "uncertain": 0,
+          "newExactTarget": 2,
+          "newCueMotor": 0,
+          "matchingMenus": 1,
+          "supportedAlternativeMenus": 1
+        },
+        "records": [
+          {
+            "record": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "mira",
+              "source": "object:723",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "pull",
+              "begin": 5220,
+              "t": 5520,
+              "at": 91.99999999999606,
+              "ownMotionEvent": 15,
+              "ownMotionEnd": 1110,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": 17560,
+                "y": -1640
+              },
+              "visibleFrames": 21,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:723",
+              "motor": "pull",
+              "effect": "observed-nondetachment",
+              "event": 73,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:718",
+                "event": 52,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 0,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "source": "object:730",
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "motor": "pull",
+              "begin": 19050,
+              "t": 19320,
+              "at": 322.0000000000358,
+              "ownMotionEvent": 15,
+              "ownMotionEnd": 1110,
+              "sourceCount": 2,
+              "sourcePosition": {
+                "x": 17680.080585460862,
+                "y": -1682.5390057779564
+              },
+              "visibleFrames": 19,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:730",
+              "motor": "pull",
+              "effect": "observed-nondetachment",
+              "event": 247,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:732",
+                "event": 234,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:730",
+                "event": 247,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 1,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "mira",
+              "source": "object:727",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "begin": 21375,
+              "t": 21555,
+              "at": 359.25000000000193,
+              "ownMotionEvent": 210,
+              "ownMotionEnd": 16230,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": 17680.080585541873,
+                "y": -1682.5390058539938
+              },
+              "visibleFrames": 13,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:727",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 299,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:721",
+                "event": 68,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:723",
+                "event": 72,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:724",
+                "event": 85,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:718",
+                "event": 95,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:720",
+                "event": 119,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:725",
+                "event": 129,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:727",
+                "event": 154,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:719",
+                "event": 218,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:718",
+                "event": 287,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 1,
+            "menus": []
+          },
+          {
+            "record": {
+              "actor": "aster",
+              "session": "capture-1",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "mira",
+              "source": "object:755",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "begin": 67170,
+              "t": 67350,
+              "at": 1122.4999999993079,
+              "ownMotionEvent": 435,
+              "ownMotionEnd": 36135,
+              "sourceCount": 1,
+              "sourcePosition": {
+                "x": 17440.000002337016,
+                "y": -880.718061661208
+              },
+              "visibleFrames": 13,
+              "provenance": "observed-not-experienced",
+              "effect": "no-visible-change",
+              "uncertain": true
+            },
+            "validation": {
+              "target": "object:755",
+              "motor": "strike",
+              "effect": "observed-nondetachment",
+              "event": 809,
+              "correct": true
+            },
+            "priorOwnMatching": [
+              {
+                "target": "object:719",
+                "event": 218,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:718",
+                "event": 287,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:737",
+                "event": 419,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:736",
+                "event": 447,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:740",
+                "event": 564,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:740",
+                "event": 636,
+                "effect": "observed-nondetachment"
+              },
+              {
+                "target": "object:744",
+                "event": 681,
+                "effect": "observed-nondetachment"
+              }
+            ],
+            "priorSameTarget": 0,
+            "menus": [
+              {
+                "t": 67982,
+                "at": 1133.0333333326316,
+                "actual": {
+                  "type": "strike",
+                  "targetId": "object:755"
+                },
+                "offeredAlternatives": [
+                  {
+                    "action": {
+                      "type": "grasp",
+                      "targetId": "object:755"
+                    },
+                    "gap": 0.3664276907220483
+                  }
+                ],
+                "occupied": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

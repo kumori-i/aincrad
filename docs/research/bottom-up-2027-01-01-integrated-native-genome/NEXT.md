@@ -1044,3 +1044,17 @@ replay then exited zero. Four rich lives underway in this wake. Audits
 and a consequence-specific shadow temporal attribution prototype frozen
 before completed outputs: rich-social-live/PROTOCOL.md. No new behavioral
 result, method promotion or action authority claimed yet.
+
+## Jan 1 14:38 UTC: two rich full lives and actual social binding
+Two independent rich sites, 26 visible object changes (24 validated),
+four before own positive same-cue result; 16 discovered and later reused
+food sequences. Existing contrast model correctly classified39/82
+visible body/posture changes,43 abstained, no errors (offline). Source
+attribution3/6 correct, no action authority. One negative peer example
+has native option but own-memory proposes identical motor, so no social
+causality. New identity-resolving positive custody/motor binder:
+7/7 correct across the calibration panel, one novel cue; exact live
+180s prefix confirmed 2 private records, 48 ordinary fields unchanged.
+Do not promote until independent holdout. Two new outcome-blind rich
+seeds74207/74208, 1200s ordinary shadow lives underway to evaluate
+both live generalized pose contrast and custody/motor association.

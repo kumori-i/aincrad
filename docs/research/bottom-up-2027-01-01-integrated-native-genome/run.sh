@@ -1872,6 +1872,16 @@ mkdir temporal
 cp "$richLive/temporal/"{own-appraisal-temporal.mjs,test-own-appraisal-temporal.mjs,audit-own-appraisal-temporal.mjs,freeze.sha256} temporal/
 (cd temporal;sha256sum -c freeze.sha256;node test-own-appraisal-temporal.mjs)
 
+cp "$richLive/"{compact-rich-results.mjs,audit-nochange-coeligibility.mjs,bind-visible-custody-motor.mjs,audit-custody-binding.mjs,rich-social-custody-live-run.mjs,rich-social-custody-live-freeze.sha256,audit-rich-live-prefix.mjs,run-rich-social.sh,completed-audits-freeze.sha256,results.sha256} .
+cp "$richLive/temporal/"{own-appraisal-temporal.mjs,audit-own-appraisal-temporal.mjs} .
+cp "$integrated/full-day-lifetime-memory/audit-natural-nourishment-reuse.mjs" "$integrated/prepared-holdout-social/audit-peer-visible-no-change.mjs" "$integrated/thermal-holdout/audit-thermal-holdout.mjs" .
+cp "$integrated/resource-gradient-social/"{audit-pose-contrast.mjs,own-delay-source-hypothesis.mjs,own-pose-contrast.mjs,native-own-pose-contrast-port.mjs} .
+sha256sum -c completed-audits-freeze.sha256
+sha256sum -c rich-social-custody-live-freeze.sha256
+node --check rich-social-custody-live-run.mjs
+replay bash run-rich-social.sh
+replay sha256sum -c results.sha256
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"
