@@ -1,0 +1,708 @@
+{
+  "checks": 4607,
+  "forecasts": 288,
+  "receipts": 282,
+  "forecastHash": "dc0fbafd5a4a2b4f1776bb6952554c1abfc5bd50fb34d2cd2af14644728ef22e",
+  "receiptHash": "eb7a65103ea601f6afe6ce1a520d44c11b10cbb71164e64cdae638d2b3fa853c",
+  "frozenNull": 0,
+  "totals": {
+    "n": 1820,
+    "changes": 112,
+    "adaptive": 209.49075393267316,
+    "frozen": 251.6093184072058,
+    "persistence": 224,
+    "adaptiveUnknown": 33,
+    "frozenUnknown": 35
+  },
+  "byActor": {
+    "aster": {
+      "n": 910,
+      "changes": 45,
+      "adaptive": 89.47068336437387,
+      "frozen": 115.25816036095627,
+      "persistence": 90,
+      "adaptiveUnknown": 19,
+      "frozenUnknown": 19
+    },
+    "mira": {
+      "n": 910,
+      "changes": 67,
+      "adaptive": 120.02007056829886,
+      "frozen": 136.35115804625224,
+      "persistence": 134,
+      "adaptiveUnknown": 14,
+      "frozenUnknown": 16
+    }
+  },
+  "byDimension": {
+    "hunger": {
+      "n": 140,
+      "changes": 6,
+      "adaptive": 11.948915870981525,
+      "frozen": 11.94835162322821,
+      "persistence": 12,
+      "adaptiveUnknown": 6,
+      "frozenUnknown": 6
+    },
+    "thirst": {
+      "n": 140,
+      "changes": 10,
+      "adaptive": 20.392201117833405,
+      "frozen": 21.39578912760675,
+      "persistence": 20,
+      "adaptiveUnknown": 7,
+      "frozenUnknown": 7
+    },
+    "thermal": {
+      "n": 140,
+      "changes": 19,
+      "adaptive": 33.980691782676644,
+      "frozen": 32.672557449289855,
+      "persistence": 38,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    },
+    "energy": {
+      "n": 140,
+      "changes": 6,
+      "adaptive": 12.032024685373962,
+      "frozen": 12.197928871099716,
+      "persistence": 12,
+      "adaptiveUnknown": 6,
+      "frozenUnknown": 6
+    },
+    "stamina": {
+      "n": 140,
+      "changes": 12,
+      "adaptive": 19.150958284232104,
+      "frozen": 21.655700679732053,
+      "persistence": 24,
+      "adaptiveUnknown": 2,
+      "frozenUnknown": 4
+    },
+    "fatigue": {
+      "n": 140,
+      "changes": 0,
+      "adaptive": 0.000008132476610791108,
+      "frozen": 0.000026672763298279636,
+      "persistence": 0,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    },
+    "sleepiness": {
+      "n": 140,
+      "changes": 6,
+      "adaptive": 12.010697727029326,
+      "frozen": 11.996492150586862,
+      "persistence": 12,
+      "adaptiveUnknown": 6,
+      "frozenUnknown": 6
+    },
+    "pain": {
+      "n": 140,
+      "changes": 0,
+      "adaptive": 0.000008132476610791108,
+      "frozen": 0.000026672763298279636,
+      "persistence": 0,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    },
+    "wetness": {
+      "n": 140,
+      "changes": 7,
+      "adaptive": 13.936726111962061,
+      "frozen": 26.730937621462026,
+      "persistence": 14,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    },
+    "overall": {
+      "n": 140,
+      "changes": 6,
+      "adaptive": 12.007520436386093,
+      "frozen": 11.994924554183823,
+      "persistence": 12,
+      "adaptiveUnknown": 6,
+      "frozenUnknown": 6
+    },
+    "digestion": {
+      "n": 140,
+      "changes": 6,
+      "adaptive": 15.416931427873392,
+      "frozen": 27.860615244689562,
+      "persistence": 12,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    },
+    "sleep": {
+      "n": 140,
+      "changes": 0,
+      "adaptive": 0.000008132476610791108,
+      "frozen": 0.000026672763298279636,
+      "persistence": 0,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    },
+    "relief": {
+      "n": 140,
+      "changes": 34,
+      "adaptive": 58.614062090894436,
+      "frozen": 73.15594106704026,
+      "persistence": 68,
+      "adaptiveUnknown": 0,
+      "frozenUnknown": 0
+    }
+  },
+  "surprises": [
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 450,
+      "ended": 480,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.09439242363612113,
+      "prior": 30
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 500,
+      "ended": 530,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.06530249433106576,
+      "prior": 41
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 500,
+      "ended": 530,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.10841025641025641,
+      "prior": 35
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 510,
+      "ended": 540,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.06370026271378117,
+      "prior": 42
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 510,
+      "ended": 540,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.10534313725490196,
+      "prior": 36
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 520,
+      "ended": 550,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.062173085273389224,
+      "prior": 43
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 550,
+      "ended": 580,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.08330341473198616,
+      "prior": 33
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 560,
+      "ended": 590,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.08084241215283107,
+      "prior": 34
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 620,
+      "ended": 650,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.12156187194946884,
+      "prior": 39
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 630,
+      "ended": 660,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.12262645320354192,
+      "prior": 39
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 640,
+      "ended": 670,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.12811,
+      "prior": 46
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 640,
+      "ended": 670,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.11956719977553312,
+      "prior": 40
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 650,
+      "ended": 680,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.1253309200603318,
+      "prior": 47
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 650,
+      "ended": 680,
+      "dimension": "wetness",
+      "from": "dry",
+      "actual": "soaked",
+      "p": 0.030971786833855805,
+      "prior": 54
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 660,
+      "ended": 690,
+      "dimension": "relief",
+      "from": "easing",
+      "actual": "none",
+      "p": 0.12266666666666666,
+      "prior": 48
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 660,
+      "ended": 690,
+      "dimension": "wetness",
+      "from": "dry",
+      "actual": "soaked",
+      "p": 0.03036573082798044,
+      "prior": 55
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 670,
+      "ended": 700,
+      "dimension": "wetness",
+      "from": "dry",
+      "actual": "soaked",
+      "p": 0.029782257543451575,
+      "prior": 56
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 710,
+      "ended": 740,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "hot",
+      "p": 0.10226792855900836,
+      "prior": 23
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 720,
+      "ended": 750,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "hot",
+      "p": 0.098409998920203,
+      "prior": 24
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 730,
+      "ended": 760,
+      "dimension": "digestion",
+      "from": "settled",
+      "actual": "empty",
+      "p": 0.0009261045726413273,
+      "prior": 67
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 730,
+      "ended": 760,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "hot",
+      "p": 0.09482356948447779,
+      "prior": 25
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 730,
+      "ended": 760,
+      "dimension": "wetness",
+      "from": "soaked",
+      "actual": "damp",
+      "p": 0.12393603352507462,
+      "prior": 5
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 740,
+      "ended": 770,
+      "dimension": "digestion",
+      "from": "settled",
+      "actual": "empty",
+      "p": 0.0009009009009009009,
+      "prior": 68
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 750,
+      "ended": 780,
+      "dimension": "digestion",
+      "from": "settled",
+      "actual": "empty",
+      "p": 0.0008767123287671233,
+      "prior": 69
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 770,
+      "ended": 800,
+      "dimension": "wetness",
+      "from": "dry",
+      "actual": "soaked",
+      "p": 0.07116453399541635,
+      "prior": 60
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 780,
+      "ended": 810,
+      "dimension": "wetness",
+      "from": "dry",
+      "actual": "soaked",
+      "p": 0.07158371040723982,
+      "prior": 60
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 810,
+      "ended": 840,
+      "dimension": "stamina",
+      "from": "breathing hard",
+      "actual": "winded",
+      "p": 0.015129629629629627,
+      "prior": 44
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 860,
+      "ended": 890,
+      "dimension": "thirst",
+      "from": "quenched",
+      "actual": "dry mouth",
+      "p": 0.008893023255813953,
+      "prior": 81
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 870,
+      "ended": 900,
+      "dimension": "thirst",
+      "from": "quenched",
+      "actual": "dry mouth",
+      "p": 0.008779470729751403,
+      "prior": 82
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 880,
+      "ended": 910,
+      "dimension": "thirst",
+      "from": "quenched",
+      "actual": "dry mouth",
+      "p": 0.008668756530825496,
+      "prior": 83
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 890,
+      "ended": 920,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.06818335680981863,
+      "prior": 38
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 890,
+      "ended": 920,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.008705216040924453,
+      "prior": 37
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 900,
+      "ended": 930,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.0665063544797764,
+      "prior": 39
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 900,
+      "ended": 930,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.008488183421516755,
+      "prior": 38
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 910,
+      "ended": 940,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.06490754143815368,
+      "prior": 40
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 910,
+      "ended": 940,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.008281454979129396,
+      "prior": 39
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 1000,
+      "ended": 1030,
+      "dimension": "stamina",
+      "from": "breathing hard",
+      "actual": "winded",
+      "p": 0.024480359147025812,
+      "prior": 62
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 1060,
+      "ended": 1090,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.09597565429093122,
+      "prior": 58
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1060,
+      "ended": 1090,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.053556940816710655,
+      "prior": 47
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 1070,
+      "ended": 1100,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.0943883696780893,
+      "prior": 59
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1070,
+      "ended": 1100,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.05243473529258083,
+      "prior": 48
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 1080,
+      "ended": 1110,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.09285185185185184,
+      "prior": 60
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1080,
+      "ended": 1110,
+      "dimension": "thermal",
+      "from": "comfortable",
+      "actual": "warm",
+      "p": 0.05135655350815893,
+      "prior": 49
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1130,
+      "ended": 1160,
+      "dimension": "stamina",
+      "from": "breathing hard",
+      "actual": "winded",
+      "p": 0.019896755162241885,
+      "prior": 76
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1290,
+      "ended": 1320,
+      "dimension": "digestion",
+      "from": "settled",
+      "actual": "empty",
+      "p": 0.00029298663248489287,
+      "prior": 123
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1300,
+      "ended": 1330,
+      "dimension": "digestion",
+      "from": "settled",
+      "actual": "empty",
+      "p": 0.00028846153846153843,
+      "prior": 124
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1310,
+      "ended": 1340,
+      "dimension": "stamina",
+      "from": "breathing hard",
+      "actual": "winded",
+      "p": 0.02651010825357923,
+      "prior": 93
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1310,
+      "ended": 1340,
+      "dimension": "digestion",
+      "from": "settled",
+      "actual": "empty",
+      "p": 0.0002840404757677969,
+      "prior": 125
+    },
+    {
+      "actor": "aster",
+      "epoch": 0,
+      "at": 1410,
+      "ended": 1440,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.07690816984434005,
+      "prior": 73
+    },
+    {
+      "actor": "mira",
+      "epoch": 0,
+      "at": 1410,
+      "ended": 1440,
+      "dimension": "thermal",
+      "from": "warm",
+      "actual": "comfortable",
+      "p": 0.042136369292024384,
+      "prior": 72
+    }
+  ]
+}

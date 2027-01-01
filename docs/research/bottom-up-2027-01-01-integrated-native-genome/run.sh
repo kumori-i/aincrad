@@ -1128,7 +1128,13 @@ replay cmp distribution2.json "$distribution/distribution2.json"
 replay node verify-portable.mjs seeded-horizon-live-0.json portable2.json
 replay cmp portable2.json "$portable/portable2.json"
 node "$repo/dna/tests/own-body-forecast.mjs"
-(cd "$integrated/interoceptive-long";sha256sum -c freeze.sha256)
-# Fourth long-life live-port adaptation comparison pending.
+longBody="$integrated/interoceptive-long"
+(cd "$longBody";sha256sum -c freeze.sha256;sha256sum -c prefix-freeze.sha256;sha256sum -c results.sha256)
+cp "$longBody/"{long-run.mjs,audit-long.mjs,audit-prefix.mjs} .
+replay node long-run.mjs 1 admission-withheld seeded 1440 shadow
+replay node audit-long.mjs seeded-portable-long-1.json portable-long-results.json
+replay cmp portable-long-results.json "$longBody/portable-long-results.json"
+replay node audit-prefix.mjs seeded-portable-long-1.json ../../native-seeded-habitat/fresh/seeded-admission-withheld-1.json portable-prefix-results.json
+replay cmp portable-prefix-results.json "$longBody/portable-prefix-results.json"
 
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

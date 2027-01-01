@@ -733,10 +733,11 @@
       "evidence": [
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-portable/RESULT.md",
         "docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-horizon-live/RESULT.md",
-        "dna/tests/own-body-forecast.mjs"
+        "dna/tests/own-body-forecast.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-long/RESULT.md"
       ],
-      "finding": "Three fixed native 960s habitats, six individual lives, 576 forecasts, 558 resolved horizons, 7254 dimension endpoints, 16704 exact portable prediction checks; third live shadow 383 exact forecast/replay assertions. Categorical Brier loss improved 10.42\u201316.55% versus persistence and 3.97\u20136.65% versus learned general state model, every individual life improved over general. 297 portable guards.",
-      "limit": "Qualitative own-body samples, bounded same-state history only; time horizons overlap, no independence claim. 165 unseen future labels scored as unknown. Directional guesses unreliable and not exposed, no ranking or causal decision effect. Research option off by default."
+      "finding": "Three fixed native 960s habitats, six individual lives, 576 forecasts, 558 resolved horizons, 7254 dimension endpoints, 16704 exact portable prediction checks; third live shadow 383 exact forecast/replay assertions. Categorical Brier loss improved 10.42\u201316.55% versus persistence and 3.97\u20136.65% versus learned general state model, every individual life improved over general. 297 portable guards. Fourth independent 1440s habitat: 288 live own-body forecasts, 282 resolved, 4607 replay checks, exact 26-field native 480s prefix. Continuing personal learning reduced later categorical Brier error 16.74% versus freezing each individual's earlier memory (both agents improved).",
+      "limit": "Qualitative own-body samples, bounded same-state history only; time horizons overlap, no independence claim. 165 unseen future labels scored as unknown. Directional guesses unreliable and not exposed, no ranking or causal decision effect. Research option off by default. Later adaptive/frozen comparisons use identical observed trajectories, not matched behavioral choices."
     }
   ]
 }

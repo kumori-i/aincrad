@@ -60,3 +60,13 @@ than the learned general state model. Portable exact prediction checks
 No decision influence and no unreliable directional speculation.
 Future work should test actual choice consequences with real feasible
 alternatives and preserve innate bodily care authority.
+
+[Longer fourth native life](../docs/research/bottom-up-2027-01-01-integrated-native-genome/interoceptive-long/RESULT.md):
+actual portable module 52 in live shadow, 288 forecasts, 282 resolutions,
+4,607 exact replay checks and exact 26-field native 480s prefix.
+Continued experience reduced second-half multiclass error 16.74%
+compared with the same individual's memory frozen before 720s
+(Aster 22.37%, Mira 11.98%); 50 qualifying unexpected bodily changes
+remain observational. No policy activation. Next identify how
+contradictory bodily evidence can revise individual judgment without
+assigning unrelated outcomes to a recent motor action.
