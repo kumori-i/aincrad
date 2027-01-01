@@ -3320,7 +3320,26 @@ cp "$contactPhase/"{select-contact-phase-holdout.mjs,previous-empirical-informat
 node select-contact-phase-holdout.mjs
 cmp observation-pause-holdout-panel.json "$contactPhase/observation-pause-holdout-panel.json"
 cmp observation-pause-holdout-selection.json "$contactPhase/observation-pause-holdout-selection.json"
-# EXTENDED_PAUSE_RECURRENCE_REPLAY
+# No second actual pause in earlier shorter lives. Extended natural recurrence.
+extCal="$lab/extended-pause-life-v1/calibration"
+extPositive="$lab/extended-pause-life-v1/positive"
+intStage "$extCal" "$intCal"
+intOverlay "$repeatPause"
+node --check extended-pause-calibration-run.mjs
+replay node --max-old-space-size=4096 audit-repeat-pause-opportunities.mjs repeat-pause-opportunities.json "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intPositive/observation-pause-holdout-intervention-pause-holdout-active-0.json"
+compareArchive repeat-pause-opportunities.json "$repeatPause/repeat-pause-opportunities.json"
+replay node --max-old-space-size=4096 extended-pause-calibration-run.mjs 1 admission-active peer-inquiry-holdout 1800 shadow on active shadow physical active withheld multi active withheld active
+intStage "$extPositive" "$intPositive"
+intOverlay "$repeatPause"
+node --check extended-pause-positive-run.mjs
+replay node --max-old-space-size=4096 extended-pause-positive-run.mjs 0 admission-active observation-pause-holdout 1800 shadow on active shadow physical active withheld multi active withheld active
+replay node --max-old-space-size=4096 audit-extended-pause-prefix.mjs extended-pause-prefix-proof.json "$extCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" "$intCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" observation-pause-holdout-intervention-pause-holdout-active-0.json "$intPositive/observation-pause-holdout-intervention-pause-holdout-active-0.json"
+compareArchive extended-pause-prefix-proof.json "$repeatPause/extended-pause-prefix-proof.json"
+replay node --max-old-space-size=4096 audit-extended-repeat-pause.mjs extended-repeat-pause-proof.json "$extCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" observation-pause-holdout-intervention-pause-holdout-active-0.json
+compareArchive extended-repeat-pause-proof.json "$repeatPause/extended-repeat-pause-proof.json"
+replay node --max-old-space-size=4096 describe-extended-life-opportunities.mjs extended-life-description.json "$extCal/peer-inquiry-holdout-intervention-pause-calibration-active-1.json" observation-pause-holdout-intervention-pause-holdout-active-0.json
+compareArchive extended-life-description.json "$repeatPause/extended-life-description.json"
+
 
 peerRouteEquivalence="$peerInquiryHoldout/route-equivalence"
 mkdir -p "$lab/peer-current-route-witness-v1/fresh"

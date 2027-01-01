@@ -1,0 +1,42 @@
+{
+  "checks": 408,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74230,
+      "actor": "aster",
+      "firstWaitWitness": false,
+      "firstRecognized": 19195,
+      "laterSameScopeMenus": 58,
+      "earlierProtected": 5,
+      "subsequentOtherScopeMenus": 0,
+      "subsequentOtherScopeCount": 0,
+      "reasons": {
+        "no-conditioned-information-increase": 4,
+        "preserve-incumbent": 2,
+        "preserve-independent-novelty": 2,
+        "no-learned-near-tie": 2,
+        "scope-body-or-priority": 48
+      },
+      "eligibleWithNativeProtection": []
+    },
+    {
+      "seed": 74231,
+      "actor": "aster",
+      "firstWaitWitness": true,
+      "firstRecognized": 20069,
+      "laterSameScopeMenus": 22,
+      "earlierProtected": 3,
+      "subsequentOtherScopeMenus": 0,
+      "subsequentOtherScopeCount": 0,
+      "reasons": {
+        "no-conditioned-information-increase": 8,
+        "scope-body-or-priority": 10,
+        "preserve-incumbent": 1,
+        "no-learned-near-tie": 3
+      },
+      "eligibleWithNativeProtection": []
+    }
+  ]
+}

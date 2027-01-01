@@ -1,0 +1,510 @@
+{
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74230,
+      "halves": [
+        {
+          "actor": "aster",
+          "fromSimSeconds": 0,
+          "toSimSeconds": 900,
+          "decisions": 272,
+          "decisionNeeds": {
+            "understanding": 224,
+            "water": 4,
+            "food": 42,
+            "rest": 2
+          },
+          "actions": {
+            "inspect_object": 53,
+            "catch": 20,
+            "strike": 37,
+            "grasp": 33,
+            "pull": 35,
+            "release": 16,
+            "move": 23,
+            "fill_flask": 1,
+            "drink": 2,
+            "sample": 49,
+            "wait": 1,
+            "rest": 2
+          },
+          "actualMenus": 218,
+          "understandingMenus": 218,
+          "visiblePeerQueries": 81,
+          "protectedPeerQueries": 8,
+          "bodySamples": 89,
+          "bodyState": {
+            "settled": 89
+          },
+          "bodyThermal": {
+            "comfortable": 34,
+            "warm": 22,
+            "hot": 33
+          },
+          "bodyEnergy": {
+            "steady": 12,
+            "waning": 77
+          },
+          "bodyThirst": {
+            "quenched": 89
+          },
+          "bodyHunger": {
+            "content": 89
+          },
+          "contactResults": {
+            "OBJECT_OBSERVED": 43,
+            "piece_displaced": 4,
+            "object_held": 17,
+            "nothing_detached": 12,
+            "object_still_attached": 6,
+            "HELD_BY_ANOTHER": 2,
+            "object_struck": 23,
+            "piece_detached": 13,
+            "object_resists_pull": 2,
+            "object_resists_grasp": 2,
+            "object_recoiled": 2
+          },
+          "comparableOwnShortEpisodes": 40,
+          "shortWitnesses": 3,
+          "waitSupportedQueries": 58
+        },
+        {
+          "actor": "aster",
+          "fromSimSeconds": 900,
+          "toSimSeconds": 1800,
+          "decisions": 108,
+          "decisionNeeds": {
+            "understanding": 72,
+            "rest": 7,
+            "safety": 18,
+            "water": 11
+          },
+          "actions": {
+            "inspect_object": 5,
+            "release": 3,
+            "strike": 4,
+            "grasp": 4,
+            "sample": 3,
+            "move": 31,
+            "pull": 3,
+            "catch": 2,
+            "rest": 6,
+            "swim": 39,
+            "fill_flask": 3,
+            "drink": 4,
+            "sleep": 1
+          },
+          "actualMenus": 51,
+          "understandingMenus": 51,
+          "visiblePeerQueries": 0,
+          "protectedPeerQueries": 0,
+          "bodySamples": 90,
+          "bodyState": {
+            "settled": 68,
+            "uncomfortable": 22
+          },
+          "bodyThermal": {
+            "hot": 9,
+            "comfortable": 49,
+            "warm": 32
+          },
+          "bodyEnergy": {
+            "waning": 27,
+            "low": 63
+          },
+          "bodyThirst": {
+            "quenched": 86,
+            "dry mouth": 4
+          },
+          "bodyHunger": {
+            "content": 49,
+            "peckish": 15,
+            "hungry": 26
+          },
+          "contactResults": {
+            "OBJECT_OBSERVED": 5,
+            "object_struck": 3,
+            "object_held": 3,
+            "nothing_detached": 2,
+            "object_still_attached": 1,
+            "OUT_OF_REACH": 1
+          },
+          "comparableOwnShortEpisodes": 0,
+          "shortWitnesses": 0,
+          "waitSupportedQueries": 0
+        },
+        {
+          "actor": "mira",
+          "fromSimSeconds": 0,
+          "toSimSeconds": 900,
+          "decisions": 252,
+          "decisionNeeds": {
+            "understanding": 175,
+            "water": 11,
+            "food": 61,
+            "rest": 3,
+            "safety": 2
+          },
+          "actions": {
+            "inspect_object": 43,
+            "catch": 13,
+            "pull": 31,
+            "strike": 31,
+            "grasp": 29,
+            "release": 11,
+            "move": 37,
+            "fill_flask": 3,
+            "drink": 5,
+            "sample": 43,
+            "rest": 3,
+            "swim": 3
+          },
+          "actualMenus": 166,
+          "understandingMenus": 166,
+          "visiblePeerQueries": 47,
+          "protectedPeerQueries": 2,
+          "bodySamples": 89,
+          "bodyState": {
+            "settled": 89
+          },
+          "bodyThermal": {
+            "comfortable": 33,
+            "cool": 1,
+            "warm": 38,
+            "hot": 17
+          },
+          "bodyEnergy": {
+            "steady": 11,
+            "waning": 78
+          },
+          "bodyThirst": {
+            "quenched": 86,
+            "dry mouth": 3
+          },
+          "bodyHunger": {
+            "content": 89
+          },
+          "contactResults": {
+            "OBJECT_OBSERVED": 37,
+            "piece_detached": 14,
+            "HELD_BY_ANOTHER": 5,
+            "piece_displaced": 3,
+            "object_held": 12,
+            "object_still_attached": 5,
+            "object_struck": 21,
+            "nothing_detached": 11,
+            "object_resists_grasp": 2,
+            "object_recoiled": 2,
+            "object_resists_pull": 2
+          },
+          "comparableOwnShortEpisodes": 25,
+          "shortWitnesses": 0,
+          "waitSupportedQueries": 0
+        },
+        {
+          "actor": "mira",
+          "fromSimSeconds": 900,
+          "toSimSeconds": 1800,
+          "decisions": 44,
+          "decisionNeeds": {
+            "food": 31,
+            "rest": 7,
+            "water": 6
+          },
+          "actions": {
+            "move": 33,
+            "rest": 6,
+            "drink": 3,
+            "fill_flask": 1,
+            "sleep": 1
+          },
+          "actualMenus": 0,
+          "understandingMenus": 0,
+          "visiblePeerQueries": 0,
+          "protectedPeerQueries": 0,
+          "bodySamples": 90,
+          "bodyState": {
+            "settled": 51,
+            "uncomfortable": 39
+          },
+          "bodyThermal": {
+            "warm": 38,
+            "comfortable": 52
+          },
+          "bodyEnergy": {
+            "waning": 22,
+            "low": 67,
+            "depleted": 1
+          },
+          "bodyThirst": {
+            "quenched": 89,
+            "dry mouth": 1
+          },
+          "bodyHunger": {
+            "content": 43,
+            "peckish": 15,
+            "hungry": 32
+          },
+          "contactResults": {},
+          "comparableOwnShortEpisodes": 0,
+          "shortWitnesses": 0,
+          "waitSupportedQueries": 0
+        }
+      ]
+    },
+    {
+      "seed": 74231,
+      "halves": [
+        {
+          "actor": "aster",
+          "fromSimSeconds": 0,
+          "toSimSeconds": 900,
+          "decisions": 251,
+          "decisionNeeds": {
+            "understanding": 199,
+            "water": 4,
+            "food": 43,
+            "rest": 2,
+            "safety": 3
+          },
+          "actions": {
+            "inspect_object": 42,
+            "pull": 24,
+            "grasp": 26,
+            "catch": 13,
+            "sample": 45,
+            "release": 12,
+            "strike": 30,
+            "move": 49,
+            "fill_flask": 1,
+            "drink": 2,
+            "wait": 1,
+            "rest": 2,
+            "swim": 4
+          },
+          "actualMenus": 192,
+          "understandingMenus": 192,
+          "visiblePeerQueries": 89,
+          "protectedPeerQueries": 10,
+          "bodySamples": 89,
+          "bodyState": {
+            "settled": 89
+          },
+          "bodyThermal": {
+            "cool": 8,
+            "comfortable": 44,
+            "warm": 27,
+            "hot": 10
+          },
+          "bodyEnergy": {
+            "steady": 12,
+            "waning": 77
+          },
+          "bodyThirst": {
+            "quenched": 88,
+            "dry mouth": 1
+          },
+          "bodyHunger": {
+            "content": 89
+          },
+          "contactResults": {
+            "OBJECT_OBSERVED": 41,
+            "piece_detached": 9,
+            "object_still_attached": 5,
+            "nothing_detached": 12,
+            "object_struck": 23,
+            "object_held": 13,
+            "piece_displaced": 3,
+            "OUT_OF_REACH": 1,
+            "HELD_BY_ANOTHER": 1,
+            "object_recoiled": 1,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1
+          },
+          "comparableOwnShortEpisodes": 50,
+          "shortWitnesses": 3,
+          "waitSupportedQueries": 22
+        },
+        {
+          "actor": "aster",
+          "fromSimSeconds": 900,
+          "toSimSeconds": 1800,
+          "decisions": 147,
+          "decisionNeeds": {
+            "understanding": 113,
+            "safety": 5,
+            "rest": 5,
+            "water": 24
+          },
+          "actions": {
+            "grasp": 2,
+            "release": 1,
+            "sample": 2,
+            "catch": 1,
+            "strike": 1,
+            "move": 112,
+            "swim": 16,
+            "rest": 4,
+            "fill_flask": 3,
+            "drink": 4,
+            "sleep": 1
+          },
+          "actualMenus": 102,
+          "understandingMenus": 102,
+          "visiblePeerQueries": 0,
+          "protectedPeerQueries": 0,
+          "bodySamples": 90,
+          "bodyState": {
+            "settled": 71,
+            "uncomfortable": 19
+          },
+          "bodyThermal": {
+            "hot": 6,
+            "warm": 37,
+            "comfortable": 47
+          },
+          "bodyEnergy": {
+            "waning": 7,
+            "low": 74,
+            "depleted": 9
+          },
+          "bodyThirst": {
+            "quenched": 82,
+            "dry mouth": 8
+          },
+          "bodyHunger": {
+            "content": 32,
+            "peckish": 15,
+            "hungry": 43
+          },
+          "contactResults": {
+            "object_held": 2
+          },
+          "comparableOwnShortEpisodes": 0,
+          "shortWitnesses": 0,
+          "waitSupportedQueries": 0
+        },
+        {
+          "actor": "mira",
+          "fromSimSeconds": 0,
+          "toSimSeconds": 900,
+          "decisions": 237,
+          "decisionNeeds": {
+            "understanding": 149,
+            "water": 6,
+            "food": 80,
+            "rest": 2
+          },
+          "actions": {
+            "inspect_object": 33,
+            "catch": 9,
+            "pull": 19,
+            "grasp": 18,
+            "strike": 23,
+            "move": 71,
+            "fill_flask": 2,
+            "drink": 3,
+            "sample": 26,
+            "release": 9,
+            "rest": 2,
+            "swim": 4,
+            "wait": 18
+          },
+          "actualMenus": 120,
+          "understandingMenus": 120,
+          "visiblePeerQueries": 86,
+          "protectedPeerQueries": 5,
+          "bodySamples": 89,
+          "bodyState": {
+            "settled": 89
+          },
+          "bodyThermal": {
+            "cool": 9,
+            "comfortable": 45,
+            "warm": 35
+          },
+          "bodyEnergy": {
+            "steady": 11,
+            "waning": 72,
+            "low": 6
+          },
+          "bodyThirst": {
+            "quenched": 88,
+            "dry mouth": 1
+          },
+          "bodyHunger": {
+            "content": 89
+          },
+          "contactResults": {
+            "OBJECT_OBSERVED": 30,
+            "piece_detached": 12,
+            "object_still_attached": 6,
+            "nothing_detached": 5,
+            "object_struck": 17,
+            "piece_displaced": 3,
+            "object_held": 7,
+            "object_recoiled": 2,
+            "object_resists_grasp": 1,
+            "object_resists_pull": 1
+          },
+          "comparableOwnShortEpisodes": 49,
+          "shortWitnesses": 2,
+          "waitSupportedQueries": 0
+        },
+        {
+          "actor": "mira",
+          "fromSimSeconds": 900,
+          "toSimSeconds": 1800,
+          "decisions": 127,
+          "decisionNeeds": {
+            "food": 93,
+            "water": 4,
+            "rest": 5,
+            "understanding": 25
+          },
+          "actions": {
+            "move": 93,
+            "drink": 3,
+            "fill_flask": 1,
+            "rest": 4,
+            "swim": 6,
+            "wait": 19,
+            "sleep": 1
+          },
+          "actualMenus": 0,
+          "understandingMenus": 0,
+          "visiblePeerQueries": 0,
+          "protectedPeerQueries": 0,
+          "bodySamples": 90,
+          "bodyState": {
+            "settled": 14,
+            "uncomfortable": 76
+          },
+          "bodyThermal": {
+            "warm": 29,
+            "comfortable": 61
+          },
+          "bodyEnergy": {
+            "low": 62,
+            "depleted": 28
+          },
+          "bodyThirst": {
+            "quenched": 87,
+            "dry mouth": 3
+          },
+          "bodyHunger": {
+            "content": 9,
+            "peckish": 15,
+            "hungry": 66
+          },
+          "contactResults": {},
+          "comparableOwnShortEpisodes": 0,
+          "shortWitnesses": 0,
+          "waitSupportedQueries": 0
+        }
+      ]
+    }
+  ]
+}

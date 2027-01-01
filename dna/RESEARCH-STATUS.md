@@ -651,3 +651,14 @@ and no reliable positive/negative discrimination. All four individual
 lives improved versus original, but action-information prediction is not
 decision-ready. Candidate and guards archived, no extra genome module or
 rank enabled. Next: natural recurrence and better opportunity context.
+
+### Jan1 22:50 UTC: longer lives reveal an opportunity constraint
+The same two positive/negative firsthand wait lives extended to 1800s,
+with exact ordinary native prefix and private memory parity (112 checks).
+58 and 22 later same-scope menus, no genuine second eligible observation
+pause under existing protection (408 checks). In latter 900s neither
+individual had any actual visible peer query in either life; energy
+declined and Mira had zero optional menus. Longer life alone is not
+enough; improve natural social re-encounter and sustainable bodily care
+rather than force repeats. Fresh phase holdout remains frozen, no rank
+or default change.

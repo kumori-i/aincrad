@@ -1,0 +1,240 @@
+{
+  "checks": 112,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74230,
+      "originalSeconds": 420,
+      "extensionSeconds": 1800,
+      "prefix": {
+        "decisions": {
+          "count": 283,
+          "hash": "d79316aa9c390cf981e07fb89cfb53ac873cd044a2f54aec134999e210bfca8d"
+        },
+        "rows": {
+          "count": 847,
+          "hash": "d4b57f692cb2d7ea50f0cfbdb631770562e59f124d63bac446c8fefa38984fb6"
+        },
+        "frames": {
+          "count": 3358,
+          "hash": "5a683f06a11aeba47676aa2c25fdc4e375200e7ec0cf8e264ff5c430cbd88ac6"
+        },
+        "menus": {
+          "count": 228,
+          "hash": "cd0cc0a9388f31aff14476db25680a8abeb598de35e359357ec7e578af12ae89"
+        },
+        "forecasts": {
+          "count": 90,
+          "hash": "880c494bd10fcad66689f79a38e7f90c774b4b337c04c15d601f378fe6f8b051"
+        },
+        "contacts": {
+          "count": 138,
+          "hash": "bcdfb4def68703a1b20da7d0c55e29562b28fe4dcfeceee4cd4618cbcebedfe0"
+        },
+        "bodySamples": {
+          "count": 82,
+          "hash": "cd93543a3cceea55d2e47e0ff23b020c1e5ba74caed806982d9ecb1675646992"
+        },
+        "peerRouteQueries": {
+          "count": 75,
+          "hash": "673e0c9aeebf0c2b02e18d2706495fed412acf4651699556be0f20b7571ce5f6"
+        },
+        "appraisalEvents": {
+          "count": 0,
+          "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "pauseAssessments": {
+          "count": 75,
+          "hash": "c344ac4e551b9412c1bb2ff7f019eb4ff03c7480dac3fbed19de98056ea7135e"
+        },
+        "pauseChoices": {
+          "count": 1,
+          "hash": "707535d029fd0eba2800c89a26a0eff5c06ee8ab03a332cc224486aeb41151b5"
+        },
+        "spatialQueries": {
+          "count": 183,
+          "hash": "eeeb3544249bf5ce94ff6620bed2c49882fb52c545c1a5c3756505ac463187c0"
+        },
+        "noveltyQueries": {
+          "count": 183,
+          "hash": "f973c0e23f9c7a1741afa1c2c411b03d4af2e79ef19900df9221eae5294f0d11"
+        },
+        "sampleQueries": {
+          "count": 167,
+          "hash": "7f4695aed97ed83c1dd3f801bba8addae9a3c639579ab23e2a709c36e99cd5a0"
+        },
+        "needQueries": {
+          "count": 165,
+          "hash": "51ef31f36e3466c13c38d604c360fb0da6f5e755a08ff30ab316b7f05e3d9240"
+        },
+        "thermalQueries": {
+          "count": 0,
+          "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "jointChoices": {
+          "count": 1,
+          "hash": "9a2893440fe756a5dfb8e74ff1d9823ab3f1454be6fa801f34e976ff08f55eb2"
+        },
+        "peerAppearanceSelections": {
+          "count": 0,
+          "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "memory": [
+        {
+          "actor": "mira",
+          "records": 19,
+          "queries": 64,
+          "recordHash": "c63364e26f28169b3e1da4acb53fea09f198b384eb99e84a0dea03da89f76e04",
+          "queryHash": "46e32fc6968afe174b7a3dc56c9959e0446bcd02130f3ecc9910e134cb3be082"
+        },
+        {
+          "actor": "aster",
+          "records": 19,
+          "queries": 84,
+          "recordHash": "ddfbbdda5eb4a5180923ab01f5ee5650a198d5f6e3e906a91d4dd8a125c353a8",
+          "queryHash": "e518e7b0880e574730e32a14e6285b85a2e90d07f0aa5b9213f6b2c48140bd17"
+        }
+      ],
+      "finalBody": [
+        {
+          "actor": "aster",
+          "elapsed": 1799.9999999986917,
+          "physiology": {
+            "availableEnergyKcal": 257.78244492481514,
+            "waterDeficitMl": 123.59057905982746,
+            "health": 99.99454928666104,
+            "condition": 100
+          }
+        },
+        {
+          "actor": "mira",
+          "elapsed": 1799.9999999986917,
+          "physiology": {
+            "availableEnergyKcal": 233.9091628988782,
+            "waterDeficitMl": 94.6883652957825,
+            "health": 99.99950501364555,
+            "condition": 100
+          }
+        }
+      ]
+    },
+    {
+      "seed": 74231,
+      "originalSeconds": 900,
+      "extensionSeconds": 1800,
+      "prefix": {
+        "decisions": {
+          "count": 488,
+          "hash": "7166a160d78bba49e1c498721534db3d4a77450f2a42b3c0e7cdd561d9ef22c1"
+        },
+        "rows": {
+          "count": 1463,
+          "hash": "0f9d502302c831154a35380a349492fd4019304a56c1c0fea8b8b9492f25423f"
+        },
+        "frames": {
+          "count": 7198,
+          "hash": "f0788781c1586f2032c998daf5f6195669e43c28e988ad78138c5d3141ad6e4a"
+        },
+        "menus": {
+          "count": 312,
+          "hash": "2a09441e54c94531363525c28ae18c931b8a7930f542fda56dfc80dcb8bb121b"
+        },
+        "forecasts": {
+          "count": 124,
+          "hash": "0950a665278a28222f852a702c2da0350b7b7f657b8ecdadabec730680602081"
+        },
+        "contacts": {
+          "count": 195,
+          "hash": "d866be77dd6b6c9ccdc512ce2bc2dc6db9e706421b215f8583e0e52c37ab0a19"
+        },
+        "bodySamples": {
+          "count": 178,
+          "hash": "ab37f422b6efbfc9af3b910558f3feb32500cd8f753e7cf8ed8f270e12fd7fad"
+        },
+        "peerRouteQueries": {
+          "count": 175,
+          "hash": "675a75b72e74567c61746c3a3b6ebfd49e62d08b0d70fbed5af7ff1d105c24f2"
+        },
+        "appraisalEvents": {
+          "count": 0,
+          "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "pauseAssessments": {
+          "count": 172,
+          "hash": "4ad7e547921cb642a4edeb204a2c4dd38403bf5c33df76071882ca61df80e615"
+        },
+        "pauseChoices": {
+          "count": 1,
+          "hash": "83850f5620c7d02f900baa80b18a78a1693885cc51c186f7d620c6703c588a8a"
+        },
+        "spatialQueries": {
+          "count": 176,
+          "hash": "5c1b41e076628100d279b4e5d6e0139fdb3495062252441db2bb8561b99d0fe8"
+        },
+        "noveltyQueries": {
+          "count": 176,
+          "hash": "d55e5577818facf7e07208efa9f7d82c58039254fda196976e8d588fca13a52c"
+        },
+        "sampleQueries": {
+          "count": 192,
+          "hash": "2be35ab7cca7de9a1e017e188996e25cb5e0cffabd0ecc86b7e6b3d6e59d8813"
+        },
+        "needQueries": {
+          "count": 190,
+          "hash": "8c7fbf198aecf88d2a3cd4646ac77376417aa4e61e940fc7dafbdcefba5766e8"
+        },
+        "thermalQueries": {
+          "count": 0,
+          "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "jointChoices": {
+          "count": 1,
+          "hash": "fe9d5c79b0ae291140cdffe68b29de20180ff6721f4c8b6ceef33eec7f32974e"
+        },
+        "peerAppearanceSelections": {
+          "count": 0,
+          "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "memory": [
+        {
+          "actor": "aster",
+          "records": 52,
+          "queries": 178,
+          "recordHash": "2c9493cd1872bb1872d907b7108e08c0a2b50b491e9cd5901a488bd8585c3fad",
+          "queryHash": "acee6fab8125958088f010c3cfe8404039d4ccc28402a816738b0d12328196e7"
+        },
+        {
+          "actor": "mira",
+          "records": 51,
+          "queries": 172,
+          "recordHash": "e5441c9971e629921b85f6480af075b7664fbb5f8e3500e749dd62254da7b0f1",
+          "queryHash": "a39c3cb6140489d789489294d73834ae6d4b8fc5f16a61ca5c27cc88ae9b07ca"
+        }
+      ],
+      "finalBody": [
+        {
+          "actor": "aster",
+          "elapsed": 1799.9999999986917,
+          "physiology": {
+            "availableEnergyKcal": 209.3474311371822,
+            "waterDeficitMl": 97.26191921443491,
+            "health": 99.9936015378815,
+            "condition": 100
+          }
+        },
+        {
+          "actor": "mira",
+          "elapsed": 1799.9999999986917,
+          "physiology": {
+            "availableEnergyKcal": 172.42526645538666,
+            "waterDeficitMl": 346.93371251828694,
+            "health": 99.99780996057419,
+            "condition": 100
+          }
+        }
+      ]
+    }
+  ]
+}
