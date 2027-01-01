@@ -1,0 +1,33 @@
+--- ../native-seeded-habitat/fresh/native-radial-port.mjs	2026-12-31 20:36:01.606110685 -0600
++++ fresh/native-radial-port.mjs	2026-12-31 21:06:12.384684208 -0600
+@@ -1,3 +1,4 @@
++import {directedPrefixWindows} from './directed-prefix.mjs';
+ import {createRadialMemory,radialSegments,radialVector} from './radial-memory.mjs';
+ import {createPrefixMemory,prefixWindows} from './prefix-memory.mjs';
+ import {ownMotionProof} from './own-motion-proof.mjs';
+@@ -20,7 +21,7 @@
+   // peer target, body labels, action phase, hidden contact truth, world state.
+   const sense={t:f.t,actor:f.actor,epoch:f.epoch,scene:f.scene,awake:f.awake,peer:f.peer?.id?{id:f.peer.id}:null,ownMotor:f.ownMotor,peerMotor:f.peerMotor,ownLocalContact:f.ownLocalContact,peerLocalContact:f.peerLocalContact};
+   frames.push(structuredClone(sense));if(frames.length>RADIAL_PORT_RULES.frames)frames.shift();stats.frames++;
+-  const learned=[],fullQueries=[],prefixQueries=[];
++  const learned=[],fullQueries=[],prefixQueries=[],directedFullQueries=[],directedPrefixQueries=[];
+   for(const z of radialSegments(frames,'own').segments.filter(z=>z.end===f.t)){
+    const cs=contacts.filter(c=>c.t>=z.begin&&c.t<z.first&&c.endTick>z.last&&c.endTick<=z.end);
+    if(cs.length!==1){stats.ownUnqualified++;continue;}
+@@ -39,7 +40,15 @@
+    const all=prefix.recognize(z),directed=prefix.recognize(z,{directedOnly:true});stats.prefixQueries++;
+    prefixQueries.push({actor:s.actor,peer:z.peer,scene,t:f.t,begin:z.begin,observedFirst:z.first,all,directed});
+   }
+-  return {learned,fullQueries,prefixQueries};
++  for(const z of radialSegments(frames,'peer').segments.filter(z=>z.end===f.t&&z.source==='directed')){
++   const all=full.recognize(z),directed=full.recognize(z,{directedOnly:true});
++   directedFullQueries.push({actor:s.actor,peer:z.peer,scene,t:f.t,begin:z.begin,all,directed});
++  }
++  for(const z of directedPrefixWindows(frames,'peer').filter(z=>z.last===f.t)){
++   const all=prefix.recognize(z),directed=prefix.recognize(z,{directedOnly:true});
++   directedPrefixQueries.push({actor:s.actor,peer:z.peer,scene,t:f.t,begin:z.begin,observedFirst:z.first,all,directed});
++  }
++  return {learned,fullQueries,prefixQueries,directedFullQueries,directedPrefixQueries};
+  }
+  return Object.freeze({contact,frame,stats:()=>({...stats}),inspect:()=>({full:full?.inspect()??[],prefix:prefix?.inspect().map(r=>({label:r.label,event:r.event,end:r.end,source:r.source}))??[]}),close(){if(closed)return;closed=true;full?.close();prefix?.close();frames=[];contacts=[];}});
+ }

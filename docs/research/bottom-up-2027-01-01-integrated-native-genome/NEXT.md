@@ -1,6 +1,6 @@
 # Next development: use additional genuinely sensed opportunities
 
-The genome now has 44 modules, 54 tracked capabilities and
+The genome now has 45 modules, 55 tracked capabilities and
 five host interfaces; native/default and saved games remain
 unchanged. The full 41-module suite passed, later module
 guards passed and the full 44-module transcript reached both exact raw parity
@@ -117,11 +117,24 @@ final output; new targeted guards passed after reconnect.
     timed out; same actual inspection and all five later
     nourishment receipts at identical times. No advantage.
 
-**Next**: independently test the direct-contact ambient inquiry
-in the other frozen seed. Existing safe optional contact,
-no food/action meaning, same sensory evidence and margin.
-Do not keep tuning the same route. Then verify clean source-only
-reconstruction of this extended package.
+21. [Clean source-only reconstruction](SOURCE-PREPARATION-2027-01-01-0300.md)
+    completed 30 labs and 1567 exact checksums.
+22. [Direct-contact ambient shadow](ambient-contact/SELECTION-RESULT.md)
+    exactly reproduced 48 fields, selected first real contact
+    alternative in independent seed1 at tick 5994. [Matched result](ambient-contact/RESULT.md):
+    first grasp failed, but later personal pull and water relief
+    were 31.4s and 24.5s earlier. [Core genome module](ambient-change/PORTABLE-RESULT.md)
+    reproduces all three native observation audits exactly.
+23. [Directed visual and delayed social inquiry](directed-social/RESULT.md)
+    identified 86/127 complete motions correctly, no wrong;
+    24 peer-source/motor pairs matched actual offline truth.
+    Aster could recognize Mira’s first carcass pull from
+    earlier own motor evidence, but hands were full at later
+    menus. Seed1 has two actual safe inquiry alternatives.
+
+**Next**: [verify actual directed social live shadow](directed-live/PROTOCOL.md),
+then test the first qualifying retained peer motor/source
+association in a native matched choice. No cause/food labels.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

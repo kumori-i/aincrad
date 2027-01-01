@@ -610,6 +610,23 @@
       ],
       "finding": "Two actual 480s full-rate local sensing replays exactly reproduce 48 fields each. Adaptive due-only sampled replay: 27.86% and 43.75% fewer local samples, 2206/2225 and 1497/1548 moving-animal forecast counts respectively; near full-rate position-persistence MSE; 5028 checks. Actual live habitat-1 port made 2160 rather than 3840 added sensor calls, exact samples/events and all 48 original fields reproduced (2211 checks). A separate opt-in matched native memory-use test (64 checks) causally changed a choice; paid moving-target interaction ended outside reach, while control detached grass.",
       "limit": "Experimental live due-only sampling port verified; original native behavior and sensor schedule unchanged. Host-provided cadence parameters, private actor scope, no hidden locations, rank authority, general motion predictor or subjective emotion. No learning or survival advantage verified from memory-use test; production unchanged."
+    },
+    {
+      "id": "ambient-observed-change",
+      "name": "Private curiosity memory of visible changes near other bodies",
+      "status": "research-verified",
+      "implementation": [
+        "dna/experimental/ambient-change-memory.mjs",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-change/ambient-change.mjs"
+      ],
+      "evidence": [
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-change/PORTABLE-RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-change/RESULT.md",
+        "docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-contact/RESULT.md",
+        "dna/tests/ambient-change-memory.mjs"
+      ],
+      "finding": "Exact portable core parity on three actual traces. Seed0 route-rank changed choice, both routes timed out and later discoveries unchanged. Independent seed1 direct contact changed actual choice 2.3s earlier; first grasp paid observed nondetachment, later own pull acquired material 31.4s earlier and sampled water relief recognized 24.5s earlier than shadow. Same final coarse body state.",
+      "limit": "Tentative observable change near a moving/peer body, never causal attribution or food meaning. One matched episode of earlier downstream discovery, not proof the grasp failure caused pulling or nutrition/generalization. Native guard and rank opt-in; portable memory has no actuation or default authority."
     }
   ]
 }

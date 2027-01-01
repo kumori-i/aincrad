@@ -1003,6 +1003,29 @@
       "capabilities": [
         "adaptive-local-attention"
       ]
+    },
+    {
+      "id": "ambient-observation-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/ambient-change-memory.mjs"
+      ],
+      "factory": "createAmbientChangeMemory",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 64,
+        "maxAgeTicks": 3600,
+        "frameStep": 15,
+        "reach": 80
+      },
+      "capabilities": [
+        "ambient-observed-change"
+      ]
     }
   ],
   "experimentalRuntime": {

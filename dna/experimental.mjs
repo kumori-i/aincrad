@@ -56,3 +56,5 @@ export {createAdmissionMemory,ADMISSION_RULES} from "./experimental/admission-me
 export {attestReachEnvelope} from "./experimental/reach-envelope.mjs";
 
 export {createAdaptiveCadence,CADENCE_RULES} from "./experimental/adaptive-cadence.mjs";
+
+export {createAmbientChangeMemory,AMBIENT_CHANGE_RULES} from './experimental/ambient-change-memory.mjs';

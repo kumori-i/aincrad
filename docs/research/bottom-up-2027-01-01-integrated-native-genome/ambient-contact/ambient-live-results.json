@@ -1,0 +1,304 @@
+{
+  "checks": 16,
+  "selection": {
+    "t": 5994,
+    "actor": "mira",
+    "at": 99.89999999999561,
+    "scope": {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "proposal": {
+      "reason": "eligible",
+      "index": 1,
+      "gap": 0.09081089962273836,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:503"
+        },
+        "score": 9.916534683667123,
+        "origin": null
+      },
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:716"
+        },
+        "score": 10.007345583289862,
+        "origin": null
+      },
+      "prior": [
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 2745,
+          "at": 45.749999999998685,
+          "source": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 44,
+          "after": 43,
+          "nearby": [
+            "aster",
+            "object:508"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        }
+      ],
+      "uncertain": true
+    }
+  },
+  "prior": {
+    "decisions": "8aa5c7cc73273a570a930313c646bfb5fe9c5c33480e64ae42fd7953e84c24be",
+    "rows": "e0bd017c826501d05f516b602a8cc4e0cab24297139a8fd35fd554cc9214fe69",
+    "contacts": "344ba772d2d89d85c4c594686d30b99453f25e1da0429b583d11504618e74749",
+    "bodySamples": "2d9324e0e3c5ad897a361b3893cc0318a3f57fac263cb5f4f1d0cc6270b0adaf",
+    "frames": "c9551e3d3cf514aa7793433f66a518a24b60713bfdcfb1156745eb1116c23350",
+    "chainReceipts": "6a064783fa9d24996aa8f2c525a6b25fe21cf65ccecd5a59f4ce6849d575a706",
+    "ambientRecords": "a5e1d85443ef3f34e76e036b4bc7a38871702d0368d8a3dc09a35bd611b3416f"
+  },
+  "first": {
+    "index": 71,
+    "shadow": {
+      "t": 5994,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 99.89999999999561,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:716"
+      },
+      "need": "understanding"
+    },
+    "active": {
+      "t": 5994,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 99.89999999999561,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    }
+  },
+  "shadow": {
+    "gate": {
+      "t": 5994,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 99.89999999999561,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:716"
+      },
+      "need": "understanding"
+    },
+    "immediate": {
+      "physical": "unknown",
+      "paid": {
+        "startedAt": 99.89999999999561,
+        "endedAt": 101.53333333332886,
+        "wallSeconds": 1.6333333333332405,
+        "paidSeconds": 1.620828634287838,
+        "exactClockEquality": false
+      },
+      "result": {
+        "ok": true,
+        "code": "OBJECT_OBSERVED",
+        "durationSeconds": 1.620828634287838
+      }
+    },
+    "route": null,
+    "firstContact": {
+      "t": 6132,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 102.19999999999548,
+      "action": {
+        "type": "inspect_object",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    },
+    "physical": "unknown",
+    "chains": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:503",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "pull",
+        "firstEvent": 108,
+        "acquiredAt": 139.06666666666948,
+        "outputTarget": "object:720",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 112,
+        "sampledAt": 145.1166666666743,
+        "ingestionId": "ingestion:7",
+        "feedbackId": "feedback:47",
+        "recognitionEvent": 342,
+        "recognizedAt": 415.13333333328444,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  },
+  "active": {
+    "gate": {
+      "t": 5994,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 99.89999999999561,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    },
+    "immediate": {
+      "physical": "observed-nondetachment",
+      "paid": {
+        "startedAt": 99.89999999999561,
+        "endedAt": 102.29999999999548,
+        "wallSeconds": 2.3999999999998636,
+        "paidSeconds": 2.3929420952904543,
+        "exactClockEquality": false
+      },
+      "result": {
+        "ok": false,
+        "code": "object_still_attached",
+        "durationSeconds": 2.3929420952904543
+      }
+    },
+    "route": null,
+    "firstContact": {
+      "t": 5994,
+      "actor": "mira",
+      "epoch": 0,
+      "at": 99.89999999999561,
+      "action": {
+        "type": "grasp",
+        "targetId": "object:503"
+      },
+      "need": "understanding"
+    },
+    "physical": "observed-nondetachment",
+    "chains": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:503",
+        "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "firstMotor": "pull",
+        "firstEvent": 87,
+        "acquiredAt": 107.66666666666184,
+        "outputTarget": "object:719",
+        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "secondMotor": "sample",
+        "secondEvent": 98,
+        "sampledAt": 120.6166666666611,
+        "ingestionId": "ingestion:6",
+        "feedbackId": "feedback:60",
+        "recognitionEvent": 330,
+        "recognizedAt": 390.6333333333067,
+        "effect": "water relief",
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none"
+      }
+    ],
+    "final": [
+      {
+        "actor": "aster",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "walking",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        }
+      },
+      {
+        "actor": "mira",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "resting",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        }
+      }
+    ]
+  }
+}

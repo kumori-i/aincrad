@@ -1,0 +1,5704 @@
+{
+  "checks": 277,
+  "results": {
+    "long": {
+      "hashes": {
+        "directedFull": "42f187cb1fe3cbb0c1d17155e72699b46411a937e71943b3fb5067a68588636f",
+        "directedPrefix": "faab176d18b8b4a27dd8cc2045b4eb1f613b41314fedf58deec040aadc28eb35",
+        "directedChanges": "966359822f439c7601d43cb8bb664cc79f65a086d96da21adfaf360796ab27ab"
+      },
+      "ownLearned": 137,
+      "localFull": 37,
+      "localPrefix": 358,
+      "directedFull": 93,
+      "directedPrefix": 962,
+      "fullScores": {
+        "all:abstain": 28,
+        "directed:abstain": 26,
+        "all:correct": 65,
+        "directed:correct": 67
+      },
+      "prefixScores": {
+        "all:abstain": 504,
+        "directed:abstain": 493,
+        "all:correct": 457,
+        "directed:correct": 468,
+        "all:wrong": 1,
+        "directed:wrong": 1
+      },
+      "firstPrefix": {
+        "all:correct": 56,
+        "directed:correct": 68,
+        "all:abstain": 12,
+        "all:wrong": 1,
+        "directed:wrong": 1
+      },
+      "fullExamples": [
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 390,
+          "begin": 135,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 0
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 0
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:683",
+            "t": 149,
+            "end": 389
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 495,
+          "begin": 330,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 0
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 0
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:585",
+            "t": 335,
+            "end": 485
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 765,
+          "begin": 510,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 1
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 1
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:585",
+            "t": 524,
+            "end": 764
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 1095,
+          "begin": 855,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                12
+              ]
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                12
+              ]
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:580",
+            "t": 858,
+            "end": 1093
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 1110,
+          "begin": 795,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 1
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 1
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:683",
+            "t": 803,
+            "end": 1103
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 1290,
+          "begin": 1125,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                10
+              ]
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                10
+              ]
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:683",
+            "t": 1133,
+            "end": 1283
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 1380,
+          "begin": 1140,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 1
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-classes",
+              "classes": 1
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:683",
+            "t": 1143,
+            "end": 1378
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 1485,
+          "begin": 1320,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                10
+              ]
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                10
+              ]
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:582",
+            "t": 1323,
+            "end": 1473
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 1725,
+          "begin": 1410,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "too-dissimilar",
+              "nearest": 0.2809013637446373,
+              "margin": 0.020051158442803807
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "too-dissimilar",
+              "nearest": 0.2809013637446373,
+              "margin": 0.020051158442803807
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:585",
+            "t": 1418,
+            "end": 1718
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 1755,
+          "begin": 1500,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03766294076222808,
+              "margin": 0.20824114197167432,
+              "ownEvent": 16,
+              "ownEnd": 1380
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03766294076222808,
+              "margin": 0.20824114197167432,
+              "ownEvent": 16,
+              "ownEnd": 1380
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:588",
+            "t": 1513,
+            "end": 1743
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 2010,
+          "begin": 1770,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.027022235942146314,
+              "margin": 0.2071393706462473,
+              "ownEvent": 12,
+              "ownEnd": 765
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.027022235942146314,
+              "margin": 0.2071393706462473,
+              "ownEvent": 12,
+              "ownEnd": 765
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:582",
+            "t": 1783,
+            "end": 2008
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 2250,
+          "begin": 2085,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                10
+              ]
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                10
+              ]
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:588",
+            "t": 2088,
+            "end": 2238
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 2355,
+          "begin": 2190,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.011532283297601925,
+              "margin": 0.2138143093347433,
+              "ownEvent": 18,
+              "ownEnd": 1485
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.011532283297601925,
+              "margin": 0.2138143093347433,
+              "ownEvent": 18,
+              "ownEnd": 1485
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:683",
+            "t": 2192,
+            "end": 2342
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 2625,
+          "begin": 2310,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 1.0664996410435622e-14,
+              "margin": 0.26133647337216587,
+              "ownEvent": 18,
+              "ownEnd": 1725
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 1.0664996410435622e-14,
+              "margin": 0.26133647337216587,
+              "ownEvent": 18,
+              "ownEnd": 1725
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:588",
+            "t": 2318,
+            "end": 2618
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 2895,
+          "begin": 2730,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.057901624532492195,
+              "events": [
+                16,
+                18,
+                27
+              ],
+              "distance": 0.05990066171164521
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.057901624532492195,
+              "events": [
+                16,
+                18,
+                27
+              ],
+              "distance": 0.05990066171164521
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:584",
+            "t": 2744,
+            "end": 2894
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 3165,
+          "begin": 2850,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 9.158908890513979e-15,
+              "events": [
+                14,
+                18
+              ],
+              "distance": 0.005600576865279254
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 9.158908890513979e-15,
+              "events": [
+                14,
+                18
+              ],
+              "distance": 0.005600576865279254
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:580",
+            "t": 2859,
+            "end": 3159
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 3240,
+          "begin": 2925,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                32
+              ]
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "insufficient-own-variation",
+              "events": [
+                32
+              ]
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:584",
+            "t": 2934,
+            "end": 3228
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 4125,
+          "begin": 3960,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.011532283297600966,
+              "margin": 0.21274601425692738,
+              "ownEvent": 26,
+              "ownEnd": 2355
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.011532283297600966,
+              "margin": 0.21274601425692738,
+              "ownEvent": 26,
+              "ownEnd": 2355
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:580",
+            "t": 3963,
+            "end": 4113
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 4455,
+          "begin": 4140,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.007711259862964709,
+              "events": [
+                14,
+                18,
+                36
+              ],
+              "distance": 0.020972368626257096
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.007711259862964709,
+              "events": [
+                14,
+                18,
+                36
+              ],
+              "distance": 0.020972368626257096
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:580",
+            "t": 4153,
+            "end": 4447
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 4605,
+          "begin": 4305,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.0056005768652789166,
+              "events": [
+                32,
+                43
+              ],
+              "distance": 0.02807789647144622
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.0056005768652789166,
+              "events": [
+                32,
+                43
+              ],
+              "distance": 0.02807789647144622
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 4308,
+            "end": 4596
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 5160,
+          "begin": 4920,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03766294076223168,
+              "events": [
+                6,
+                14,
+                21,
+                23
+              ],
+              "distance": 0.056544471497816474
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03766294076223168,
+              "events": [
+                6,
+                14,
+                21,
+                23
+              ],
+              "distance": 0.056544471497816474
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 4921,
+            "end": 5151
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 5355,
+          "begin": 5190,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.02279494727837077,
+              "margin": 0.20421127465050343,
+              "ownEvent": 55,
+              "ownEnd": 4125
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.02279494727837077,
+              "margin": 0.20421127465050343,
+              "ownEvent": 55,
+              "ownEnd": 4125
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:581",
+            "t": 5191,
+            "end": 5341
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 5670,
+          "begin": 5370,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007024583845273897,
+              "margin": 0.24025246527121788,
+              "ownEvent": 43,
+              "ownEnd": 3165
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007024583845273897,
+              "margin": 0.24025246527121788,
+              "ownEvent": 43,
+              "ownEnd": 3165
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 5381,
+            "end": 5663
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 5805,
+          "begin": 5505,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007885194671641269,
+              "margin": 0.2262352823965254,
+              "ownEvent": 18,
+              "ownEnd": 1725
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007885194671641269,
+              "margin": 0.2262352823965254,
+              "ownEvent": 18,
+              "ownEnd": 1725
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:683",
+            "t": 5514,
+            "end": 5802
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 6750,
+          "begin": 6450,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0057893767039094305,
+              "margin": 0.23230228365625658,
+              "ownEvent": 14,
+              "ownEnd": 1110
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0057893767039094305,
+              "margin": 0.23230228365625658,
+              "ownEvent": 14,
+              "ownEnd": 1110
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 6457,
+            "end": 6745
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 7110,
+          "begin": 6960,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 1.2859640736070308e-14,
+              "events": [
+                16,
+                18,
+                27,
+                55,
+                69
+              ],
+              "distance": 0.050388901692923496
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.050388901692929255,
+              "margin": 0.19952311052779187,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:717",
+            "t": 6961,
+            "end": 7108
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 7185,
+          "begin": 7020,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01378654616156114,
+              "margin": 0.20302027192666483,
+              "ownEvent": 10,
+              "ownEnd": 495
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01378654616156114,
+              "margin": 0.20302027192666483,
+              "ownEvent": 10,
+              "ownEnd": 495
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:716",
+            "t": 7027,
+            "end": 7174
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 8115,
+          "begin": 7830,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0064538410190763,
+              "margin": 0.23958209134062555,
+              "ownEvent": 88,
+              "ownEnd": 6750
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0064538410190763,
+              "margin": 0.23958209134062555,
+              "ownEvent": 88,
+              "ownEnd": 6750
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:722",
+            "t": 7836,
+            "end": 8112
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 8385,
+          "begin": 8220,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.012924319151736027,
+              "margin": 0.19736586545583168,
+              "ownEvent": 95,
+              "ownEnd": 7185
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.012924319151736027,
+              "margin": 0.19736586545583168,
+              "ownEvent": 95,
+              "ownEnd": 7185
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:722",
+            "t": 8229,
+            "end": 8373
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 8640,
+          "begin": 8490,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03078409391031368,
+              "margin": 0.2060205575431859,
+              "ownEvent": 33,
+              "ownEnd": 2895
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03078409391031368,
+              "margin": 0.2060205575431859,
+              "ownEvent": 33,
+              "ownEnd": 2895
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:581",
+            "t": 8499,
+            "end": 8640
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 8970,
+          "begin": 8670,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.004284120403029833,
+              "margin": 0.23680906787031566,
+              "ownEvent": 14,
+              "ownEnd": 1110
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.004284120403029833,
+              "margin": 0.23680906787031566,
+              "ownEvent": 14,
+              "ownEnd": 1110
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 8679,
+            "end": 8961
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 9915,
+          "begin": 9765,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.022102888135144837,
+              "margin": 0.20669772855156873,
+              "ownEvent": 113,
+              "ownEnd": 8640
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.022102888135144837,
+              "margin": 0.20669772855156873,
+              "ownEvent": 113,
+              "ownEnd": 8640
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:583",
+            "t": 9774,
+            "end": 9912
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 10230,
+          "begin": 9945,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006453841019073065,
+              "margin": 0.2395820913406317,
+              "ownEvent": 88,
+              "ownEnd": 6750
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006453841019073065,
+              "margin": 0.2395820913406317,
+              "ownEvent": 88,
+              "ownEnd": 6750
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:583",
+            "t": 9951,
+            "end": 10227
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 10230,
+          "begin": 9930,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007768928949026965,
+              "margin": 0.23262241813262777,
+              "ownEvent": 68,
+              "ownEnd": 5670
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007768928949026965,
+              "margin": 0.23262241813262777,
+              "ownEvent": 68,
+              "ownEnd": 5670
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:722",
+            "t": 9943,
+            "end": 10219
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 10770,
+          "begin": 10545,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006114711006301404,
+              "margin": 0.21747418521317657,
+              "ownEvent": 78,
+              "ownEnd": 6825
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01214459935398995,
+              "margin": 0.21144429686548802,
+              "ownEvent": 64,
+              "ownEnd": 5160
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 10549,
+            "end": 10758
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 11625,
+          "begin": 11400,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.012448850128747803,
+              "margin": 0.21487384901910395,
+              "ownEvent": 135,
+              "ownEnd": 10770
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.012448850128747803,
+              "margin": 0.21487384901910395,
+              "ownEvent": 135,
+              "ownEnd": 10770
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:583",
+            "t": 11403,
+            "end": 11612
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 12210,
+          "begin": 12045,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.026359963957914553,
+              "margin": 0.16862543351143366,
+              "ownEvent": 101,
+              "ownEnd": 8385
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.026359963957914553,
+              "margin": 0.16862543351143366,
+              "ownEvent": 101,
+              "ownEnd": 8385
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:584",
+            "t": 12059,
+            "end": 12197
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 12525,
+          "begin": 12225,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0072814640431616935,
+              "margin": 0.2367599417376713,
+              "ownEvent": 36,
+              "ownEnd": 3240
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0072814640431616935,
+              "margin": 0.2367599417376713,
+              "ownEvent": 36,
+              "ownEnd": 3240
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:584",
+            "t": 12236,
+            "end": 12512
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 12540,
+          "begin": 12390,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.014009785007100395,
+              "margin": 0.21107861952808285,
+              "ownEvent": 69,
+              "ownEnd": 5235
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01400978500710209,
+              "margin": 0.21107861952808116,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:582",
+            "t": 12397,
+            "end": 12533
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 12855,
+          "begin": 12570,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.007816473447300857,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155
+              ],
+              "distance": 0.03439243499918754
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.007816473447300857,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155
+              ],
+              "distance": 0.03439243499918754
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:582",
+            "t": 12572,
+            "end": 12843
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 13275,
+          "begin": 13065,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.024322095988762022,
+              "margin": 0.18861166689024045,
+              "ownEvent": 16,
+              "ownEnd": 1380
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.024322095988762022,
+              "margin": 0.18861166689024045,
+              "ownEvent": 16,
+              "ownEnd": 1380
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:584",
+            "t": 13072,
+            "end": 13273
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 13440,
+          "begin": 13230,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.015280442221261238,
+              "margin": 0.171055851378898,
+              "ownEvent": 14,
+              "ownEnd": 1095
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.015280442221261238,
+              "margin": 0.171055851378898,
+              "ownEvent": 14,
+              "ownEnd": 1095
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:582",
+            "t": 13235,
+            "end": 13436
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 13755,
+          "begin": 13545,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03043512587114411,
+              "events": [
+                12,
+                16,
+                64,
+                78,
+                105,
+                135,
+                155
+              ],
+              "distance": 0.033784789479174654
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.033784789479174654,
+              "margin": 0.16906948413158732,
+              "ownEvent": 64,
+              "ownEnd": 5160
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 13548,
+            "end": 13746
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 14235,
+          "begin": 13950,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.01180017944152374,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                74,
+                95,
+                119,
+                127,
+                149
+              ],
+              "distance": 0.012967534140458764
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.01180017944152374,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119,
+                149
+              ],
+              "distance": 0.012967534140458764
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 13962,
+            "end": 14233
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 14550,
+          "begin": 14340,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01855862967919963,
+              "margin": 0.17479438653248375,
+              "ownEvent": 14,
+              "ownEnd": 1095
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01855862967919963,
+              "margin": 0.17479438653248375,
+              "ownEvent": 14,
+              "ownEnd": 1095
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:580",
+            "t": 14348,
+            "end": 14543
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 15285,
+          "begin": 15075,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01718653125660804,
+              "margin": 0.1911428267338992,
+              "ownEvent": 165,
+              "ownEnd": 13275
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01718653125660804,
+              "margin": 0.1911428267338992,
+              "ownEvent": 165,
+              "ownEnd": 13275
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 15087,
+            "end": 15279
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 16335,
+          "begin": 16125,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.009554411769351833,
+              "margin": 0.21086548909710343,
+              "ownEvent": 181,
+              "ownEnd": 15285
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.009554411769351833,
+              "margin": 0.21086548909710343,
+              "ownEvent": 181,
+              "ownEnd": 15285
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:583",
+            "t": 16136,
+            "end": 16328
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 17085,
+          "begin": 16890,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03135658427453136,
+              "margin": 0.17863237012212915,
+              "ownEvent": 135,
+              "ownEnd": 10770
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03135658427453136,
+              "margin": 0.17863237012212915,
+              "ownEvent": 135,
+              "ownEnd": 10770
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:729",
+            "t": 16894,
+            "end": 17078
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 17310,
+          "begin": 17115,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.022506167015132954,
+              "margin": 0.19548831646909784,
+              "ownEvent": 135,
+              "ownEnd": 10770
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.022506167015132954,
+              "margin": 0.19548831646909784,
+              "ownEvent": 135,
+              "ownEnd": 10770
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:586",
+            "t": 17118,
+            "end": 17299
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 18375,
+          "begin": 18225,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.019351352601447776,
+              "margin": 0.19697944011241836,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.019351352601447776,
+              "margin": 0.19697944011241836,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:586",
+            "t": 18233,
+            "end": 18366
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 18720,
+          "begin": 18435,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006491113412543742,
+              "margin": 0.24125355977148275,
+              "ownEvent": 43,
+              "ownEnd": 3165
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006491113412543742,
+              "margin": 0.24125355977148275,
+              "ownEvent": 43,
+              "ownEnd": 3165
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 18446,
+            "end": 18712
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 19215,
+          "begin": 19020,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.029972784550882352,
+              "margin": 0.1899508149053495,
+              "ownEvent": 16,
+              "ownEnd": 1380
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.029972784550882352,
+              "margin": 0.1899508149053495,
+              "ownEvent": 16,
+              "ownEnd": 1380
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:585",
+            "t": 19026,
+            "end": 19212
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 19545,
+          "begin": 19260,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0015163745387148015,
+              "margin": 0.2532774823353654,
+              "ownEvent": 155,
+              "ownEnd": 12525
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0015163745387148015,
+              "margin": 0.2532774823353654,
+              "ownEvent": 155,
+              "ownEnd": 12525
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 19271,
+            "end": 19532
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 19890,
+          "begin": 19695,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03043512587114411,
+              "events": [
+                12,
+                16,
+                64,
+                78,
+                105,
+                135,
+                155,
+                168,
+                181,
+                204,
+                206
+              ],
+              "distance": 0.03791816270665495
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.031465122321423004,
+              "events": [
+                12,
+                16,
+                64,
+                135,
+                155,
+                168,
+                181,
+                204,
+                206
+              ],
+              "distance": 0.03791816270665495
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:729",
+            "t": 19703,
+            "end": 19887
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 20160,
+          "begin": 19965,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.015586360137595241,
+              "margin": 0.21882810439057276,
+              "ownEvent": 206,
+              "ownEnd": 17310
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.015586360137595241,
+              "margin": 0.21882810439057276,
+              "ownEvent": 206,
+              "ownEnd": 17310
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:730",
+            "t": 19967,
+            "end": 20148
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 20475,
+          "begin": 20325,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0100767203795518,
+              "margin": 0.2036860413283739,
+              "ownEvent": 10,
+              "ownEnd": 495
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0100767203795518,
+              "margin": 0.2036860413283739,
+              "ownEvent": 10,
+              "ownEnd": 495
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:729",
+            "t": 20331,
+            "end": 20464
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 20625,
+          "begin": 20445,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.028839799259566395,
+              "margin": 0.17015254577368724,
+              "ownEvent": 14,
+              "ownEnd": 1095
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.028839799259566395,
+              "margin": 0.17015254577368724,
+              "ownEvent": 14,
+              "ownEnd": 1095
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:719",
+            "t": 20450,
+            "end": 20620
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 20775,
+          "begin": 20490,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 5.933188460051915e-15,
+              "margin": 0.23075185094645864,
+              "ownEvent": 194,
+              "ownEnd": 16200
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.011291482510946702,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232
+              ],
+              "distance": 0.01652506247705276
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 20504,
+            "end": 20770
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 21375,
+          "begin": 21225,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.014086006724702867,
+              "margin": 0.20253379245897793,
+              "ownEvent": 246,
+              "ownEnd": 20475
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.014086006724702867,
+              "margin": 0.20253379245897793,
+              "ownEvent": 246,
+              "ownEnd": 20475
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:729",
+            "t": 21232,
+            "end": 21365
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 22320,
+          "begin": 22050,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0025762493275266712,
+              "margin": 0.23258871743396697,
+              "ownEvent": 95,
+              "ownEnd": 8115
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0025762493275266712,
+              "margin": 0.23258871743396697,
+              "ownEvent": 95,
+              "ownEnd": 8115
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 22056,
+            "end": 22317
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 22965,
+          "begin": 22785,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0321827424326122,
+              "margin": 0.1712081531705759,
+              "ownEvent": 165,
+              "ownEnd": 13275
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0321827424326122,
+              "margin": 0.1712081531705759,
+              "ownEvent": 165,
+              "ownEnd": 13275
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 22795,
+            "end": 22963
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 23475,
+          "begin": 23205,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0029051449525982188,
+              "margin": 0.24823584665492368,
+              "ownEvent": 183,
+              "ownEnd": 14775
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.003542213309083722,
+              "margin": 0.24759877829843818,
+              "ownEvent": 32,
+              "ownEnd": 2625
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 23214,
+            "end": 23466
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 24435,
+          "begin": 24255,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.028693696388473817,
+              "margin": 0.1679972338307362,
+              "ownEvent": 64,
+              "ownEnd": 5160
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.028693696388473817,
+              "margin": 0.1679972338307362,
+              "ownEvent": 64,
+              "ownEnd": 5160
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 24256,
+            "end": 24430
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 25050,
+          "begin": 24900,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.013444354483350516,
+              "margin": 0.19184624253591534,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.013444354483350516,
+              "margin": 0.19184624253591534,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:587",
+            "t": 24910,
+            "end": 25043
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 25335,
+          "begin": 25080,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.00856552166672833,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177,
+                183,
+                248,
+                268
+              ],
+              "distance": 0.02059638879679708
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.00856552166672833,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177,
+                248,
+                268
+              ],
+              "distance": 0.02059638879679708
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 25083,
+            "end": 25330
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 26505,
+          "begin": 26235,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.010500123054481371,
+              "margin": 0.21972501623592716,
+              "ownEvent": 68,
+              "ownEnd": 5670
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.010500123054481371,
+              "margin": 0.21972501623592716,
+              "ownEvent": 68,
+              "ownEnd": 5670
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 26246,
+            "end": 26502
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 27510,
+          "begin": 27255,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.008876180593934203,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177,
+                183,
+                248,
+                268,
+                335
+              ],
+              "distance": 0.01989238652783582
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.008876180593934203,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177,
+                248,
+                268,
+                335
+              ],
+              "distance": 0.01989238652783582
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 27259,
+            "end": 27502
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 27675,
+          "begin": 27540,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01524250265695555,
+              "margin": 0.23249658501858317,
+              "ownEvent": 83,
+              "ownEnd": 7110
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01524250265695555,
+              "margin": 0.23249658501858317,
+              "ownEvent": 83,
+              "ownEnd": 7110
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:586",
+            "t": 27541,
+            "end": 27672
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 27960,
+          "begin": 27705,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007132719250552571,
+              "margin": 0.22356740490576313,
+              "ownEvent": 95,
+              "ownEnd": 8115
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.007132719250552571,
+              "margin": 0.22356740490576313,
+              "ownEvent": 95,
+              "ownEnd": 8115
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 27712,
+            "end": 27959
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 27975,
+          "begin": 27825,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03253652307894895,
+              "margin": 0.16833248257439376,
+              "ownEvent": 188,
+              "ownEnd": 14985
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03729333110256539,
+              "margin": 0.16357567455077732,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:730",
+            "t": 27839,
+            "end": 27970
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 29415,
+          "begin": 29265,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0318189727791155,
+              "margin": 0.16400668354425604,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0318189727791155,
+              "margin": 0.16400668354425604,
+              "ownEvent": 16,
+              "ownEnd": 1290
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:719",
+            "t": 29279,
+            "end": 29407
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 29610,
+          "begin": 29475,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.009792930878837598,
+              "margin": 0.22993512556249845,
+              "ownEvent": 83,
+              "ownEnd": 7110
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.009792930878837598,
+              "margin": 0.22993512556249845,
+              "ownEvent": 83,
+              "ownEnd": 7110
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:736",
+            "t": 29478,
+            "end": 29606
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 29865,
+          "begin": 29730,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.019700601123289776,
+              "margin": 0.20903763887370835,
+              "ownEvent": 382,
+              "ownEnd": 29610
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.019700601123289776,
+              "margin": 0.20903763887370835,
+              "ownEvent": 382,
+              "ownEnd": 29610
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:737",
+            "t": 29733,
+            "end": 29859
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 30630,
+          "begin": 30375,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0024918738106169927,
+              "margin": 0.24213040901525432,
+              "ownEvent": 73,
+              "ownEnd": 5805
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0024918738106169927,
+              "margin": 0.24213040901525432,
+              "ownEvent": 73,
+              "ownEnd": 5805
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 30385,
+            "end": 30625
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 35850,
+          "begin": 35670,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03043512587114411,
+              "events": [
+                12,
+                16,
+                64,
+                78,
+                105,
+                135,
+                155,
+                168,
+                181,
+                204,
+                206,
+                238,
+                240,
+                245,
+                289,
+                424,
+                434
+              ],
+              "distance": 0.0371608835948706
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.036457751278409355,
+              "events": [
+                12,
+                16,
+                64,
+                135,
+                155,
+                168,
+                181,
+                204,
+                206,
+                245,
+                289
+              ],
+              "distance": 0.0371608835948706
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:741",
+            "t": 35671,
+            "end": 35838
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 36405,
+          "begin": 36150,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.013824579467335852,
+              "margin": 0.21313226430261867,
+              "ownEvent": 414,
+              "ownEnd": 30630
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.011291482510946702,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232,
+                293,
+                322,
+                355,
+                414
+              ],
+              "distance": 0.013824579467335852
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:741",
+            "t": 36161,
+            "end": 36404
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 37185,
+          "begin": 37050,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.018960007383455768,
+              "margin": 0.2149695290778948,
+              "ownEvent": 405,
+              "ownEnd": 29865
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.018960007383455768,
+              "margin": 0.2149695290778948,
+              "ownEvent": 405,
+              "ownEnd": 29865
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:741",
+            "t": 37053,
+            "end": 37177
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 37605,
+          "begin": 37350,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006003905223493331,
+              "margin": 0.23693893552039544,
+              "ownEvent": 57,
+              "ownEnd": 4455
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.006003905223493331,
+              "margin": 0.23693893552039544,
+              "ownEvent": 57,
+              "ownEnd": 4455
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:741",
+            "t": 37363,
+            "end": 37599
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 38190,
+          "begin": 38010,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.032990630877049794,
+              "events": [
+                6,
+                14,
+                21,
+                23,
+                107,
+                131,
+                135,
+                165,
+                173,
+                207,
+                227,
+                235,
+                240,
+                306,
+                416
+              ],
+              "distance": 0.03896792358890778
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03766294076223168,
+              "events": [
+                6,
+                14,
+                21,
+                23,
+                135,
+                165,
+                173,
+                207,
+                227,
+                235,
+                240,
+                306,
+                416
+              ],
+              "distance": 0.03896792358890778
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:740",
+            "t": 38021,
+            "end": 38179
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 38460,
+          "begin": 38325,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03249153625538321,
+              "events": [
+                16,
+                18,
+                27,
+                55,
+                69,
+                95,
+                113,
+                139,
+                153,
+                188,
+                246,
+                313,
+                351,
+                382,
+                427,
+                435,
+                458
+              ],
+              "distance": 0.033022688300745597
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.033022688300745597,
+              "margin": 0.17962989568535467,
+              "ownEvent": 113,
+              "ownEnd": 8640
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:736",
+            "t": 38339,
+            "end": 38459
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 38625,
+          "begin": 38445,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01919379654029716,
+              "margin": 0.19954223894858725,
+              "ownEvent": 434,
+              "ownEnd": 31920
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.020728499870779387,
+              "margin": 0.19800753561810502,
+              "ownEvent": 289,
+              "ownEnd": 22965
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:719",
+            "t": 38456,
+            "end": 38619
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 38910,
+          "begin": 38655,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 1.6588626219447822e-14,
+              "margin": 0.24458043874186267,
+              "ownEvent": 355,
+              "ownEnd": 27510
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 1.6588626219447822e-14,
+              "margin": 0.24458043874186267,
+              "ownEvent": 355,
+              "ownEnd": 27510
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:737",
+            "t": 38659,
+            "end": 38902
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 39030,
+          "begin": 38910,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01779168476451879,
+              "margin": 0.240192378470063,
+              "ownEvent": 313,
+              "ownEnd": 24705
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.03899234298207347,
+              "margin": 0.21899172025250832,
+              "ownEvent": 351,
+              "ownEnd": 27675
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:740",
+            "t": 38911,
+            "end": 39029
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 39075,
+          "begin": 38940,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.018893453746994037,
+              "margin": 0.21322913796161744,
+              "ownEvent": 66,
+              "ownEnd": 5355
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.018893453746994037,
+              "margin": 0.21322913796161744,
+              "ownEvent": 66,
+              "ownEnd": 5355
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:737",
+            "t": 38942,
+            "end": 39062
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 39375,
+          "begin": 39240,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.018868425859989362,
+              "margin": 0.19043563599398056,
+              "ownEvent": 466,
+              "ownEnd": 39075
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.018868425859989362,
+              "margin": 0.19043563599398056,
+              "ownEvent": 466,
+              "ownEnd": 39075
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:741",
+            "t": 39244,
+            "end": 39361
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 39855,
+          "begin": 39675,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.015670000994221667,
+              "margin": 0.20372539110318996,
+              "ownEvent": 434,
+              "ownEnd": 31920
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.020665966789609545,
+              "margin": 0.19872942530780208,
+              "ownEvent": 289,
+              "ownEnd": 22965
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:586",
+            "t": 39687,
+            "end": 39849
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 40170,
+          "begin": 39990,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.012307326082743736,
+              "margin": 0.20199064939305453,
+              "ownEvent": 424,
+              "ownEnd": 31245
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.016926690822638216,
+              "margin": 0.19737128465316006,
+              "ownEvent": 64,
+              "ownEnd": 5160
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 39997,
+            "end": 40157
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 40515,
+          "begin": 40350,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.032990630877049794,
+              "events": [
+                6,
+                14,
+                21,
+                23,
+                107,
+                131,
+                135,
+                165,
+                173,
+                207,
+                227,
+                235,
+                240,
+                306,
+                416,
+                462,
+                477,
+                482
+              ],
+              "distance": 0.0368126801772207
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.0368126801772207,
+              "margin": 0.18949365209369967,
+              "ownEvent": 6,
+              "ownEnd": 390
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:729",
+            "t": 40362,
+            "end": 40515
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 40545,
+          "begin": 40380,
+          "all": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.022880128223922144,
+              "margin": 0.16502229569732935,
+              "ownEvent": 155,
+              "ownEnd": 13440
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "strike",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.022880128223922144,
+              "margin": 0.16502229569732935,
+              "ownEvent": 155,
+              "ownEnd": 13440
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:722",
+            "t": 40383,
+            "end": 40542
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 40710,
+          "begin": 40575,
+          "all": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.011734646972843722,
+              "margin": 0.2014729302545222,
+              "ownEvent": 196,
+              "ownEnd": 16380
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "grasp",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.01326360183525523,
+              "margin": 0.20279002499189208,
+              "ownEvent": 264,
+              "ownEnd": 21375
+            }
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:718",
+            "t": 40582,
+            "end": 40700
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 42180,
+          "begin": 42015,
+          "all": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.032990630877049794,
+              "events": [
+                6,
+                14,
+                21,
+                23,
+                107,
+                131,
+                135,
+                165,
+                173,
+                207,
+                227,
+                235,
+                240,
+                306,
+                416,
+                462,
+                477,
+                482,
+                492
+              ],
+              "distance": 0.04187883017421859
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": null,
+              "reason": "outside-own-variation",
+              "bound": 0.03766294076223168,
+              "events": [
+                6,
+                14,
+                21,
+                23,
+                135,
+                165,
+                173,
+                207,
+                227,
+                235,
+                240,
+                306,
+                416,
+                462,
+                477,
+                482,
+                492
+              ],
+              "distance": 0.04187883017421859
+            }
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 42016,
+            "end": 42167
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 43350,
+          "begin": 43095,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.005044957523093468,
+              "margin": 0.22993815619508928,
+              "ownEvent": 429,
+              "ownEnd": 31560
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.005546527325271245,
+              "margin": 0.2294365863929115,
+              "ownEvent": 119,
+              "ownEnd": 10230
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 43103,
+            "end": 43343
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 53745,
+          "begin": 53505,
+          "all": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.004766143429016928,
+              "margin": 0.2293482120178849,
+              "ownEvent": 322,
+              "ownEnd": 25335
+            }
+          },
+          "directed": {
+            "calibrated": {
+              "label": "pull",
+              "reason": "tentative-own-motion-match",
+              "distance": 0.004766143429016928,
+              "margin": 0.2293482120178849,
+              "ownEvent": 322,
+              "ownEnd": 25335
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 53509,
+            "end": 53742
+          }
+        }
+      ],
+      "firstExamples": [
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 1560,
+          "begin": 1500,
+          "observedFirst": 1515,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:588",
+            "t": 1513,
+            "end": 1743
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 1830,
+          "begin": 1770,
+          "observedFirst": 1785,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:582",
+            "t": 1783,
+            "end": 2008
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 2250,
+          "begin": 2190,
+          "observedFirst": 2205,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:683",
+            "t": 2192,
+            "end": 2342
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 2370,
+          "begin": 2310,
+          "observedFirst": 2325,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:588",
+            "t": 2318,
+            "end": 2618
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 4020,
+          "begin": 3960,
+          "observedFirst": 3975,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:580",
+            "t": 3963,
+            "end": 4113
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 4980,
+          "begin": 4920,
+          "observedFirst": 4935,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 4921,
+            "end": 5151
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 5250,
+          "begin": 5190,
+          "observedFirst": 5205,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:581",
+            "t": 5191,
+            "end": 5341
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 5460,
+          "begin": 5370,
+          "observedFirst": 5385,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 5381,
+            "end": 5663
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 5595,
+          "begin": 5505,
+          "observedFirst": 5520,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:683",
+            "t": 5514,
+            "end": 5802
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 6615,
+          "begin": 6450,
+          "observedFirst": 6465,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 6457,
+            "end": 6745
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 7020,
+          "begin": 6960,
+          "observedFirst": 6975,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:717",
+            "t": 6961,
+            "end": 7108
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 7110,
+          "begin": 7020,
+          "observedFirst": 7035,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:716",
+            "t": 7027,
+            "end": 7174
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 8310,
+          "begin": 8220,
+          "observedFirst": 8235,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:722",
+            "t": 8229,
+            "end": 8373
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 8580,
+          "begin": 8490,
+          "observedFirst": 8505,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:581",
+            "t": 8499,
+            "end": 8640
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 8865,
+          "begin": 8670,
+          "observedFirst": 8685,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 8679,
+            "end": 8961
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 9855,
+          "begin": 9765,
+          "observedFirst": 9780,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:583",
+            "t": 9774,
+            "end": 9912
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 10095,
+          "begin": 9930,
+          "observedFirst": 9945,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:722",
+            "t": 9943,
+            "end": 10219
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 10605,
+          "begin": 10545,
+          "observedFirst": 10560,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 10549,
+            "end": 10758
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 11460,
+          "begin": 11400,
+          "observedFirst": 11415,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:583",
+            "t": 11403,
+            "end": 11612
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 12195,
+          "begin": 12045,
+          "observedFirst": 12060,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:584",
+            "t": 12059,
+            "end": 12197
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 12315,
+          "begin": 12225,
+          "observedFirst": 12240,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:584",
+            "t": 12236,
+            "end": 12512
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 12480,
+          "begin": 12390,
+          "observedFirst": 12405,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:582",
+            "t": 12397,
+            "end": 12533
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 12630,
+          "begin": 12570,
+          "observedFirst": 12585,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:582",
+            "t": 12572,
+            "end": 12843
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 13125,
+          "begin": 13065,
+          "observedFirst": 13080,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:584",
+            "t": 13072,
+            "end": 13273
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 13290,
+          "begin": 13230,
+          "observedFirst": 13245,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:582",
+            "t": 13235,
+            "end": 13436
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 13605,
+          "begin": 13545,
+          "observedFirst": 13560,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 13548,
+            "end": 13746
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 14040,
+          "begin": 13950,
+          "observedFirst": 13965,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 13962,
+            "end": 14233
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 14400,
+          "begin": 14340,
+          "observedFirst": 14355,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:580",
+            "t": 14348,
+            "end": 14543
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 15135,
+          "begin": 15075,
+          "observedFirst": 15090,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 15087,
+            "end": 15279
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 16185,
+          "begin": 16125,
+          "observedFirst": 16140,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:583",
+            "t": 16136,
+            "end": 16328
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 16950,
+          "begin": 16890,
+          "observedFirst": 16905,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:729",
+            "t": 16894,
+            "end": 17078
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 18315,
+          "begin": 18225,
+          "observedFirst": 18240,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:586",
+            "t": 18233,
+            "end": 18366
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 18525,
+          "begin": 18435,
+          "observedFirst": 18450,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 18446,
+            "end": 18712
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 19080,
+          "begin": 19020,
+          "observedFirst": 19035,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:585",
+            "t": 19026,
+            "end": 19212
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 19350,
+          "begin": 19260,
+          "observedFirst": 19275,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 19271,
+            "end": 19532
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 19755,
+          "begin": 19695,
+          "observedFirst": 19710,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:729",
+            "t": 19703,
+            "end": 19887
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 20025,
+          "begin": 19965,
+          "observedFirst": 19980,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:730",
+            "t": 19967,
+            "end": 20148
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 20415,
+          "begin": 20325,
+          "observedFirst": 20340,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:729",
+            "t": 20331,
+            "end": 20464
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 20505,
+          "begin": 20445,
+          "observedFirst": 20460,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:719",
+            "t": 20450,
+            "end": 20620
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 20655,
+          "begin": 20490,
+          "observedFirst": 20505,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 20504,
+            "end": 20770
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 21300,
+          "begin": 21225,
+          "observedFirst": 21240,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:729",
+            "t": 21232,
+            "end": 21365
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 22200,
+          "begin": 22050,
+          "observedFirst": 22065,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 22056,
+            "end": 22317
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 22845,
+          "begin": 22785,
+          "observedFirst": 22800,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 22795,
+            "end": 22963
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 23355,
+          "begin": 23205,
+          "observedFirst": 23220,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 23214,
+            "end": 23466
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 24315,
+          "begin": 24255,
+          "observedFirst": 24270,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:587",
+            "t": 24256,
+            "end": 24430
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 24990,
+          "begin": 24900,
+          "observedFirst": 24915,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:587",
+            "t": 24910,
+            "end": 25043
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 25245,
+          "begin": 25080,
+          "observedFirst": 25095,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 25083,
+            "end": 25330
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 26310,
+          "begin": 26235,
+          "observedFirst": 26250,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 26246,
+            "end": 26502
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 27855,
+          "begin": 27705,
+          "observedFirst": 27720,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 27712,
+            "end": 27959
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 29790,
+          "begin": 29730,
+          "observedFirst": 29745,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:737",
+            "t": 29733,
+            "end": 29859
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 30525,
+          "begin": 30375,
+          "observedFirst": 30390,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 30385,
+            "end": 30625
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 35730,
+          "begin": 35670,
+          "observedFirst": 35685,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:741",
+            "t": 35671,
+            "end": 35838
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 36240,
+          "begin": 36150,
+          "observedFirst": 36165,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:741",
+            "t": 36161,
+            "end": 36404
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 37125,
+          "begin": 37050,
+          "observedFirst": 37065,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:741",
+            "t": 37053,
+            "end": 37177
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 37440,
+          "begin": 37350,
+          "observedFirst": 37365,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:741",
+            "t": 37363,
+            "end": 37599
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 38070,
+          "begin": 38010,
+          "observedFirst": 38025,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:740",
+            "t": 38021,
+            "end": 38179
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 38505,
+          "begin": 38445,
+          "observedFirst": 38460,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:719",
+            "t": 38456,
+            "end": 38619
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 38730,
+          "begin": 38655,
+          "observedFirst": 38670,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:737",
+            "t": 38659,
+            "end": 38902
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 38970,
+          "begin": 38910,
+          "observedFirst": 38925,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:740",
+            "t": 38911,
+            "end": 39029
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 39015,
+          "begin": 38940,
+          "observedFirst": 38955,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:737",
+            "t": 38942,
+            "end": 39062
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 39300,
+          "begin": 39240,
+          "observedFirst": 39255,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:741",
+            "t": 39244,
+            "end": 39361
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 39735,
+          "begin": 39675,
+          "observedFirst": 39690,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:586",
+            "t": 39687,
+            "end": 39849
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 40050,
+          "begin": 39990,
+          "observedFirst": 40005,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:581",
+            "t": 39997,
+            "end": 40157
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 40410,
+          "begin": 40350,
+          "observedFirst": 40365,
+          "all": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:729",
+            "t": 40362,
+            "end": 40515
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 40440,
+          "begin": 40380,
+          "observedFirst": 40395,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "strike",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "strike",
+            "source": "object:722",
+            "t": 40383,
+            "end": 40542
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 40695,
+          "begin": 40575,
+          "observedFirst": 40590,
+          "all": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "grasp",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "grasp",
+            "source": "object:718",
+            "t": 40582,
+            "end": 40700
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 43245,
+          "begin": 43095,
+          "observedFirst": 43110,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 43103,
+            "end": 43343
+          }
+        },
+        {
+          "actor": "mira",
+          "peer": "aster",
+          "scene": "valley",
+          "t": 53580,
+          "begin": 53505,
+          "observedFirst": 53520,
+          "all": {
+            "label": null,
+            "reason": "insufficient-or-ambiguous-onset"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 53509,
+            "end": 53742
+          }
+        },
+        {
+          "actor": "aster",
+          "peer": "mira",
+          "scene": "valley",
+          "t": 54675,
+          "begin": 54600,
+          "observedFirst": 54615,
+          "all": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "directed": {
+            "label": "pull",
+            "reason": "tentative-consistent-prefix"
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:747",
+            "t": 54604,
+            "end": 54840
+          }
+        }
+      ],
+      "changes": [
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 5670,
+          "at": 94.49999999999592,
+          "source": "object:581",
+          "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "anchor": {
+            "x": 6296.100226664004,
+            "y": -770.9853675851201
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.007024583845273897,
+            "margin": 0.24025246527121788,
+            "ownEvent": 43,
+            "ownEnd": 3165,
+            "calibration": {
+              "bound": 0.01579622903445832,
+              "events": [
+                32,
+                43,
+                57
+              ],
+              "distance": 0.007024583845273897
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 5381,
+            "end": 5663
+          },
+          "nextOwnAction": {
+            "t": 5975,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 99.58333333332897,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 6457,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 107.61666666666184,
+            "action": {
+              "type": "pull",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 6750,
+          "at": 112.4999999999949,
+          "source": "object:581",
+          "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "anchor": {
+            "x": 6296.100226664004,
+            "y": -770.9853675851201
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0057893767039094305,
+            "margin": 0.23230228365625658,
+            "ownEvent": 14,
+            "ownEnd": 1110,
+            "calibration": {
+              "bound": 0.02725620813876053,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68
+              ],
+              "distance": 0.0057893767039094305
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 6457,
+            "end": 6745
+          },
+          "nextOwnAction": {
+            "t": 40162,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 669.3666666663865,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": null
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 8970,
+          "at": 149.5000000000111,
+          "source": "object:581",
+          "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "anchor": {
+            "x": 6296.100226664004,
+            "y": -770.9853675851201
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.004284120403029833,
+            "margin": 0.23680906787031566,
+            "ownEvent": 14,
+            "ownEnd": 1110,
+            "calibration": {
+              "bound": 0.021560626884672154,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95
+              ],
+              "distance": 0.004284120403029833
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:581",
+            "t": 8679,
+            "end": 8961
+          },
+          "nextOwnAction": {
+            "t": 40162,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 669.3666666663865,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:581"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": null
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 10230,
+          "at": 170.50000000002782,
+          "source": "object:583",
+          "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "anchor": {
+            "x": 6496.0261138093965,
+            "y": -917.5823255651729
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.006453841019073065,
+            "margin": 0.2395820913406317,
+            "ownEvent": 88,
+            "ownEnd": 6750,
+            "calibration": {
+              "bound": 0.01579622903445832,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115
+              ],
+              "distance": 0.006453841019073065
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:583",
+            "t": 9951,
+            "end": 10227
+          },
+          "nextOwnAction": {
+            "t": 15418,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 256.9666666667616,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:583"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": null
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 12525,
+          "at": 208.75000000005826,
+          "source": "object:584",
+          "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "anchor": {
+            "x": 6322.57928872668,
+            "y": -674.9879600307813
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0072814640431616935,
+            "margin": 0.2367599417376713,
+            "ownEvent": 36,
+            "ownEnd": 3240,
+            "calibration": {
+              "bound": 0.02156062688467062,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119
+              ],
+              "distance": 0.0072814640431616935
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:584",
+            "t": 12236,
+            "end": 12512
+          },
+          "nextOwnAction": null,
+          "nextOwnRecognizedMotor": null
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 19545,
+          "at": 325.7500000000324,
+          "source": "object:729",
+          "appearance": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "anchor": {
+            "x": 6257.403254035782,
+            "y": -729.0092718759735
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0015163745387148015,
+            "margin": 0.2532774823353654,
+            "ownEvent": 155,
+            "ownEnd": 12525,
+            "calibration": {
+              "bound": 0.012000262119094225,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177
+              ],
+              "distance": 0.0015163745387148015
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 19271,
+            "end": 19532
+          },
+          "nextOwnAction": {
+            "t": 19584,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 326.4000000000318,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 20504,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 341.7333333333512,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "understanding"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 22320,
+          "at": 371.99999999999034,
+          "source": "object:587",
+          "appearance": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "anchor": {
+            "x": 6427.648032703558,
+            "y": -636.292337202003
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0025762493275266712,
+            "margin": 0.23258871743396697,
+            "ownEvent": 95,
+            "ownEnd": 8115,
+            "calibration": {
+              "bound": 0.011291482510946702,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232
+              ],
+              "distance": 0.0025762493275266712
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 22056,
+            "end": 22317
+          },
+          "nextOwnAction": {
+            "t": 22795,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 379.9166666666498,
+            "action": {
+              "type": "strike",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 23214,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 386.8999999999768,
+            "action": {
+              "type": "pull",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 23475,
+          "at": 391.24999999997283,
+          "source": "object:587",
+          "appearance": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "anchor": {
+            "x": 6427.648032703558,
+            "y": -636.292337202003
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.003542213309083722,
+            "margin": 0.24759877829843818,
+            "ownEvent": 32,
+            "ownEnd": 2625,
+            "calibration": {
+              "bound": 0.00856552166672833,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177,
+                248,
+                268
+              ],
+              "distance": 0.003542213309083722
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 23214,
+            "end": 23466
+          },
+          "nextOwnAction": {
+            "t": 24027,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 400.44999999996446,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:587"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 43103,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 718.3833333330086,
+            "action": {
+              "type": "pull",
+              "targetId": "object:587"
+            },
+            "need": "food"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 26505,
+          "at": 441.7499999999269,
+          "source": "object:729",
+          "appearance": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+          "anchor": {
+            "x": 6257.403254035782,
+            "y": -729.0092718759735
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.010500123054481371,
+            "margin": 0.21972501623592716,
+            "ownEvent": 68,
+            "ownEnd": 5670,
+            "calibration": {
+              "bound": 0.011291482510946702,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232,
+                293,
+                322
+              ],
+              "distance": 0.010500123054481371
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:729",
+            "t": 26246,
+            "end": 26502
+          },
+          "nextOwnAction": {
+            "t": 27259,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 454.31666666658214,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "food"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 27259,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 454.31666666658214,
+            "action": {
+              "type": "pull",
+              "targetId": "object:729"
+            },
+            "need": "food"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 27960,
+          "at": 465.99999999990484,
+          "source": "object:586",
+          "appearance": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "anchor": {
+            "x": 6187.786341679225,
+            "y": -761.1875429580725
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.007132719250552571,
+            "margin": 0.22356740490576313,
+            "ownEvent": 95,
+            "ownEnd": 8115,
+            "calibration": {
+              "bound": 0.011291482510946702,
+              "events": [
+                14,
+                18,
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232,
+                293,
+                322,
+                355
+              ],
+              "distance": 0.007132719250552571
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 27712,
+            "end": 27959
+          },
+          "nextOwnAction": {
+            "t": 30385,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 506.41666666653475,
+            "action": {
+              "type": "pull",
+              "targetId": "object:586"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 30385,
+            "actor": "mira",
+            "epoch": 0,
+            "at": 506.41666666653475,
+            "action": {
+              "type": "pull",
+              "targetId": "object:586"
+            },
+            "need": "understanding"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "aster",
+          "peer": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 30630,
+          "at": 510.4999999998644,
+          "source": "object:586",
+          "appearance": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "anchor": {
+            "x": 6187.786341679225,
+            "y": -761.1875429580725
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.0024918738106169927,
+            "margin": 0.24213040901525432,
+            "ownEvent": 73,
+            "ownEnd": 5805,
+            "calibration": {
+              "bound": 0.008876180593934203,
+              "events": [
+                32,
+                43,
+                57,
+                73,
+                88,
+                115,
+                129,
+                155,
+                177,
+                248,
+                268,
+                335,
+                354
+              ],
+              "distance": 0.0024918738106169927
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:586",
+            "t": 30385,
+            "end": 30625
+          },
+          "nextOwnAction": {
+            "t": 36690,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 611.4999999997725,
+            "action": {
+              "type": "catch",
+              "targetId": "object:586"
+            },
+            "need": "understanding"
+          },
+          "nextOwnRecognizedMotor": {
+            "t": 42315,
+            "actor": "aster",
+            "epoch": 0,
+            "at": 705.2499999996872,
+            "action": {
+              "type": "pull",
+              "targetId": "object:586"
+            },
+            "need": "food"
+          }
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 43350,
+          "at": 722.4999999996716,
+          "source": "object:587",
+          "appearance": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "anchor": {
+            "x": 6427.648032703558,
+            "y": -636.292337202003
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.005546527325271245,
+            "margin": 0.2294365863929115,
+            "ownEvent": 119,
+            "ownEnd": 10230,
+            "calibration": {
+              "bound": 0.012287540072008232,
+              "events": [
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232,
+                293,
+                322,
+                355,
+                414,
+                455
+              ],
+              "distance": 0.005546527325271245
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 43103,
+            "end": 43343
+          },
+          "nextOwnAction": null,
+          "nextOwnRecognizedMotor": null
+        },
+        {
+          "reason": "visible-change-near-peer",
+          "observer": "mira",
+          "peer": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 53745,
+          "at": 895.749999999514,
+          "source": "object:587",
+          "appearance": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "anchor": {
+            "x": 6427.648032703558,
+            "y": -636.292337202003
+          },
+          "newVisible": [],
+          "provenance": "observed-not-experienced",
+          "uncertain": true,
+          "motor": "pull",
+          "recognition": {
+            "label": "pull",
+            "reason": "tentative-own-motion-match",
+            "distance": 0.004766143429016928,
+            "margin": 0.2293482120178849,
+            "ownEvent": 322,
+            "ownEnd": 25335,
+            "calibration": {
+              "bound": 0.012287540072008232,
+              "events": [
+                36,
+                56,
+                68,
+                95,
+                119,
+                149,
+                224,
+                232,
+                293,
+                322,
+                355,
+                414,
+                455
+              ],
+              "distance": 0.004766143429016928
+            }
+          },
+          "truth": {
+            "motor": "pull",
+            "source": "object:587",
+            "t": 53509,
+            "end": 53742
+          },
+          "nextOwnAction": null,
+          "nextOwnRecognizedMotor": null
+        }
+      ]
+    }
+  }
+}

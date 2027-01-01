@@ -740,4 +740,60 @@ sha256sum -c selection-freeze.sha256
 replay node audit-ambient-live.mjs
 replay cmp ambient-live-results.json "$ambient/ambient-live-results.json"
 
+ambientContact="$integrated/ambient-contact"
+mkdir "$lab/native-ambient-contact"
+cd "$lab/native-ambient-contact"
+mkdir fresh
+cp ../native-ambient-change/fresh/*.mjs ../native-ambient-change/fresh/seeded-panel.json fresh/
+ln -s ../../native-ambient-change/fresh/source fresh/source
+cp "$ambientContact/"{PROTOCOL.md,select-contact.mjs,audit-contact.mjs,freeze.sha256,selection-freeze.sha256} .
+cp "$ambientContact/ambient-run.mjs" fresh/
+ln -s ../native-ambient-change/ambient-change-seed0-seed1.json .
+sha256sum -c freeze.sha256
+(cd fresh;replay node ambient-run.mjs 1 ambient-shadow seeded 480 shadow)
+replay node select-contact.mjs
+replay cmp ambient-selection.json "$ambientContact/ambient-selection.json"
+replay cmp ambient-shadow-results.json "$ambientContact/ambient-shadow-results.json"
+if [ "$prepare_only" = 1 ];then cp "$ambientContact/"{ambient-selection.json,ambient-shadow-results.json} .;fi
+sha256sum -c selection-freeze.sha256
+(cd fresh;replay node ambient-run.mjs 1 ambient-active seeded 480 shadow)
+replay node audit-contact.mjs
+replay cmp ambient-live-results.json "$ambientContact/ambient-live-results.json"
+cd "$lab/native-ambient-change"
+cp "$ambient/"{audit-ambient-portable.mjs,portable-freeze.sha256} .
+cp "$repo/dna/experimental/"{ambient-change-memory.mjs,visual-context.mjs} .
+sha256sum -c portable-freeze.sha256
+replay node audit-ambient-portable.mjs seed0 seed1
+replay cmp ambient-portable-seed0-seed1.json "$ambient/ambient-change-seed0-seed1.json"
+replay node audit-ambient-portable.mjs long
+replay cmp ambient-portable-long.json "$ambient/ambient-change-long.json"
+node "$repo/dna/tests/ambient-change-memory.mjs"
+
+directedSocial="$integrated/directed-social"
+mkdir "$lab/native-directed-social"
+cd "$lab/native-directed-social"
+cp "$directedSocial/"{PROTOCOL.md,INQUIRY-PROTOCOL.md,directed-prefix.mjs,directed-inquiry.mjs,audit-directed-social.mjs,audit-directed-inquiry.mjs,freeze.sha256,inquiry-freeze.sha256,RAW-REPLAY.sha256} .
+for f in radial-memory.mjs prefix-memory.mjs own-motion-proof.mjs peer-cue.mjs; do ln -s "../native-seeded-habitat/fresh/$f" .;done
+sha256sum -c freeze.sha256
+sha256sum -c inquiry-freeze.sha256
+replay node audit-directed-social.mjs seed0 seed1
+replay cmp directed-social-seed0-seed1.json "$directedSocial/directed-social-seed0-seed1.json"
+replay node audit-directed-social.mjs long
+replay cmp directed-social-long.json "$directedSocial/directed-social-long.json"
+replay node audit-directed-inquiry.mjs seed0 seed1 long
+replay cmp directed-inquiry-seed0-seed1-long.json "$directedSocial/directed-inquiry-seed0-seed1-long.json"
+
+directedLive="$integrated/directed-live"
+mkdir "$lab/native-directed-live"
+cd "$lab/native-directed-live"
+mkdir fresh
+cp ../native-seeded-habitat/fresh/*.mjs ../native-seeded-habitat/fresh/seeded-panel.json fresh/
+cp -aL ../native-ambient-change/fresh/source fresh/source
+cp "$directedSocial/"{directed-prefix.mjs,directed-inquiry.mjs} fresh/
+cp "$directedLive/"{PROTOCOL.md,directed-radial.patch,freeze.sha256,select-directed.mjs,audit-directed-live.mjs} .
+cp "$directedLive/directed-run.mjs" fresh/
+patch --batch fresh/native-radial-port.mjs <directed-radial.patch
+sha256sum -c freeze.sha256
+# Actual directed live shadow preregistered.
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi

@@ -1,0 +1,13 @@
+import a from 'node:assert/strict';import {createAmbientChangeMemory,AMBIENT_CHANGE_RULES} from '../experimental.mjs';
+const scope={actor:'a',epoch:0,scene:'s'},appearance={shape:'round',color:'white',texture:'smooth'};
+const obj=(id,count,x,motion='still')=>({id,scene:'s',position:{x,y:0},count,motion,appearance});
+const f=(t,count,over={})=>({...scope,t,at:t/60,awake:true,position:{x:0,y:0},objects:[obj('one',count,12),obj('two',1,15,'moving')],...over});
+const m=createAmbientChangeMemory(scope);
+a.deepEqual(m.frame(f(15,3)),[]);const r=m.frame(f(30,2));a.equal(r.length,1);a.equal(r[0].source,'one');a.deepEqual(r[0].nearby,['two']);a.equal(r[0].cause,'unknown');a.equal(r[0].before-r[0].after,1);
+a.deepEqual(m.frame(f(30,1)),[]);a.deepEqual(m.frame(f(45,1),['one']),[]);a.deepEqual(m.frame(f(60,1,{actor:'b'})),[]);a.deepEqual(m.frame(f(60,1)),[]);
+const bad=createAmbientChangeMemory(scope);bad.frame(f(15,3));a.deepEqual(bad.frame(f(45,2)),[]);a.deepEqual(bad.frame(f(60,1,{position:{x:1,y:0}})),[]);
+const missing=createAmbientChangeMemory(scope);missing.frame(f(15,3));a.deepEqual(missing.frame(f(30,2,{awake:false})),[]);a.deepEqual(missing.frame(f(45,1)),[]);a.deepEqual(missing.frame(f(30,2)),[]);
+const noNear=createAmbientChangeMemory(scope);noNear.frame(f(15,3,{objects:[obj('one',3,12),obj('two',1,300,'moving')]}));a.deepEqual(noNear.frame(f(30,2,{objects:[obj('one',2,12),obj('two',1,300,'moving')]})),[]);
+const bounded=createAmbientChangeMemory(scope,{limit:1,maxAgeTicks:10,frameStep:1,reach:5});bounded.frame(f(1,5));a.equal(bounded.frame(f(2,4)).length,1);a.equal(bounded.frame(f(3,3)).length,1);a.equal(bounded.stats().records,1);a.equal(bounded.stats().moving,1);a.equal(bounded.inspect()[0].after,3);
+bounded.close();a.deepEqual(bounded.inspect(),[]);a.deepEqual(bounded.frame(f(4,2)),[]);a.throws(()=>createAmbientChangeMemory(scope,{frameStep:0}));a.equal(AMBIENT_CHANGE_RULES.limit,64);
+console.log('Ambient change memory: bounded scope, monotonic receipts, own intervention, gap, distance, uncertainty, host parameter and close guards passed');

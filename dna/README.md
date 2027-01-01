@@ -46,6 +46,8 @@ The current research package uses structured associations and individual private
 
 [Motion-sensitive observation cadence](experimental/adaptive-cadence.mjs) allocates local sampling according to actual sampled motion. In [two ordinary habitat sensing replays](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/ADAPTIVE-SENSE-RESULT.md), it used 28% and 44% fewer local samples than continuous high-frequency sensing, with close moving-body forecast coverage. The [actual adaptive port replay](../docs/research/bottom-up-2027-01-01-integrated-native-genome/mixed-ecology/ADAPTIVE-LIVE-RESULT.md) made 2160 versus 3840 additional local perception calls without changing original behavior. No choice authority or whole-simulation speed claim.
 
+[Ambient observation memory](experimental/ambient-change-memory.mjs) retains privately observed count changes next to visible mobile bodies without assuming cause, actor, motor or food value. The portable core exactly reproduced the three native observational audits. A separate opt-in inquiry used this memory to change a real contact choice; the first grasp did not detach, but subsequent independent material acquisition and water relief occurred earlier in the matched active run ([result](../docs/research/bottom-up-2027-01-01-integrated-native-genome/ambient-contact/RESULT.md)). A route comparison was null. No rank in the portable core.
+
 These remain research checkpoints. The controlled causal result is limited to its demonstrated opportunity; a successful perception/forecast alone is not a demonstrated behavioral skill. No production/default save behavior has been changed.
 
 ## Where each quality belongs

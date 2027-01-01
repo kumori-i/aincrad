@@ -1,0 +1,234 @@
+{
+  "checks": 2018,
+  "results": {
+    "seed0": {
+      "cutoff": -1,
+      "counts": {
+        "no-retained-directed-observation": 115,
+        "no-visible-contact-incumbent": 147,
+        "existing-priority": 16,
+        "no-supported-near-tie": 1,
+        "already-tried-or-owned-motor": 7,
+        "motor-unavailable-hands-full": 3
+      },
+      "gates": [],
+      "blocked": [
+        {
+          "t": 19584,
+          "actor": "aster",
+          "source": "object:729",
+          "inventory": 4
+        },
+        {
+          "t": 19703,
+          "actor": "aster",
+          "source": "object:729",
+          "inventory": 4
+        },
+        {
+          "t": 22795,
+          "actor": "mira",
+          "source": "object:587",
+          "inventory": 4
+        }
+      ],
+      "observations": 10
+    },
+    "seed1": {
+      "cutoff": -1,
+      "counts": {
+        "no-retained-directed-observation": 102,
+        "no-visible-contact-incumbent": 146,
+        "existing-priority": 12,
+        "eligible": 2,
+        "already-tried-or-owned-motor": 6,
+        "no-supported-near-tie": 1
+      },
+      "gates": [
+        {
+          "t": 6132,
+          "actor": "mira",
+          "at": 102.19999999999548,
+          "scope": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "session": "capture-2"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 5,
+            "gap": 0.912635906599462,
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:503"
+              },
+              "score": 10.661438974551857,
+              "origin": null
+            },
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:503"
+              },
+              "score": 9.748803067952394,
+              "origin": null
+            },
+            "hypothesis": {
+              "reason": "visible-change-near-peer",
+              "observer": "mira",
+              "peer": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "t": 2745,
+              "at": 45.749999999998685,
+              "source": "object:503",
+              "appearance": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "anchor": {
+                "x": -2304.5149959924374,
+                "y": -741.3062177263332
+              },
+              "newVisible": [],
+              "provenance": "observed-not-experienced",
+              "uncertain": true,
+              "motor": "pull",
+              "recognition": {
+                "label": "pull",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.017004365163388834,
+                "margin": 0.23780597873690684,
+                "ownEvent": 13,
+                "ownEnd": 1125,
+                "calibration": {
+                  "bound": 0.020402371002683342,
+                  "events": [
+                    7,
+                    13
+                  ],
+                  "distance": 0.017004365163388834
+                }
+              }
+            }
+          }
+        },
+        {
+          "t": 15210,
+          "actor": "mira",
+          "at": 253.50000000009388,
+          "scope": {
+            "actor": "mira",
+            "epoch": 0,
+            "scene": "valley",
+            "session": "capture-2"
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "proposal": {
+            "reason": "eligible",
+            "index": 2,
+            "gap": 0.5370015213266015,
+            "base": {
+              "action": {
+                "type": "catch",
+                "targetId": "object:507"
+              },
+              "score": 9.621680436655879,
+              "origin": null
+            },
+            "choice": {
+              "action": {
+                "type": "pull",
+                "targetId": "object:507"
+              },
+              "score": 9.084678915329278,
+              "origin": null
+            },
+            "hypothesis": {
+              "reason": "visible-change-near-peer",
+              "observer": "mira",
+              "peer": "aster",
+              "epoch": 0,
+              "scene": "valley",
+              "t": 14310,
+              "at": 238.50000000008194,
+              "source": "object:507",
+              "appearance": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "anchor": {
+                "x": -2172.967189952884,
+                "y": -606.613187343216
+              },
+              "newVisible": [],
+              "provenance": "observed-not-experienced",
+              "uncertain": true,
+              "motor": "pull",
+              "recognition": {
+                "label": "pull",
+                "reason": "tentative-own-motion-match",
+                "distance": 0.004492542280103068,
+                "margin": 0.2431588527783483,
+                "ownEvent": 94,
+                "ownEnd": 6945,
+                "calibration": {
+                  "bound": 0.020402371002683342,
+                  "events": [
+                    7,
+                    13,
+                    58,
+                    94,
+                    108,
+                    151
+                  ],
+                  "distance": 0.004492542280103068
+                }
+              }
+            }
+          }
+        }
+      ],
+      "blocked": [],
+      "observations": 14
+    },
+    "long": {
+      "cutoff": 28800,
+      "counts": {
+        "no-visible-contact-incumbent": 83,
+        "no-retained-directed-observation": 68,
+        "existing-priority": 8
+      },
+      "gates": [],
+      "blocked": [],
+      "observations": 13
+    }
+  }
+}

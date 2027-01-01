@@ -1,0 +1,65 @@
+{
+  "checks": 58,
+  "exactFields": 48,
+  "ordinaryHash": "e8d673ecb2c4c97680a6956be6116a93c4da7fc73e8c00a6b2c3554323aa0879",
+  "records": 17,
+  "offers": 3,
+  "qualifying": [
+    {
+      "t": 5994,
+      "actor": "mira",
+      "source": "object:503"
+    }
+  ],
+  "selection": {
+    "t": 5994,
+    "actor": "mira",
+    "at": 99.89999999999561,
+    "scope": {
+      "actor": "mira",
+      "epoch": 0,
+      "scene": "valley"
+    },
+    "proposal": {
+      "reason": "eligible",
+      "index": 1,
+      "gap": 0.09081089962273836,
+      "choice": {
+        "action": {
+          "type": "grasp",
+          "targetId": "object:503"
+        },
+        "score": 9.916534683667123,
+        "origin": null
+      },
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:716"
+        },
+        "score": 10.007345583289862,
+        "origin": null
+      },
+      "prior": [
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "scene": "valley",
+          "t": 2745,
+          "at": 45.749999999998685,
+          "source": "object:503",
+          "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "before": 44,
+          "after": 43,
+          "nearby": [
+            "aster",
+            "object:508"
+          ],
+          "provenance": "ambient-observed-change",
+          "cause": "unknown"
+        }
+      ],
+      "uncertain": true
+    }
+  }
+}
