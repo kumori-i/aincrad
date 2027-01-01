@@ -31,3 +31,10 @@ must match the observed gate before any result is interpreted.
 The precommitted contextual attention active comparison is
 still the next active research priority. No promotion or
 assumption that the grasp will succeed.
+
+The extracted optional-rank function now reproduces every
+eligible candidate of the read-only audit exactly (318 parity
+checks, one identical gate). It is still research-only and
+the [matched active protocol](CAUSAL-PROTOCOL.md) is frozen,
+but has not been run. The context-regulation comparison
+remains first in the next active sequence.

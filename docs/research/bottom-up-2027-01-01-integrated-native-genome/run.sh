@@ -413,3 +413,9 @@ cp "$lifetimeContinuation/"{OPTIONS-PROTOCOL.md,audit-history-options.mjs,option
 sha256sum -c options-freeze.sha256
 node audit-history-options.mjs
 cmp history-options-results.json "$lifetimeContinuation/history-options-results.json"
+cp "$lifetimeContinuation/"{CAUSAL-PROTOCOL.md,historical-option.mjs,audit-history-causal.mjs,audit-history-option-parity.mjs,history-causal-freeze.sha256} .
+cp "$lifetimeContinuation/"{historical-option.mjs,history-causal-run.mjs} fresh/
+sha256sum -c history-causal-freeze.sha256
+node audit-history-option-parity.mjs
+cmp history-option-parity-results.json "$lifetimeContinuation/history-option-parity-results.json"
+# Matched historical active fixture is preregistered, not yet executed.
