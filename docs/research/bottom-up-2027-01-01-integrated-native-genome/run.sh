@@ -2175,6 +2175,33 @@ cp "$needJudgment/need-extension-freeze.sha256" .
 sha256sum -c need-extension-freeze.sha256
 node --check need-judgment-extension-run.mjs
 
+mobileRich="$integrated/mobile-rich-panel"
+mkdir -p "$lab/mobile-rich-panel"
+cd "$lab/mobile-rich-panel"
+cp "$lab/need-judgment-panel/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json,prior-rich-social-panel.json,prior-rich-holdout-panel.json,prior-social-choice-panel.json,prior-sample-holdout-panel.json} .
+cp "$lab/need-judgment-panel/need-judgment-panel.json" prior-need-judgment-panel.json
+cp -aL "$lab/need-judgment-panel/source" source
+cp "$mobileRich/"{select-mobile-rich.mjs,mobile-rich-freeze.sha256} .
+node select-mobile-rich.mjs
+sha256sum -c mobile-rich-freeze.sha256
+cmp mobile-rich-panel.json "$mobileRich/mobile-rich-panel.json"
+cmp mobile-rich-selection.json "$mobileRich/mobile-rich-selection.json"
+mkdir -p "$lab/mobile-rich-v1/fresh"
+cd "$lab/mobile-rich-v1/fresh"
+cp "$lab/need-judgment-v1/fresh/"*.mjs .
+cp -aL "$lab/need-judgment-v1/fresh/source" source
+cp "$mobileRich/"{mobile-rich-run.mjs,mobile-rich-run-freeze.sha256,mobile-rich-panel.json} .
+sha256sum -c mobile-rich-run-freeze.sha256
+node --check mobile-rich-run.mjs
+deferredGoal="$integrated/deferred-goal"
+for dest in "$lab/need-judgment-v1/fresh" "$lab/need-judgment-extension-v1/fresh" "$lab/mobile-rich-v1/fresh";do
+ cd "$dest"
+ cp "$deferredGoal/"*.mjs "$deferredGoal/deferred-goal-freeze.sha256" .
+ sha256sum -c deferred-goal-freeze.sha256
+ node test-deferred-own-goal.mjs
+ sha256sum -c compound-audit-freeze.sha256
+done
+
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"
 cd "$lab/adaptive-ambient-v1/fresh"
