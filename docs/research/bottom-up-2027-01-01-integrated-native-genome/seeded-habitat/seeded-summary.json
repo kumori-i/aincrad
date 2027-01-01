@@ -1,0 +1,202 @@
+{
+  "seeds": [
+    74194,
+    74195,
+    74196,
+    74197
+  ],
+  "summaries": [
+    {
+      "seed": 74194,
+      "digest": "62d8a3b82f40ee38d1dea84307fab6e8019c8650561ac9dc8ec64ebae55307e7",
+      "plants": 636,
+      "animals": 47,
+      "beforePlantForms": 4605,
+      "sharedPlant": 4605,
+      "qualified": 4115,
+      "selected": true
+    },
+    {
+      "seed": 74195,
+      "digest": "016e9482e5edc1e823e3da766280649cc4a8251f7ab14cb712a59cd6a02dc159",
+      "plants": 633,
+      "animals": 47,
+      "beforePlantForms": 4732,
+      "sharedPlant": 4732,
+      "qualified": 4327,
+      "selected": true
+    },
+    {
+      "seed": 74196,
+      "digest": "bd0811d3a46ce466c030cd41923f71bb08747f957bf5d9479ff304b6a4b9fd9c",
+      "plants": 643,
+      "animals": 47,
+      "beforePlantForms": 4903,
+      "sharedPlant": 4903,
+      "qualified": 4396,
+      "selected": false
+    },
+    {
+      "seed": 74197,
+      "digest": "530ee7a9ca927958069640e218fb9c1c5779e2080a505c039105fb3d95fc4c34",
+      "plants": 641,
+      "animals": 47,
+      "beforePlantForms": 4108,
+      "sharedPlant": 4108,
+      "qualified": 3905,
+      "selected": false
+    }
+  ],
+  "siteCount": 2,
+  "panel": [
+    {
+      "mira": {
+        "x": 6520,
+        "y": -800
+      },
+      "aster": {
+        "x": 6440,
+        "y": -800
+      },
+      "ecologySeed": 74194,
+      "ecologyDigest": "62d8a3b82f40ee38d1dea84307fab6e8019c8650561ac9dc8ec64ebae55307e7",
+      "initialVisibleAnimals": [
+        {
+          "id": "object:588",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "position": {
+            "x": 6410.468036398827,
+            "y": -834.5319636011726
+          },
+          "motion": "still"
+        },
+        {
+          "id": "object:589",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "position": {
+            "x": 6296.100226664004,
+            "y": -770.9853675851201
+          },
+          "motion": "still"
+        },
+        {
+          "id": "object:683",
+          "cue": "[\"stocky furry body with a short tail\",\"mottled brown\",\"fur\"]",
+          "position": {
+            "x": 6460.468036398827,
+            "y": -834.5319636011726
+          },
+          "motion": "still"
+        }
+      ],
+      "animalDiversity": 2,
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:80:-11",
+          "x": 6400,
+          "y": -880,
+          "distance": 144.22205101855957
+        },
+        "aster": {
+          "id": "ozark-water:80:-11",
+          "x": 6400,
+          "y": -880,
+          "distance": 89.44271909999159
+        }
+      },
+      "visualCues": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      ],
+      "commonCues": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "commonForms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "005aba22af4074ca482355973efdbe102fab46b7db57bf295965675757b359a9",
+      "seed": 76400,
+      "communication": 1410
+    },
+    {
+      "mira": {
+        "x": -2280,
+        "y": -600
+      },
+      "aster": {
+        "x": -2200,
+        "y": -600
+      },
+      "ecologySeed": 74195,
+      "ecologyDigest": "016e9482e5edc1e823e3da766280649cc4a8251f7ab14cb712a59cd6a02dc159",
+      "initialVisibleAnimals": [
+        {
+          "id": "object:508",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "position": {
+            "x": -2304.5149959924374,
+            "y": -741.3062177263332
+          },
+          "motion": "still"
+        },
+        {
+          "id": "object:509",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "position": {
+            "x": -2156.050134330362,
+            "y": -701.6847160744652
+          },
+          "motion": "still"
+        }
+      ],
+      "animalDiversity": 1,
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-27:-9",
+          "x": -2160,
+          "y": -720,
+          "distance": 169.7056274847714
+        },
+        "aster": {
+          "id": "ozark-water:-26:-8",
+          "x": -2080,
+          "y": -640,
+          "distance": 126.49110640673518
+        }
+      },
+      "visualCues": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      ],
+      "commonCues": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "commonForms": [
+        "[\"branching trunk with a leafy crown\",\"rough bark\"]",
+        "[\"low tangled stems\",\"prickly stems\"]",
+        "[\"tuft of narrow blades\",\"fibrous\"]"
+      ],
+      "hash": "0030addb51042064c51b9eed234abace6a0640e81f67e47c0c97ce22251133c7",
+      "seed": 76401,
+      "communication": 1411
+    }
+  ]
+}

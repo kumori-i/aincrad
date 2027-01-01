@@ -71,9 +71,17 @@ final output; new targeted guards passed after reconnect.
     found zero qualifying pairs with the predeclared two plant
     forms, animal visibility and water outside reach criteria.
 
-**Next**: examine independently generated ecological world seeds,
-geometry only and no resource/behavior staging. This addresses
-the lack of opportunities while preserving agent independence.
+12. [Independent ecology seeds](seeded-habitat/SELECTION-RESULT.md)
+    found thousands of qualifying geometry pairs across four
+    independent seeds; two frozen ordinary sites have three
+    producer forms and animal observations, water beyond reach.
+13. [Current-need curiosity](need-curiosity/DEVELOPMENT-RESULT.md)
+    found 33 later ordinary menus with recognized nonrelief
+    but no eligible different-context near-tie. No gate.
+
+**Next**: run the frozen ordinary seed panel, then the frozen
+need-inquiry diagnostic on it if appropriate. No resource or
+behavior staging; actual matched choice only after eligible gate.
 Retain the successful archive mechanism. Do not promote
 diversity or endpoint-rank proposals from unbalanced outcomes.
 

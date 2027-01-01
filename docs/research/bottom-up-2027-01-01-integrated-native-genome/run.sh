@@ -627,4 +627,33 @@ cmp broad-panel.json "$broad/broad-panel.json"
 cmp broad-summary.json "$broad/broad-summary.json"
 cmp broad-animal-identities.json "$broad/broad-animal-identities.json"
 
+seeded="$integrated/seeded-habitat"
+mkdir "$lab/native-seeded-habitat"
+cd "$lab/native-seeded-habitat"
+cp "$seeded/"{PROTOCOL.md,select-seeded-habitat.mjs,audit-seeded.mjs,prior-starts.json,old-habitat-panel.json,freeze.sha256,selection-freeze.sha256} .
+ln -s ../native-mixed-opportunity/fresh/source .
+ln -s ../native-adaptive-use/fresh/peer-cue.mjs .
+mkdir fresh
+cp ../native-mixed-opportunity/fresh/*.mjs fresh/
+ln -s ../../native-mixed-opportunity/fresh/source fresh/source
+cp "$seeded/seeded-run.mjs" fresh/
+sha256sum -c freeze.sha256
+node select-seeded-habitat.mjs >seeded-selection.log
+sha256sum -c selection-freeze.sha256
+cmp seeded-panel.json "$seeded/seeded-panel.json"
+cmp seeded-summary.json "$seeded/seeded-summary.json"
+cmp seeded-animal-identities.json "$seeded/seeded-animal-identities.json"
+cp seeded-panel.json fresh/
+# Frozen ordinary seed panel, behavioral results pending.
+
+needCuriosity="$integrated/need-curiosity"
+mkdir "$lab/native-need-curiosity"
+cd "$lab/native-need-curiosity"
+cp "$needCuriosity/"{PROTOCOL.md,need-inquiry.mjs,audit-need-inquiry.mjs,freeze.sha256} .
+ln -s ../native-mixed-opportunity/fresh/peer-cue.mjs .
+ln -s ../native-mixed-opportunity/fresh/body-relevance.mjs .
+sha256sum -c freeze.sha256
+replay node audit-need-inquiry.mjs natural
+replay cmp need-inquiry-natural.json "$needCuriosity/need-inquiry-natural.json"
+
 if [ "$prepare_only" = 1 ];then printf "Source-only lab prepared: %s\n" "$lab";fi
