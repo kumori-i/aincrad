@@ -1,0 +1,655 @@
+{
+  "checks": 33,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74216,
+      "arm": "withheld",
+      "seconds": 1439.999999999019,
+      "counts": {
+        "run-identities": 16,
+        "run-paid-sample": 5,
+        "interruptions": 1,
+        "interrupt-need:rest": 1,
+        "same-run-resumed": 1,
+        "resumed-paid": 1
+      },
+      "runs": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:99\",311.26666666671224]",
+          "firstAt": 311.26666666671224,
+          "lastAt": 311.26666666671224,
+          "technique": {
+            "id": "technique:aster:99",
+            "sourceId": "object:510",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:147\",500.5499999998734]",
+          "firstAt": 500.5499999998734,
+          "lastAt": 506.73333333320113,
+          "technique": {
+            "id": "technique:aster:147",
+            "sourceId": "object:739",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:150\",550.6833333331612]",
+          "firstAt": 550.6833333331612,
+          "lastAt": 567.4999999998125,
+          "technique": {
+            "id": "technique:aster:150",
+            "sourceId": "object:733",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 6,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 6,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",596.8499999997858]",
+          "firstAt": 596.8499999997858,
+          "lastAt": 686.5499999997043,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 5,
+          "waterThermalRestDecisions": 1,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",687.51666666637]",
+          "firstAt": 687.51666666637,
+          "lastAt": 692.299999999699,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 1,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",779.4666666662864]",
+          "firstAt": 779.4666666662864,
+          "lastAt": 784.1333333329488,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 3,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:222\",902.3333333328413]",
+          "firstAt": 902.3333333328413,
+          "lastAt": 902.3333333328413,
+          "technique": {
+            "id": "technique:aster:222",
+            "sourceId": "object:746",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",945.633333332802]",
+          "firstAt": 945.633333332802,
+          "lastAt": 958.83333333279,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 5,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 5,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:242\",961.5666666661208]",
+          "firstAt": 961.5666666661208,
+          "lastAt": 961.5666666661208,
+          "technique": {
+            "id": "technique:aster:242",
+            "sourceId": "object:749",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",1119.8499999993103]",
+          "firstAt": 1119.8499999993103,
+          "lastAt": 1128.183333332636,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 7,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 6,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",1247.4499999991942]",
+          "firstAt": 1247.4499999991942,
+          "lastAt": 1254.1166666658548,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 8,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 5,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",1310.2666666658038]",
+          "firstAt": 1310.2666666658038,
+          "lastAt": 1316.9333333324644,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 8,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 5,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",1373.0833333324133]",
+          "firstAt": 1373.0833333324133,
+          "lastAt": 1379.749999999074,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 8,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 5,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",1436.566666665689]",
+          "firstAt": 1436.566666665689,
+          "lastAt": 1439.8999999990192,
+          "technique": {
+            "id": "technique:aster:177",
+            "sourceId": "object:181",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 8,
+            "failures": 1,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:114\",392.54999999997165]",
+          "firstAt": 392.54999999997165,
+          "lastAt": 392.54999999997165,
+          "technique": {
+            "id": "technique:mira:114",
+            "sourceId": "object:510",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:122\",445.1166666665905]",
+          "firstAt": 445.1166666665905,
+          "lastAt": 445.1166666665905,
+          "technique": {
+            "id": "technique:mira:122",
+            "sourceId": "object:731",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        }
+      ],
+      "interruptions": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:177\",596.8499999997858]",
+          "previous": {
+            "t": 36360,
+            "at": 605.9999999997775,
+            "action": {
+              "type": "pull",
+              "targetId": "object:181"
+            },
+            "run": {
+              "techniqueId": "technique:aster:177",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": true,
+              "startedAt": 596.8499999997858,
+              "expectedType": "pull",
+              "expectedId": "object:181"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 215
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "piece_detached",
+                "durationSeconds": 4.1846633411489895,
+                "materialId": "object:743"
+              },
+              "event": 557,
+              "endTick": 36612,
+              "endAt": 610.1999999997737,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 36652,
+            "at": 610.8666666664398,
+            "run": {
+              "techniqueId": "technique:aster:177",
+              "cursor": 1,
+              "materialId": "object:743",
+              "awaiting": false,
+              "startedAt": 596.8499999997858,
+              "expectedType": "pull",
+              "expectedId": "object:181"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 610.8666666664398,
+          "gap": 75.6833333332645,
+          "disrupted": [
+            {
+              "t": 36652,
+              "at": 610.8666666664398,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "hot",
+                "energy": "waning",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:177",
+                "cursor": 1,
+                "materialId": "object:743",
+                "awaiting": false,
+                "startedAt": 596.8499999997858,
+                "expectedType": "pull",
+                "expectedId": "object:181"
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 216
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 562,
+                "endTick": 41153,
+                "endAt": 685.8833333330382,
+                "paid": true
+              }
+            }
+          ],
+          "resumed": true,
+          "resume": {
+            "t": 41193,
+            "at": 686.5499999997043,
+            "need": "food",
+            "action": {
+              "type": "sample",
+              "targetId": "object:743"
+            },
+            "run": {
+              "techniqueId": "technique:aster:177",
+              "cursor": 1,
+              "materialId": "object:743",
+              "awaiting": true,
+              "startedAt": 596.8499999997858,
+              "expectedType": "sample",
+              "expectedId": "object:743"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 217
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 0.3
+              },
+              "event": 564,
+              "endTick": 41211,
+              "endAt": 686.849999999704,
+              "paid": true
+            }
+          },
+          "firstSample": null,
+          "feedback": [],
+          "next": null
+        }
+      ],
+      "goalSnapshots": 749,
+      "goalHash": "d1e1892b2409cc4bd834017a291793da253328dfdba8aa78973ea4707f1adcc8"
+    }
+  ]
+}

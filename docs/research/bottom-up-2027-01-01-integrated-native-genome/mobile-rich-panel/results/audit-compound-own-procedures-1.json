@@ -1,0 +1,193 @@
+{
+  "checks": 84,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74216,
+      "arm": "withheld",
+      "counts": {
+        "food-run-identities": 16,
+        "prior-own-procedure-confirmed": 14,
+        "no-exact-prior-own-chain": 2,
+        "actual-two-action-body-procedure": 2,
+        "actual-travel-acquire-sample": 1,
+        "actual-travel-acquire-sample-sustained": 1
+      },
+      "sequences": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "session": "capture-1",
+          "run": "[\"aster\",0,\"technique:aster:177\",779.4666666662864]",
+          "source": "object:181",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:750",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "priorOwnEvidence": [
+            {
+              "source": "object:181",
+              "output": "object:745",
+              "event": 598,
+              "at": 727.6333333330002
+            }
+          ],
+          "travel": [],
+          "acquisition": {
+            "t": 46768,
+            "action": {
+              "type": "pull",
+              "targetId": "object:181"
+            },
+            "event": 643,
+            "at": 783.4666666662828
+          },
+          "sample": {
+            "t": 47048,
+            "action": {
+              "type": "sample",
+              "targetId": "object:750"
+            },
+            "event": 646,
+            "at": 786.2499999996136
+          },
+          "feedback": {
+            "id": "feedback:113",
+            "at": 819.4166666662501,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          "bodyAtStart": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "session": "capture-1",
+          "run": "[\"aster\",0,\"technique:aster:177\",945.633333332802]",
+          "source": "object:181",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "output": "object:752",
+          "outputCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "priorOwnEvidence": [
+            {
+              "source": "object:181",
+              "output": "object:745",
+              "event": 598,
+              "at": 727.6333333330002
+            },
+            {
+              "source": "object:181",
+              "output": "object:750",
+              "event": 677,
+              "at": 819.4166666662501
+            }
+          ],
+          "travel": [
+            {
+              "t": 56870,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 17187.54662240349,
+                  "y": -2240.3956502020937
+                },
+                "duration": 0.75
+              },
+              "start": {
+                "x": 17200.041578271674,
+                "y": -2240.011624415509
+              },
+              "end": {
+                "x": 17190.046297965004,
+                "y": -2240.318824010481
+              },
+              "at": 947.9333333327999,
+              "paid": 0.09999999999990905,
+              "event": 739
+            },
+            {
+              "t": 56916,
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 17840,
+                  "y": -2320
+                }
+              },
+              "start": {
+                "x": 17190.046297965004,
+                "y": -2240.318824010481
+              },
+              "end": {
+                "x": 17837.387899854177,
+                "y": -2319.9999999999964
+              },
+              "at": 953.616666666128,
+              "paid": 5.016666666662104,
+              "event": 744
+            }
+          ],
+          "acquisition": {
+            "t": 57257,
+            "action": {
+              "type": "pull",
+              "targetId": "object:181"
+            },
+            "event": 746,
+            "at": 958.1666666661239
+          },
+          "sample": {
+            "t": 57530,
+            "action": {
+              "type": "sample",
+              "targetId": "object:752"
+            },
+            "event": 748,
+            "at": 960.8999999994547
+          },
+          "feedback": {
+            "id": "feedback:127",
+            "at": 994.0666666660912,
+            "effect": "sustained",
+            "hunger": "easing",
+            "energy": "easing",
+            "thirst": "unchanged"
+          },
+          "bodyAtStart": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          }
+        }
+      ],
+      "repeats": []
+    }
+  ]
+}

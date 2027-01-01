@@ -1,0 +1,102 @@
+{
+  "checks": 2,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74216,
+      "arm": "withheld",
+      "counts": {
+        "formation-insufficient": 2,
+        "formed": 2,
+        "retired": 2
+      },
+      "formations": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:750",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:181",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:177",
+          "startedAt": 779.4666666662864,
+          "originEvent": 643,
+          "formedTick": 47008,
+          "formedAt": 783.4666666662828,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 598,
+                  "source": "object:181",
+                  "at": 727.6333333330002
+                },
+                {
+                  "event": 637,
+                  "source": "object:746",
+                  "at": 774.0999999996246
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 47008
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:752",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:181",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:177",
+          "startedAt": 945.633333332802,
+          "originEvent": 746,
+          "formedTick": 57490,
+          "formedAt": 958.1666666661239,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 598,
+                  "source": "object:181",
+                  "at": 727.6333333330002
+                },
+                {
+                  "event": 637,
+                  "source": "object:746",
+                  "at": 774.0999999996246
+                },
+                {
+                  "event": 677,
+                  "source": "object:181",
+                  "at": 819.4166666662501
+                },
+                {
+                  "event": 683,
+                  "source": "object:749",
+                  "at": 850.3833333328886
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 57490
+        }
+      ],
+      "interruptions": [],
+      "opportunities": [],
+      "finalHash": "4bddf35f4fd4ff0da9d703500203e1ec663a4663e09897d7241b2752dc254ba0"
+    }
+  ]
+}

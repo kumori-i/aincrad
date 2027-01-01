@@ -2208,7 +2208,47 @@ for dest in "$lab/need-judgment-v1/fresh" "$lab/need-judgment-extension-v1/fresh
  sha256sum -c mobile-and-social-audit-freeze.sha256
  node --check mobile-opportunity-audit.mjs
  node --check audit-social-lifetime.mjs
+ cp "$mobileRich/"{mobile-admission-opportunity.mjs,audit-mobile-admission.mjs,test-mobile-admission-opportunity.mjs,mobile-visible-signal-audit.mjs,mobile-admission-freeze.sha256} .
+ sha256sum -c mobile-admission-freeze.sha256
+ node test-mobile-admission-opportunity.mjs
 done
+cd "$lab/mobile-rich-v1/fresh"
+cp "$mobileRich/repeat-inquiry/verify-mobile-repeat-prefix.mjs" .
+(cd "$mobileRich/results";sha256sum -c results.sha256)
+(cd "$mobileRich/repeat-inquiry";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node mobile-rich-run.mjs "$i" admission-withheld mobile-rich 1440 shadow on active shadow physical active withheld
+ for job in mobile-opportunity-audit mobile-visible-signal-audit audit-social-lifetime audit-goal-interruptions audit-compound-own-procedures audit-deferred-own-goal audit-natural-nourishment-reuse;do
+  replay node "$job.mjs" "$job-$i.json" "mobile-rich-need-judgment-withheld-$i.json"
+  replay cmp "$job-$i.json" "$mobileRich/results/$job-$i.json"
+ done
+ replay node audit-mobile-admission.mjs "mobile-admission-$i.json" "mobile-rich-need-judgment-withheld-$i.json"
+ replay cmp "mobile-admission-$i.json" "$mobileRich/results/mobile-admission-$i.json"
+done
+for arm in multi single withheld;do
+ replay node mobile-repeat-run.mjs 0 admission-withheld mobile-rich 480 shadow on active shadow physical active withheld "$arm"
+done
+replay node verify-mobile-repeat-prefix.mjs mobile-rich-need-judgment-withheld-0.json mobile-rich-repeat-inquiry-multi-0.json mobile-repeat-prefix.json
+replay cmp mobile-repeat-prefix.json "$mobileRich/repeat-inquiry/mobile-repeat-prefix.json"
+replay node audit-mobile-repeat.mjs mobile-repeat-full-results.json mobile-rich-repeat-inquiry-multi-0.json mobile-rich-repeat-inquiry-single-0.json mobile-rich-repeat-inquiry-withheld-0.json
+replay node compact-sample-multi.mjs mobile-repeat-full-results.json mobile-repeat-compact.json
+replay cmp mobile-repeat-compact.json "$mobileRich/repeat-inquiry/mobile-repeat-compact.json"
+mkdir -p "$lab/third-mobile-panel"
+cd "$lab/third-mobile-panel"
+cp "$lab/mobile-rich-panel/"{peer-cue.mjs,gradient-prior-starts.json,repeated-panel.json,body-context-panel.json,resource-gradient-panel.json,prepared-holdout-panel.json,prior-rich-social-panel.json,prior-rich-holdout-panel.json,prior-social-choice-panel.json,prior-sample-holdout-panel.json,prior-need-judgment-panel.json,mobile-rich-panel.json} .
+cp -aL "$lab/mobile-rich-panel/source" source
+cp "$mobileRich/third-mobile/"{select-third-mobile.mjs,third-mobile-selection-freeze.sha256} .
+sha256sum -c third-mobile-selection-freeze.sha256
+node select-third-mobile.mjs
+cmp third-mobile-panel.json "$mobileRich/third-mobile/third-mobile-panel.json"
+cmp third-mobile-selection.json "$mobileRich/third-mobile/third-mobile-selection.json"
+mkdir -p "$lab/third-mobile-v1/fresh"
+cd "$lab/third-mobile-v1/fresh"
+cp "$lab/mobile-rich-v1/fresh/"*.mjs .
+cp -aL "$lab/mobile-rich-v1/fresh/source" source
+cp "$mobileRich/third-mobile/"{third-mobile-run.mjs,third-mobile-run-freeze.sha256,third-mobile-panel.json} .
+sha256sum -c third-mobile-run-freeze.sha256
+node --check third-mobile-run.mjs
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"

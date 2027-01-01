@@ -1,0 +1,589 @@
+{
+  "authority": false,
+  "rule": "observer-visible movement, slow breathing, or recent position change of same visual object; no species or food labels; co-visible frame denominator is partial; distance is not reachability",
+  "reports": [
+    {
+      "seed": 74216,
+      "arm": "withheld",
+      "seconds": 1439.999999999019,
+      "actors": {
+        "aster": {
+          "counts": {
+            "menu-views": 301,
+            "contact-views": 190,
+            "frame-views": 2431,
+            "frame-mobile-views": 888,
+            "menu-mobile-views": 100,
+            "frame-mobile-within-reach-views": 777,
+            "menu-mobile-within-reach-views": 82,
+            "menu-mobile-native-options": 82,
+            "candidate:catch": 78,
+            "candidate:grasp": 80,
+            "candidate:pull": 80,
+            "candidate:inspect_object": 137,
+            "candidate:strike": 137,
+            "actual-mobile-target-decision:catch": 6,
+            "contact-mobile-views": 39,
+            "mobile-contact:inspect_object": 3,
+            "mobile-result:OBJECT_OBSERVED": 3,
+            "actual-mobile-target-decision:inspect_object": 3,
+            "contact-mobile-within-reach-views": 34,
+            "mobile-contact:grasp": 2,
+            "mobile-result:object_resists_grasp": 2,
+            "actual-mobile-target-decision:grasp": 2,
+            "mobile-contact:pull": 2,
+            "mobile-result:object_resists_pull": 2,
+            "actual-mobile-target-decision:pull": 2,
+            "mobile-contact:strike": 2,
+            "mobile-result:object_recoiled": 2,
+            "actual-mobile-target-decision:strike": 2,
+            "near-mobile-without-native-option": 1
+          },
+          "cues": {
+            "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 1705,
+            "[\"long narrow blades\",\"green\",\"fibrous\"]": 76,
+            "[\"round\",\"red-green\",\"smooth\"]": 57,
+            "[\"small round clusters\",\"purple\",\"soft\"]": 4
+          },
+          "uniqueMobile": 17,
+          "uniqueNear": 17,
+          "uniqueNativeMenuTargets": 15
+        },
+        "mira": {
+          "counts": {
+            "menu-views": 240,
+            "contact-views": 133,
+            "frame-views": 2431,
+            "frame-mobile-views": 891,
+            "frame-mobile-within-reach-views": 735,
+            "menu-mobile-views": 92,
+            "menu-mobile-within-reach-views": 76,
+            "menu-mobile-native-options": 75,
+            "candidate:inspect_object": 139,
+            "candidate:pull": 86,
+            "candidate:grasp": 86,
+            "candidate:strike": 139,
+            "candidate:catch": 83,
+            "contact-mobile-views": 41,
+            "contact-mobile-within-reach-views": 36,
+            "actual-mobile-target-decision:catch": 5,
+            "mobile-contact:grasp": 1,
+            "mobile-result:object_resists_grasp": 1,
+            "actual-mobile-target-decision:grasp": 1,
+            "mobile-contact:strike": 3,
+            "mobile-result:object_recoiled": 3,
+            "actual-mobile-target-decision:strike": 3,
+            "mobile-contact:pull": 1,
+            "mobile-result:object_resists_pull": 1,
+            "actual-mobile-target-decision:pull": 1,
+            "mobile-contact:inspect_object": 2,
+            "mobile-result:OBJECT_OBSERVED": 2,
+            "actual-mobile-target-decision:inspect_object": 2,
+            "near-mobile-without-native-option": 1
+          },
+          "cues": {
+            "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 1733,
+            "[\"long narrow blades\",\"green\",\"fibrous\"]": 82,
+            "[\"round\",\"red-green\",\"smooth\"]": 16
+          },
+          "uniqueMobile": 14,
+          "uniqueNear": 14,
+          "uniqueNativeMenuTargets": 14
+        }
+      },
+      "decisions": [
+        {
+          "actor": "mira",
+          "t": 3216,
+          "at": 53.59999999999824,
+          "action": {
+            "type": "catch",
+            "targetId": "object:725"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 4985,
+          "at": 83.0833333333299,
+          "action": {
+            "type": "catch",
+            "targetId": "object:724"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 7386,
+          "at": 123.0999999999943,
+          "action": {
+            "type": "catch",
+            "targetId": "object:722"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 9663,
+          "at": 161.0500000000203,
+          "action": {
+            "type": "catch",
+            "targetId": "object:727"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 9988,
+          "at": 166.46666666669128,
+          "action": {
+            "type": "catch",
+            "targetId": "object:726"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 10374,
+          "at": 172.90000000002973,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 10690,
+          "at": 178.1666666667006,
+          "action": {
+            "type": "catch",
+            "targetId": "object:728"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 15611,
+          "at": 260.18333333342537,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 15906,
+          "at": 265.10000000008756,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 16074,
+          "at": 267.900000000085,
+          "action": {
+            "type": "grasp",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 16252,
+          "at": 270.866666666749,
+          "action": {
+            "type": "strike",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 16428,
+          "at": 273.80000000007965,
+          "action": {
+            "type": "catch",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 16468,
+          "at": 274.4666666667457,
+          "action": {
+            "type": "pull",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 16885,
+          "at": 281.4166666667394,
+          "action": {
+            "type": "catch",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 17358,
+          "at": 289.30000000006555,
+          "action": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 17940,
+          "at": 299.00000000005673,
+          "action": {
+            "type": "catch",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 19090,
+          "at": 318.16666666670596,
+          "action": {
+            "type": "strike",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 19330,
+          "at": 322.1666666667023,
+          "action": {
+            "type": "pull",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 19828,
+          "at": 330.4666666666948,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 20020,
+          "at": 333.66666666669187,
+          "action": {
+            "type": "strike",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 20101,
+          "at": 335.01666666669064,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 23988,
+          "at": 399.79999999996505,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 24215,
+          "at": 403.58333333329495,
+          "action": {
+            "type": "strike",
+            "targetId": "object:511"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 24306,
+          "at": 405.09999999996023,
+          "action": {
+            "type": "strike",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 24593,
+          "at": 409.8833333332892,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:512"
+          },
+          "need": "understanding",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]"
+        },
+        {
+          "actor": "aster",
+          "t": 55710,
+          "at": 928.4999999994842,
+          "action": {
+            "type": "catch",
+            "targetId": "object:751"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        },
+        {
+          "actor": "mira",
+          "t": 72540,
+          "at": 1208.9999999992292,
+          "action": {
+            "type": "catch",
+            "targetId": "object:757"
+          },
+          "need": "understanding",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+        }
+      ],
+      "contacts": [
+        {
+          "actor": "aster",
+          "t": 10374,
+          "at": 172.90000000002973,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "inspect_object",
+          "paid": true,
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "event": 133
+        },
+        {
+          "actor": "aster",
+          "t": 15611,
+          "at": 260.18333333342537,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "grasp",
+          "paid": true,
+          "ok": false,
+          "code": "object_resists_grasp",
+          "event": 205
+        },
+        {
+          "actor": "aster",
+          "t": 15906,
+          "at": 265.10000000008756,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "grasp",
+          "paid": true,
+          "ok": false,
+          "code": "object_resists_grasp",
+          "event": 209
+        },
+        {
+          "actor": "mira",
+          "t": 16074,
+          "at": 267.900000000085,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "grasp",
+          "paid": true,
+          "ok": false,
+          "code": "object_resists_grasp",
+          "event": 196
+        },
+        {
+          "actor": "mira",
+          "t": 16252,
+          "at": 270.866666666749,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "strike",
+          "paid": true,
+          "ok": true,
+          "code": "object_recoiled",
+          "event": 198
+        },
+        {
+          "actor": "aster",
+          "t": 16468,
+          "at": 274.4666666667457,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "pull",
+          "paid": true,
+          "ok": false,
+          "code": "object_resists_pull",
+          "event": 217
+        },
+        {
+          "actor": "aster",
+          "t": 17358,
+          "at": 289.30000000006555,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "pull",
+          "paid": true,
+          "ok": false,
+          "code": "object_resists_pull",
+          "event": 229
+        },
+        {
+          "actor": "aster",
+          "t": 19090,
+          "at": 318.16666666670596,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "strike",
+          "paid": true,
+          "ok": true,
+          "code": "object_recoiled",
+          "event": 255
+        },
+        {
+          "actor": "mira",
+          "t": 19330,
+          "at": 322.1666666667023,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "pull",
+          "paid": true,
+          "ok": false,
+          "code": "object_resists_pull",
+          "event": 239
+        },
+        {
+          "actor": "aster",
+          "t": 19828,
+          "at": 330.4666666666948,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "inspect_object",
+          "paid": true,
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "event": 261
+        },
+        {
+          "actor": "mira",
+          "t": 20020,
+          "at": 333.66666666669187,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "strike",
+          "paid": true,
+          "ok": true,
+          "code": "object_recoiled",
+          "event": 246
+        },
+        {
+          "actor": "aster",
+          "t": 20101,
+          "at": 335.01666666669064,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "inspect_object",
+          "paid": true,
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "event": 267
+        },
+        {
+          "actor": "mira",
+          "t": 23988,
+          "at": 399.79999999996505,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "inspect_object",
+          "paid": true,
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "event": 301
+        },
+        {
+          "actor": "mira",
+          "t": 24215,
+          "at": 403.58333333329495,
+          "target": "object:511",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "strike",
+          "paid": true,
+          "ok": true,
+          "code": "object_recoiled",
+          "event": 305
+        },
+        {
+          "actor": "aster",
+          "t": 24306,
+          "at": 405.09999999996023,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "strike",
+          "paid": true,
+          "ok": true,
+          "code": "object_recoiled",
+          "event": 335
+        },
+        {
+          "actor": "mira",
+          "t": 24593,
+          "at": 409.8833333332892,
+          "target": "object:512",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "action": "inspect_object",
+          "paid": true,
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "event": 310
+        }
+      ]
+    }
+  ]
+}

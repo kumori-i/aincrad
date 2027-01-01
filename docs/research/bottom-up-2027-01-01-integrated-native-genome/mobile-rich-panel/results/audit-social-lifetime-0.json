@@ -1,0 +1,357 @@
+{
+  "checks": 55,
+  "authority": false,
+  "scope": "exact prior observational/own experience replay, native dispatch and actual paid digestive consequences; descriptive in ordinary long life, not matched causal evidence for social ranks",
+  "out": [
+    {
+      "seed": 74215,
+      "needArm": "withheld",
+      "counts": {
+        "no-visible-prior-peer-sample": 30,
+        "eligible": 2,
+        "no-native-held-novel-sample": 187,
+        "not-optional-contact": 22,
+        "preserve-known-base": 28
+      },
+      "seconds": 1439.999999999019,
+      "actors": [
+        {
+          "actor": "aster",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "uncomfortable",
+            "activity": "walking",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        },
+        {
+          "actor": "mira",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "drowsy",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "walking",
+            "digestion": "empty",
+            "sleep": "awake",
+            "relief": "none"
+          }
+        }
+      ],
+      "repeated": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "distinctCues": 2,
+          "gates": [
+            {
+              "at": 19.28333333333352,
+              "t": 1157,
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "source": "object:716",
+              "actual": {
+                "type": "sample",
+                "targetId": "object:715"
+              },
+              "paid": 22.78333333333332,
+              "sustained": null,
+              "body": [
+                {
+                  "at": 292.80000000006237,
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "energy": "unchanged",
+                  "thirst": "easing"
+                }
+              ]
+            },
+            {
+              "at": 346.2000000000138,
+              "t": 20772,
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "source": "object:728",
+              "actual": {
+                "type": "sample",
+                "targetId": "object:735"
+              },
+              "paid": 348.8833333333447,
+              "sustained": 348.8833333333447,
+              "body": [
+                {
+                  "at": 382.0499999999812,
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "energy": "easing",
+                  "thirst": "unchanged"
+                },
+                {
+                  "at": 388.2666666666422,
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "energy": "unchanged",
+                  "thirst": "easing"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "distinctActorCueGates": [
+        {
+          "actor": "mira",
+          "t": 1157,
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "target": "object:715",
+          "observation": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "aster",
+            "sourceTarget": "object:716",
+            "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "t": 1018,
+            "at": 16.966666666666985,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:716"
+            },
+            "score": 10.809223670046777,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:715"
+            },
+            "score": 9.44879715749994,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 3.4999999999999925,
+              "ingestionId": "ingestion:1"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 1157,
+            "at": 19.28333333333352,
+            "target": "object:715",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:1",
+            "sampledAt": 22.78333333333332,
+            "portion": {
+              "energyKcal": 0,
+              "waterMl": 9.333333333333332,
+              "massGrams": 30,
+              "digestHours": 4,
+              "toxicity": 0.015,
+              "objectId": "object:715"
+            },
+            "feedback": [
+              {
+                "t": 17568,
+                "feedback": {
+                  "id": "feedback:20",
+                  "ingestionId": "ingestion:1",
+                  "at": 292.80000000006237,
+                  "objectId": "object:715",
+                  "actionId": 13,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": null
+        },
+        {
+          "actor": "mira",
+          "t": 20772,
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "target": "object:735",
+          "observation": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "peer": "aster",
+            "sourceTarget": "object:728",
+            "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "t": 20291,
+            "at": 338.1666666666878,
+            "provenance": "visible-peer-sample"
+          },
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:735"
+            },
+            "score": 9.814891724847257,
+            "origin": null
+          },
+          "choice": {
+            "action": {
+              "type": "sample",
+              "targetId": "object:735"
+            },
+            "score": 9.41282095015049,
+            "origin": null
+          },
+          "receipt": {
+            "admitted": true,
+            "result": {
+              "ok": true,
+              "code": "SWALLOWED",
+              "durationSeconds": 2.668977320567098,
+              "ingestionId": "ingestion:36"
+            },
+            "admittedPaidAttempt": true,
+            "successful": true
+          },
+          "firstPaid": {
+            "t": 20772,
+            "at": 346.2000000000138,
+            "target": "object:735",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:36",
+            "sampledAt": 348.8833333333447,
+            "portion": {
+              "energyKcal": 16.285714285714285,
+              "waterMl": 24,
+              "massGrams": 30,
+              "digestHours": 1.5,
+              "toxicity": 0,
+              "objectId": "object:735"
+            },
+            "feedback": [
+              {
+                "t": 22923,
+                "feedback": {
+                  "id": "feedback:40",
+                  "ingestionId": "ingestion:36",
+                  "at": 382.0499999999812,
+                  "objectId": "object:735",
+                  "actionId": 259,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 23296,
+                "feedback": {
+                  "id": "feedback:44",
+                  "ingestionId": "ingestion:36",
+                  "at": 388.2666666666422,
+                  "objectId": "object:735",
+                  "actionId": 259,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          },
+          "firstSustained": {
+            "t": 20772,
+            "at": 346.2000000000138,
+            "target": "object:735",
+            "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+            "admitted": true,
+            "code": "SWALLOWED",
+            "paid": true,
+            "ingestion": "ingestion:36",
+            "sampledAt": 348.8833333333447,
+            "portion": {
+              "energyKcal": 16.285714285714285,
+              "waterMl": 24,
+              "massGrams": 30,
+              "digestHours": 1.5,
+              "toxicity": 0,
+              "objectId": "object:735"
+            },
+            "feedback": [
+              {
+                "t": 22923,
+                "feedback": {
+                  "id": "feedback:40",
+                  "ingestionId": "ingestion:36",
+                  "at": 382.0499999999812,
+                  "objectId": "object:735",
+                  "actionId": 259,
+                  "provenance": "sampled",
+                  "effect": "sustained",
+                  "hunger": "easing",
+                  "thirst": "unchanged",
+                  "energy": "easing",
+                  "pain": "none"
+                }
+              },
+              {
+                "t": 23296,
+                "feedback": {
+                  "id": "feedback:44",
+                  "ingestionId": "ingestion:36",
+                  "at": 388.2666666666422,
+                  "objectId": "object:735",
+                  "actionId": 259,
+                  "provenance": "sampled",
+                  "effect": "water relief",
+                  "hunger": "unchanged",
+                  "thirst": "easing",
+                  "energy": "unchanged",
+                  "pain": "none"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

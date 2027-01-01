@@ -1,0 +1,622 @@
+{
+  "checks": 8,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74215,
+      "arm": "withheld",
+      "counts": {
+        "formation-insufficient": 5,
+        "formed": 7,
+        "retired": 7,
+        "suspended": 1,
+        "query:native-run-or-body-veto": 1
+      },
+      "formations": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:738",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:508",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:34",
+          "startedAt": 400.21666666663134,
+          "originEvent": 310,
+          "formedTick": 24274,
+          "formedAt": 404.5666666666274,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 161,
+                  "source": "object:508",
+                  "at": 219.06666666673314
+                },
+                {
+                  "event": 260,
+                  "source": "object:508",
+                  "at": 350.016666666677
+                },
+                {
+                  "event": 282,
+                  "source": "object:728",
+                  "at": 371.3499999999909
+                },
+                {
+                  "event": 301,
+                  "source": "object:730",
+                  "at": 391.48333333330595
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 24274
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:739",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "source": "object:509",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "techniqueId": "technique:mira:63",
+          "startedAt": 404.7333333332939,
+          "originEvent": 313,
+          "formedTick": 24745,
+          "formedAt": 412.41666666662024,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 248,
+                  "source": "object:509",
+                  "at": 332.4500000000263
+                },
+                {
+                  "event": 267,
+                  "source": "object:722",
+                  "at": 357.21666666667045
+                },
+                {
+                  "event": 292,
+                  "source": "object:509",
+                  "at": 382.5333333333141
+                },
+                {
+                  "event": 309,
+                  "source": "object:722",
+                  "at": 406.6833333332921
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 24745
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:743",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:508",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:34",
+          "startedAt": 491.7666666665481,
+          "originEvent": 390,
+          "formedTick": 29897,
+          "formedAt": 498.2833333332088,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 161,
+                  "source": "object:508",
+                  "at": 219.06666666673314
+                },
+                {
+                  "event": 260,
+                  "source": "object:508",
+                  "at": 350.016666666677
+                },
+                {
+                  "event": 282,
+                  "source": "object:728",
+                  "at": 371.3499999999909
+                },
+                {
+                  "event": 301,
+                  "source": "object:730",
+                  "at": 391.48333333330595
+                },
+                {
+                  "event": 326,
+                  "source": "object:720",
+                  "at": 416.9333333332828
+                },
+                {
+                  "event": 329,
+                  "source": "object:508",
+                  "at": 422.44999999994445
+                },
+                {
+                  "event": 346,
+                  "source": "object:508",
+                  "at": 440.9499999999276
+                },
+                {
+                  "event": 370,
+                  "source": "object:737",
+                  "at": 471.98333333323274
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 29897
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:744",
+          "cue": "[\"round\",\"red-green\",\"smooth\"]",
+          "source": "object:509",
+          "sourceCue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+          "motor": "pull",
+          "techniqueId": "technique:mira:63",
+          "startedAt": 524.4499999998517,
+          "originEvent": 437,
+          "formedTick": 31850,
+          "formedAt": 530.8333333331792,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 248,
+                  "source": "object:509",
+                  "at": 332.4500000000263
+                },
+                {
+                  "event": 267,
+                  "source": "object:722",
+                  "at": 357.21666666667045
+                },
+                {
+                  "event": 292,
+                  "source": "object:509",
+                  "at": 382.5333333333141
+                },
+                {
+                  "event": 309,
+                  "source": "object:722",
+                  "at": 406.6833333332921
+                },
+                {
+                  "event": 330,
+                  "source": "object:509",
+                  "at": 433.64999999993427
+                },
+                {
+                  "event": 335,
+                  "source": "object:509",
+                  "at": 436.88333333326466
+                },
+                {
+                  "event": 340,
+                  "source": "object:509",
+                  "at": 440.0999999999284
+                },
+                {
+                  "event": 343,
+                  "source": "object:509",
+                  "at": 443.28333333325884
+                },
+                {
+                  "event": 364,
+                  "source": "object:509",
+                  "at": 460.9999999999094
+                },
+                {
+                  "event": 366,
+                  "source": "object:722",
+                  "at": 464.06666666657327
+                },
+                {
+                  "event": 371,
+                  "source": "object:722",
+                  "at": 467.1166666665705
+                },
+                {
+                  "event": 374,
+                  "source": "object:722",
+                  "at": 470.14999999990107
+                },
+                {
+                  "event": 378,
+                  "source": "object:722",
+                  "at": 473.14999999989834
+                },
+                {
+                  "event": 422,
+                  "source": "object:509",
+                  "at": 511.84999999986314
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 31850
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:745",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:508",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:34",
+          "startedAt": 652.2999999997354,
+          "originEvent": 448,
+          "formedTick": 39590,
+          "formedAt": 659.8333333330619,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 161,
+                  "source": "object:508",
+                  "at": 219.06666666673314
+                },
+                {
+                  "event": 260,
+                  "source": "object:508",
+                  "at": 350.016666666677
+                },
+                {
+                  "event": 282,
+                  "source": "object:728",
+                  "at": 371.3499999999909
+                },
+                {
+                  "event": 301,
+                  "source": "object:730",
+                  "at": 391.48333333330595
+                },
+                {
+                  "event": 326,
+                  "source": "object:720",
+                  "at": 416.9333333332828
+                },
+                {
+                  "event": 329,
+                  "source": "object:508",
+                  "at": 422.44999999994445
+                },
+                {
+                  "event": 346,
+                  "source": "object:508",
+                  "at": 440.9499999999276
+                },
+                {
+                  "event": 370,
+                  "source": "object:737",
+                  "at": 471.98333333323274
+                },
+                {
+                  "event": 416,
+                  "source": "object:508",
+                  "at": 534.4499999998426
+                },
+                {
+                  "event": 422,
+                  "source": "object:508",
+                  "at": 553.2166666664922
+                },
+                {
+                  "event": 425,
+                  "source": "object:728",
+                  "at": 574.6833333331393
+                },
+                {
+                  "event": 429,
+                  "source": "object:730",
+                  "at": 593.1166666664559
+                },
+                {
+                  "event": 430,
+                  "source": "object:720",
+                  "at": 623.1166666664286
+                },
+                {
+                  "event": 437,
+                  "source": "object:508",
+                  "at": 643.3666666664102
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 39590
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:749",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:508",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:34",
+          "startedAt": 810.0833333329252,
+          "originEvent": 513,
+          "formedTick": 49193,
+          "formedAt": 819.8833333329163,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 161,
+                  "source": "object:508",
+                  "at": 219.06666666673314
+                },
+                {
+                  "event": 260,
+                  "source": "object:508",
+                  "at": 350.016666666677
+                },
+                {
+                  "event": 282,
+                  "source": "object:728",
+                  "at": 371.3499999999909
+                },
+                {
+                  "event": 301,
+                  "source": "object:730",
+                  "at": 391.48333333330595
+                },
+                {
+                  "event": 326,
+                  "source": "object:720",
+                  "at": 416.9333333332828
+                },
+                {
+                  "event": 329,
+                  "source": "object:508",
+                  "at": 422.44999999994445
+                },
+                {
+                  "event": 346,
+                  "source": "object:508",
+                  "at": 440.9499999999276
+                },
+                {
+                  "event": 370,
+                  "source": "object:737",
+                  "at": 471.98333333323274
+                },
+                {
+                  "event": 416,
+                  "source": "object:508",
+                  "at": 534.4499999998426
+                },
+                {
+                  "event": 422,
+                  "source": "object:508",
+                  "at": 553.2166666664922
+                },
+                {
+                  "event": 425,
+                  "source": "object:728",
+                  "at": 574.6833333331393
+                },
+                {
+                  "event": 429,
+                  "source": "object:730",
+                  "at": 593.1166666664559
+                },
+                {
+                  "event": 430,
+                  "source": "object:720",
+                  "at": 623.1166666664286
+                },
+                {
+                  "event": 437,
+                  "source": "object:508",
+                  "at": 643.3666666664102
+                },
+                {
+                  "event": 465,
+                  "source": "object:737",
+                  "at": 675.3666666663811
+                },
+                {
+                  "event": 491,
+                  "source": "object:508",
+                  "at": 702.9499999996893
+                },
+                {
+                  "event": 504,
+                  "source": "object:508",
+                  "at": 745.7333333329838
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 49193
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "target": "object:752",
+          "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+          "source": "object:508",
+          "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+          "motor": "pull",
+          "techniqueId": "technique:aster:34",
+          "startedAt": 975.8166666661078,
+          "originEvent": 604,
+          "formedTick": 59134,
+          "formedAt": 985.566666666099,
+          "phase": "formed",
+          "support": [
+            {
+              "need": "energy",
+              "events": [
+                {
+                  "event": 161,
+                  "source": "object:508",
+                  "at": 219.06666666673314
+                },
+                {
+                  "event": 260,
+                  "source": "object:508",
+                  "at": 350.016666666677
+                },
+                {
+                  "event": 282,
+                  "source": "object:728",
+                  "at": 371.3499999999909
+                },
+                {
+                  "event": 301,
+                  "source": "object:730",
+                  "at": 391.48333333330595
+                },
+                {
+                  "event": 326,
+                  "source": "object:720",
+                  "at": 416.9333333332828
+                },
+                {
+                  "event": 329,
+                  "source": "object:508",
+                  "at": 422.44999999994445
+                },
+                {
+                  "event": 346,
+                  "source": "object:508",
+                  "at": 440.9499999999276
+                },
+                {
+                  "event": 370,
+                  "source": "object:737",
+                  "at": 471.98333333323274
+                },
+                {
+                  "event": 416,
+                  "source": "object:508",
+                  "at": 534.4499999998426
+                },
+                {
+                  "event": 422,
+                  "source": "object:508",
+                  "at": 553.2166666664922
+                },
+                {
+                  "event": 425,
+                  "source": "object:728",
+                  "at": 574.6833333331393
+                },
+                {
+                  "event": 429,
+                  "source": "object:730",
+                  "at": 593.1166666664559
+                },
+                {
+                  "event": 430,
+                  "source": "object:720",
+                  "at": 623.1166666664286
+                },
+                {
+                  "event": 437,
+                  "source": "object:508",
+                  "at": 643.3666666664102
+                },
+                {
+                  "event": 465,
+                  "source": "object:737",
+                  "at": 675.3666666663811
+                },
+                {
+                  "event": 491,
+                  "source": "object:508",
+                  "at": 702.9499999996893
+                },
+                {
+                  "event": 504,
+                  "source": "object:508",
+                  "at": 745.7333333329838
+                },
+                {
+                  "event": 553,
+                  "source": "object:508",
+                  "at": 855.8833333328836
+                },
+                {
+                  "event": 596,
+                  "source": "object:508",
+                  "at": 906.0833333328379
+                }
+              ]
+            }
+          ],
+          "interruptions": [],
+          "lastSeenTick": 59134
+        }
+      ],
+      "interruptions": [
+        {
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "target": "object:745",
+          "t": 39828,
+          "phase": "suspended",
+          "interruption": {
+            "need": "water",
+            "event": 450,
+            "t": 39828,
+            "at": 663.799999999725
+          }
+        }
+      ],
+      "opportunities": [],
+      "finalHash": "4bddf35f4fd4ff0da9d703500203e1ec663a4663e09897d7241b2752dc254ba0"
+    }
+  ]
+}

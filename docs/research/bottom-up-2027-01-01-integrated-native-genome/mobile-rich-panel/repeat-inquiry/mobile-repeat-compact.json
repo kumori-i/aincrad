@@ -1,0 +1,812 @@
+{
+  "sourceAuditChecks": 261,
+  "fullAuditHash": "b5e33acadd0aa55d28e0eccf27bfc98b0d5e469baf0f4fdb74e06641517b6c35",
+  "scope": "one actual independently unknown cue per actor/scope; compare first to withheld and second to same first-active single-gate arm; no causal attribution after later trajectories diverge",
+  "pairs": [
+    {
+      "seed": 74215,
+      "firstPrefix": {
+        "fields": 47,
+        "hash": "94d3bd49cb04b04f2cd69065489a34c9637bb3ddc0e3a8d7ebdd7f9ba38f0add"
+      },
+      "secondPrefix": {
+        "fields": 47,
+        "hash": "6ee9c61e7c9d780bd0c1789e897306555c89e78c783b7466fcb68b8d3cf6b2b6"
+      },
+      "secondCounterpart": {
+        "actual": {
+          "type": "inspect_object",
+          "targetId": "object:735"
+        },
+        "receipt": {
+          "admitted": true,
+          "result": {
+            "ok": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.1897435407927013
+          },
+          "admittedPaidAttempt": true,
+          "successful": true
+        },
+        "firstPaid": {
+          "t": 22629,
+          "at": 377.14999999998565,
+          "target": "object:735",
+          "sampledAt": 379.7833333333166,
+          "portion": {
+            "energyKcal": 16.285714285714285,
+            "waterMl": 24,
+            "massGrams": 30,
+            "digestHours": 1.5,
+            "toxicity": 0,
+            "objectId": "object:735"
+          },
+          "feedback": [
+            {
+              "t": 24777,
+              "actor": "mira",
+              "epoch": 0,
+              "feedback": {
+                "id": "feedback:50",
+                "ingestionId": "ingestion:39",
+                "at": 412.9499999999531,
+                "objectId": "object:735",
+                "actionId": 291,
+                "provenance": "sampled",
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              "authentic": true
+            },
+            {
+              "t": 25150,
+              "actor": "mira",
+              "epoch": 0,
+              "feedback": {
+                "id": "feedback:53",
+                "ingestionId": "ingestion:39",
+                "at": 419.1666666666141,
+                "objectId": "object:735",
+                "actionId": 291,
+                "provenance": "sampled",
+                "effect": "water relief",
+                "hunger": "unchanged",
+                "thirst": "easing",
+                "energy": "unchanged",
+                "pain": "none"
+              },
+              "authentic": true
+            }
+          ]
+        }
+      },
+      "arms": [
+        {
+          "arm": "multi",
+          "counts": {
+            "no-visible-prior-peer-sample": 24,
+            "eligible": 2,
+            "no-native-held-novel-sample": 137,
+            "not-optional-contact": 16,
+            "preserve-known-base": 20
+          },
+          "seconds": 479.9999999998921,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ],
+          "results": [
+            {
+              "actor": "mira",
+              "t": 1157,
+              "at": 19.28333333333352,
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "target": "object:715",
+              "witness": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:716",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "t": 1018,
+                "at": 16.966666666666985,
+                "provenance": "visible-peer-sample"
+              },
+              "priorOwnSamples": [],
+              "priorOwnChains": 0,
+              "base": {
+                "type": "inspect_object",
+                "targetId": "object:716"
+              },
+              "choice": {
+                "type": "sample",
+                "targetId": "object:715"
+              },
+              "gap": 1.3604265125468373,
+              "queryHash": "1521a1346b706ac5759eb823d423ddaf915c26960368a991fcd51d0ba2c535e5",
+              "actual": {
+                "type": "sample",
+                "targetId": "object:715"
+              },
+              "receipt": {
+                "admitted": true,
+                "result": {
+                  "ok": true,
+                  "code": "SWALLOWED",
+                  "durationSeconds": 3.4999999999999925,
+                  "ingestionId": "ingestion:1"
+                },
+                "admittedPaidAttempt": true,
+                "successful": true
+              },
+              "firstPaid": {
+                "t": 1157,
+                "at": 19.28333333333352,
+                "target": "object:715",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "admitted": true,
+                "code": "SWALLOWED",
+                "paid": true,
+                "ingestion": "ingestion:1",
+                "sampledAt": 22.78333333333332,
+                "portion": {
+                  "energyKcal": 0,
+                  "waterMl": 9.333333333333332,
+                  "massGrams": 30,
+                  "digestHours": 4,
+                  "toxicity": 0.015,
+                  "objectId": "object:715"
+                },
+                "feedback": [
+                  {
+                    "t": 17568,
+                    "feedback": {
+                      "id": "feedback:20",
+                      "ingestionId": "ingestion:1",
+                      "at": 292.80000000006237,
+                      "objectId": "object:715",
+                      "actionId": 13,
+                      "provenance": "sampled",
+                      "effect": "water relief",
+                      "hunger": "unchanged",
+                      "thirst": "easing",
+                      "energy": "unchanged",
+                      "pain": "none"
+                    }
+                  }
+                ]
+              },
+              "firstSustained": null,
+              "sameCueSamples": 7
+            },
+            {
+              "actor": "mira",
+              "t": 20772,
+              "at": 346.2000000000138,
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "target": "object:735",
+              "witness": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:728",
+                "sourceCue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "t": 20291,
+                "at": 338.1666666666878,
+                "provenance": "visible-peer-sample"
+              },
+              "priorOwnSamples": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 1157,
+                  "target": "object:715",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 3906,
+                  "target": "object:718",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 9621,
+                  "target": "object:723",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 11017,
+                  "target": "object:724",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 12552,
+                  "target": "object:723",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 15628,
+                  "target": "object:723",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 15858,
+                  "target": "object:723",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 16084,
+                  "target": "object:723",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 16307,
+                  "target": "object:723",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 17042,
+                  "target": "object:732",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 17373,
+                  "target": "object:718",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 18533,
+                  "target": "object:722",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 19672,
+                  "target": "object:715",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 20058,
+                  "target": "object:732",
+                  "cue": "[\"round\",\"red-green\",\"smooth\"]"
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "t": 20263,
+                  "target": "object:721",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                }
+              ],
+              "priorOwnChains": 4,
+              "base": {
+                "type": "inspect_object",
+                "targetId": "object:735"
+              },
+              "choice": {
+                "type": "sample",
+                "targetId": "object:735"
+              },
+              "gap": 0.40207077469676733,
+              "queryHash": "21055e19c51bba92434a9ddf5a6ca38bc72dd9b05ff0bfc8559df1fa8f11e4b0",
+              "actual": {
+                "type": "sample",
+                "targetId": "object:735"
+              },
+              "receipt": {
+                "admitted": true,
+                "result": {
+                  "ok": true,
+                  "code": "SWALLOWED",
+                  "durationSeconds": 2.668977320567098,
+                  "ingestionId": "ingestion:36"
+                },
+                "admittedPaidAttempt": true,
+                "successful": true
+              },
+              "firstPaid": {
+                "t": 20772,
+                "at": 346.2000000000138,
+                "target": "object:735",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "admitted": true,
+                "code": "SWALLOWED",
+                "paid": true,
+                "ingestion": "ingestion:36",
+                "sampledAt": 348.8833333333447,
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:735"
+                },
+                "feedback": [
+                  {
+                    "t": 22923,
+                    "feedback": {
+                      "id": "feedback:40",
+                      "ingestionId": "ingestion:36",
+                      "at": 382.0499999999812,
+                      "objectId": "object:735",
+                      "actionId": 259,
+                      "provenance": "sampled",
+                      "effect": "sustained",
+                      "hunger": "easing",
+                      "thirst": "unchanged",
+                      "energy": "easing",
+                      "pain": "none"
+                    }
+                  },
+                  {
+                    "t": 23296,
+                    "feedback": {
+                      "id": "feedback:44",
+                      "ingestionId": "ingestion:36",
+                      "at": 388.2666666666422,
+                      "objectId": "object:735",
+                      "actionId": 259,
+                      "provenance": "sampled",
+                      "effect": "water relief",
+                      "hunger": "unchanged",
+                      "thirst": "easing",
+                      "energy": "unchanged",
+                      "pain": "none"
+                    }
+                  }
+                ]
+              },
+              "firstSustained": {
+                "t": 20772,
+                "at": 346.2000000000138,
+                "target": "object:735",
+                "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+                "admitted": true,
+                "code": "SWALLOWED",
+                "paid": true,
+                "ingestion": "ingestion:36",
+                "sampledAt": 348.8833333333447,
+                "portion": {
+                  "energyKcal": 16.285714285714285,
+                  "waterMl": 24,
+                  "massGrams": 30,
+                  "digestHours": 1.5,
+                  "toxicity": 0,
+                  "objectId": "object:735"
+                },
+                "feedback": [
+                  {
+                    "t": 22923,
+                    "feedback": {
+                      "id": "feedback:40",
+                      "ingestionId": "ingestion:36",
+                      "at": 382.0499999999812,
+                      "objectId": "object:735",
+                      "actionId": 259,
+                      "provenance": "sampled",
+                      "effect": "sustained",
+                      "hunger": "easing",
+                      "thirst": "unchanged",
+                      "energy": "easing",
+                      "pain": "none"
+                    }
+                  },
+                  {
+                    "t": 23296,
+                    "feedback": {
+                      "id": "feedback:44",
+                      "ingestionId": "ingestion:36",
+                      "at": 388.2666666666422,
+                      "objectId": "object:735",
+                      "actionId": 259,
+                      "provenance": "sampled",
+                      "effect": "water relief",
+                      "hunger": "unchanged",
+                      "thirst": "easing",
+                      "energy": "unchanged",
+                      "pain": "none"
+                    }
+                  }
+                ]
+              },
+              "sameCueSamples": 4
+            }
+          ]
+        },
+        {
+          "arm": "single",
+          "counts": {
+            "no-visible-prior-peer-sample": 7,
+            "eligible": 1
+          },
+          "seconds": 479.9999999998921,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ],
+          "results": [
+            {
+              "actor": "mira",
+              "t": 1157,
+              "at": 19.28333333333352,
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "target": "object:715",
+              "witness": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:716",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "t": 1018,
+                "at": 16.966666666666985,
+                "provenance": "visible-peer-sample"
+              },
+              "priorOwnSamples": [],
+              "priorOwnChains": 0,
+              "base": {
+                "type": "inspect_object",
+                "targetId": "object:716"
+              },
+              "choice": {
+                "type": "sample",
+                "targetId": "object:715"
+              },
+              "gap": 1.3604265125468373,
+              "queryHash": "1521a1346b706ac5759eb823d423ddaf915c26960368a991fcd51d0ba2c535e5",
+              "actual": {
+                "type": "sample",
+                "targetId": "object:715"
+              },
+              "receipt": {
+                "admitted": true,
+                "result": {
+                  "ok": true,
+                  "code": "SWALLOWED",
+                  "durationSeconds": 3.4999999999999925,
+                  "ingestionId": "ingestion:1"
+                },
+                "admittedPaidAttempt": true,
+                "successful": true
+              },
+              "firstPaid": {
+                "t": 1157,
+                "at": 19.28333333333352,
+                "target": "object:715",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "admitted": true,
+                "code": "SWALLOWED",
+                "paid": true,
+                "ingestion": "ingestion:1",
+                "sampledAt": 22.78333333333332,
+                "portion": {
+                  "energyKcal": 0,
+                  "waterMl": 9.333333333333332,
+                  "massGrams": 30,
+                  "digestHours": 4,
+                  "toxicity": 0.015,
+                  "objectId": "object:715"
+                },
+                "feedback": [
+                  {
+                    "t": 17568,
+                    "feedback": {
+                      "id": "feedback:20",
+                      "ingestionId": "ingestion:1",
+                      "at": 292.80000000006237,
+                      "objectId": "object:715",
+                      "actionId": 13,
+                      "provenance": "sampled",
+                      "effect": "water relief",
+                      "hunger": "unchanged",
+                      "thirst": "easing",
+                      "energy": "unchanged",
+                      "pain": "none"
+                    }
+                  }
+                ]
+              },
+              "firstSustained": null,
+              "sameCueSamples": 7
+            }
+          ]
+        },
+        {
+          "arm": "withheld",
+          "counts": {
+            "no-visible-prior-peer-sample": 24,
+            "eligible": 1,
+            "no-native-held-novel-sample": 144,
+            "not-optional-contact": 13,
+            "preserve-known-base": 24
+          },
+          "seconds": 479.9999999998921,
+          "actors": [
+            {
+              "actor": "aster",
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "walking",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            },
+            {
+              "actor": "mira",
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "dry",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              }
+            }
+          ],
+          "results": [
+            {
+              "actor": "mira",
+              "t": 1157,
+              "at": 19.28333333333352,
+              "scope": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley"
+              },
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "target": "object:715",
+              "witness": {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "peer": "aster",
+                "sourceTarget": "object:716",
+                "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "t": 1018,
+                "at": 16.966666666666985,
+                "provenance": "visible-peer-sample"
+              },
+              "priorOwnSamples": [],
+              "priorOwnChains": 0,
+              "base": {
+                "type": "inspect_object",
+                "targetId": "object:716"
+              },
+              "choice": {
+                "type": "sample",
+                "targetId": "object:715"
+              },
+              "gap": 1.3604265125468373,
+              "queryHash": "1521a1346b706ac5759eb823d423ddaf915c26960368a991fcd51d0ba2c535e5",
+              "actual": {
+                "type": "inspect_object",
+                "targetId": "object:716"
+              },
+              "receipt": {
+                "admitted": false,
+                "result": {
+                  "ok": false,
+                  "code": "HELD_BY_ANOTHER"
+                },
+                "admittedPaidAttempt": false,
+                "successful": false
+              },
+              "firstPaid": {
+                "t": 2134,
+                "at": 35.56666666666593,
+                "target": "object:715",
+                "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "admitted": true,
+                "code": "SWALLOWED",
+                "paid": true,
+                "ingestion": "ingestion:1",
+                "sampledAt": 39.06666666666573,
+                "portion": {
+                  "energyKcal": 0,
+                  "waterMl": 9.333333333333332,
+                  "massGrams": 30,
+                  "digestHours": 4,
+                  "toxicity": 0.015,
+                  "objectId": "object:715"
+                },
+                "feedback": [
+                  {
+                    "t": 18545,
+                    "feedback": {
+                      "id": "feedback:13",
+                      "ingestionId": "ingestion:1",
+                      "at": 309.0833333333809,
+                      "objectId": "object:715",
+                      "actionId": 27,
+                      "provenance": "sampled",
+                      "effect": "water relief",
+                      "hunger": "unchanged",
+                      "thirst": "easing",
+                      "energy": "unchanged",
+                      "pain": "none"
+                    }
+                  }
+                ]
+              },
+              "firstSustained": null,
+              "sameCueSamples": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

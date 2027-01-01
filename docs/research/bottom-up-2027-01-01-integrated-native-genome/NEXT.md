@@ -1225,3 +1225,23 @@ timeout extension or policy authority. Added actual compound procedure
 audit (successful paid travel→exact acquisition→sample→body feedback).
 Two static rich upper-quartile mobile-visibility sites74215/74216,
 1440s ordinary shadow additional variety, no outcome or food labels.
+
+## Jan1 16:28 UTC: repeated same-individual social curiosity
+Two native richer 1440s lives completed, 92 exact sustained bodily
+chains,14 distinct already personally discovered-and-reused targets,
+10 verified native travel→acquire→sample→sustained-body procedures.
+Two same-run paid resumptions, both action timeout, no successful
+goal resumption. Nine deferred purposes formed, one suspended;
+zero eligible new retrieval. No new module from nulls.
+[Same individual matched repeat](mobile-rich-panel/repeat-inquiry/RESULT.md):
+Mira used two distinct novel peer sample cues in one continuous life;
+first-only and multi matched exactly before second gate, successful
+paid same-target inspect comparator. Second sample and bodily relief
+30.9 sim sec earlier. 50 fields/10704 prefix records replicate long run.
+Corrected mobile audit: 35 exact rabbit-like appearance contact
+decisions, no capture, 7 no-work refused, no species/food labels.
+Existing admission memory motion-qualified shadow extension24 guards;
+zero genuine third distinct target near-ties in initial two sites.
+Further two fresh static sites74217/18 with >=3 initial shared
+mobile-visible bodies frozen and running. Long matched need judgment
+and previous site extensions remain underway.

@@ -1,0 +1,2552 @@
+{
+  "checks": 129,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74215,
+      "arm": "withheld",
+      "seconds": 1439.999999999019,
+      "counts": {
+        "run-identities": 26,
+        "run-paid-sample": 14,
+        "interruptions": 7,
+        "interrupt-need:water": 3,
+        "interrupt-need:rest": 4,
+        "same-run-resumed": 1,
+        "resumed-paid": 1
+      },
+      "runs": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",177.48333333336672]",
+          "firstAt": 177.48333333336672,
+          "lastAt": 182.7333333333709,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",305.45000000005086]",
+          "firstAt": 305.45000000005086,
+          "lastAt": 313.9666666667098,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",400.21666666663134]",
+          "firstAt": 400.21666666663134,
+          "lastAt": 405.23333333329344,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 4,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:127\",439.4833333332623]",
+          "firstAt": 439.4833333332623,
+          "lastAt": 439.4833333332623,
+          "technique": {
+            "id": "technique:aster:127",
+            "sourceId": "object:730",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:139\",469.39999999990175]",
+          "firstAt": 469.39999999990175,
+          "lastAt": 473.3666666665648,
+          "technique": {
+            "id": "technique:aster:139",
+            "sourceId": "object:720",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",491.7666666665481]",
+          "firstAt": 491.7666666665481,
+          "lastAt": 498.9499999998749,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 6,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:158\",524.7999999998514]",
+          "firstAt": 524.7999999998514,
+          "lastAt": 528.1833333331816,
+          "technique": {
+            "id": "technique:aster:158",
+            "sourceId": "object:737",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:172\",647.4499999997398]",
+          "firstAt": 647.4499999997398,
+          "lastAt": 651.6333333330693,
+          "technique": {
+            "id": "technique:aster:172",
+            "sourceId": "object:733",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 2,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",652.2999999997354]",
+          "firstAt": 652.2999999997354,
+          "lastAt": 667.5833333330548,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 3,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",810.0833333329252]",
+          "firstAt": 810.0833333329252,
+          "lastAt": 820.5499999995824,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",975.8166666661078]",
+          "firstAt": 975.8166666661078,
+          "lastAt": 986.233333332765,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",1130.149999999301]",
+          "firstAt": 1130.149999999301,
+          "lastAt": 1193.56666666591,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 9,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 5,
+          "waterThermalRestDecisions": 1,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",1269.2499999991744]",
+          "firstAt": 1269.2499999991744,
+          "lastAt": 1326.2666666657892,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 10,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 4,
+          "waterThermalRestDecisions": 5,
+          "paidSamples": 0
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",1401.9499999990537]",
+          "firstAt": 1401.9499999990537,
+          "lastAt": 1439.999999999019,
+          "technique": {
+            "id": "technique:aster:34",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 10,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 4,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:63\",275.4333333334115]",
+          "firstAt": 275.4333333334115,
+          "lastAt": 284.0333333334037,
+          "technique": {
+            "id": "technique:mira:63",
+            "sourceId": "object:509",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:122\",401.61666666663007]",
+          "firstAt": 401.61666666663007,
+          "lastAt": 401.61666666663007,
+          "technique": {
+            "id": "technique:mira:122",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:63\",404.7333333332939]",
+          "firstAt": 404.7333333332939,
+          "lastAt": 413.0833333332863,
+          "technique": {
+            "id": "technique:mira:63",
+            "sourceId": "object:509",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 8,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:110\",428.33333333327244]",
+          "firstAt": 428.33333333327244,
+          "lastAt": 428.33333333327244,
+          "technique": {
+            "id": "technique:mira:110",
+            "sourceId": "object:722",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 1,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:122\",484.86666666655435]",
+          "firstAt": 484.86666666655435,
+          "lastAt": 491.9666666665479,
+          "technique": {
+            "id": "technique:mira:122",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:63\",524.4499999998517]",
+          "firstAt": 524.4499999998517,
+          "lastAt": 531.4999999998453,
+          "technique": {
+            "id": "technique:mira:63",
+            "sourceId": "object:509",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 8,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:122\",652.6666666664017]",
+          "firstAt": 652.6666666664017,
+          "lastAt": 660.7666666663944,
+          "technique": {
+            "id": "technique:mira:122",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 5,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:122\",835.7333333329019]",
+          "firstAt": 835.7333333329019,
+          "lastAt": 843.2166666662284,
+          "technique": {
+            "id": "technique:mira:122",
+            "sourceId": "object:508",
+            "steps": [
+              {
+                "type": "pull",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 7,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 3,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 1
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",989.3999999994288]",
+          "firstAt": 989.3999999994288,
+          "lastAt": 1118.7333333326446,
+          "technique": {
+            "id": "technique:mira:210",
+            "sourceId": "object:750",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 1,
+            "failures": 0,
+            "confidence": "tentative"
+          },
+          "foodDecisions": 4,
+          "waterThermalRestDecisions": 5,
+          "paidSamples": 0
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",1124.7666666659725]",
+          "firstAt": 1124.7666666659725,
+          "lastAt": 1191.6333333325783,
+          "technique": {
+            "id": "technique:mira:210",
+            "sourceId": "object:750",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 7,
+          "waterThermalRestDecisions": 1,
+          "paidSamples": 0
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",1267.3166666658428]",
+          "firstAt": 1267.3166666658428,
+          "lastAt": 1324.3333333324576,
+          "technique": {
+            "id": "technique:mira:210",
+            "sourceId": "object:750",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 4,
+          "waterThermalRestDecisions": 5,
+          "paidSamples": 0
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",1400.0166666657221]",
+          "firstAt": 1400.0166666657221,
+          "lastAt": 1438.0666666656875,
+          "technique": {
+            "id": "technique:mira:210",
+            "sourceId": "object:750",
+            "steps": [
+              {
+                "type": "grasp",
+                "targetId": "$source"
+              },
+              {
+                "type": "sample",
+                "targetId": "$material"
+              }
+            ],
+            "successes": 2,
+            "failures": 0,
+            "confidence": "supported"
+          },
+          "foodDecisions": 4,
+          "waterThermalRestDecisions": 0,
+          "paidSamples": 0
+        }
+      ],
+      "interruptions": [
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",652.2999999997354]",
+          "previous": {
+            "t": 39343,
+            "at": 655.716666666399,
+            "action": {
+              "type": "pull",
+              "targetId": "object:508"
+            },
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": true,
+              "startedAt": 652.2999999997354,
+              "expectedType": "pull",
+              "expectedId": "object:508"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 200
+              },
+              "admitted": true,
+              "completion": {
+                "ok": true,
+                "code": "piece_detached",
+                "durationSeconds": 4.114693984353425,
+                "materialId": "object:745"
+              },
+              "event": 448,
+              "endTick": 39590,
+              "endAt": 659.8333333330619,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 39630,
+            "at": 660.499999999728,
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 1,
+              "materialId": "object:745",
+              "awaiting": false,
+              "startedAt": 652.2999999997354,
+              "expectedType": "pull",
+              "expectedId": "object:508"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          },
+          "lastAt": 665.1333333330571,
+          "gap": 5.29999999999518,
+          "disrupted": [
+            {
+              "t": 39630,
+              "at": 660.499999999728,
+              "need": "water",
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 13120,
+                  "y": -1200
+                }
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 1,
+                "materialId": "object:745",
+                "awaiting": false,
+                "startedAt": 652.2999999997354,
+                "expectedType": "pull",
+                "expectedId": "object:508"
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 201
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "ARRIVED",
+                  "durationSeconds": 3.2999999999969987,
+                  "distance": 475.00000000009777
+                },
+                "event": 450,
+                "endTick": 39828,
+                "endAt": 663.799999999725,
+                "paid": true
+              }
+            },
+            {
+              "t": 39868,
+              "at": 664.466666666391,
+              "need": "water",
+              "action": {
+                "type": "fill_flask",
+                "sourceId": "ozark-water:164:-15"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "wet",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 1,
+                "materialId": "object:745",
+                "awaiting": false,
+                "startedAt": 652.2999999997354,
+                "expectedType": "pull",
+                "expectedId": "object:508"
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 202
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "COLLECTED"
+                },
+                "event": 452,
+                "endTick": 39868,
+                "endAt": 664.466666666391,
+                "paid": false
+              }
+            },
+            {
+              "t": 39908,
+              "at": 665.1333333330571,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "alert",
+                "pain": "none",
+                "wetness": "wet",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 1,
+                "materialId": "object:745",
+                "awaiting": false,
+                "startedAt": 652.2999999997354,
+                "expectedType": "pull",
+                "expectedId": "object:508"
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 203
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:74"
+                },
+                "event": 454,
+                "endTick": 39908,
+                "endAt": 665.1333333330571,
+                "paid": false
+              }
+            }
+          ],
+          "resumed": false,
+          "resume": null,
+          "firstSample": null,
+          "feedback": [],
+          "next": {
+            "t": 39948,
+            "at": 665.7999999997231,
+            "need": "understanding",
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 1,
+              "materialId": "object:745",
+              "awaiting": false,
+              "startedAt": 652.2999999997354,
+              "expectedType": "pull",
+              "expectedId": "object:508"
+            },
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:745"
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",1130.149999999301]",
+          "previous": {
+            "t": 70853,
+            "at": 1180.883333332588,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1130.149999999301
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 281
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 91.13089564931707
+              },
+              "event": 679,
+              "endTick": 71574,
+              "endAt": 1192.8999999992438,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 71614,
+            "at": 1193.56666666591,
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1130.149999999301
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 1193.56666666591,
+          "gap": 75.6833333332645,
+          "disrupted": [
+            {
+              "t": 71614,
+              "at": 1193.56666666591,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1130.149999999301
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 282
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 687,
+                "endTick": 76115,
+                "endAt": 1268.5833333325083,
+                "paid": true
+              }
+            }
+          ],
+          "resumed": false,
+          "resume": null,
+          "firstSample": null,
+          "feedback": [],
+          "next": {
+            "t": 76155,
+            "at": 1269.2499999991744,
+            "need": "food",
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1269.2499999991744
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12880,
+                "y": -1280
+              }
+            }
+          }
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",1269.2499999991744]",
+          "previous": {
+            "t": 77677,
+            "at": 1294.616666665818,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1269.2499999991744
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 285
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 92.19429457425922
+              },
+              "event": 697,
+              "endTick": 78398,
+              "endAt": 1306.6333333324737,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 78438,
+            "at": 1307.2999999991398,
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1269.2499999991744
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 1312.9166666658014,
+          "gap": 6.283333333327619,
+          "disrupted": [
+            {
+              "t": 78438,
+              "at": 1307.2999999991398,
+              "need": "water",
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 12960,
+                  "y": -1680
+                }
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1269.2499999991744
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 286
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "ARRIVED",
+                  "durationSeconds": 3.6166666666633773,
+                  "distance": 361.59505825853023
+                },
+                "event": 699,
+                "endTick": 78655,
+                "endAt": 1310.9166666658032,
+                "paid": true
+              }
+            },
+            {
+              "t": 78695,
+              "at": 1311.5833333324692,
+              "need": "water",
+              "action": {
+                "type": "fill_flask",
+                "sourceId": "ozark-water:162:-21"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1269.2499999991744
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 287
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "COLLECTED"
+                },
+                "event": 701,
+                "endTick": 78695,
+                "endAt": 1311.5833333324692,
+                "paid": false
+              }
+            },
+            {
+              "t": 78735,
+              "at": 1312.2499999991353,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1269.2499999991744
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 288
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:111"
+                },
+                "event": 703,
+                "endTick": 78735,
+                "endAt": 1312.2499999991353,
+                "paid": false
+              }
+            },
+            {
+              "t": 78775,
+              "at": 1312.9166666658014,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1269.2499999991744
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 289
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:112"
+                },
+                "event": 705,
+                "endTick": 78775,
+                "endAt": 1312.9166666658014,
+                "paid": false
+              }
+            }
+          ],
+          "resumed": true,
+          "resume": {
+            "t": 78815,
+            "at": 1313.5833333324674,
+            "need": "food",
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1269.2499999991744
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "full",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 290
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 363.6587260999517
+              },
+              "event": 710,
+              "endTick": 79536,
+              "endAt": 1325.5999999991232,
+              "paid": true
+            }
+          },
+          "firstSample": null,
+          "feedback": [],
+          "next": null
+        },
+        {
+          "actor": "aster",
+          "epoch": 0,
+          "key": "[0,\"technique:aster:34\",1269.2499999991744]",
+          "previous": {
+            "t": 78815,
+            "at": 1313.5833333324674,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1269.2499999991744
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "full",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-1",
+                "actor": "aster",
+                "epoch": 0,
+                "sequence": 290
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 363.6587260999517
+              },
+              "event": 710,
+              "endTick": 79536,
+              "endAt": 1325.5999999991232,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 79576,
+            "at": 1326.2666666657892,
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1269.2499999991744
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 1326.2666666657892,
+          "gap": 75.6833333332645,
+          "disrupted": [
+            {
+              "t": 79576,
+              "at": 1326.2666666657892,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "uncomfortable",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:aster:34",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1269.2499999991744
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-1",
+                  "actor": "aster",
+                  "epoch": 0,
+                  "sequence": 291
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 718,
+                "endTick": 84077,
+                "endAt": 1401.2833333323877,
+                "paid": true
+              }
+            }
+          ],
+          "resumed": false,
+          "resume": null,
+          "firstSample": null,
+          "feedback": [],
+          "next": {
+            "t": 84117,
+            "at": 1401.9499999990537,
+            "need": "food",
+            "run": {
+              "techniqueId": "technique:aster:34",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1401.9499999990537
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12880,
+                "y": -1280
+              }
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",989.3999999994288]",
+          "previous": {
+            "t": 61647,
+            "at": 1027.4499999993943,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 989.3999999994288
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-2",
+                "actor": "mira",
+                "epoch": 0,
+                "sequence": 258
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 91.07321289196364
+              },
+              "event": 640,
+              "endTick": 62368,
+              "endAt": 1039.46666666605,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 62408,
+            "at": 1040.1333333327161,
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 989.3999999994288
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "waning",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 1118.7333333326446,
+          "gap": 79.26666666659457,
+          "disrupted": [
+            {
+              "t": 62408,
+              "at": 1040.1333333327161,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "comfortable",
+                "energy": "waning",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 989.3999999994288
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 259
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 651,
+                "endTick": 66909,
+                "endAt": 1115.1499999993146,
+                "paid": true
+              }
+            },
+            {
+              "t": 66949,
+              "at": 1115.8166666659806,
+              "need": "water",
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 13280,
+                  "y": -2000
+                }
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 989.3999999994288
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 260
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "ARRIVED",
+                  "durationSeconds": 0.916666666665833,
+                  "distance": 102.834634136832
+                },
+                "event": 654,
+                "endTick": 67004,
+                "endAt": 1116.7333333326465,
+                "paid": true
+              }
+            },
+            {
+              "t": 67044,
+              "at": 1117.3999999993125,
+              "need": "water",
+              "action": {
+                "type": "fill_flask",
+                "sourceId": "ozark-water:166:-25"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 989.3999999994288
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 261
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "COLLECTED"
+                },
+                "event": 656,
+                "endTick": 67044,
+                "endAt": 1117.3999999993125,
+                "paid": false
+              }
+            },
+            {
+              "t": 67084,
+              "at": 1118.0666666659786,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 989.3999999994288
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 262
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:141"
+                },
+                "event": 658,
+                "endTick": 67084,
+                "endAt": 1118.0666666659786,
+                "paid": false
+              }
+            },
+            {
+              "t": 67124,
+              "at": 1118.7333333326446,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "waning",
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "easing"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 989.3999999994288
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 263
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:142"
+                },
+                "event": 660,
+                "endTick": 67124,
+                "endAt": 1118.7333333326446,
+                "paid": false
+              }
+            }
+          ],
+          "resumed": false,
+          "resume": null,
+          "firstSample": null,
+          "feedback": [],
+          "next": {
+            "t": 67164,
+            "at": 1119.3999999993107,
+            "need": "understanding",
+            "run": null,
+            "action": {
+              "type": "swim",
+              "target": {
+                "x": 13280,
+                "y": -1920
+              }
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",1124.7666666659725]",
+          "previous": {
+            "t": 70737,
+            "at": 1178.9499999992565,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1124.7666666659725
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-2",
+                "actor": "mira",
+                "epoch": 0,
+                "sequence": 272
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 92.16094951399612
+              },
+              "event": 683,
+              "endTick": 71458,
+              "endAt": 1190.9666666659123,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 71498,
+            "at": 1191.6333333325783,
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1124.7666666659725
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 1191.6333333325783,
+          "gap": 75.6833333332645,
+          "disrupted": [
+            {
+              "t": 71498,
+              "at": 1191.6333333325783,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1124.7666666659725
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 273
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 686,
+                "endTick": 75999,
+                "endAt": 1266.6499999991768,
+                "paid": true
+              }
+            }
+          ],
+          "resumed": false,
+          "resume": null,
+          "firstSample": null,
+          "feedback": [],
+          "next": {
+            "t": 76039,
+            "at": 1267.3166666658428,
+            "need": "food",
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1267.3166666658428
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12880,
+                "y": -1280
+              }
+            }
+          }
+        },
+        {
+          "actor": "mira",
+          "epoch": 0,
+          "key": "[0,\"technique:mira:210\",1267.3166666658428]",
+          "previous": {
+            "t": 78322,
+            "at": 1305.3666666658082,
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            },
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1267.3166666658428
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            },
+            "receipt": {
+              "token": {
+                "session": "capture-2",
+                "actor": "mira",
+                "epoch": 0,
+                "sequence": 277
+              },
+              "admitted": true,
+              "completion": {
+                "ok": false,
+                "code": "ACTION_TIMEOUT",
+                "durationSeconds": 12.016666666655738,
+                "distance": 91.91162605707709
+              },
+              "event": 696,
+              "endTick": 79043,
+              "endAt": 1317.383333332464,
+              "paid": true
+            }
+          },
+          "start": {
+            "t": 79083,
+            "at": 1318.04999999913,
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1267.3166666658428
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "dry mouth",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "none"
+            }
+          },
+          "lastAt": 1324.3333333324576,
+          "gap": 81.96666666659212,
+          "disrupted": [
+            {
+              "t": 79083,
+              "at": 1318.04999999913,
+              "need": "water",
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 12960,
+                  "y": -1680
+                }
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1267.3166666658428
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 278
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "ARRIVED",
+                  "durationSeconds": 3.6166666666633773,
+                  "distance": 361.2082765779699
+                },
+                "event": 698,
+                "endTick": 79300,
+                "endAt": 1321.6666666657934,
+                "paid": true
+              }
+            },
+            {
+              "t": 79340,
+              "at": 1322.3333333324595,
+              "need": "water",
+              "action": {
+                "type": "fill_flask",
+                "sourceId": "ozark-water:162:-21"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1267.3166666658428
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 279
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "COLLECTED"
+                },
+                "event": 700,
+                "endTick": 79340,
+                "endAt": 1322.3333333324595,
+                "paid": false
+              }
+            },
+            {
+              "t": 79380,
+              "at": 1322.9999999991255,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "empty",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1267.3166666658428
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 280
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:145"
+                },
+                "event": 702,
+                "endTick": 79380,
+                "endAt": 1322.9999999991255,
+                "paid": false
+              }
+            },
+            {
+              "t": 79420,
+              "at": 1323.6666666657916,
+              "need": "water",
+              "action": {
+                "type": "drink"
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "dry mouth",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "settled",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1267.3166666658428
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 281
+                },
+                "admitted": false,
+                "completion": {
+                  "ok": true,
+                  "code": "DRANK",
+                  "ingestionId": "ingestion:146"
+                },
+                "event": 704,
+                "endTick": 79420,
+                "endAt": 1323.6666666657916,
+                "paid": false
+              }
+            },
+            {
+              "t": 79460,
+              "at": 1324.3333333324576,
+              "need": "rest",
+              "action": {
+                "type": "rest",
+                "seconds": 75
+              },
+              "body": {
+                "hunger": "content",
+                "thirst": "quenched",
+                "thermal": "warm",
+                "energy": "low",
+                "stamina": "winded",
+                "fatigue": "fresh",
+                "sleepiness": "drowsy",
+                "pain": "none",
+                "wetness": "soaked",
+                "overall": "settled",
+                "activity": "awake",
+                "digestion": "full",
+                "sleep": "awake",
+                "relief": "none"
+              },
+              "run": {
+                "techniqueId": "technique:mira:210",
+                "cursor": 0,
+                "materialId": null,
+                "awaiting": false,
+                "startedAt": 1267.3166666658428
+              },
+              "receipt": {
+                "token": {
+                  "session": "capture-2",
+                  "actor": "mira",
+                  "epoch": 0,
+                  "sequence": 282
+                },
+                "admitted": true,
+                "completion": {
+                  "ok": true,
+                  "code": "RESTED",
+                  "durationSeconds": 75.01666666659844
+                },
+                "event": 713,
+                "endTick": 83961,
+                "endAt": 1399.349999999056,
+                "paid": true
+              }
+            }
+          ],
+          "resumed": false,
+          "resume": null,
+          "firstSample": null,
+          "feedback": [],
+          "next": {
+            "t": 84001,
+            "at": 1400.0166666657221,
+            "need": "food",
+            "run": {
+              "techniqueId": "technique:mira:210",
+              "cursor": 0,
+              "materialId": null,
+              "awaiting": false,
+              "startedAt": 1400.0166666657221
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 12720,
+                "y": -1120
+              }
+            }
+          }
+        }
+      ],
+      "goalSnapshots": 581,
+      "goalHash": "825b85c7e12aa6fcb992253aa929d4355e0f9ac0c0351271cfd23687dd4d3d1f"
+    }
+  ]
+}
