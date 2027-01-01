@@ -1,0 +1,155 @@
+{
+  "checks": 132072,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74217,
+      "seconds": 1439.999999999019,
+      "counts": {},
+      "actorCounts": {
+        "aster": {
+          "gesture:absent": 2634,
+          "anchor:quiet": 7,
+          "anchor:contact-pose": 19,
+          "resolved:contact-pose:false": 5,
+          "resolved:contact-pose:true": 7,
+          "gesture:unknown": 3126
+        },
+        "mira": {
+          "gesture:absent": 2634,
+          "anchor:contact-pose": 28,
+          "resolved:contact-pose:false": 16,
+          "resolved:contact-pose:true": 6,
+          "anchor:quiet": 27,
+          "resolved:quiet:true": 1,
+          "gesture:unknown": 3126
+        }
+      },
+      "censor": {
+        "new-own-work": 39,
+        "unknown-peer": 6,
+        "gap-or-peer": 1
+      },
+      "physical": {
+        "contact-paid-terminal": 34
+      },
+      "score": {
+        "all": {
+          "n": 0,
+          "conditional": 0,
+          "prior": 0
+        },
+        "kinds": {}
+      },
+      "freeHandObserver": {
+        "aster": {
+          "decisionChecks": 186,
+          "eligibleDecisions": 152,
+          "selectedAttempts": 0,
+          "visibleSamples": 0,
+          "sampleCounts": {
+            "unknown": 0,
+            "absent": 0,
+            "pose": 0
+          },
+          "lifecycle": {
+            "admitted": 0,
+            "firstPaid": 0,
+            "certifiedPaidSeconds": 0,
+            "completed": 0,
+            "rejectedAfterSelection": {
+              "ACTION_BUSY": 0,
+              "PRIORITY_CHANGED": 0
+            },
+            "interrupted": {
+              "PRIORITY_CHANGED": 0,
+              "ACTION_TIMEOUT": 0,
+              "CONTACT_ESCAPE": 0,
+              "REFERENCE_INTERRUPTED": 0,
+              "OTHER": 0
+            },
+            "unavailable": 0,
+            "ownPoseSamples": 0,
+            "pending": 0
+          },
+          "sessionResets": 0,
+          "saturated": false,
+          "nextEligibleAt": 120
+        },
+        "mira": {
+          "decisionChecks": 331,
+          "eligibleDecisions": 122,
+          "selectedAttempts": 0,
+          "visibleSamples": 0,
+          "sampleCounts": {
+            "unknown": 0,
+            "absent": 0,
+            "pose": 0
+          },
+          "lifecycle": {
+            "admitted": 0,
+            "firstPaid": 0,
+            "certifiedPaidSeconds": 0,
+            "completed": 0,
+            "rejectedAfterSelection": {
+              "ACTION_BUSY": 0,
+              "PRIORITY_CHANGED": 0
+            },
+            "interrupted": {
+              "PRIORITY_CHANGED": 0,
+              "ACTION_TIMEOUT": 0,
+              "CONTACT_ESCAPE": 0,
+              "REFERENCE_INTERRUPTED": 0,
+              "OTHER": 0
+            },
+            "unavailable": 0,
+            "ownPoseSamples": 0,
+            "pending": 0
+          },
+          "sessionResets": 0,
+          "saturated": false,
+          "nextEligibleAt": 120
+        }
+      },
+      "motors": [],
+      "sessionEnds": [
+        {
+          "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "counts": {
+              "anchor:quiet": 7,
+              "censored:new-own-work": 10,
+              "anchor:contact-pose": 19,
+              "resolved:contact-pose:false": 5,
+              "censored:unknown-peer": 4,
+              "resolved:contact-pose:true": 7
+            },
+            "retained": 12,
+            "pending": null
+          }
+        },
+        {
+          "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "counts": {
+              "anchor:contact-pose": 28,
+              "resolved:contact-pose:false": 16,
+              "resolved:contact-pose:true": 6,
+              "anchor:quiet": 27,
+              "censored:new-own-work": 29,
+              "resolved:quiet:true": 1,
+              "censored:unknown-peer": 2,
+              "censored:gap-or-peer": 1
+            },
+            "retained": 23,
+            "pending": null
+          }
+        }
+      ],
+      "resolvedHash": "f949d4dff1632418a3056da57ca403c097935de33c6ed706fb5f1aed7ec7d3ce",
+      "eventsHash": "73b14c61402e63d20abb1a8cd9d5e7ae90c6b84d02ee701547f5bc2796d1b618",
+      "supportedExamples": []
+    }
+  ],
+  "interpretation": "private temporal associations after personally sensed neutral or contact pose versus quiet; unknown/censored windows excluded. No causal action or semantic communication inferred"
+}

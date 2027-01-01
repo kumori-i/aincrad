@@ -2374,6 +2374,25 @@ sha256sum -c social-contingency-freeze.sha256
 node --check gesture-probe-run.mjs
 node --check audit-gesture-contingency.mjs
 node test-social-contingency-memory.mjs
+movementAwareness="$integrated/movement-awareness"
+cp "$movementAwareness/"*.mjs "$movementAwareness/visual-range-freeze.sha256" .
+sha256sum -c visual-range-freeze.sha256
+node test-visual-range-memory.mjs
+(cd "$gestureProbe";sha256sum -c results.sha256)
+(cd "$movementAwareness";sha256sum -c results.sha256)
+for i in 0 1;do
+ replay node gesture-probe-run.mjs "$i" admission-withheld third-mobile 1440 shadow on active shadow physical active withheld
+ replay node audit-gesture-contingency.mjs "gesture-contingency-$i.json" "third-mobile-gesture-probe-withheld-$i.json"
+ replay cmp "gesture-contingency-$i.json" "$gestureProbe/gesture-contingency-$i.json"
+ replay node audit-visual-range-memory.mjs "visual-range-$i.json" co-visible "third-mobile-gesture-probe-withheld-$i.json"
+ replay cmp "visual-range-$i.json" "$movementAwareness/visual-range-$i.json"
+ for job in mobile-visible-signal-audit audit-mobile-admission audit-social-lifetime audit-goal-interruptions audit-compound-own-procedures audit-deferred-own-goal audit-natural-nourishment-reuse audit-body-route-opportunity;do
+  replay node "$job.mjs" "$job-$i.json" "third-mobile-gesture-probe-withheld-$i.json"
+ done
+done
+replay node compact-long-life.mjs gesture-original-parity.json ".|0" ".|1"
+replay cmp gesture-original-parity.json "$gestureProbe/gesture-original-parity.json"
+replay cmp gesture-original-parity.json "$mobileRich/third-mobile/third-mobile-compact.json"
 transformationProbe="$integrated/observable-replacement"
 mkdir -p "$lab/transformation-probe-v1/fresh"
 cd "$lab/transformation-probe-v1/fresh"
@@ -2385,6 +2404,32 @@ sha256sum -c observed-replacement-freeze.sha256
 node --check transformation-probe-run.mjs
 node --check audit-transformation-probe.mjs
 node test-observed-replacement.mjs
+cp "$transformationProbe/"{visual-identity-motion,continuous-observed-replacement,test-visual-identity-motion,audit-continuous-transformation,persistent-observed-replacement,audit-persistent-transformation,test-persistent-replacement,verify-third-social-prefix}.mjs "$transformationProbe/continuous-replacement-freeze.sha256" .
+cp "$movementAwareness/"*.mjs .
+sha256sum -c continuous-replacement-freeze.sha256
+node test-visual-identity-motion.mjs
+node test-persistent-replacement.mjs
+(cd "$transformationProbe";sha256sum -c results.sha256)
+replay node transformation-probe-run.mjs 1 admission-withheld third-mobile 900 shadow on active shadow physical active withheld
+replay node verify-third-social-prefix.mjs "$lab/gesture-probe-v1/fresh/third-mobile-gesture-probe-withheld-1.json" third-mobile-transformation-probe-withheld-1.json transformation-prefix.json
+replay cmp transformation-prefix.json "$transformationProbe/transformation-prefix.json"
+for model in transformation-probe continuous-transformation persistent-transformation;do
+ case "$model" in transformation-probe) result=transformation-result;; *) result="$model-result";;esac
+ replay node "audit-$model.mjs" third-mobile-transformation-probe-withheld-1.json "$result.json"
+ replay cmp "$result.json" "$transformationProbe/$result.json"
+done
+for mode in co-visible local;do
+ replay node audit-visual-range-memory.mjs "visual-range-$mode.json" "$mode" third-mobile-transformation-probe-withheld-1.json
+ replay cmp "visual-range-$mode.json" "$movementAwareness/visual-range-$mode.json"
+done
+mkdir -p "$lab/transformation-holdout-v1/fresh"
+cd "$lab/transformation-holdout-v1/fresh"
+cp "$lab/diverse-need-v1/fresh/"*.mjs "$lab/diverse-need-v1/fresh/diverse-need-panel.json" .
+cp -aL "$lab/diverse-need-v1/fresh/source" source
+cp "$transformationProbe/"*.mjs "$transformationProbe/"{transformation-holdout-freeze,continuous-replacement-freeze}.sha256 .
+sha256sum -c transformation-holdout-freeze.sha256
+sha256sum -c continuous-replacement-freeze.sha256
+node --check transformation-holdout-run.mjs
 
 adaptiveAmbient="$integrated/adaptive-ambient"
 mkdir -p "$lab/adaptive-ambient-v1/fresh"

@@ -1,0 +1,75 @@
+{
+  "checks": 14980,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74218,
+      "needArm": "withheld",
+      "seconds": 899.9999999995101,
+      "mode": "co-visible",
+      "counts": {
+        "forecast": 488,
+        "resolved": 455
+      },
+      "censor": {
+        "object-or-observer-changed": 33
+      },
+      "distinctActorTargets": 6,
+      "supportedActorTargets": 0,
+      "scores": {
+        "all": {
+          "n": 455,
+          "contextRange": 265.0416666666656,
+          "priorRange": 218.50166666666757,
+          "persistenceRange": 58.10000000000018,
+          "contextTrend": 279.0416666666661,
+          "priorTrend": 308.0416666666673,
+          "persistenceTrend": 252.70000000000087
+        },
+        "supported": {
+          "n": 0,
+          "contextRange": 0,
+          "priorRange": 0,
+          "persistenceRange": 0,
+          "contextTrend": 0,
+          "priorTrend": 0,
+          "persistenceTrend": 0
+        },
+        "actors": {}
+      },
+      "sources": {
+        "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]": 308,
+        "[\"stocky furry body with a short tail\",\"mottled brown\",\"fur\"]": 147
+      },
+      "stats": [
+        {
+          "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "counts": {
+              "forecast": 206,
+              "resolved": 195,
+              "censored:object-or-observer-changed": 11
+            },
+            "pending": 0,
+            "retained": 195
+          }
+        },
+        {
+          "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+          "stats": {
+            "counts": {
+              "forecast": 282,
+              "resolved": 260,
+              "censored:object-or-observer-changed": 22
+            },
+            "pending": 0,
+            "retained": 256
+          }
+        }
+      ],
+      "resolvedHash": "bcad1132a0888c37d232c1f3dd9fd194523044acb0ad8b653e7ea478a09df9ec",
+      "supportedExamples": []
+    }
+  ],
+  "interpretation": "prospective distinct visual object distance-band/trend only, not physical reach or action selection; missing visibility and observer displacement censored"
+}

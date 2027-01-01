@@ -1,0 +1,959 @@
+{
+  "checks": 213846,
+  "memoryMode": "persistent-visible-identity-with-monotone-observed-quantity",
+  "seed": 74218,
+  "authority": false,
+  "counts": {
+    "no-new-pair": 7198,
+    "newly-observed-without-peer-samples": 1042,
+    "candidate-pair": 1,
+    "tentative-replacement": 1,
+    "owned-later-body-link": 18
+  },
+  "hostTransforms": [
+    {
+      "t": 15841,
+      "at": 264.0166666667552,
+      "source": "object:619",
+      "scene": "valley",
+      "position": {
+        "x": 17158.618738023848,
+        "y": -1138.2372162086644
+      },
+      "health": 0,
+      "successor": "object:728",
+      "candidateCount": 1,
+      "confirmed": true
+    },
+    {
+      "t": 20971,
+      "at": 349.51666666667745,
+      "source": "object:560",
+      "scene": "valley",
+      "position": {
+        "x": -3325.6851920138643,
+        "y": 4355.428387328397
+      },
+      "health": 0,
+      "successor": "object:734",
+      "candidateCount": 1,
+      "confirmed": true
+    }
+  ],
+  "coverage": [
+    {
+      "actor": "aster",
+      "t": 15841,
+      "source": "object:619",
+      "successor": "object:728",
+      "beforeSeen": true,
+      "afterSeen": true,
+      "both": true,
+      "recognized": true
+    },
+    {
+      "actor": "mira",
+      "t": 15841,
+      "source": "object:619",
+      "successor": "object:728",
+      "beforeSeen": true,
+      "afterSeen": true,
+      "both": true,
+      "recognized": false
+    },
+    {
+      "actor": "aster",
+      "t": 20971,
+      "source": "object:560",
+      "successor": "object:734",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    },
+    {
+      "actor": "mira",
+      "t": 20971,
+      "source": "object:560",
+      "successor": "object:734",
+      "beforeSeen": false,
+      "afterSeen": false,
+      "both": false,
+      "recognized": false
+    }
+  ],
+  "observations": [
+    {
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "source": "object:619",
+        "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+        "sourcePosition": {
+          "x": 17158.618738023848,
+          "y": -1138.2372162086644
+        },
+        "successor": "object:728",
+        "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+        "successorPosition": {
+          "x": 17158.618738023848,
+          "y": -1138.2372162086644
+        },
+        "successorCount": 8,
+        "lastCount": 7,
+        "observedCounts": [
+          8,
+          8,
+          7
+        ],
+        "priorTick": 15840,
+        "noticedTick": 15855,
+        "noticedAt": 264.25000000008833,
+        "allowedDistance": 4,
+        "observedSteps": [
+          0,
+          0
+        ],
+        "motionWitness": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "id": "object:619",
+          "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+          "firstTick": 15,
+          "firstAt": 0.24999999999999997,
+          "samples": 1056,
+          "lastMotion": {
+            "t": 14700,
+            "at": 245.0000000000871,
+            "position": {
+              "x": 17158.618738023848,
+              "y": -1138.2372162086644
+            },
+            "motion": "moving"
+          },
+          "lastTick": 15840,
+          "lastAt": 264.00000000008856,
+          "position": {
+            "x": 17158.618738023848,
+            "y": -1138.2372162086644
+          }
+        },
+        "confirmations": 2,
+        "confirmedTick": 15885,
+        "confirmedAt": 264.7500000000879,
+        "provenance": "observed-temporal-replacement",
+        "uncertain": true,
+        "authority": false
+      },
+      "offlineHostTruth": "exact-confirmed-host-replacement",
+      "host": [
+        {
+          "t": 15841,
+          "at": 264.0166666667552,
+          "source": "object:619",
+          "scene": "valley",
+          "position": {
+            "x": 17158.618738023848,
+            "y": -1138.2372162086644
+          },
+          "health": 0,
+          "successor": "object:728",
+          "candidateCount": 1,
+          "confirmed": true
+        }
+      ],
+      "ownAdjacentContact": []
+    }
+  ],
+  "links": [
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 462,
+      "recognizedAt": 549.3666666664957,
+      "ingestionId": "ingestion:94",
+      "feedbackId": "feedback:108",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 482,
+      "recognizedAt": 587.3333333331278,
+      "ingestionId": "ingestion:110",
+      "feedbackId": "feedback:116",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 525,
+      "recognizedAt": 687.1499999997037,
+      "ingestionId": "ingestion:123",
+      "feedbackId": "feedback:129",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 536,
+      "recognizedAt": 697.2333333330279,
+      "ingestionId": "ingestion:125",
+      "feedbackId": "feedback:135",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 555,
+      "recognizedAt": 711.6333333330148,
+      "ingestionId": "ingestion:94",
+      "feedbackId": "feedback:143",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 578,
+      "recognizedAt": 735.1666666663267,
+      "ingestionId": "ingestion:137",
+      "feedbackId": "feedback:149",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 588,
+      "recognizedAt": 747.1333333329825,
+      "ingestionId": "ingestion:110",
+      "feedbackId": "feedback:153",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 598,
+      "recognizedAt": 758.4666666663055,
+      "ingestionId": "ingestion:124",
+      "feedbackId": "feedback:157",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 612,
+      "recognizedAt": 773.0666666662922,
+      "ingestionId": "ingestion:151",
+      "feedbackId": "feedback:161",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:742",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 616,
+      "recognizedAt": 776.2999999996226,
+      "ingestionId": "ingestion:123",
+      "feedbackId": "feedback:162",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 622,
+      "recognizedAt": 782.9499999996166,
+      "ingestionId": "ingestion:125",
+      "feedbackId": "feedback:163",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:754",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 625,
+      "recognizedAt": 786.8333333329464,
+      "ingestionId": "ingestion:154",
+      "feedbackId": "feedback:164",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 662,
+      "recognizedAt": 820.8833333329154,
+      "ingestionId": "ingestion:137",
+      "feedbackId": "feedback:173",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:754",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 667,
+      "recognizedAt": 824.1833333329124,
+      "ingestionId": "ingestion:166",
+      "feedbackId": "feedback:175",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 683,
+      "recognizedAt": 844.3166666662274,
+      "ingestionId": "ingestion:152",
+      "feedbackId": "feedback:180",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:747",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 695,
+      "recognizedAt": 858.7833333328809,
+      "ingestionId": "ingestion:151",
+      "feedbackId": "feedback:182",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:754",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 696,
+      "recognizedAt": 862.1833333328779,
+      "ingestionId": "ingestion:177",
+      "feedbackId": "feedback:183",
+      "effect": "sustained",
+      "hunger": "easing",
+      "energy": "easing",
+      "thirst": "unchanged",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "observedSource": "object:619",
+      "sourceCue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+      "observedSuccessor": "object:728",
+      "successorCue": "[\"still furry body\",\"brown and dark red\",\"fur and exposed soft tissue\"]",
+      "observedAt": 264.7500000000879,
+      "outputTarget": "object:754",
+      "outputCue": "[\"irregular\",\"dark red\",\"soft and fibrous\"]",
+      "firstMotor": "pull",
+      "secondMotor": "sample",
+      "recognitionEvent": 697,
+      "recognizedAt": 872.5499999995351,
+      "ingestionId": "ingestion:154",
+      "feedbackId": "feedback:184",
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "energy": "unchanged",
+      "thirst": "easing",
+      "provenance": "tentative-observation-linked-to-own-bodily-experience",
+      "uncertain": true,
+      "authority": false
+    }
+  ],
+  "potentialQueries": [
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 32962,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 35240,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 41229,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 41834,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 42698,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 44110,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 44828,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 45508,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 46384,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 46578,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 46977,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 47210,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 49253,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 49451,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 50659,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 51527,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 51731,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    },
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley"
+      },
+      "t": 52353,
+      "result": {
+        "reason": "insufficient-own-linked-experience",
+        "candidates": [],
+        "authority": false,
+        "guaranteed": false
+      }
+    }
+  ],
+  "stats": [
+    {
+      "scope": "{\"actor\":\"mira\",\"session\":\"capture-2\",\"epoch\":0,\"scene\":\"valley\"}",
+      "stats": {
+        "counts": {
+          "absent-source-anchor-not-visible": 126,
+          "no-continuously-visible-motion-witness": 22
+        },
+        "retained": 0,
+        "linked": 0,
+        "pending": 0,
+        "identityMotion": {
+          "counts": {
+            "new-visible-identity-interval": 1,
+            "visible-identity-ended": 148
+          },
+          "retained": 12
+        }
+      }
+    },
+    {
+      "scope": "{\"actor\":\"aster\",\"session\":\"capture-1\",\"epoch\":0,\"scene\":\"valley\"}",
+      "stats": {
+        "counts": {
+          "absent-source-anchor-not-visible": 53,
+          "no-continuously-visible-motion-witness": 23,
+          "candidate-pair": 1,
+          "tentative-replacement": 1,
+          "own-bodily-link": 18,
+          "no-near-new-object": 1
+        },
+        "retained": 1,
+        "linked": 18,
+        "pending": 0,
+        "identityMotion": {
+          "counts": {
+            "new-visible-identity-interval": 1,
+            "visible-identity-ended": 78
+          },
+          "retained": 10
+        }
+      }
+    }
+  ],
+  "interpretation": "tentative actor-local visible replacement, independently adjudicated natural host identity change, later exact personal sampled body evidence separate; no species/food law or causal hunting inference"
+}

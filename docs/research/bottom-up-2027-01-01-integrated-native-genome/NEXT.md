@@ -1343,3 +1343,18 @@ strict visibility, ambiguity and scope. Link later exact own
 acquisition→sample→bodily evidence only on same successor identity,
 never infer living antecedent edible or action caused change.
 No new action or rank. See observable-replacement/PROTOCOL.md.
+
+## Jan1 17:27 UTC: calibration observation association, independent holdout
+Two neutral signal probes had no paid target-free gesture exposure and
+no supported contingency. Visual range forecast had 1,063 co-visible
+resolved windows, no eligible distinct-source groups. Aster's
+continuously visible formerly moving object was independently replaced
+by a stationary object; ordinary visual learner censored due to later
+quantity decrement, not identity change. A separate frozen variation
+preserves identity under a visible positive monotone count decrement;
+one exact tentative observation association and 18 later authenticated
+own bodily links to the same successor; one distinct source, no
+generalization, control disabled. Mira correctly abstained following
+a sight gap. Independent 1440s holdout on preselected sites 74219/74220
+in progress, no outcomes inspected at freeze. See RESULTS.md in each
+of gesture-contingency, movement-awareness, observable-replacement.
