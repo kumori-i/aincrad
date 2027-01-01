@@ -1,40 +1,56 @@
-# Next experiments (frozen, not results)
+# Next development: use additional genuinely sensed opportunities
 
-The latest shared genome has 43 modules, 53 tracked
-capabilities and five host interfaces. Both complete
-40-module and 41-module regression suites passed; later two portable modules passed targeted guards.
-Native research prototypes are separate from main/default
-and saved games.
+The genome now has 44 modules, 54 tracked capabilities and
+five host interfaces; native/default and saved games remain
+unchanged. The full 41-module suite passed, later module
+guards passed and the current full 44-module suite is
+under verification.
 
-1. [Completed contextual attention comparison](context-live/CAUSAL-RESULT.md):
-   both active arms detached material where ordinary pull did not.
-   Context and ungated behavior were identical; no incremental
-   regulation benefit. A fresh selectivity gate is needed.
-2. [Completed historical own-reuse comparison](lifetime-continuation/CAUSAL-RESULT.md).
-   One native history-guided choice generated earlier inventory
-   gain, but strict typed custody was unknown because the body
-   drifted; strengthen movement-aware observation proof without
-   retroactively promoting this result. [New direct-sensing replays](motion-custody/RESULT.md) independently verified both paid grasp outcomes with extra local body/source observations, preserving the prior unknown label.
-   The existing retrospective 113-menu audit found precisely
-   one qualifying gate without a competing genome proposal.
-   The separately extracted rule exactly reproduced this
-   gate in 318 diagnostic assertions, followed by the exact
-   matched active test. No target/tick filter.
-3. [Completed code-blind motor admission test](admission-learning/CAUSAL-RESULT.md):
-   Aster replaced an unadmitted catch with an admitted grasp and
-   learned its paid nondetachment.
-4. Run the frozen [mixed-ecology habitat panel](mixed-ecology/SELECTION-RESULT.md),
-   then continue independent native ordinary holdouts rather than
-   optimizing known cases. Verify robustness to new context,
-   current contradictions, and longer genuine opportunity
-   development. Preserve the social guardrail: an additional
-   delayed observation was available at 41 actual menus but
-   yielded no qualifying new choice; do not relax guards just
-   to see social action.
+1. [Context attention](context-live/CAUSAL-RESULT.md):
+   both active variants detached material, ordinary did not;
+   contextual regulation was not necessary at that gate.
+2. [Historical own reuse](lifetime-continuation/CAUSAL-RESULT.md):
+   old individual experience changed an actual post-recovery
+   choice. The original strict proof was unknown due bodily
+   drift. New [matched independent local-sensing replays](motion-custody/RESULT.md)
+   verified both actual motion-aware custody outcomes and
+   earlier inventory gain; old undersampled trace remains
+   unknown. Newly witnessed receipts still lack scored later
+   forecast outcomes.
+3. [Code-blind admission](admission-learning/CAUSAL-RESULT.md)
+   changed a zero-work refusal to a paid actual trial.
+   [Independent habitat replication](mixed-ecology/ADMISSION-HOLDOUT-RESULT.md)
+   acquired custody directly. Native exploratory motors are
+   not given object-type meanings.
+4. [Two ordinary rabbit-plus-plant habitats](mixed-ecology/HABITAT-RESULT.md)
+   produced 55 personally chosen animal interactions but no
+   verified edible animal product. Actual outcomes included
+   observed object motion transitions, without causal or
+   emotion labels. Social prediction/correction works
+   observationally; added social evidence still lacked a
+   qualifying new decision. Do not force animal extraction,
+   food meanings, or imitation.
+5. [Adaptive observation cadence](mixed-ecology/ADAPTIVE-LIVE-RESULT.md)
+   really reduced additional local sensor calls by 43.75%
+   while preserving the 48 ordinary behavior fields. Across
+   two actual habitat replays, moving-body forecast coverage
+   was close to continuous high-rate observation with 28%
+   and 44% fewer samples; the existing simple motion
+   prediction mixture was not consistently better.
 
-A controlled collapse/rescue fixture tests persistence of an
-individual's own memory, not autonomous survival; natural
-scene changes, memory across restarts, general moral/emotional
-judgment, learned communication and broad world portability
-remain open. Keep work focused on a transferable capacity
-to learn, not scripted knowledge of specific game objects.
+**Next actual matched test**: [adaptive extra observations
+into personal object memory](adaptive-memory-use/PROTOCOL.md).
+Both arms take genuine adaptive local samples; only the
+active arm supplies genuinely additional observed objects
+to the existing private discovery memory. Preserve base
+body/cognition/social schedule, no new native action or
+rank. First verify withheld baseline, then active.
+Follow with independent unfamiliar holdouts if a meaningful
+change occurs; record all nulls and body tradeoffs.
+
+Other important directions: actual old motion-qualified
+receipt integration when sufficient independent future
+outcomes exist, natural lifetime continuity, recovering
+opportunities for peer learning, and richer *observable*
+effect dimensions, not prescribed animal food knowledge,
+neural/subjective emotion claims, or hard-coded solutions.

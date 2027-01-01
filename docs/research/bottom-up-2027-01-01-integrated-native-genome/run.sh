@@ -539,3 +539,16 @@ sha256sum -c adaptive-live-freeze.sha256
 (cd fresh;node adaptive-live-run.mjs 1 admission-withheld habitat 480 shadow)
 node audit-adaptive-live.mjs
 cmp adaptive-live-results.json "$mixed/adaptive-live-results.json"
+
+adaptiveUse="$integrated/adaptive-memory-use"
+mkdir "$lab/native-adaptive-use"
+cd "$lab/native-adaptive-use"
+mkdir fresh
+cp ../native-mixed-opportunity/fresh/*.mjs ../native-mixed-opportunity/fresh/habitat-panel.json fresh/
+cp -aL ../native-mixed-opportunity/fresh/source fresh/source
+cp "$repo/dna/experimental/adaptive-cadence.mjs" fresh/
+cp "$adaptiveUse/"{PROTOCOL.md,extra-sense-controller.patch,freeze.sha256,audit-adaptive-memory-use.mjs} .
+cp "$adaptiveUse/adaptive-memory-use-run.mjs" fresh/
+patch --batch fresh/source/src/controller.js <extra-sense-controller.patch
+sha256sum -c freeze.sha256
+# Next actual adaptive memory-use matched comparison is preregistered.

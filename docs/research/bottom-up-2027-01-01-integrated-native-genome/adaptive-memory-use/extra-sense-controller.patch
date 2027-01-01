@@ -1,0 +1,10 @@
+--- ../native-mixed-opportunity/fresh/source/src/controller.js	2026-12-31 19:12:00.955880168 -0600
++++ fresh/source/src/controller.js	2026-12-31 19:51:12.973072674 -0600
+@@ -272,3 +272,6 @@
+     processDiscoveryFeedback(n,{foodLearning:this.discoveryFoodLearning,recordEffect:effect=>recordEvent(n,'condition',{code:'DISCOVERY_EFFECT',feedback:effect})});
+-    if(n.elapsed-this.senseAt>=1){observeNpc(n,this.environment);updateCognition(n);this.social?.observe?.(n);this.senseAt=n.elapsed;this.finishNaming();this.maybeName();}
++    let ordinaryObservation=null;
++    if(n.elapsed-this.senseAt>=1){ordinaryObservation=observeNpc(n,this.environment);updateCognition(n);this.social?.observe?.(n);this.senseAt=n.elapsed;this.finishNaming();this.maybeName();}
++    // Separate explicit research port, no effects when absent.
++    this.experimentalDiscovery?.extraPerception?.(n,this.environment,ordinaryObservation);
+     const contact=contactEscape(n);if(contact&&n.active&&n.active.goal!=='escape-contact'&&n.active.startedAt<n.memory.experience.find(e=>e.id===contact.eventId)?.at){cancelNpcAction(n,'CONTACT_ESCAPE');endFoodRun(n,n.discovery.run,'contact-escape');n.discovery.run=null;n.decision='Pain from experienced contact interrupted my activity.';this.perform(contact.action);if(n.active)n.active.goal='escape-contact';return;}
