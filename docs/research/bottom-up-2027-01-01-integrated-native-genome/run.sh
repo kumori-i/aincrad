@@ -473,3 +473,29 @@ node audit-motion-custody.mjs
 cmp motion-custody-results.json "$motionCustody/motion-custody-results.json"
 node audit-motion-predictor.mjs
 cmp motion-prediction-results.json "$motionCustody/motion-prediction-results.json"
+
+mixed="$integrated/mixed-ecology"
+mkdir "$lab/native-mixed-opportunity"
+cd "$lab/native-mixed-opportunity"
+ln -s ../native-integrated-genome/fresh/source source
+cp ../native-integrated-genome/fresh/peer-cue.mjs .
+cp "$mixed/"{PROTOCOL.md,HABITAT-PROTOCOL.md,freeze.sha256,habitat-freeze.sha256,runner-freeze.sha256,habitat-output-freeze.sha256,prior-starts.json,select.mjs,select-habitat.mjs,audit-selection-funnel.mjs,audit-mixed.mjs,audit-habitat.mjs} .
+sha256sum -c freeze.sha256;sha256sum -c habitat-freeze.sha256
+node select.mjs
+cmp geometry-summary.json "$mixed/geometry-summary.json"
+cmp panel.json "$mixed/panel.json"
+cmp animal-identities.json "$mixed/animal-identities.json"
+node audit-selection-funnel.mjs
+cmp selection-funnel.json "$mixed/selection-funnel.json"
+node select-habitat.mjs
+sha256sum -c habitat-output-freeze.sha256
+cmp habitat-panel.json "$mixed/habitat-panel.json"
+cmp habitat-summary.json "$mixed/habitat-summary.json"
+mkdir fresh
+cp ../native-admission-learning/fresh/*.mjs fresh/
+cp -aL ../native-admission-learning/fresh/source fresh/source
+cp ../native-motion-custody/fresh/{reach-envelope,native-motion-custody}.mjs fresh/
+cp habitat-panel.json fresh/
+cp "$mixed/mixed-run.mjs" fresh/
+sha256sum -c runner-freeze.sha256
+# The two actual independent habitat simulations follow this frozen selection.
