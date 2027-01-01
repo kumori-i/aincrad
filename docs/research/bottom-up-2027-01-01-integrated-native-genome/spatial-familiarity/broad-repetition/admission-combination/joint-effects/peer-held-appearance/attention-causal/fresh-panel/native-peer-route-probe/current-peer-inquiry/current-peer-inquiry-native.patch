@@ -1,0 +1,27 @@
+--- a/src/discovery.js
++++ b/src/discovery.js
+@@ -830,9 +830,21 @@
+-    // Read-only actual route availability toward an observer-visible peer's
+-    // current position. no new chooser, scoring or movement authority.
++    // Optional current-peer inquiry. A previously observed visible change
++    // supplies an uncertain information opportunity, not peer intent or
++    // a reward. Native projection, body/rank safeguards and ordinary
++    // candidate score remain authoritative; research selector opt-in only.
+     if(typeof observePeerRouteOptional==='function'){
+       const before=npc.rng,recoveryProtected=hasPendingRecoveryRoute(npc);
+       const q=observePeerRouteOptional({phase:'query',selected:structuredClone(selected.action)});
+       let option=null;
+       if(q&&typeof q.id==='string'&&Number.isFinite(q.position?.x)&&Number.isFinite(q.position?.y)&&distance(npc.position,q.position)>80&&distance(npc.position,q.position)<=NPC_RULES.visionRadius&&actorLineOfSight(npc,npc.position,q.position))option=routeTarget(npc,q.position);
+-      observePeerRouteOptional({phase:'route',result:option?structuredClone(option):null,alreadyOffered:!!(option&&choices.some(z=>z.action.type==='move'&&z.action.target.x===option.target.x&&z.action.target.y===option.target.y)),base:{action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null},protected:recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand,recoveryProtected,rngUnchanged:npc.rng===before});
++      const isRoute=a=>option&&a?.type==='move'&&a.target?.x===option.target.x&&a.target?.y===option.target.y;
++      const matches=option?choices.flatMap((c,index)=>isRoute(c.action)?[{c,index}]:[]):[];
++      const protectedRank=recoveryProtected||selected!==choices[0]||selected===sequence||selected===freeHand;
++      const base={action:structuredClone(selected.action),score:selected.score,origin:routeOrigins?.get(selected)??null};
++      const observed=observePeerRouteOptional({phase:'route',result:option?structuredClone(option):null,alreadyOffered:matches.length>0,base,choices:structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins?.get(c)??null}))),protected:protectedRank,recoveryProtected,rngUnchanged:npc.rng===before});
++      const ordinaryScore=matches.length===1?matches[0].c.score:q&&option?5-distance(npc.position,q.position)/1500:NaN;
++      if(observed?.reason==='eligible'&&observed.authority===false&&!protectedRank&&npc.rng===before&&q&&option&&matches.length<=1&&distance(option.target,q.position)<=80&&isRoute(observed.action)&&!isRoute(selected.action)&&observed.peer?.id===q.id&&observed.peer.position?.x===q.position.x&&observed.peer.position?.y===q.position.y&&JSON.stringify(observed.base)===JSON.stringify(base)&&observed.index===(matches[0]?.index??null)&&Number.isFinite(ordinaryScore)&&observed.ordinaryScore===ordinaryScore&&ordinaryScore<=base.score&&observed.score===ordinaryScore+1.5&&observed.score>base.score){
++        const reason='A previously witnessed visible change suggests an uncertain information opportunity near another visible body.';
++        if(matches.length===1){selected=matches[0].c;selected.reason=reason;}
++        else {selected={action:structuredClone(option),score:ordinaryScore,reason};choices.push(selected);}
++      }
+     }
