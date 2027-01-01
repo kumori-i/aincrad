@@ -1,0 +1,227 @@
+{
+  "checks": 42,
+  "authority": false,
+  "analysisOnly": true,
+  "results": [
+    {
+      "seed": 74227,
+      "arm": "active",
+      "counts": {
+        "complete": 3,
+        "incompleteOrUnpaid": 0,
+        "witnessed": 1,
+        "prospectiveSource": 2,
+        "prospectiveContext": 2,
+        "sourceBrier": 0.34722222222222227,
+        "contextBrier": 0.34722222222222227,
+        "sourceNeutralBrier": 0.25,
+        "contextNeutralBrier": 0.25
+      },
+      "predictions": [
+        {
+          "actor": "aster",
+          "source": "mira",
+          "decisionTick": 5179,
+          "sourceProbability": null,
+          "contextProbability": null,
+          "observedLater": 0,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "source": "mira",
+          "decisionTick": 25286,
+          "sourceProbability": 0.3333333333333333,
+          "contextProbability": 0.3333333333333333,
+          "observedLater": 1,
+          "authority": false
+        },
+        {
+          "actor": "aster",
+          "source": "mira",
+          "decisionTick": 38316,
+          "sourceProbability": 0.5,
+          "contextProbability": 0.5,
+          "observedLater": 0,
+          "authority": false
+        }
+      ],
+      "memories": [
+        {
+          "scope": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "slots": [
+            {
+              "source": "mira",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "complete": 3,
+              "witnessed": 1,
+              "notVisible": 0,
+              "visibleNoChange": 2,
+              "incomplete": 0,
+              "partialWitnessed": 0,
+              "paidSeconds": 5.833333333330842,
+              "lastRecognizedTick": 40203,
+              "probability": 0.4,
+              "support": 3,
+              "uncertain": true,
+              "authority": false
+            }
+          ],
+          "history": [
+            {
+              "id": "[\"aster\",\"capture-1\",0,68]",
+              "source": "mira",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "recognizedTick": 7177,
+              "complete": true,
+              "witnessed": false,
+              "visibility": "some-visible",
+              "events": []
+            },
+            {
+              "id": "[\"aster\",\"capture-1\",0,335]",
+              "source": "mira",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "recognizedTick": 27151,
+              "complete": true,
+              "witnessed": true,
+              "visibility": "some-visible",
+              "events": [
+                "[\"aster\",\"capture-1\",0,\"valley\",\"mira\",25485]",
+                "[\"aster\",\"capture-1\",0,\"valley\",\"mira\",26475]"
+              ]
+            },
+            {
+              "id": "[\"aster\",\"capture-1\",0,468]",
+              "source": "mira",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "recognizedTick": 40203,
+              "complete": true,
+              "witnessed": false,
+              "visibility": "some-visible",
+              "events": []
+            }
+          ],
+          "saturated": false
+        }
+      ]
+    },
+    {
+      "seed": 74227,
+      "arm": "withheld",
+      "counts": {
+        "complete": 2,
+        "incompleteOrUnpaid": 0,
+        "witnessed": 1,
+        "prospectiveSource": 1,
+        "prospectiveContext": 1,
+        "sourceBrier": 0.4444444444444444,
+        "contextBrier": 0.4444444444444444,
+        "sourceNeutralBrier": 0.25,
+        "contextNeutralBrier": 0.25
+      },
+      "predictions": [
+        {
+          "actor": "mira",
+          "source": "aster",
+          "decisionTick": 8819,
+          "sourceProbability": null,
+          "contextProbability": null,
+          "observedLater": 1,
+          "authority": false
+        },
+        {
+          "actor": "mira",
+          "source": "aster",
+          "decisionTick": 28622,
+          "sourceProbability": 0.6666666666666666,
+          "contextProbability": 0.6666666666666666,
+          "observedLater": 0,
+          "authority": false
+        }
+      ],
+      "memories": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "slots": [
+            {
+              "source": "aster",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "complete": 2,
+              "witnessed": 1,
+              "notVisible": 0,
+              "visibleNoChange": 1,
+              "incomplete": 0,
+              "partialWitnessed": 0,
+              "paidSeconds": 4.916666666666885,
+              "lastRecognizedTick": 30552,
+              "probability": 0.5,
+              "support": 2,
+              "uncertain": true,
+              "authority": false
+            }
+          ],
+          "history": [
+            {
+              "id": "[\"mira\",\"capture-2\",0,111]",
+              "source": "aster",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "recognizedTick": 10784,
+              "complete": true,
+              "witnessed": true,
+              "visibility": "some-visible",
+              "events": [
+                "[\"mira\",\"capture-2\",0,\"valley\",\"aster\",9975]"
+              ]
+            },
+            {
+              "id": "[\"mira\",\"capture-2\",0,392]",
+              "source": "aster",
+              "context": "native-currently-observed-source",
+              "windowTicks": 1800,
+              "recognizedTick": 30552,
+              "complete": true,
+              "witnessed": false,
+              "visibility": "some-visible",
+              "events": []
+            }
+          ],
+          "saturated": false
+        }
+      ]
+    },
+    {
+      "seed": 74228,
+      "arm": "withheld",
+      "counts": {
+        "complete": 0,
+        "incompleteOrUnpaid": 0,
+        "witnessed": 0,
+        "prospectiveSource": 0,
+        "prospectiveContext": 0,
+        "sourceBrier": null,
+        "contextBrier": null,
+        "sourceNeutralBrier": null,
+        "contextNeutralBrier": null
+      },
+      "predictions": [],
+      "memories": []
+    }
+  ]
+}

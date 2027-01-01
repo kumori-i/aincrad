@@ -1,0 +1,415 @@
+{
+  "checks": 101,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74227,
+      "arm": "active",
+      "counts": {
+        "no-change-witnessed": 2,
+        "personally-witnessed-change": 1
+      },
+      "episodes": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "t": 5179,
+          "at": 86.31666666666305,
+          "initialDistance": 335.8326244475259,
+          "initialPeerPosition": {
+            "x": 18399.997210277477,
+            "y": -1197.451294947627
+          },
+          "destination": {
+            "x": 18400,
+            "y": -1200
+          },
+          "activeInquiry": true,
+          "priorAppearance": 1,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "steady",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "receipt": {
+            "reason": "paid-movement",
+            "event": 68,
+            "endTick": 5377,
+            "endAt": 89.61666666666287,
+            "endPosition": {
+              "x": 18399.99992375727,
+              "y": -1197.4610390360338
+            },
+            "duration": 3.2999999999998124,
+            "distance": 474.9999999998404,
+            "code": "ARRIVED",
+            "arrived": true,
+            "remainingToEarlierPeer": 0.010114852023832426
+          },
+          "exposure": {
+            "completeAwakeWindow": true,
+            "truncatedByNextPaidApproach": false,
+            "expectedFrames": 120,
+            "actualFrames": 120,
+            "observedPeerFrames": 120,
+            "nearPeerFrames": 120,
+            "peerAtFirstPostCompletionFrame": {
+              "at": 89.74999999999619,
+              "position": {
+                "x": 18399.997210277477,
+                "y": -1197.451294947627
+              },
+              "distance": 0.010114852023832426
+            },
+            "observedChangeWindows": [],
+            "classification": "no-change-witnessed"
+          }
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "t": 25286,
+          "at": 421.4333333332787,
+          "initialDistance": 113.24576830800784,
+          "initialPeerPosition": {
+            "x": 18002.536573667487,
+            "y": -1200.000000071748
+          },
+          "destination": {
+            "x": 18000,
+            "y": -1200
+          },
+          "activeInquiry": false,
+          "priorAppearance": 2,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "receipt": {
+            "reason": "paid-movement",
+            "event": 335,
+            "endTick": 25351,
+            "endAt": 422.51666666661106,
+            "endPosition": {
+              "x": 17999.919340315428,
+              "y": -1202.5415592599713
+            },
+            "duration": 1.083333333332348,
+            "distance": 152.50000000008924,
+            "code": "ARRIVED",
+            "arrived": true,
+            "remainingToEarlierPeer": 3.6482096330080003
+          },
+          "exposure": {
+            "completeAwakeWindow": true,
+            "truncatedByNextPaidApproach": false,
+            "expectedFrames": 120,
+            "actualFrames": 120,
+            "observedPeerFrames": 120,
+            "nearPeerFrames": 72,
+            "peerAtFirstPostCompletionFrame": {
+              "at": 422.7499999999442,
+              "position": {
+                "x": 18002.536573667487,
+                "y": -1200.000000071748
+              },
+              "distance": 3.6482096330080003
+            },
+            "observedChangeWindows": [
+              {
+                "t": 25485,
+                "at": 424.74999999994236,
+                "uncertain": true,
+                "types": [
+                  {
+                    "type": "new-held-appearance",
+                    "entity": "object:745",
+                    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]"
+                  },
+                  {
+                    "type": "visible-source-change",
+                    "entity": "object:565",
+                    "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                  }
+                ]
+              },
+              {
+                "t": 26475,
+                "at": 441.24999999992735,
+                "uncertain": true,
+                "types": [
+                  {
+                    "type": "visible-source-change",
+                    "entity": "object:258",
+                    "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]"
+                  }
+                ]
+              }
+            ],
+            "classification": "personally-witnessed-change"
+          }
+        },
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "mira",
+          "t": 38316,
+          "at": 638.5999999997479,
+          "initialDistance": 152.49343302687433,
+          "initialPeerPosition": {
+            "x": 18399.9975498697,
+            "y": -1202.5381924381345
+          },
+          "destination": {
+            "x": 18400,
+            "y": -1200
+          },
+          "activeInquiry": false,
+          "priorAppearance": 3,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "receipt": {
+            "reason": "paid-movement",
+            "event": 468,
+            "endTick": 38403,
+            "endAt": 640.0499999997465,
+            "endPosition": {
+              "x": 18400.082688149465,
+              "y": -1202.6139777830524
+            },
+            "duration": 1.4499999999986812,
+            "distance": 204.99999999992363,
+            "code": "ARRIVED",
+            "arrived": true,
+            "remainingToEarlierPeer": 0.11398221434025128
+          },
+          "exposure": {
+            "completeAwakeWindow": true,
+            "truncatedByNextPaidApproach": false,
+            "expectedFrames": 120,
+            "actualFrames": 120,
+            "observedPeerFrames": 60,
+            "nearPeerFrames": 51,
+            "peerAtFirstPostCompletionFrame": {
+              "at": 640.2499999997464,
+              "position": {
+                "x": 18399.9975498697,
+                "y": -1202.5381924381345
+              },
+              "distance": 0.11398221434025128
+            },
+            "observedChangeWindows": [],
+            "classification": "no-change-witnessed"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 74227,
+      "arm": "withheld",
+      "counts": {
+        "personally-witnessed-change": 1,
+        "no-change-witnessed": 1
+      },
+      "episodes": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "aster",
+          "t": 8819,
+          "at": 146.98333333334244,
+          "initialDistance": 329.5538165019594,
+          "initialPeerPosition": {
+            "x": 18080.002221772407,
+            "y": -1118.6545608614533
+          },
+          "destination": {
+            "x": 18080,
+            "y": -1120
+          },
+          "activeInquiry": false,
+          "priorAppearance": 1,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "easy breathing",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "receipt": {
+            "reason": "paid-movement",
+            "event": 111,
+            "endTick": 8984,
+            "endAt": 149.73333333334463,
+            "endPosition": {
+              "x": 18080.080501439224,
+              "y": -1122.53892475259
+            },
+            "duration": 2.7500000000021885,
+            "distance": 394.99999999986125,
+            "code": "ARRIVED",
+            "arrived": true,
+            "remainingToEarlierPeer": 3.885152576798426
+          },
+          "exposure": {
+            "completeAwakeWindow": true,
+            "truncatedByNextPaidApproach": false,
+            "expectedFrames": 120,
+            "actualFrames": 120,
+            "observedPeerFrames": 120,
+            "nearPeerFrames": 110,
+            "peerAtFirstPostCompletionFrame": {
+              "at": 149.7500000000113,
+              "position": {
+                "x": 18080.002221772407,
+                "y": -1118.6545608614533
+              },
+              "distance": 3.885152576798426
+            },
+            "observedChangeWindows": [
+              {
+                "t": 9975,
+                "at": 166.25000000002444,
+                "uncertain": true,
+                "types": [
+                  {
+                    "type": "visible-source-change",
+                    "entity": "object:569",
+                    "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]"
+                  }
+                ]
+              }
+            ],
+            "classification": "personally-witnessed-change"
+          }
+        },
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "peer": "aster",
+          "t": 28622,
+          "at": 477.03333333322814,
+          "initialDistance": 241.92121285178678,
+          "initialPeerPosition": {
+            "x": 17845.329888680633,
+            "y": -1181.0027876323247
+          },
+          "destination": {
+            "x": 17920,
+            "y": -1200
+          },
+          "activeInquiry": false,
+          "priorAppearance": 1,
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "receipt": {
+            "reason": "paid-movement",
+            "event": 392,
+            "endTick": 28752,
+            "endAt": 479.19999999989284,
+            "endPosition": {
+              "x": 17920.164425753323,
+              "y": -1198.4523660118507
+            },
+            "duration": 2.166666666664696,
+            "distance": 237.7105682646342,
+            "code": "ARRIVED",
+            "arrived": true,
+            "remainingToEarlierPeer": 76.8420179622251
+          },
+          "exposure": {
+            "completeAwakeWindow": true,
+            "truncatedByNextPaidApproach": false,
+            "expectedFrames": 120,
+            "actualFrames": 120,
+            "observedPeerFrames": 120,
+            "nearPeerFrames": 114,
+            "peerAtFirstPostCompletionFrame": {
+              "at": 479.2499999998928,
+              "position": {
+                "x": 17845.329888680633,
+                "y": -1181.0027876323247
+              },
+              "distance": 76.8420179622251
+            },
+            "observedChangeWindows": [],
+            "classification": "no-change-witnessed"
+          }
+        }
+      ]
+    }
+  ]
+}

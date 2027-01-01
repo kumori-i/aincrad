@@ -2900,6 +2900,42 @@ for i in 0 1;do
  replay node --max-old-space-size=4096 audit-peer-route-probe.mjs "peer-route-probe-result-$i.json" "peer-fresh-peer-route-probe-withheld-$i.json" "$lab/peer-held-fresh-v1/fresh/peer-fresh-peer-held-fresh-withheld-$i.json"
  compareArchive "peer-route-probe-result-$i.json" "$peerRoute/peer-route-probe-result-$i.json"
 done
+currentPeer="$peerRoute/current-peer-inquiry"
+mkdir -p "$lab/current-peer-inquiry-v1/fresh"
+cd "$lab/current-peer-inquiry-v1/fresh"
+cp "$lab/peer-route-probe-v1/fresh/"*.mjs "$lab/peer-route-probe-v1/fresh/peer-fresh-panel.json" .
+cp -aL "$lab/peer-route-probe-v1/fresh/source" source
+cp "$currentPeer/"{PROTOCOL.md,peer-current-inquiry.mjs,test-peer-current-inquiry.mjs,peer-current-inquiry-run.mjs,current-peer-inquiry-native.patch,audit-peer-current-inquiry.mjs,current-peer-inquiry-freeze.sha256} .
+sha256sum -c current-peer-inquiry-freeze.sha256
+node test-peer-current-inquiry.mjs
+(cd source;patch -p1 < ../current-peer-inquiry-native.patch)
+node --check source/src/discovery.js
+node --check peer-current-inquiry-run.mjs
+node --check audit-peer-current-inquiry.mjs
+(cd "$currentPeer";sha256sum -c results.sha256)
+for i in 0 1;do
+ for arm in active withheld evidence-withheld;do
+  replay node peer-current-inquiry-run.mjs "$i" admission-active peer-fresh 900 shadow on active shadow physical active withheld multi active withheld "$arm"
+ done
+ replay node --max-old-space-size=4096 audit-peer-current-inquiry.mjs "current-peer-inquiry-result-$i.json" "peer-fresh-peer-current-inquiry-active-$i.json" "peer-fresh-peer-current-inquiry-withheld-$i.json" "peer-fresh-peer-current-inquiry-evidence-withheld-$i.json" "$peerFresh/peer-held-fresh-result-$i.json" "$peerRoute/peer-route-probe-result-$i.json"
+ compareArchive "current-peer-inquiry-result-$i.json" "$currentPeer/current-peer-inquiry-result-$i.json"
+done
+peerYield="$currentPeer/experience-yield"
+peerExposure="$peerYield/portable-memory"
+cd "$lab/current-peer-inquiry-v1/fresh"
+(cd "$peerYield";sha256sum -c peer-inquiry-episodes-freeze.sha256;sha256sum -c calibration-results.sha256)
+cp "$peerYield/audit-peer-inquiry-episodes.mjs" .
+node --check audit-peer-inquiry-episodes.mjs
+replay node --max-old-space-size=4096 audit-peer-inquiry-episodes.mjs calibration-episodes-0.json peer-fresh-peer-current-inquiry-active-0.json peer-fresh-peer-current-inquiry-withheld-0.json
+replay node --max-old-space-size=4096 audit-peer-inquiry-episodes.mjs calibration-episodes-1.json peer-fresh-peer-current-inquiry-withheld-1.json
+for i in 0 1;do compareArchive "calibration-episodes-$i.json" "$peerYield/calibration-episodes-$i.json";done
+(cd "$peerExposure";sha256sum -c information-exposure-freeze.sha256)
+cp "$peerExposure/"{own-information-exposure-memory.mjs,test-own-information-exposure-memory.mjs,replay-own-information-exposure.mjs} .
+node test-own-information-exposure-memory.mjs
+node --check replay-own-information-exposure.mjs
+replay node replay-own-information-exposure.mjs calibration-information-exposure.json calibration-episodes-0.json calibration-episodes-1.json
+compareArchive calibration-information-exposure.json "$peerExposure/calibration-information-exposure.json"
+# INDEPENDENT_PEER_HOLDOUT_REPLAY
 cd "$lab/joint-admission-v1/fresh"
 (cd "$custodyConsequence";sha256sum -c calibration-results.sha256)
 (cd "$portableJoint";sha256sum -c calibration-results.sha256)

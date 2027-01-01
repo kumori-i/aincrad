@@ -521,3 +521,16 @@ No new authority and no inference about peer future position. Next
 prospective test asks whether independently motivated, optional inquiry
 toward a currently observed peer creates new learning opportunities
 without overriding bodily care or known effective behavior.
+
+### Jan1 21:14 UTC: first actual current-peer inquiry and its limits
+Aster's own previously observed uncertain new held appearance caused an
+optional native route toward a currently seen Mira, 74227 at86.3167s.
+Paid actual arrival3.3s later; Mira remained within80 for the entire
+next30s. Both controls retained their original move, exact prior native
+control hashes and 59 pre-gate fields. No new witnessed change in that
+30s, more short-term near frames but less total later visibility and
+fewer later appearances. 74228 no gate/full parity. Portable private
+information-exposure model (186 pure guards) replayed five genuine
+complete exposure windows; three sparse prospective estimates
+underperformed neutral. Keep experimental, no default authority.
+Independent frozen74229/74230 holdouts in progress.
