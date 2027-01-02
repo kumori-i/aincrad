@@ -1,0 +1,60 @@
+{
+  "checks": 38,
+  "authority": false,
+  "seed": 74243,
+  "seconds": 900,
+  "fields": 27,
+  "hashes": {
+    "decisions": "56140b98d549627ea802ee9839707912dada9c3295111ca2c6d1df2d7b37641b",
+    "rows": "4c2ae288a765958dccfd34b29cefed723dc51a4ca2fd208a97f3ea4864d7bcaf",
+    "frames": "a527d389fa3f6eb5e788a7599d653fd1df30399e4a5f49468e56513de7e0df50",
+    "menus": "eed487eb962012624499bf04b617e0d42ce9672d828d030ff93e6fc3c0d913a5",
+    "forecasts": "80bf9a7db6451dd63da223154ea9e39dd1c32fa3eb0ff8147612692d67882d56",
+    "contacts": "050ffebb7c256aa520e52a54ad2f0f7cf5b82da32031f2f0cdecee6a774a763c",
+    "bodySamples": "67576043247c3e4a31ef9cd00ed3cb32c725d9cddc6e45a5e3b7dc996153256c",
+    "peerRouteQueries": "f191508d6f5bf281b963aa34325334bef894cb550af271b8a39540447e491ba0",
+    "appraisalEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "spatialQueries": "b6e1a06d00ecc37927c24895f7524a6d1930ff8b6a74cba3f479d3672bd51c38",
+    "noveltyQueries": "27d22f109e24c39b10727a0f31e214e5d809defcf1b995e4416bafce52b07230",
+    "sampleQueries": "7e8a25a100fe0d808888b08cf42219a17a81696ba00c4230ac3536d7cc242b05",
+    "needQueries": "26f0cbf38d197dfc38172f235294ace8215adcecad7bcd054239a18bf1d04880",
+    "thermalQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "jointChoices": "e8fdea34ab242aec6174ac726382124820f73a2be2f8fcdd8ede17e342fdc7d9",
+    "peerAppearanceSelections": "75649c127cef9d899996a81a595be151b31ce9070d25f671344449a0fd368da9",
+    "metabolicReceipts": "45111d60a6a09122b779eb64161b25f1fd471d7b7b8e742c5f95657d5da628c8",
+    "authenticBodyFeedback": "9e83d3ce1df12fd5bc364762069c11f813e5e729aec3e92a33c7f16631ed7c53",
+    "chainReceipts": "a07cdc69ea2800e432464baca7b9b35c9107a422311eefb2fe8f1ff6abb07a64",
+    "socialPredictions": "a94b08ad8c7c5d90d09ad81a7b8de452eeaf994e1ee43a87702b7be3013a152c",
+    "archiveForecasts": "bea9d8a69e66f372cf947c1f5762956f08cf0958c98b27a32bcd4d2e0536429e",
+    "menuBodies": "b350cef15744db8c03369ac97914e10dd0966c1b42a433c38710905b803174d0",
+    "accepted": "bfba4422a7f99e6c2bad9c4b75aad612c1268b64483be26be11f0e7259f04067",
+    "expressionWitnesses": "3280fd638e4b9069c5b66d6418743c86a7de8ac233017040d193ef31d8fe1d4e",
+    "locationFrames": "3b4713c787c2c1a33e558f698d2f3c4bf7f58fee849136f31a94e42552e02488",
+    "recessFrames": "94c869ecc67902e4aab2f134a75c755ffb841feda537ab7486b04e35bf68e23a",
+    "heldHandlingFrames": "0cdc996a64a804f768f894db35ccabc3238c9d70d7f67369644e1a87e9f6e51e"
+  },
+  "traces": [
+    {
+      "scope": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0
+      },
+      "templates": 63,
+      "queries": 57,
+      "templateHash": "0b09494d0ae5074be9b596eee561d42ac4cbebb77b4ae38c6d85d41772b7988e",
+      "queryHash": "6135ccfb7d7cd61aacec5301e614eaf1e3f84e6d02b2d54bee54da889a2c035a"
+    },
+    {
+      "scope": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0
+      },
+      "templates": 67,
+      "queries": 56,
+      "templateHash": "b83940ae6a19587bd9449f9aa04fc3fe39560c92d98386332c4e8665440c7fb6",
+      "queryHash": "28a8f75ef3fe0695edbc7593cf5defd1249343b99d1617bed228bdde1afa4ac8"
+    }
+  ]
+}

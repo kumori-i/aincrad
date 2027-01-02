@@ -1,0 +1,9 @@
+import a from 'node:assert/strict';import {createObservedHeading,rotateHeldPose,normalizedVector,chooseOrientationExpert} from './orientation-geometry.mjs';
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++},ok=x=>{a.ok(x);checks++},scope={id:'a',epoch:0,scene:'v'},h=createObservedHeading();
+h.update([{...scope,position:{x:0,y:0}}]);eq(h.angle(scope),0);h.update([{...scope,position:{x:0,y:5}}]);eq(h.angle(scope),Math.PI/2);h.update([{...scope,position:{x:0,y:5}}]);eq(h.angle(scope),Math.PI/2);eq(h.angle({...scope,epoch:1}),0);
+h.update([{...scope,scene:'next',position:{x:99,y:99}}]);eq(h.angle({...scope,scene:'next'}),0);
+const pose={visibility:'handling',geometry:{body:{x:5,y:5},hands:[{x:15,y:5},{x:5,y:7}]},item:{id:'a',appearance:{shape:'round',color:'blue',texture:'smooth'},position:{x:15,y:5}}},z=rotateHeldPose(pose,Math.PI/2);ok(Math.abs(z.item.position.x-5)<1e-8&&Math.abs(z.item.position.y-15)<1e-8);eq(z.geometry.hands[0],z.item.position);eq(z.item.id,'a');eq(rotateHeldPose({visibility:'unknown'},1),{visibility:'unknown'});
+const raw=[10,0,8,2,6,4,5,5,5,4,6,2,8,1,10,0],rot=raw.flatMap((x,i)=>i%2===0?[-raw[i+1],x]:[]),n=normalizedVector(raw),m=normalizedVector(rot);ok(n.every((v,i)=>Math.abs(v-m[i])<1e-8));eq(normalizedVector([1,0,...raw.slice(2)]),null);
+const correct={reason:'tentative-own-pattern-match',motor:'x'},wrong={...correct,motor:'y'},abstain={reason:'unknown'};
+const r={actual:'x',raw:abstain,normalized:correct};
+eq(chooseOrientationExpert([r,r,r]).selected,'raw');eq(chooseOrientationExpert([r,r,r,r]).selected,'normalized');eq(chooseOrientationExpert([{actual:'x',raw:correct,normalized:wrong},r,r,r]).selected,'raw');eq(chooseOrientationExpert([]).selected,'raw');eq(chooseOrientationExpert(Array(100).fill(r)).count,64);console.log(JSON.stringify({checks}));

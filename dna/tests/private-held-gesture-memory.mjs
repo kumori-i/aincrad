@@ -1,0 +1,14 @@
+import a from 'node:assert/strict';import {createPrivateHeldGestureMemory as create,HELD_GESTURE_MEMORY_RULES as R} from '../experimental/private-held-gesture-memory.mjs';
+const scope={actor:'m',session:'s',epoch:0,scene:'v'},frames=(target,start,v)=>Array.from({length:5},(_,i)=>({t:start+i*15,visibility:'handling',geometry:{body:{x:0,y:0}},item:{id:target,position:{x:v[i],y:0}}})),v=[8,6,4,6,8],u=[8,14,18,14,8];let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++};
+let permit=null;const m=create(scope,{attest:(s,r)=>r===permit?r:null}),tryRemember=(event,start,target,motor,k,extra={})=>{const proof={...scope,event,start:start-10,end:start+70,motor,target,paid:1,...extra};permit=proof;try{return m.remember(frames(target,start,k),proof)}finally{permit=null}};
+eq(m.remember([],{}).reason,'not-new-own-paid-receipt');eq(tryRemember(1,15,'a','one',v).ok,true);eq(tryRemember(2,105,'b','one',v).ok,true);eq(tryRemember(3,195,'c','two',u).ok,true);eq(tryRemember(4,285,'d','two',u).ok,true);
+const start=375,begin={...scope,peer:'p',target:'z',start,before:{t:start-15,peer:'p',visibility:'still'}},end={...scope,peer:'p',target:'z',end:start+60,after:{t:start+75,peer:'p',visibility:'still'},frames:frames('z',start,v)};
+eq(m.beginPeer({...begin,actor:'other'}),null);eq(m.beginPeer({...begin,peer:'m'}),null);eq(m.beginPeer({...begin,before:{...begin.before,visibility:'handling'}}),null);eq(m.beginPeer({...begin,before:{...begin.before,peer:'q'}}),null);
+const token=m.beginPeer(begin);a.ok(token);checks++;eq(m.finishPeer(token,end).prediction.motor,'one');eq(m.finishPeer(token,end).reason,'unknown-or-closed-observation');eq(m.finishPeer({},end).reason,'unknown-or-closed-observation');
+eq(m.finishPeer(m.beginPeer(begin),{...end,after:{...end.after,visibility:'handling'}}).reason,'scope-or-unseen-boundary');eq(m.finishPeer(m.beginPeer(begin),{...end,frames:end.frames.slice(1)}).reason,'incomplete-peer-observation');
+const bad=structuredClone(end.frames);bad[2].item.id='different';eq(m.finishPeer(m.beginPeer(begin),{...end,frames:bad}).reason,'incomplete-peer-observation');
+const priorToken=m.beginPeer(begin);eq(tryRemember(5,465,'e','three',u).ok,true);eq(m.finishPeer(priorToken,end).ownEarlier,4);
+eq(tryRemember(5,555,'f','two',u).reason,'not-new-own-paid-receipt');eq(tryRemember(6,555,'f','two',u,{actor:'peer'}).reason,'not-new-own-paid-receipt');
+for(let j=0;j<70;j++)eq(tryRemember(6+j,555+90*j,'new'+j,j%2?'one':'two',j%2?v:u).ok,true);
+eq(m.inspect().length,R.ownLimit);const copy=m.inspect();copy[0].motor='alter';eq(m.inspect()[0].motor===copy[0].motor,false);m.close();eq(m.inspect().length,0);eq(m.beginPeer(begin),null);eq(m.remember([],{}).reason,'closed');
+console.log(JSON.stringify({checks}));

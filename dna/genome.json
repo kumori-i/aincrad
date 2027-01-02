@@ -1873,6 +1873,36 @@
       "capabilities": [
         "own-learned-sensory-expert-reliability"
       ]
+    },
+    {
+      "id": "private-held-gesture-memory",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/private-held-gesture-memory.mjs",
+        "dna/experimental/gesture-metric.mjs"
+      ],
+      "factory": "createPrivateHeldGestureMemory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "resampledPoints": 8,
+        "minimumFrames": 4,
+        "maxFrames": 240,
+        "ownLimit": 64,
+        "minimumDistinctTargets": 2,
+        "maxDistance": 2.5,
+        "minSeparation": 1,
+        "frameTicks": 15
+      },
+      "capabilities": [
+        "own-held-gesture-recognition"
+      ],
+      "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation."
     }
   ],
   "experimentalRuntime": {

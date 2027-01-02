@@ -841,3 +841,27 @@ menu candidate audit450 checks, zero eligible new held sample
 choices for both recognized and original endpoint witnesses.
 No new rank or default change. Next diagnose opportunity scarcity,
 then use fixed fresh asymmetric natural habitat candidate study.
+
+### Jan2 01:24 UTC: four independent live recognition habitats and bounded genome memory
+Four fresh static asymmetric native1800s pairs,108 fields exact,
+12372 checks;781 own templates,509 live peer observations,506
+full truth,434 correct/4 wrong/68 abstain,3 partial unknown.
+Strict still boundaries subset416 correct/3 wrong/64 abstain.
+Actual bounded portable74243 native900s prefix exact27 timed fields
+and all own/peer memory outputs (38 checks). 95 basic/18 scene
+isolation safeguards. Four ordinary sites:1189 sample alternatives,
+1120 prior own cue or target attempts, only67 fully own-novel and
+two live matching recognitions, both outside unchanged near-tie.
+No sample rank. Generic held manipulation separate diagnostic four
+candidates, two strict in74245; first actual candidate Mira
+inspect vs pull same held object gap.112, learned from observed
+peer inspect on matching different object. Actual three-arm test
+underway. Orientation synthetic stress: independent rotation
+destroys raw fixed-axis discrimination but normalized own-axis
+representation recovers436 correct/4 wrong/66 abstain both panels.
+This is synthetic geometry robustness, not native orientation
+or actual learning of representation selection.
+
+Full DNA package regression completed successfully (82 modules,
+95 bounded memory guards and 18 scene/developmental isolation
+guards). Held gesture memory is optional and separately scoped.

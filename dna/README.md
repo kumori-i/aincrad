@@ -293,3 +293,13 @@ later sampled it for nourishment five more times through ordinary
 learning. Motor names and source meaning are not part of the
 portable retention logic; host adapters still control optional
 menus, physiology and physical proof. This is opt-in research only.
+
+Experimental private held-gesture memory develops its own bounded
+library of paid numeric motion trajectories. It snapshots personal
+examples at visible peer-gesture onset rather than supplying the
+other actor's private action label, and abstains without sufficient
+distinct own contrast. New live native tests and bounded portable
+replay support learned recognition, not action ranking or a claim of
+general visual intelligence. Host body-relative geometry and
+individual memory are separate. The private scene state closes on
+retirement and retains at most 64 own templates per scene.

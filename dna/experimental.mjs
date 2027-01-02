@@ -127,3 +127,5 @@ export {createOwnPlaceSensoryRecurrence,PLACE_SENSORY_RECURRENCE_RULES} from './
 export {createOwnSensoryExpertJudgment,SENSORY_EXPERT_RULES} from './experimental/own-sensory-expert-judgment.mjs';
 
 export {formTentativeTransferGoal,queryTentativeTransferGoal,TENTATIVE_TRANSFER_GOAL_RULES} from './experimental/tentative-transfer-goal.mjs';
+
+export {createPrivateHeldGestureMemory,HELD_GESTURE_MEMORY_RULES} from './experimental/private-held-gesture-memory.mjs';
