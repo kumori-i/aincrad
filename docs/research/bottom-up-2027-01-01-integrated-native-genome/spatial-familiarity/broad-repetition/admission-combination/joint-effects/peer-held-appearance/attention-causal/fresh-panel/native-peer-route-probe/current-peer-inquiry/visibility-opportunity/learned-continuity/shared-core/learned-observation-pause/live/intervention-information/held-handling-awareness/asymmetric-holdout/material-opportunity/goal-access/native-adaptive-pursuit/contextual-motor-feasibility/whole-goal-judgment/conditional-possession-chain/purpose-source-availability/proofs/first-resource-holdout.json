@@ -1,0 +1,195 @@
+{
+  "checks": 7,
+  "lives": [
+    {
+      "seed": 74266,
+      "arm": "active",
+      "actor": "aster",
+      "at": 180.28333333336894,
+      "source": "object:852",
+      "consumedAt": 130.38333333332923,
+      "oldAction": {
+        "type": "move",
+        "target": {
+          "x": -3520,
+          "y": 1840
+        }
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:859"
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 60
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:859"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.4573293464081942
+        },
+        "eventId": 133,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -3279.9989607956045,
+            "y": 1681.1802408026676
+          },
+          "at": 181.75000000003678,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 180
+      },
+      "proof": {
+        "ok": true,
+        "kind": "unchanged",
+        "actor": "aster",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 60
+        },
+        "eventId": 133,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:859"
+        },
+        "clock": {
+          "startedAt": 180.28333333336894,
+          "endedAt": 181.75000000003678,
+          "wallSeconds": 1.4666666666678339,
+          "paidSeconds": 1.4573293464081942,
+          "exactClockEquality": false
+        },
+        "evidence": {
+          "sourceBefore": {
+            "id": "object:859",
+            "scene": "valley",
+            "position": {
+              "x": -3302.152207027567,
+              "y": 1686.0358320058283
+            },
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous",
+              "smell": "fresh green"
+            },
+            "motion": "still",
+            "count": 1
+          },
+          "sourceAfter": {
+            "id": "object:859",
+            "scene": "valley",
+            "position": {
+              "x": -3302.152207027567,
+              "y": 1686.0358320058283
+            },
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous",
+              "smell": "fresh green"
+            },
+            "motion": "still",
+            "count": 1
+          }
+        },
+        "contactCode": "OBJECT_OBSERVED",
+        "contactOk": true,
+        "effect": "observation-without-detachment"
+      },
+      "paid": 1.4573293464081942,
+      "material": null,
+      "feedback": []
+    },
+    {
+      "seed": 74266,
+      "arm": "memory-withheld",
+      "actor": "aster",
+      "at": 180.28333333336894,
+      "source": "object:852",
+      "consumedAt": 130.38333333332923,
+      "oldAction": {
+        "type": "move",
+        "target": {
+          "x": -3520,
+          "y": 1840
+        }
+      },
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": -3520,
+          "y": 1840
+        }
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 60
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": -3520,
+            "y": 1840
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 2.7500000000021885,
+          "distance": 394.9999999999974
+        },
+        "eventId": 133,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -3519.997551770563,
+            "y": 1837.4618957897503
+          },
+          "at": 183.03333333337113,
+          "epoch": 0
+        },
+        "route": {
+          "length": 6,
+          "index": 6,
+          "endpoint": {
+            "x": -3520,
+            "y": 1840
+          }
+        },
+        "arrival": {
+          "reported": true,
+          "position": {
+            "x": -3519.997551770563,
+            "y": 1837.4618957897503
+          },
+          "scene": "valley"
+        },
+        "recordSequence": 180
+      },
+      "proof": null,
+      "paid": 2.633333333333329,
+      "material": null,
+      "feedback": []
+    }
+  ]
+}

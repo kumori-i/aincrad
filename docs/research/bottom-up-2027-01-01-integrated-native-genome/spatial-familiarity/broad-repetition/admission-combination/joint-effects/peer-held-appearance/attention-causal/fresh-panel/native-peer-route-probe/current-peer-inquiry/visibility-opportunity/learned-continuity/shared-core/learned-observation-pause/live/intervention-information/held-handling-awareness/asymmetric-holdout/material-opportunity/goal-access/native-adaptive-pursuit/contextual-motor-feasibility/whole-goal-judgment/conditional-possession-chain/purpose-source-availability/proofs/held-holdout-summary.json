@@ -1,0 +1,33 @@
+{
+  "checks": 7,
+  "seed": 74266,
+  "seconds": 1799.9999999986917,
+  "actualProjectionsPerArm": 28,
+  "heldOptionsPerArm": 3,
+  "qualifyingPerArm": 0,
+  "exactShadowOrdinaryFields": 140,
+  "stats": {
+    "aster": {
+      "offers": 7,
+      "counts": {
+        "no-supported-local-inquiry": 7
+      },
+      "options": 0,
+      "held": 0,
+      "contact": 0,
+      "evaluations": {}
+    },
+    "mira": {
+      "offers": 21,
+      "counts": {
+        "no-supported-local-inquiry": 21
+      },
+      "options": 3,
+      "held": 3,
+      "contact": 0,
+      "evaluations": {
+        "no-own-held-relevant-effect": 3
+      }
+    }
+  }
+}

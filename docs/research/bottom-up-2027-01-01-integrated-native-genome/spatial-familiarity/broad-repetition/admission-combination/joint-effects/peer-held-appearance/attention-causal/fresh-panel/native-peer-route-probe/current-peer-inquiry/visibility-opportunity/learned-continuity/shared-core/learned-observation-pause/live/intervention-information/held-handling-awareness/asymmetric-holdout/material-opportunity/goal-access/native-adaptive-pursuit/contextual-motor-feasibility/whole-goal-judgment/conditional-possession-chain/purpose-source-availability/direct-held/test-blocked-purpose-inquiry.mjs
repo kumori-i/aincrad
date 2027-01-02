@@ -1,0 +1,18 @@
+import a from 'node:assert/strict';import {blockedPurposeInquiry} from './blocked-purpose-inquiry.mjs';
+const S={actor:'a',session:'s',epoch:0,scene:'v'},knownResult={reason:'no-supported-alternative-method',authority:false,actualNeeds:['energy']},novel={kind:'contact',target:'new',action:{type:'pull',targetId:'new'},observed:true,held:false,cue:'c',detail:'d',untried:true},held={kind:'held',target:'piece',action:{type:'sample',targetId:'piece'},observed:true,held:true};
+const source={...S,source:'old',sourceCue:'c',detail:'d',motor:'pull',event:'1',output:'oldpiece',outputCue:'v',completedAt:5,paid:2};
+const b=(i,x={})=>({...S,sourceTarget:'old',sourceCue:'c',firstMotor:'pull',secondMotor:'sample',firstEvent:1,outputTarget:'oldpiece',outputCue:'v',recognizedAt:10+i,recognitionEvent:i,ingestionId:'i'+i,effect:'sustained',pain:'none',energy:'easing',...x});
+const sample={...S,target:held.target,actionId:2,ingestionId:'i3',recognizedAt:13,effect:'sustained',pain:'none',energy:'easing'};
+const args={at:30,knownResult,inquiries:[novel,held],bodyEvidence:[b(3),b(4)],sourceEvidence:[source],sampleEvidence:[sample]},read=(p={})=>blockedPurposeInquiry(S,{...args,...p});
+a.equal(read().index,1);a.equal(read().authority,false);a.equal(read({sampleEvidence:[]}).index,0);a.equal(read({sampleEvidence:[],sourceEvidence:[{...source,detail:'x'}]}).reason,'no-supported-local-inquiry');a.equal(read({sampleEvidence:[],sourceEvidence:[{...source,actor:'peer'}]}).reason,'no-supported-local-inquiry');a.equal(read({sampleEvidence:[],sourceEvidence:[{...source,completedAt:31}]}).reason,'no-supported-local-inquiry');
+a.equal(read({sampleEvidence:[],bodyEvidence:[b(3)]}).reason,'no-supported-local-inquiry');a.equal(read({sampleEvidence:[],bodyEvidence:[b(3),b(4,{ingestionId:'i3'})]}).reason,'no-supported-local-inquiry');a.equal(read({sampleEvidence:[],bodyEvidence:[b(3),b(4,{outputCue:'different'})]}).reason,'no-supported-local-inquiry');
+a.equal(read({sampleEvidence:[],bodyEvidence:[b(3),b(4),b(5,{pain:'aching'})]}).reason,'no-supported-local-inquiry');a.equal(read({sampleEvidence:[],sourceEvidence:[source,{...source,source:'other',event:'5',outputCue:'conflicting'}]}).reason,'no-supported-local-inquiry');
+a.equal(read({sampleEvidence:[{...sample,recognizedAt:31}]}).index,0);a.equal(read({sampleEvidence:[sample,{...sample,pain:'hurting'}]}).index,0);a.equal(read({knownResult:{...knownResult,reason:'eligible-learned-purpose-reassessment'}}).reason,'preserve-known-or-unsupported-purpose');
+a.equal(read({inquiries:[{...novel,untried:false}],sampleEvidence:[]}).reason,'no-supported-local-inquiry');a.equal(read({inquiries:[{...novel,detail:null}],sampleEvidence:[]}).reason,'no-supported-local-inquiry');
+a.equal(read({inquiries:[{...held,held:false}]}).reason,'no-supported-local-inquiry');a.equal(read({sampleEvidence:[{...sample,actor:'other'}],bodyEvidence:[]}).reason,'no-supported-local-inquiry');
+const unknown={reason:'base-purpose-not-authenticated',authority:false,signal:{events:[1,2,3]}};
+a.equal(read({knownResult:unknown,currentNeeds:['energy']}).index,1);a.equal(read({knownResult:unknown,currentNeeds:['energy']}).directOnly,true);
+a.equal(read({knownResult:unknown,currentNeeds:['energy'],sampleEvidence:[]}).reason,'no-supported-local-inquiry');
+a.equal(read({knownResult:{...unknown,signal:{events:[1]}},currentNeeds:['energy']}).reason,'preserve-known-or-unsupported-purpose');
+a.equal(read({knownResult:unknown,currentNeeds:['hunger']}).reason,'no-supported-local-inquiry');
+console.log('23 body-directed inquiry, same-detail physical proof, held state, uncertainty and priority guards passed');

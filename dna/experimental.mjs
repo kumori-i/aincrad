@@ -163,3 +163,5 @@ export {createPrivateOutputStateMemory,OUTPUT_STATE_RULES} from './experimental/
 export {conditionalPossessionPlans,proposeConditionalPossessionGoal,POSSESSION_PLAN_RULES} from './experimental/conditional-possession-plans.mjs';
 export {createPrivatePossessionIntent,POSSESSION_INTENT_RULES} from './experimental/private-possession-intent.mjs';
 export {observedNovelOutputInquiry,OBSERVED_NOVEL_OUTPUT_RULES} from './experimental/observed-novel-output-inquiry.mjs';
+export {ownHeldPurposeRelief,HELD_PURPOSE_RULES} from './experimental/own-held-purpose-relief.mjs';
+export {createOwnResourceAvailability,RESOURCE_AVAILABILITY_RULES} from './experimental/own-resource-availability.mjs';

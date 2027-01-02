@@ -448,7 +448,8 @@
       "status": "experimental-opt-in",
       "implementation": [
         "dna/experimental/body-relevance.mjs",
-        "docs/research/bottom-up-2026-12-31-body-relevance/body-relevance-opportunity.mjs"
+        "docs/research/bottom-up-2026-12-31-body-relevance/body-relevance-opportunity.mjs",
+        "dna/experimental/own-held-purpose-relief.mjs"
       ],
       "requires": [
         "body",
@@ -458,11 +459,18 @@
         "development"
       ],
       "capabilities": [
-        "body-relevant-choice"
+        "body-relevant-choice",
+        "private-held-purpose-relief"
       ],
       "entry": "dna/experimental/body-relevance.mjs",
       "factory": "appraiseBodyPaths",
-      "scope": "Authored appraisal of individually learned conditional relief for current needs; demonstrated earlier sampling and recognized relief in one matched native continuation, not globally beneficial acquisition or learned appraisal itself."
+      "scope": "Authored appraisal of individually learned conditional relief for current needs; demonstrated earlier sampling and recognized relief in one matched native continuation, not globally beneficial acquisition or learned appraisal itself.",
+      "heldPurposeEntrypoint": "ownHeldPurposeRelief",
+      "heldPurposeParameters": {
+        "minimumAccessFailures": 3,
+        "maximumOptions": 64
+      },
+      "heldPurposeScope": "Existing held identity and actual earlier own bodily consequence relevant to present need, after independently attested repeated paid access failure. Opaque action vocabulary, no task reward or action authority."
     },
     {
       "id": "conditional-body-intention",
@@ -1660,7 +1668,7 @@
       "parameters": {
         "recentLimit": 8,
         "maximumReceiptGap": 8,
-        "epsilon": 1e-9
+        "epsilon": 1e-09
       },
       "capabilities": [
         "own-ambient-persistence"
@@ -2163,6 +2171,28 @@
         "maxOptions": 64
       },
       "observedNovelOutputScope": "Earlier observer-local appearance expectation not already supported by own material association; own prior paid physical competence, current native menu and safety; no body value, motor copying or default authority."
+    },
+    {
+      "id": "own-resource-availability",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-resource-availability.mjs"
+      ],
+      "factory": "createOwnResourceAvailability",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 128
+      },
+      "capabilities": [
+        "private-exact-resource-availability"
+      ],
+      "scope": "Private same-identity physically witnessed completed consumption separate from learned effect or skill; actual newer own sight reopens availability. Bounded per individual/epoch/scene, no default action authority or saved memory change."
     }
   ],
   "experimentalRuntime": {

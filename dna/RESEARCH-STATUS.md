@@ -1334,3 +1334,60 @@ checks. Both enhanced and strict memories/forecasts identical.
 30 known and30 new fresh earlier900s ordinary streams matched.
 Do not introduce unsupported new genome modules:82 existing modules,
 141 capabilities, five ports; optional hosts in research only.
+
+### Jan2 10:29–10:34 UTC: purpose choice and exact resource availability
+Four unchanged rich native 1800s habitats: 414 learned approaches,
+147 safe repeated access-loss projections, 65 other learned
+source candidates (2 local), zero fully supported different
+same-purpose alternatives. 60 original full-chain proofs
+insufficient,87 no supported alternative. Existing same-first-
+step stall diagnostic adds no earlier safe gate. In 74266 all16
+otherwise body-supported projected alternatives share the same
+initial prerequisite. Preserve nulls, do not add a redundant
+route or source-choice heuristic to the genome.
+
+Separate direct already-held identity evidence permitted one real
+new choice in calibration74265: Aster selected a held material
+whose own prior energy/hunger effect had occurred0.67s earlier,
+instead of repeating a distant unavailable approach. Actual
+sample finished687.60s vs773.28s both ordinary/withheld behavior,
+85.68s earlier; new verified hunger+energy easing886.55s before
+900s horizon, control samples later but no feedback in horizon.
+67 exact prior streams,140 control fields. Generic held-purpose
+read exactly reproduces54 actual direct-only native menus per arm,
+plus earlier shadow. Independent74266 has28 actual projected
+inquiries in each new arm and no viable held option; all140
+ordinary fields exactly unchanged. Keep scope honest.
+
+Discovery of obsolete learned means: actual material832 finished
+consumption267.88s then Aster repeatedly sought SAME identity.
+Four actual rich lives contain348 apparent later consumed-source
+pursuits,~635 movement-paid seconds (sparse sight audit diagnostic
+only). New optional actor-specific availability memory receives
+earlier native last-mouthful proof, not mere absence, and reopens
+on actual newer sight. In 74265 calibration actual first gate
+earlier material825, consumed186.33s; native intended movement
+186.98s. Active retains the learned value but avoids exact
+consumed source, chooses a different native grasp and succeeds.
+Withholding availability memory reproduces all140 ordinary
+fields;116 actual learned stale-source attempts with196.63
+funded movement seconds vs zero actual such attempts active.
+Aster42 vs29 samples,37 vs22 authenticated new energy relief,
+594 vs396 absorbed kcal, final water deficit0.41 vs484.70ml.
+Mira mixed nourishment/effort tradeoffs, no universal efficiency.
+83 genome modules,143 capability records,5 ports.
+Full portable suite and new 14/25 targeted guards passed.
+Independent74266 extended 1800s confirms exact availability
+learning changes the whole life:27 actual obsolete learned
+control attempts vs zero active,140 ordinary fields/66 prior
+streams exact. Aster ends650.37 available kcal vs0, water deficit
+0 vs1515.80ml,80 vs17 later samples and62 vs12 authentic new
+energy relief events. Mira more absorbed and remaining energy
+but worse water deficit/movement cost. No universal survival
+claim; explicit source-identity belief revision, not task-specific
+reward or supplied source. Unit reopening guard passed, no
+fresh native reappearance. Early social perception diagnostic
+413 continuous held disappearance candidates, only125 actual
+finished peer consumptions; 288 other results. Need tentative
+observer evidence and later own confirmation, not private peer
+consumption label.
