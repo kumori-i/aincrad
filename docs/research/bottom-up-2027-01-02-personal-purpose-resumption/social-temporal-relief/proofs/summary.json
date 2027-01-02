@@ -1,0 +1,274 @@
+{
+  "actualVisibleReliefMatches": 101,
+  "actualPoseCorrect": 100,
+  "actualPoseWrong": 0,
+  "unknownGround": 1,
+  "trainedOwnOutwardEvents": 334,
+  "actualPaidVisibleWitnesses": 392,
+  "otherCreatureWitnesses": 118,
+  "perRun": [
+    {
+      "seed": 74275,
+      "rawSha256": "fc6e78723b5bb3e41a74f60fe29add6bd6efd883d42b069ed6a72499de6d5f78",
+      "counts": {
+        "no-cue-supported-visible-source": 14,
+        "tentative-cue-delayed-visible-source": 1,
+        "candidate-with-unresolved-other-sources": 3
+      },
+      "stats": {
+        "old": {
+          "proposals": 0,
+          "identityCorrect": 0,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 0,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 0,
+          "fullCoverageExact": 0,
+          "fullCoverageWrong": 0
+        },
+        "grouped": {
+          "proposals": 0,
+          "identityCorrect": 0,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 0,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 0,
+          "fullCoverageExact": 0,
+          "fullCoverageWrong": 0
+        },
+        "local": {
+          "proposals": 4,
+          "identityCorrect": 4,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 4,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 4,
+          "fullCoverageExact": 4,
+          "fullCoverageWrong": 0
+        },
+        "strict": {
+          "proposals": 1,
+          "identityCorrect": 1,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 1,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 1,
+          "fullCoverageExact": 1,
+          "fullCoverageWrong": 0
+        }
+      },
+      "actualVisibleReliefMatches": 18,
+      "actualPoseCorrect": 18,
+      "unknownGround": 0
+    },
+    {
+      "seed": 74279,
+      "rawSha256": "0547f7fc7a81dd34773c1dc6b09272263a56b522a18ec87cdd1ced588b67b06c",
+      "counts": {
+        "no-cue-supported-visible-source": 24,
+        "candidate-with-unresolved-other-sources": 3,
+        "tentative-cue-delayed-visible-source": 1
+      },
+      "stats": {
+        "old": {
+          "proposals": 6,
+          "identityCorrect": 2,
+          "identityWrong": 4,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 1,
+          "identityCorrectWithoutExactReceipt": 1,
+          "fullSampledCoverage": 5,
+          "fullCoverageExact": 0,
+          "fullCoverageWrong": 4
+        },
+        "grouped": {
+          "proposals": 6,
+          "identityCorrect": 2,
+          "identityWrong": 4,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 1,
+          "identityCorrectWithoutExactReceipt": 1,
+          "fullSampledCoverage": 5,
+          "fullCoverageExact": 0,
+          "fullCoverageWrong": 4
+        },
+        "local": {
+          "proposals": 4,
+          "identityCorrect": 4,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 4,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 4,
+          "fullCoverageExact": 4,
+          "fullCoverageWrong": 0
+        },
+        "strict": {
+          "proposals": 1,
+          "identityCorrect": 1,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 1,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 1,
+          "fullCoverageExact": 1,
+          "fullCoverageWrong": 0
+        }
+      },
+      "actualVisibleReliefMatches": 28,
+      "actualPoseCorrect": 27,
+      "unknownGround": 1
+    },
+    {
+      "seed": 74280,
+      "rawSha256": "6a3db14741f162e2ee7ab9900dd120bd1d0c6ebd0270e0e5fd96c9391996bdde",
+      "counts": {
+        "no-cue-supported-visible-source": 8,
+        "tentative-cue-delayed-visible-source": 4,
+        "candidate-with-unresolved-other-sources": 3,
+        "ambiguous-visible-targets": 40
+      },
+      "stats": {
+        "old": {
+          "proposals": 3,
+          "identityCorrect": 3,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 3,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 3,
+          "fullCoverageExact": 3,
+          "fullCoverageWrong": 0
+        },
+        "grouped": {
+          "proposals": 3,
+          "identityCorrect": 3,
+          "identityWrong": 0,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 3,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 3,
+          "fullCoverageExact": 3,
+          "fullCoverageWrong": 0
+        },
+        "local": {
+          "proposals": 7,
+          "identityCorrect": 5,
+          "identityWrong": 2,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 5,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 5,
+          "fullCoverageExact": 5,
+          "fullCoverageWrong": 0
+        },
+        "strict": {
+          "proposals": 4,
+          "identityCorrect": 2,
+          "identityWrong": 2,
+          "unknownGround": 0,
+          "exactVisibleReceipt": 2,
+          "identityCorrectWithoutExactReceipt": 0,
+          "fullSampledCoverage": 2,
+          "fullCoverageExact": 2,
+          "fullCoverageWrong": 0
+        }
+      },
+      "actualVisibleReliefMatches": 55,
+      "actualPoseCorrect": 55,
+      "unknownGround": 0
+    }
+  ],
+  "sourceTotals": {
+    "old": {
+      "proposals": 9,
+      "identityCorrect": 5,
+      "identityWrong": 4,
+      "unknownGround": 0,
+      "exactVisibleReceipt": 4,
+      "identityCorrectWithoutExactReceipt": 1,
+      "fullSampledCoverage": 8,
+      "fullCoverageExact": 3,
+      "fullCoverageWrong": 4
+    },
+    "grouped": {
+      "proposals": 9,
+      "identityCorrect": 5,
+      "identityWrong": 4,
+      "unknownGround": 0,
+      "exactVisibleReceipt": 4,
+      "identityCorrectWithoutExactReceipt": 1,
+      "fullSampledCoverage": 8,
+      "fullCoverageExact": 3,
+      "fullCoverageWrong": 4
+    },
+    "local": {
+      "proposals": 15,
+      "identityCorrect": 13,
+      "identityWrong": 2,
+      "unknownGround": 0,
+      "exactVisibleReceipt": 13,
+      "identityCorrectWithoutExactReceipt": 0,
+      "fullSampledCoverage": 13,
+      "fullCoverageExact": 13,
+      "fullCoverageWrong": 0
+    },
+    "strict": {
+      "proposals": 6,
+      "identityCorrect": 4,
+      "identityWrong": 2,
+      "unknownGround": 0,
+      "exactVisibleReceipt": 4,
+      "identityCorrectWithoutExactReceipt": 0,
+      "fullSampledCoverage": 4,
+      "fullCoverageExact": 4,
+      "fullCoverageWrong": 0
+    }
+  },
+  "durableTotals": {
+    "learned": 4,
+    "recalls": 561,
+    "over180": 464,
+    "over180Reach": 120,
+    "over180NewReach": 5,
+    "over180NewOffered": 3
+  },
+  "firstReach": [
+    {
+      "seed": 74275,
+      "actor": "aster",
+      "priorHypothesisAt": 395.9999999999685,
+      "firstReachElapsed": 297.08333333306314,
+      "laterNewOutputIdentities": 4,
+      "laterAfter180NewOutputIdentities": 3
+    },
+    {
+      "seed": 74279,
+      "actor": "mira",
+      "priorHypothesisAt": 663.749999999725,
+      "firstReachElapsed": 0.14999999999986358,
+      "laterNewOutputIdentities": 0,
+      "laterAfter180NewOutputIdentities": 0
+    },
+    {
+      "seed": 74280,
+      "actor": "mira",
+      "priorHypothesisAt": 254.00000000009427,
+      "firstReachElapsed": 65.89999999994345,
+      "laterNewOutputIdentities": 11,
+      "laterAfter180NewOutputIdentities": 11
+    },
+    {
+      "seed": 74280,
+      "actor": "aster",
+      "priorHypothesisAt": 334.50000000002444,
+      "firstReachElapsed": 247.5999999997748,
+      "laterNewOutputIdentities": 8,
+      "laterAfter180NewOutputIdentities": 7
+    }
+  ]
+}

@@ -171,3 +171,30 @@ both.22 exact initial evidence streams;173 exact earlier full withheld
 native/timing fields except random UUID;2,253 independent care offer
 checks over59 offers each, final stricter guards exact. One real learned
 decision difference, not a generalized waiting or survival improvement.
+
+## Social consequence source and durable semantic association
+Cue-specific own prior first outward relief timing improves over the
+previous broad estimate: 13/15 candidate sources verified against the
+exact visible paid causal receipt across three histories, two wrong
+when sampled peer visibility interrupted. Existing broad4 exact/9,
+4 wrong identities and1 identity-only; strict no other unresolved
+source plus complete sampled visibility4/4 exact (3 on earlier fresh
+ecological lives). 101 actual tentative visible relief poses,100 category
+correct. Read-only, numeric outward pose, not subjective emotion or
+private peer result. Live native social timing module 74275:638 exact
+checks,74 witnessed physical events,74 own outward feedback waves,18
+queries,1 strict complete visibility hypothesis; all173 prior fields
+exact except four added logs and validated UUID. New durable private
+hypothesis archive replays4 hypotheses across later menus,464 cue-target
+recalls after180s,120 within reach,5 older previously unattempted
+near identities/menu opportunities and3 actual offered information
+choices for one new calibration object. Two first reach delays
+247.6/297.08s. This separates durable semantic hypothesis from an
+expired active intention; no claim of causation or material value.
+Matched actual older inquiry test underway.
+
+Independent temporal-care shadow 74281/82 (1800s), 66/127 real nonurgent
+offers, zero/one eligible respectively. First fresh eligible care gate
+74282 at1693.833s. All3,681 independent care offer checks passed,
+no active behavior in shadow. Matched same horizon actual timing-care
+pair underway; no fresh causal claim yet.

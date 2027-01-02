@@ -1,0 +1,21 @@
+const archivedReliefArm=process.env.ARCHIVED_RELIEF_ARM||'shadow';a.ok(['shadow','active','memory-withheld'].includes(archivedReliefArm));
+const hypothesisArchiveRecords=[],archivedReliefOffers=[],archivedReliefDecisions=[];let archivedReliefUsed=false,archivedReliefPending=null;
+function hypothesisArchive(sx){const model=genome.get(sx.actor)?.lifetime?.hypothesisArchive?.get(sx);a.ok(model);return model;}
+function retainReliefHypothesis(sx,q,qualified,t){
+ if(qualified?.reason!=='tentative-continuous-visible-source')return;
+ const c=qualified.candidate,w=c.witnesses[0],e={...sx,identity:'observed-relief:'+t+':'+q.peer,kind:'visible-relief-source',source:c.target,cue:w.cue,peer:q.peer,at:q.at,possible:c.possibleAxes,tentative:true,guaranteed:false,provenance:qualified.reason},m=hypothesisArchive(sx);
+ let accepted;hypothesisPermit={scope:sx,raw:e};try{accepted=m.receive(e)}finally{hypothesisPermit=null;}
+ a.equal(accepted.reason,'retained-private-hypothesis');hypothesisArchiveRecords.push({t,actor:sx.actor,scope:sx,e,accepted});
+}
+function archivedReliefInquiry(n,cs,sequence,freeHand){
+ if(archivedReliefUsed||resumePending||personalPending||proposal||agencyPending||capacityPending||preparedPending||detailPending||socialResourcePending||socialAccessPending||capacityOffers.some(x=>x.actor===n.id))return undefined;
+ const sc=scope.get(n.id);if(!sc||sc.epoch!==n.epoch)return undefined;const v=view(n),sx={...sc,scene:v.scene},m=hypothesisArchive(sx);if(!m.inspect().length)return undefined;
+ const body=bodySignals(n),args={...sx,at:n.elapsed,view:v,choices:cs,sequence,freeHand,bodySafe:bodyAllows(body,n.lifecycle),protectedRank:false,currentNeeds:relevantNeeds(body),informationMotor:'inspect_object',reach:DISCOVERY_RULES.reach,priorTargets:[...new Set(decisions.filter(x=>x.actor===n.id&&x.epoch===sx.epoch&&x.t<tick&&x.action?.targetId).map(x=>x.action.targetId))]};
+ const result=appraiseArchivedReliefInquiry(sx,args,m);let selected=0,prospective=false,withheld=null;
+ if(result.reason==='eligible-archived-relief-inquiry'){
+  console.error('NATURAL-ARCHIVED-RELIEF',n.id,n.elapsed,JSON.stringify(result.base),JSON.stringify(result.choice),archivedReliefArm);
+  if(archivedReliefArm!=='shadow'){archivedReliefUsed=true;prospective=true;if(archivedReliefArm==='active')selected=result.index;else{const blank=createPrivateHypothesisArchive(sx,()=>null);withheld=appraiseArchivedReliefInquiry(sx,args,blank);blank.close();}}
+ }
+ const e={t:tick,actor:n.id,scope:sx,args,result,selected,prospective,withheld};archivedReliefOffers.push(e);if(prospective)archivedReliefPending=e;
+ return selected||undefined;
+}

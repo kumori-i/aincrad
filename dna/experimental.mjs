@@ -184,3 +184,8 @@ export {createPrivatePersonalPurpose} from './experimental/private-personal-purp
 export {createOwnDelayedEffectMemory,DELAYED_EFFECT_RULES} from './experimental/own-delayed-effect.mjs';
 export {createDelayedEffectModule} from './experimental/own-delayed-effect-assembly.mjs';
 export {appraiseTemporalCare} from './experimental/temporal-care-alternative.mjs';
+export {appraiseVisibleDelayedRelief,VISIBLE_DELAYED_RELIEF_RULES} from './experimental/visible-delayed-relief.mjs';
+export {visibleReliefWindow,qualifyVisibleReliefContinuity} from './experimental/visible-relief-continuity.mjs';
+export {createPrivateHypothesisArchive,HYPOTHESIS_ARCHIVE_RULES} from './experimental/private-hypothesis-archive.mjs';
+export {createHypothesisArchiveModule} from './experimental/private-hypothesis-assembly.mjs';
+export {appraiseArchivedReliefInquiry,ARCHIVED_RELIEF_INQUIRY_RULES} from './experimental/archived-relief-inquiry.mjs';

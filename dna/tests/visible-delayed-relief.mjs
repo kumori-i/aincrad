@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';
+import {appraiseVisibleDelayedRelief} from '../experimental/visible-delayed-relief.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'z'},f={supported:true,earliest:10,latest:15,median:12},time={query:q=>({authority:false,guaranteed:false,coarse:q.cue==='known'?f:{supported:false},broad:f})},w=(target='x',at=88,cue='known',identity='1',other={})=>({...s,target,at,cue,identity,motor:'sample',peer:'b',...other}),q={...s,at:100,peer:'b',pose:{reason:'tentative-own-pose-match',category:'bodilyRelief',guaranteed:false},channels:['energy'],sensorUncertainty:.25,witnesses:[w()]};
+let z=appraiseVisibleDelayedRelief(s,q,time);a.equal(z.reason,'tentative-cue-delayed-visible-source');a.equal(z.candidate.target,'x');a.equal(z.authority,false);
+z=appraiseVisibleDelayedRelief(s,{...q,witnesses:[w(),w('x',89,'known','2')]},time);a.equal(z.reason,'tentative-cue-delayed-visible-source');a.equal(z.candidate.witnesses.length,2);
+a.equal(appraiseVisibleDelayedRelief(s,{...q,witnesses:[w(),w('y',89,'known','2')]},time).reason,'ambiguous-visible-targets');
+a.equal(appraiseVisibleDelayedRelief(s,{...q,witnesses:[w(),w('y',89,'unknown','2')]},time).reason,'candidate-with-unresolved-other-sources');
+for(const other of [{witnesses:[w('x',80)]},{witnesses:[w('x',101)]},{witnesses:[w('x',88,'unknown')]},{witnesses:[w('x',88,'known','1',{actor:'b'})]},{witnesses:[w('x',88,'known','1',{peer:'c'})]}])a.equal(appraiseVisibleDelayedRelief(s,{...q,...other},time).reason,'no-cue-supported-visible-source');
+a.equal(appraiseVisibleDelayedRelief(s,{...q,witnesses:[w(),w()]},time).reason,'duplicate-witness');
+a.equal(appraiseVisibleDelayedRelief(s,{...q,pose:{reason:'tentative-own-pose-match',category:'bodilyConcern',guaranteed:false}},time).reason,'invalid-visible-relief-context');
+a.equal(appraiseVisibleDelayedRelief(s,{...q,sensorUncertainty:99},time).reason,'invalid-visible-relief-context');
+console.log('Visible delayed relief: scoped witness, learned cue timing, identity ambiguity, unresolved alternative and visible-pose guards passed.');

@@ -1597,3 +1597,25 @@ Independent temporal-care holdout prepared: static seeds74281/74282
 personal-purpose-resumption/delay-live/assembly/temporal-care/fresh/.
 No fresh outcomes yet. Next run both ordinary 1800s shadows, matched
 active/withheld only for actual eligible optional gate.
+
+### Jan 2: cue-specific socially inferred outward relief, durable memory
+Three prior distinct actual native lives:101 visible relief pose matches,
+100 category correct. Old broad delay9 unique source-event guesses4
+exact,4 wrong,1 correct identity-only. Private own first outward
+consequence timing by visible cue15 unique source candidates13 exact
+witness,2 wrong both interrupted sampled peer visibility. Strict no
+unresolved alternate and complete sampled visibility4/4 exact (3 fresh);
+13/13 local full coverage exact. Observer-only numeric posture, no
+subjective emotion or peer-private feedback in learning. Actual live
+74275 638 exact checks,74 own outward feedback waves,74 actual visible
+consumption witnesses,18 relief queries,one strict complete sampled
+visibility source hypothesis.173 prior native/timing fields exact
+except4 added social logs and validated final UUID. No action change.
+Durable hypothesis archive private lifetime scene:4 qualified hypotheses
+from actual streams,561 recall opportunities (cue-target/menu not
+independent episodes),464 older180s,120 older within reach,5 older novel
+reachable menu opportunities,3 native offered comparable information
+actions all one new calibration target. Two first reach only247.6/297.08s
+later. Actual older native inquiry matched trial underway. Independent
+temporal-care shadows74281/82 completed, 66/127 care offers, zero/one
+prospective gates, first fresh Aster1693.833s. Matched fresh pair underway.

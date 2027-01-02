@@ -1473,7 +1473,9 @@
       "entry": "dna/experimental.mjs",
       "implementation": [
         "dna/experimental/own-pose-contrast.mjs",
-        "dna/experimental/expression-pose.mjs"
+        "dna/experimental/expression-pose.mjs",
+        "dna/experimental/visible-delayed-relief.mjs",
+        "dna/experimental/visible-relief-continuity.mjs"
       ],
       "factory": "createOwnPoseContrast",
       "requires": [
@@ -1490,8 +1492,16 @@
         "minContrast": 2
       },
       "capabilities": [
-        "own-pose-contrast"
-      ]
+        "own-pose-contrast",
+        "visible-delayed-relief-source"
+      ],
+      "delayedSourceEntrypoint": "appraiseVisibleDelayedRelief",
+      "continuityEntrypoint": "qualifyVisibleReliefContinuity",
+      "delayedSourceParameters": {
+        "maxWitnesses": 64,
+        "maxChannels": 16,
+        "maxSensorUncertainty": 2
+      }
     },
     {
       "id": "prepared-inquiry-goal",
@@ -2401,6 +2411,39 @@
       "scope": "Private firsthand attested physical episode, multiple independently recognized later sensory waves; prior distinct experiences predict empirical delay for relevant observed dimensions. No prescribed biological duration, action label, or dispatch.",
       "assemblyFactory": "createDelayedEffectModule",
       "temporalCareEntrypoint": "appraiseTemporalCare"
+    },
+    {
+      "id": "private-hypothesis-archive",
+      "name": "Durable private tentative semantic associations",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/private-hypothesis-archive.mjs",
+        "dna/experimental/private-hypothesis-assembly.mjs",
+        "dna/experimental/archived-relief-inquiry.mjs"
+      ],
+      "factory": "createPrivateHypothesisArchive",
+      "requires": [
+        "senses",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "limit": 128,
+        "maxKinds": 16
+      },
+      "capabilities": [
+        "private-hypothesis-archive",
+        "archived-relief-inquiry"
+      ],
+      "assemblyFactory": "createHypothesisArchiveModule",
+      "inquiryEntrypoint": "appraiseArchivedReliefInquiry",
+      "inquiryParameters": {
+        "minimumOldSeconds": 180,
+        "maximumScoreGap": 1.5,
+        "maxOptions": 64
+      },
+      "scope": "Observer-only attested tentative semantic associations, bounded per individual lifetime/scene, no presumed current existence or own effect; current visible recall and opt-in optional information choice."
     }
   ],
   "experimentalRuntime": {

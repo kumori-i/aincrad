@@ -1,3 +1,5 @@
+import {HYPOTHESIS_ARCHIVE_RULES,ARCHIVED_RELIEF_INQUIRY_RULES} from '../experimental.mjs';
+import {VISIBLE_DELAYED_RELIEF_RULES} from '../experimental.mjs';
 import {DELAYED_EFFECT_RULES} from '../experimental.mjs';
 import {OPPORTUNITY_INTENTION_RULES} from '../experimental.mjs';
 import {OBSERVED_CUSTODY_APPROACH_RULES} from '../experimental.mjs';
@@ -32,6 +34,8 @@ for(const m of g.modules){
  if(m.entry){assert(paths(m.entry));const e=await import(new URL('../../'+m.entry,import.meta.url));assert.equal(typeof e[m.factory],'function');}
 }
 const byId=id=>g.modules.find(m=>m.id===id);
+assert.deepEqual(byId('private-hypothesis-archive').parameters,HYPOTHESIS_ARCHIVE_RULES);
+assert.deepEqual(byId('private-hypothesis-archive').inquiryParameters,ARCHIVED_RELIEF_INQUIRY_RULES);
 assert.deepEqual(byId('own-delayed-bodily-effect').parameters,DELAYED_EFFECT_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-delayed-bodily-effect').assemblyFactory],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-delayed-bodily-effect').temporalCareEntrypoint],'function');
@@ -76,6 +80,8 @@ assert.deepEqual(byId('compose-prerequisite').parameters,STATE_PREREQUISITE_RULE
 assert.deepEqual(byId('own-output-continuity').parameters,OUTPUT_CONTINUITY_RULES);
 assert.deepEqual(byId('learned-output-goal').parameters,LEARNED_OUTPUT_GOAL_RULES);
 assert.deepEqual(byId('own-pose-contrast').parameters,OWN_POSE_CONTRAST_RULES);
+assert.deepEqual(byId('own-pose-contrast').delayedSourceParameters,VISIBLE_DELAYED_RELIEF_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-pose-contrast').delayedSourceEntrypoint],'function');
 assert.deepEqual(byId('prepared-inquiry-goal').parameters,PREPARED_INQUIRY_RULES);
 assert.deepEqual(byId('peer-visible-no-change-memory').parameters,VISIBLE_NO_CHANGE_RULES);
 assert.deepEqual(byId('consolidating-own-body-associations').parameters,BODY_CHAIN_ARCHIVE_RULES);

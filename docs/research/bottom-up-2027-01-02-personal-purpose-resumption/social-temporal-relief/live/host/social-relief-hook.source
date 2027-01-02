@@ -1,0 +1,27 @@
+const socialReliefWitnesses=[],socialReliefTraining=[],socialReliefOffers=[],socialReliefSkipped=[],socialReliefWaiting=[],socialReliefPerScope=new Map();
+const reliefKey=s=>JSON.stringify([s.actor,s.session,s.epoch,s.scene]);
+function socialReliefPort(sx){const model=genome.get(sx.actor)?.lifetime?.socialReliefTiming?.get(sx);a.ok(model);return model;}
+function socialReliefWitness(sx,w,identity){
+ const x={...sx,identity:'witness:'+identity,peer:w.peer,target:w.sourceTarget,cue:w.sourceCue,motor:'sample',at:w.at},k=reliefKey(sx),rs=socialReliefPerScope.get(k)??[];
+ rs.push(x);if(rs.length>64)rs.shift();socialReliefPerScope.set(k,rs);socialReliefWitnesses.push({t:tick,scope:sx,witness:x});
+}
+function advanceSocialRelief(){
+ while(socialReliefWaiting.length&&socialReliefWaiting[0].t<tick){
+  const {t,e}=socialReliefWaiting.shift(),sx={actor:e.actor,session:e.session,epoch:e.epoch,scene:e.scene},sc=scope.get(e.actor),training=delayTraining.find(x=>x.t<=t&&x.actor===e.actor&&x.scope.session===e.session&&x.scope.epoch===e.epoch&&x.scope.scene===e.scene&&x.e.record.recognitionEvent===e.proof.recognitionEvent&&x.e.record.ingestionId===e.proof.ingestion&&x.e.record.recognizedAt===e.at);
+  if(!training||sc?.session!==sx.session||sc.epoch!==sx.epoch){socialReliefSkipped.push({t:tick,originalTick:t,scope:sx,identity:e.event,reason:'no-attested-own-outward-body-chain'});continue;}
+  const p=socialReliefPort(sx);let accepted;socialReliefPermit={scope:sx,raw:training.e};try{accepted=p.receive(training.e)}finally{socialReliefPermit=null};
+  a.ok(accepted);socialReliefTraining.push({t:tick,originalTick:t,scope:sx,e:training.e,accepted,appraisalIdentity:e.event});
+ }
+}
+function socialReliefInference(f,x){
+ if(x.result.reason!=='tentative-own-pose-match'||x.result.category!=='bodilyRelief')return;
+ const sc=scope.get(f.actor);if(!sc||sc.epoch!==f.epoch)return;const sx={...sc,scene:f.scene},q={...sx,at:f.at,peer:x.peer,pose:x.result,channels:['hunger','thirst','energy'],sensorUncertainty:.25+1/60,witnesses:structuredClone(socialReliefPerScope.get(reliefKey(sx))??[])},model=socialReliefPort(sx),result=appraiseVisibleDelayedRelief(sx,q,model);
+ const window=visibleReliefWindow(q,result);let coverage=null,qualified=null;
+ if(window){
+  const first=Math.ceil(window.from*60/15-1e-8)*15,last=Math.floor(window.to*60/15+1e-8)*15,history=new Map(frames.filter(r=>r.actor===f.actor&&r.t>=first&&r.t<=last).map(r=>[r.t,r]));let expected=0,visibleCount=0;
+  for(let tt=first;tt<=last;tt+=15){expected++;const z=history.get(tt);if(z?.awake&&z.peer?.id===x.peer&&z.scene===f.scene&&z.epoch===f.epoch)visibleCount++;}
+  coverage={...sx,peer:x.peer,at:f.at,...window,expected,visible:visibleCount,complete:expected>0&&first>=15&&visibleCount===expected};
+  qualified=qualifyVisibleReliefContinuity(sx,q,result,coverage,(_,r)=>r===coverage?r:null);
+ }
+ socialReliefOffers.push({t:f.t,actor:f.actor,scope:sx,q,result,coverage,qualified});
+}
