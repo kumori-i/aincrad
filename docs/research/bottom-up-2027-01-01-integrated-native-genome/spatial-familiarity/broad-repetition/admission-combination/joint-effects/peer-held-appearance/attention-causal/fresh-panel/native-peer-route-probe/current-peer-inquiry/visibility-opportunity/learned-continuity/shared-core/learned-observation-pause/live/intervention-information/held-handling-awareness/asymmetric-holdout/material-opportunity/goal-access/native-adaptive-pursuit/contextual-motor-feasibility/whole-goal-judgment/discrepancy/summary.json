@@ -1,0 +1,2375 @@
+{
+  "sites": [
+    {
+      "seed": 74247,
+      "checks": 2797,
+      "fields": 127,
+      "attested": 123,
+      "windowCount": 240,
+      "signals": [
+        {
+          "actor": "aster",
+          "event": 391,
+          "index": 1,
+          "at": 466.0166666665715,
+          "startedAt": 462.2666666665749,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 2.472375365003995,
+            "actual": -1.330539703139209,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.9624017564151
+          },
+          "expectedContext": {
+            "n": 12,
+            "events": 12,
+            "targets": 11,
+            "supported": true,
+            "means": {
+              "rate": 2.472375365003992,
+              "propulsionRate": 6.3697597593102815,
+              "usefulYield": 0.04611380602343912,
+              "completionFraction": 0.10656891195641738
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              }
+            ],
+            "negativeNet": 8,
+            "paid": 23.566666666666748
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5037.138360923803,
+              "y": 6398.859628421853
+            },
+            "target": {
+              "x": -5120,
+              "y": 6400
+            },
+            "at": 463.0333333332409
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "understanding",
+          "knownGoal": null,
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.250000000000135,
+          "remainingWholeActionPaid": 8.25000000000017,
+          "actualFinalSegmentNet": 2.501154341092132
+        },
+        {
+          "actor": "aster",
+          "event": 396,
+          "index": 1,
+          "at": 478.3499999998936,
+          "startedAt": 474.9499999998967,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 2.299294554643634,
+            "actual": -1.3178318303612144,
+            "paid": 1.0000000000000013,
+            "propulsion": 31.038152611538838
+          },
+          "expectedContext": {
+            "n": 13,
+            "events": 13,
+            "targets": 11,
+            "supported": true,
+            "means": {
+              "rate": 2.2992945546436308,
+              "propulsionRate": 8.353913348846763,
+              "usefulYield": 0.043098303878306495,
+              "completionFraction": 0.10069298406805977
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              },
+              {
+                "event": 391,
+                "index": 1
+              }
+            ],
+            "negativeNet": 8,
+            "paid": 34.81666666666689
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5038.067803584879,
+              "y": 6397.3099144852
+            },
+            "target": {
+              "x": -5120,
+              "y": 6400
+            },
+            "at": 475.366666666563
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:17",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.600000000000152,
+          "remainingWholeActionPaid": 8.600000000000172,
+          "actualFinalSegmentNet": 1.9068794146556058
+        },
+        {
+          "actor": "aster",
+          "event": 448,
+          "index": 1,
+          "at": 603.683333333113,
+          "startedAt": 600.383333333116,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 6.792784105872118,
+            "actual": -1.3250849292443831,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.977834166484357
+          },
+          "expectedContext": {
+            "n": 28,
+            "events": 26,
+            "targets": 17,
+            "supported": true,
+            "means": {
+              "rate": 6.7927841058721095,
+              "propulsionRate": 12.297075650640807,
+              "usefulYield": 0.11077415938992559,
+              "completionFraction": 0.1219151676851568
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              },
+              {
+                "event": 391,
+                "index": 1
+              },
+              {
+                "event": 396,
+                "index": 0
+              },
+              {
+                "event": 396,
+                "index": 1
+              },
+              {
+                "event": 398,
+                "index": 0
+              },
+              {
+                "event": 398,
+                "index": 1
+              },
+              {
+                "event": 400,
+                "index": 0
+              },
+              {
+                "event": 404,
+                "index": 0
+              },
+              {
+                "event": 406,
+                "index": 0
+              },
+              {
+                "event": 415,
+                "index": 0
+              },
+              {
+                "event": 417,
+                "index": 0
+              },
+              {
+                "event": 421,
+                "index": 0
+              },
+              {
+                "event": 423,
+                "index": 0
+              },
+              {
+                "event": 425,
+                "index": 0
+              },
+              {
+                "event": 435,
+                "index": 0
+              },
+              {
+                "event": 437,
+                "index": 0
+              },
+              {
+                "event": 439,
+                "index": 0
+              }
+            ],
+            "negativeNet": 19,
+            "paid": 60.183333333333714
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -4958.445216226567,
+              "y": 6318.410560745453
+            },
+            "target": {
+              "x": -5040,
+              "y": 6320
+            },
+            "at": 600.6999999997823
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:17",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.700000000000157,
+          "remainingWholeActionPaid": 8.700000000000172,
+          "actualFinalSegmentNet": 1.5780203468117548
+        },
+        {
+          "actor": "aster",
+          "event": 451,
+          "index": 1,
+          "at": 616.4666666664347,
+          "startedAt": 613.0666666664378,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 8.900558774352042,
+            "actual": -1.3155038841991882,
+            "paid": 1.0000000000000013,
+            "propulsion": 31.033379487318403
+          },
+          "expectedContext": {
+            "n": 30,
+            "events": 27,
+            "targets": 17,
+            "supported": true,
+            "means": {
+              "rate": 8.90055877435203,
+              "propulsionRate": 15.798151692633947,
+              "usefulYield": 0.12974588561126923,
+              "completionFraction": 0.14511217478777855
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              },
+              {
+                "event": 391,
+                "index": 1
+              },
+              {
+                "event": 396,
+                "index": 0
+              },
+              {
+                "event": 396,
+                "index": 1
+              },
+              {
+                "event": 398,
+                "index": 0
+              },
+              {
+                "event": 398,
+                "index": 1
+              },
+              {
+                "event": 400,
+                "index": 0
+              },
+              {
+                "event": 404,
+                "index": 0
+              },
+              {
+                "event": 406,
+                "index": 0
+              },
+              {
+                "event": 415,
+                "index": 0
+              },
+              {
+                "event": 417,
+                "index": 0
+              },
+              {
+                "event": 421,
+                "index": 0
+              },
+              {
+                "event": 423,
+                "index": 0
+              },
+              {
+                "event": 425,
+                "index": 0
+              },
+              {
+                "event": 435,
+                "index": 0
+              },
+              {
+                "event": 437,
+                "index": 0
+              },
+              {
+                "event": 439,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 1
+              }
+            ],
+            "negativeNet": 19,
+            "paid": 72.16666666666721
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -4958.10241980426,
+              "y": 6317.3425655086485
+            },
+            "target": {
+              "x": -5040,
+              "y": 6320
+            },
+            "at": 613.483333333104
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:17",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.600000000000152,
+          "remainingWholeActionPaid": 8.600000000000172,
+          "actualFinalSegmentNet": 1.8962744871215165
+        },
+        {
+          "actor": "mira",
+          "event": 463,
+          "index": 0,
+          "at": 653.4333333330677,
+          "startedAt": 650.4333333330704,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 17.879007220547955,
+            "actual": -2.2082182610843972,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.166970985258803
+          },
+          "expectedContext": {
+            "n": 9,
+            "events": 8,
+            "targets": 7,
+            "supported": true,
+            "means": {
+              "rate": 17.87900722054793,
+              "propulsionRate": 29.106730948013674,
+              "usefulYield": 0.36429634077534245,
+              "completionFraction": 0.2079178491865949
+            },
+            "observations": [
+              {
+                "event": 222,
+                "index": 3
+              },
+              {
+                "event": 226,
+                "index": 0
+              },
+              {
+                "event": 233,
+                "index": 0
+              },
+              {
+                "event": 235,
+                "index": 0
+              },
+              {
+                "event": 238,
+                "index": 0
+              },
+              {
+                "event": 399,
+                "index": 2
+              },
+              {
+                "event": 399,
+                "index": 3
+              },
+              {
+                "event": 456,
+                "index": 3
+              },
+              {
+                "event": 459,
+                "index": 0
+              }
+            ],
+            "negativeNet": 4,
+            "paid": 26.50000000000018
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5204.968523621976,
+              "y": 6263.14729191789
+            },
+            "target": {
+              "x": -5200,
+              "y": 6320
+            },
+            "at": 650.4499999997371
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -4800,
+              "y": 5680
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:mira:152",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 9.000000000000172,
+          "remainingWholeActionPaid": 9.000000000000172,
+          "actualFinalSegmentNet": -22.963378143941434
+        },
+        {
+          "actor": "mira",
+          "event": 467,
+          "index": 0,
+          "at": 667.1166666663886,
+          "startedAt": 663.1166666663922,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 15.899745013960315,
+            "actual": 0.46437680444046237,
+            "paid": 1.0000000000000013,
+            "propulsion": 33.32272062021217
+          },
+          "expectedContext": {
+            "n": 10,
+            "events": 9,
+            "targets": 7,
+            "supported": true,
+            "means": {
+              "rate": 15.899745013960294,
+              "propulsionRate": 29.195811156953816,
+              "usefulYield": 0.3214874659684402,
+              "completionFraction": 0.14688842843494238
+            },
+            "observations": [
+              {
+                "event": 222,
+                "index": 3
+              },
+              {
+                "event": 226,
+                "index": 0
+              },
+              {
+                "event": 233,
+                "index": 0
+              },
+              {
+                "event": 235,
+                "index": 0
+              },
+              {
+                "event": 238,
+                "index": 0
+              },
+              {
+                "event": 399,
+                "index": 2
+              },
+              {
+                "event": 399,
+                "index": 3
+              },
+              {
+                "event": 456,
+                "index": 3
+              },
+              {
+                "event": 459,
+                "index": 0
+              },
+              {
+                "event": 463,
+                "index": 0
+              }
+            ],
+            "negativeNet": 5,
+            "paid": 38.500000000000355
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5170.623276079486,
+              "y": 6228.243280019179
+            },
+            "target": {
+              "x": -5200,
+              "y": 6320
+            },
+            "at": 663.1333333330589
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -4800,
+              "y": 5680
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:mira:152",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 4.000000000000005,
+          "remainingSegmentPaid": 8.00000000000017,
+          "remainingWholeActionPaid": 8.00000000000017,
+          "actualFinalSegmentNet": 16.162536417839547
+        },
+        {
+          "actor": "aster",
+          "event": 503,
+          "index": 1,
+          "at": 771.3166666662938,
+          "startedAt": 767.5499999996306,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 10.422449311138706,
+            "actual": -1.3310031701377767,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.953543528072252
+          },
+          "expectedContext": {
+            "n": 41,
+            "events": 36,
+            "targets": 20,
+            "supported": true,
+            "means": {
+              "rate": 10.422449311138692,
+              "propulsionRate": 17.308790314073065,
+              "usefulYield": 0.1569200067172665,
+              "completionFraction": 0.15754402609384857
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              },
+              {
+                "event": 391,
+                "index": 1
+              },
+              {
+                "event": 396,
+                "index": 0
+              },
+              {
+                "event": 396,
+                "index": 1
+              },
+              {
+                "event": 398,
+                "index": 0
+              },
+              {
+                "event": 398,
+                "index": 1
+              },
+              {
+                "event": 400,
+                "index": 0
+              },
+              {
+                "event": 404,
+                "index": 0
+              },
+              {
+                "event": 406,
+                "index": 0
+              },
+              {
+                "event": 415,
+                "index": 0
+              },
+              {
+                "event": 417,
+                "index": 0
+              },
+              {
+                "event": 421,
+                "index": 0
+              },
+              {
+                "event": 423,
+                "index": 0
+              },
+              {
+                "event": 425,
+                "index": 0
+              },
+              {
+                "event": 435,
+                "index": 0
+              },
+              {
+                "event": 437,
+                "index": 0
+              },
+              {
+                "event": 439,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 1
+              },
+              {
+                "event": 451,
+                "index": 0
+              },
+              {
+                "event": 451,
+                "index": 1
+              },
+              {
+                "event": 454,
+                "index": 0
+              },
+              {
+                "event": 454,
+                "index": 1
+              },
+              {
+                "event": 456,
+                "index": 0
+              },
+              {
+                "event": 460,
+                "index": 0
+              },
+              {
+                "event": 462,
+                "index": 0
+              },
+              {
+                "event": 468,
+                "index": 0
+              },
+              {
+                "event": 470,
+                "index": 0
+              },
+              {
+                "event": 472,
+                "index": 0
+              },
+              {
+                "event": 487,
+                "index": 0
+              }
+            ],
+            "negativeNet": 26,
+            "paid": 93.53333333333404
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "damp",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5198.05774392748,
+              "y": 6559.039572090587
+            },
+            "target": {
+              "x": -5280,
+              "y": 6560
+            },
+            "at": 768.3333333329632
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:17",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.233333333333468,
+          "remainingWholeActionPaid": 8.233333333333505,
+          "actualFinalSegmentNet": 1.9711025359617764
+        },
+        {
+          "actor": "aster",
+          "event": 507,
+          "index": 1,
+          "at": 783.6333333329493,
+          "startedAt": 780.2333333329524,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 10.178473591075482,
+            "actual": -1.315756301147971,
+            "paid": 1.0000000000000013,
+            "propulsion": 31.03348943950047
+          },
+          "expectedContext": {
+            "n": 42,
+            "events": 37,
+            "targets": 21,
+            "supported": true,
+            "means": {
+              "rate": 10.178473591075468,
+              "propulsionRate": 17.66119162986484,
+              "usefulYield": 0.15331392760647158,
+              "completionFraction": 0.1543656712564568
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              },
+              {
+                "event": 391,
+                "index": 1
+              },
+              {
+                "event": 396,
+                "index": 0
+              },
+              {
+                "event": 396,
+                "index": 1
+              },
+              {
+                "event": 398,
+                "index": 0
+              },
+              {
+                "event": 398,
+                "index": 1
+              },
+              {
+                "event": 400,
+                "index": 0
+              },
+              {
+                "event": 404,
+                "index": 0
+              },
+              {
+                "event": 406,
+                "index": 0
+              },
+              {
+                "event": 415,
+                "index": 0
+              },
+              {
+                "event": 417,
+                "index": 0
+              },
+              {
+                "event": 421,
+                "index": 0
+              },
+              {
+                "event": 423,
+                "index": 0
+              },
+              {
+                "event": 425,
+                "index": 0
+              },
+              {
+                "event": 435,
+                "index": 0
+              },
+              {
+                "event": 437,
+                "index": 0
+              },
+              {
+                "event": 439,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 1
+              },
+              {
+                "event": 451,
+                "index": 0
+              },
+              {
+                "event": 451,
+                "index": 1
+              },
+              {
+                "event": 454,
+                "index": 0
+              },
+              {
+                "event": 454,
+                "index": 1
+              },
+              {
+                "event": 456,
+                "index": 0
+              },
+              {
+                "event": 460,
+                "index": 0
+              },
+              {
+                "event": 462,
+                "index": 0
+              },
+              {
+                "event": 468,
+                "index": 0
+              },
+              {
+                "event": 470,
+                "index": 0
+              },
+              {
+                "event": 472,
+                "index": 0
+              },
+              {
+                "event": 487,
+                "index": 0
+              },
+              {
+                "event": 503,
+                "index": 1
+              }
+            ],
+            "negativeNet": 26,
+            "paid": 104.76666666666752
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5198.103837220895,
+              "y": 6557.34391874469
+            },
+            "target": {
+              "x": -5280,
+              "y": 6560
+            },
+            "at": 780.6499999996187
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:17",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.600000000000152,
+          "remainingWholeActionPaid": 8.600000000000172,
+          "actualFinalSegmentNet": 1.8948661683944152
+        },
+        {
+          "actor": "aster",
+          "event": 540,
+          "index": 1,
+          "at": 823.2833333329132,
+          "startedAt": 819.9833333329162,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 11.303833976799863,
+            "actual": -1.3245457640371257,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.97814801806903
+          },
+          "expectedContext": {
+            "n": 52,
+            "events": 45,
+            "targets": 25,
+            "supported": true,
+            "means": {
+              "rate": 11.303833976799849,
+              "propulsionRate": 18.797805983982308,
+              "usefulYield": 0.17270238973713486,
+              "completionFraction": 0.16517954349480313
+            },
+            "observations": [
+              {
+                "event": 244,
+                "index": 3
+              },
+              {
+                "event": 261,
+                "index": 0
+              },
+              {
+                "event": 264,
+                "index": 0
+              },
+              {
+                "event": 320,
+                "index": 3
+              },
+              {
+                "event": 330,
+                "index": 0
+              },
+              {
+                "event": 334,
+                "index": 0
+              },
+              {
+                "event": 336,
+                "index": 0
+              },
+              {
+                "event": 341,
+                "index": 0
+              },
+              {
+                "event": 348,
+                "index": 0
+              },
+              {
+                "event": 352,
+                "index": 0
+              },
+              {
+                "event": 354,
+                "index": 0
+              },
+              {
+                "event": 360,
+                "index": 0
+              },
+              {
+                "event": 391,
+                "index": 1
+              },
+              {
+                "event": 396,
+                "index": 0
+              },
+              {
+                "event": 396,
+                "index": 1
+              },
+              {
+                "event": 398,
+                "index": 0
+              },
+              {
+                "event": 398,
+                "index": 1
+              },
+              {
+                "event": 400,
+                "index": 0
+              },
+              {
+                "event": 404,
+                "index": 0
+              },
+              {
+                "event": 406,
+                "index": 0
+              },
+              {
+                "event": 415,
+                "index": 0
+              },
+              {
+                "event": 417,
+                "index": 0
+              },
+              {
+                "event": 421,
+                "index": 0
+              },
+              {
+                "event": 423,
+                "index": 0
+              },
+              {
+                "event": 425,
+                "index": 0
+              },
+              {
+                "event": 435,
+                "index": 0
+              },
+              {
+                "event": 437,
+                "index": 0
+              },
+              {
+                "event": 439,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 0
+              },
+              {
+                "event": 448,
+                "index": 1
+              },
+              {
+                "event": 451,
+                "index": 0
+              },
+              {
+                "event": 451,
+                "index": 1
+              },
+              {
+                "event": 454,
+                "index": 0
+              },
+              {
+                "event": 454,
+                "index": 1
+              },
+              {
+                "event": 456,
+                "index": 0
+              },
+              {
+                "event": 460,
+                "index": 0
+              },
+              {
+                "event": 462,
+                "index": 0
+              },
+              {
+                "event": 468,
+                "index": 0
+              },
+              {
+                "event": 470,
+                "index": 0
+              },
+              {
+                "event": 472,
+                "index": 0
+              },
+              {
+                "event": 487,
+                "index": 0
+              },
+              {
+                "event": 503,
+                "index": 1
+              },
+              {
+                "event": 507,
+                "index": 0
+              },
+              {
+                "event": 507,
+                "index": 1
+              },
+              {
+                "event": 509,
+                "index": 0
+              },
+              {
+                "event": 509,
+                "index": 1
+              },
+              {
+                "event": 511,
+                "index": 0
+              },
+              {
+                "event": 515,
+                "index": 0
+              },
+              {
+                "event": 517,
+                "index": 0
+              },
+              {
+                "event": 523,
+                "index": 0
+              },
+              {
+                "event": 525,
+                "index": 0
+              },
+              {
+                "event": 527,
+                "index": 0
+              }
+            ],
+            "negativeNet": 32,
+            "paid": 125.13333333333435
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5118.4510421566,
+              "y": 6478.416659008822
+            },
+            "target": {
+              "x": -5200,
+              "y": 6480
+            },
+            "at": 820.2999999995826
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -5520,
+              "y": 6320
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:17",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.700000000000157,
+          "remainingWholeActionPaid": 8.700000000000172,
+          "actualFinalSegmentNet": 1.579004623448924
+        },
+        {
+          "actor": "mira",
+          "event": 587,
+          "index": 0,
+          "at": 890.7999999995185,
+          "startedAt": 887.7999999995212,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 23.8109451624025,
+            "actual": -2.208206828778515,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.16696887572348
+          },
+          "expectedContext": {
+            "n": 16,
+            "events": 13,
+            "targets": 8,
+            "supported": true,
+            "means": {
+              "rate": 23.81094516240247,
+              "propulsionRate": 39.95002348770187,
+              "usefulYield": 0.36913528131806705,
+              "completionFraction": 0.27130574799636864
+            },
+            "observations": [
+              {
+                "event": 222,
+                "index": 3
+              },
+              {
+                "event": 226,
+                "index": 0
+              },
+              {
+                "event": 233,
+                "index": 0
+              },
+              {
+                "event": 235,
+                "index": 0
+              },
+              {
+                "event": 238,
+                "index": 0
+              },
+              {
+                "event": 399,
+                "index": 2
+              },
+              {
+                "event": 399,
+                "index": 3
+              },
+              {
+                "event": 456,
+                "index": 3
+              },
+              {
+                "event": 459,
+                "index": 0
+              },
+              {
+                "event": 463,
+                "index": 0
+              },
+              {
+                "event": 467,
+                "index": 0
+              },
+              {
+                "event": 480,
+                "index": 1
+              },
+              {
+                "event": 480,
+                "index": 2
+              },
+              {
+                "event": 480,
+                "index": 3
+              },
+              {
+                "event": 582,
+                "index": 3
+              },
+              {
+                "event": 584,
+                "index": 0
+              }
+            ],
+            "negativeNet": 6,
+            "paid": 64.63333333333397
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -5204.968388686727,
+              "y": 6263.147240437746
+            },
+            "target": {
+              "x": -5200,
+              "y": 6320
+            },
+            "at": 887.8166666661879
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -4800,
+              "y": 5680
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:mira:152",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 9.000000000000172,
+          "remainingWholeActionPaid": 9.000000000000172,
+          "actualFinalSegmentNet": -22.963340889836815
+        }
+      ],
+      "authority": false
+    },
+    {
+      "seed": 74256,
+      "checks": 1772,
+      "fields": 127,
+      "attested": 63,
+      "windowCount": 135,
+      "signals": [
+        {
+          "actor": "aster",
+          "event": 522,
+          "index": 0,
+          "at": 774.9833333329572,
+          "startedAt": 770.9833333329608,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 2.4715090105963906,
+            "actual": 0.04986150639600595,
+            "paid": 1.0000000000000013,
+            "propulsion": 28.060105933434443
+          },
+          "expectedContext": {
+            "n": 9,
+            "events": 8,
+            "targets": 9,
+            "supported": true,
+            "means": {
+              "rate": 2.4715090105963875,
+              "propulsionRate": 10.741797422712873,
+              "usefulYield": 0.2588214443040337,
+              "completionFraction": 0.16044562190610928
+            },
+            "observations": [
+              {
+                "event": 210,
+                "index": 3
+              },
+              {
+                "event": 212,
+                "index": 0
+              },
+              {
+                "event": 217,
+                "index": 0
+              },
+              {
+                "event": 482,
+                "index": 1
+              },
+              {
+                "event": 484,
+                "index": 0
+              },
+              {
+                "event": 488,
+                "index": 0
+              },
+              {
+                "event": 488,
+                "index": 1
+              },
+              {
+                "event": 517,
+                "index": 0
+              },
+              {
+                "event": 519,
+                "index": 0
+              }
+            ],
+            "negativeNet": 4,
+            "paid": 38.08333333333371
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -1326.794750535551,
+              "y": -99.79824365244623
+            },
+            "target": {
+              "x": -1360,
+              "y": -160
+            },
+            "at": 770.9999999996274
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:18",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 4.000000000000005,
+          "remainingSegmentPaid": 8.00000000000017,
+          "remainingWholeActionPaid": 8.00000000000017,
+          "actualFinalSegmentNet": 5.925590331251314
+        },
+        {
+          "actor": "aster",
+          "event": 532,
+          "index": 0,
+          "at": 790.6666666662762,
+          "startedAt": 787.666666666279,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 1.8947816908032045,
+            "actual": 0.10579684870954509,
+            "paid": 1.0000000000000013,
+            "propulsion": 28.251878847145235
+          },
+          "expectedContext": {
+            "n": 12,
+            "events": 11,
+            "targets": 11,
+            "supported": true,
+            "means": {
+              "rate": 1.894781690803202,
+              "propulsionRate": 10.486068820528635,
+              "usefulYield": 0.19552742280949562,
+              "completionFraction": 0.12751653928269416
+            },
+            "observations": [
+              {
+                "event": 210,
+                "index": 3
+              },
+              {
+                "event": 212,
+                "index": 0
+              },
+              {
+                "event": 217,
+                "index": 0
+              },
+              {
+                "event": 482,
+                "index": 1
+              },
+              {
+                "event": 484,
+                "index": 0
+              },
+              {
+                "event": 488,
+                "index": 0
+              },
+              {
+                "event": 488,
+                "index": 1
+              },
+              {
+                "event": 517,
+                "index": 0
+              },
+              {
+                "event": 519,
+                "index": 0
+              },
+              {
+                "event": 522,
+                "index": 0
+              },
+              {
+                "event": 527,
+                "index": 0
+              },
+              {
+                "event": 529,
+                "index": 0
+              }
+            ],
+            "negativeNet": 6,
+            "paid": 52.08333333333389
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -1326.6924826493507,
+              "y": -99.79824365244623
+            },
+            "target": {
+              "x": -1360,
+              "y": 0
+            },
+            "at": 787.6833333329456
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:18",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 9.000000000000172,
+          "remainingWholeActionPaid": 9.000000000000172,
+          "actualFinalSegmentNet": 1.0604245005633572
+        },
+        {
+          "actor": "aster",
+          "event": 534,
+          "index": 0,
+          "at": 803.349999999598,
+          "startedAt": 800.3499999996008,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 1.7558268460014412,
+            "actual": 0.10478931428016836,
+            "paid": 1.0000000000000013,
+            "propulsion": 28.24845032159874
+          },
+          "expectedContext": {
+            "n": 13,
+            "events": 12,
+            "targets": 12,
+            "supported": true,
+            "means": {
+              "rate": 1.7558268460014388,
+              "propulsionRate": 11.847158194582786,
+              "usefulYield": 0.18072807032334307,
+              "completionFraction": 0.11848289409390554
+            },
+            "observations": [
+              {
+                "event": 210,
+                "index": 3
+              },
+              {
+                "event": 212,
+                "index": 0
+              },
+              {
+                "event": 217,
+                "index": 0
+              },
+              {
+                "event": 482,
+                "index": 1
+              },
+              {
+                "event": 484,
+                "index": 0
+              },
+              {
+                "event": 488,
+                "index": 0
+              },
+              {
+                "event": 488,
+                "index": 1
+              },
+              {
+                "event": 517,
+                "index": 0
+              },
+              {
+                "event": 519,
+                "index": 0
+              },
+              {
+                "event": 522,
+                "index": 0
+              },
+              {
+                "event": 527,
+                "index": 0
+              },
+              {
+                "event": 529,
+                "index": 0
+              },
+              {
+                "event": 532,
+                "index": 0
+              }
+            ],
+            "negativeNet": 6,
+            "paid": 64.08333333333407
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "low",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -1326.7251764480889,
+              "y": -99.79824365244623
+            },
+            "target": {
+              "x": -1360,
+              "y": 0
+            },
+            "at": 800.3666666662674
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "need": "food",
+          "knownGoal": "technique:aster:18",
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 9.000000000000172,
+          "remainingWholeActionPaid": 9.000000000000172,
+          "actualFinalSegmentNet": 1.0500790931983772
+        },
+        {
+          "actor": "mira",
+          "event": 567,
+          "index": 7,
+          "at": 813.9833333329217,
+          "startedAt": 806.983333332928,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 16.879355559946337,
+            "actual": 0.2852961131161038,
+            "paid": 1.0000000000000013,
+            "propulsion": 19.55237550977199
+          },
+          "expectedContext": {
+            "n": 4,
+            "events": 4,
+            "targets": 3,
+            "supported": true,
+            "means": {
+              "rate": 16.879355559946315,
+              "propulsionRate": 37.09530214084066,
+              "usefulYield": 0.20955379263629093,
+              "completionFraction": 0.26747930494024313
+            },
+            "observations": [
+              {
+                "event": 158,
+                "index": 2
+              },
+              {
+                "event": 167,
+                "index": 0
+              },
+              {
+                "event": 522,
+                "index": 8
+              },
+              {
+                "event": 529,
+                "index": 0
+              }
+            ],
+            "negativeNet": 2,
+            "paid": 20.766666666657223
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "dry",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -1841.1120650454634,
+              "y": 398.89477201045383
+            },
+            "target": {
+              "x": -1760,
+              "y": 400
+            },
+            "at": 810.9999999995911
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -1680,
+              "y": 560
+            }
+          },
+          "need": "understanding",
+          "knownGoal": null,
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 4.999999999999973,
+          "remainingWholeActionPaid": 5.000000000000167,
+          "actualFinalSegmentNet": 24.787149175402178
+        },
+        {
+          "actor": "mira",
+          "event": 574,
+          "index": 5,
+          "at": 827.6333333329093,
+          "startedAt": 821.333333332915,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 7.185918785359769,
+            "actual": -2.184829495616924,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.28394449107752
+          },
+          "expectedContext": {
+            "n": 6,
+            "events": 6,
+            "targets": 5,
+            "supported": true,
+            "means": {
+              "rate": 7.1859187853597595,
+              "propulsionRate": 28.095984575569087,
+              "usefulYield": 0.16527354307341938,
+              "completionFraction": 0.12891385920306628
+            },
+            "observations": [
+              {
+                "event": 158,
+                "index": 2
+              },
+              {
+                "event": 167,
+                "index": 0
+              },
+              {
+                "event": 522,
+                "index": 8
+              },
+              {
+                "event": 529,
+                "index": 0
+              },
+              {
+                "event": 567,
+                "index": 7
+              },
+              {
+                "event": 569,
+                "index": 0
+              }
+            ],
+            "negativeNet": 3,
+            "paid": 29.7666666666572
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -1918.7735430102266,
+              "y": 477.3119476528846
+            },
+            "target": {
+              "x": -1920,
+              "y": 560
+            },
+            "at": 824.6499999995787
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -1920,
+              "y": 880
+            }
+          },
+          "need": "understanding",
+          "knownGoal": null,
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 5.700000000000008,
+          "remainingWholeActionPaid": 5.700000000000166,
+          "actualFinalSegmentNet": -3.563225818647254
+        },
+        {
+          "actor": "mira",
+          "event": 600,
+          "index": 1,
+          "at": 856.7333333328828,
+          "startedAt": 852.9499999995529,
+          "signal": {
+            "reason": "sustained-own-effect-discrepancy",
+            "authority": false,
+            "uncertain": true,
+            "pressure": 1,
+            "consecutive": 2,
+            "expected": 9.858785748103767,
+            "actual": -2.142618965498599,
+            "paid": 1.0000000000000013,
+            "propulsion": 30.258405082974654
+          },
+          "expectedContext": {
+            "n": 9,
+            "events": 8,
+            "targets": 7,
+            "supported": true,
+            "means": {
+              "rate": 9.858785748103754,
+              "propulsionRate": 25.320137896489715,
+              "usefulYield": 0.3309556382231119,
+              "completionFraction": 0.2142809062758359
+            },
+            "observations": [
+              {
+                "event": 158,
+                "index": 2
+              },
+              {
+                "event": 167,
+                "index": 0
+              },
+              {
+                "event": 522,
+                "index": 8
+              },
+              {
+                "event": 529,
+                "index": 0
+              },
+              {
+                "event": 567,
+                "index": 7
+              },
+              {
+                "event": 569,
+                "index": 0
+              },
+              {
+                "event": 574,
+                "index": 0
+              },
+              {
+                "event": 574,
+                "index": 5
+              },
+              {
+                "event": 580,
+                "index": 0
+              }
+            ],
+            "negativeNet": 4,
+            "paid": 41.06666666665721
+          },
+          "context": {
+            "motor": "move",
+            "ground": "shallow-water",
+            "terrain": "surface-water",
+            "body": {
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "energy": "waning",
+              "wetness": "soaked",
+              "sleepiness": "alert"
+            },
+            "start": {
+              "x": -1597.1138116071945,
+              "y": 638.6852115913622
+            },
+            "target": {
+              "x": -1680,
+              "y": 640
+            },
+            "at": 853.7499999995522
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -1680,
+              "y": 880
+            }
+          },
+          "need": "understanding",
+          "knownGoal": null,
+          "actualTerminal": "ACTION_TIMEOUT",
+          "actualSegmentReached": false,
+          "paidBeforeSignal": 3.000000000000004,
+          "remainingSegmentPaid": 8.2166666666668,
+          "remainingWholeActionPaid": 8.216666666666837,
+          "actualFinalSegmentNet": -3.668607286507765
+        }
+      ],
+      "authority": false
+    }
+  ],
+  "aggregate": {
+    "checks": 4569,
+    "windows": 375,
+    "signals": 16,
+    "remainingPaid": 130.60000000000272,
+    "knownGoal": 12
+  }
+}

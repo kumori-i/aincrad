@@ -1061,3 +1061,32 @@ total ETA or causal decision value. 3723 replay assertions,16 guards.
 Packaged as read-only optional composer,82 genome modules/117 capability
 entries. Next: real live developmental assembly and prospective
 whole-goal comparison preserving good ordinary progress/body priorities.
+
+### Jan2 05:08 UTC: actual private developmental plan memory assembly
+Two full native900s assembly lives, all120/123 previous fields exact.
+187 actual pre-funding native plan predictions (186 ordinary prior-only
+replay matches, one native special recovery excluded),92 menu forecasts;
+186 paid action receipts,490 continuous physically useful effect samples,
+301 sensory-arrival transitions, exact final independent individual
+state;3819 replay assertions. No choice influence. Conditional prefix
+plus future observed continuation to the identical current base endpoint
+now possible via actual private models, not hidden terrain. Eight native
+shadow lives incl independent seeds74257/74258:295 menus,158 complete
+base expectations,2953 complete alternate estimates,2834 matched; only8
+estimated25% lower, all same initial prerequisite and none first action
+within nominal window. Both strict and actual suffix comparison had
+zero qualifying gates. Of157 ordinary complete-forecast outcomes,73
+arrived, arrival-only paid-time MAE .317s; coarse12s horizon72 true
+arrival,56 true nonarrival,28 false arrival,1 false nonarrival.
+A more useful decision opportunity requires actual different observed
+plans to the same current endpoint, not just alternative endpoint labels.
+
+### Jan2 05:17 UTC: learned effect discrepancy as functional regulation
+Two native live-plan shadow lives all127 prior fields exact;375 verified
+complete funded work windows,16 sustained actual-versus-learned
+expected-effect mismatches. All16 eventually timed out without reaching
+same segment;130.60 additional paid seconds after signals.12 current
+retained goal routes,4 ordinary understanding actions. Numeric temporary
+pressure from actual mismatch; no subjective feeling, no reward or
+permanent skill failure. Prospective neutral one-choice interruption
+comparison underway; do not infer actual cost/goal benefit from shadow.

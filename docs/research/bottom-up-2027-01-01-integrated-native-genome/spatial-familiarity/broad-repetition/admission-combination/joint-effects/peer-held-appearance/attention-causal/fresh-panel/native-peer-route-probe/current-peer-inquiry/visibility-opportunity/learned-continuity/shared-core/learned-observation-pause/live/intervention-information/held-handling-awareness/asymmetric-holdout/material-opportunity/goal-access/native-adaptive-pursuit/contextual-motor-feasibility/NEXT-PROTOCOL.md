@@ -76,3 +76,8 @@ continuation from alternate endpoints. The goal is a causal benefit
 to the underlying need, not another read-only revalidation or more
 water-specific rules. Preserve genuine unknowns and test away from
 calibration locations.
+
+The live assembly, whole same-intermediate-goal comparison, and
+physical discrepancy regulation are now developed under
+whole-goal-judgment/RESULT.md; continue from its NEXT-PROTOCOL.md and
+frozen prospective protocols. Preserve current experimental nulls.

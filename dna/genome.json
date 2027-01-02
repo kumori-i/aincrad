@@ -163,7 +163,8 @@
       "id": "persistence-regulation",
       "status": "research-only",
       "implementation": [
-        "docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs"
+        "docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs",
+        "dna/experimental/physical-discrepancy-regulation.mjs"
       ],
       "requires": [
         "body",
@@ -178,8 +179,16 @@
         "maxPressure": 4
       },
       "capabilities": [
-        "adaptive-persistence-regulation"
-      ]
+        "adaptive-persistence-regulation",
+        "private-physical-discrepancy-regulation"
+      ],
+      "discrepancyEntrypoint": "createPhysicalDiscrepancyRegulation",
+      "discrepancyParameters": {
+        "minimumPaid": 0.999999999,
+        "lowNetFraction": 0.2,
+        "requiredConsecutive": 2
+      },
+      "discrepancyScope": "Bounded internal numerical pressure from personally experienced paid physical effect discrepancy relative to earlier learned expected effect. Reset on progress, new segment or inadequate prior. Functional only, no subjective feeling or standalone action authority."
     },
     {
       "id": "outcome-prediction",
@@ -1781,7 +1790,8 @@
         "dna/experimental/own-motor-feasibility.mjs",
         "dna/experimental/shared-prerequisite-inquiry.mjs",
         "dna/experimental/own-paid-effort-yield.mjs",
-        "dna/experimental/observed-plan-expectation.mjs"
+        "dna/experimental/observed-plan-expectation.mjs",
+        "dna/experimental/conditional-goal-continuation.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1800,7 +1810,8 @@
         "private-contextual-motor-feasibility",
         "shared-prerequisite-inquiry",
         "private-paid-effort-yield",
-        "conditional-observed-plan-expectation"
+        "conditional-observed-plan-expectation",
+        "conditional-shared-goal-continuation"
       ],
       "goalAccessParameters": {
         "window": 3,
@@ -1853,7 +1864,9 @@
         "private-paid-effort-yield",
         "private-observed-cue-arrival-expectation"
       ],
-      "planExpectationScope": "Compose earlier private cue/contact and continuous effort estimates over a current personally observed plan. Every future state is conditional on arrival; abstain on unknown cue, no action authority."
+      "planExpectationScope": "Compose earlier private cue/contact and continuous effort estimates over a current personally observed plan. Every future state is conditional on arrival; abstain on unknown cue, no action authority.",
+      "goalContinuationEntrypoint": "conditionalGoalContinuation",
+      "goalContinuationScope": "Compose personally observed candidate prefixes and a tentative continuation to the same currently known intermediate goal. Future state/route conditional, unknown remains unknown, no action authority."
     },
     {
       "id": "own-observed-window-prediction",

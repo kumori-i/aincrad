@@ -1,0 +1,1831 @@
+{
+  "sites": [
+    {
+      "checks": 19609,
+      "seed": 74247,
+      "exactEarlierFields": 120,
+      "offers": 69,
+      "admissions": 123,
+      "attested": 123,
+      "yields": 282,
+      "sensory": 155,
+      "completeBase": 54,
+      "completeAlt": 1219,
+      "continuationKinds": {
+        "same-endpoint": 69,
+        "known-graph-hypothesis": 1333,
+        "observed-base-suffix": 201
+      },
+      "counts": {
+        "unknown-current-whole-plan": 13,
+        "no-supported-whole-goal-improvement": 44,
+        "preserve-recent-personal-progress": 12
+      },
+      "baseOutcomes": [
+        {
+          "actor": "aster",
+          "t": 14412,
+          "at": 240.2000000000833,
+          "estimated": 3.2002233422986928,
+          "actualPaid": 3.1666666666666603,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 16359,
+          "at": 272.6500000000807,
+          "estimated": 1.6002513291786977,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 16870,
+          "at": 281.1666666667396,
+          "estimated": 1.600252110101173,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 20482,
+          "at": 341.36666666668486,
+          "estimated": 3.7336042834026726,
+          "actualPaid": 3.5833333333333255,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 3,
+          "routeLength": 8
+        },
+        {
+          "actor": "mira",
+          "t": 20786,
+          "at": 346.4333333333469,
+          "estimated": 3.31142404714293,
+          "actualPaid": 3.1166666666666605,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 22375,
+          "at": 372.91666666665617,
+          "estimated": 1.0663982390831799,
+          "actualPaid": 1.0333333333333345,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "mira",
+          "t": 24728,
+          "at": 412.13333333328717,
+          "estimated": 4.351286914488607,
+          "actualPaid": 4.216666666666657,
+          "outcome": "ARRIVED",
+          "advanced": 9,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 28497,
+          "at": 474.9499999998967,
+          "estimated": 156.5656584735791,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 34383,
+          "at": 573.0499999998075,
+          "estimated": 40.16553581548601,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 34583,
+          "at": 576.3833333331378,
+          "estimated": 44.55069987854558,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 10
+        },
+        {
+          "actor": "aster",
+          "t": 34683,
+          "at": 578.0499999998029,
+          "estimated": 42.31947969939811,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 8
+        },
+        {
+          "actor": "aster",
+          "t": 34983,
+          "at": 583.0499999997984,
+          "estimated": 51.35132215135489,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 10
+        },
+        {
+          "actor": "aster",
+          "t": 35083,
+          "at": 584.7166666664635,
+          "estimated": 53.81995678508056,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 35223,
+          "at": 587.0499999997947,
+          "estimated": 64.74763444944288,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 35323,
+          "at": 588.7166666664599,
+          "estimated": 46.67137006886063,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 35423,
+          "at": 590.383333333125,
+          "estimated": 62.30535375097223,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 10
+        },
+        {
+          "actor": "mira",
+          "t": 35636,
+          "at": 593.9333333331218,
+          "estimated": 8.135042295285952,
+          "actualPaid": 7.966666666666644,
+          "outcome": "ARRIVED",
+          "advanced": 16,
+          "routeLength": 16
+        },
+        {
+          "actor": "mira",
+          "t": 36171,
+          "at": 602.8499999997804,
+          "estimated": 4.323939019697022,
+          "actualPaid": 4.233333333333324,
+          "outcome": "ARRIVED",
+          "advanced": 9,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 37545,
+          "at": 625.7499999997596,
+          "estimated": 39.396785457081776,
+          "actualPaid": 2.3833333333333298,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 1,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 37729,
+          "at": 628.8166666664234,
+          "estimated": 38.95031649655757,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 13
+        },
+        {
+          "actor": "aster",
+          "t": 37829,
+          "at": 630.4833333330886,
+          "estimated": 37.698608300456,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 12
+        },
+        {
+          "actor": "aster",
+          "t": 37929,
+          "at": 632.1499999997537,
+          "estimated": 40.75618159641566,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 38029,
+          "at": 633.8166666664189,
+          "estimated": 28.948286210166742,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 38129,
+          "at": 635.483333333084,
+          "estimated": 41.40788261888067,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 12
+        },
+        {
+          "actor": "mira",
+          "t": 38165,
+          "at": 636.0833333330835,
+          "estimated": 28.569823648306365,
+          "actualPaid": 11.950000000000173,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 3,
+          "routeLength": 16
+        },
+        {
+          "actor": "aster",
+          "t": 38229,
+          "at": 637.1499999997492,
+          "estimated": 44.3162775008811,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 13
+        },
+        {
+          "actor": "aster",
+          "t": 38329,
+          "at": 638.8166666664143,
+          "estimated": 34.33517456787129,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 38429,
+          "at": 640.4833333330795,
+          "estimated": 43.84612215999067,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 12
+        },
+        {
+          "actor": "aster",
+          "t": 38529,
+          "at": 642.1499999997446,
+          "estimated": 47.96331844870622,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 38629,
+          "at": 643.8166666664098,
+          "estimated": 49.481015450507805,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 13
+        },
+        {
+          "actor": "mira",
+          "t": 38926,
+          "at": 648.7666666664053,
+          "estimated": 32.98698097211596,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 16
+        },
+        {
+          "actor": "mira",
+          "t": 39026,
+          "at": 650.4333333330704,
+          "estimated": 38.217726090049155,
+          "actualPaid": 12.000000000000176,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 0,
+          "routeLength": 15
+        },
+        {
+          "actor": "mira",
+          "t": 39787,
+          "at": 663.1166666663922,
+          "estimated": 44.984296645329266,
+          "actualPaid": 12.000000000000176,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 0,
+          "routeLength": 15
+        },
+        {
+          "actor": "mira",
+          "t": 45268,
+          "at": 754.4666666663092,
+          "estimated": 19.31223827988736,
+          "actualPaid": 4.416666666666656,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 46053,
+          "at": 767.5499999996306,
+          "estimated": 38.2914451109736,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 46814,
+          "at": 780.2333333329524,
+          "estimated": 41.438038611587146,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 47575,
+          "at": 792.9166666662742,
+          "estimated": 37.67855349774119,
+          "actualPaid": 2.3833333333333298,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 1,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 47759,
+          "at": 795.9833333329381,
+          "estimated": 40.3592351288453,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 47859,
+          "at": 797.6499999996032,
+          "estimated": 38.90757770035181,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 10
+        },
+        {
+          "actor": "aster",
+          "t": 47959,
+          "at": 799.3166666662684,
+          "estimated": 40.34030336649493,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "mira",
+          "t": 47960,
+          "at": 799.333333332935,
+          "estimated": 8.088730490192235,
+          "actualPaid": 2.5166666666666626,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 1,
+          "routeLength": 16
+        },
+        {
+          "actor": "aster",
+          "t": 48059,
+          "at": 800.9833333329335,
+          "estimated": 28.66013502980681,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 48159,
+          "at": 802.6499999995987,
+          "estimated": 42.66642415499212,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 10
+        },
+        {
+          "actor": "mira",
+          "t": 48198,
+          "at": 803.2999999995981,
+          "estimated": 8.86487288774506,
+          "actualPaid": 7.416666666666646,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 11,
+          "routeLength": 18
+        },
+        {
+          "actor": "aster",
+          "t": 48259,
+          "at": 804.3166666662638,
+          "estimated": 46.01449660969911,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 48359,
+          "at": 805.983333332929,
+          "estimated": 45.830700298524405,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 48459,
+          "at": 807.6499999995941,
+          "estimated": 33.20637965475798,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 48559,
+          "at": 809.3166666662593,
+          "estimated": 42.313524929418165,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 8
+        },
+        {
+          "actor": "aster",
+          "t": 48659,
+          "at": 810.9833333329244,
+          "estimated": 51.09175480358887,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 11
+        },
+        {
+          "actor": "mira",
+          "t": 48741,
+          "at": 812.3499999995898,
+          "estimated": 5.609901500624235,
+          "actualPaid": 5.416666666666653,
+          "outcome": "ARRIVED",
+          "advanced": 12,
+          "routeLength": 12
+        },
+        {
+          "actor": "aster",
+          "t": 49199,
+          "at": 819.9833333329162,
+          "estimated": 38.74446319843087,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 9
+        },
+        {
+          "actor": "mira",
+          "t": 52407,
+          "at": 873.4499999995343,
+          "estimated": 26.525759358442762,
+          "actualPaid": 11.950000000000173,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 3,
+          "routeLength": 16
+        },
+        {
+          "actor": "mira",
+          "t": 53168,
+          "at": 886.1333333328561,
+          "estimated": 29.04164630552833,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 16
+        },
+        {
+          "actor": "mira",
+          "t": 53268,
+          "at": 887.7999999995212,
+          "estimated": 29.652775698564533,
+          "actualPaid": 12.000000000000176,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 0,
+          "routeLength": 15
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 11080,
+      "seed": 74248,
+      "exactEarlierFields": 120,
+      "offers": 41,
+      "admissions": 87,
+      "attested": 87,
+      "yields": 217,
+      "sensory": 131,
+      "completeBase": 11,
+      "completeAlt": 204,
+      "continuationKinds": {
+        "same-endpoint": 41,
+        "known-graph-hypothesis": 703,
+        "observed-base-suffix": 110
+      },
+      "counts": {
+        "unknown-current-whole-plan": 25,
+        "no-supported-whole-goal-improvement": 8,
+        "preserve-recent-personal-progress": 8
+      },
+      "baseOutcomes": [
+        {
+          "actor": "aster",
+          "t": 13825,
+          "at": 230.41666666674217,
+          "estimated": 1.600564672467205,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "aster",
+          "t": 14002,
+          "at": 233.36666666674452,
+          "estimated": 1.6002596352528167,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "aster",
+          "t": 26621,
+          "at": 443.6833333332585,
+          "estimated": 1.0664147547283265,
+          "actualPaid": 1.0333333333333345,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "mira",
+          "t": 26676,
+          "at": 444.5999999999243,
+          "estimated": 1.0664061766577082,
+          "actualPaid": 1.0333333333333345,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "aster",
+          "t": 43355,
+          "at": 722.5833333330048,
+          "estimated": 46.75795020875164,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 11
+        },
+        {
+          "actor": "aster",
+          "t": 44116,
+          "at": 735.2666666663266,
+          "estimated": 34.55668590173933,
+          "actualPaid": 11.950000000000173,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 3,
+          "routeLength": 13
+        },
+        {
+          "actor": "aster",
+          "t": 49418,
+          "at": 823.6333333329129,
+          "estimated": 40.05890534310193,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 18
+        },
+        {
+          "actor": "aster",
+          "t": 50179,
+          "at": 836.3166666662347,
+          "estimated": 33.91841463312019,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 17
+        },
+        {
+          "actor": "mira",
+          "t": 50447,
+          "at": 840.7833333328973,
+          "estimated": 201.25828722724737,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 14
+        },
+        {
+          "actor": "aster",
+          "t": 50940,
+          "at": 848.9999999995565,
+          "estimated": 32.43614378306664,
+          "actualPaid": 11.950000000000173,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 3,
+          "routeLength": 17
+        },
+        {
+          "actor": "aster",
+          "t": 51701,
+          "at": 861.6833333328783,
+          "estimated": 31.44101186920726,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 17
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 6868,
+      "seed": 74251,
+      "exactEarlierFields": 120,
+      "offers": 22,
+      "admissions": 83,
+      "attested": 83,
+      "yields": 319,
+      "sensory": 241,
+      "completeBase": 16,
+      "completeAlt": 301,
+      "continuationKinds": {
+        "same-endpoint": 22,
+        "observed-base-suffix": 59,
+        "known-graph-hypothesis": 388
+      },
+      "counts": {
+        "unknown-current-whole-plan": 5,
+        "no-supported-whole-goal-improvement": 12,
+        "preserve-recent-personal-progress": 5
+      },
+      "baseOutcomes": [
+        {
+          "actor": "aster",
+          "t": 13378,
+          "at": 222.96666666673624,
+          "estimated": 1.0830733796998877,
+          "actualPaid": 1.0500000000000012,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "aster",
+          "t": 13964,
+          "at": 232.73333333341068,
+          "estimated": 1.5997480761284248,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 13983,
+          "at": 233.0500000000776,
+          "estimated": 1.5830895792455282,
+          "actualPaid": 1.5499999999999994,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "aster",
+          "t": 15011,
+          "at": 250.18333333342457,
+          "estimated": 1.5997480458293227,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 21155,
+          "at": 352.58333333334133,
+          "estimated": 2.1330811698796195,
+          "actualPaid": 2.0999999999999974,
+          "outcome": "ARRIVED",
+          "advanced": 5,
+          "routeLength": 5
+        },
+        {
+          "actor": "aster",
+          "t": 21179,
+          "at": 352.98333333334097,
+          "estimated": 4.897036840199316,
+          "actualPaid": 4.733333333333322,
+          "outcome": "ARRIVED",
+          "advanced": 10,
+          "routeLength": 10
+        },
+        {
+          "actor": "mira",
+          "t": 39687,
+          "at": 661.4499999997271,
+          "estimated": 146.46927997615225,
+          "actualPaid": 11.883333333333503,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 7,
+          "routeLength": 15
+        },
+        {
+          "actor": "mira",
+          "t": 40448,
+          "at": 674.1333333330489,
+          "estimated": 73.78795059790134,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 12
+        },
+        {
+          "actor": "mira",
+          "t": 41209,
+          "at": 686.8166666663707,
+          "estimated": 53.92342033064072,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 12
+        },
+        {
+          "actor": "mira",
+          "t": 46511,
+          "at": 775.183333332957,
+          "estimated": 23.460131914666878,
+          "actualPaid": 6.3166666666666496,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 8,
+          "routeLength": 18
+        },
+        {
+          "actor": "mira",
+          "t": 46985,
+          "at": 783.0833333329498,
+          "estimated": 8.454125327709706,
+          "actualPaid": 8.016666666666644,
+          "outcome": "ARRIVED",
+          "advanced": 17,
+          "routeLength": 17
+        },
+        {
+          "actor": "mira",
+          "t": 47524,
+          "at": 792.066666666275,
+          "estimated": 23.902333679052877,
+          "actualPaid": 11.800000000000166,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 12,
+          "routeLength": 16
+        },
+        {
+          "actor": "aster",
+          "t": 47898,
+          "at": 798.2999999996026,
+          "estimated": 2.7335935308641512,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "mira",
+          "t": 48285,
+          "at": 804.7499999995968,
+          "estimated": 44.15162842563954,
+          "actualPaid": 11.916666666666838,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 5,
+          "routeLength": 14
+        },
+        {
+          "actor": "mira",
+          "t": 49046,
+          "at": 817.4333333329186,
+          "estimated": 37.040847168563594,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 12
+        },
+        {
+          "actor": "mira",
+          "t": 49887,
+          "at": 831.4499999995725,
+          "estimated": 45.71189191519743,
+          "actualPaid": 11.983333333333508,
+          "outcome": "ACTION_TIMEOUT",
+          "advanced": 1,
+          "routeLength": 14
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 9432,
+      "seed": 74254,
+      "exactEarlierFields": null,
+      "offers": 33,
+      "admissions": 83,
+      "attested": 83,
+      "yields": 329,
+      "sensory": 256,
+      "completeBase": 20,
+      "completeAlt": 365,
+      "continuationKinds": {
+        "same-endpoint": 33,
+        "observed-base-suffix": 102,
+        "known-graph-hypothesis": 561
+      },
+      "counts": {
+        "unknown-current-whole-plan": 13,
+        "no-supported-whole-goal-improvement": 13,
+        "invalid-menu-or-body": 1,
+        "preserve-recent-personal-progress": 6
+      },
+      "baseOutcomes": [
+        {
+          "actor": "mira",
+          "t": 10653,
+          "at": 177.55000000003344,
+          "estimated": 1.6008317117048256,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "aster",
+          "t": 17572,
+          "at": 292.866666666729,
+          "estimated": 0.5502285506133076,
+          "actualPaid": 0.5333333333333333,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "mira",
+          "t": 20057,
+          "at": 334.283333333358,
+          "estimated": 2.1335848697491517,
+          "actualPaid": 2.0999999999999974,
+          "outcome": "ARRIVED",
+          "advanced": 5,
+          "routeLength": 5
+        },
+        {
+          "actor": "mira",
+          "t": 23812,
+          "at": 396.8666666666344,
+          "estimated": 0.540703210015442,
+          "actualPaid": 0.5166666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "mira",
+          "t": 24409,
+          "at": 406.81666666662534,
+          "estimated": 2.718762845657305,
+          "actualPaid": 2.6499999999999955,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 31963,
+          "at": 532.7166666665108,
+          "estimated": 2.7405712346563273,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 36073,
+          "at": 601.2166666664485,
+          "estimated": 2.7283799332357086,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "mira",
+          "t": 43749,
+          "at": 729.1499999996655,
+          "estimated": 10.547571909188557,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 17
+        },
+        {
+          "actor": "mira",
+          "t": 43849,
+          "at": 730.8166666663307,
+          "estimated": 11.740872098255933,
+          "actualPaid": 5.649999999999985,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 6,
+          "routeLength": 18
+        },
+        {
+          "actor": "mira",
+          "t": 44280,
+          "at": 737.9999999996575,
+          "estimated": 8.145498137848035,
+          "actualPaid": 4.633333333333322,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 5,
+          "routeLength": 16
+        },
+        {
+          "actor": "mira",
+          "t": 44649,
+          "at": 744.1499999996519,
+          "estimated": 9.117545113136094,
+          "actualPaid": 1.866666666666665,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 2,
+          "routeLength": 18
+        },
+        {
+          "actor": "mira",
+          "t": 44849,
+          "at": 747.4833333329822,
+          "estimated": 8.333242686447623,
+          "actualPaid": 2.5666666666666624,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 2,
+          "routeLength": 17
+        },
+        {
+          "actor": "mira",
+          "t": 45092,
+          "at": 751.5333333329785,
+          "estimated": 8.489448023396466,
+          "actualPaid": 2.1499999999999972,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 1,
+          "routeLength": 17
+        },
+        {
+          "actor": "mira",
+          "t": 45309,
+          "at": 755.1499999996419,
+          "estimated": 10.497979691877859,
+          "actualPaid": 2.416666666666663,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 1,
+          "routeLength": 20
+        },
+        {
+          "actor": "mira",
+          "t": 45541,
+          "at": 759.016666666305,
+          "estimated": 10.846512779616315,
+          "actualPaid": 2.6499999999999955,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 2,
+          "routeLength": 21
+        },
+        {
+          "actor": "mira",
+          "t": 45789,
+          "at": 763.1499999996346,
+          "estimated": 10.833822041500685,
+          "actualPaid": 3.6166666666666587,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 4,
+          "routeLength": 21
+        },
+        {
+          "actor": "mira",
+          "t": 46096,
+          "at": 768.2666666662966,
+          "estimated": 9.556310921287478,
+          "actualPaid": 3.433333333333326,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 3,
+          "routeLength": 18
+        },
+        {
+          "actor": "mira",
+          "t": 46391,
+          "at": 773.1833333329588,
+          "estimated": 9.613136850640563,
+          "actualPaid": 8.866666666666687,
+          "outcome": "ARRIVED",
+          "advanced": 18,
+          "routeLength": 18
+        },
+        {
+          "actor": "mira",
+          "t": 46982,
+          "at": 783.0333333329498,
+          "estimated": 1.70123576760195,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 47161,
+          "at": 786.0166666662805,
+          "estimated": 2.831587207737349,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 6694,
+      "seed": 74255,
+      "exactEarlierFields": null,
+      "offers": 27,
+      "admissions": 55,
+      "attested": 54,
+      "yields": 209,
+      "sensory": 154,
+      "completeBase": 15,
+      "completeAlt": 195,
+      "continuationKinds": {
+        "same-endpoint": 27,
+        "known-graph-hypothesis": 456,
+        "observed-base-suffix": 58
+      },
+      "counts": {
+        "unknown-current-whole-plan": 11,
+        "no-supported-whole-goal-improvement": 14,
+        "preserve-recent-personal-progress": 1,
+        "invalid-menu-or-body": 1
+      },
+      "baseOutcomes": [
+        {
+          "actor": "mira",
+          "t": 16629,
+          "at": 277.1500000000766,
+          "estimated": 3.7330721826952136,
+          "actualPaid": 3.6999999999999917,
+          "outcome": "ARRIVED",
+          "advanced": 8,
+          "routeLength": 8
+        },
+        {
+          "actor": "mira",
+          "t": 19095,
+          "at": 318.2500000000392,
+          "estimated": 3.1997315886794797,
+          "actualPaid": 3.1666666666666603,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 19516,
+          "at": 325.2666666666995,
+          "estimated": 0.5502769949155293,
+          "actualPaid": 0.5333333333333333,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "mira",
+          "t": 22899,
+          "at": 381.64999999998156,
+          "estimated": 1.599713476750778,
+          "actualPaid": 1.9999999999999978,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 23105,
+          "at": 385.08333333331177,
+          "estimated": 2.9061570937541212,
+          "actualPaid": 2.7833333333333283,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "mira",
+          "t": 27472,
+          "at": 457.8666666665789,
+          "estimated": 1.0860865326350113,
+          "actualPaid": 1.0333333333333345,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "aster",
+          "t": 31747,
+          "at": 529.1166666665141,
+          "estimated": 3.200072701940033,
+          "actualPaid": 3.1666666666666603,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 39052,
+          "at": 650.8666666664034,
+          "estimated": 0.5330806697902325,
+          "actualPaid": 0.5166666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "mira",
+          "t": 43029,
+          "at": 717.1499999996764,
+          "estimated": 0.554677469537613,
+          "actualPaid": 0.5333333333333333,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "aster",
+          "t": 45014,
+          "at": 750.2333333329797,
+          "estimated": 3.7333962599899184,
+          "actualPaid": 3.6999999999999917,
+          "outcome": "ARRIVED",
+          "advanced": 8,
+          "routeLength": 8
+        },
+        {
+          "actor": "mira",
+          "t": 50073,
+          "at": 834.5499999995696,
+          "estimated": 3.2423829292724564,
+          "actualPaid": 3.1666666666666603,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "mira",
+          "t": 50739,
+          "at": 845.6499999995596,
+          "estimated": 0.5400753779726742,
+          "actualPaid": 0.5166666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "aster",
+          "t": 53407,
+          "at": 890.1166666661858,
+          "estimated": 6.163469475191165,
+          "actualPaid": 3.183333333333327,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 3,
+          "routeLength": 13
+        },
+        {
+          "actor": "aster",
+          "t": 53688,
+          "at": 894.7999999995149,
+          "estimated": 5.083501152088685,
+          "actualPaid": 4.8333333333333215,
+          "outcome": "ARRIVED",
+          "advanced": 11,
+          "routeLength": 11
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 7541,
+      "seed": 74256,
+      "exactEarlierFields": 123,
+      "offers": 23,
+      "admissions": 64,
+      "attested": 63,
+      "yields": 208,
+      "sensory": 146,
+      "completeBase": 4,
+      "completeAlt": 85,
+      "continuationKinds": {
+        "same-endpoint": 23,
+        "known-graph-hypothesis": 441,
+        "observed-base-suffix": 81
+      },
+      "counts": {
+        "unknown-current-whole-plan": 17,
+        "no-supported-whole-goal-improvement": 3,
+        "invalid-menu-or-body": 1,
+        "preserve-recent-personal-progress": 2
+      },
+      "baseOutcomes": [
+        {
+          "actor": "mira",
+          "t": 16883,
+          "at": 281.3833333334061,
+          "estimated": 3.199738665122748,
+          "actualPaid": 3.1666666666666603,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "mira",
+          "t": 31001,
+          "at": 516.6833333331921,
+          "estimated": 0.5333912496199873,
+          "actualPaid": 0.5166666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 2,
+          "routeLength": 2
+        },
+        {
+          "actor": "mira",
+          "t": 46876,
+          "at": 781.2666666662848,
+          "estimated": 5.866927607499402,
+          "actualPaid": 3.1166666666666605,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 4,
+          "routeLength": 12
+        },
+        {
+          "actor": "mira",
+          "t": 47153,
+          "at": 785.8833333329472,
+          "estimated": 3.8436969946201716,
+          "actualPaid": 3.733333333333325,
+          "outcome": "ARRIVED",
+          "advanced": 9,
+          "routeLength": 9
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 4566,
+      "seed": 74257,
+      "exactEarlierFields": null,
+      "offers": 16,
+      "admissions": 48,
+      "attested": 48,
+      "yields": 194,
+      "sensory": 145,
+      "completeBase": 11,
+      "completeAlt": 158,
+      "continuationKinds": {
+        "same-endpoint": 16,
+        "observed-base-suffix": 48,
+        "known-graph-hypothesis": 283
+      },
+      "counts": {
+        "unknown-current-whole-plan": 5,
+        "no-supported-whole-goal-improvement": 11
+      },
+      "baseOutcomes": [
+        {
+          "actor": "mira",
+          "t": 22664,
+          "at": 377.73333333331846,
+          "estimated": 2.6669187226411912,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "mira",
+          "t": 28443,
+          "at": 474.0499999998975,
+          "estimated": 7.431067566281492,
+          "actualPaid": 6.899999999999981,
+          "outcome": "ARRIVED",
+          "advanced": 14,
+          "routeLength": 14
+        },
+        {
+          "actor": "aster",
+          "t": 29040,
+          "at": 483.9999999998885,
+          "estimated": 1.5855298851615682,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 29132,
+          "at": 485.5333333332204,
+          "estimated": 1.663065560219462,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 30521,
+          "at": 508.68333333319936,
+          "estimated": 2.7771610760799144,
+          "actualPaid": 2.6166666666666623,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 37944,
+          "at": 632.3999999997535,
+          "estimated": 2.666918990472995,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "mira",
+          "t": 38775,
+          "at": 646.2499999997409,
+          "estimated": 2.7843616354048097,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 43270,
+          "at": 721.1666666663394,
+          "estimated": 2.6669186813487564,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "mira",
+          "t": 43358,
+          "at": 722.6333333330048,
+          "estimated": 2.7756308855102523,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 44562,
+          "at": 742.6999999996532,
+          "estimated": 2.666918681310906,
+          "actualPaid": 2.633333333333329,
+          "outcome": "ARRIVED",
+          "advanced": 6,
+          "routeLength": 6
+        },
+        {
+          "actor": "mira",
+          "t": 46048,
+          "at": 767.4666666662973,
+          "estimated": 1.106358600630129,
+          "actualPaid": 1.0333333333333345,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        }
+      ],
+      "authority": false
+    },
+    {
+      "checks": 16037,
+      "seed": 74258,
+      "exactEarlierFields": null,
+      "offers": 64,
+      "admissions": 103,
+      "attested": 103,
+      "yields": 285,
+      "sensory": 190,
+      "completeBase": 27,
+      "completeAlt": 426,
+      "continuationKinds": {
+        "same-endpoint": 64,
+        "known-graph-hypothesis": 1102,
+        "observed-base-suffix": 163,
+        "unknown": 4
+      },
+      "counts": {
+        "unknown-current-whole-plan": 35,
+        "no-supported-whole-goal-improvement": 25,
+        "preserve-recent-personal-progress": 4
+      },
+      "baseOutcomes": [
+        {
+          "actor": "aster",
+          "t": 10811,
+          "at": 180.18333333336886,
+          "estimated": 1.6006169936799648,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "aster",
+          "t": 16541,
+          "at": 275.68333333341127,
+          "estimated": 1.6002680079723233,
+          "actualPaid": 1.566666666666666,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 16595,
+          "at": 276.58333333341045,
+          "estimated": 2.2071253536008455,
+          "actualPaid": 1.9166666666666647,
+          "outcome": "ARRIVED",
+          "advanced": 5,
+          "routeLength": 5
+        },
+        {
+          "actor": "aster",
+          "t": 16720,
+          "at": 278.6666666667419,
+          "estimated": 1.0835770935468503,
+          "actualPaid": 1.0666666666666678,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "mira",
+          "t": 17250,
+          "at": 287.5000000000672,
+          "estimated": 1.1788613170212194,
+          "actualPaid": 1.0500000000000012,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "mira",
+          "t": 19451,
+          "at": 324.18333333336716,
+          "estimated": 1.1484006040616919,
+          "actualPaid": 1.0333333333333345,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "mira",
+          "t": 22368,
+          "at": 372.7999999999896,
+          "estimated": 1.7847947654230814,
+          "actualPaid": 1.6833333333333322,
+          "outcome": "ARRIVED",
+          "advanced": 4,
+          "routeLength": 4
+        },
+        {
+          "actor": "mira",
+          "t": 24221,
+          "at": 403.68333333329485,
+          "estimated": 2.3242746988601244,
+          "actualPaid": 2.0999999999999974,
+          "outcome": "ARRIVED",
+          "advanced": 5,
+          "routeLength": 5
+        },
+        {
+          "actor": "mira",
+          "t": 25192,
+          "at": 419.86666666661347,
+          "estimated": 1.1699743872006998,
+          "actualPaid": 1.0666666666666678,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "mira",
+          "t": 27530,
+          "at": 458.8333333332447,
+          "estimated": 2.3517157024545066,
+          "actualPaid": 2.0999999999999974,
+          "outcome": "ARRIVED",
+          "advanced": 5,
+          "routeLength": 5
+        },
+        {
+          "actor": "aster",
+          "t": 28274,
+          "at": 471.2333333332334,
+          "estimated": 4.466050262041841,
+          "actualPaid": 4.216666666666657,
+          "outcome": "ARRIVED",
+          "advanced": 9,
+          "routeLength": 9
+        },
+        {
+          "actor": "mira",
+          "t": 28320,
+          "at": 471.9999999998994,
+          "estimated": 1.1854631508725626,
+          "actualPaid": 1.0666666666666678,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "aster",
+          "t": 33977,
+          "at": 566.283333333147,
+          "estimated": 3.4488183009906828,
+          "actualPaid": 3.1666666666666603,
+          "outcome": "ARRIVED",
+          "advanced": 7,
+          "routeLength": 7
+        },
+        {
+          "actor": "mira",
+          "t": 42690,
+          "at": 711.4999999996816,
+          "estimated": 9.05105349501152,
+          "actualPaid": 3.4166666666666594,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 3,
+          "routeLength": 17
+        },
+        {
+          "actor": "mira",
+          "t": 42985,
+          "at": 716.4166666663438,
+          "estimated": 7.63510014225456,
+          "actualPaid": 3.099999999999994,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 3,
+          "routeLength": 15
+        },
+        {
+          "actor": "mira",
+          "t": 43261,
+          "at": 721.0166666663396,
+          "estimated": 6.582196668094677,
+          "actualPaid": 3.1499999999999937,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 3,
+          "routeLength": 13
+        },
+        {
+          "actor": "mira",
+          "t": 43539,
+          "at": 725.6499999996687,
+          "estimated": 5.766717275083046,
+          "actualPaid": 5.149999999999987,
+          "outcome": "ARRIVED",
+          "advanced": 11,
+          "routeLength": 11
+        },
+        {
+          "actor": "mira",
+          "t": 44749,
+          "at": 745.816666666317,
+          "estimated": 1.1848197856683864,
+          "actualPaid": 1.0666666666666678,
+          "outcome": "ARRIVED",
+          "advanced": 3,
+          "routeLength": 3
+        },
+        {
+          "actor": "aster",
+          "t": 45043,
+          "at": 750.7166666663126,
+          "estimated": 5.804334258216951,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 45143,
+          "at": 752.3833333329777,
+          "estimated": 6.092345648126852,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 8
+        },
+        {
+          "actor": "aster",
+          "t": 45543,
+          "at": 759.0499999996383,
+          "estimated": 5.021021288212051,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 45643,
+          "at": 760.7166666663035,
+          "estimated": 5.022526001360596,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 5
+        },
+        {
+          "actor": "aster",
+          "t": 51269,
+          "at": 854.4833333328849,
+          "estimated": 6.107637147857632,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 7
+        },
+        {
+          "actor": "aster",
+          "t": 51669,
+          "at": 861.1499999995455,
+          "estimated": 8.62893420849285,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 9
+        },
+        {
+          "actor": "aster",
+          "t": 51769,
+          "at": 862.8166666662106,
+          "estimated": 9.214310449894032,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 8
+        },
+        {
+          "actor": "aster",
+          "t": 52169,
+          "at": 869.4833333328712,
+          "estimated": 7.294838335006821,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 6
+        },
+        {
+          "actor": "aster",
+          "t": 52269,
+          "at": 871.1499999995364,
+          "estimated": 7.381951270872632,
+          "actualPaid": 1.0000000000000013,
+          "outcome": "ROUTE_BLOCKED",
+          "advanced": 0,
+          "routeLength": 5
+        }
+      ],
+      "authority": false
+    }
+  ],
+  "aggregate": {
+    "checks": 81827,
+    "offers": 295,
+    "admissions": 646,
+    "attested": 644,
+    "yields": 2043,
+    "sensory": 1418,
+    "completeBase": 158,
+    "completeAlt": 2953
+  },
+  "counts": {
+    "unknown-current-whole-plan": 124,
+    "no-supported-whole-goal-improvement": 130,
+    "preserve-recent-personal-progress": 38,
+    "invalid-menu-or-body": 3
+  },
+  "candidateKinds": {
+    "same-endpoint": 295,
+    "known-graph-hypothesis": 5267,
+    "observed-base-suffix": 822,
+    "unknown": 4
+  },
+  "suffixCounts": {
+    "unknown-current-whole-plan": 114,
+    "no-supported-actual-suffix-improvement": 119,
+    "preserve-recent-personal-progress": 38,
+    "shared-prefix-local-uncertainty": 21,
+    "invalid-menu-or-body": 3
+  },
+  "diagnosis": {
+    "completeCompared": 2834,
+    "atLeast25PercentLower": 8,
+    "sameInitial": 8
+  },
+  "coarsePriorPlanDeadlineCalibration": {
+    "n": 157,
+    "arrived": 73,
+    "paidSecondsMAEOnArrivals": 0.3169240131630398,
+    "nominal12sConfusion": {
+      "predictedWithin12=True,arrived=True": 72,
+      "predictedWithin12=True,arrived=False": 28,
+      "predictedWithin12=False,arrived=False": 56,
+      "predictedWithin12=False,arrived=True": 1
+    }
+  },
+  "freshCalibration": {
+    "n": 38,
+    "arrived": 26,
+    "paidSecondsMAEOnArrivals": 0.1535510762899763,
+    "nominal12sConfusion": {
+      "predictedWithin12=True,arrived=True": 26,
+      "predictedWithin12=True,arrived=False": 12
+    }
+  }
+}

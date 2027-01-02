@@ -138,3 +138,5 @@ export {sharedPrerequisiteInquiry,SHARED_PREREQUISITE_RULES} from './experimenta
 export {createOwnPaidEffortYield,EFFORT_YIELD_RULES} from './experimental/own-paid-effort-yield.mjs';
 export {createOwnSensoryArrivalExpectation,SENSORY_ARRIVAL_RULES} from './experimental/own-sensory-arrival-expectation.mjs';
 export {observedPlanExpectation,OBSERVED_PLAN_RULES} from './experimental/observed-plan-expectation.mjs';
+export {conditionalGoalContinuation} from './experimental/conditional-goal-continuation.mjs';
+export {createPhysicalDiscrepancyRegulation,PHYSICAL_DISCREPANCY_RULES} from './experimental/physical-discrepancy-regulation.mjs';

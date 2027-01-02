@@ -1,0 +1,24 @@
+import a from 'node:assert/strict';import {readFileSync,writeFileSync} from 'node:fs';import {createHash} from 'node:crypto';import {attestNativeMotor} from './native-motor-feasibility-port.mjs';import {createOwnPaidEffortYield} from './own-paid-effort-yield.mjs';import {createPhysicalDiscrepancyRegulation} from './physical-discrepancy-regulation.mjs';
+const d=JSON.parse(readFileSync(process.argv[2])),base=JSON.parse(readFileSync(process.argv[3]));let checks=0;const eq=(x,y,k)=>{a.deepEqual(x,y,k);checks++},ok=(x,k)=>{a.ok(x,k);checks++},key=x=>JSON.stringify(x),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+eq(d.site.ecologySeed,base.site.ecologySeed);eq(d.proofDiagnostics.length,0);eq(base.proofDiagnostics.length,0);
+const hashes={};for(const k of Object.keys(base)){const x=structuredClone(d[k]),y=structuredClone(base[k]);if(k==='final')for(const n of [...x,...y])delete n.discovery.changeMemory.worldId;if(k==='motorReceipts')for(const v of x)delete v.motor.netWindows;eq(x,y,k);hashes[k]=hash(y);}
+const rows=new Map(),payments=new Map(d.accessPayments.map(x=>[x.actor+'|'+x.payment.epoch+'|'+x.payment.event,x.payment]));
+for(const {row} of d.rows)if(row.token){const k=key(row.token);if(!rows.has(k))rows.set(k,{});rows.get(k)[row.kind]=row;}
+let attested=0,windowCount=0;const proof=[],decisions=[],signals=[],ports=new Map(),old=[];
+function port(s){const k=key(s);if(!ports.has(k)){let receipt=null,query=null;const m=createOwnPaidEffortYield(s,(_,r)=>r===receipt?r:null,(_,q)=>q===query?q:null);ports.set(k,{read(c){query={...s,authority:false,context:c};try{return m.query(query)}finally{query=null}},record(r){receipt=r;try{return m.receive(r)}finally{receipt=null}}});}return ports.get(k);}
+const chronological=[...d.motorReceipts].sort((a,b)=>a.motor.startedAt-b.motor.startedAt);
+for(const x of chronological){
+ const m=x.motor,t=x.token,s={actor:x.actor,session:t.session,epoch:t.epoch,scene:m.scene},r=rows.get(key(t)),paid=payments.get(x.actor+'|'+m.epoch+'|'+m.event),cert=attestNativeMotor(s,r.request,r['dispatch-return'],r.completion,m,paid);if(!cert){eq(m.recovery,true);continue;}attested++;const p=port(s),ws=m.netWindows??[],scope={...s,receipt:key(t)};let permit=null;const model=createPhysicalDiscrepancyRegulation(scope,(_,w)=>w===permit?w:null);const learned=[];
+ for(const seg of m.segments){const xs=ws.filter(w=>w.index===seg.index);ok(xs.reduce((z,w)=>z+w.paid,0)<=seg.paid+1e-7);ok(xs.reduce((z,w)=>z+w.propulsion,0)<=seg.propulsion+1e-6);const pred=p.read(seg.context);eq(pred.authority,false);const expected=pred.percept.supported?pred.percept.means.rate:null;let total=0;
+  for(const w of xs){
+   windowCount++;eq(w.target,seg.context.target);eq(w.context,seg.context);ok(w.startAt>=seg.firstAt&&w.endAt<=m.endAt&&w.endAt>=w.startAt);ok(w.paid>=1-1e-9&&w.steps>0);ok(Math.abs(w.signed)<=w.propulsion+1e-6);ok(Math.abs(w.netClosure-(dist(w.start,w.target)-dist(w.end,w.target)))<1e-7);
+   const record={...scope,...w,expectedRate:expected};permit=record;let z;try{z=model.receive(record)}finally{permit=null;}ok(z.reason!=='invalid-window'&&z.reason!=='unattested');total+=w.paid;learned.push({window:w,expectedRate:expected,result:z});
+   if(z.reason==='sustained-own-effect-discrepancy'&&!signals.some(y=>y.actor===x.actor&&y.event===m.event&&y.index===w.index)){
+    const action=d.decisions.find(y=>y.actor===x.actor&&y.at===m.startedAt&&key(y.action)===key(m.action)),g=d.accessDecisions.find(y=>y.actor===x.actor&&y.query.at===m.startedAt&&key(y.actual)===key(m.action));
+    signals.push({actor:x.actor,event:m.event,index:w.index,at:w.endAt,startedAt:m.startedAt,signal:z,expectedContext:pred.percept,context:w.context,action:m.action,need:action?.need??null,knownGoal:g?.query.goal??null,actualTerminal:m.result,actualSegmentReached:seg.advanced,paidBeforeSignal:total,remainingSegmentPaid:seg.paid-total,remainingWholeActionPaid:paid.paidSeconds-m.segments.filter(s=>s.index<seg.index).reduce((v,s)=>v+s.paid,0)-total,actualFinalSegmentNet:dist(seg.start,seg.context.target)-dist(seg.advanced?seg.reached:seg.end,seg.context.target)});
+   }
+  }
+ }
+ model.close();const z=p.record(cert);eq(z.reason,'retained-paid-effects');proof.push({actor:x.actor,token:t,receipt:m,payment:paid,windows:learned});
+}
+const result={seed:d.site.ecologySeed,checks,fields:Object.keys(hashes).length,attested,windowCount,signals,authority:false,hashes,proof};writeFileSync(process.argv[4],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({seed:result.seed,checks,fields:result.fields,attested,windowCount,signals:signals.map(x=>({actor:x.actor,event:x.event,index:x.index,at:x.at,need:x.need,actualTerminal:x.actualTerminal,segmentReached:x.actualSegmentReached,remainingSegmentPaid:x.remainingSegmentPaid,remainingWholeActionPaid:x.remainingWholeActionPaid,expectedRate:x.expectedContext.means.rate,knownGoal:x.knownGoal}))}));

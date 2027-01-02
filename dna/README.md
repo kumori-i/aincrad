@@ -371,3 +371,22 @@ than hidden physical access. It was verified on actual later paid
 native segments in two read-only lives, with lower physical effect
 prediction error than motor identity alone. No actual path guarantee,
 goal reward, choice authority, or proof of improved long-term survival.
+
+The optional [conditional goal continuation](experimental/conditional-goal-continuation.mjs)
+helper compares a current candidate prefix and a hypothetical observed
+continuation to the *same* present intermediate destination, rather than
+pretending a short locally successful action satisfies the need. It
+propagates uncertain arrival/contact state through the continuation and
+never invents later terrain or an executable plan. The actual same
+inherited cue/effort memories now open in an optional native individual
+scene registry; all live forecast/state comparisons were exact.
+
+The [physical discrepancy regulator](experimental/physical-discrepancy-regulation.mjs)
+is a separate functional internal numeric state. It compares a positive
+prior learned physical expectation to actually funded movement and
+observed net effect in the current segment. Consecutive verified
+mismatches raise temporary pressure; progress, different segment or
+insufficient prior expectation resets it. The pressure is a tentative
+reconsideration signal, not subjective frustration, a task reward,
+evidence of a permanently failed skill, or standalone decision
+authority. Default behavior remains unchanged.
