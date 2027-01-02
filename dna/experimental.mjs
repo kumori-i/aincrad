@@ -125,3 +125,5 @@ export {createOwnInterventionInformationMemory,INTERVENTION_INFORMATION_RULES} f
 export {createScenePortRegistryFactory,SCENE_PORT_REGISTRY_RULES} from './experimental/scene-port-registry.mjs';
 export {createOwnPlaceSensoryRecurrence,PLACE_SENSORY_RECURRENCE_RULES} from './experimental/own-place-sensory-recurrence.mjs';
 export {createOwnSensoryExpertJudgment,SENSORY_EXPERT_RULES} from './experimental/own-sensory-expert-judgment.mjs';
+
+export {formTentativeTransferGoal,queryTentativeTransferGoal,TENTATIVE_TRANSFER_GOAL_RULES} from './experimental/tentative-transfer-goal.mjs';

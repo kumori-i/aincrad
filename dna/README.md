@@ -282,3 +282,14 @@ earned reliability judgment vetoed a five-second pause that produced no
 observed change, retaining his ordinary paid successful movement. Other
 individuals may select differently. Policy ranks are not enabled by the
 module, and broad predictive advantage is not established.
+
+Tentative procedure transfer can retain an individually derived goal
+after a trusted paid prerequisite. The portable goal helper confirms
+current sensed output and relevant need, expires after sixty simulated
+seconds, and withdraws on evidence revision or intervening own target
+action. In the verified matched native case the goal saved Mira from
+abandoning a possible acquisition: she tested the new source and
+later sampled it for nourishment five more times through ordinary
+learning. Motor names and source meaning are not part of the
+portable retention logic; host adapters still control optional
+menus, physiology and physical proof. This is opt-in research only.

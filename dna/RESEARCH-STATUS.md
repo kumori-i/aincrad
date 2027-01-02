@@ -772,3 +772,33 @@ with acquisition-only control; Aster6.33 vs0. Original ordinary
 Mira174.58/Aster43.54, so group/peer effects not generally beneficial.
 First live calibration only; portable bounded goal helper39 guards,
 7 actual candidate parity checks, not yet runtime-equivalent.
+
+### Jan2 00:25 UTC: portable goal retention integrated into existing DNA module
+Two actual native600s live portable goal active/history-withheld arms
+match all117 frozen causal outcome fields exactly (272 assertions),
+new goal records and evidence exact. 39 pure guards; explicit60s
+expiration, current body/held-output checks, counterevidence and
+interruption. Added capability to the existing tentative procedure
+transfer module rather than a duplicate module. Independent 74241/42
+1800s original/rank-withheld controls exact (243 checks); only74241
+has one real eligible acquisition gate, fresh causal runs underway.
+Separate ordinary-prerequisite diagnostic found six natural goals,
+four ordinary follow-ups already supported, two abstentions; no
+additional near-tie in either fresh ordinary life. Native integration
+checks underway, no default changes.
+
+### Jan2 00:29 UTC: ordinary prerequisite independently led to retained purpose
+No new acquisition rank at all; native Mira ordinarily grasped
+unfamiliar735, physically held307.23s. Her earlier personally
+derived hypothesis survived unrelated action and offered actual
+sample vs pull308.57s. In separate active vs rank/history withheld
+600s runs, swallowed311.32s and sustained relief356.8s; five later
+ordinary food-purpose samples, twelve authenticated effects. Both
+controls fully identical original ordinary native outcomes,487 checks.
+Combined absorbed kcal234.13 vs218.11, Mira199.47 vs174.58,
+Aster34.66 vs43.54. Stronger proof of goal retention without steering
+the first action; same calibration site and individual/peer tradeoff.
+
+Full DNA package regression completed successfully, including the
+39 added portable retention safeguards. 81 modules retained; one
+new capability in existing tentative-own-procedure-transfer.

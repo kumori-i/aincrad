@@ -1074,7 +1074,8 @@
       "status": "experimental-opt-in",
       "entry": "dna/experimental.mjs",
       "implementation": [
-        "dna/experimental/tentative-body-transfer.mjs"
+        "dna/experimental/tentative-body-transfer.mjs",
+        "dna/experimental/tentative-transfer-goal.mjs"
       ],
       "factory": "tentativeBodyTransfer",
       "requires": [
@@ -1087,8 +1088,17 @@
         "minimumDistinctIngestions": 2
       },
       "capabilities": [
-        "tentative-new-source-transfer"
-      ]
+        "tentative-new-source-transfer",
+        "tentative-own-procedure-goal-retention"
+      ],
+      "goalEntrypoints": [
+        "formTentativeTransferGoal",
+        "queryTentativeTransferGoal"
+      ],
+      "goalParameters": {
+        "maxSeconds": 60,
+        "minDistinctIngestions": 2
+      }
     },
     {
       "id": "interrupted-material-lineage",

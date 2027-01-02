@@ -1,0 +1,778 @@
+{
+  "checks": 243,
+  "authority": false,
+  "out": [
+    {
+      "seed": 74241,
+      "seconds": 1799.9999999986917,
+      "ordinaryFields": 108,
+      "hashes": {
+        "site": "d45bef90d53042c29040c0a98b68e261e418309c86989cdfbaaa43e2df29c9bb",
+        "interventionLive": "699bcb4256832acdd057547eea39de5614e3493ab558501666606c5677844573",
+        "observedChangeLive": "be487c349301005ab27866bd853c2e1c0036ee2df26f3de576a377ba5c226eb5",
+        "visibilityLive": "07ea420cc30aa97cac565801e14ecea6ba83921843079a90e8b706fecda2be11",
+        "peerRouteQueries": "05a9c19f8290dad18c193ea56d0cdd2b368e4cf093b3c16a4584f47961c477e8",
+        "peerRouteCounts": "da93a58ec774c4a1a4d69ed30343af4b41cfe294e155dc212a877fb05ba0ec51",
+        "jointArm": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "jointChoices": "c2ed91cbd1142c7d2bcf6374cadfd3926b57c1f9208c089ccc6801b6d73c9ead",
+        "peerAppearanceArm": "5c6982aa02442c8d646b4b7c154854af2521949e37ca835a36ff6baa1d021e4c",
+        "peerAppearanceObserved": "0ec74d82b6c25d186bc43fb360f2e021ae7f9d51ffc2a529f5802d0389250afe",
+        "peerAppearanceSelections": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "locationFrames": "5e185df9d0ad40d27e0f890a654068d2b3f633a5ab20d39b0fcb488399f8c758",
+        "noveltyArm": "7d12955c590b9f600ec5834ec7ef72a98ecd8ed41ab2e475982cbd54cc5e2d94",
+        "noveltyQueries": "2de68170611313ea3f5bcc8655a58cdd049e289629a3192722c01dc0639b9c32",
+        "noveltyDecisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "ownSelectionRecords": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "shadowReservations": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "spatialQueries": "18c052b91dd70a471536ce3976fa65739a88bb3c5f91e8f295df4bf3f6a619b4",
+        "spatialRoutes": "55bafe1ab8bc0169afe9f8a130dcdf14150c080fd9669bcd31f13aec47b4a21d",
+        "needArm": "5c6982aa02442c8d646b4b7c154854af2521949e37ca835a36ff6baa1d021e4c",
+        "needQueries": "90491cf48ff6826fd63425fa04ece5751fce561a90c03f6d55a78681001bcd7c",
+        "needCounts": "281188493090a50c1c56cfc0d06c7443caee893b86f63d14235292cf3668f1f2",
+        "goalSnapshots": "e73ee0fd30cdeb9b8ac34ce146d979bca754f01418c5fa708aae27494c68e4db",
+        "sampleArm": "7d12955c590b9f600ec5834ec7ef72a98ecd8ed41ab2e475982cbd54cc5e2d94",
+        "sampleQueries": "0e3ad537581bed059e9ea11b63c08bc48f242ca7ea2ae3039cb75d4dceb8fafc",
+        "sampleCounts": "28b4be3133a7befe9046d76e083a44d4cb53a9c3a5eeaf53d0dc4beb6ea0b85e",
+        "socialArm": "5c6982aa02442c8d646b4b7c154854af2521949e37ca835a36ff6baa1d021e4c",
+        "socialQueries": "c7bb4e616a6875b0a651a79aa063c3325c907ff48fa1fdc83d09063f8068c987",
+        "socialCounts": "82c2dd2670dafd2db7d8f71147af854caf5f3ef01195bf066fb0453ec812d6a6",
+        "contrastObservations": "b6f0d51f2c265c474dbf8cd1755e7a23c26abb332509c73a23f9df57ff998ba8",
+        "contrastCalibrations": "5221b1b71d62fc7f7ebd6fa2ee7a038e44bbd5ef4d0ffda8b8370c66130a4010",
+        "contrastStats": "5c206bf2175ff916e21c4d2f0428491b200c48e3ecc8231503738810b6fa995b",
+        "bindingReports": "6cdbf697598aa785a3b7372f38258ad2cb8855d7e0b87d0b7e76da9db44772be",
+        "bindingStats": "9defe07d951b82d81ee388ddda9e196900c685f915d6625a6a1b8849c99dba80",
+        "plannedSeconds": "e49ec846db7527df7ff483009fe61700e6435072c8c5b551ab08f0a13fc45a07",
+        "seconds": "fa9be0bf05be1b9d1aa11be03f515288b2a2231ce88c37b751a92f168ad28615",
+        "residueArm": "990c23868b965814b117cf9a6c4dfe45452eadc2171e1f981865ebfc84f10724",
+        "capacityArm": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "capacityOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessArm": "d6bbe9193e8dfe2f58f0670a99b3f50c339b8e9ec4f62ccc23ba1c1232dee095",
+        "thermalArm": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "thermalQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalCounts": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "thermalOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalDecisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalReceipts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalGoals": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "recessFrames": "5d7ea108293661c8dcfd6399165322fc96663bffe488b221f0b4a86a7cfe2ac2",
+        "recessTransitions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessForecasts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessReport": "2f675ab22dd75c078c5169de8f6cd7202a63bdc8f839a251cb58768e54982224",
+        "preparedArm": "c567c11479e70f7d9fe7ae931d7c8c7f3f349f1d7483e4f0897e20453d2c3dda",
+        "preparedOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "preparedEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "noChangeObservations": "a87c0c8bd2f1665dd2f7341435d4235035188ac2a274d99d504b066459b78200",
+        "noChangeStats": "4fa5a07f30fc740569cef2e781289970d5501cfe9aceb9f5bd0d15e738596bcc",
+        "metabolicReceipts": "efbe94369641333a5e48ad1a435bc1c36126bca282d5bf8e0b8140b59c8b25c1",
+        "digestiveTransfers": "e030180d668f3261eae1fa091b5d8e482334d0fa7d4e6a65c76cdbfc50facb2e",
+        "authenticBodyFeedback": "2fcf7b400db721f95f7ba9b0208e0bfc762faa732a6a9ca6fec8b299a0f7ff5a",
+        "ecologyValidation": "acb7d07cdbde1c8f431ded20459b3e8b3739464a58c23438152316c0beba9efa",
+        "looseRecords": "83746113f33a55de63ed1ded9142c56890b9fc59d4337aa2384b26cc8ebe9338",
+        "looseQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "motionReceipts": "c020b685676a2a47f1ee05787b2160a3f4d09e0b31eb54e8bb7f7de8bcdc2156",
+        "admissionAccepted": "51e69a0e18d579779b7c3546933bd3c4f0db1a8828d17bc60c7f869fdf5b81b2",
+        "admissionStats": "c62e2dd0f397eae622bc973734fb8de8dcd82b9c4342520894d1151e2d9d4c04",
+        "contacts": "262dd64d748b2dc8187b62e530f313879159bb696693b160affac31dc609a27a",
+        "rows": "707c77486ab22604aa74a5c4dacd07ce3044b7d261cbf0a7ae700986a9404323",
+        "final": "28fe163299f585dd0d9817d6502519a575613319f3272cfaf32478548906cab5",
+        "accepted": "846fae7d89232b325a29091f30ab22235fca203f3cece76382875d48e9a3ad67",
+        "menus": "09c56c32f165464830d8c515b599dbdafedf16305c99a1de64e6c32bc3be2e8a",
+        "decisions": "d75f772185d588a28f46c26065f87b4d35543fd68b94e4279be3b0253cf039f5",
+        "moves": "37373d3029c3ab89b97ef28eade6411bbbf006803188754d35c5c310e73ad930",
+        "proofDiagnostics": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "frames": "121802b0bc71d2d49f5e85bdabc63cdf92c11534c6e8381a1e0b4fa41243d194",
+        "menuBodies": "abb244c58de5195af28856b6fa63a5ce16e40a4ec57792b3312cab1f7f352971",
+        "hypotheses": "5c6c6f9374a0e66d09536f43e5886855ef29073abfb31a6c3ee409b465edeb9d",
+        "stateHypotheses": "82287f54f2745e03865632d9f070375996a841da06d80b465d849f128ed24ace",
+        "proposals": "6ece5ec7d3219897dcd31c183b87515e9cac4a53a6a9a309586e5a0b5227b0a3",
+        "forecasts": "7f3f12ffd7b875ff014038a31eb34e0fdba7f66647c8c7945ddd778c5522b5c2",
+        "bodySamples": "177d90c37a215f2c4de5837053c96a41c0fe79a61dba71612a79b7316a48ae1e",
+        "chainReceipts": "495c47c793899c66a6c232a62f35a7df2bc35682c934d21af228ad6b42140aa9",
+        "chainQueries": "96e03e23b8311b24bd0cee2002a1e39a634102dc1553a88fcf8288f060ab427c",
+        "chainEnded": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "intentionEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "agencyOnsets": "7e76b73c46330438a7af2d87086b480760810c5a3dfc93f539bb5b84cde19bdd",
+        "agencyEnded": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "agencyOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "radialLearned": "272b209d91729fc904fa77a508fec0b1d44127f053610fae0eaee441b5c58a13",
+        "radialFull": "c484d73748cb14c9811b57b39825159bfff1807dd67ce8cf2cad29e7d6e95d2c",
+        "radialPrefix": "cd2558be8e0333064cd1295dc144f75409f2bf0113e9645cf7c74c342c46fb69",
+        "socialPredictions": "0a0c74c2f20630d161b7254dccb1982d7a22c4c1351ecc4c7a4294de5a581f5f",
+        "socialRegistered": "0ce926f83959eb49d75db0ff201a925c24ab40f0065c02b4101d5a197a21e14c",
+        "socialObserved": "1a0b201855cdde4ec5bdaae1b61a783f6a860f440936a722d21b48de47a57603",
+        "appraisalEvents": "f7d5556e11963d6d1de1eb19216e03aaa3078c7faadf19df23eee6a8dff9e2d3",
+        "expressionObservations": "133904a957cfa20528f79163d952e26beb3f4da14dfc9a931864718bb78141f0",
+        "expressionCalibrations": "5221b1b71d62fc7f7ebd6fa2ee7a038e44bbd5ef4d0ffda8b8370c66130a4010",
+        "expressionWitnesses": "f5fe268155de7359ec286ca73a1193a678cfc3c7f4c6a272e262f51fa5c092a6",
+        "expressionStats": "45c80d237960850ff97b8f13059c098213c46f15cbe47a8ff2e0d5cd8017d494",
+        "appraisalStats": "e34d9d181466005e2b2e64873fcae7b0925b7e957691ab534568061608f90512",
+        "archiveForecasts": "aa7570b9a7f8f1c2f369acfa7fae89fbe149b82e8af9062d5d377238585e1e8c",
+        "archiveStats": "3d7c453f336db1dbfc8afbffed1c8c7ccd172797efacae9f6549643a97c7adde",
+        "socialStats": "371137445dd719b2e6029039516d73c1157c5448e74808326e12aec673fb85e5",
+        "radialStats": "0769887504c262a0e9061f69cc77cd1bf99837385cf19a2bbe4ba1186a9186ed",
+        "agencyStats": "b00cfe0ec13c02dfad2b9f0ee428c421100e91328813a8b4df63932cbfd89fd0",
+        "waterEndpoints": "d87474966cbfd0bbbc1699fef168df4d3ddff82eda085c2a70286545f7a46665",
+        "waterFeedback": "a2c9203be3f517e126564237680e83924f6e8bb4cebb262cc81fae1dca856ef5",
+        "chainStats": "fce21b819283a186ca45a7f23fba6c7f68ac26b67a44d967e4125ad3d5db7272",
+        "learnerStats": "1366505d04964be33fec0b53a4723dfdf3aaf0f8f9f42b993345f1f4403e24b0"
+      },
+      "counts": {
+        "no-relevant-mild-need": 53,
+        "not-one-proven-relevant-source": 111,
+        "not-current-unproven-local-source": 2,
+        "no-supported-existing-same-source-near-tie": 1,
+        "eligible-private-alternative-source-inquiry": 1
+      },
+      "decisions": [
+        {
+          "arm": "rank-withheld",
+          "t": 31301,
+          "actor": "mira",
+          "at": 521.6833333331875,
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "z": {
+            "reason": "eligible-private-alternative-source-inquiry",
+            "authority": false,
+            "index": 4,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:739"
+              },
+              "score": 8.179432942997664,
+              "origin": null
+            },
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:739"
+              },
+              "score": 9.511763840913773,
+              "origin": null
+            },
+            "gap": 1.3323308979161084,
+            "source": "object:739",
+            "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "priorKnownSource": "object:727",
+            "needs": [
+              "energy"
+            ],
+            "evidence": [
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 274,
+                "acquiredAt": 351.78333333334206,
+                "outputTarget": "object:727",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 277,
+                "sampledAt": 355.08333333333906,
+                "ingestionId": "ingestion:38",
+                "feedbackId": "feedback:47",
+                "recognitionEvent": 312,
+                "recognizedAt": 400.566666666631,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 274,
+                "acquiredAt": 351.78333333334206,
+                "outputTarget": "object:727",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 316,
+                "sampledAt": 411.18333333328803,
+                "ingestionId": "ingestion:49",
+                "feedbackId": "feedback:51",
+                "recognitionEvent": 329,
+                "recognizedAt": 456.66666666658,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              }
+            ]
+          },
+          "without": {
+            "reason": "not-one-proven-relevant-source",
+            "authority": false
+          },
+          "evaluated": {
+            "reason": "eligible-private-alternative-source-inquiry",
+            "authority": false,
+            "index": 4,
+            "choice": {
+              "action": {
+                "type": "grasp",
+                "targetId": "object:739"
+              },
+              "score": 8.179432942997664,
+              "origin": null
+            },
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:739"
+              },
+              "score": 9.511763840913773,
+              "origin": null
+            },
+            "gap": 1.3323308979161084,
+            "source": "object:739",
+            "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+            "priorKnownSource": "object:727",
+            "needs": [
+              "energy"
+            ],
+            "evidence": [
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 274,
+                "acquiredAt": 351.78333333334206,
+                "outputTarget": "object:727",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 277,
+                "sampledAt": 355.08333333333906,
+                "ingestionId": "ingestion:38",
+                "feedbackId": "feedback:47",
+                "recognitionEvent": 312,
+                "recognizedAt": 400.566666666631,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              },
+              {
+                "actor": "mira",
+                "session": "capture-2",
+                "epoch": 0,
+                "scene": "valley",
+                "sourceTarget": "object:727",
+                "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "firstMotor": "grasp",
+                "firstEvent": 274,
+                "acquiredAt": 351.78333333334206,
+                "outputTarget": "object:727",
+                "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+                "secondMotor": "sample",
+                "secondEvent": 316,
+                "sampledAt": 411.18333333328803,
+                "ingestionId": "ingestion:49",
+                "feedbackId": "feedback:51",
+                "recognitionEvent": 329,
+                "recognizedAt": 456.66666666658,
+                "effect": "sustained",
+                "hunger": "easing",
+                "thirst": "unchanged",
+                "energy": "easing",
+                "pain": "none"
+              }
+            ]
+          },
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "lifecycle": "AWAKE",
+          "trace": {
+            "choices": [
+              {
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:739"
+                },
+                "score": 9.511763840913773,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "catch",
+                  "targetId": "object:739"
+                },
+                "score": 9.272440129891038,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:739"
+                },
+                "score": 9.228015680331737,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:739"
+                },
+                "score": 9.091579132713377,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "grasp",
+                  "targetId": "object:739"
+                },
+                "score": 8.179432942997664,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "move",
+                  "target": {
+                    "x": 3280,
+                    "y": 0
+                  }
+                },
+                "score": 5.019905546358655,
+                "origin": {
+                  "objectId": "object:738",
+                  "scene": "valley",
+                  "position": {
+                    "x": 3280.000000000754,
+                    "y": 1.3070229651069667
+                  },
+                  "observedAt": 518.8333333331901
+                }
+              },
+              {
+                "action": {
+                  "type": "release",
+                  "targetId": "object:723"
+                },
+                "score": 4.175316713610664,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "release",
+                  "targetId": "object:721"
+                },
+                "score": 4.13500204840675,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:723"
+                },
+                "score": 4.132638036739081,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:733"
+                },
+                "score": 4.130904988991096,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:721"
+                },
+                "score": 4.112733473768458,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:723"
+                },
+                "score": 4.110180432070047,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:733"
+                },
+                "score": 4.106637992197648,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:531"
+                },
+                "score": 4.099929868988693,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "release",
+                  "targetId": "object:733"
+                },
+                "score": 4.074013999663293,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "sample",
+                  "targetId": "object:733"
+                },
+                "score": 4.070412675943226,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "sample",
+                  "targetId": "object:723"
+                },
+                "score": 4.058589244959876,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "sample",
+                  "targetId": "object:721"
+                },
+                "score": 4.027926685102284,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:721"
+                },
+                "score": 4.008726746542379,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "move",
+                  "target": {
+                    "x": 3040,
+                    "y": -320
+                  }
+                },
+                "score": 2.914561433251947,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:531"
+                },
+                "score": 2.704993735409031,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:531"
+                },
+                "score": 2.6779786457462857,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "free_hand"
+                },
+                "score": 2.5,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "move",
+                  "target": {
+                    "x": 3440,
+                    "y": 0
+                  }
+                },
+                "score": 2.164005850712061,
+                "origin": {
+                  "objectId": "object:726",
+                  "scene": "valley",
+                  "position": {
+                    "x": 3437.537851067641,
+                    "y": 6.343657955870851e-11
+                  },
+                  "observedAt": 521.2999999998545
+                }
+              },
+              {
+                "action": {
+                  "type": "move",
+                  "target": {
+                    "x": 3360,
+                    "y": 80
+                  }
+                },
+                "score": 2.0421702653761615,
+                "origin": {
+                  "objectId": "object:527",
+                  "scene": "valley",
+                  "position": {
+                    "x": 3390.1553373395545,
+                    "y": 67.25699851323226
+                  },
+                  "observedAt": 521.2999999998545
+                }
+              },
+              {
+                "action": {
+                  "type": "move",
+                  "target": {
+                    "x": 3120,
+                    "y": 0
+                  }
+                },
+                "score": 1.8573851175880915,
+                "origin": {
+                  "objectId": "object:530",
+                  "scene": "valley",
+                  "position": {
+                    "x": 3133.3765906927,
+                    "y": 37.43332148841189
+                  },
+                  "observedAt": 521.2999999998545
+                }
+              },
+              {
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:721"
+                },
+                "score": 1.1318378400523215,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "catch",
+                  "targetId": "object:531"
+                },
+                "score": 1.1191910974681378,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:723"
+                },
+                "score": 1.0999363850802184,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "grasp",
+                  "targetId": "object:531"
+                },
+                "score": 1.0123919983860106,
+                "origin": null
+              },
+              {
+                "action": {
+                  "type": "pull",
+                  "targetId": "object:733"
+                },
+                "score": 1.0000031379517167,
+                "origin": null
+              }
+            ],
+            "selected": 0,
+            "sequence": -1,
+            "freeHand": 22
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:739"
+          },
+          "need": "understanding"
+        }
+      ],
+      "chainRecords": 94,
+      "final": [
+        {
+          "actor": "aster",
+          "available": 187.41016918627577,
+          "absorbed": 398.98263767907014
+        },
+        {
+          "actor": "mira",
+          "available": 272.31957778281725,
+          "absorbed": 569.9810182269073
+        }
+      ]
+    },
+    {
+      "seed": 74242,
+      "seconds": 1799.9999999986917,
+      "ordinaryFields": 108,
+      "hashes": {
+        "site": "ee28326474bd36cf1672a1f6872a67afa80c38e84f07efff7a9726de46ef7790",
+        "interventionLive": "70df46b2ec283a3d769d66ae2429da4433dc727391ec3c3f33276aafe9d98036",
+        "observedChangeLive": "578c4855a4eaaf6dab2cc8ac6e4085f5fcd37e27eb2d700821249bc5fb5b97f6",
+        "visibilityLive": "c2dbe22b187a5e086b39e36ec585ca48bffff31c59eef22b3d283d3b6284de9c",
+        "peerRouteQueries": "fd0bcfd1bc1ab94e2a20b1f59dd7922c40d5533056a657e0e0bbb92a5354e593",
+        "peerRouteCounts": "20417bcc47ea4bb78ac39d135c23eb3af1a162a5c4c5d71ef117253b361bccd9",
+        "jointArm": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "jointChoices": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "peerAppearanceArm": "5c6982aa02442c8d646b4b7c154854af2521949e37ca835a36ff6baa1d021e4c",
+        "peerAppearanceObserved": "c4130ed7485e7f6814efcab923b46976020076c8fa81466f39d4757d2ea7cb10",
+        "peerAppearanceSelections": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "locationFrames": "3c1072af074d97f49b65b95d82cbef4f4572c13be1e23083f72798dc6cc7af0e",
+        "noveltyArm": "7d12955c590b9f600ec5834ec7ef72a98ecd8ed41ab2e475982cbd54cc5e2d94",
+        "noveltyQueries": "37bd3f42311b808dec316a0f5a357685c48b46b849639b0654de83b492795d26",
+        "noveltyDecisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "ownSelectionRecords": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "shadowReservations": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "spatialQueries": "30c0e4a855efeb34847d25d3e6c34e19b953dfb773a293301ca2c91929cd45f6",
+        "spatialRoutes": "25d272e26ae321fea2d7cbf4433e18f318db71af0c54551259053f1f1fea9f47",
+        "needArm": "5c6982aa02442c8d646b4b7c154854af2521949e37ca835a36ff6baa1d021e4c",
+        "needQueries": "c2ac8ccb20e53de3a58c422c0f5c00c3da3092ef1e2549509a4cb593b251190a",
+        "needCounts": "0c2fece74d87452485c4a87f8595c624753b538eb9ed3a5271e3c0a44cd0d754",
+        "goalSnapshots": "dba5bddefa72ae6a7b5e51596eddbbfcea54df7d4103e41b65989ee44efd09cf",
+        "sampleArm": "7d12955c590b9f600ec5834ec7ef72a98ecd8ed41ab2e475982cbd54cc5e2d94",
+        "sampleQueries": "11c5b6c13c58112a9fa01c9f91830f5316a6e8f3fc1aa137031a48cdbec5747d",
+        "sampleCounts": "1de1209e308cd2163c34a75e839773224311438788832e0a319d24edbbc1f62f",
+        "socialArm": "5c6982aa02442c8d646b4b7c154854af2521949e37ca835a36ff6baa1d021e4c",
+        "socialQueries": "27c8344a9e1b87e036a44e0453c2923adbda9c26d66841a4b8ad193b24af2fe1",
+        "socialCounts": "59663d9862a0e935cc3c547abcd5fd093d19fbb0c8728fb3facfb3dc47d38f2a",
+        "contrastObservations": "1f5b6e51cc0bc6a1c34b7f1890215e3fa9a06e5585018d75a6535cfeb6b1473d",
+        "contrastCalibrations": "a6890f26d720d553c5cc86105ca5df70471b29919dacf416a669c5bcc3aa93e6",
+        "contrastStats": "d70c39d697c21c095677dd828d8859bbb897ab7086c3fa120b4bc0a6da2fc2b7",
+        "bindingReports": "b6188dab919c479320d7ed64f9a4b43a93fa56a00f928e4545f958827279085f",
+        "bindingStats": "d5c342af8900e2283744990420661e0f2f204718ed061d75fde4567a6e0394f5",
+        "plannedSeconds": "e49ec846db7527df7ff483009fe61700e6435072c8c5b551ab08f0a13fc45a07",
+        "seconds": "fa9be0bf05be1b9d1aa11be03f515288b2a2231ce88c37b751a92f168ad28615",
+        "residueArm": "990c23868b965814b117cf9a6c4dfe45452eadc2171e1f981865ebfc84f10724",
+        "capacityArm": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "capacityOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessArm": "d6bbe9193e8dfe2f58f0670a99b3f50c339b8e9ec4f62ccc23ba1c1232dee095",
+        "thermalArm": "db0fb2bf5ebc424454c3e11b5ee8bfb43af24a52e561aa49e94143831dc6fd93",
+        "thermalQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalCounts": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "thermalOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalDecisions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalReceipts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "thermalGoals": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "recessFrames": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessTransitions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessForecasts": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "recessReport": "2f675ab22dd75c078c5169de8f6cd7202a63bdc8f839a251cb58768e54982224",
+        "preparedArm": "c567c11479e70f7d9fe7ae931d7c8c7f3f349f1d7483e4f0897e20453d2c3dda",
+        "preparedOffers": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "preparedEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "noChangeObservations": "dcbc59133d868e89e7152a10889aebd926876f72d2101bd7e5838a0472e36234",
+        "noChangeStats": "6147b1a295dc3ab626a19bd0b4a5dbfa262de70097bccd38d289d3857827a8dc",
+        "metabolicReceipts": "bcad9f45ae4ede149716e9f31bf322a6a120af597247f0f1254180f1edcadfb5",
+        "digestiveTransfers": "972b8060645cea6861be15a73f42b781f9f42916d6750f7f199bb118c078a8c5",
+        "authenticBodyFeedback": "42e63687cc0dc2e208d55a96547d45e0f0894f0fa6a4729e94464c5f215e87b3",
+        "ecologyValidation": "cf7c2a19fc0932bd137daab1edd0fba3058f0f8128d3272957b0ebb036c77c18",
+        "looseRecords": "be66f047905cb1b24fc1dfca9128056e08b4a55158a6ae6864e53b0b93a214a7",
+        "looseQueries": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "motionReceipts": "e6981aaebc5a6eee3cb820e829d011e1eeaaa0f3dee7620bba55bb1167311fe4",
+        "admissionAccepted": "719af6609d1ccdf0161e542aa072000a65b3534caacbfd985ad1508a19333fa3",
+        "admissionStats": "b9bb890b09aae66d2cb984e135f2b38a37a7c513d852241e896c08f19af0a1af",
+        "contacts": "5f15033229c4a118a48fe29d1579283d27f5c17507c5ef3282ad9658d0f93707",
+        "rows": "b25e4f7617358d38b2ab7e0334e2163301e317266b678513a6c99a9fc2b8d6ea",
+        "final": "7f5e48d92a2e35ab95a72089746331454c823cc93b54d36f8e78052d47ae321a",
+        "accepted": "0f11e77936da55ec17db31d91b2a2d83fd3db9c0a8c2525c966c53152b7fa0df",
+        "menus": "8379ce8c0de519d4c8852446a5cadcf67311f50439cca0d8b9ed413814bedc6d",
+        "decisions": "20d884512f2d3be66da0ad9d35538c11d66a2479797c483c4c75a7c2add685f2",
+        "moves": "4d5a7eab00fe8b848de3b43548f5d79ac4285cdbce80e36e68ed8d9d44c30c7e",
+        "proofDiagnostics": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "frames": "8c94ea6224fcaeae8074f62d0106e6e0f82e8c232aeca5df3b49733f8fa8a44a",
+        "menuBodies": "06ee06d0c790a3d2d4cd0190b9d20b2035ee358b63d704990f7f4368e1425925",
+        "hypotheses": "62187619c333949279bc46d58d30ffbc1a460fc7f9cf0b949e2a0765144951ee",
+        "stateHypotheses": "820f2add2ca254a77559bb05d7f3d1bdc1409e77a7728feaa11f2184e7152a80",
+        "proposals": "1a4196adc81e3d8ae4bc834de808a9eb79074f1a32cbad0907f46151fec9ff46",
+        "forecasts": "c6e34dcc37d885dd75d0fb1dfb9cf4854d7bb403293b25267f71555284c1dbb5",
+        "bodySamples": "3aaf53050b45577ebed5f9af3e2fbe87247e9eec10a817800f8f8d8e825a49c6",
+        "chainReceipts": "32fe99311057ea64ff36b0aa8b71ba718b2529725a1345a7274d1764f45894e6",
+        "chainQueries": "9f64886c2f5b5de6db7b97c084bf6c1cd9f4dbdefe9563a31bd881d7d7f05ce4",
+        "chainEnded": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "intentionEvents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "agencyOnsets": "d7424d61f704654fe60107367dc68e734ea752271f2299282e24ad3ede91b454",
+        "agencyEnded": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "agencyOffers": "bd6d8988af0ed67dbab6aeb3a87671ae45169b32b32a9b9c4df69a68500bb7b9",
+        "radialLearned": "191a0ac5715b32cfb6e564128526b452b89e8fcaff6e250cc520ef3d794ed2e4",
+        "radialFull": "41038cac210fd394f59edce2d3af3729b5a7abb077b211428e75c494adbd7d17",
+        "radialPrefix": "8fefa8d291776e8277c4492a0a1d5591d0c60e9e1a2050bce41a19eb6cd456cd",
+        "socialPredictions": "cfae78ad20327381b031d49d8e4854be7d156f4b32e9274ad12caa01fa33c353",
+        "socialRegistered": "69bc227582d2f27dc3a8a525e70be2892bbc0ce26776fc9876499c7dab7f35e9",
+        "socialObserved": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "appraisalEvents": "218a8cfbb20434a0540ed77ed6447b4cd7e61fe5748cbf24bb0da08ebfd03858",
+        "expressionObservations": "e61ff7c5a206e6d27af7118ff733dfec0c469b164ac065fefa76f863cee40dea",
+        "expressionCalibrations": "a6890f26d720d553c5cc86105ca5df70471b29919dacf416a669c5bcc3aa93e6",
+        "expressionWitnesses": "f3d8d7fd0d1ed254727e8f33031205777e1f243da4f6a5591f5aebc59cdc9bb3",
+        "expressionStats": "2c72d9d9920c19ac59695343df8c438dfac06053c31ff4def4060da27e846f74",
+        "appraisalStats": "c1c006735921b24bb8a6c3b2976cff95ca7aa31ed544e213870d4fa41afc0d42",
+        "archiveForecasts": "3819d6955c292b6ad7d916af6f8cf4cbe426c3ac1764ae72706b52df0eacc9f2",
+        "archiveStats": "e32ba38ef5b6cd5852bdb1c567baf7bbebadded22b8b709b1e7074b653772e1f",
+        "socialStats": "b50fbd62eda1d8e2fe9a65ee2363b894ebc7204988a587dee7d45d2127e34201",
+        "radialStats": "219794f355f4bbfa2e8fa8a425d1eb97247d579c73ff803d78b72cdf95ef070c",
+        "agencyStats": "3188c3fe7eb4907cf612467d789591432dbcaf83bf95af2b9c99dd1a0e1579da",
+        "waterEndpoints": "c0f6b64567bab7ecd438e8d2b71e810ca1df180d09065c47829c73a855c0689e",
+        "waterFeedback": "cdb1e68989919bb1ebfc029e4837e8cfc2ab8f1d3035faea7da9c6f67ee4639c",
+        "chainStats": "10ee64b2a6fce073de9fef2984747c621cf05c26aa8377f4124d56292feb7609",
+        "learnerStats": "d4ba744d621bad7c4b7afa9c6ec7cf0eb1f2e6d49b35467abd36e89df06d50bb"
+      },
+      "counts": {
+        "no-relevant-mild-need": 53,
+        "not-one-proven-relevant-source": 156,
+        "ordinary-base-not-local-contact": 3,
+        "no-supported-existing-same-source-near-tie": 12,
+        "not-current-unproven-local-source": 17
+      },
+      "decisions": [],
+      "chainRecords": 79,
+      "final": [
+        {
+          "actor": "aster",
+          "available": 91.24526609958596,
+          "absorbed": 360.9864963629306
+        },
+        {
+          "actor": "mira",
+          "available": 83.54744523628167,
+          "absorbed": 417.98348680124894
+        }
+      ]
+    }
+  ]
+}
