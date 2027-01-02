@@ -1537,3 +1537,25 @@ on same queries,19.5% lower; range covers485/499,178/184 current-needed.
 linked;119 not verified full chain. No agent decision effect yet.
 Full package tests passed. Exact final live-port shadow validation
 underway, previous checkpoint and main unchanged.
+
+Third independent observed-opportunity social match, 74280 (1800s each):
+Mira observed Aster release, learned p=.857 from11 prior own targets,
+retained observation21.53s, selected already offered route.15 exact
+pre-choice streams matched. Active paid1.1s route and independently
+grasped exact observed object at689.8s vs withheld787.017s:97.217s
+earlier actual custody. Active subsequently released, control sampled;
+no active food-relief or global survival claim. Control retained and
+not double-counted in independent timing scores.
+
+Actual live delayed-effect native shadow 74275:94 visible owned sample
+decisions,136 authentic waves,282 prior-only timing reads161 supported;
+195 earlier same-material pending reads88 before observed window and8
+outside (uncertain).3,378 independent checks,170 prior native streams
+exact with only3 timing logs/validated final UUID.24 current-relevant
+pending choices all nonurgent native food branch (content hunger,
+waning energy,settled), no real optional menu;18 later actual earlier
+ingestion needed relief. 11 optional held-material disturbance cases
+zero relevant supported pending timing. Next develop genuine available
+nonurgent care alternatives, preserve urgency, no invented action or
+assumed dose. Optional inherited lifecycle assembly created, unit
+tests actor/scene/epoch privacy passed; native parity run underway.

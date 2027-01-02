@@ -34,3 +34,10 @@ inspecting independent fresh raw results. Full compressed proof ledgers
 and raw SHA are archived. A separate same-calibration read-only live port
 is staged in delay-live; exact parity will be compared to the already
 verified calibration, without altering decisions.
+
+The independent 74280 social matched arm completed. Compare exact prior
+streams and actual paid route and later custody using
+`../bottom-up-2027-01-02-self-social-custody/approach/compare-approach-causal.mjs`
+and the paired continuation audit. Full causal ledger and concise
+summary in proofs. Matched control count is separate from the three
+independent timing lives.

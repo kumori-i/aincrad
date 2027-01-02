@@ -16,3 +16,20 @@ Compare repeated attempts and time to verified bodily relief in matched
 active versus no-influence controls. Never assume an earlier dose was
 sufficient, force a wait, delay urgent care or use future feedback to
 choose a target. Use ordinary native worlds and preserve all nulls.
+
+Concrete bottleneck from actual live timing port: all 24 currently
+relevant pending-window repeated-sample decisions were the ordinary
+food-care branch (hunger content, waning energy, settled overall).
+There was no ordinary optional alternative, and the separate 11
+held-material-disturbance screens had no eligible timing gate. 18
+earlier ingestions subsequently gave the need-relevant benefit, but
+that retrospective fact cannot choose the action and dosage may matter.
+Do not keep lowering optional gates. Develop a general nonurgent
+care-option interface: physically available own-body motors, prior
+observed consequences incl timing, current pressure and uncertainty.
+Keep emergency food, water, temperature, recovery and rest priorities.
+Evaluate one prospectively genuine alternate selected by private
+experience only; preserve paid outcomes and measure actual sustained
+hunger/energy/water care tradeoffs. A read-only "awaiting outcome"
+internal appraisal is a natural precursor to frustration/persistence
+regulation, not a claim of emotions or that every earlier bite suffices.

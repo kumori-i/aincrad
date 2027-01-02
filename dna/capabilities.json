@@ -2500,10 +2500,12 @@
         "docs/research/bottom-up-2027-01-02-self-social-custody/approach/proofs/calibration-withheld-prefix.json",
         "docs/research/bottom-up-2027-01-02-self-social-custody/approach/proofs/74275-independent-causal.json",
         "docs/research/bottom-up-2027-01-02-self-social-custody/approach/proofs/74275-whole-withheld-parity.json",
-        "docs/research/bottom-up-2027-01-02-self-social-custody/approach/proofs/observed-approach-continuation-audit.json"
+        "docs/research/bottom-up-2027-01-02-self-social-custody/approach/proofs/observed-approach-continuation-audit.json",
+        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/proofs/74280-social-choice-summary.json",
+        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/proofs/74280-social-causal.json.gz"
       ],
-      "finding": "Two actual paired native route choices with learned positive release relation. Calibration74273 Aster remembered actual peer release38.78s with p=.8 from7 prior distinct own targets,3 earlier paid same-cue grasps; alternative paid1.65s arrived with exact target still visible, then independently inspected/struck target, ordinary1.10s route to another source never contacted it. Independent fresh74275 Mira learned p=.833 from9 earlier own targets,4 earlier paid same-cue grasps; observation4.35s before actual alternative route at530.85s, both active and withheld paid1.65s and arrived near respective positively visible targets. Both later independently inspected/struck exact observed object. Whole withheld shadow159 ordinary fields exact, final UUID only normalized and explicit intervention log fields differ.",
-      "limit": "Genuine learned-observation causal route choice replicated, not efficiency or faster exploration: fresh control inspected3 simulated seconds earlier, struck~11.37s earlier; both preserved own food/rest decisions, no exact target grasp demonstrated. No forced follow-up or default/save/main change."
+      "finding": "Two actual paired native route choices with learned positive release relation. Calibration74273 Aster remembered actual peer release38.78s with p=.8 from7 prior distinct own targets,3 earlier paid same-cue grasps; alternative paid1.65s arrived with exact target still visible, then independently inspected/struck target, ordinary1.10s route to another source never contacted it. Independent fresh74275 Mira learned p=.833 from9 earlier own targets,4 earlier paid same-cue grasps; observation4.35s before actual alternative route at530.85s, both active and withheld paid1.65s and arrived near respective positively visible targets. Both later independently inspected/struck exact observed object. Whole withheld shadow159 ordinary fields exact, final UUID only normalized and explicit intervention log fields differ. Third fresh 74280 actual same-horizon match: Mira learned release p=.857 from11 distinct earlier own targets, retained observed opportunity21.53s, paid1.1s current offered route vs1.65s control, independently grasped exact observed material 97.217s sooner;15 exact prior native/private streams.",
+      "limit": "Replicated causal route choice with third matched native earlier paid physical access. Fresh74275 control inspected earlier; fresh74280 active released material and control later sampled it. No overall food relief/survival proof, forced follow-up, default/save/main change."
     },
     {
       "id": "private-opportunity-intention",
@@ -2564,16 +2566,21 @@
       "name": "Own learned timing of delayed bodily consequences",
       "status": "research-diagnostic",
       "implementation": [
-        "dna/experimental/own-delayed-effect.mjs"
+        "dna/experimental/own-delayed-effect.mjs",
+        "dna/experimental/own-delayed-effect-assembly.mjs"
       ],
       "evidence": [
         "dna/tests/own-delayed-effect.mjs",
         "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/screen-delay-learning.mjs",
         "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/RESULT.md",
         "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/TIMING-PROTOCOL.md",
-        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/proofs/independent-summary.json"
+        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/proofs/independent-summary.json",
+        "dna/tests/delayed-effect-developmental-lifecycle.mjs",
+        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/delay-live/RESULT.md",
+        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/delay-live/proofs/74275-live-delay-audit.json.gz",
+        "docs/research/bottom-up-2027-01-02-personal-purpose-resumption/delay-live/proofs/74275-live-parity.json"
       ],
-      "finding": "Two independent fresh native lives: 260 verified unique ingestions (182 multi-wave),499 supported later-positive timing queries, prior-only local MAE40.75s vs global50.61s (19.5% lower); window covers485/499, current-need178/184. 55 locally supported other axes without later traced positive retained. Calibration113 additional comparisons; aggregate612 local34.45s vs global42.81s. 453 paid samples,334 linked unique chains across three lives. Read-only, no scheduled wait or action influence.",
+      "finding": "Two independent fresh native lives: 260 verified unique ingestions (182 multi-wave),499 supported later-positive timing queries, prior-only local MAE40.75s vs global50.61s (19.5% lower); window covers485/499, current-need178/184. 55 locally supported other axes without later traced positive retained. Calibration113 additional comparisons; aggregate612 local34.45s vs global42.81s. 453 paid samples,334 linked unique chains across three lives. Read-only, no scheduled wait or action influence. Actual native live timing shadow:94 visible own sample decisions,136 attested waves,282 reads161 supported;3378 checks,170 earlier fields exact.24 currently relevant pending choices all native food-care, no optional menu; no active policy change.",
       "limit": "Conditional observed body feedback timing, not proof of cause or enough dosage; no absence-as-negative, no action withholding or demonstrated survival effect. Experimental only."
     }
   ]

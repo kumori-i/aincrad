@@ -1,0 +1,2088 @@
+{
+  "seed": 74275,
+  "rawSha256": "f01f7fa45327f8155a74b9e326fd13a68a3507835423377e8d58917bc2b0df6b",
+  "total": 11,
+  "counts": {
+    "no-relevant-supported-pending-effect": 11
+  },
+  "records": [
+    {
+      "actor": "mira",
+      "target": "object:852",
+      "t": 6267,
+      "at": 104.44999999999536,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:852"
+        },
+        "score": 9.871921347919852,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "steady",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 52.833333333331616,
+      "elapsed": 51.61666666666374,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:599",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 31,
+          "acquiredAt": 44.9666666666654,
+          "outputTarget": "object:852",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 40,
+          "sampledAt": 52.833333333331616,
+          "ingestionId": "ingestion:2",
+          "feedbackId": "feedback:54",
+          "recognitionEvent": 256,
+          "recognizedAt": 326.86666666669805,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:852",
+      "t": 7518,
+      "at": 125.29999999999417,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:852"
+        },
+        "score": 9.940275880042464,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 52.833333333331616,
+      "elapsed": 72.46666666666255,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 125.29999999999417,
+            "target": "object:852",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 52.833333333331616,
+            "ingestionId": "ingestion:2"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": false,
+              "distinct": 1,
+              "instances": [
+                {
+                  "target": "object:853",
+                  "delay": 45.48333333333075,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 87,
+                      "delay": 45.48333333333075
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:599",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 31,
+          "acquiredAt": 44.9666666666654,
+          "outputTarget": "object:852",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 40,
+          "sampledAt": 52.833333333331616,
+          "ingestionId": "ingestion:2",
+          "feedbackId": "feedback:54",
+          "recognitionEvent": 256,
+          "recognizedAt": 326.86666666669805,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:852",
+      "t": 8618,
+      "at": 143.63333333333978,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:852"
+        },
+        "score": 9.661082457751036,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 52.833333333331616,
+      "elapsed": 90.80000000000817,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 143.63333333333978,
+            "target": "object:852",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 52.833333333331616,
+            "ingestionId": "ingestion:2"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": false,
+              "distinct": 1,
+              "instances": [
+                {
+                  "target": "object:853",
+                  "delay": 45.48333333333075,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 87,
+                      "delay": 45.48333333333075
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:599",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 31,
+          "acquiredAt": 44.9666666666654,
+          "outputTarget": "object:852",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 40,
+          "sampledAt": 52.833333333331616,
+          "ingestionId": "ingestion:2",
+          "feedbackId": "feedback:54",
+          "recognitionEvent": 256,
+          "recognizedAt": 326.86666666669805,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:856",
+      "t": 9122,
+      "at": 152.03333333334646,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:856"
+        },
+        "score": 9.547256658785045,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 106.1333333333286,
+      "elapsed": 45.90000000001787,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 152.03333333334646,
+            "target": "object:856",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 106.1333333333286,
+            "ingestionId": "ingestion:6"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 3,
+              "median": 45.48333333333075,
+              "earliest": 45.48333333333075,
+              "latest": 45.48333333333433,
+              "instances": [
+                {
+                  "target": "object:849",
+                  "delay": 45.48333333333075,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:3",
+                      "event": 85,
+                      "delay": 45.48333333333075
+                    }
+                  ]
+                },
+                {
+                  "target": "object:848",
+                  "delay": 45.48333333333075,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 88,
+                      "delay": 45.48333333333075
+                    }
+                  ]
+                },
+                {
+                  "target": "object:851",
+                  "delay": 45.48333333333433,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:5",
+                      "event": 96,
+                      "delay": 45.48333333333433
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:167",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 71,
+          "acquiredAt": 102.18333333332882,
+          "outputTarget": "object:856",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 73,
+          "sampledAt": 106.1333333333286,
+          "ingestionId": "ingestion:6",
+          "feedbackId": "feedback:73",
+          "recognitionEvent": 300,
+          "recognizedAt": 376.14999999998656,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:856",
+      "t": 15147,
+      "at": 252.45000000009304,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:856"
+        },
+        "score": 8.80600135633722,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 106.1333333333286,
+      "elapsed": 146.31666666676443,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 252.45000000009304,
+            "target": "object:856",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 106.1333333333286,
+            "ingestionId": "ingestion:6"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 3,
+              "median": 45.48333333336953,
+              "earliest": 45.48333333333075,
+              "latest": 45.48333333336953,
+              "instances": [
+                {
+                  "target": "object:849",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:3",
+                      "event": 85,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:9",
+                      "event": 125,
+                      "delay": 45.483333333366886
+                    },
+                    {
+                      "ingestion": "ingestion:18",
+                      "event": 163,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:26",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:28",
+                      "event": 186,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:29",
+                      "event": 188,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:848",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 88,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 128,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:19",
+                      "event": 166,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:21",
+                      "event": 168,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:24",
+                      "event": 173,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:25",
+                      "event": 178,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:851",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:5",
+                      "event": 96,
+                      "delay": 45.48333333333433
+                    },
+                    {
+                      "ingestion": "ingestion:14",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:30",
+                      "event": 194,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:167",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 71,
+          "acquiredAt": 102.18333333332882,
+          "outputTarget": "object:856",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 73,
+          "sampledAt": 106.1333333333286,
+          "ingestionId": "ingestion:6",
+          "feedbackId": "feedback:73",
+          "recognitionEvent": 300,
+          "recognizedAt": 376.14999999998656,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:862",
+      "t": 16924,
+      "at": 282.0666666667388,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:862"
+        },
+        "score": 9.405030605848879,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 226.416666666739,
+      "elapsed": 55.64999999999981,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 282.0666666667388,
+            "target": "object:862",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 226.416666666739,
+            "ingestionId": "ingestion:22"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 3,
+              "median": 45.48333333336953,
+              "earliest": 45.48333333333075,
+              "latest": 45.48333333336953,
+              "instances": [
+                {
+                  "target": "object:853",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 87,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:6",
+                      "event": 124,
+                      "delay": 45.483333333366645
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 158,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:11",
+                      "event": 161,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:12",
+                      "event": 164,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:13",
+                      "event": 169,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:855",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:7",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:16",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:861",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:15",
+                      "event": 179,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:862",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 159,
+          "acquiredAt": 218.81666666673294,
+          "outputTarget": "object:862",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 165,
+          "sampledAt": 226.416666666739,
+          "ingestionId": "ingestion:22",
+          "feedbackId": "feedback:86",
+          "recognitionEvent": 399,
+          "recognizedAt": 496.4333333332105,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:862",
+      "t": 19071,
+      "at": 317.8500000000396,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:862"
+        },
+        "score": 8.038000897038728,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 226.416666666739,
+      "elapsed": 91.4333333333006,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 317.8500000000396,
+            "target": "object:862",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 226.416666666739,
+            "ingestionId": "ingestion:22"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 3,
+              "median": 45.48333333334081,
+              "earliest": 45.48333333329197,
+              "latest": 45.48333333336953,
+              "instances": [
+                {
+                  "target": "object:853",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 87,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:6",
+                      "event": 124,
+                      "delay": 45.483333333366645
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 158,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:11",
+                      "event": 161,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:12",
+                      "event": 164,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:13",
+                      "event": 169,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:855",
+                  "delay": 45.48333333330331,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:7",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:16",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:27",
+                      "event": 223,
+                      "delay": 45.483333333306206
+                    },
+                    {
+                      "ingestion": "ingestion:29",
+                      "event": 226,
+                      "delay": 45.48333333330041
+                    },
+                    {
+                      "ingestion": "ingestion:31",
+                      "event": 229,
+                      "delay": 45.48333333329467
+                    },
+                    {
+                      "ingestion": "ingestion:34",
+                      "event": 232,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                },
+                {
+                  "target": "object:861",
+                  "delay": 45.48333333334081,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:15",
+                      "event": 179,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:25",
+                      "event": 219,
+                      "delay": 45.48333333331209
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:862",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 159,
+          "acquiredAt": 218.81666666673294,
+          "outputTarget": "object:862",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 165,
+          "sampledAt": 226.416666666739,
+          "ingestionId": "ingestion:22",
+          "feedbackId": "feedback:86",
+          "recognitionEvent": 399,
+          "recognizedAt": 496.4333333332105,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:873",
+      "t": 26965,
+      "at": 449.4166666665866,
+      "base": {
+        "action": {
+          "type": "release",
+          "targetId": "object:873"
+        },
+        "score": 9.974808500614017,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "wet",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 384.49999999997897,
+      "elapsed": 64.91666666660763,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 449.4166666665866,
+            "target": "object:873",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 384.49999999997897,
+            "ingestionId": "ingestion:75"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 5,
+              "median": 45.48333333336922,
+              "earliest": 33.1666666666365,
+              "latest": 45.48333333336953,
+              "instances": [
+                {
+                  "target": "object:849",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:3",
+                      "event": 85,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:9",
+                      "event": 125,
+                      "delay": 45.483333333366886
+                    },
+                    {
+                      "ingestion": "ingestion:18",
+                      "event": 163,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:26",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:28",
+                      "event": 186,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:29",
+                      "event": 188,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:848",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 88,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 128,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:19",
+                      "event": 166,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:21",
+                      "event": 168,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:24",
+                      "event": 173,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:25",
+                      "event": 178,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:851",
+                  "delay": 45.48333333336922,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:5",
+                      "event": 96,
+                      "delay": 45.48333333333433
+                    },
+                    {
+                      "ingestion": "ingestion:14",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:30",
+                      "event": 194,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:31",
+                      "event": 198,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:32",
+                      "event": 200,
+                      "delay": 45.483333333368904
+                    },
+                    {
+                      "ingestion": "ingestion:33",
+                      "event": 204,
+                      "delay": 45.48333333336342
+                    }
+                  ]
+                },
+                {
+                  "target": "object:863",
+                  "delay": 33.16666666667339,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:39",
+                      "event": 212,
+                      "delay": 33.16666666667339
+                    }
+                  ]
+                },
+                {
+                  "target": "object:870",
+                  "delay": 33.1666666666365,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:64",
+                      "event": 290,
+                      "delay": 33.1666666666365
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:600",
+          "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "pull",
+          "firstEvent": 301,
+          "acquiredAt": 378.63333333331764,
+          "outputTarget": "object:873",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 306,
+          "sampledAt": 384.49999999997897,
+          "ingestionId": "ingestion:75",
+          "feedbackId": "feedback:116",
+          "recognitionEvent": 474,
+          "recognizedAt": 654.5166666664,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:879",
+      "t": 37746,
+      "at": 629.0999999997565,
+      "base": {
+        "action": {
+          "type": "pull",
+          "targetId": "object:879"
+        },
+        "score": 9.95168883772567,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "priorPaidSampleAt": 502.2666666665385,
+      "elapsed": 126.83333333321798,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 629.0999999997565,
+            "target": "object:879",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 502.2666666665385,
+            "ingestionId": "ingestion:110"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 7,
+              "median": 45.48333333336922,
+              "earliest": 33.1666666666365,
+              "latest": 198.94999999981906,
+              "instances": [
+                {
+                  "target": "object:849",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:3",
+                      "event": 85,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:9",
+                      "event": 125,
+                      "delay": 45.483333333366886
+                    },
+                    {
+                      "ingestion": "ingestion:18",
+                      "event": 163,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:26",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:28",
+                      "event": 186,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:29",
+                      "event": 188,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:848",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 88,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 128,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:19",
+                      "event": 166,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:21",
+                      "event": 168,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:24",
+                      "event": 173,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:25",
+                      "event": 178,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:851",
+                  "delay": 45.48333333336922,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:5",
+                      "event": 96,
+                      "delay": 45.48333333333433
+                    },
+                    {
+                      "ingestion": "ingestion:14",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:30",
+                      "event": 194,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:31",
+                      "event": 198,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:32",
+                      "event": 200,
+                      "delay": 45.483333333368904
+                    },
+                    {
+                      "ingestion": "ingestion:33",
+                      "event": 204,
+                      "delay": 45.48333333336342
+                    }
+                  ]
+                },
+                {
+                  "target": "object:863",
+                  "delay": 33.16666666667339,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:39",
+                      "event": 212,
+                      "delay": 33.16666666667339
+                    }
+                  ]
+                },
+                {
+                  "target": "object:870",
+                  "delay": 116.05833333322778,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:64",
+                      "event": 290,
+                      "delay": 33.1666666666365
+                    },
+                    {
+                      "ingestion": "ingestion:71",
+                      "event": 452,
+                      "delay": 198.94999999981906
+                    }
+                  ]
+                },
+                {
+                  "target": "object:875",
+                  "delay": 33.1666666666365,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:88",
+                      "event": 376,
+                      "delay": 33.1666666666365
+                    }
+                  ]
+                },
+                {
+                  "target": "object:882",
+                  "delay": 33.1666666666365,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:111",
+                      "event": 450,
+                      "delay": 33.1666666666365
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:879",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 391,
+          "acquiredAt": 479.3166666665594,
+          "outputTarget": "object:879",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 407,
+          "sampledAt": 502.2666666665385,
+          "ingestionId": "ingestion:110",
+          "feedbackId": "feedback:125",
+          "recognitionEvent": 546,
+          "recognizedAt": 772.2833333329596,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:879",
+      "t": 39132,
+      "at": 652.1999999997355,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:879"
+        },
+        "score": 9.850996592547745,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "priorPaidSampleAt": 502.2666666665385,
+      "elapsed": 149.93333333319697,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 652.1999999997355,
+            "target": "object:879",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 502.2666666665385,
+            "ingestionId": "ingestion:110"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 7,
+              "median": 45.48333333336922,
+              "earliest": 33.1666666666365,
+              "latest": 198.94999999981906,
+              "instances": [
+                {
+                  "target": "object:849",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:3",
+                      "event": 85,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:9",
+                      "event": 125,
+                      "delay": 45.483333333366886
+                    },
+                    {
+                      "ingestion": "ingestion:18",
+                      "event": 163,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:26",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:28",
+                      "event": 186,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:29",
+                      "event": 188,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:848",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 88,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 128,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:19",
+                      "event": 166,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:21",
+                      "event": 168,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:24",
+                      "event": 173,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:25",
+                      "event": 178,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:851",
+                  "delay": 45.48333333336922,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:5",
+                      "event": 96,
+                      "delay": 45.48333333333433
+                    },
+                    {
+                      "ingestion": "ingestion:14",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:30",
+                      "event": 194,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:31",
+                      "event": 198,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:32",
+                      "event": 200,
+                      "delay": 45.483333333368904
+                    },
+                    {
+                      "ingestion": "ingestion:33",
+                      "event": 204,
+                      "delay": 45.48333333336342
+                    }
+                  ]
+                },
+                {
+                  "target": "object:863",
+                  "delay": 33.16666666667339,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:39",
+                      "event": 212,
+                      "delay": 33.16666666667339
+                    }
+                  ]
+                },
+                {
+                  "target": "object:870",
+                  "delay": 116.05833333322778,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:64",
+                      "event": 290,
+                      "delay": 33.1666666666365
+                    },
+                    {
+                      "ingestion": "ingestion:71",
+                      "event": 452,
+                      "delay": 198.94999999981906
+                    }
+                  ]
+                },
+                {
+                  "target": "object:875",
+                  "delay": 33.1666666666365,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:88",
+                      "event": 376,
+                      "delay": 33.1666666666365
+                    }
+                  ]
+                },
+                {
+                  "target": "object:882",
+                  "delay": 33.1666666666365,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:111",
+                      "event": 450,
+                      "delay": 33.1666666666365
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": [
+        {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "sourceTarget": "object:879",
+          "sourceCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "firstMotor": "grasp",
+          "firstEvent": 391,
+          "acquiredAt": 479.3166666665594,
+          "outputTarget": "object:879",
+          "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "secondMotor": "sample",
+          "secondEvent": 407,
+          "sampledAt": 502.2666666665385,
+          "ingestionId": "ingestion:110",
+          "feedbackId": "feedback:125",
+          "recognitionEvent": 546,
+          "recognizedAt": 772.2833333329596,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none"
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:862",
+      "t": 52833,
+      "at": 880.5499999995278,
+      "base": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:862"
+        },
+        "score": 4.19757926305756,
+        "origin": null
+      },
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "priorPaidSampleAt": 226.416666666739,
+      "elapsed": 654.1333333327889,
+      "fixedWindowAlreadyElapsed": true,
+      "queries": [
+        {
+          "q": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "at": 880.5499999995278,
+            "target": "object:862",
+            "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+            "detail": null,
+            "motor": "sample",
+            "need": "energy",
+            "sampledAt": 226.416666666739,
+            "ingestionId": "ingestion:22"
+          },
+          "result": {
+            "reason": "insufficient-local-timing-evidence",
+            "authority": false,
+            "guaranteed": false,
+            "broad": {
+              "supported": true,
+              "distinct": 8,
+              "median": 45.48333333329197,
+              "earliest": 33.1666666666365,
+              "latest": 198.94999999981906,
+              "instances": [
+                {
+                  "target": "object:853",
+                  "delay": 45.48333333336953,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:4",
+                      "event": 87,
+                      "delay": 45.48333333333075
+                    },
+                    {
+                      "ingestion": "ingestion:6",
+                      "event": 124,
+                      "delay": 45.483333333366645
+                    },
+                    {
+                      "ingestion": "ingestion:10",
+                      "event": 158,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:11",
+                      "event": 161,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:12",
+                      "event": 164,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:13",
+                      "event": 169,
+                      "delay": 45.48333333336953
+                    }
+                  ]
+                },
+                {
+                  "target": "object:855",
+                  "delay": 45.48333333330331,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:7",
+                      "event": 135,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:16",
+                      "event": 182,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:27",
+                      "event": 223,
+                      "delay": 45.483333333306206
+                    },
+                    {
+                      "ingestion": "ingestion:29",
+                      "event": 226,
+                      "delay": 45.48333333330041
+                    },
+                    {
+                      "ingestion": "ingestion:31",
+                      "event": 229,
+                      "delay": 45.48333333329467
+                    },
+                    {
+                      "ingestion": "ingestion:34",
+                      "event": 232,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                },
+                {
+                  "target": "object:861",
+                  "delay": 45.48333333329197,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:15",
+                      "event": 179,
+                      "delay": 45.48333333336953
+                    },
+                    {
+                      "ingestion": "ingestion:25",
+                      "event": 219,
+                      "delay": 45.48333333331209
+                    },
+                    {
+                      "ingestion": "ingestion:40",
+                      "event": 263,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:42",
+                      "event": 266,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:45",
+                      "event": 269,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:47",
+                      "event": 275,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                },
+                {
+                  "target": "object:867",
+                  "delay": 45.48333333329197,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:51",
+                      "event": 284,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:61",
+                      "event": 331,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:71",
+                      "event": 363,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:72",
+                      "event": 366,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:73",
+                      "event": 371,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:74",
+                      "event": 373,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                },
+                {
+                  "target": "object:858",
+                  "delay": 116.05833333322778,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:60",
+                      "event": 315,
+                      "delay": 33.1666666666365
+                    },
+                    {
+                      "ingestion": "ingestion:68",
+                      "event": 452,
+                      "delay": 198.94999999981906
+                    }
+                  ]
+                },
+                {
+                  "target": "object:876",
+                  "delay": 45.48333333329197,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:75",
+                      "event": 385,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:83",
+                      "event": 429,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:92",
+                      "event": 448,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:93",
+                      "event": 449,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:94",
+                      "event": 450,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:95",
+                      "event": 451,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                },
+                {
+                  "target": "object:884",
+                  "delay": 45.48333333329197,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:106",
+                      "event": 497,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:108",
+                      "event": 532,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:114",
+                      "event": 580,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:115",
+                      "event": 583,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:116",
+                      "event": 586,
+                      "delay": 45.48333333329197
+                    },
+                    {
+                      "ingestion": "ingestion:117",
+                      "event": 588,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                },
+                {
+                  "target": "object:891",
+                  "delay": 45.48333333329197,
+                  "examples": [
+                    {
+                      "ingestion": "ingestion:118",
+                      "event": 596,
+                      "delay": 45.48333333329197
+                    }
+                  ]
+                }
+              ]
+            },
+            "coarse": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "detail": {
+              "supported": false,
+              "distinct": 0,
+              "instances": []
+            },
+            "selected": null,
+            "forecast": null
+          }
+        }
+      ],
+      "options": [],
+      "reason": "no-relevant-supported-pending-effect",
+      "laterActualBodyEvidence": []
+    }
+  ],
+  "limit": "Selection entirely prior-only; later actual evidence shown for analysis, not selection. No behavioral change. Retention can occupy capacity; compare effects, not just hold time."
+}

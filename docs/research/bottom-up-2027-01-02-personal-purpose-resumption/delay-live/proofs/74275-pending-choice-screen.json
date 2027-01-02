@@ -1,0 +1,1205 @@
+{
+  "seed": 74275,
+  "rawSha256": "f01f7fa45327f8155a74b9e326fd13a68a3507835423377e8d58917bc2b0df6b",
+  "counts": {
+    "native-care-or-no-optional-menu": 24
+  },
+  "total": 24,
+  "records": [
+    {
+      "actor": "aster",
+      "t": 10849,
+      "at": 180.8166666667027,
+      "target": "object:848",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:19",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.483333333366886
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 225.6500000000717,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 236.31666666674687,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 11064,
+      "at": 184.4000000000389,
+      "target": "object:848",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:21",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 229.2333333334079,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 239.90000000008305,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 11276,
+      "at": 187.93333333337503,
+      "target": "object:848",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:24",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 232.76666666674404,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 243.4333333334192,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 11486,
+      "at": 191.43333333337782,
+      "target": "object:849",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:18",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 14.900000000011858,
+          "laterActualFeedback": [
+            {
+              "at": 222.0166666667355,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 232.68333333341064,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 11693,
+      "at": 194.88333333338056,
+      "target": "object:849",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:26",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 239.71666666674957,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 250.38333333342473,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 11897,
+      "at": 198.28333333338327,
+      "target": "object:849",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:28",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 243.11666666675228,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 253.78333333342744,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 12299,
+      "at": 204.9833333333886,
+      "target": "object:851",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:30",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 249.8166666667576,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 260.4833333334251,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 12496,
+      "at": 208.26666666672455,
+      "target": "object:851",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:31",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 253.10000000009356,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 263.76666666675544,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 12691,
+      "at": 211.51666666672713,
+      "target": "object:851",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "waning",
+        "stamina": "easy breathing",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:32",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6500000000005173,
+          "laterActualFeedback": [
+            {
+              "at": 256.3500000000955,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 267.0166666667525,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 23950,
+      "at": 399.1666666666323,
+      "target": "object:854",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:77",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": []
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 24128,
+      "at": 402.13333333329626,
+      "target": "object:854",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:78",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": []
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 24305,
+      "at": 405.0833333332936,
+      "target": "object:854",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:79",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": []
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 24868,
+      "at": 414.4666666666184,
+      "target": "object:859",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:83",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": []
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 24971,
+      "at": 416.1833333332835,
+      "target": "object:867",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:71",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 460.9999999999094,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 491.5499999998816,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 25042,
+      "at": 417.36666666661574,
+      "target": "object:859",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:84",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": []
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 25154,
+      "at": 419.2333333332807,
+      "target": "object:867",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:72",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 464.0499999999066,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 494.59999999987883,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "t": 25215,
+      "at": 420.24999999994645,
+      "target": "object:859",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:85",
+          "knownWindow": {
+            "earliest": 45.48333333333075,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": []
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 25336,
+      "at": 422.2666666666113,
+      "target": "object:867",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:73",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 467.0833333332372,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 497.6333333332094,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 32165,
+      "at": 536.0833333331744,
+      "target": "object:876",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:92",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 580.8999999998003,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 611.4499999997726,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 32339,
+      "at": 538.9833333331718,
+      "target": "object:876",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:93",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 583.7999999997977,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 614.3499999997699,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 32512,
+      "at": 541.8666666665025,
+      "target": "object:876",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:94",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 586.6833333331284,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 617.2333333331006,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 48180,
+      "at": 802.9999999995983,
+      "target": "object:884",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:114",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 847.8166666662243,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 878.3666666661965,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 48349,
+      "at": 805.8166666662624,
+      "target": "object:884",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:115",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 850.6333333328884,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 881.1833333328606,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "t": 48517,
+      "at": 808.6166666662599,
+      "target": "object:884",
+      "reason": "native-care-or-no-optional-menu",
+      "nativeNeed": "food",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "alternatives": [],
+      "pending": [
+        {
+          "need": "energy",
+          "ingestion": "ingestion:116",
+          "knownWindow": {
+            "earliest": 45.48333333329197,
+            "latest": 45.48333333336953
+          },
+          "elapsed": 0.6666666666660603,
+          "laterActualFeedback": [
+            {
+              "at": 853.4333333328858,
+              "effect": "sustained",
+              "hunger": "easing",
+              "thirst": "unchanged",
+              "energy": "easing",
+              "pain": "none"
+            },
+            {
+              "at": 883.983333332858,
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limit": "No inference that an earlier dose is sufficient; later actual records are not selection inputs. No action influence."
+}

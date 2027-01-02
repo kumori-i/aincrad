@@ -182,3 +182,4 @@ export {createPrivateOpportunityIntention,OPPORTUNITY_INTENTION_RULES} from './e
 export {appraiseOpportunityFeasibility} from './experimental/opportunity-feasibility-appraisal.mjs';
 export {createPrivatePersonalPurpose} from './experimental/private-personal-purpose.mjs';
 export {createOwnDelayedEffectMemory,DELAYED_EFFECT_RULES} from './experimental/own-delayed-effect.mjs';
+export {createDelayedEffectModule} from './experimental/own-delayed-effect-assembly.mjs';

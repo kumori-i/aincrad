@@ -1,0 +1,219 @@
+[
+  {
+    "seed": 74280,
+    "arm": "active",
+    "actor": "mira",
+    "target": "object:865",
+    "arrivalTick": 41228,
+    "firstContactTick": 41388,
+    "delayAfterArrival": 2.6666666666666665,
+    "decisions": 1,
+    "needs": {
+      "understanding": 1
+    },
+    "actions": {
+      "grasp": 1
+    },
+    "firstDecisions": [
+      {
+        "t": 41268,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 687.7999999997031,
+        "action": {
+          "type": "grasp",
+          "targetId": "object:865"
+        },
+        "need": "understanding"
+      }
+    ],
+    "firstBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "hot",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "lastBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "hot",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "visibleFrames": 11,
+    "reachableFrames": 11,
+    "positivePeerContactFrames": 0,
+    "totalFrames": 11
+  },
+  {
+    "seed": 74280,
+    "arm": "control",
+    "actor": "mira",
+    "target": "object:865",
+    "arrivalTick": 41261,
+    "firstContactTick": 47061,
+    "delayAfterArrival": 96.66666666666667,
+    "decisions": 8,
+    "needs": {
+      "understanding": 2,
+      "rest": 1,
+      "food": 5
+    },
+    "actions": {
+      "strike": 1,
+      "rest": 1,
+      "sample": 3,
+      "move": 1,
+      "pull": 1,
+      "inspect_object": 1
+    },
+    "firstDecisions": [
+      {
+        "t": 41301,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 688.3499999997026,
+        "action": {
+          "type": "strike",
+          "targetId": "object:623"
+        },
+        "need": "understanding"
+      },
+      {
+        "t": 41513,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 691.8833333330327,
+        "action": {
+          "type": "rest",
+          "seconds": 75
+        },
+        "need": "rest"
+      },
+      {
+        "t": 46054,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 767.5666666662972,
+        "action": {
+          "type": "sample",
+          "targetId": "object:855"
+        },
+        "need": "food"
+      },
+      {
+        "t": 46215,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 770.2499999996281,
+        "action": {
+          "type": "sample",
+          "targetId": "object:868"
+        },
+        "need": "food"
+      },
+      {
+        "t": 46376,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 772.933333332959,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": 2880,
+            "y": -1920
+          }
+        },
+        "need": "food"
+      },
+      {
+        "t": 46581,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 776.3499999996226,
+        "action": {
+          "type": "pull",
+          "targetId": "object:761"
+        },
+        "need": "food"
+      },
+      {
+        "t": 46834,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 780.5666666662854,
+        "action": {
+          "type": "sample",
+          "targetId": "object:869"
+        },
+        "need": "food"
+      },
+      {
+        "t": 46994,
+        "actor": "mira",
+        "epoch": 0,
+        "at": 783.2333333329497,
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:865"
+        },
+        "need": "understanding"
+      }
+    ],
+    "firstBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "hot",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "lastBody": {
+      "hunger": "content",
+      "thirst": "quenched",
+      "thermal": "hot",
+      "energy": "waning",
+      "stamina": "breathing hard",
+      "fatigue": "fresh",
+      "sleepiness": "alert",
+      "pain": "none",
+      "wetness": "dry",
+      "overall": "settled",
+      "activity": "awake",
+      "digestion": "settled",
+      "sleep": "awake",
+      "relief": "easing"
+    },
+    "visibleFrames": 387,
+    "reachableFrames": 37,
+    "positivePeerContactFrames": 0,
+    "totalFrames": 387
+  }
+]

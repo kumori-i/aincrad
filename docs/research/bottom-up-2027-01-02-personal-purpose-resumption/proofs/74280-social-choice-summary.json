@@ -1,0 +1,143 @@
+{
+  "seed": 74280,
+  "actor": "mira",
+  "at": 686.0333333330381,
+  "observedTarget": "object:865",
+  "observationToChoiceSeconds": 21.53333333303806,
+  "learnedProbability": 0.8571428571428571,
+  "priorDistinctOwnTargets": 11,
+  "exactPrefixCounts": {
+    "frames": 5488,
+    "heldHandlingFrames": 5488,
+    "selfCustodyFrames": 5488,
+    "rows": 1347,
+    "decisions": 449,
+    "goalSnapshots": 898,
+    "availabilityEvents": 31,
+    "metabolicReceipts": 104,
+    "digestiveTransfers": 101,
+    "availabilityQueries": 255,
+    "menus": 275,
+    "menuBodies": 275,
+    "contacts": 211,
+    "private-training": 228,
+    "private-queries": 21
+  },
+  "activeRoutePaid": 1.0999999999989996,
+  "controlRoutePaid": 1.6499999999984993,
+  "activeGraspCompleted": 689.8,
+  "controlGraspCompleted": 787.0166666666667,
+  "graspImprovementSeconds": 97.21666666666667,
+  "activeLater": [
+    {
+      "t": 41388,
+      "request": {
+        "type": "grasp",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 1.99241309060578,
+        "materialId": "object:865"
+      },
+      "delta": 1
+    },
+    {
+      "t": 42009,
+      "request": {
+        "type": "release",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "object_released",
+        "durationSeconds": 0.9563582834907743
+      },
+      "delta": -1
+    }
+  ],
+  "controlLater": [
+    {
+      "t": 47061,
+      "request": {
+        "type": "inspect_object",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "OBJECT_OBSERVED",
+        "durationSeconds": 1.1111505815703344
+      },
+      "delta": 0
+    },
+    {
+      "t": 47221,
+      "request": {
+        "type": "grasp",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "object_held",
+        "durationSeconds": 1.99241309060578,
+        "materialId": "object:865"
+      },
+      "delta": 1
+    },
+    {
+      "t": 50558,
+      "request": {
+        "type": "pull",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": false,
+        "code": "nothing_detached",
+        "durationSeconds": 3.4624327311028704
+      },
+      "delta": 0
+    },
+    {
+      "t": 50717,
+      "request": {
+        "type": "sample",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "SWALLOWED",
+        "durationSeconds": 1.977562900187514,
+        "ingestionId": "ingestion:178"
+      },
+      "delta": 0
+    },
+    {
+      "t": 59191,
+      "request": {
+        "type": "strike",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "object_struck",
+        "durationSeconds": 2.8298879484000796
+      },
+      "delta": 0
+    },
+    {
+      "t": 59289,
+      "request": {
+        "type": "release",
+        "targetId": "object:865"
+      },
+      "result": {
+        "ok": true,
+        "code": "object_released",
+        "durationSeconds": 0.9563582834907743
+      },
+      "delta": -1
+    }
+  ],
+  "limit": "Actual paid physical access to the exact object, not learned sample benefit or survival improvement."
+}

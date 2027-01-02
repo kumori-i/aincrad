@@ -2378,7 +2378,8 @@
       "status": "experimental-opt-in",
       "entry": "dna/experimental.mjs",
       "implementation": [
-        "dna/experimental/own-delayed-effect.mjs"
+        "dna/experimental/own-delayed-effect.mjs",
+        "dna/experimental/own-delayed-effect-assembly.mjs"
       ],
       "factory": "createOwnDelayedEffectMemory",
       "requires": [
@@ -2395,7 +2396,8 @@
       "capabilities": [
         "own-delayed-bodily-effect"
       ],
-      "scope": "Private firsthand attested physical episode, multiple independently recognized later sensory waves; prior distinct experiences predict empirical delay for relevant observed dimensions. No prescribed biological duration, action label, or dispatch."
+      "scope": "Private firsthand attested physical episode, multiple independently recognized later sensory waves; prior distinct experiences predict empirical delay for relevant observed dimensions. No prescribed biological duration, action label, or dispatch.",
+      "assemblyFactory": "createDelayedEffectModule"
     }
   ],
   "experimentalRuntime": {

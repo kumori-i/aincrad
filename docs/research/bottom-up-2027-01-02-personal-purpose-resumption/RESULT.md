@@ -114,3 +114,35 @@ is better. A separate read-only exact live native port calibration is
 underway to verify the same timing learner receives actual individual
 observations without modifying choices. Full 88-module package
 regression passed. Main/default/save/production unchanged.
+
+## Third independent social route: earlier actual custody
+In fresh 74280, Mira observed Aster release object:865, retained the
+observation 21.53 simulated seconds, and inferred release probability
+0.857 from 11 prior distinct personally observed/paid own examples.
+Matched control withheld the observation's route influence; 15 prior
+native/private evidence streams exactly matched at selection. Both
+agents selected already available native routes, paid and arrived at
+positive visible objects; active 1.1s vs control 1.65s. Active later
+independently grasped the exact observed object at 689.8s, control
+grasped at 787.017s: actual confirmed bodily custody **97.217 simulated
+seconds earlier**. Active later released it; control later sampled it
+and released it. No demonstrated dietary benefit for active and no
+overall survival claim. This is genuine learning-guided earlier
+physical access, independent of personal-purpose/timing shadows.
+Matched same 1800-second control is archived and not counted as an
+additional independent habitat in timing statistics.
+
+## Live timing verification (same 74275 calibration)
+3,378 independent receipt/query checks; 94 actual sample choices, 136
+own authenticated feedback waves, 282 live prior-only reads (161
+supported), no provenance skips, exact 170 prior native fields except
+validated final UUID. Timing comparison exactly reproduces earlier 113
+later-positive cases. 24 currently relevant pending timing opportunities
+were all existing food-care choices (content stomach, energy waning,
+overall settled), no genuine optional menu. 18 subsequently recognized
+the earlier sample's need-relevant effect, not used to choose. A separate
+11 actual optional material-disturbance screen had no relevant supported
+pending timing gate. No decision override. Next work is exposing
+genuine nonurgent care alternatives, preserving urgent bodily care and
+scientific controls. Native genome assembly integration source and
+lifecycle tests are prepared; exact matched run pending.

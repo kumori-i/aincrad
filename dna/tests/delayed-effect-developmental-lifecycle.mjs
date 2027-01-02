@@ -1,0 +1,15 @@
+import a from 'node:assert/strict';
+import {createDelayedEffectModule,createModularDevelopmentalGenome} from '../experimental.mjs';
+const config=()=>({categories:['observed','unresolved'],attestOutcome:(_,x)=>x.record,createProofPort:s=>({scope:s,close(){}}),createLifetimePort:(s,outcome)=>({scope:s,outcome,close(){}}),createBodyPort:(s,make)=>{const m=make((_,r)=>r);return {memory:m,close(){m.close();}}}});
+const module=createDelayedEffectModule((_,x)=>x);const G=createModularDevelopmentalGenome(config(),{modules:[module]});
+const A={actor:'aster',session:'a',epoch:0},M={actor:'mira',session:'m',epoch:0},av={...A,scene:'valley'},ac={...A,scene:'cave'},mv={...M,scene:'valley'};
+const l=G.open(A),h=G.open(M),v=l.lifetime.delayedEffect.get(av),c=l.lifetime.delayedEffect.get(ac),m=h.lifetime.delayedEffect.get(mv);
+const r=(i,s=av)=>({detail:null,record:{...s,ingestionId:'i'+i,outputTarget:'o'+i,outputCue:'cue',secondMotor:'sample',secondEvent:i*10+1,sampledAt:i,recognizedAt:i+10,recognitionEvent:i*10+2,feedbackId:'f'+i,effect:'sustained',pain:'none',hunger:'easing',thirst:'unchanged',energy:'easing'}});
+const q=(s=av)=>({...s,target:'new',cue:'cue',detail:null,motor:'sample',need:'energy',at:100});
+a.ok(v.receive(r(1)));a.ok(v.receive(r(2)));a.equal(v.query(q()).reason,'conditional-observed-delay');a.equal(v.query(q()).forecast.median,10);
+a.equal(m.receive(r(1)),null);a.equal(c.receive(r(1)),null);a.equal(m.query(q(mv)).reason,'insufficient-local-timing-evidence');a.equal(c.query(q(ac)).reason,'insufficient-local-timing-evidence');
+a.equal(l.lifetime.delayedEffect.get(mv),null);a.equal(l.lifetime.delayedEffect.get(av),v);a.equal(l.lifetime.extensions.get('delayedEffect'),l.lifetime.delayedEffect);
+a.equal(G.retire('aster'),true);a.equal(l.lifetime.delayedEffect.get(av),null);a.equal(v.query(q()).reason,'invalid-context');a.equal(c.inspect().length,0);a.equal(m.inspect().length,0);
+const next={actor:'aster',session:'a2',epoch:1},n=G.open(next),nv=n.lifetime.delayedEffect.get({...next,scene:'valley'});a.deepEqual(nv.inspect(),[]);a.equal(n.lifetime.delayedEffect.get(av),null);a.equal(h.lifetime.delayedEffect.get(mv),m);
+G.dispose();a.equal(h.lifetime.delayedEffect.get(mv),null);a.equal(nv.query(q({...next,scene:'valley'})).reason,'invalid-context');
+console.log('Delayed effect assembly: private lifetime, scene retention, cross-agent isolation and recovery retirement verified.');
