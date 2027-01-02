@@ -1,0 +1,7 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {classifyTypedOutcome} from './typed-outcome.mjs';import {assessAlternativeContinuation as assess} from './assess-alternative-continuation.mjs';import {cue} from './peer-cue.mjs';
+const d=JSON.parse(fs.readFileSync(process.argv[2])),gate=d.alternativeDecisions[0],c=d.contacts.find(x=>x.t===gate.t&&x.actorId===gate.actor),typed=classifyTypedOutcome(gate.actor,c);
+a(typed.ok&&typed.effect==='custody-acquired');const acq={...gate.scope,source:gate.z.source,output:typed.heldTarget,sourceCue:cue(typed.evidence.sourceBefore),outputCue:cue(typed.evidence.sourceAfter),motor:c.request.type,at:typed.clock.endedAt,endTick:c.endTick,decisionTick:gate.t,event:typed.eventId,effect:typed.effect,token:typed.token};
+const m=d.menus.find(x=>x.view.actor===gate.actor&&x.t>c.endTick),b=d.menuBodies.find(x=>x.actor===gate.actor&&x.t===m.t),entry={...m,body:b.body,lifecycle:b.lifecycle};
+const chains=d.chainReceipts.map(x=>x.record),z=assess(gate.scope,entry,chains,d.decisions,acq),without=assess(gate.scope,entry,[],d.decisions,acq);
+a.equal(z.reason,'eligible-private-alternative-continuation');a.equal(z.base.action.type,'strike');a.equal(z.choice.action.type,'sample');a.equal(without.reason,'no-private-prerequisite-continuation-support');
+const out={checks:5,calibrationOnly:true,actualMenuTick:m.t,acquisition:acq,body:b.body,z,without};fs.writeFileSync(process.argv[3],JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify({checks:5,t:m.t,base:z.base.action,choice:z.choice.action,gap:z.gap}));

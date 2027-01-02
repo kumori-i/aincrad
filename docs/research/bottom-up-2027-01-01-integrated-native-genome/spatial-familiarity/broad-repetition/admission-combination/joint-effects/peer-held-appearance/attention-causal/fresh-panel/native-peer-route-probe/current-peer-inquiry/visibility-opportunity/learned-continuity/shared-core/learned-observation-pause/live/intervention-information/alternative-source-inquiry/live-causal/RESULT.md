@@ -35,3 +35,10 @@ goal must expire after its opportunity has passed and must be allowed
 to abstain. Compare with this already verified acquisition-only arm;
 all outcomes including peer access and net bodily changes recorded.
 Independent fixed fresh sites 74241/74242 underway with no new rank.
+
+Whole-life energy context (same 600s): active Aster absorbed0 kcal
+versus43.54 in each control; active Mira145.55 versus174.58. Combined
+absorption145.55 versus218.12 kcal, although Mira had slightly more
+available energy at the endpoint (525.12 vs512.72) due to different
+activity costs. Neither target acquisition nor a single bodily metric
+alone constitutes a general survival or group benefit.

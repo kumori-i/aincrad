@@ -757,3 +757,18 @@ alone is not a nourishment benefit and may alter peer access adversely.
 Do not promote. Next test maintaining a tentative personally derived
 goal from a paid successful prerequisite to the next eligible existing
 action; independent fresh long-life holdouts also underway.
+
+### Jan2 00:17 UTC: retained own tentative goal led to actual new-source learning
+Three600s causal native lives after the same verified acquisition,
+636 matched checks. Mira personally grasped an unfamiliar matching
+object, retained her tentative private hypothesis, and selected an
+already available sample rather than strike. Actual swallowed295.05s,
+authenticated sustained hunger-energy relief340.53s. Both controls
+struck/released and never sampled. No further new experimental rank:
+native food-purpose selection sampled same source five additional
+times and chose later food-directed grasp. Six sustained and six
+water effects verified. Mira221.10 vs145.55 absorbed kcal compared
+with acquisition-only control; Aster6.33 vs0. Original ordinary
+Mira174.58/Aster43.54, so group/peer effects not generally beneficial.
+First live calibration only; portable bounded goal helper39 guards,
+7 actual candidate parity checks, not yet runtime-equivalent.

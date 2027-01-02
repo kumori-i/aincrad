@@ -1,0 +1,147 @@
+{
+  "checks": 5,
+  "calibrationOnly": true,
+  "actualMenuTick": 17535,
+  "acquisition": {
+    "actor": "mira",
+    "session": "capture-2",
+    "epoch": 0,
+    "scene": "valley",
+    "source": "object:735",
+    "output": "object:735",
+    "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+    "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+    "motor": "grasp",
+    "at": 291.5833333333968,
+    "endTick": 17495,
+    "decisionTick": 17362,
+    "event": 216,
+    "effect": "custody-acquired",
+    "token": {
+      "session": "capture-2",
+      "actor": "mira",
+      "epoch": 0,
+      "sequence": 100
+    }
+  },
+  "body": {
+    "hunger": "content",
+    "thirst": "quenched",
+    "thermal": "comfortable",
+    "energy": "waning",
+    "stamina": "breathing hard",
+    "fatigue": "fresh",
+    "sleepiness": "alert",
+    "pain": "none",
+    "wetness": "dry",
+    "overall": "settled",
+    "activity": "awake",
+    "digestion": "settled",
+    "sleep": "awake",
+    "relief": "easing"
+  },
+  "z": {
+    "reason": "eligible-private-alternative-continuation",
+    "authority": false,
+    "index": 1,
+    "source": "object:735",
+    "choice": {
+      "action": {
+        "type": "sample",
+        "targetId": "object:735"
+      },
+      "score": 9.523881880566478,
+      "origin": null
+    },
+    "base": {
+      "action": {
+        "type": "strike",
+        "targetId": "object:735"
+      },
+      "score": 9.95938586210832,
+      "origin": null
+    },
+    "gap": 0.4355039815418422,
+    "needs": [
+      "energy"
+    ],
+    "evidence": [
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:730",
+        "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 124,
+        "acquiredAt": 170.2666666666943,
+        "outputTarget": "object:730",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "secondMotor": "sample",
+        "secondEvent": 126,
+        "sampledAt": 174.13333333336405,
+        "ingestionId": "ingestion:7",
+        "feedbackId": "feedback:8",
+        "recognitionEvent": 160,
+        "recognizedAt": 219.61666666673358,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:730",
+        "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "firstMotor": "grasp",
+        "firstEvent": 124,
+        "acquiredAt": 170.2666666666943,
+        "outputTarget": "object:730",
+        "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+        "secondMotor": "sample",
+        "secondEvent": 164,
+        "sampledAt": 224.78333333340436,
+        "ingestionId": "ingestion:10",
+        "feedbackId": "feedback:15",
+        "recognitionEvent": 200,
+        "recognizedAt": 270.26666666674953,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      }
+    ],
+    "acquisition": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "source": "object:735",
+      "output": "object:735",
+      "sourceCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "outputCue": "[\"round\",\"red-green\",\"smooth\"]",
+      "motor": "grasp",
+      "at": 291.5833333333968,
+      "endTick": 17495,
+      "decisionTick": 17362,
+      "event": 216,
+      "effect": "custody-acquired",
+      "token": {
+        "session": "capture-2",
+        "actor": "mira",
+        "epoch": 0,
+        "sequence": 100
+      }
+    }
+  },
+  "without": {
+    "reason": "no-private-prerequisite-continuation-support",
+    "authority": false
+  }
+}
