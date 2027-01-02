@@ -2070,7 +2070,8 @@
       "entry": "dna/experimental.mjs",
       "implementation": [
         "dna/experimental/own-sensory-expert-judgment.mjs",
-        "dna/experimental/own-categorical-expert-judgment.mjs"
+        "dna/experimental/own-categorical-expert-judgment.mjs",
+        "dna/experimental/own-resource-expert-arbitration.mjs"
       ],
       "factory": "createOwnSensoryExpertJudgment",
       "requires": [
@@ -2085,14 +2086,28 @@
       },
       "capabilities": [
         "own-learned-sensory-expert-reliability",
-        "own-categorical-expert-reliability"
+        "own-categorical-expert-reliability",
+        "own-resource-expert-calibration"
       ],
       "categoricalParameters": {
         "historyLimit": 64,
         "minCalibration": 4,
         "maxExperts": 8
       },
-      "categoricalEntrypoint": "createOwnCategoricalExpertJudgment"
+      "categoricalEntrypoint": "createOwnCategoricalExpertJudgment",
+      "resourceExpertEntrypoint": "selectOwnResourceExpert",
+      "resourceExpertParameters": {
+        "historyLimit": 64,
+        "minimumDistinct": 4,
+        "experts": [
+          "marginal",
+          "appearance",
+          "history",
+          "extent"
+        ],
+        "baseline": "pose"
+      },
+      "resourceExpertScope": "Variable-duration paid private sensory calibration, distinct own targets and paired Brier error, no actual peer labels or policy authority."
     },
     {
       "id": "private-held-gesture-memory",
@@ -2193,6 +2208,47 @@
         "private-exact-resource-availability"
       ],
       "scope": "Private same-identity physically witnessed completed consumption separate from learned effect or skill; actual newer own sight reopens availability. Bounded per individual/epoch/scene, no default action authority or saved memory change."
+    },
+    {
+      "id": "private-peer-resource-judgment",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/private-peer-resource-judgment.mjs",
+        "dna/experimental/tentative-peer-resource-alternative.mjs"
+      ],
+      "factory": "createPrivatePeerResourceJudgment",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "ownLimit": 128,
+        "beliefLimit": 64,
+        "minimumFrames": 4,
+        "maxFrames": 240,
+        "frameTicks": 15,
+        "resampledPoints": 8,
+        "maxPoseDistance": 2.5,
+        "maxDurationRatio": 2,
+        "minimumDistinct": 3,
+        "priorMass": 2,
+        "highProbability": 0.8
+      },
+      "capabilities": [
+        "tentative-peer-resource-judgment",
+        "tentative-social-resource-alternative"
+      ],
+      "scope": "Actor-private own paid held-effect experience and comparable observer-visible relative geometry; strictly earlier distinct own targets, tentative probability only, positive later own sight reopens, no peer private labels, default authority or saved-state change.",
+      "alternativeEntrypoint": "tentativePeerResourceAlternative",
+      "alternativeParameters": {
+        "minimumProbability": 0.8,
+        "maximumScoreGap": 1.5,
+        "maxOptions": 64
+      },
+      "alternativeScope": "Optional existing same-motor visible alternative, only after own calibrated high probability and personally attested same-appearance paid competence. Protected care, positive sight, and no default authority."
     }
   ],
   "experimentalRuntime": {

@@ -1,3 +1,4 @@
+import {PEER_RESOURCE_JUDGMENT_RULES,RESOURCE_EXPERT_ARBITRATION_RULES,TENTATIVE_RESOURCE_ALTERNATIVE_RULES} from '../experimental.mjs';
 import {OBSERVED_OUTPUT_INQUIRY_RULES} from '../experimental.mjs';
 import {OBSERVED_SOURCE_OUTPUT_RULES,EPISTEMIC_RULES} from '../experimental.mjs';
 import {SOURCE_DETAIL_INQUIRY_RULES} from '../experimental.mjs';
@@ -27,6 +28,11 @@ for(const m of g.modules){
 }
 const byId=id=>g.modules.find(m=>m.id===id);
 assert.deepEqual(byId('firsthand-experience').parameters,EXPERIENCE_RULES);
+assert.deepEqual(byId('private-peer-resource-judgment').parameters,PEER_RESOURCE_JUDGMENT_RULES);
+assert.deepEqual(byId('private-peer-resource-judgment').alternativeParameters,TENTATIVE_RESOURCE_ALTERNATIVE_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('private-peer-resource-judgment').alternativeEntrypoint],'function');
+assert.deepEqual(byId('own-sensory-expert-judgment').resourceExpertParameters,RESOURCE_EXPERT_ARBITRATION_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-sensory-expert-judgment').resourceExpertEntrypoint],'function');
 assert.deepEqual(byId('dependency-memory').parameters,DEPENDENCY_RULES);
 assert.deepEqual(byId('outcome-prediction').parameters,PREDICTION_RULES);
 assert.deepEqual(byId('general-specific-prediction').parameters,GENERAL_SPECIFIC_RULES);

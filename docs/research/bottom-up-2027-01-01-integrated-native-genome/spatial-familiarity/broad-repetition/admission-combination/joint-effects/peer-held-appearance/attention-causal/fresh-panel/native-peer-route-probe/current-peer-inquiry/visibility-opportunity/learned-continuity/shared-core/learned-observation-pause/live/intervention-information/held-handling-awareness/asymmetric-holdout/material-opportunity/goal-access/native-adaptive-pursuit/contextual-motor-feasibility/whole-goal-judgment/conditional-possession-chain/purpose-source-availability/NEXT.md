@@ -44,3 +44,11 @@ measure longer identity continuity/reappearance and distinguish
 actual absence from momentary held-slot concealment. Form a
 tentative belief with later firsthand confirmation rather than
 reusing the exact own last-mouthful proof for peer behavior.
+
+Follow-on checkpoint: social-resource-judgment/RESULT.md and NEXT.md.
+Six native habitats now support private observer forecasting; a simple
+visible outline and own prior reliability selection improved estimates,
+while reappearance corrected overconfidence. One actual matched optional
+social judgment produced own paid custody where withheld observation
+led to an unavailable contact. Preserve strict evidential distinction and
+replicate naturally in independent habitats rather than tuning a task.

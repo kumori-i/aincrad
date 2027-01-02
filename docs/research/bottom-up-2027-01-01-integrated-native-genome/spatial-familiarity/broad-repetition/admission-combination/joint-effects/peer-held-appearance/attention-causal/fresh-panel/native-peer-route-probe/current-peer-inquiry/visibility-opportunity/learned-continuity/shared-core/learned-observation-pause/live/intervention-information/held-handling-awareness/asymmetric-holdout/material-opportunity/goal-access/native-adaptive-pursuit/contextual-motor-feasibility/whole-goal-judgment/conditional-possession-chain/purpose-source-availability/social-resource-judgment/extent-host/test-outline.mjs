@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {materialOutline,projectHeldHandling} from './held-handling-presentation.mjs';
+const actor={id:'m',scene:'w',position:{x:10,y:10},lifecycle:'AWAKE'},view={id:'a',scene:'w',position:{x:0,y:0},lifecycle:'AWAKE'},appearance={shape:'rough cube',color:'green',texture:'rough'};
+const pose={visibility:'handling',geometry:{body:{...actor.position},hands:[{x:15,y:10},{x:2,y:13}]},item:{id:'o',appearance,position:{x:15,y:10},outlineRadius:3,massGrams:27,ingestionId:'secret',finishedMaterial:true}};
+assert.equal(materialOutline(27),3);assert.equal(materialOutline(8),2);assert.equal(materialOutline(1),1);assert.equal(materialOutline(0),null);assert.equal(materialOutline(NaN),null);
+const all=projectHeldHandling(view,actor,pose,100,()=>true);assert.equal(all.item.outlineRadius,3);assert.deepEqual(Object.keys(all.item),['id','appearance','position','outlineRadius']);
+const occluded=projectHeldHandling(view,actor,pose,100,p=>p.x!==18);assert.equal(occluded.visibility,'handling');assert.equal(occluded.item.outlineRadius,undefined);
+const hidden=projectHeldHandling(view,actor,pose,100,p=>p.x!==15);assert.equal(hidden.visibility,'unknown');
+assert.equal(projectHeldHandling(view,actor,{...pose,item:{...pose.item,outlineRadius:100}},100,()=>true).item.outlineRadius,undefined);
+assert.equal(projectHeldHandling(view,{...actor,scene:'elsewhere'},pose,100,()=>true).visibility,'unknown');
+console.log('11 coarse outline, occlusion, scope and no-private-field checks passed');

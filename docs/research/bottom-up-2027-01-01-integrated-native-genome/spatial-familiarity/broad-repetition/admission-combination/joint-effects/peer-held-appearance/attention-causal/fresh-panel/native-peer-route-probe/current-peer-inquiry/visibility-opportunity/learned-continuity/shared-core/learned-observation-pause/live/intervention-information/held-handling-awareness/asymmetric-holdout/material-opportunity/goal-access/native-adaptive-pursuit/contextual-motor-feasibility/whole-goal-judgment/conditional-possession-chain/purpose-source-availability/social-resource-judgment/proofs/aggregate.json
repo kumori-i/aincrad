@@ -1,0 +1,5812 @@
+{
+  "groups": {
+    "priorCalibration": {
+      "sites": [
+        74263,
+        74264
+      ],
+      "training": 723,
+      "positiveOwn": 131,
+      "totalObserverQueries": 279,
+      "auditedQueries": 279,
+      "positive": 90,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 279,
+            "positive": 90,
+            "brierSum": 69.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 279,
+            "positive": 90,
+            "brierSum": 66.30155724514297,
+            "brierMean": 0.2376399901259605,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 174,
+            "lowCorrect": 124
+          },
+          "pose": {
+            "n": 279,
+            "positive": 90,
+            "brierSum": 56.138415628123894,
+            "brierMean": 0.20121295924058744,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 145,
+            "lowCorrect": 124
+          },
+          "appearance": {
+            "n": 279,
+            "positive": 90,
+            "brierSum": 54.004689410042346,
+            "brierMean": 0.19356519501807293,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 133,
+            "lowCorrect": 115
+          },
+          "history": {
+            "n": 279,
+            "positive": 90,
+            "brierSum": 47.18090248145343,
+            "brierMean": 0.16910717735287967,
+            "high": 6,
+            "highCorrect": 6,
+            "low": 158,
+            "lowCorrect": 140
+          },
+          "extent": {
+            "n": 279,
+            "positive": 90,
+            "brierSum": 56.138415628123894,
+            "brierMean": 0.20121295924058744,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 145,
+            "lowCorrect": 124
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 266,
+            "positive": 90,
+            "brierSum": 66.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 266,
+            "positive": 90,
+            "brierSum": 65.38821040434904,
+            "brierMean": 0.24582033986597382,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 164,
+            "lowCorrect": 114
+          },
+          "pose": {
+            "n": 266,
+            "positive": 90,
+            "brierSum": 55.22506878732997,
+            "brierMean": 0.20761304055387206,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 135,
+            "lowCorrect": 114
+          },
+          "appearance": {
+            "n": 266,
+            "positive": 90,
+            "brierSum": 53.09134256924842,
+            "brierMean": 0.19959151341822715,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 123,
+            "lowCorrect": 105
+          },
+          "history": {
+            "n": 266,
+            "positive": 90,
+            "brierSum": 46.267555640659495,
+            "brierMean": 0.17393817910022366,
+            "high": 6,
+            "highCorrect": 6,
+            "low": 148,
+            "lowCorrect": 130
+          },
+          "extent": {
+            "n": 266,
+            "positive": 90,
+            "brierSum": 55.22506878732997,
+            "brierMean": 0.20761304055387206,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 135,
+            "lowCorrect": 114
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 114,
+            "positive": 45,
+            "brierSum": 28.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 114,
+            "positive": 45,
+            "brierSum": 31.51045741638521,
+            "brierMean": 0.2764075211963615,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 53,
+            "lowCorrect": 34
+          },
+          "pose": {
+            "n": 114,
+            "positive": 45,
+            "brierSum": 25.884876721347354,
+            "brierMean": 0.22706032211708205,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 39,
+            "lowCorrect": 33
+          },
+          "appearance": {
+            "n": 114,
+            "positive": 45,
+            "brierSum": 23.751150503265805,
+            "brierMean": 0.2083434254672439,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 27,
+            "lowCorrect": 24
+          },
+          "history": {
+            "n": 114,
+            "positive": 45,
+            "brierSum": 16.927363574676885,
+            "brierMean": 0.1484856453919025,
+            "high": 6,
+            "highCorrect": 6,
+            "low": 52,
+            "lowCorrect": 49
+          },
+          "extent": {
+            "n": 114,
+            "positive": 45,
+            "brierSum": 25.884876721347354,
+            "brierMean": 0.22706032211708205,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 39,
+            "lowCorrect": 33
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 70,
+            "positive": 24,
+            "brierSum": 17.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 70,
+            "positive": 24,
+            "brierSum": 17.09325417021336,
+            "brierMean": 0.2441893452887623,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 28,
+            "lowCorrect": 20
+          },
+          "pose": {
+            "n": 70,
+            "positive": 24,
+            "brierSum": 14.098211170519772,
+            "brierMean": 0.20140301672171101,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 20
+          },
+          "appearance": {
+            "n": 70,
+            "positive": 24,
+            "brierSum": 13.767083868093216,
+            "brierMean": 0.19667262668704594,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 16,
+            "lowCorrect": 15
+          },
+          "history": {
+            "n": 70,
+            "positive": 24,
+            "brierSum": 6.943296939504299,
+            "brierMean": 0.09918995627863285,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 41,
+            "lowCorrect": 40
+          },
+          "extent": {
+            "n": 70,
+            "positive": 24,
+            "brierSum": 14.098211170519772,
+            "brierMean": 0.20140301672171101,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 20
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 119,
+      "retainedBeliefCorrect": 99,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 183,
+      "directSightReopenings": 183,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 49,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "priorIndependent": {
+      "sites": [
+        74265,
+        74266
+      ],
+      "training": 456,
+      "positiveOwn": 67,
+      "totalObserverQueries": 86,
+      "auditedQueries": 86,
+      "positive": 21,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 86,
+            "positive": 21,
+            "brierSum": 21.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 86,
+            "positive": 21,
+            "brierSum": 14.861265565782386,
+            "brierMean": 0.17280541355560913,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 42,
+            "lowCorrect": 35
+          },
+          "pose": {
+            "n": 86,
+            "positive": 21,
+            "brierSum": 13.146507525171414,
+            "brierMean": 0.15286636657176061,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 39,
+            "lowCorrect": 37
+          },
+          "appearance": {
+            "n": 86,
+            "positive": 21,
+            "brierSum": 12.850640022561864,
+            "brierMean": 0.14942604677397517,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 39,
+            "lowCorrect": 37
+          },
+          "history": {
+            "n": 86,
+            "positive": 21,
+            "brierSum": 12.152956845124223,
+            "brierMean": 0.14131345168749096,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 41,
+            "lowCorrect": 39
+          },
+          "extent": {
+            "n": 86,
+            "positive": 21,
+            "brierSum": 13.146507525171414,
+            "brierMean": 0.15286636657176061,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 39,
+            "lowCorrect": 37
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 74,
+            "positive": 17,
+            "brierSum": 18.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 74,
+            "positive": 17,
+            "brierSum": 12.715192090095814,
+            "brierMean": 0.17182692013642992,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 36,
+            "lowCorrect": 30
+          },
+          "pose": {
+            "n": 74,
+            "positive": 17,
+            "brierSum": 11.000434049484843,
+            "brierMean": 0.1486545141822276,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 33,
+            "lowCorrect": 32
+          },
+          "appearance": {
+            "n": 74,
+            "positive": 17,
+            "brierSum": 10.704566546875293,
+            "brierMean": 0.14465630468750396,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 33,
+            "lowCorrect": 32
+          },
+          "history": {
+            "n": 74,
+            "positive": 17,
+            "brierSum": 10.00688336943765,
+            "brierMean": 0.13522815364104934,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 35,
+            "lowCorrect": 34
+          },
+          "extent": {
+            "n": 74,
+            "positive": 17,
+            "brierSum": 11.000434049484843,
+            "brierMean": 0.1486545141822276,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 33,
+            "lowCorrect": 32
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 27,
+            "positive": 7,
+            "brierSum": 6.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 27,
+            "positive": 7,
+            "brierSum": 5.127840765434766,
+            "brierMean": 0.18992002834943578,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 27,
+            "positive": 7,
+            "brierSum": 4.059174262813632,
+            "brierMean": 0.150339787511616,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 14
+          },
+          "appearance": {
+            "n": 27,
+            "positive": 7,
+            "brierSum": 3.7633067602040815,
+            "brierMean": 0.1393817318594104,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 14
+          },
+          "history": {
+            "n": 27,
+            "positive": 7,
+            "brierSum": 3.06562358276644,
+            "brierMean": 0.11354161417653481,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 16,
+            "lowCorrect": 16
+          },
+          "extent": {
+            "n": 27,
+            "positive": 7,
+            "brierSum": 4.059174262813632,
+            "brierMean": 0.150339787511616,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 14
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 2.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 2.054586820868436,
+            "brierMean": 0.2282874245409373,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 1.465596864978733,
+            "brierMean": 0.16284409610874812,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "appearance": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 1.1632387329931972,
+            "brierMean": 0.12924874811035525,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "history": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 0.4655555555555556,
+            "brierMean": 0.051728395061728404,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 6,
+            "lowCorrect": 6
+          },
+          "extent": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 1.465596864978733,
+            "brierMean": 0.16284409610874812,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 29,
+      "retainedBeliefCorrect": 28,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 62,
+      "directSightReopenings": 62,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 4,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "freshOutline": {
+      "sites": [
+        74267,
+        74268
+      ],
+      "training": 433,
+      "positiveOwn": 64,
+      "totalObserverQueries": 135,
+      "auditedQueries": 135,
+      "positive": 38,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 135,
+            "positive": 38,
+            "brierSum": 33.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 135,
+            "positive": 38,
+            "brierSum": 29.062549671791515,
+            "brierMean": 0.21527814571697418,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 86,
+            "lowCorrect": 61
+          },
+          "pose": {
+            "n": 135,
+            "positive": 38,
+            "brierSum": 25.223405250253865,
+            "brierMean": 0.18684003889076936,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 76,
+            "lowCorrect": 66
+          },
+          "appearance": {
+            "n": 135,
+            "positive": 38,
+            "brierSum": 24.107865930718543,
+            "brierMean": 0.1785767846719892,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 76,
+            "lowCorrect": 66
+          },
+          "history": {
+            "n": 135,
+            "positive": 38,
+            "brierSum": 24.824684611952133,
+            "brierMean": 0.1838865526811269,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 80,
+            "lowCorrect": 68
+          },
+          "extent": {
+            "n": 135,
+            "positive": 38,
+            "brierSum": 16.37285993356784,
+            "brierMean": 0.12128044395235438,
+            "high": 27,
+            "highCorrect": 23,
+            "low": 97,
+            "lowCorrect": 86
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 127,
+            "positive": 38,
+            "brierSum": 31.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 127,
+            "positive": 38,
+            "brierSum": 28.14921633845818,
+            "brierMean": 0.2216473727437652,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 81,
+            "lowCorrect": 56
+          },
+          "pose": {
+            "n": 127,
+            "positive": 38,
+            "brierSum": 24.31007191692053,
+            "brierMean": 0.1914178891096105,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 71,
+            "lowCorrect": 61
+          },
+          "appearance": {
+            "n": 127,
+            "positive": 38,
+            "brierSum": 23.19453259738521,
+            "brierMean": 0.182634114940041,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 71,
+            "lowCorrect": 61
+          },
+          "history": {
+            "n": 127,
+            "positive": 38,
+            "brierSum": 23.9113512786188,
+            "brierMean": 0.18827835652455746,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 75,
+            "lowCorrect": 63
+          },
+          "extent": {
+            "n": 127,
+            "positive": 38,
+            "brierSum": 15.459526600234508,
+            "brierMean": 0.12172855590735833,
+            "high": 27,
+            "highCorrect": 23,
+            "low": 92,
+            "lowCorrect": 81
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 79,
+            "positive": 25,
+            "brierSum": 19.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 79,
+            "positive": 25,
+            "brierSum": 17.808270194917288,
+            "brierMean": 0.22542114170781377,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 43,
+            "lowCorrect": 29
+          },
+          "pose": {
+            "n": 79,
+            "positive": 25,
+            "brierSum": 14.546889467389619,
+            "brierMean": 0.18413784135936226,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 30,
+            "lowCorrect": 30
+          },
+          "appearance": {
+            "n": 79,
+            "positive": 25,
+            "brierSum": 13.6406784721175,
+            "brierMean": 0.17266681610275317,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 30,
+            "lowCorrect": 30
+          },
+          "history": {
+            "n": 79,
+            "positive": 25,
+            "brierSum": 14.357497153351089,
+            "brierMean": 0.1817404702955834,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 34,
+            "lowCorrect": 32
+          },
+          "extent": {
+            "n": 79,
+            "positive": 25,
+            "brierSum": 5.6963441507035935,
+            "brierMean": 0.07210562216080497,
+            "high": 27,
+            "highCorrect": 23,
+            "low": 51,
+            "lowCorrect": 50
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 51,
+            "positive": 19,
+            "brierSum": 12.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 51,
+            "positive": 19,
+            "brierSum": 13.327220383897929,
+            "brierMean": 0.26131804674309667,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 30,
+            "lowCorrect": 20
+          },
+          "pose": {
+            "n": 51,
+            "positive": 19,
+            "brierSum": 11.105297420918669,
+            "brierMean": 0.2177509298219347,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 26,
+            "lowCorrect": 23
+          },
+          "appearance": {
+            "n": 51,
+            "positive": 19,
+            "brierSum": 9.989758101383346,
+            "brierMean": 0.19587760983104602,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 26,
+            "lowCorrect": 23
+          },
+          "history": {
+            "n": 51,
+            "positive": 19,
+            "brierSum": 10.706576782616935,
+            "brierMean": 0.20993287809052813,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 30,
+            "lowCorrect": 25
+          },
+          "extent": {
+            "n": 51,
+            "positive": 19,
+            "brierSum": 3.6227243701815715,
+            "brierMean": 0.07103381118003081,
+            "high": 15,
+            "highCorrect": 15,
+            "low": 35,
+            "lowCorrect": 32
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 14,
+            "positive": 4,
+            "brierSum": 3.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 14,
+            "positive": 4,
+            "brierSum": 2.8600524009833648,
+            "brierMean": 0.2042894572130975,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 10,
+            "lowCorrect": 9
+          },
+          "pose": {
+            "n": 14,
+            "positive": 4,
+            "brierSum": 2.2518813986826554,
+            "brierMean": 0.1608486713344754,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "appearance": {
+            "n": 14,
+            "positive": 4,
+            "brierSum": 1.647400423074801,
+            "brierMean": 0.11767145879105721,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "history": {
+            "n": 14,
+            "positive": 4,
+            "brierSum": 2.36421910430839,
+            "brierMean": 0.16887279316488502,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 10
+          },
+          "extent": {
+            "n": 14,
+            "positive": 4,
+            "brierSum": 0.2894729465860418,
+            "brierMean": 0.020676639041860127,
+            "high": 4,
+            "highCorrect": 4,
+            "low": 10,
+            "lowCorrect": 10
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 62,
+      "retainedBeliefCorrect": 53,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 95,
+      "directSightReopenings": 95,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 14,
+      "actualLaterLearnedSourceChoices": 0
+    }
+  },
+  "uniqueCombined": {
+    "sites": [
+      74263,
+      74264,
+      74265,
+      74266,
+      74267,
+      74268
+    ],
+    "training": 1612,
+    "positiveOwn": 262,
+    "totalObserverQueries": 500,
+    "auditedQueries": 500,
+    "positive": 149,
+    "metrics": {
+      "all": {
+        "neutral": {
+          "n": 500,
+          "positive": 149,
+          "brierSum": 125.0,
+          "brierMean": 0.25,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 0,
+          "lowCorrect": 0
+        },
+        "marginal": {
+          "n": 500,
+          "positive": 149,
+          "brierSum": 110.22537248271688,
+          "brierMean": 0.22045074496543376,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 302,
+          "lowCorrect": 220
+        },
+        "pose": {
+          "n": 500,
+          "positive": 149,
+          "brierSum": 94.50832840354917,
+          "brierMean": 0.18901665680709834,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 260,
+          "lowCorrect": 227
+        },
+        "appearance": {
+          "n": 500,
+          "positive": 149,
+          "brierSum": 90.96319536332275,
+          "brierMean": 0.18192639072664551,
+          "high": 1,
+          "highCorrect": 1,
+          "low": 248,
+          "lowCorrect": 218
+        },
+        "history": {
+          "n": 500,
+          "positive": 149,
+          "brierSum": 84.15854393852979,
+          "brierMean": 0.16831708787705957,
+          "high": 7,
+          "highCorrect": 7,
+          "low": 279,
+          "lowCorrect": 247
+        },
+        "extent": {
+          "n": 500,
+          "positive": 149,
+          "brierSum": 85.65778308686315,
+          "brierMean": 0.17131556617372629,
+          "high": 27,
+          "highCorrect": 23,
+          "low": 281,
+          "lowCorrect": 247
+        }
+      },
+      "poseSupported": {
+        "neutral": {
+          "n": 467,
+          "positive": 145,
+          "brierSum": 116.75,
+          "brierMean": 0.25,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 0,
+          "lowCorrect": 0
+        },
+        "marginal": {
+          "n": 467,
+          "positive": 145,
+          "brierSum": 106.25261883290304,
+          "brierMean": 0.22752166773640908,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 281,
+          "lowCorrect": 200
+        },
+        "pose": {
+          "n": 467,
+          "positive": 145,
+          "brierSum": 90.53557475373535,
+          "brierMean": 0.19386632709579305,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 239,
+          "lowCorrect": 207
+        },
+        "appearance": {
+          "n": 467,
+          "positive": 145,
+          "brierSum": 86.99044171350891,
+          "brierMean": 0.18627503578909832,
+          "high": 1,
+          "highCorrect": 1,
+          "low": 227,
+          "lowCorrect": 198
+        },
+        "history": {
+          "n": 467,
+          "positive": 145,
+          "brierSum": 80.18579028871595,
+          "brierMean": 0.17170404772744316,
+          "high": 7,
+          "highCorrect": 7,
+          "low": 258,
+          "lowCorrect": 227
+        },
+        "extent": {
+          "n": 467,
+          "positive": 145,
+          "brierSum": 81.68502943704931,
+          "brierMean": 0.17491440992944177,
+          "high": 27,
+          "highCorrect": 23,
+          "low": 260,
+          "lowCorrect": 227
+        }
+      },
+      "extentSupported": {
+        "neutral": {
+          "n": 79,
+          "positive": 25,
+          "brierSum": 19.75,
+          "brierMean": 0.25,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 0,
+          "lowCorrect": 0
+        },
+        "marginal": {
+          "n": 79,
+          "positive": 25,
+          "brierSum": 17.808270194917288,
+          "brierMean": 0.22542114170781377,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 43,
+          "lowCorrect": 29
+        },
+        "pose": {
+          "n": 79,
+          "positive": 25,
+          "brierSum": 14.546889467389619,
+          "brierMean": 0.18413784135936226,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 30,
+          "lowCorrect": 30
+        },
+        "appearance": {
+          "n": 79,
+          "positive": 25,
+          "brierSum": 13.6406784721175,
+          "brierMean": 0.17266681610275317,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 30,
+          "lowCorrect": 30
+        },
+        "history": {
+          "n": 79,
+          "positive": 25,
+          "brierSum": 14.357497153351089,
+          "brierMean": 0.1817404702955834,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 34,
+          "lowCorrect": 32
+        },
+        "extent": {
+          "n": 79,
+          "positive": 25,
+          "brierSum": 5.6963441507035935,
+          "brierMean": 0.07210562216080497,
+          "high": 27,
+          "highCorrect": 23,
+          "low": 51,
+          "lowCorrect": 50
+        }
+      },
+      "appearanceSupported": {
+        "neutral": {
+          "n": 192,
+          "positive": 71,
+          "brierSum": 48.0,
+          "brierMean": 0.25,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 0,
+          "lowCorrect": 0
+        },
+        "marginal": {
+          "n": 192,
+          "positive": 71,
+          "brierSum": 49.96551856571791,
+          "brierMean": 0.2602370758631141,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 92,
+          "lowCorrect": 61
+        },
+        "pose": {
+          "n": 192,
+          "positive": 71,
+          "brierSum": 41.049348405079655,
+          "brierMean": 0.21379868960978987,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 79,
+          "lowCorrect": 70
+        },
+        "appearance": {
+          "n": 192,
+          "positive": 71,
+          "brierSum": 37.50421536485323,
+          "brierMean": 0.19533445502527724,
+          "high": 1,
+          "highCorrect": 1,
+          "low": 67,
+          "lowCorrect": 61
+        },
+        "history": {
+          "n": 192,
+          "positive": 71,
+          "brierSum": 30.699563940060262,
+          "brierMean": 0.15989356218781386,
+          "high": 7,
+          "highCorrect": 7,
+          "low": 98,
+          "lowCorrect": 90
+        },
+        "extent": {
+          "n": 192,
+          "positive": 71,
+          "brierSum": 33.56677535434256,
+          "brierMean": 0.17482695497053416,
+          "high": 15,
+          "highCorrect": 15,
+          "low": 88,
+          "lowCorrect": 79
+        }
+      },
+      "historySupported": {
+        "neutral": {
+          "n": 93,
+          "positive": 31,
+          "brierSum": 23.25,
+          "brierMean": 0.25,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 0,
+          "lowCorrect": 0
+        },
+        "marginal": {
+          "n": 93,
+          "positive": 31,
+          "brierSum": 22.00789339206516,
+          "brierMean": 0.2366440149684426,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 38,
+          "lowCorrect": 29
+        },
+        "pose": {
+          "n": 93,
+          "positive": 31,
+          "brierSum": 17.81568943418116,
+          "brierMean": 0.19156655305571138,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 34,
+          "lowCorrect": 32
+        },
+        "appearance": {
+          "n": 93,
+          "positive": 31,
+          "brierSum": 16.577723024161216,
+          "brierMean": 0.1782550862813034,
+          "high": 0,
+          "highCorrect": 0,
+          "low": 28,
+          "lowCorrect": 27
+        },
+        "history": {
+          "n": 93,
+          "positive": 31,
+          "brierSum": 9.773071599368246,
+          "brierMean": 0.10508679139105641,
+          "high": 6,
+          "highCorrect": 6,
+          "low": 59,
+          "lowCorrect": 56
+        },
+        "extent": {
+          "n": 93,
+          "positive": 31,
+          "brierSum": 15.853280982084545,
+          "brierMean": 0.1704653869041349,
+          "high": 4,
+          "highCorrect": 4,
+          "low": 36,
+          "lowCorrect": 34
+        }
+      }
+    },
+    "possibleDepletion": 0,
+    "possibleDepletionCorrect": 0,
+    "retainedBelief": 210,
+    "retainedBeliefCorrect": 180,
+    "laterPositiveSightOnDepletion": 0,
+    "laterPositiveSightOnOther": 340,
+    "directSightReopenings": 340,
+    "highFalseLaterReappeared": 0,
+    "actualLaterDirectChoices": 67,
+    "actualLaterLearnedSourceChoices": 0
+  },
+  "sites": {
+    "74263-base": {
+      "sites": [
+        74263
+      ],
+      "training": 388,
+      "positiveOwn": 80,
+      "totalObserverQueries": 184,
+      "auditedQueries": 184,
+      "positive": 63,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 46.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 45.13961269998589,
+            "brierMean": 0.2453239820651407,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 87,
+            "lowCorrect": 61
+          },
+          "pose": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 36.955515458847046,
+            "brierMean": 0.20084519271112525,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 75,
+            "lowCorrect": 70
+          },
+          "appearance": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 35.79396936424159,
+            "brierMean": 0.19453244219696517,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 69,
+            "lowCorrect": 64
+          },
+          "history": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 29.805867564185785,
+            "brierMean": 0.16198841067492276,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 89,
+            "lowCorrect": 84
+          },
+          "extent": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 36.955515458847046,
+            "brierMean": 0.20084519271112525,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 75,
+            "lowCorrect": 70
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 44.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 44.47961269998589,
+            "brierMean": 0.2498854646066623,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 83,
+            "lowCorrect": 57
+          },
+          "pose": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 36.29551545884704,
+            "brierMean": 0.2039073902182418,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 71,
+            "lowCorrect": 66
+          },
+          "appearance": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 35.13396936424159,
+            "brierMean": 0.1973818503609078,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 65,
+            "lowCorrect": 60
+          },
+          "history": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 29.145867564185785,
+            "brierMean": 0.16374082901227968,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 85,
+            "lowCorrect": 80
+          },
+          "extent": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 36.29551545884704,
+            "brierMean": 0.2039073902182418,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 71,
+            "lowCorrect": 66
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 23.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 24.870584008824444,
+            "brierMean": 0.26742563450348866,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 35,
+            "lowCorrect": 24
+          },
+          "pose": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 19.972716779239885,
+            "brierMean": 0.2147603954756977,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 28,
+            "lowCorrect": 26
+          },
+          "appearance": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 18.81117068463443,
+            "brierMean": 0.20227065252295084,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 22,
+            "lowCorrect": 20
+          },
+          "history": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 12.823068884578625,
+            "brierMean": 0.13788246112450134,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 42,
+            "lowCorrect": 40
+          },
+          "extent": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 19.972716779239885,
+            "brierMean": 0.2147603954756977,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 28,
+            "lowCorrect": 26
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 14.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 13.454467464586628,
+            "brierMean": 0.23604328885239698,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 14
+          },
+          "pose": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 10.761136016610894,
+            "brierMean": 0.188791859940542,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          },
+          "appearance": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 10.602434264881342,
+            "brierMean": 0.1860076186821288,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 14
+          },
+          "history": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 4.614332464825539,
+            "brierMean": 0.08095320113729015,
+            "high": 4,
+            "highCorrect": 4,
+            "low": 34,
+            "lowCorrect": 34
+          },
+          "extent": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 10.761136016610894,
+            "brierMean": 0.188791859940542,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 62,
+      "retainedBeliefCorrect": 58,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 121,
+      "directSightReopenings": 121,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 37,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74263-causal-active": {
+      "sites": [
+        74263
+      ],
+      "training": 372,
+      "positiveOwn": 76,
+      "totalObserverQueries": 187,
+      "auditedQueries": 187,
+      "positive": 66,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 187,
+            "positive": 66,
+            "brierSum": 46.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 187,
+            "positive": 66,
+            "brierSum": 46.62676828172623,
+            "brierMean": 0.24934100685415095,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 87,
+            "lowCorrect": 61
+          },
+          "pose": {
+            "n": 187,
+            "positive": 66,
+            "brierSum": 37.42466379947412,
+            "brierMean": 0.20013189197579742,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 78,
+            "lowCorrect": 73
+          },
+          "appearance": {
+            "n": 187,
+            "positive": 66,
+            "brierSum": 35.96104256530871,
+            "brierMean": 0.1923050404561963,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 72,
+            "lowCorrect": 67
+          },
+          "history": {
+            "n": 187,
+            "positive": 66,
+            "brierSum": 30.21749524423275,
+            "brierMean": 0.16159088365899868,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 91,
+            "lowCorrect": 86
+          },
+          "extent": {
+            "n": 187,
+            "positive": 66,
+            "brierSum": 37.42466379947412,
+            "brierMean": 0.20013189197579742,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 78,
+            "lowCorrect": 73
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 181,
+            "positive": 66,
+            "brierSum": 45.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 181,
+            "positive": 66,
+            "brierSum": 45.96676828172623,
+            "brierMean": 0.25396004575539355,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 83,
+            "lowCorrect": 57
+          },
+          "pose": {
+            "n": 181,
+            "positive": 66,
+            "brierSum": 36.764663799474114,
+            "brierMean": 0.20311968949985698,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 74,
+            "lowCorrect": 69
+          },
+          "appearance": {
+            "n": 181,
+            "positive": 66,
+            "brierSum": 35.30104256530871,
+            "brierMean": 0.19503338433872217,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 68,
+            "lowCorrect": 63
+          },
+          "history": {
+            "n": 181,
+            "positive": 66,
+            "brierSum": 29.55749524423275,
+            "brierMean": 0.1633010786974185,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 87,
+            "lowCorrect": 82
+          },
+          "extent": {
+            "n": 181,
+            "positive": 66,
+            "brierSum": 36.764663799474114,
+            "brierMean": 0.20311968949985698,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 74,
+            "lowCorrect": 69
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 98,
+            "positive": 38,
+            "brierSum": 24.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 98,
+            "positive": 38,
+            "brierSum": 26.03854895816579,
+            "brierMean": 0.26569947916495706,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 35,
+            "lowCorrect": 24
+          },
+          "pose": {
+            "n": 98,
+            "positive": 38,
+            "brierSum": 20.37997367690742,
+            "brierMean": 0.20795891507048386,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 32,
+            "lowCorrect": 30
+          },
+          "appearance": {
+            "n": 98,
+            "positive": 38,
+            "brierSum": 18.91635244274201,
+            "brierMean": 0.1930240045177756,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 26,
+            "lowCorrect": 24
+          },
+          "history": {
+            "n": 98,
+            "positive": 38,
+            "brierSum": 13.172805121666052,
+            "brierMean": 0.13441637879251073,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 45,
+            "lowCorrect": 43
+          },
+          "extent": {
+            "n": 98,
+            "positive": 38,
+            "brierSum": 20.37997367690742,
+            "brierMean": 0.20795891507048386,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 32,
+            "lowCorrect": 30
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 54,
+            "positive": 19,
+            "brierSum": 13.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 54,
+            "positive": 19,
+            "brierSum": 13.200121565110061,
+            "brierMean": 0.2444466956501863,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 14
+          },
+          "pose": {
+            "n": 54,
+            "positive": 19,
+            "brierSum": 10.52716485595967,
+            "brierMean": 0.19494749733258648,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 15,
+            "lowCorrect": 15
+          },
+          "appearance": {
+            "n": 54,
+            "positive": 19,
+            "brierSum": 10.474129785901498,
+            "brierMean": 0.1939653664055833,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 12
+          },
+          "history": {
+            "n": 54,
+            "positive": 19,
+            "brierSum": 4.730582464825539,
+            "brierMean": 0.08760337897825073,
+            "high": 4,
+            "highCorrect": 4,
+            "low": 31,
+            "lowCorrect": 31
+          },
+          "extent": {
+            "n": 54,
+            "positive": 19,
+            "brierSum": 10.52716485595967,
+            "brierMean": 0.19494749733258648,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 15,
+            "lowCorrect": 15
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 66,
+      "retainedBeliefCorrect": 62,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 120,
+      "directSightReopenings": 120,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 38,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74263-causal-withheld": {
+      "sites": [
+        74263
+      ],
+      "training": 388,
+      "positiveOwn": 80,
+      "totalObserverQueries": 184,
+      "auditedQueries": 184,
+      "positive": 63,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 46.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 45.13961269998589,
+            "brierMean": 0.2453239820651407,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 87,
+            "lowCorrect": 61
+          },
+          "pose": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 36.955515458847046,
+            "brierMean": 0.20084519271112525,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 75,
+            "lowCorrect": 70
+          },
+          "appearance": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 35.79396936424159,
+            "brierMean": 0.19453244219696517,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 69,
+            "lowCorrect": 64
+          },
+          "history": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 29.805867564185785,
+            "brierMean": 0.16198841067492276,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 89,
+            "lowCorrect": 84
+          },
+          "extent": {
+            "n": 184,
+            "positive": 63,
+            "brierSum": 36.955515458847046,
+            "brierMean": 0.20084519271112525,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 75,
+            "lowCorrect": 70
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 44.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 44.47961269998589,
+            "brierMean": 0.2498854646066623,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 83,
+            "lowCorrect": 57
+          },
+          "pose": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 36.29551545884704,
+            "brierMean": 0.2039073902182418,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 71,
+            "lowCorrect": 66
+          },
+          "appearance": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 35.13396936424159,
+            "brierMean": 0.1973818503609078,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 65,
+            "lowCorrect": 60
+          },
+          "history": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 29.145867564185785,
+            "brierMean": 0.16374082901227968,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 85,
+            "lowCorrect": 80
+          },
+          "extent": {
+            "n": 178,
+            "positive": 63,
+            "brierSum": 36.29551545884704,
+            "brierMean": 0.2039073902182418,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 71,
+            "lowCorrect": 66
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 23.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 24.870584008824444,
+            "brierMean": 0.26742563450348866,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 35,
+            "lowCorrect": 24
+          },
+          "pose": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 19.972716779239885,
+            "brierMean": 0.2147603954756977,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 28,
+            "lowCorrect": 26
+          },
+          "appearance": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 18.81117068463443,
+            "brierMean": 0.20227065252295084,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 22,
+            "lowCorrect": 20
+          },
+          "history": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 12.823068884578625,
+            "brierMean": 0.13788246112450134,
+            "high": 5,
+            "highCorrect": 5,
+            "low": 42,
+            "lowCorrect": 40
+          },
+          "extent": {
+            "n": 93,
+            "positive": 36,
+            "brierSum": 19.972716779239885,
+            "brierMean": 0.2147603954756977,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 28,
+            "lowCorrect": 26
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 14.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 13.454467464586628,
+            "brierMean": 0.23604328885239698,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 14
+          },
+          "pose": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 10.761136016610894,
+            "brierMean": 0.188791859940542,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          },
+          "appearance": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 10.602434264881342,
+            "brierMean": 0.1860076186821288,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 14
+          },
+          "history": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 4.614332464825539,
+            "brierMean": 0.08095320113729015,
+            "high": 4,
+            "highCorrect": 4,
+            "low": 34,
+            "lowCorrect": 34
+          },
+          "extent": {
+            "n": 57,
+            "positive": 19,
+            "brierSum": 10.761136016610894,
+            "brierMean": 0.188791859940542,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 62,
+      "retainedBeliefCorrect": 58,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 121,
+      "directSightReopenings": 121,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 37,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74263-live": {
+      "sites": [
+        74263
+      ],
+      "training": 219,
+      "positiveOwn": 37,
+      "totalObserverQueries": 106,
+      "auditedQueries": 106,
+      "positive": 33,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 106,
+            "positive": 33,
+            "brierSum": 26.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 106,
+            "positive": 33,
+            "brierSum": 24.856709265059262,
+            "brierMean": 0.2344972572175402,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 80,
+            "lowCorrect": 56
+          },
+          "pose": {
+            "n": 106,
+            "positive": 33,
+            "brierSum": 21.495355565158167,
+            "brierMean": 0.20278637325620913,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 53,
+            "lowCorrect": 48
+          },
+          "appearance": {
+            "n": 106,
+            "positive": 33,
+            "brierSum": 21.18338342129145,
+            "brierMean": 0.19984323982350424,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 47,
+            "lowCorrect": 42
+          },
+          "history": {
+            "n": 106,
+            "positive": 33,
+            "brierSum": 18.94931703177268,
+            "brierMean": 0.17876714180917622,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 56,
+            "lowCorrect": 51
+          },
+          "extent": {
+            "n": 106,
+            "positive": 33,
+            "brierSum": 21.495355565158167,
+            "brierMean": 0.20278637325620913,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 53,
+            "lowCorrect": 48
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 100,
+            "positive": 33,
+            "brierSum": 25.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 100,
+            "positive": 33,
+            "brierSum": 24.196709265059262,
+            "brierMean": 0.24196709265059263,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 76,
+            "lowCorrect": 52
+          },
+          "pose": {
+            "n": 100,
+            "positive": 33,
+            "brierSum": 20.835355565158167,
+            "brierMean": 0.20835355565158167,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 49,
+            "lowCorrect": 44
+          },
+          "appearance": {
+            "n": 100,
+            "positive": 33,
+            "brierSum": 20.52338342129145,
+            "brierMean": 0.2052338342129145,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 43,
+            "lowCorrect": 38
+          },
+          "history": {
+            "n": 100,
+            "positive": 33,
+            "brierSum": 18.28931703177268,
+            "brierMean": 0.18289317031772678,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 52,
+            "lowCorrect": 47
+          },
+          "extent": {
+            "n": 100,
+            "positive": 33,
+            "brierSum": 20.835355565158167,
+            "brierMean": 0.20835355565158167,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 49,
+            "lowCorrect": 44
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 47,
+            "positive": 17,
+            "brierSum": 11.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 47,
+            "positive": 17,
+            "brierSum": 12.180923447209146,
+            "brierMean": 0.25916858398317333,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 31,
+            "lowCorrect": 22
+          },
+          "pose": {
+            "n": 47,
+            "positive": 17,
+            "brierSum": 10.118727497860167,
+            "brierMean": 0.21529207442255674,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 16
+          },
+          "appearance": {
+            "n": 47,
+            "positive": 17,
+            "brierSum": 9.806755353993449,
+            "brierMean": 0.20865436923390315,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 10
+          },
+          "history": {
+            "n": 47,
+            "positive": 17,
+            "brierSum": 7.572688964474679,
+            "brierMean": 0.1611210417973336,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 21,
+            "lowCorrect": 19
+          },
+          "extent": {
+            "n": 47,
+            "positive": 17,
+            "brierSum": 10.118727497860167,
+            "brierMean": 0.21529207442255674,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 16
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 24,
+            "positive": 8,
+            "brierSum": 6.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 24,
+            "positive": 8,
+            "brierSum": 5.611818898826627,
+            "brierMean": 0.23382578745110946,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 12
+          },
+          "pose": {
+            "n": 24,
+            "positive": 8,
+            "brierSum": 4.446979894581285,
+            "brierMean": 0.1852908289408869,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "appearance": {
+            "n": 24,
+            "positive": 8,
+            "brierSum": 4.514207205845301,
+            "brierMean": 0.18809196691022087,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 5
+          },
+          "history": {
+            "n": 24,
+            "positive": 8,
+            "brierSum": 2.2801408163265307,
+            "brierMean": 0.09500586734693878,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 14,
+            "lowCorrect": 14
+          },
+          "extent": {
+            "n": 24,
+            "positive": 8,
+            "brierSum": 4.446979894581285,
+            "brierMean": 0.1852908289408869,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 41,
+      "retainedBeliefCorrect": 37,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 73,
+      "directSightReopenings": 73,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 23,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74264-base": {
+      "sites": [
+        74264
+      ],
+      "training": 335,
+      "positiveOwn": 51,
+      "totalObserverQueries": 95,
+      "auditedQueries": 95,
+      "positive": 27,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 95,
+            "positive": 27,
+            "brierSum": 23.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 95,
+            "positive": 27,
+            "brierSum": 21.16194454515708,
+            "brierMean": 0.22275731100165347,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 87,
+            "lowCorrect": 63
+          },
+          "pose": {
+            "n": 95,
+            "positive": 27,
+            "brierSum": 19.182900169276852,
+            "brierMean": 0.20192526493975635,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 70,
+            "lowCorrect": 54
+          },
+          "appearance": {
+            "n": 95,
+            "positive": 27,
+            "brierSum": 18.210720045800755,
+            "brierMean": 0.19169178995579741,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 64,
+            "lowCorrect": 51
+          },
+          "history": {
+            "n": 95,
+            "positive": 27,
+            "brierSum": 17.37503491726764,
+            "brierMean": 0.18289510439229095,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 69,
+            "lowCorrect": 56
+          },
+          "extent": {
+            "n": 95,
+            "positive": 27,
+            "brierSum": 19.182900169276852,
+            "brierMean": 0.20192526493975635,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 70,
+            "lowCorrect": 54
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 88,
+            "positive": 27,
+            "brierSum": 22.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 88,
+            "positive": 27,
+            "brierSum": 20.908597704363153,
+            "brierMean": 0.23759770118594492,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 81,
+            "lowCorrect": 57
+          },
+          "pose": {
+            "n": 88,
+            "positive": 27,
+            "brierSum": 18.92955332848292,
+            "brierMean": 0.2151085605509423,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 64,
+            "lowCorrect": 48
+          },
+          "appearance": {
+            "n": 88,
+            "positive": 27,
+            "brierSum": 17.957373205006824,
+            "brierMean": 0.2040610591478048,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 58,
+            "lowCorrect": 45
+          },
+          "history": {
+            "n": 88,
+            "positive": 27,
+            "brierSum": 17.12168807647371,
+            "brierMean": 0.1945646372326558,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 63,
+            "lowCorrect": 50
+          },
+          "extent": {
+            "n": 88,
+            "positive": 27,
+            "brierSum": 18.92955332848292,
+            "brierMean": 0.2151085605509423,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 64,
+            "lowCorrect": 48
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 6.639873407560765,
+            "brierMean": 0.31618444797908407,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 10
+          },
+          "pose": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 5.91215994210747,
+            "brierMean": 0.2815314258146414,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 7
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.939979818631375,
+            "brierMean": 0.23523713422054168,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 4
+          },
+          "history": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.1042946900982615,
+            "brierMean": 0.1954426042903934,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 10,
+            "lowCorrect": 9
+          },
+          "extent": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 5.91215994210747,
+            "brierMean": 0.2815314258146414,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 7
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 13,
+            "positive": 5,
+            "brierSum": 3.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 13,
+            "positive": 5,
+            "brierSum": 3.6387867056267313,
+            "brierMean": 0.27990666966359473,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 10,
+            "lowCorrect": 6
+          },
+          "pose": {
+            "n": 13,
+            "positive": 5,
+            "brierSum": 3.3370751539088754,
+            "brierMean": 0.25669808876222117,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 3
+          },
+          "appearance": {
+            "n": 13,
+            "positive": 5,
+            "brierSum": 3.164649603211874,
+            "brierMean": 0.24343458486245184,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 1
+          },
+          "history": {
+            "n": 13,
+            "positive": 5,
+            "brierSum": 2.3289644746787608,
+            "brierMean": 0.17915111343682774,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 7,
+            "lowCorrect": 6
+          },
+          "extent": {
+            "n": 13,
+            "positive": 5,
+            "brierSum": 3.3370751539088754,
+            "brierMean": 0.25669808876222117,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 3
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 57,
+      "retainedBeliefCorrect": 41,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 62,
+      "directSightReopenings": 62,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 12,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74265-base": {
+      "sites": [
+        74265
+      ],
+      "training": 271,
+      "positiveOwn": 31,
+      "totalObserverQueries": 41,
+      "auditedQueries": 41,
+      "positive": 6,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 41,
+            "positive": 6,
+            "brierSum": 10.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 41,
+            "positive": 6,
+            "brierSum": 5.0573896482394245,
+            "brierMean": 0.12335096703022987,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 34,
+            "lowCorrect": 29
+          },
+          "pose": {
+            "n": 41,
+            "positive": 6,
+            "brierSum": 5.283777806812195,
+            "brierMean": 0.1288726294344438,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 21,
+            "lowCorrect": 19
+          },
+          "appearance": {
+            "n": 41,
+            "positive": 6,
+            "brierSum": 5.27490732867221,
+            "brierMean": 0.1286562763090783,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 21,
+            "lowCorrect": 19
+          },
+          "history": {
+            "n": 41,
+            "positive": 6,
+            "brierSum": 5.27490732867221,
+            "brierMean": 0.1286562763090783,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 21,
+            "lowCorrect": 19
+          },
+          "extent": {
+            "n": 41,
+            "positive": 6,
+            "brierSum": 5.283777806812195,
+            "brierMean": 0.1288726294344438,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 21,
+            "lowCorrect": 19
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 35,
+            "positive": 5,
+            "brierSum": 8.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 35,
+            "positive": 5,
+            "brierSum": 4.189093950330632,
+            "brierMean": 0.1196883985808752,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 29,
+            "lowCorrect": 25
+          },
+          "pose": {
+            "n": 35,
+            "positive": 5,
+            "brierSum": 4.415482108903402,
+            "brierMean": 0.12615663168295432,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 16,
+            "lowCorrect": 15
+          },
+          "appearance": {
+            "n": 35,
+            "positive": 5,
+            "brierSum": 4.406611630763416,
+            "brierMean": 0.12590318945038334,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 16,
+            "lowCorrect": 15
+          },
+          "history": {
+            "n": 35,
+            "positive": 5,
+            "brierSum": 4.406611630763416,
+            "brierMean": 0.12590318945038334,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 16,
+            "lowCorrect": 15
+          },
+          "extent": {
+            "n": 35,
+            "positive": 5,
+            "brierSum": 4.415482108903402,
+            "brierMean": 0.12615663168295432,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 16,
+            "lowCorrect": 15
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 6,
+            "positive": 1,
+            "brierSum": 1.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 6,
+            "positive": 1,
+            "brierSum": 0.7575566459862267,
+            "brierMean": 0.12625944099770445,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 6,
+            "lowCorrect": 5
+          },
+          "pose": {
+            "n": 6,
+            "positive": 1,
+            "brierSum": 0.7033149225844301,
+            "brierMean": 0.11721915376407167,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "appearance": {
+            "n": 6,
+            "positive": 1,
+            "brierSum": 0.6944444444444445,
+            "brierMean": 0.11574074074074076,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "history": {
+            "n": 6,
+            "positive": 1,
+            "brierSum": 0.6944444444444445,
+            "brierMean": 0.11574074074074076,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "extent": {
+            "n": 6,
+            "positive": 1,
+            "brierSum": 0.7033149225844301,
+            "brierMean": 0.11721915376407167,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 12,
+      "retainedBeliefCorrect": 11,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 33,
+      "directSightReopenings": 33,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 1,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74266-base": {
+      "sites": [
+        74266
+      ],
+      "training": 185,
+      "positiveOwn": 36,
+      "totalObserverQueries": 45,
+      "auditedQueries": 45,
+      "positive": 15,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 45,
+            "positive": 15,
+            "brierSum": 11.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 45,
+            "positive": 15,
+            "brierSum": 9.80387591754296,
+            "brierMean": 0.21786390927873245,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 6
+          },
+          "pose": {
+            "n": 45,
+            "positive": 15,
+            "brierSum": 7.862729718359219,
+            "brierMean": 0.1747273270746493,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 18
+          },
+          "appearance": {
+            "n": 45,
+            "positive": 15,
+            "brierSum": 7.575732693889654,
+            "brierMean": 0.1683496154197701,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 18
+          },
+          "history": {
+            "n": 45,
+            "positive": 15,
+            "brierSum": 6.878049516452013,
+            "brierMean": 0.15284554481004473,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 20,
+            "lowCorrect": 20
+          },
+          "extent": {
+            "n": 45,
+            "positive": 15,
+            "brierSum": 7.862729718359219,
+            "brierMean": 0.1747273270746493,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 18
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 39,
+            "positive": 12,
+            "brierSum": 9.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 39,
+            "positive": 12,
+            "brierSum": 8.526098139765184,
+            "brierMean": 0.2186179010196201,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 7,
+            "lowCorrect": 5
+          },
+          "pose": {
+            "n": 39,
+            "positive": 12,
+            "brierSum": 6.584951940581441,
+            "brierMean": 0.1688449215533703,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          },
+          "appearance": {
+            "n": 39,
+            "positive": 12,
+            "brierSum": 6.297954916111876,
+            "brierMean": 0.1614860234900481,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          },
+          "history": {
+            "n": 39,
+            "positive": 12,
+            "brierSum": 5.600271738674234,
+            "brierMean": 0.14359671124805728,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 19,
+            "lowCorrect": 19
+          },
+          "extent": {
+            "n": 39,
+            "positive": 12,
+            "brierSum": 6.584951940581441,
+            "brierMean": 0.1688449215533703,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 17
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 6,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 6,
+            "brierSum": 4.37028411944854,
+            "brierMean": 0.2081087675927876,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 3,
+            "lowCorrect": 2
+          },
+          "pose": {
+            "n": 21,
+            "positive": 6,
+            "brierSum": 3.3558593402292023,
+            "brierMean": 0.1598028257252001,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 10,
+            "lowCorrect": 10
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 6,
+            "brierSum": 3.0688623157596373,
+            "brierMean": 0.14613630075045891,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 10,
+            "lowCorrect": 10
+          },
+          "history": {
+            "n": 21,
+            "positive": 6,
+            "brierSum": 2.3711791383219953,
+            "brierMean": 0.1129132923010474,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 12,
+            "lowCorrect": 12
+          },
+          "extent": {
+            "n": 21,
+            "positive": 6,
+            "brierSum": 3.3558593402292023,
+            "brierMean": 0.1598028257252001,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 10,
+            "lowCorrect": 10
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 2.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 2.054586820868436,
+            "brierMean": 0.2282874245409373,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 1.465596864978733,
+            "brierMean": 0.16284409610874812,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "appearance": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 1.1632387329931972,
+            "brierMean": 0.12924874811035525,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          },
+          "history": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 0.4655555555555556,
+            "brierMean": 0.051728395061728404,
+            "high": 1,
+            "highCorrect": 1,
+            "low": 6,
+            "lowCorrect": 6
+          },
+          "extent": {
+            "n": 9,
+            "positive": 3,
+            "brierSum": 1.465596864978733,
+            "brierMean": 0.16284409610874812,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 4,
+            "lowCorrect": 4
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 17,
+      "retainedBeliefCorrect": 17,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 29,
+      "directSightReopenings": 29,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 3,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74267-calibrated-live": {
+      "sites": [
+        74267
+      ],
+      "training": 173,
+      "positiveOwn": 26,
+      "totalObserverQueries": 43,
+      "auditedQueries": 43,
+      "positive": 13,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 10.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 9.849928630202035,
+            "brierMean": 0.2290681076791171,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 29,
+            "lowCorrect": 20
+          },
+          "pose": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.31627320027416,
+            "brierMean": 0.19340170233195722,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "appearance": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 7.879215772047679,
+            "brierMean": 0.18323757609413208,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "history": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.580577733498927,
+            "brierMean": 0.199548319383696,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 22
+          },
+          "extent": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 4.671911357362415,
+            "brierMean": 0.10864910133400965,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 29,
+            "lowCorrect": 25
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 10.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 9.544373074646478,
+            "brierMean": 0.23860932686616193,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 18
+          },
+          "pose": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.010717644718605,
+            "brierMean": 0.20026794111796514,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "appearance": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 7.573660216492123,
+            "brierMean": 0.18934150541230307,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "history": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.27502217794337,
+            "brierMean": 0.20687555444858424,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 25,
+            "lowCorrect": 20
+          },
+          "extent": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 4.36635580180686,
+            "brierMean": 0.10915889504517148,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 27,
+            "lowCorrect": 23
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 6.068963398480819,
+            "brierMean": 0.2889982570705152,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 6
+          },
+          "pose": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.742670453392976,
+            "brierMean": 0.22584145016157028,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.293390802944272,
+            "brierMean": 0.20444718109258436,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "history": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.994752764395519,
+            "brierMean": 0.23784536973311998,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 9
+          },
+          "extent": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 1.0983086104812296,
+            "brierMean": 0.052300410022915696,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 13,
+            "lowCorrect": 12
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.571525269571264,
+            "brierMean": 0.26531072712244114,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.583892903157196,
+            "brierMean": 0.21828061443605695,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.146835474930714,
+            "brierMean": 0.1974683559490816,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "history": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.848197436381961,
+            "brierMean": 0.23086654458961717,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 10
+          },
+          "extent": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 0.5104613882590073,
+            "brierMean": 0.024307685155190824,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 13,
+            "lowCorrect": 13
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.4013681329303582,
+            "brierMean": 0.28027362658607163,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 3,
+            "lowCorrect": 2
+          },
+          "pose": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.0992069207555804,
+            "brierMean": 0.21984138415111606,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "appearance": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.8242630385487529,
+            "brierMean": 0.16485260770975058,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "history": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.5256250000000002,
+            "brierMean": 0.30512500000000004,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 3
+          },
+          "extent": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.11790123456790125,
+            "brierMean": 0.02358024691358025,
+            "high": 2,
+            "highCorrect": 2,
+            "low": 3,
+            "lowCorrect": 3
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 18,
+      "retainedBeliefCorrect": 16,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 28,
+      "directSightReopenings": 28,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 6,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74267-live": {
+      "sites": [
+        74267
+      ],
+      "training": 173,
+      "positiveOwn": 26,
+      "totalObserverQueries": 43,
+      "auditedQueries": 43,
+      "positive": 13,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 10.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 9.849928630202035,
+            "brierMean": 0.2290681076791171,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 29,
+            "lowCorrect": 20
+          },
+          "pose": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.31627320027416,
+            "brierMean": 0.19340170233195722,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "appearance": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 7.879215772047679,
+            "brierMean": 0.18323757609413208,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "history": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.580577733498927,
+            "brierMean": 0.199548319383696,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 22
+          },
+          "extent": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 4.671911357362415,
+            "brierMean": 0.10864910133400965,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 29,
+            "lowCorrect": 25
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 10.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 9.544373074646478,
+            "brierMean": 0.23860932686616193,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 18
+          },
+          "pose": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.010717644718605,
+            "brierMean": 0.20026794111796514,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "appearance": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 7.573660216492123,
+            "brierMean": 0.18934150541230307,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "history": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.27502217794337,
+            "brierMean": 0.20687555444858424,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 25,
+            "lowCorrect": 20
+          },
+          "extent": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 4.36635580180686,
+            "brierMean": 0.10915889504517148,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 27,
+            "lowCorrect": 23
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 6.068963398480819,
+            "brierMean": 0.2889982570705152,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 6
+          },
+          "pose": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.742670453392976,
+            "brierMean": 0.22584145016157028,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.293390802944272,
+            "brierMean": 0.20444718109258436,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "history": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.994752764395519,
+            "brierMean": 0.23784536973311998,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 9
+          },
+          "extent": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 1.0983086104812296,
+            "brierMean": 0.052300410022915696,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 13,
+            "lowCorrect": 12
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.571525269571264,
+            "brierMean": 0.26531072712244114,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.583892903157196,
+            "brierMean": 0.21828061443605695,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.146835474930714,
+            "brierMean": 0.1974683559490816,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "history": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.848197436381961,
+            "brierMean": 0.23086654458961717,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 10
+          },
+          "extent": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 0.5104613882590073,
+            "brierMean": 0.024307685155190824,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 13,
+            "lowCorrect": 13
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.4013681329303582,
+            "brierMean": 0.28027362658607163,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 3,
+            "lowCorrect": 2
+          },
+          "pose": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.0992069207555804,
+            "brierMean": 0.21984138415111606,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "appearance": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.8242630385487529,
+            "brierMean": 0.16485260770975058,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "history": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.5256250000000002,
+            "brierMean": 0.30512500000000004,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 3
+          },
+          "extent": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.11790123456790125,
+            "brierMean": 0.02358024691358025,
+            "high": 2,
+            "highCorrect": 2,
+            "low": 3,
+            "lowCorrect": 3
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 18,
+      "retainedBeliefCorrect": 16,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 28,
+      "directSightReopenings": 28,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 6,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74267-no-outline": {
+      "sites": [
+        74267
+      ],
+      "training": 173,
+      "positiveOwn": 26,
+      "totalObserverQueries": 43,
+      "auditedQueries": 43,
+      "positive": 13,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 10.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 9.849928630202035,
+            "brierMean": 0.2290681076791171,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 29,
+            "lowCorrect": 20
+          },
+          "pose": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.31627320027416,
+            "brierMean": 0.19340170233195722,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "appearance": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 7.879215772047679,
+            "brierMean": 0.18323757609413208,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "history": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.580577733498927,
+            "brierMean": 0.199548319383696,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 22
+          },
+          "extent": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.31627320027416,
+            "brierMean": 0.19340170233195722,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 10.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 9.544373074646478,
+            "brierMean": 0.23860932686616193,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 18
+          },
+          "pose": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.010717644718605,
+            "brierMean": 0.20026794111796514,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "appearance": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 7.573660216492123,
+            "brierMean": 0.18934150541230307,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "history": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.27502217794337,
+            "brierMean": 0.20687555444858424,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 25,
+            "lowCorrect": 20
+          },
+          "extent": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.010717644718605,
+            "brierMean": 0.20026794111796514,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "pose": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "appearance": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "history": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "extent": {
+            "n": 0,
+            "positive": 0,
+            "brierSum": 0,
+            "brierMean": null,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.571525269571264,
+            "brierMean": 0.26531072712244114,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.583892903157196,
+            "brierMean": 0.21828061443605695,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.146835474930714,
+            "brierMean": 0.1974683559490816,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "history": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.848197436381961,
+            "brierMean": 0.23086654458961717,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 10
+          },
+          "extent": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.583892903157196,
+            "brierMean": 0.21828061443605695,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.4013681329303582,
+            "brierMean": 0.28027362658607163,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 3,
+            "lowCorrect": 2
+          },
+          "pose": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.0992069207555804,
+            "brierMean": 0.21984138415111606,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "appearance": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.8242630385487529,
+            "brierMean": 0.16485260770975058,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "history": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.5256250000000002,
+            "brierMean": 0.30512500000000004,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 3
+          },
+          "extent": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.0992069207555804,
+            "brierMean": 0.21984138415111606,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 18,
+      "retainedBeliefCorrect": 16,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 28,
+      "directSightReopenings": 28,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 6,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74267-outline": {
+      "sites": [
+        74267
+      ],
+      "training": 173,
+      "positiveOwn": 26,
+      "totalObserverQueries": 43,
+      "auditedQueries": 43,
+      "positive": 13,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 10.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 9.849928630202035,
+            "brierMean": 0.2290681076791171,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 29,
+            "lowCorrect": 20
+          },
+          "pose": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.31627320027416,
+            "brierMean": 0.19340170233195722,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "appearance": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 7.879215772047679,
+            "brierMean": 0.18323757609413208,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 24,
+            "lowCorrect": 21
+          },
+          "history": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 8.580577733498927,
+            "brierMean": 0.199548319383696,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 22
+          },
+          "extent": {
+            "n": 43,
+            "positive": 13,
+            "brierSum": 4.671911357362415,
+            "brierMean": 0.10864910133400965,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 29,
+            "lowCorrect": 25
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 10.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 9.544373074646478,
+            "brierMean": 0.23860932686616193,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 27,
+            "lowCorrect": 18
+          },
+          "pose": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.010717644718605,
+            "brierMean": 0.20026794111796514,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "appearance": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 7.573660216492123,
+            "brierMean": 0.18934150541230307,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 19
+          },
+          "history": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 8.27502217794337,
+            "brierMean": 0.20687555444858424,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 25,
+            "lowCorrect": 20
+          },
+          "extent": {
+            "n": 40,
+            "positive": 13,
+            "brierSum": 4.36635580180686,
+            "brierMean": 0.10915889504517148,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 27,
+            "lowCorrect": 23
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 6.068963398480819,
+            "brierMean": 0.2889982570705152,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 6
+          },
+          "pose": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.742670453392976,
+            "brierMean": 0.22584145016157028,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.293390802944272,
+            "brierMean": 0.20444718109258436,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 8,
+            "lowCorrect": 8
+          },
+          "history": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 4.994752764395519,
+            "brierMean": 0.23784536973311998,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 11,
+            "lowCorrect": 9
+          },
+          "extent": {
+            "n": 21,
+            "positive": 9,
+            "brierSum": 1.0983086104812296,
+            "brierMean": 0.052300410022915696,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 13,
+            "lowCorrect": 12
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 5.571525269571264,
+            "brierMean": 0.26531072712244114,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.583892903157196,
+            "brierMean": 0.21828061443605695,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "appearance": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.146835474930714,
+            "brierMean": 0.1974683559490816,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 9,
+            "lowCorrect": 9
+          },
+          "history": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 4.848197436381961,
+            "brierMean": 0.23086654458961717,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 12,
+            "lowCorrect": 10
+          },
+          "extent": {
+            "n": 21,
+            "positive": 8,
+            "brierSum": 0.5104613882590073,
+            "brierMean": 0.024307685155190824,
+            "high": 8,
+            "highCorrect": 8,
+            "low": 13,
+            "lowCorrect": 13
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.4013681329303582,
+            "brierMean": 0.28027362658607163,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 3,
+            "lowCorrect": 2
+          },
+          "pose": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.0992069207555804,
+            "brierMean": 0.21984138415111606,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "appearance": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.8242630385487529,
+            "brierMean": 0.16485260770975058,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 2,
+            "lowCorrect": 2
+          },
+          "history": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 1.5256250000000002,
+            "brierMean": 0.30512500000000004,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 5,
+            "lowCorrect": 3
+          },
+          "extent": {
+            "n": 5,
+            "positive": 2,
+            "brierSum": 0.11790123456790125,
+            "brierMean": 0.02358024691358025,
+            "high": 2,
+            "highCorrect": 2,
+            "low": 3,
+            "lowCorrect": 3
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 18,
+      "retainedBeliefCorrect": 16,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 28,
+      "directSightReopenings": 28,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 6,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74268-calibrated-live": {
+      "sites": [
+        74268
+      ],
+      "training": 260,
+      "positiveOwn": 38,
+      "totalObserverQueries": 92,
+      "auditedQueries": 92,
+      "positive": 25,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 23.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 19.212621041589482,
+            "brierMean": 0.20883283740858133,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 57,
+            "lowCorrect": 41
+          },
+          "pose": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 16.907132049979705,
+            "brierMean": 0.18377317445630115,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 52,
+            "lowCorrect": 45
+          },
+          "appearance": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 16.228650158670863,
+            "brierMean": 0.17639837128990069,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 52,
+            "lowCorrect": 45
+          },
+          "history": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 16.244106878453206,
+            "brierMean": 0.1765663791136218,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 53,
+            "lowCorrect": 46
+          },
+          "extent": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 11.700948576205425,
+            "brierMean": 0.1271842236544068,
+            "high": 19,
+            "highCorrect": 15,
+            "low": 68,
+            "lowCorrect": 61
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 21.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 18.604843263811702,
+            "brierMean": 0.21384877314726095,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 54,
+            "lowCorrect": 38
+          },
+          "pose": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 16.299354272201928,
+            "brierMean": 0.18734889968048193,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 49,
+            "lowCorrect": 42
+          },
+          "appearance": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 15.620872380893086,
+            "brierMean": 0.17955025725164467,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 49,
+            "lowCorrect": 42
+          },
+          "history": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 15.636329100675429,
+            "brierMean": 0.17972792069741872,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 50,
+            "lowCorrect": 43
+          },
+          "extent": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 11.093170798427648,
+            "brierMean": 0.12750771032675456,
+            "high": 19,
+            "highCorrect": 15,
+            "low": 65,
+            "lowCorrect": 58
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 14.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 11.739306796436466,
+            "brierMean": 0.20240184131787012,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 32,
+            "lowCorrect": 23
+          },
+          "pose": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 9.804219013996644,
+            "brierMean": 0.1690382588620111,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 22
+          },
+          "appearance": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 9.347287669173229,
+            "brierMean": 0.16116013222712464,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 22
+          },
+          "history": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 9.36274438895557,
+            "brierMean": 0.16142662739578567,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 23,
+            "lowCorrect": 23
+          },
+          "extent": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 4.598035540222364,
+            "brierMean": 0.07927647483142007,
+            "high": 19,
+            "highCorrect": 15,
+            "low": 38,
+            "lowCorrect": 38
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 7.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 7.755695114326666,
+            "brierMean": 0.2585231704775555,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 13
+          },
+          "pose": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 6.521404517761473,
+            "brierMean": 0.2173801505920491,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 14
+          },
+          "appearance": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 5.842922626452633,
+            "brierMean": 0.1947640875484211,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 14
+          },
+          "history": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 5.858379346234974,
+            "brierMean": 0.19527931154116582,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 15
+          },
+          "extent": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 3.112262981922564,
+            "brierMean": 0.1037420993974188,
+            "high": 7,
+            "highCorrect": 7,
+            "low": 22,
+            "lowCorrect": 19
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 2.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 1.4586842680530068,
+            "brierMean": 0.16207602978366742,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 7,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 1.1526744779270752,
+            "brierMean": 0.12807494199189726,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 6,
+            "lowCorrect": 6
+          },
+          "appearance": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 0.823137384526048,
+            "brierMean": 0.0914597093917831,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 6,
+            "lowCorrect": 6
+          },
+          "history": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 0.83859410430839,
+            "brierMean": 0.09317712270093222,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 7,
+            "lowCorrect": 7
+          },
+          "extent": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 0.17157171201814056,
+            "brierMean": 0.019063523557571172,
+            "high": 2,
+            "highCorrect": 2,
+            "low": 7,
+            "lowCorrect": 7
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 44,
+      "retainedBeliefCorrect": 37,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 67,
+      "directSightReopenings": 67,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 8,
+      "actualLaterLearnedSourceChoices": 0
+    },
+    "74268-outline": {
+      "sites": [
+        74268
+      ],
+      "training": 260,
+      "positiveOwn": 38,
+      "totalObserverQueries": 92,
+      "auditedQueries": 92,
+      "positive": 25,
+      "metrics": {
+        "all": {
+          "neutral": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 23.0,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 19.212621041589482,
+            "brierMean": 0.20883283740858133,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 57,
+            "lowCorrect": 41
+          },
+          "pose": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 16.907132049979705,
+            "brierMean": 0.18377317445630115,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 52,
+            "lowCorrect": 45
+          },
+          "appearance": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 16.228650158670863,
+            "brierMean": 0.17639837128990069,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 52,
+            "lowCorrect": 45
+          },
+          "history": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 16.244106878453206,
+            "brierMean": 0.1765663791136218,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 53,
+            "lowCorrect": 46
+          },
+          "extent": {
+            "n": 92,
+            "positive": 25,
+            "brierSum": 11.700948576205425,
+            "brierMean": 0.1271842236544068,
+            "high": 19,
+            "highCorrect": 15,
+            "low": 68,
+            "lowCorrect": 61
+          }
+        },
+        "poseSupported": {
+          "neutral": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 21.75,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 18.604843263811702,
+            "brierMean": 0.21384877314726095,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 54,
+            "lowCorrect": 38
+          },
+          "pose": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 16.299354272201928,
+            "brierMean": 0.18734889968048193,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 49,
+            "lowCorrect": 42
+          },
+          "appearance": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 15.620872380893086,
+            "brierMean": 0.17955025725164467,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 49,
+            "lowCorrect": 42
+          },
+          "history": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 15.636329100675429,
+            "brierMean": 0.17972792069741872,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 50,
+            "lowCorrect": 43
+          },
+          "extent": {
+            "n": 87,
+            "positive": 25,
+            "brierSum": 11.093170798427648,
+            "brierMean": 0.12750771032675456,
+            "high": 19,
+            "highCorrect": 15,
+            "low": 65,
+            "lowCorrect": 58
+          }
+        },
+        "extentSupported": {
+          "neutral": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 14.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 11.739306796436466,
+            "brierMean": 0.20240184131787012,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 32,
+            "lowCorrect": 23
+          },
+          "pose": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 9.804219013996644,
+            "brierMean": 0.1690382588620111,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 22
+          },
+          "appearance": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 9.347287669173229,
+            "brierMean": 0.16116013222712464,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 22,
+            "lowCorrect": 22
+          },
+          "history": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 9.36274438895557,
+            "brierMean": 0.16142662739578567,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 23,
+            "lowCorrect": 23
+          },
+          "extent": {
+            "n": 58,
+            "positive": 16,
+            "brierSum": 4.598035540222364,
+            "brierMean": 0.07927647483142007,
+            "high": 19,
+            "highCorrect": 15,
+            "low": 38,
+            "lowCorrect": 38
+          }
+        },
+        "appearanceSupported": {
+          "neutral": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 7.5,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 7.755695114326666,
+            "brierMean": 0.2585231704775555,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 13
+          },
+          "pose": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 6.521404517761473,
+            "brierMean": 0.2173801505920491,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 14
+          },
+          "appearance": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 5.842922626452633,
+            "brierMean": 0.1947640875484211,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 17,
+            "lowCorrect": 14
+          },
+          "history": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 5.858379346234974,
+            "brierMean": 0.19527931154116582,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 18,
+            "lowCorrect": 15
+          },
+          "extent": {
+            "n": 30,
+            "positive": 11,
+            "brierSum": 3.112262981922564,
+            "brierMean": 0.1037420993974188,
+            "high": 7,
+            "highCorrect": 7,
+            "low": 22,
+            "lowCorrect": 19
+          }
+        },
+        "historySupported": {
+          "neutral": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 2.25,
+            "brierMean": 0.25,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 0,
+            "lowCorrect": 0
+          },
+          "marginal": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 1.4586842680530068,
+            "brierMean": 0.16207602978366742,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 7,
+            "lowCorrect": 7
+          },
+          "pose": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 1.1526744779270752,
+            "brierMean": 0.12807494199189726,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 6,
+            "lowCorrect": 6
+          },
+          "appearance": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 0.823137384526048,
+            "brierMean": 0.0914597093917831,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 6,
+            "lowCorrect": 6
+          },
+          "history": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 0.83859410430839,
+            "brierMean": 0.09317712270093222,
+            "high": 0,
+            "highCorrect": 0,
+            "low": 7,
+            "lowCorrect": 7
+          },
+          "extent": {
+            "n": 9,
+            "positive": 2,
+            "brierSum": 0.17157171201814056,
+            "brierMean": 0.019063523557571172,
+            "high": 2,
+            "highCorrect": 2,
+            "low": 7,
+            "lowCorrect": 7
+          }
+        }
+      },
+      "possibleDepletion": 0,
+      "possibleDepletionCorrect": 0,
+      "retainedBelief": 44,
+      "retainedBeliefCorrect": 37,
+      "laterPositiveSightOnDepletion": 0,
+      "laterPositiveSightOnOther": 67,
+      "directSightReopenings": 67,
+      "highFalseLaterReappeared": 0,
+      "actualLaterDirectChoices": 8,
+      "actualLaterLearnedSourceChoices": 0
+    }
+  },
+  "liveParity": {
+    "74263-live": [
+      {
+        "actor": "aster",
+        "training": {
+          "live": 124,
+          "replay": 124,
+          "differences": 0
+        },
+        "queries": {
+          "live": 50,
+          "replay": 50,
+          "differences": 0
+        },
+        "sights": {
+          "live": 37,
+          "replay": 37,
+          "differences": 0
+        }
+      },
+      {
+        "actor": "mira",
+        "training": {
+          "live": 95,
+          "replay": 95,
+          "differences": 0
+        },
+        "queries": {
+          "live": 56,
+          "replay": 56,
+          "differences": 0
+        },
+        "sights": {
+          "live": 36,
+          "replay": 36,
+          "differences": 0
+        }
+      }
+    ],
+    "74267-calibrated-live": [
+      {
+        "actor": "aster",
+        "training": {
+          "live": 76,
+          "replay": 76,
+          "differences": 0
+        },
+        "queries": {
+          "live": 22,
+          "replay": 22,
+          "differences": 0
+        },
+        "sights": {
+          "live": 16,
+          "replay": 16,
+          "differences": 0
+        }
+      },
+      {
+        "actor": "mira",
+        "training": {
+          "live": 97,
+          "replay": 97,
+          "differences": 0
+        },
+        "queries": {
+          "live": 21,
+          "replay": 21,
+          "differences": 0
+        },
+        "sights": {
+          "live": 12,
+          "replay": 12,
+          "differences": 0
+        }
+      }
+    ],
+    "74267-live": [
+      {
+        "actor": "aster",
+        "training": {
+          "live": 76,
+          "replay": 76,
+          "differences": 0
+        },
+        "queries": {
+          "live": 22,
+          "replay": 22,
+          "differences": 0
+        },
+        "sights": {
+          "live": 16,
+          "replay": 16,
+          "differences": 0
+        }
+      },
+      {
+        "actor": "mira",
+        "training": {
+          "live": 97,
+          "replay": 97,
+          "differences": 0
+        },
+        "queries": {
+          "live": 21,
+          "replay": 21,
+          "differences": 0
+        },
+        "sights": {
+          "live": 12,
+          "replay": 12,
+          "differences": 0
+        }
+      }
+    ],
+    "74268-calibrated-live": [
+      {
+        "actor": "aster",
+        "training": {
+          "live": 147,
+          "replay": 147,
+          "differences": 0
+        },
+        "queries": {
+          "live": 46,
+          "replay": 46,
+          "differences": 0
+        },
+        "sights": {
+          "live": 35,
+          "replay": 35,
+          "differences": 0
+        }
+      },
+      {
+        "actor": "mira",
+        "training": {
+          "live": 113,
+          "replay": 113,
+          "differences": 0
+        },
+        "queries": {
+          "live": 46,
+          "replay": 46,
+          "differences": 0
+        },
+        "sights": {
+          "live": 32,
+          "replay": 32,
+          "differences": 0
+        }
+      }
+    ]
+  }
+}

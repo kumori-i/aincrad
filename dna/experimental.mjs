@@ -165,3 +165,7 @@ export {createPrivatePossessionIntent,POSSESSION_INTENT_RULES} from './experimen
 export {observedNovelOutputInquiry,OBSERVED_NOVEL_OUTPUT_RULES} from './experimental/observed-novel-output-inquiry.mjs';
 export {ownHeldPurposeRelief,HELD_PURPOSE_RULES} from './experimental/own-held-purpose-relief.mjs';
 export {createOwnResourceAvailability,RESOURCE_AVAILABILITY_RULES} from './experimental/own-resource-availability.mjs';
+export {createPrivatePeerResourceJudgment,PEER_RESOURCE_JUDGMENT_RULES} from './experimental/private-peer-resource-judgment.mjs';
+export {forecastOwnResourceFromPrivatePrefix} from './experimental/private-peer-resource-judgment.mjs';
+export {selectOwnResourceExpert,RESOURCE_EXPERT_ARBITRATION_RULES} from './experimental/own-resource-expert-arbitration.mjs';
+export {tentativePeerResourceAlternative,TENTATIVE_RESOURCE_ALTERNATIVE_RULES} from './experimental/tentative-peer-resource-alternative.mjs';

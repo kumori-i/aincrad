@@ -1391,3 +1391,36 @@ fresh native reappearance. Early social perception diagnostic
 finished peer consumptions; 288 other results. Need tentative
 observer evidence and later own confirmation, not private peer
 consumption label.
+
+## Jan 2: calibrated social-resource judgment and causal optional choice
+Six unique native habitats,13 complete lives including controls/live
+replay. Aster and Mira independently retain 1,612 verified own paid
+gestures;500 observer forecasts independently matched actual physical
+peer outcomes (149 last-portion events). No peer private labels supplied.
+A generic optional quantized visible material-outline sensor improves
+135 peer predictions across two novel habitats; on79 directly supported
+queries Brier .1841 -> .0721. Individual private paired reliability
+calibration, not a programmed preference for outline, changes72/135
+forecasts and reduces pooled Brier sum25.2234 ->18.9970. Twenty of24
+high calibrated estimates correct; all four incorrect high estimates
+reopened live on later direct sight. All433 actual own calibrations and
+135 live expert selections match independent replay across fresh habitats.
+Native read-only and visual-sensor controls preserve ordinary fields
+and normalize only run-local random world UUID.
+
+After personally seeing Mira's held handling and drawing on45 earlier
+own paid appearance calibration examples on11 distinct targets, Aster
+formed an uncertain .8 estimate of an exact consumed identity. At
+1198.6667s in natural74263, the active optional judgment selected an
+already-native visible same-motor alternate with four earlier own
+same-appearance paid successes:1.83239s actual grasp and new custody.
+Matched memory-withheld selected old target, OBJECT_GONE zero work.
+Identical actual option menus,14 preceding streams,149 ordinary full
+control fields exact; one earlier-habitat causal case, not unseen
+replication or reward/efficiency claim. 67 distinct later native
+observer attempts following resource impressions across six habitats:
+64 HELD_BY_ANOTHER,3 OBJECT_GONE,zero paid. Next distinguish existence,
+custody and access; learn compound sensory reliability, then prove a
+fresh naturally occurring choice. Research-only explicit opt-in,
+no default/world-save/main changes. 84 genome modules,146 capabilities,
+5 ports. Full portable tests and new35+19+17 guards pass.
