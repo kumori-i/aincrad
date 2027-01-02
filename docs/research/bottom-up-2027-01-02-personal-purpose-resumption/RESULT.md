@@ -38,8 +38,79 @@ declined promotion, and ordinary inspection at 834.083 seconds retired
 the intention (7.367 seconds retained). This is a case of conditional
 judgment rather than blindly resuming a previously useful operation.
 No changed action, new bodily benefit, or causal survival effect.
-The independent prior-only conditional forecast diagnostic observes 73
-new bodily-source chains containing 23 currently relevant need axes;
-both coarse and detail models prudently abstained on all 23.
+The corrected unique-ingestion diagnostic observes 41 new bodily-source
+episodes containing 15 currently relevant need axes; both coarse and
+detail models abstained on all 15. The earlier 73/23 counts included
+separate feedback waves of the same paid ingestion; unique episode
+grouping avoids treating an initial unchanged dimension as failure.
 Full package regression passed, including portable formation, care,
-identity, current need, and evidence guards. Fresh validation pending.
+identity, current need, and evidence guards. Fresh results follow.
+
+## Independent fresh personal-purpose replay (74279/74280, 1800s each)
+Across three unique native lives: 6,897 independent receipt/state/read
+checks, 578 verified actual own body-feedback records (334 unique paid
+ingestions, 244 with multiple waves). 67 actually reached base routes,
+20 formed personal tentative purpose, 29 real optional queries, 2 paid
+care interruptions. All formed intentions eventually retired on ordinary
+self-selected target investigation. No personal promotion eligible.
+Fresh 74279 formed eight intentions; 74280 checked 19 arrivals with no
+formation (18 no earlier own bodily purpose, one invalid). Nulls retained.
+
+Notably 74279 Mira formed a purpose at 373.033s from only one preceding
+own same-detail source with observed thirst relief. After paid sampling
+care (2.476s), her current energy waned but thirst was quenched; the
+existing pull appeared twice, but insufficient independent evidence
+correctly prevented promotion. Her ordinary chosen pull at 384.217s
+retired the intention after 11.183s. She actually acquired its output,
+sampled it at 395.983s, and independently recognized water relief only
+at 666s, with no energy easing in that recorded feedback. This is
+independent evidence against treating a remembered useful action as
+unconditionally beneficial. No policy change or effect-size claim.
+
+## Transfer appropriate knowledge to a new held output
+Grouped by unique paid ingestion, evaluated at actual sample decision
+against authentic later observed effects and prior own evidence only.
+In two fresh habitats, 122 novel held output episodes, 114 currently
+relevant need axes. Matching the held output sensory cue/detail yielded
+85 supported predictions, all 85 subsequently recognized expected relief,
+29 abstained. Matching the whole source-operation path gave only two
+supported correct predictions, abstained 112. In 35 of 85 fresh
+supported output predictions, earlier examples came from at least two
+distinct other source identities (all 35 correct). This is conditional
+performance on witnessed chains, not a randomized action or claim that
+all materials work. Some repeated sources contribute to output-model
+coverage, so report the cross-source stratum separately. Calibration
+eight more supported predictions correct, 11 abstentions.
+
+## Learned delay of separate bodily consequences
+Temporal model learns earlier observed feedback timing for each need
+from prior distinct actually sampled output identities, rather than
+being supplied a physiological duration. For example thirst and energy
+feedback from one ingestion arrive in separate waves; unchanged in an
+early wave is not failure. 244 of 334 unique ingestions had multiple
+authentic waves. There were 453 actual paid samples; 119 without a
+verified acquisition-to-sample-to-feedback chain (96 separately
+authenticated feedback but not linked, 23 no traced authentic feedback
+by horizon). Keep them outside the conditional timing score.
+
+On two independent fresh habitats: 499 local-supported later-positive
+timing queries out of 688 later-positive queries, prior cues and timing
+only. Mean absolute feedback-delay error 40.75s vs 50.61s global earlier
+own timing on the same queries (19.5% lower). Local earlier observed
+delay range covered 485/499, global 486/499. For 184 currently-needed
+local-supported later-positive axes, 178 covered; no currently-needed
+supported axis with no later recognized positive in this subset. 55
+other locally supported axes had no later positive traced by horizon;
+no claim about outcome absence. Calibration 113 further supported
+positive comparisons, 6.64s vs 8.35s global, 111/113 range coverage.
+Across all three, 612 matched positive timing queries, local 34.45s vs
+42.81s global (19.53% lower). No prescribed time or material value.
+
+This is a private, prior-only prediction replay, not a policy effect.
+Repeated sampling before an earlier sample's benefit was recognized
+can be investigated with this learned timing. It may be appropriate
+because dosage and urgent bodily needs matter; do not assume waiting
+is better. A separate read-only exact live native port calibration is
+underway to verify the same timing learner receives actual individual
+observations without modifying choices. Full 88-module package
+regression passed. Main/default/save/production unchanged.

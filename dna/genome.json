@@ -2371,6 +2371,31 @@
       "scope": "Own chosen paid arrival, positive current identity, own experience, paid care suspension and optional native resumption. No dispatch, forced behavior or inherited material value.",
       "appraisalEntrypoint": "appraiseOpportunityFeasibility",
       "personalPurposeFactory": "createPrivatePersonalPurpose"
+    },
+    {
+      "id": "own-delayed-bodily-effect",
+      "name": "Learn individual bodily consequence timing",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-delayed-effect.mjs"
+      ],
+      "factory": "createOwnDelayedEffectMemory",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "episodeLimit": 128,
+        "maxWaves": 16,
+        "minDistinct": 2
+      },
+      "capabilities": [
+        "own-delayed-bodily-effect"
+      ],
+      "scope": "Private firsthand attested physical episode, multiple independently recognized later sensory waves; prior distinct experiences predict empirical delay for relevant observed dimensions. No prescribed biological duration, action label, or dispatch."
     }
   ],
   "experimentalRuntime": {

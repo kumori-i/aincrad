@@ -1,0 +1,30 @@
+const delayPorts=new Map(),delayTraining=[],delayQueries=[],delaySkipped=[];let delayChainCursor=0;
+function delayPort(sx){
+ const key=JSON.stringify(sx),old=delayPorts.get(sx.actor);if(old?.key===key)return old;
+ if(old)old.model.close();
+ let permit=null;const model=createOwnDelayedEffectMemory(sx,(_,x)=>x===permit?x:null),p={key,sx,model,receive(x){permit=x;try{return model.receive(x)}finally{permit=null}}};delayPorts.set(sx.actor,p);return p;
+}
+function delayDecision(n,d){
+ if(d.action.type!=='sample')return;
+ const sc=scope.get(n.id),v=view(n),target=d.action.targetId,o=v.objects.find(x=>x.id===target&&x.scene===v.scene);
+ if(!sc||sc.epoch!==n.epoch||!o||!cue(o)||!v.inventory.includes(target)){delaySkipped.push({t:tick,actor:n.id,kind:'sample-choice',reason:'scope-or-own-visible-custody-unverified'});return;}
+ const sx={...sc,scene:v.scene},p=delayPort(sx),detail=o.appearance.details??null,body=bodySignals(n);
+ const prior=metabolicReceipts.filter(x=>x.t<tick&&x.actor===n.id&&x.receipt.token.session===sx.session&&x.receipt.token.epoch===sx.epoch&&x.request.type===d.action.type&&x.request.targetId===target&&x.receipt.result.ok&&x.receipt.result.durationSeconds>0&&x.receipt.result.ingestionId).at(-1);
+ const older=prior&&delayQueries.find(x=>x.actor===n.id&&x.scope.session===sx.session&&x.scope.epoch===sx.epoch&&x.target===target&&x.t<prior.t&&x.at<=prior.receipt.end.at&&x.cue===cue(o)&&x.detail===detail&&x.t===rows.find(y=>y.row.kind==='request'&&same(y.row.token,prior.receipt.token))?.t);
+ const forecasts=['hunger','thirst','energy'].map(need=>{
+  const q={...sx,at:n.elapsed,target,cue:cue(o),detail,motor:d.action.type,need},result=p.model.query(q);
+  const pendingQuery=older?{...q,ingestionId:prior.receipt.result.ingestionId,sampledAt:prior.receipt.end.at}:null;
+  return {q,result,pendingQuery,pending:pendingQuery?p.model.query(pendingQuery):null};
+ });
+ delayQueries.push({t:tick,actor:n.id,scope:sx,at:n.elapsed,target,cue:cue(o),detail,body,action:structuredClone(d.action),view:v,forecasts});
+}
+function delayLearn(){
+ for(;delayChainCursor<chainReceipts.length;delayChainCursor++){
+  const x=chainReceipts[delayChainCursor],r=x.record,sx={actor:r.actor,session:r.session,epoch:r.epoch,scene:r.scene},n=s.agents.find(n=>n.id===r.actor),sc=scope.get(r.actor);
+  const receipt=metabolicReceipts.find(y=>y.actor===r.actor&&y.event===r.secondEvent&&y.receipt.token.session===r.session&&y.receipt.token.epoch===r.epoch&&y.request.targetId===r.outputTarget&&y.receipt.result.ingestionId===r.ingestionId&&y.receipt.result.ok&&y.receipt.result.durationSeconds>0&&y.receipt.end.at===r.sampledAt);
+  const request=receipt&&rows.find(z=>z.row.kind==='request'&&same(z.row.token,receipt.receipt.token)),query=request&&delayQueries.find(q=>q.actor===r.actor&&q.scope.session===r.session&&q.scope.epoch===r.epoch&&q.t===request.t&&q.target===r.outputTarget&&q.cue===r.outputCue);
+  const f=authenticBodyFeedback.find(y=>y.actor===r.actor&&y.epoch===r.epoch&&y.authentic&&y.feedback.id===r.feedbackId&&y.feedback.ingestionId===r.ingestionId&&y.feedback.actionId===r.secondEvent);
+  if(!receipt||!request||!query||!f||!['effect','hunger','thirst','energy','pain'].every(k=>f.feedback[k]===r[k])||!n||n.scene!==r.scene||sc?.session!==r.session||sc.epoch!==r.epoch){delaySkipped.push({t:tick,actor:r.actor,kind:'body-wave',event:r.recognitionEvent,reason:'unverified-current-scope-or-visible-paid-sample'});continue;}
+  const p=delayPort(sx),e={record:r,detail:query.detail},accepted=p.receive(e);a.ok(accepted,'attested delayed effect');delayTraining.push({t:tick,actor:r.actor,scope:sx,e,accepted});
+ }
+}

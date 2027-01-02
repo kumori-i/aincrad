@@ -21,3 +21,16 @@ social control uses the same frozen host:
 `CUSTODY_APPROACH_ARM=memory-withheld bash reproduce.sh SCRATCH fresh 1 shadow 1800`.
 This paired control was selected when a genuine new observed opportunity
 route appeared, not based on downstream benefit.
+
+Independent fresh runs and corrected unique-ingestion timing, single
+source, and output-purpose replay are complete. For each native trace:
+`node audit-personal.mjs AUDIT TRACE HOST_WORK`;
+`node screen-single-source-purpose.mjs OUT TRACE AUDIT`;
+`node screen-output-purpose.mjs OUT TRACE AUDIT`;
+`node screen-delay-learning.mjs OUT TRACE AUDIT`.
+Use summarize-results.py on directories containing the corresponding
+four JSON reports. Timing model and analysis scripts frozen before
+inspecting independent fresh raw results. Full compressed proof ledgers
+and raw SHA are archived. A separate same-calibration read-only live port
+is staged in delay-live; exact parity will be compared to the already
+verified calibration, without altering decisions.

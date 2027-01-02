@@ -3,6 +3,7 @@
 // Readiness uses only earlier menus. No hidden world state is model input.
 import fs from 'node:fs';import zlib from 'node:zlib';import a from 'node:assert/strict';
 import {createPrivatePersonalPurpose} from '../../../dna/experimental/private-personal-purpose.mjs';
+import {groupEpisodes} from './body-episode-groups.mjs';
 import {createBodyChainMemory} from '../../../dna/experimental/body-chain-memory.mjs';
 import {appraiseBodyPaths} from '../../../dna/experimental/body-relevance.mjs';
 import {createOwnReadinessMemory} from '../../../dna/experimental/own-readiness.mjs';
@@ -67,22 +68,23 @@ for(const row of schedule){
 // acquired and sampled sources, not invented alternative outcomes. Previous
 // body knowledge as of the acquisition decision predicts conditional output
 // pathways; only the later actual matching path can be scored.
-const prospective={coarse:{chains:0,needs:0,conditionalPredictions:0,correct:0,wrong:0,unmatchedPath:0,abstainedAxes:0},detail:{chains:0,needs:0,conditionalPredictions:0,correct:0,wrong:0,unmatchedPath:0,abstainedAxes:0}},forecasts=[];
-for(const x of allBody){
+const prospective={coarse:{chains:0,needs:0,conditionalPredictions:0,correct:0,notObservedOrAdverse:0,unmatchedPath:0,abstainedAxes:0},detail:{chains:0,needs:0,conditionalPredictions:0,correct:0,notObservedOrAdverse:0,unmatchedPath:0,abstainedAxes:0}},forecasts=[];
+const episodes=groupEpisodes(allBody);
+for(const x of episodes){
  const r=x.record,c=d.contacts.find(c=>c.actorId===r.actor&&c.completion.eventId===r.firstEvent&&c.completion.token.session===r.session&&c.completion.token.epoch===r.epoch);ok(c);
  const receipt=byToken.get(JSON.stringify(c.completion.token)).find(y=>y.row.kind==='request'),dec=d.goalSnapshots.find(y=>y.actor===r.actor&&y.epoch===r.epoch&&y.scene===r.scene&&y.t===receipt.t&&y.phase==='decision'&&same(y.action,c.request));if(!dec)continue;
  const earlier=prior(r,receipt.t).filter(y=>y.record.recognizedAt<dec.at);
  if(earlier.some(y=>y.record.sourceTarget===r.sourceTarget))continue;
- const actual={actor:r.actor,source:r.sourceTarget,motor:r.firstMotor,t:receipt.t,at:dec.at,sourceDetail:x.sourceDetail,actualOutput:r.outputCue,secondMotor:r.secondMotor,feedback:Object.fromEntries(['hunger','thirst','energy','pain','effect'].map(k=>[k,r[k]])),forecasts:{}};
+ const actual={actor:r.actor,source:r.sourceTarget,motor:r.firstMotor,t:receipt.t,at:dec.at,sourceDetail:x.sourceDetail,actualOutput:r.outputCue,secondMotor:r.secondMotor,feedback:x.actual,forecasts:{}};
  for(const kind of ['coarse','detail']){
   const stats=prospective[kind],memory=createBodyChainMemory(r.actor,r.session,r.epoch,(_,y)=>y);
   for(const y of earlier.filter(y=>kind==='coarse'||y.sourceDetail===x.sourceDetail))memory.receive(y.record);
   const expectation=memory.expect({actor:r.actor,session:r.session,epoch:r.epoch,scene:r.scene,sourceTarget:r.sourceTarget,sourceCue:r.sourceCue,firstMotor:r.firstMotor,at:dec.at});memory.close();
   const p=appraiseBodyPaths(expectation,dec.body),needs=p.needs,chosen=p.support.filter(y=>y.outputCue===r.outputCue&&y.secondMotor===r.secondMotor),known=new Set(p.support.map(y=>y.need)),aligned=new Set(chosen.map(y=>y.need));stats.chains++;stats.needs+=needs.length;
-  for(const need of needs){if(!p.eligible||!known.has(need))stats.abstainedAxes++;else if(!aligned.has(need))stats.unmatchedPath++;else {stats.conditionalPredictions++;if(r[need]==='easing'&&r.pain==='none'&&r.effect!=='discomfort')stats.correct++;else stats.wrong++;}}
+  for(const need of needs){if(!p.eligible||!known.has(need))stats.abstainedAxes++;else if(!aligned.has(need))stats.unmatchedPath++;else {stats.conditionalPredictions++;if(x.actual.positive[need]&&!x.actual.adverse)stats.correct++;else stats.notObservedOrAdverse++;}}
   actual.forecasts[kind]={needs,eligible:p.eligible,conditional:[...known],matchingActualPath:[...aligned],adverse:p.adverse};
  }
  forecasts.push(actual);
 }
 for(const x of Object.values(prospective))eq(x.needs,x.conditionalPredictions+x.unmatchedPath+x.abstainedAxes,'complete prediction coverage');
-eq(d.proofDiagnostics,[],'native proof diagnostics');const report={seed:d.site.ecologySeed,seconds:d.seconds,arm:d.personalArm,rawSha256:d.rawSha256,checks,verifiedBodyChains:allBody.length,prospectiveBodyPurpose:prospective,bodyPurposeForecasts:forecasts,arrivals:d.personalEvents.filter(x=>x.kind==='arrival').length,formations,queries,counts,actualChoices:d.personalDecisions.length};fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({seed:report.seed,seconds:report.seconds,checks,body:allBody.length,prospectiveBodyPurpose:prospective,arrivals:report.arrivals,formations:formations.length,paidCare:formations.filter(x=>x.paidCare).length,queries:queries.length,counts},null,2));
+eq(d.proofDiagnostics,[],'native proof diagnostics');const report={seed:d.site.ecologySeed,seconds:d.seconds,arm:d.personalArm,rawSha256:d.rawSha256,checks,verifiedBodyChains:allBody.length,uniqueIngestions:episodes.length,multiFeedbackIngestions:episodes.filter(x=>x.episodeRows.length>1).length,prospectiveBodyPurpose:prospective,bodyPurposeForecasts:forecasts,arrivals:d.personalEvents.filter(x=>x.kind==='arrival').length,formations,queries,counts,actualChoices:d.personalDecisions.length};fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({seed:report.seed,seconds:report.seconds,checks,body:allBody.length,prospectiveBodyPurpose:prospective,arrivals:report.arrivals,formations:formations.length,paidCare:formations.filter(x=>x.paidCare).length,queries:queries.length,counts},null,2));

@@ -1,0 +1,697 @@
+{
+  "independent": {
+    "seeds": [
+      74275,
+      74279,
+      74280
+    ],
+    "personal": {
+      "checks": 6897,
+      "bodyFeedbackRecords": 578,
+      "ingestions": 334,
+      "multiWave": 244,
+      "arrivals": 67,
+      "formations": 20,
+      "paidCare": 2,
+      "queries": 29
+    },
+    "timing": {
+      "paidSampleIngestions": 453,
+      "paidSamplesWithoutVerifiedChain": 119,
+      "unlinkedRecognized": 96,
+      "withoutTracedAuthenticFeedbackByHorizon": 23,
+      "receipts": 578,
+      "ingestions": 334,
+      "multiWave": 244,
+      "queries": 1002,
+      "positiveLater": 891,
+      "localSupportedPositive": 612,
+      "localWindowCovers": 596,
+      "absoluteErrorLocal": 21082.30833332301,
+      "absoluteErrorGlobalPaired": 26200.26666664912,
+      "globalWindowCoversPaired": 597,
+      "globalPaired": 612,
+      "localSupportedNoLaterPositive": 57,
+      "currentlyNeededQueries": 320,
+      "currentlyNeededSupportedPositive": 222,
+      "currentlyNeededWindowCovers": 215,
+      "currentlyNeededNoLaterPositive": 0,
+      "localMAE": 34.448216230919954,
+      "globalMAEPaired": 42.81089324615869,
+      "localMAEImprovementFraction": 0.19533993292674634
+    },
+    "sourcePurpose": {
+      "novelHeldOutputs": 147,
+      "needAxes": 133,
+      "predictions": 2,
+      "correct": 2,
+      "notObservedOrAdverse": 0,
+      "abstain": 131,
+      "adverseAbstentions": 0,
+      "missingCue": 94,
+      "insufficientDistinct": 37
+    },
+    "outputPurpose": {
+      "novelHeldOutputs": 147,
+      "needAxes": 133,
+      "predictions": 93,
+      "correct": 93,
+      "notObservedOrAdverse": 0,
+      "abstain": 40,
+      "adverseAbstentions": 0,
+      "missingCue": 21,
+      "insufficientDistinct": 19
+    },
+    "crossSourceStrata": {
+      "predicted": 93,
+      "twoOtherOutputs": 41,
+      "twoOtherOutputsCorrect": 41,
+      "twoOtherSources": 35,
+      "twoOtherSourcesCorrect": 35
+    }
+  },
+  "fresh": {
+    "seeds": [
+      74279,
+      74280
+    ],
+    "personal": {
+      "checks": 4854,
+      "bodyFeedbackRecords": 442,
+      "ingestions": 260,
+      "multiWave": 182,
+      "arrivals": 41,
+      "formations": 8,
+      "paidCare": 1,
+      "queries": 15
+    },
+    "timing": {
+      "paidSampleIngestions": 359,
+      "paidSamplesWithoutVerifiedChain": 99,
+      "unlinkedRecognized": 83,
+      "withoutTracedAuthenticFeedbackByHorizon": 16,
+      "receipts": 442,
+      "ingestions": 260,
+      "multiWave": 182,
+      "queries": 780,
+      "positiveLater": 688,
+      "localSupportedPositive": 499,
+      "localWindowCovers": 485,
+      "absoluteErrorLocal": 20331.799999987063,
+      "absoluteErrorGlobalPaired": 25256.37499997963,
+      "globalWindowCoversPaired": 486,
+      "globalPaired": 499,
+      "localSupportedNoLaterPositive": 55,
+      "currentlyNeededQueries": 252,
+      "currentlyNeededSupportedPositive": 184,
+      "currentlyNeededWindowCovers": 178,
+      "currentlyNeededNoLaterPositive": 0,
+      "localMAE": 40.74509018033479,
+      "globalMAEPaired": 50.61397795587101,
+      "localMAEImprovementFraction": 0.19498344477370733
+    },
+    "sourcePurpose": {
+      "novelHeldOutputs": 122,
+      "needAxes": 114,
+      "predictions": 2,
+      "correct": 2,
+      "notObservedOrAdverse": 0,
+      "abstain": 112,
+      "adverseAbstentions": 0,
+      "missingCue": 77,
+      "insufficientDistinct": 35
+    },
+    "outputPurpose": {
+      "novelHeldOutputs": 122,
+      "needAxes": 114,
+      "predictions": 85,
+      "correct": 85,
+      "notObservedOrAdverse": 0,
+      "abstain": 29,
+      "adverseAbstentions": 0,
+      "missingCue": 16,
+      "insufficientDistinct": 13
+    },
+    "crossSourceStrata": {
+      "predicted": 85,
+      "twoOtherOutputs": 41,
+      "twoOtherOutputsCorrect": 41,
+      "twoOtherSources": 35,
+      "twoOtherSourcesCorrect": 35
+    }
+  },
+  "perRun": [
+    {
+      "seed": 74275,
+      "arm": "personal-calibration",
+      "rawSha256": "fc6e78723b5bb3e41a74f60fe29add6bd6efd883d42b069ed6a72499de6d5f78",
+      "checks": 2043,
+      "bodyFeedbackRecords": 136,
+      "ingestions": 74,
+      "multiWave": 62,
+      "arrivals": 26,
+      "formations": 12,
+      "paidCare": 1,
+      "queries": 14,
+      "counts": {
+        "no-own-bodily-purpose": 14,
+        "retain-personal-purpose": 12,
+        "no-actual-care-interruption": 13,
+        "own-investigation-selected": 12,
+        "retained": 5,
+        "suspended-for-care": 1,
+        "care-completed-intention-retained": 1,
+        "care-still-prioritized": 2,
+        "no-current-supported-purpose": 1
+      },
+      "prospectiveBodyPurpose": {
+        "coarse": {
+          "chains": 41,
+          "needs": 15,
+          "conditionalPredictions": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstainedAxes": 15
+        },
+        "detail": {
+          "chains": 41,
+          "needs": 15,
+          "conditionalPredictions": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstainedAxes": 15
+        }
+      },
+      "singleSource": {
+        "coarse-one-experience": {
+          "novelChains": 41,
+          "needAxes": 15,
+          "conditional": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 15,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 14,
+            "no-earlier-relief-for-current-need": 1
+          }
+        },
+        "detail-one-experience": {
+          "novelChains": 41,
+          "needAxes": 15,
+          "conditional": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 15,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 14,
+            "no-earlier-relief-for-current-need": 1
+          }
+        },
+        "coarse-two-ingestions": {
+          "novelChains": 41,
+          "needAxes": 15,
+          "conditional": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 15,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 14,
+            "no-earlier-relief-for-current-need": 1
+          }
+        },
+        "detail-two-ingestions": {
+          "novelChains": 41,
+          "needAxes": 15,
+          "conditional": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 15,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 14,
+            "no-earlier-relief-for-current-need": 1
+          }
+        }
+      },
+      "outputPurpose": {
+        "source-coarse": {
+          "novelHeldOutputs": 25,
+          "needAxes": 19,
+          "predictions": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "abstain": 19,
+          "adverseAbstentions": 0,
+          "missingCue": 17,
+          "insufficientDistinct": 2
+        },
+        "source-detail": {
+          "novelHeldOutputs": 25,
+          "needAxes": 19,
+          "predictions": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "abstain": 19,
+          "adverseAbstentions": 0,
+          "missingCue": 17,
+          "insufficientDistinct": 2
+        },
+        "output-coarse": {
+          "novelHeldOutputs": 25,
+          "needAxes": 19,
+          "predictions": 8,
+          "correct": 8,
+          "notObservedOrAdverse": 0,
+          "abstain": 11,
+          "adverseAbstentions": 0,
+          "missingCue": 5,
+          "insufficientDistinct": 6
+        },
+        "output-detail": {
+          "novelHeldOutputs": 25,
+          "needAxes": 19,
+          "predictions": 8,
+          "correct": 8,
+          "notObservedOrAdverse": 0,
+          "abstain": 11,
+          "adverseAbstentions": 0,
+          "missingCue": 5,
+          "insufficientDistinct": 6
+        }
+      },
+      "crossSourceStrata": {
+        "predicted": 8
+      },
+      "delay": {
+        "paidSampleIngestions": 94,
+        "paidSamplesWithoutVerifiedChain": 20,
+        "unlinkedRecognized": 13,
+        "withoutTracedAuthenticFeedbackByHorizon": 7,
+        "receipts": 136,
+        "ingestions": 74,
+        "multiWave": 62,
+        "queries": 222,
+        "positiveLater": 203,
+        "localSupportedPositive": 113,
+        "localWindowCovers": 111,
+        "absoluteErrorLocal": 750.508333335945,
+        "absoluteErrorGlobalPaired": 943.8916666694907,
+        "globalWindowCoversPaired": 111,
+        "globalPaired": 113,
+        "localSupportedNoLaterPositive": 2,
+        "currentlyNeededQueries": 68,
+        "currentlyNeededSupportedPositive": 38,
+        "currentlyNeededWindowCovers": 37,
+        "currentlyNeededNoLaterPositive": 0,
+        "localMAE": 6.64166666668978,
+        "globalMAEPaired": 8.35302359884505
+      },
+      "repeatPending": 28,
+      "repeatReasons": {
+        "insufficient-local-timing-evidence": 10,
+        "before-earlier-observed-window": 18
+      }
+    },
+    {
+      "seed": 74279,
+      "arm": "personal-fresh0",
+      "rawSha256": "0547f7fc7a81dd34773c1dc6b09272263a56b522a18ec87cdd1ced588b67b06c",
+      "checks": 2504,
+      "bodyFeedbackRecords": 219,
+      "ingestions": 129,
+      "multiWave": 90,
+      "arrivals": 22,
+      "formations": 8,
+      "paidCare": 1,
+      "queries": 15,
+      "counts": {
+        "no-own-bodily-purpose": 13,
+        "retain-personal-purpose": 8,
+        "no-actual-care-interruption": 13,
+        "retained": 7,
+        "suspended-for-care": 1,
+        "care-completed-intention-retained": 1,
+        "no-current-supported-purpose": 2,
+        "own-investigation-selected": 8,
+        "invalid-own-arrival": 1
+      },
+      "prospectiveBodyPurpose": {
+        "coarse": {
+          "chains": 53,
+          "needs": 47,
+          "conditionalPredictions": 0,
+          "correct": 0,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 2,
+          "abstainedAxes": 45
+        },
+        "detail": {
+          "chains": 53,
+          "needs": 47,
+          "conditionalPredictions": 1,
+          "correct": 1,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstainedAxes": 46
+        }
+      },
+      "singleSource": {
+        "coarse-one-experience": {
+          "novelChains": 53,
+          "needAxes": 47,
+          "conditional": 20,
+          "correct": 20,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 1,
+          "abstain": 26,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 21,
+            "multiple-distinct-sources": 3,
+            "no-earlier-relief-for-current-need": 2
+          }
+        },
+        "detail-one-experience": {
+          "novelChains": 53,
+          "needAxes": 47,
+          "conditional": 20,
+          "correct": 20,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 27,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 24,
+            "no-earlier-relief-for-current-need": 2,
+            "multiple-distinct-sources": 1
+          }
+        },
+        "coarse-two-ingestions": {
+          "novelChains": 53,
+          "needAxes": 47,
+          "conditional": 14,
+          "correct": 14,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 1,
+          "abstain": 32,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 21,
+            "not-enough-repeated-same-source": 6,
+            "multiple-distinct-sources": 3,
+            "no-earlier-relief-for-current-need": 2
+          }
+        },
+        "detail-two-ingestions": {
+          "novelChains": 53,
+          "needAxes": 47,
+          "conditional": 14,
+          "correct": 14,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 33,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 24,
+            "not-enough-repeated-same-source": 6,
+            "no-earlier-relief-for-current-need": 2,
+            "multiple-distinct-sources": 1
+          }
+        }
+      },
+      "outputPurpose": {
+        "source-coarse": {
+          "novelHeldOutputs": 61,
+          "needAxes": 56,
+          "predictions": 1,
+          "correct": 1,
+          "notObservedOrAdverse": 0,
+          "abstain": 55,
+          "adverseAbstentions": 0,
+          "missingCue": 24,
+          "insufficientDistinct": 31
+        },
+        "source-detail": {
+          "novelHeldOutputs": 61,
+          "needAxes": 56,
+          "predictions": 1,
+          "correct": 1,
+          "notObservedOrAdverse": 0,
+          "abstain": 55,
+          "adverseAbstentions": 0,
+          "missingCue": 24,
+          "insufficientDistinct": 31
+        },
+        "output-coarse": {
+          "novelHeldOutputs": 61,
+          "needAxes": 56,
+          "predictions": 42,
+          "correct": 42,
+          "notObservedOrAdverse": 0,
+          "abstain": 14,
+          "adverseAbstentions": 0,
+          "missingCue": 9,
+          "insufficientDistinct": 5
+        },
+        "output-detail": {
+          "novelHeldOutputs": 61,
+          "needAxes": 56,
+          "predictions": 42,
+          "correct": 42,
+          "notObservedOrAdverse": 0,
+          "abstain": 14,
+          "adverseAbstentions": 0,
+          "missingCue": 9,
+          "insufficientDistinct": 5
+        }
+      },
+      "crossSourceStrata": {
+        "predicted": 42,
+        "twoOtherOutputs": 33,
+        "twoOtherOutputsCorrect": 33,
+        "twoOtherSources": 30,
+        "twoOtherSourcesCorrect": 30
+      },
+      "delay": {
+        "paidSampleIngestions": 171,
+        "paidSamplesWithoutVerifiedChain": 42,
+        "unlinkedRecognized": 36,
+        "withoutTracedAuthenticFeedbackByHorizon": 6,
+        "receipts": 219,
+        "ingestions": 129,
+        "multiWave": 90,
+        "queries": 387,
+        "positiveLater": 339,
+        "localSupportedPositive": 269,
+        "localWindowCovers": 260,
+        "absoluteErrorLocal": 9547.133333327094,
+        "absoluteErrorGlobalPaired": 13334.85833332374,
+        "globalWindowCoversPaired": 260,
+        "globalPaired": 269,
+        "localSupportedNoLaterPositive": 28,
+        "currentlyNeededQueries": 124,
+        "currentlyNeededSupportedPositive": 99,
+        "currentlyNeededWindowCovers": 95,
+        "currentlyNeededNoLaterPositive": 0,
+        "localMAE": 35.4912019826286,
+        "globalMAEPaired": 49.57196406440052
+      },
+      "repeatPending": 25,
+      "repeatReasons": {
+        "before-earlier-observed-window": 19,
+        "insufficient-local-timing-evidence": 6
+      }
+    },
+    {
+      "seed": 74280,
+      "arm": "personal-fresh1",
+      "rawSha256": "6a3db14741f162e2ee7ab9900dd120bd1d0c6ebd0270e0e5fd96c9391996bdde",
+      "checks": 2350,
+      "bodyFeedbackRecords": 223,
+      "ingestions": 131,
+      "multiWave": 92,
+      "arrivals": 19,
+      "formations": 0,
+      "paidCare": 0,
+      "queries": 0,
+      "counts": {
+        "no-own-bodily-purpose": 18,
+        "invalid-own-arrival": 1
+      },
+      "prospectiveBodyPurpose": {
+        "coarse": {
+          "chains": 52,
+          "needs": 43,
+          "conditionalPredictions": 6,
+          "correct": 6,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstainedAxes": 37
+        },
+        "detail": {
+          "chains": 52,
+          "needs": 43,
+          "conditionalPredictions": 6,
+          "correct": 6,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstainedAxes": 37
+        }
+      },
+      "singleSource": {
+        "coarse-one-experience": {
+          "novelChains": 52,
+          "needAxes": 43,
+          "conditional": 2,
+          "correct": 2,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 4,
+          "abstain": 37,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 29,
+            "multiple-distinct-sources": 6,
+            "no-earlier-relief-for-current-need": 2
+          }
+        },
+        "detail-one-experience": {
+          "novelChains": 52,
+          "needAxes": 43,
+          "conditional": 2,
+          "correct": 2,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 41,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 33,
+            "multiple-distinct-sources": 6,
+            "no-earlier-relief-for-current-need": 2
+          }
+        },
+        "coarse-two-ingestions": {
+          "novelChains": 52,
+          "needAxes": 43,
+          "conditional": 2,
+          "correct": 2,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 41,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "not-enough-repeated-same-source": 4,
+            "no-earlier-visible-cue": 29,
+            "multiple-distinct-sources": 6,
+            "no-earlier-relief-for-current-need": 2
+          }
+        },
+        "detail-two-ingestions": {
+          "novelChains": 52,
+          "needAxes": 43,
+          "conditional": 2,
+          "correct": 2,
+          "notObservedOrAdverse": 0,
+          "unmatchedPath": 0,
+          "abstain": 41,
+          "adverseAbstain": 0,
+          "abstentionReasons": {
+            "no-earlier-visible-cue": 33,
+            "multiple-distinct-sources": 6,
+            "no-earlier-relief-for-current-need": 2
+          }
+        }
+      },
+      "outputPurpose": {
+        "source-coarse": {
+          "novelHeldOutputs": 61,
+          "needAxes": 58,
+          "predictions": 1,
+          "correct": 1,
+          "notObservedOrAdverse": 0,
+          "abstain": 57,
+          "adverseAbstentions": 0,
+          "missingCue": 53,
+          "insufficientDistinct": 4
+        },
+        "source-detail": {
+          "novelHeldOutputs": 61,
+          "needAxes": 58,
+          "predictions": 1,
+          "correct": 1,
+          "notObservedOrAdverse": 0,
+          "abstain": 57,
+          "adverseAbstentions": 0,
+          "missingCue": 53,
+          "insufficientDistinct": 4
+        },
+        "output-coarse": {
+          "novelHeldOutputs": 61,
+          "needAxes": 58,
+          "predictions": 43,
+          "correct": 43,
+          "notObservedOrAdverse": 0,
+          "abstain": 15,
+          "adverseAbstentions": 0,
+          "missingCue": 7,
+          "insufficientDistinct": 8
+        },
+        "output-detail": {
+          "novelHeldOutputs": 61,
+          "needAxes": 58,
+          "predictions": 43,
+          "correct": 43,
+          "notObservedOrAdverse": 0,
+          "abstain": 15,
+          "adverseAbstentions": 0,
+          "missingCue": 7,
+          "insufficientDistinct": 8
+        }
+      },
+      "crossSourceStrata": {
+        "predicted": 43,
+        "twoOtherOutputs": 8,
+        "twoOtherOutputsCorrect": 8,
+        "twoOtherSources": 5,
+        "twoOtherSourcesCorrect": 5
+      },
+      "delay": {
+        "paidSampleIngestions": 188,
+        "paidSamplesWithoutVerifiedChain": 57,
+        "unlinkedRecognized": 47,
+        "withoutTracedAuthenticFeedbackByHorizon": 10,
+        "receipts": 223,
+        "ingestions": 131,
+        "multiWave": 92,
+        "queries": 393,
+        "positiveLater": 349,
+        "localSupportedPositive": 230,
+        "localWindowCovers": 225,
+        "absoluteErrorLocal": 10784.666666659969,
+        "absoluteErrorGlobalPaired": 11921.51666665589,
+        "globalWindowCoversPaired": 226,
+        "globalPaired": 230,
+        "localSupportedNoLaterPositive": 27,
+        "currentlyNeededQueries": 128,
+        "currentlyNeededSupportedPositive": 85,
+        "currentlyNeededWindowCovers": 83,
+        "currentlyNeededNoLaterPositive": 0,
+        "localMAE": 46.88985507243465,
+        "globalMAEPaired": 51.832681159373436
+      },
+      "repeatPending": 23,
+      "repeatReasons": {
+        "insufficient-local-timing-evidence": 12,
+        "before-earlier-observed-window": 11
+      }
+    }
+  ]
+}

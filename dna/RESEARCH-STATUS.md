@@ -1514,3 +1514,26 @@ grasp. 2,105 independent receipt/state checks,136 own bodily chains,
 166 prior native streams exact except final validated UUID. Full package
 regression passed, fresh holdout/native social matched control pending.
 No default/main/save/production changes.
+
+### Jan 2: independent personal-purpose and temporal feedback learning
+Three distinct native lives, 67 actual reached ordinary routes,20 private
+tentative personal purposes,29 real optional reads,2 paid care interruptions.
+Fresh Mira retained a purpose11.18s and independently pulled and sampled
+the exact object later. Earlier material's effect was thirst relief;
+current energy was waning and thirst quenched. New body feedback later
+confirmed water relief only, not energy easing. No policy promotion;
+6897 independent checks,578 verified own feedback records,334 unique
+ingestions (244 multi-wave; do not treat unchanged early wave as failure).
+At actual sampling decision, held output cues supported85/85 subsequently
+recognized need effects on two fresh habitats vs2/2 whole source-path
+predictions (retain29/112 respective abstentions).35 output predictions
+supported by at least two distinct other source identities; read-only
+conditional calibration. New learned delay module 88 genome modules,
+155 cap,5 ports. Two fresh habitats499 supported later-positive timing
+queries; local prior-only mean absolute delay error40.75 vs50.61s global
+on same queries,19.5% lower; range covers485/499,178/184 current-needed.
+55 supported other axes without later positive traced retained. All three
+612 matched positive timing queries,34.45 vs42.81s. 453 paid samples334
+linked;119 not verified full chain. No agent decision effect yet.
+Full package tests passed. Exact final live-port shadow validation
+underway, previous checkpoint and main unchanged.

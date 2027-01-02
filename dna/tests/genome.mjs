@@ -1,3 +1,4 @@
+import {DELAYED_EFFECT_RULES} from '../experimental.mjs';
 import {OPPORTUNITY_INTENTION_RULES} from '../experimental.mjs';
 import {OBSERVED_CUSTODY_APPROACH_RULES} from '../experimental.mjs';
 import {SOCIAL_CUSTODY_RELATION_RULES,OBSERVED_CUSTODY_INQUIRY_RULES} from '../experimental.mjs';
@@ -31,6 +32,7 @@ for(const m of g.modules){
  if(m.entry){assert(paths(m.entry));const e=await import(new URL('../../'+m.entry,import.meta.url));assert.equal(typeof e[m.factory],'function');}
 }
 const byId=id=>g.modules.find(m=>m.id===id);
+assert.deepEqual(byId('own-delayed-bodily-effect').parameters,DELAYED_EFFECT_RULES);
 assert.deepEqual(byId('private-opportunity-intention').parameters,OPPORTUNITY_INTENTION_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('private-opportunity-intention').personalPurposeFactory],'function');
 assert.equal(readFileSync(new URL('../experimental/private-personal-purpose.mjs',import.meta.url),'utf8'),readFileSync(new URL('../../docs/research/bottom-up-2027-01-02-personal-purpose-resumption/host/private-personal-purpose.mjs',import.meta.url),'utf8'));

@@ -1,0 +1,990 @@
+{
+  "seed": 74279,
+  "rawSha256": "0547f7fc7a81dd34773c1dc6b09272263a56b522a18ec87cdd1ced588b67b06c",
+  "formation": {
+    "actor": "mira",
+    "target": "object:145",
+    "at": 373.03333333332273,
+    "t": 22382,
+    "priorSources": [
+      "object:571"
+    ],
+    "paidCare": {
+      "at": 381.6999999999815,
+      "paid": 2.47615195485007,
+      "motor": "sample"
+    },
+    "retired": {
+      "at": 384.2166666666459,
+      "reason": "own-investigation-selected",
+      "action": {
+        "type": "pull",
+        "targetId": "object:145"
+      }
+    },
+    "queries": [
+      {
+        "actor": "mira",
+        "t": 22422,
+        "at": 373.6999999999888,
+        "target": "object:145",
+        "reason": "no-actual-care-interruption",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "appraisals": [],
+        "incumbent": null,
+        "frozenAtFormation": {
+          "reason": "no-actual-care-interruption",
+          "appraisals": []
+        },
+        "selection": 0,
+        "base": {
+          "action": {
+            "type": "strike",
+            "targetId": "object:146"
+          },
+          "score": 9.926164742559195,
+          "origin": null
+        },
+        "actual": {
+          "type": "strike",
+          "targetId": "object:146"
+        }
+      },
+      {
+        "actor": "mira",
+        "t": 22641,
+        "at": 377.34999999998547,
+        "target": "object:145",
+        "reason": "no-actual-care-interruption",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "appraisals": [],
+        "incumbent": null,
+        "frozenAtFormation": {
+          "reason": "no-actual-care-interruption",
+          "appraisals": []
+        },
+        "selection": 0,
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:824"
+          },
+          "score": 9.916686710901558,
+          "origin": null
+        },
+        "actual": {
+          "type": "inspect_object",
+          "targetId": "object:824"
+        }
+      },
+      {
+        "actor": "mira",
+        "t": 22942,
+        "at": 382.3666666666476,
+        "target": "object:145",
+        "reason": "no-current-supported-purpose",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "appraisals": [
+          {
+            "motor": "pull",
+            "index": 8,
+            "appraisal": {
+              "reason": "insufficient-personal-bodily-support",
+              "authority": false,
+              "uncertain": true,
+              "purpose": {
+                "needs": [
+                  "energy"
+                ],
+                "adverse": false,
+                "support": [],
+                "eligible": false
+              },
+              "potentialReliefAxes": [],
+              "availability": "offered-now",
+              "readiness": {
+                "baseline": {
+                  "p": 0.4428571428571429,
+                  "targets": 5
+                },
+                "contextual": {
+                  "p": 0.8,
+                  "targets": 3
+                },
+                "selected": 0.8,
+                "matched": [
+                  {
+                    "target": "object:574",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:719",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:571",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:807",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:575",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:715",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:570",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:810",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:812",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:809",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:716",
+                    "votes": [
+                      1
+                    ]
+                  }
+                ],
+                "tentative": 1,
+                "contextGuaranteed": false
+              },
+              "expectation": {
+                "paths": [
+                  {
+                    "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "secondMotor": "sample",
+                    "effects": {
+                      "hunger": {
+                        "reason": "insufficient-evidence",
+                        "supports": [],
+                        "harms": []
+                      },
+                      "thirst": {
+                        "reason": "insufficient-evidence",
+                        "supports": [
+                          {
+                            "sourceTarget": "object:571",
+                            "recognitionEvent": 237,
+                            "recognizedAt": 337.1666666666887
+                          }
+                        ],
+                        "harms": []
+                      },
+                      "energy": {
+                        "reason": "insufficient-evidence",
+                        "supports": [],
+                        "harms": []
+                      }
+                    }
+                  }
+                ],
+                "guaranteed": false
+              },
+              "disagreement": false,
+              "guaranteed": false
+            }
+          }
+        ],
+        "incumbent": {
+          "reason": "insufficient-personal-bodily-support",
+          "authority": false,
+          "uncertain": true,
+          "purpose": {
+            "needs": [
+              "energy"
+            ],
+            "adverse": false,
+            "support": [],
+            "eligible": false
+          },
+          "potentialReliefAxes": [],
+          "availability": "offered-now",
+          "readiness": {
+            "baseline": {
+              "p": 0.8,
+              "targets": 3
+            },
+            "contextual": {
+              "p": 0.75,
+              "targets": 2
+            },
+            "selected": 0.8,
+            "matched": [],
+            "tentative": null,
+            "contextGuaranteed": false
+          },
+          "expectation": {
+            "paths": [],
+            "guaranteed": false
+          },
+          "disagreement": false,
+          "guaranteed": false
+        },
+        "frozenAtFormation": {
+          "reason": "no-current-supported-purpose",
+          "appraisals": [
+            {
+              "motor": "pull",
+              "index": 8,
+              "appraisal": {
+                "reason": "insufficient-personal-bodily-support",
+                "authority": false,
+                "uncertain": true,
+                "purpose": {
+                  "needs": [
+                    "energy"
+                  ],
+                  "adverse": false,
+                  "support": [],
+                  "eligible": false
+                },
+                "potentialReliefAxes": [],
+                "availability": "offered-now",
+                "readiness": {
+                  "baseline": {
+                    "p": 0.4428571428571429,
+                    "targets": 5
+                  },
+                  "contextual": {
+                    "p": 0.8,
+                    "targets": 3
+                  },
+                  "selected": 0.8,
+                  "matched": [
+                    {
+                      "target": "object:574",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:719",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:571",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:807",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:575",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:715",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:570",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:810",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:812",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:809",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:716",
+                      "votes": [
+                        1
+                      ]
+                    }
+                  ],
+                  "tentative": 1,
+                  "contextGuaranteed": false
+                },
+                "expectation": {
+                  "paths": [
+                    {
+                      "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                      "secondMotor": "sample",
+                      "effects": {
+                        "hunger": {
+                          "reason": "insufficient-evidence",
+                          "supports": [],
+                          "harms": []
+                        },
+                        "thirst": {
+                          "reason": "insufficient-evidence",
+                          "supports": [
+                            {
+                              "sourceTarget": "object:571",
+                              "recognitionEvent": 237,
+                              "recognizedAt": 337.1666666666887
+                            }
+                          ],
+                          "harms": []
+                        },
+                        "energy": {
+                          "reason": "insufficient-evidence",
+                          "supports": [],
+                          "harms": []
+                        }
+                      }
+                    }
+                  ],
+                  "guaranteed": false
+                },
+                "disagreement": false,
+                "guaranteed": false
+              }
+            }
+          ]
+        },
+        "selection": 0,
+        "base": {
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:146"
+          },
+          "score": 10.87166300136596,
+          "origin": null
+        },
+        "actual": {
+          "type": "inspect_object",
+          "targetId": "object:146"
+        }
+      },
+      {
+        "actor": "mira",
+        "t": 23053,
+        "at": 384.2166666666459,
+        "target": "object:145",
+        "reason": "no-current-supported-purpose",
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "appraisals": [
+          {
+            "motor": "pull",
+            "index": 0,
+            "appraisal": {
+              "reason": "insufficient-personal-bodily-support",
+              "authority": false,
+              "uncertain": true,
+              "purpose": {
+                "needs": [
+                  "energy"
+                ],
+                "adverse": false,
+                "support": [],
+                "eligible": false
+              },
+              "potentialReliefAxes": [],
+              "availability": "offered-now",
+              "readiness": {
+                "baseline": {
+                  "p": 0.4428571428571429,
+                  "targets": 5
+                },
+                "contextual": {
+                  "p": 0.8,
+                  "targets": 3
+                },
+                "selected": 0.8,
+                "matched": [
+                  {
+                    "target": "object:574",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:719",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:571",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:807",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:575",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:715",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:570",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:810",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:812",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:809",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:716",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:146",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:824",
+                    "votes": [
+                      1
+                    ]
+                  }
+                ],
+                "tentative": 1,
+                "contextGuaranteed": false
+              },
+              "expectation": {
+                "paths": [
+                  {
+                    "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "secondMotor": "sample",
+                    "effects": {
+                      "hunger": {
+                        "reason": "insufficient-evidence",
+                        "supports": [],
+                        "harms": []
+                      },
+                      "thirst": {
+                        "reason": "insufficient-evidence",
+                        "supports": [
+                          {
+                            "sourceTarget": "object:571",
+                            "recognitionEvent": 237,
+                            "recognizedAt": 337.1666666666887
+                          }
+                        ],
+                        "harms": []
+                      },
+                      "energy": {
+                        "reason": "insufficient-evidence",
+                        "supports": [],
+                        "harms": []
+                      }
+                    }
+                  }
+                ],
+                "guaranteed": false
+              },
+              "disagreement": false,
+              "guaranteed": false
+            }
+          }
+        ],
+        "incumbent": {
+          "reason": "insufficient-personal-bodily-support",
+          "authority": false,
+          "uncertain": true,
+          "purpose": {
+            "needs": [
+              "energy"
+            ],
+            "adverse": false,
+            "support": [],
+            "eligible": false
+          },
+          "potentialReliefAxes": [],
+          "availability": "offered-now",
+          "readiness": {
+            "baseline": {
+              "p": 0.4428571428571429,
+              "targets": 5
+            },
+            "contextual": {
+              "p": 0.8,
+              "targets": 3
+            },
+            "selected": 0.8,
+            "matched": [
+              {
+                "target": "object:574",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:719",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:571",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:807",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:575",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:715",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:570",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:810",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:812",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:809",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:716",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:146",
+                "votes": [
+                  1
+                ]
+              },
+              {
+                "target": "object:824",
+                "votes": [
+                  1
+                ]
+              }
+            ],
+            "tentative": 1,
+            "contextGuaranteed": false
+          },
+          "expectation": {
+            "paths": [
+              {
+                "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                "secondMotor": "sample",
+                "effects": {
+                  "hunger": {
+                    "reason": "insufficient-evidence",
+                    "supports": [],
+                    "harms": []
+                  },
+                  "thirst": {
+                    "reason": "insufficient-evidence",
+                    "supports": [
+                      {
+                        "sourceTarget": "object:571",
+                        "recognitionEvent": 237,
+                        "recognizedAt": 337.1666666666887
+                      }
+                    ],
+                    "harms": []
+                  },
+                  "energy": {
+                    "reason": "insufficient-evidence",
+                    "supports": [],
+                    "harms": []
+                  }
+                }
+              }
+            ],
+            "guaranteed": false
+          },
+          "disagreement": false,
+          "guaranteed": false
+        },
+        "frozenAtFormation": {
+          "reason": "no-current-supported-purpose",
+          "appraisals": [
+            {
+              "motor": "pull",
+              "index": 0,
+              "appraisal": {
+                "reason": "insufficient-personal-bodily-support",
+                "authority": false,
+                "uncertain": true,
+                "purpose": {
+                  "needs": [
+                    "energy"
+                  ],
+                  "adverse": false,
+                  "support": [],
+                  "eligible": false
+                },
+                "potentialReliefAxes": [],
+                "availability": "offered-now",
+                "readiness": {
+                  "baseline": {
+                    "p": 0.4428571428571429,
+                    "targets": 5
+                  },
+                  "contextual": {
+                    "p": 0.8,
+                    "targets": 3
+                  },
+                  "selected": 0.8,
+                  "matched": [
+                    {
+                      "target": "object:574",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:719",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:571",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:807",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:575",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:715",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:570",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:810",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:812",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:809",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:716",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:146",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:824",
+                      "votes": [
+                        1
+                      ]
+                    }
+                  ],
+                  "tentative": 1,
+                  "contextGuaranteed": false
+                },
+                "expectation": {
+                  "paths": [
+                    {
+                      "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                      "secondMotor": "sample",
+                      "effects": {
+                        "hunger": {
+                          "reason": "insufficient-evidence",
+                          "supports": [],
+                          "harms": []
+                        },
+                        "thirst": {
+                          "reason": "insufficient-evidence",
+                          "supports": [
+                            {
+                              "sourceTarget": "object:571",
+                              "recognitionEvent": 237,
+                              "recognizedAt": 337.1666666666887
+                            }
+                          ],
+                          "harms": []
+                        },
+                        "energy": {
+                          "reason": "insufficient-evidence",
+                          "supports": [],
+                          "harms": []
+                        }
+                      }
+                    }
+                  ],
+                  "guaranteed": false
+                },
+                "disagreement": false,
+                "guaranteed": false
+              }
+            }
+          ]
+        },
+        "selection": 0,
+        "base": {
+          "action": {
+            "type": "pull",
+            "targetId": "object:145"
+          },
+          "score": 9.857839487493038,
+          "origin": null
+        },
+        "actual": {
+          "type": "pull",
+          "targetId": "object:145"
+        }
+      }
+    ]
+  },
+  "priorOwnFeedback": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sourceTarget": "object:571",
+      "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+      "firstMotor": "pull",
+      "firstEvent": 44,
+      "acquiredAt": 59.16666666666459,
+      "outputTarget": "object:802",
+      "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "secondEvent": 48,
+      "sampledAt": 65.56666666666423,
+      "ingestionId": "ingestion:4",
+      "feedbackId": "feedback:36",
+      "recognitionEvent": 237,
+      "recognizedAt": 337.1666666666887,
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "thirst": "easing",
+      "energy": "unchanged",
+      "pain": "none"
+    }
+  ],
+  "laterActualOwnFeedback": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "sourceTarget": "object:145",
+      "sourceCue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+      "firstMotor": "pull",
+      "firstEvent": 282,
+      "acquiredAt": 388.14999999997565,
+      "outputTarget": "object:825",
+      "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "secondEvent": 290,
+      "sampledAt": 395.98333333330186,
+      "ingestionId": "ingestion:48",
+      "feedbackId": "feedback:97",
+      "recognitionEvent": 476,
+      "recognizedAt": 665.999999999723,
+      "effect": "water relief",
+      "hunger": "unchanged",
+      "thirst": "easing",
+      "energy": "unchanged",
+      "pain": "none"
+    }
+  ],
+  "limit": "Both chains independently authenticated in personal audit; native choice unchanged. No causal policy effect."
+}
