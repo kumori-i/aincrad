@@ -1,0 +1,9 @@
+import fs from 'node:fs';import a from 'node:assert/strict';
+const [out,file]=process.argv.slice(2),d=JSON.parse(fs.readFileSync(file)),results=[];let checks=0;
+a.equal(d.site.ecologySeed,74266);a.equal(d.plannedSeconds,1800);a.equal(d.proofDiagnostics.length,0);checks+=3;
+for(const actor of d.final.map(x=>x.id)){const dec=d.decisions.filter(x=>x.actor===actor&&x.at>=900),needs={},actions={};for(const x of dec){needs[x.need]=(needs[x.need]??0)+1;actions[x.action?.type]=(actions[x.action?.type]??0)+1}
+ const all=d.rows.filter(x=>x.actorId===actor&&x.row.kind==='completion'&&x.row.end?.at>=900&&x.row.request?.type==='move'),move=[];
+ for(const x of all){const c=x.row,r=d.rows.find(y=>y.actorId===actor&&y.row.kind==='request'&&JSON.stringify(y.row.token)===JSON.stringify(c.token));a.ok(r&&c.end.at>=r.row.start.at);checks++;
+  const b=dec.find(q=>Math.abs(q.at-r.row.start.at)<1e-7&&JSON.stringify(q.action)===JSON.stringify(c.request));move.push({t:x.t,start:r.row.start.at,end:c.end.at,need:b?.need??null,target:c.request.target,code:c.result?.code,ok:c.result?.ok,paid:c.result?.durationSeconds??null,positionBefore:r.row.start.position,positionAfter:c.end.position});}
+ const codes={};for(const x of move)codes[x.code]=(codes[x.code]??0)+1;const body=d.bodySamples.filter(x=>x.actor===actor&&x.t>=54000),last=d.final.find(x=>x.id===actor);const r={actor,decisions:dec.length,needs,actions,completedMoves:move.length,codes,paidMoveSeconds:move.reduce((s,x)=>s+(Number.isFinite(x.paid)?x.paid:0),0),distinctMoveTargets:new Set(move.map(x=>JSON.stringify(x.target))).size,bodyStart:body[0],bodyEnd:body.at(-1),finalEnergy:last.physiology.availableEnergyKcal,finalHealth:last.physiology.health,move};results.push(r);console.log(JSON.stringify({...r,move:undefined,bodyStart:r.bodyStart.body,bodyEnd:r.bodyEnd.body}));}
+fs.writeFileSync(out,JSON.stringify({checks,site:d.site.ecologySeed,results},null,2)+'\n');
