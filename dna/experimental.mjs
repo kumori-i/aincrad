@@ -142,3 +142,5 @@ export {conditionalGoalContinuation} from './experimental/conditional-goal-conti
 export {createPhysicalDiscrepancyRegulation,PHYSICAL_DISCREPANCY_RULES} from './experimental/physical-discrepancy-regulation.mjs';
 
 export {createPrivateCostCalibration,CALIBRATION_RULES} from './experimental/private-cost-calibration.mjs';
+
+export {arbitrateObservedPlans,OBSERVED_PLAN_ARBITRATION_RULES} from './experimental/observed-plan-arbitration.mjs';

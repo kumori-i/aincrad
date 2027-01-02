@@ -1792,7 +1792,8 @@
         "dna/experimental/own-paid-effort-yield.mjs",
         "dna/experimental/observed-plan-expectation.mjs",
         "dna/experimental/conditional-goal-continuation.mjs",
-        "dna/experimental/private-cost-calibration.mjs"
+        "dna/experimental/private-cost-calibration.mjs",
+        "dna/experimental/observed-plan-arbitration.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1813,7 +1814,8 @@
         "private-paid-effort-yield",
         "conditional-observed-plan-expectation",
         "conditional-shared-goal-continuation",
-        "private-paid-prediction-error-calibration"
+        "private-paid-prediction-error-calibration",
+        "portable-observed-plan-arbitration"
       ],
       "goalAccessParameters": {
         "window": 3,
@@ -1879,7 +1881,15 @@
         "minimumScale": 0.5,
         "maximumScale": 2
       },
-      "costCalibrationScope": "Earlier own completed physical forecasts calibrate later conditional arrival cost. Neutral/censored outcomes are not full cost. Read-only; empirical arrival-risk diagnostic is unverified and must not guide actions."
+      "costCalibrationScope": "Earlier own completed physical forecasts calibrate later conditional arrival cost. Neutral/censored outcomes are not full cost. Read-only; empirical arrival-risk diagnostic is unverified and must not guide actions.",
+      "planArbitrationEntrypoint": "arbitrateObservedPlans",
+      "planArbitrationParameters": {
+        "maximumTotalRatio": 0.75,
+        "maxSharedPrefixFraction": 0.5,
+        "maxOptions": 15,
+        "maxPrerequisites": 128
+      },
+      "planArbitrationScope": "Compare genuinely different host-offered same-goal prerequisites and individual learned conditional costs, preserving recent progress and physiological priority. Generic opaque keys; no world action authority."
     },
     {
       "id": "own-observed-window-prediction",

@@ -46,7 +46,7 @@ passed. No external world-specific skill or source/food reward supplied.
 
 Two gate-isolated native interventions stop a failing movement 8.60s
 and 8.00s sooner than both exact matched controls, respectively.
-Both agents retry their underlying goal; subsequent movement work
+Aster retries the underlying goal in both lives; subsequent movement work
 increases, and neither produces new original-goal acquisition or
 bodily relief. Do not activate the prototype as a global policy.
 

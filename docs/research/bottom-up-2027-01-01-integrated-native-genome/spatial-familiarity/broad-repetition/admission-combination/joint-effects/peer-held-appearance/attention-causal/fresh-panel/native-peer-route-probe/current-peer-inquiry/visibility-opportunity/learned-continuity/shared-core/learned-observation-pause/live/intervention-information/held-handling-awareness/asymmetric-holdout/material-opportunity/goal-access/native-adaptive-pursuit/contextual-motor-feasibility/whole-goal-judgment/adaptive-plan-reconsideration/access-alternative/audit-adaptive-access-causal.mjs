@@ -1,0 +1,9 @@
+import a from 'node:assert/strict';import fs from 'node:fs';
+const ds=process.argv.slice(3).map(x=>JSON.parse(fs.readFileSync(x))),[active,rank,memory]=ds;
+let checks=0;const eq=(x,y,m)=>{a.deepEqual(x,y,m);checks++;};eq(ds.map(d=>d.arm),['active','rank-withheld','memory-withheld']);
+for(const d of ds.slice(1)){eq(d.site,active.site);eq(d.stop,active.stop);eq(d.stopReceipt,active.stopReceipt);eq(d.payment,active.payment);eq(d.reconsiderationReceipt,active.reconsiderationReceipt);eq(d.prefixHashes,active.prefixHashes,'strictly prior streams');eq(!!d.g,!!active.g);}
+eq(rank.ordinaryHashes,memory.ordinaryHashes,'exact matched withholding controls');
+if(active.g){for(const d of ds.slice(1)){for(const k of ['t','actor','query','descriptions','priorReconsideration','adaptiveQuery','adaptiveResult','body','result'])eq(d.g[k],active.g[k]);eq(d.g.selected,0);}eq(active.g.selected,active.g.adaptiveQuery.options[active.g.adaptiveResult.index].nativeIndex);}
+else{eq(active.ordinaryHashes,rank.ordinaryHashes,'no intervention means all ordinary fields remain identical');}
+const result={checks,site:active.site.ecologySeed,stop:active.stop.witness.window.endAt,actor:active.stop.actor,gate:active.g?.query.at??null,reasonCounts:active.reasonCounts,results:ds.map(d=>({arm:d.arm,route:d.route,firstOriginalAcquisition:d.acquisitions.find(x=>x.original)??null,firstOriginalRelief:d.relief.find(x=>x.acquisition.original)??null,afterMovementPaid:d.afterMovementPaid,actors:d.actors,afterDecisions:d.afterDecisions}))};
+fs.writeFileSync(process.argv[2],JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks,site:result.site,stop:result.stop,gate:result.gate,reasonCounts:result.reasonCounts,results:result.results.map(d=>({arm:d.arm,route:d.route?.receipt.result??null,originalRelief:d.firstOriginalRelief?.record.recognizedAt??null,afterMovementPaid:d.afterMovementPaid,actors:d.actors}))}));

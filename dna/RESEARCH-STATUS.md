@@ -1150,3 +1150,13 @@ movement12.15 vs33.62s; final energy504.70 vs476.78, absorbed
 nutrients258.47 vs248.00.117 causal checks;128 earlier-field shadow
 parity and131 matched native control fields. One independent positive
 gate, not broad survival generalization or default integration.
+
+### Jan2 06:20 UTC: portable same-goal plan arbitration
+Extracted native observed-route comparison into a generic world-independent
+DNA function over opaque goal/prerequisite keys, learned cost, body safety,
+progress and actual exposed alternatives. 429 actual menus from seven
+native trajectories exactly reproduce the former native decisions
+(858 checks); 15 abstract and 12 original native guards pass. Earlier
+causal results do not by themselves prove the extracted version in an
+unseen live case; next frozen 74254 gate will test it. No world/task labels
+or action dispatch within the portable mechanism.

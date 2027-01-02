@@ -51,3 +51,15 @@ with a failure of agent curiosity. A separate future extension may admit
 a physically distinct existing action and evaluate its partial-plan
 information value when the remainder is uncertain, within safe actual paid
 work; do not claim full-goal feasibility from partial support.
+
+The generic observed-plan arbitration has identical diagnostics in 429
+native menus across seven trajectories; current live evaluation uses
+the next frozen 74254 gate to ensure no native path knowledge entered
+the portable decision mechanism. After that, extend the same abstract
+prerequisite representation to other existing physical action sequences:
+e.g., when a first attempt to manipulate material has an unexpected
+paid result, consider a different actually exposed action only when
+the individual's own or verifiably observed peer experience supports
+it, or when bounded inquiry is justified. Do not hardcode food, grass,
+rabbit, producing or harvesting rules. A transport-adapter refinement
+alone is not the project's goal.
