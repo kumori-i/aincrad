@@ -1480,7 +1480,8 @@
       "status": "experimental-opt-in",
       "entry": "dna/experimental.mjs",
       "implementation": [
-        "dna/experimental/own-local-transition.mjs"
+        "dna/experimental/own-local-transition.mjs",
+        "dna/experimental/own-sensory-arrival-expectation.mjs"
       ],
       "factory": "createOwnLocalTransition",
       "requires": [
@@ -1497,8 +1498,18 @@
         "defaultVisionRadius": 400
       },
       "capabilities": [
-        "own-local-sensory-transition"
-      ]
+        "own-local-sensory-transition",
+        "private-observed-cue-arrival-expectation"
+      ],
+      "sensoryArrivalEntrypoint": "createOwnSensoryArrivalExpectation",
+      "sensoryArrivalParameters": {
+        "records": 256,
+        "minEvents": 4,
+        "minTargets": 2,
+        "threshold": 0.8,
+        "maxTransitions": 128
+      },
+      "sensoryArrivalScope": "Prior individually experienced contact sensations at an actually reached observed cue; distinguish new target transfer from hidden physical knowledge."
     },
     {
       "id": "learned-ambient-intention",
@@ -1766,7 +1777,11 @@
       "entry": "dna/experimental.mjs",
       "implementation": [
         "dna/experimental/own-planned-approach-memory.mjs",
-        "dna/experimental/own-goal-access-memory.mjs"
+        "dna/experimental/own-goal-access-memory.mjs",
+        "dna/experimental/own-motor-feasibility.mjs",
+        "dna/experimental/shared-prerequisite-inquiry.mjs",
+        "dna/experimental/own-paid-effort-yield.mjs",
+        "dna/experimental/observed-plan-expectation.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1781,7 +1796,11 @@
       },
       "capabilities": [
         "own-planned-approach-memory",
-        "private-goal-access-confidence"
+        "private-goal-access-confidence",
+        "private-contextual-motor-feasibility",
+        "shared-prerequisite-inquiry",
+        "private-paid-effort-yield",
+        "conditional-observed-plan-expectation"
       ],
       "goalAccessParameters": {
         "window": 3,
@@ -1793,7 +1812,48 @@
         "maximumOptions": 25
       },
       "goalAccessEntrypoint": "createGoalAccessMemory",
-      "goalAccessScope": "Separate private actor/session/epoch/scene goal-access evidence from paid native approach outcomes and existing observed alternatives; no action authority or stable/default activation."
+      "goalAccessScope": "Separate private actor/session/epoch/scene goal-access evidence from paid native approach outcomes and existing observed alternatives; no action authority or stable/default activation.",
+      "motorFeasibilityParameters": {
+        "records": 256,
+        "localOriginRatio": 0.2,
+        "localMaxAge": 180,
+        "localMinEvents": 2,
+        "contextMinEvents": 4,
+        "contextMinTargets": 2,
+        "conditionThreshold": 0.8,
+        "maxSegments": 128
+      },
+      "motorFeasibilityEntrypoint": "createOwnMotorFeasibility",
+      "sharedPrerequisiteParameters": {
+        "minimumSharedPlans": 2,
+        "maxUnknownCostRatio": 0.25,
+        "maxSupportedCostRatio": 1.5,
+        "negativePerceptEvents": 2,
+        "negativePerceptFraction": 0.2,
+        "maxOptions": 25
+      },
+      "sharedPrerequisiteEntrypoint": "sharedPrerequisiteInquiry",
+      "motorFeasibilityScope": "Private own admitted physical segment context and funded outcomes; same initial prerequisite collapses differently labeled goals into a single optional experiment, not a map law. No default action authority.",
+      "effortYieldEntrypoint": "createOwnPaidEffortYield",
+      "effortYieldParameters": {
+        "records": 256,
+        "minPaid": 0.25,
+        "minEvents": 4,
+        "minTargets": 2,
+        "localOriginRatio": 0.2,
+        "headingCosine": 0.9,
+        "localMaxAge": 180,
+        "maxSegments": 128
+      },
+      "planExpectationEntrypoint": "observedPlanExpectation",
+      "planExpectationParameters": {
+        "maxWaypoints": 128
+      },
+      "planExpectationInputs": [
+        "private-paid-effort-yield",
+        "private-observed-cue-arrival-expectation"
+      ],
+      "planExpectationScope": "Compose earlier private cue/contact and continuous effort estimates over a current personally observed plan. Every future state is conditional on arrival; abstain on unknown cue, no action authority."
     },
     {
       "id": "own-observed-window-prediction",

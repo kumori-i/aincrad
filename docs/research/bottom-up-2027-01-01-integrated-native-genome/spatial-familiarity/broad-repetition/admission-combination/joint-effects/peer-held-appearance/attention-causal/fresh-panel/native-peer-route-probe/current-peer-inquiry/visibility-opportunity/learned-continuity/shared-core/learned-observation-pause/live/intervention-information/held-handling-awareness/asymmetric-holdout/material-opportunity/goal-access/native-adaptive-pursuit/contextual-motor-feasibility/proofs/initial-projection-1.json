@@ -1,0 +1,2913 @@
+{
+  "site": 74248,
+  "checks": 164,
+  "projectedActual": 41,
+  "eligibleGrouped": [],
+  "results": [
+    {
+      "actor": "mira",
+      "t": 13121,
+      "event": 167,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1840,
+          "y": 240
+        },
+        {
+          "x": -1760,
+          "y": 240
+        },
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "dry",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1919.9976059020319,
+          "y": 237.46571264401194
+        },
+        "target": {
+          "x": -1840,
+          "y": 240
+        },
+        "at": 218.6833333333995
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 13628,
+      "event": 184,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1680,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "dry",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1760.000078603386,
+          "y": 157.5364936534811
+        },
+        "target": {
+          "x": -1680,
+          "y": 160
+        },
+        "at": 227.13333333340623
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 13825,
+      "event": 188,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1680,
+          "y": 80
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": -80
+        },
+        {
+          "x": -1680,
+          "y": -80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "damp",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1599.9239997260936,
+          "y": 81.18046329190742
+        },
+        "target": {
+          "x": -1680,
+          "y": 80
+        },
+        "at": 230.41666666674217
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 13880,
+      "event": 169,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1642.3500676669125,
+          "y": 215.76992139837606
+        },
+        "target": {
+          "x": -1680,
+          "y": 240
+        },
+        "at": 231.33333333340957
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 13979,
+      "event": 174,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1609.8230954215312,
+          "y": 183.2429491530004
+        },
+        "target": {
+          "x": -1600,
+          "y": 160
+        },
+        "at": 232.98333333341088
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 14002,
+      "event": 193,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1600,
+          "y": -80
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "damp",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1679.9974002572865,
+          "y": -77.42148979475269
+        },
+        "target": {
+          "x": -1600,
+          "y": -80
+        },
+        "at": 233.36666666674452
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 15038,
+      "event": 221,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1680,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": -80
+        },
+        {
+          "x": -1600,
+          "y": -160
+        },
+        {
+          "x": -1600,
+          "y": -160
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "dry",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1759.919500668562,
+          "y": 157.45875570622115
+        },
+        "target": {
+          "x": -1680,
+          "y": 160
+        },
+        "at": 250.63333333342493
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 15225,
+      "event": 212,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1840,
+          "y": 240
+        },
+        {
+          "x": -1760,
+          "y": 240
+        },
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "wet",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1919.9972247995113,
+          "y": 237.45176902590146
+        },
+        "target": {
+          "x": -1840,
+          "y": 240
+        },
+        "at": 253.75000000009408
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 15605,
+      "event": 234,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1760,
+          "y": 160
+        },
+        {
+          "x": -1680,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "dry",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1839.9999976858267,
+          "y": 157.46192215068749
+        },
+        "target": {
+          "x": -1760,
+          "y": 160
+        },
+        "at": 260.08333333342546
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 15986,
+      "event": 214,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1641.6930334079025,
+          "y": 215.11282136930538
+        },
+        "target": {
+          "x": -1600,
+          "y": 240
+        },
+        "at": 266.4333333334197
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 16086,
+      "event": 217,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 80
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "easy breathing",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1608.837536580033,
+          "y": 182.25732454142354
+        },
+        "target": {
+          "x": -1600,
+          "y": 160
+        },
+        "at": 268.10000000008483
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 24867,
+      "event": 333,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1920,
+          "y": 480
+        },
+        {
+          "x": -1920,
+          "y": 400
+        },
+        {
+          "x": -1920,
+          "y": 320
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1831.0622884851434,
+          "y": 403.5630830268581
+        },
+        "target": {
+          "x": -1920,
+          "y": 480
+        },
+        "at": 414.44999999995173
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 26621,
+      "event": 396,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "dry",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1840.0780294042631,
+          "y": 162.53656409645498
+        },
+        "target": {
+          "x": -1920,
+          "y": 160
+        },
+        "at": 443.6833333332585
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 26676,
+      "event": 360,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "wet",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1840.0800133152889,
+          "y": 162.55841647097873
+        },
+        "target": {
+          "x": -1920,
+          "y": 160
+        },
+        "at": 444.5999999999243
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 32471,
+      "event": 453,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1760,
+          "y": 240
+        },
+        {
+          "x": -1840,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1628.6565018984072,
+          "y": 201.99783295356792
+        },
+        "target": {
+          "x": -1680,
+          "y": 240
+        },
+        "at": 541.1833333331698
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 32571,
+      "event": 460,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 320
+        },
+        {
+          "x": -1680,
+          "y": 320
+        },
+        {
+          "x": -1760,
+          "y": 320
+        },
+        {
+          "x": -1840,
+          "y": 320
+        },
+        {
+          "x": -1920,
+          "y": 320
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1595.8376182934296,
+          "y": 169.178949348596
+        },
+        "target": {
+          "x": -1600,
+          "y": 240
+        },
+        "at": 542.849999999835
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38045,
+      "event": 479,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1360,
+          "y": -80
+        },
+        {
+          "x": -1440,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        },
+        {
+          "x": -1600,
+          "y": -80
+        },
+        {
+          "x": -1680,
+          "y": -80
+        },
+        {
+          "x": -1760,
+          "y": -80
+        },
+        {
+          "x": -1840,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.792433745342,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1360,
+          "y": -80
+        },
+        "at": 634.0833333330853
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38145,
+      "event": 481,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1280,
+          "y": -80
+        },
+        {
+          "x": -1360,
+          "y": -80
+        },
+        {
+          "x": -1440,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        },
+        {
+          "x": -1600,
+          "y": -80
+        },
+        {
+          "x": -1680,
+          "y": -80
+        },
+        {
+          "x": -1760,
+          "y": -80
+        },
+        {
+          "x": -1840,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.792433745342,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1280,
+          "y": -80
+        },
+        "at": 635.7499999997505
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38245,
+      "event": 483,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1360,
+          "y": -160
+        },
+        {
+          "x": -1440,
+          "y": -160
+        },
+        {
+          "x": -1520,
+          "y": -160
+        },
+        {
+          "x": -1600,
+          "y": -160
+        },
+        {
+          "x": -1680,
+          "y": -160
+        },
+        {
+          "x": -1760,
+          "y": -160
+        },
+        {
+          "x": -1840,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.792433745342,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1360,
+          "y": -160
+        },
+        "at": 637.4166666664156
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38345,
+      "event": 485,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1280,
+          "y": -160
+        },
+        {
+          "x": -1360,
+          "y": -160
+        },
+        {
+          "x": -1440,
+          "y": -160
+        },
+        {
+          "x": -1520,
+          "y": -160
+        },
+        {
+          "x": -1600,
+          "y": -160
+        },
+        {
+          "x": -1680,
+          "y": -160
+        },
+        {
+          "x": -1760,
+          "y": -160
+        },
+        {
+          "x": -1840,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.792433745342,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1280,
+          "y": -160
+        },
+        "at": 639.0833333330808
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38445,
+      "event": 487,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1760,
+          "y": 0
+        },
+        {
+          "x": -1840,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.792433745342,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1360,
+          "y": 0
+        },
+        "at": 640.7499999997459
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 39206,
+      "event": 489,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1760,
+          "y": 0
+        },
+        {
+          "x": -1840,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.7063574569313,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1360,
+          "y": 0
+        },
+        "at": 653.4333333330677
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 39967,
+      "event": 491,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1280,
+          "y": 0
+        },
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1760,
+          "y": 0
+        },
+        {
+          "x": -1840,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1280,
+          "y": 0
+        },
+        "at": 666.1166666663895
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40067,
+      "event": 493,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1440,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        },
+        {
+          "x": -1600,
+          "y": -80
+        },
+        {
+          "x": -1680,
+          "y": -80
+        },
+        {
+          "x": -1760,
+          "y": -80
+        },
+        {
+          "x": -1840,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.8166946207116
+        },
+        "target": {
+          "x": -1440,
+          "y": -80
+        },
+        "at": 667.7833333330547
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40167,
+      "event": 495,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1200,
+          "y": -80
+        },
+        {
+          "x": -1280,
+          "y": -80
+        },
+        {
+          "x": -1280,
+          "y": 0
+        },
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1760,
+          "y": 0
+        },
+        {
+          "x": -1840,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.67670204398266
+        },
+        "target": {
+          "x": -1200,
+          "y": -80
+        },
+        "at": 669.4499999997198
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40267,
+      "event": 497,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1440,
+          "y": -160
+        },
+        {
+          "x": -1520,
+          "y": -160
+        },
+        {
+          "x": -1600,
+          "y": -160
+        },
+        {
+          "x": -1680,
+          "y": -160
+        },
+        {
+          "x": -1760,
+          "y": -160
+        },
+        {
+          "x": -1840,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.67670204398266
+        },
+        "target": {
+          "x": -1440,
+          "y": -160
+        },
+        "at": 671.116666666385
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40367,
+      "event": 500,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1200,
+          "y": -160
+        },
+        {
+          "x": -1280,
+          "y": -160
+        },
+        {
+          "x": -1360,
+          "y": -160
+        },
+        {
+          "x": -1440,
+          "y": -160
+        },
+        {
+          "x": -1520,
+          "y": -160
+        },
+        {
+          "x": -1600,
+          "y": -160
+        },
+        {
+          "x": -1680,
+          "y": -160
+        },
+        {
+          "x": -1760,
+          "y": -160
+        },
+        {
+          "x": -1840,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.67670204398266
+        },
+        "target": {
+          "x": -1200,
+          "y": -160
+        },
+        "at": 672.7833333330501
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40467,
+      "event": 502,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1360,
+          "y": -240
+        },
+        {
+          "x": -1440,
+          "y": -240
+        },
+        {
+          "x": -1520,
+          "y": -240
+        },
+        {
+          "x": -1600,
+          "y": -240
+        },
+        {
+          "x": -1680,
+          "y": -240
+        },
+        {
+          "x": -1760,
+          "y": -240
+        },
+        {
+          "x": -1840,
+          "y": -240
+        },
+        {
+          "x": -1920,
+          "y": -240
+        },
+        {
+          "x": -1920,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.67670204398266
+        },
+        "target": {
+          "x": -1360,
+          "y": -240
+        },
+        "at": 674.4499999997153
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40567,
+      "event": 504,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1280,
+          "y": -240
+        },
+        {
+          "x": -1360,
+          "y": -240
+        },
+        {
+          "x": -1440,
+          "y": -240
+        },
+        {
+          "x": -1520,
+          "y": -240
+        },
+        {
+          "x": -1600,
+          "y": -240
+        },
+        {
+          "x": -1680,
+          "y": -240
+        },
+        {
+          "x": -1760,
+          "y": -240
+        },
+        {
+          "x": -1840,
+          "y": -240
+        },
+        {
+          "x": -1920,
+          "y": -240
+        },
+        {
+          "x": -1920,
+          "y": -160
+        },
+        {
+          "x": -1920,
+          "y": -80
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.67670204398266
+        },
+        "target": {
+          "x": -1280,
+          "y": -240
+        },
+        "at": 676.1166666663804
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40667,
+      "event": 506,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1760,
+          "y": 0
+        },
+        {
+          "x": -1840,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1326.706354722352,
+          "y": -99.67670204398266
+        },
+        "target": {
+          "x": -1440,
+          "y": 0
+        },
+        "at": 677.7833333330456
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40932,
+      "event": 512,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1760,
+          "y": 0
+        },
+        {
+          "x": -1840,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 0
+        },
+        {
+          "x": -1920,
+          "y": 80
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1427.3869926623242,
+          "y": -12.573325668998363
+        },
+        "target": {
+          "x": -1440,
+          "y": 0
+        },
+        "at": 682.1999999997082
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 40992,
+      "event": 564,
+      "selected": 0,
+      "path": [
+        {
+          "x": -880,
+          "y": 160
+        },
+        {
+          "x": -960,
+          "y": 160
+        },
+        {
+          "x": -1040,
+          "y": 160
+        },
+        {
+          "x": -1120,
+          "y": 160
+        },
+        {
+          "x": -1200,
+          "y": 160
+        },
+        {
+          "x": -1280,
+          "y": 160
+        },
+        {
+          "x": -1360,
+          "y": 160
+        },
+        {
+          "x": -1440,
+          "y": 160
+        },
+        {
+          "x": -1520,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1680,
+          "y": 160
+        },
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1680,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "dry-ground",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "dry",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -800.0841177944963,
+          "y": 162.54238322476374
+        },
+        "target": {
+          "x": -880,
+          "y": 160
+        },
+        "at": 683.1999999997073
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 41753,
+      "event": 566,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1120,
+          "y": 160
+        },
+        {
+          "x": -1200,
+          "y": 160
+        },
+        {
+          "x": -1280,
+          "y": 160
+        },
+        {
+          "x": -1360,
+          "y": 160
+        },
+        {
+          "x": -1440,
+          "y": 160
+        },
+        {
+          "x": -1520,
+          "y": 160
+        },
+        {
+          "x": -1600,
+          "y": 160
+        },
+        {
+          "x": -1680,
+          "y": 160
+        },
+        {
+          "x": -1760,
+          "y": 160
+        },
+        {
+          "x": -1840,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 160
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1101.7241154202409,
+          "y": 129.4936305495089
+        },
+        "target": {
+          "x": -1120,
+          "y": 160
+        },
+        "at": 695.8833333330291
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 42594,
+      "event": 573,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1120,
+          "y": 160
+        },
+        {
+          "x": -1120,
+          "y": 240
+        },
+        {
+          "x": -1200,
+          "y": 240
+        },
+        {
+          "x": -1280,
+          "y": 240
+        },
+        {
+          "x": -1360,
+          "y": 240
+        },
+        {
+          "x": -1440,
+          "y": 240
+        },
+        {
+          "x": -1520,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1760,
+          "y": 240
+        },
+        {
+          "x": -1840,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1076.0901031081264,
+          "y": 103.376356348348
+        },
+        "target": {
+          "x": -1120,
+          "y": 160
+        },
+        "at": 709.899999999683
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 43355,
+      "event": 575,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1200,
+          "y": 240
+        },
+        {
+          "x": -1280,
+          "y": 240
+        },
+        {
+          "x": -1360,
+          "y": 240
+        },
+        {
+          "x": -1440,
+          "y": 240
+        },
+        {
+          "x": -1520,
+          "y": 240
+        },
+        {
+          "x": -1600,
+          "y": 240
+        },
+        {
+          "x": -1680,
+          "y": 240
+        },
+        {
+          "x": -1760,
+          "y": 240
+        },
+        {
+          "x": -1840,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1181.7808181702235,
+          "y": 209.47983345464596
+        },
+        "target": {
+          "x": -1200,
+          "y": 240
+        },
+        "at": 722.5833333330048
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 44116,
+      "event": 578,
+      "selected": 0,
+      "path": [
+        {
+          "x": -1200,
+          "y": 240
+        },
+        {
+          "x": -1200,
+          "y": 320
+        },
+        {
+          "x": -1280,
+          "y": 320
+        },
+        {
+          "x": -1360,
+          "y": 320
+        },
+        {
+          "x": -1440,
+          "y": 320
+        },
+        {
+          "x": -1520,
+          "y": 320
+        },
+        {
+          "x": -1600,
+          "y": 320
+        },
+        {
+          "x": -1680,
+          "y": 320
+        },
+        {
+          "x": -1760,
+          "y": 320
+        },
+        {
+          "x": -1840,
+          "y": 320
+        },
+        {
+          "x": -1920,
+          "y": 320
+        },
+        {
+          "x": -1920,
+          "y": 240
+        },
+        {
+          "x": -1920,
+          "y": 240
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -1182.1159610288466,
+          "y": 209.3952184700203
+        },
+        "target": {
+          "x": -1200,
+          "y": 240
+        },
+        "at": 735.2666666663266
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 49418,
+      "event": 618,
+      "selected": 0,
+      "path": [
+        {
+          "x": 240,
+          "y": -1200
+        },
+        {
+          "x": 160,
+          "y": -1200
+        },
+        {
+          "x": 80,
+          "y": -1200
+        },
+        {
+          "x": 0,
+          "y": -1200
+        },
+        {
+          "x": -80,
+          "y": -1200
+        },
+        {
+          "x": -160,
+          "y": -1200
+        },
+        {
+          "x": -240,
+          "y": -1200
+        },
+        {
+          "x": -320,
+          "y": -1200
+        },
+        {
+          "x": -320,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -960
+        },
+        {
+          "x": -560,
+          "y": -960
+        },
+        {
+          "x": -560,
+          "y": -880
+        },
+        {
+          "x": -560,
+          "y": -800
+        },
+        {
+          "x": -560,
+          "y": -720
+        },
+        {
+          "x": -560,
+          "y": -720
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": 209.0466694919627,
+          "y": -1181.4735658346885
+        },
+        "target": {
+          "x": 240,
+          "y": -1200
+        },
+        "at": 823.6333333329129
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 50179,
+      "event": 620,
+      "selected": 0,
+      "path": [
+        {
+          "x": 240,
+          "y": -1200
+        },
+        {
+          "x": 160,
+          "y": -1200
+        },
+        {
+          "x": 80,
+          "y": -1200
+        },
+        {
+          "x": 0,
+          "y": -1200
+        },
+        {
+          "x": -80,
+          "y": -1200
+        },
+        {
+          "x": -160,
+          "y": -1200
+        },
+        {
+          "x": -240,
+          "y": -1200
+        },
+        {
+          "x": -320,
+          "y": -1200
+        },
+        {
+          "x": -320,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -960
+        },
+        {
+          "x": -480,
+          "y": -880
+        },
+        {
+          "x": -480,
+          "y": -800
+        },
+        {
+          "x": -480,
+          "y": -720
+        },
+        {
+          "x": -480,
+          "y": -720
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": 257.9879149894294,
+          "y": -1230.5793882725504
+        },
+        "target": {
+          "x": 240,
+          "y": -1200
+        },
+        "at": 836.3166666662347
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 50447,
+      "event": 578,
+      "selected": 0,
+      "path": [
+        {
+          "x": -880,
+          "y": -80
+        },
+        {
+          "x": -960,
+          "y": -80
+        },
+        {
+          "x": -1040,
+          "y": -80
+        },
+        {
+          "x": -1120,
+          "y": -80
+        },
+        {
+          "x": -1200,
+          "y": -80
+        },
+        {
+          "x": -1280,
+          "y": -80
+        },
+        {
+          "x": -1280,
+          "y": 0
+        },
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1600,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 0
+        },
+        {
+          "x": -1680,
+          "y": 80
+        },
+        {
+          "x": -1680,
+          "y": 80
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "dry-land",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "low",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": -799.999923960349,
+          "y": -77.4634375519623
+        },
+        "target": {
+          "x": -880,
+          "y": -80
+        },
+        "at": 840.7833333328973
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 50940,
+      "event": 622,
+      "selected": 0,
+      "path": [
+        {
+          "x": 240,
+          "y": -1200
+        },
+        {
+          "x": 240,
+          "y": -1120
+        },
+        {
+          "x": 160,
+          "y": -1120
+        },
+        {
+          "x": 80,
+          "y": -1120
+        },
+        {
+          "x": 0,
+          "y": -1120
+        },
+        {
+          "x": -80,
+          "y": -1120
+        },
+        {
+          "x": -160,
+          "y": -1120
+        },
+        {
+          "x": -240,
+          "y": -1120
+        },
+        {
+          "x": -320,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -960
+        },
+        {
+          "x": -480,
+          "y": -880
+        },
+        {
+          "x": -480,
+          "y": -800
+        },
+        {
+          "x": -480,
+          "y": -720
+        },
+        {
+          "x": -480,
+          "y": -720
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "waning",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": 257.86212032006495,
+          "y": -1230.6092788919061
+        },
+        "target": {
+          "x": 240,
+          "y": -1200
+        },
+        "at": 848.9999999995565
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 51701,
+      "event": 624,
+      "selected": 0,
+      "path": [
+        {
+          "x": 160,
+          "y": -1120
+        },
+        {
+          "x": 80,
+          "y": -1120
+        },
+        {
+          "x": 0,
+          "y": -1120
+        },
+        {
+          "x": -80,
+          "y": -1120
+        },
+        {
+          "x": -160,
+          "y": -1120
+        },
+        {
+          "x": -240,
+          "y": -1120
+        },
+        {
+          "x": -320,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1120
+        },
+        {
+          "x": -400,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -1040
+        },
+        {
+          "x": -480,
+          "y": -960
+        },
+        {
+          "x": -560,
+          "y": -960
+        },
+        {
+          "x": -560,
+          "y": -880
+        },
+        {
+          "x": -560,
+          "y": -800
+        },
+        {
+          "x": -560,
+          "y": -720
+        },
+        {
+          "x": -560,
+          "y": -640
+        },
+        {
+          "x": -560,
+          "y": -640
+        }
+      ],
+      "context": {
+        "motor": "move",
+        "ground": "shallow-water",
+        "terrain": "surface-water",
+        "body": {
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "energy": "low",
+          "wetness": "soaked",
+          "sleepiness": "alert"
+        },
+        "start": {
+          "x": 178.11921718928397,
+          "y": -1150.546168538635
+        },
+        "target": {
+          "x": 160,
+          "y": -1120
+        },
+        "at": 861.6833333328783
+      }
+    }
+  ]
+}

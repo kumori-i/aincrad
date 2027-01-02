@@ -1,0 +1,1494 @@
+{
+  "previous": {
+    "motor": {
+      "checks": 8979,
+      "motorReceipts": 395,
+      "attested": 376,
+      "paidSegments": 1172,
+      "labels": 1111,
+      "positive": 980,
+      "abstentions": 704,
+      "offers": 165,
+      "initial": {
+        "n": 114,
+        "correct": 103,
+        "brier": 0.08532447715199604,
+        "motorBrier": 0.1851624148433624,
+        "perceptBrier": 0.08491495797845384
+      },
+      "all": {
+        "n": 407,
+        "correct": 382,
+        "brier": 0.05685402801669406,
+        "motorBrier": 0.0780215432302974,
+        "perceptBrier": 0.052153893118751085
+      },
+      "local": {
+        "n": 19,
+        "correct": 19,
+        "brier": 0.060131578947368425,
+        "motorBrier": 0.0026220619678893942,
+        "perceptBrier": 0.02770960664388043
+      },
+      "context": {
+        "n": 388,
+        "correct": 363,
+        "brier": 0.05669352938864557,
+        "motorBrier": 0.08171378586943594,
+        "perceptBrier": 0.0533509071471597
+      },
+      "nonRecoveryUnattested": 0
+    },
+    "regional": {
+      "checks": 8979,
+      "motorReceipts": 395,
+      "attested": 376,
+      "paidSegments": 1172,
+      "labels": 1111,
+      "positive": 980,
+      "abstentions": 724,
+      "offers": 165,
+      "initial": {
+        "n": 102,
+        "correct": 91,
+        "brier": 0.08982971082551232,
+        "motorBrier": 0.155496978855971,
+        "perceptBrier": 0.09154822292013527
+      },
+      "all": {
+        "n": 387,
+        "correct": 361,
+        "brier": 0.05973934632173604,
+        "motorBrier": 0.0679838449199376,
+        "perceptBrier": 0.05391341564079388
+      },
+      "local": {
+        "n": 19,
+        "correct": 19,
+        "brier": 0.060131578947368425,
+        "motorBrier": 0.0026220619678893942,
+        "perceptBrier": 0.02770960664388043
+      },
+      "context": {
+        "n": 346,
+        "correct": 321,
+        "brier": 0.059904648157050606,
+        "motorBrier": 0.04009771115813385,
+        "perceptBrier": 0.05658464300475509
+      },
+      "nonRecoveryUnattested": 0
+    },
+    "expert": {
+      "stats": {
+        "percept": {
+          "correct": 216,
+          "wrong": 15,
+          "abstain": 131
+        },
+        "strict": {
+          "correct": 103,
+          "wrong": 11,
+          "abstain": 248
+        },
+        "regional": {
+          "correct": 91,
+          "wrong": 11,
+          "abstain": 260
+        },
+        "motor": {
+          "correct": 192,
+          "wrong": 53,
+          "abstain": 117
+        },
+        "adaptive": {
+          "correct": 226,
+          "wrong": 17,
+          "abstain": 119
+        }
+      },
+      "selected": {
+        "percept": 295,
+        "motor": 67
+      },
+      "checks": 2908
+    },
+    "prerequisiteOpportunities": {
+      "no-own-supported-blockage": 128,
+      "no-shared-prerequisite": 1,
+      "eligible-prerequisite-inquiry": 15,
+      "no-distinct-bounded-option": 20,
+      "invalid-live-menu": 1
+    }
+  },
+  "fresh": {
+    "motor": {
+      "checks": 3006,
+      "motorReceipts": 122,
+      "attested": 117,
+      "paidSegments": 425,
+      "labels": 401,
+      "positive": 383,
+      "abstentions": 284,
+      "offers": 50,
+      "initial": {
+        "n": 30,
+        "correct": 30,
+        "brier": 0.011054718951844808,
+        "motorBrier": 0.02818461139719963,
+        "perceptBrier": 0.004343977019937402
+      },
+      "all": {
+        "n": 117,
+        "correct": 116,
+        "brier": 0.014525150944598138,
+        "motorBrier": 0.016156044671197155,
+        "perceptBrier": 0.010171051056437253
+      },
+      "local": {
+        "n": 5,
+        "correct": 5,
+        "brier": 0.051055555555555555,
+        "motorBrier": 0.0008917128891304273,
+        "perceptBrier": 0.018185885053609917
+      },
+      "context": {
+        "n": 112,
+        "correct": 111,
+        "brier": 0.012894329310180402,
+        "motorBrier": 0.016837488054325136,
+        "perceptBrier": 0.009813245967277756
+      },
+      "nonRecoveryUnattested": 0
+    },
+    "regional": {
+      "checks": 3006,
+      "motorReceipts": 122,
+      "attested": 117,
+      "paidSegments": 425,
+      "labels": 401,
+      "positive": 383,
+      "abstentions": 286,
+      "offers": 50,
+      "initial": {
+        "n": 30,
+        "correct": 30,
+        "brier": 0.011462126359252216,
+        "motorBrier": 0.02818461139719963,
+        "perceptBrier": 0.004343977019937402
+      },
+      "all": {
+        "n": 115,
+        "correct": 114,
+        "brier": 0.014717070527464383,
+        "motorBrier": 0.01641612438762585,
+        "perceptBrier": 0.010329060994327018
+      },
+      "local": {
+        "n": 5,
+        "correct": 5,
+        "brier": 0.051055555555555555,
+        "motorBrier": 0.0008917128891304273,
+        "perceptBrier": 0.018185885053609917
+      },
+      "context": {
+        "n": 109,
+        "correct": 108,
+        "brier": 0.012818214063125014,
+        "motorBrier": 0.009768822346999361,
+        "perceptBrier": 0.009876187392791282
+      },
+      "nonRecoveryUnattested": 0
+    },
+    "expert": {
+      "stats": {
+        "percept": {
+          "correct": 71,
+          "wrong": 1,
+          "abstain": 39
+        },
+        "strict": {
+          "correct": 30,
+          "wrong": 0,
+          "abstain": 81
+        },
+        "regional": {
+          "correct": 30,
+          "wrong": 0,
+          "abstain": 81
+        },
+        "motor": {
+          "correct": 78,
+          "wrong": 13,
+          "abstain": 20
+        },
+        "adaptive": {
+          "correct": 79,
+          "wrong": 2,
+          "abstain": 30
+        }
+      },
+      "selected": {
+        "percept": 60,
+        "motor": 51
+      },
+      "checks": 894
+    },
+    "prerequisiteOpportunities": {
+      "no-own-supported-blockage": 43,
+      "no-shared-prerequisite": 1,
+      "invalid-live-menu": 2,
+      "no-distinct-bounded-option": 4
+    }
+  },
+  "all": {
+    "motor": {
+      "checks": 11985,
+      "motorReceipts": 517,
+      "attested": 493,
+      "paidSegments": 1597,
+      "labels": 1512,
+      "positive": 1363,
+      "abstentions": 988,
+      "offers": 215,
+      "initial": {
+        "n": 144,
+        "correct": 133,
+        "brier": 0.06985161086029786,
+        "motorBrier": 0.15245870579207849,
+        "perceptBrier": 0.06812933694542958
+      },
+      "all": {
+        "n": 524,
+        "correct": 498,
+        "brier": 0.047402732945252796,
+        "motorBrier": 0.06420806359019296,
+        "perceptBrier": 0.042779861589570325
+      },
+      "local": {
+        "n": 24,
+        "correct": 24,
+        "brier": 0.05824074074074074,
+        "motorBrier": 0.0022615725764812762,
+        "perceptBrier": 0.02572549797924074
+      },
+      "context": {
+        "n": 500,
+        "correct": 474,
+        "brier": 0.046882508571069376,
+        "motorBrier": 0.06718149515885112,
+        "perceptBrier": 0.04359847104286614
+      },
+      "nonRecoveryUnattested": 0
+    },
+    "regional": {
+      "checks": 11985,
+      "motorReceipts": 517,
+      "attested": 493,
+      "paidSegments": 1597,
+      "labels": 1512,
+      "positive": 1363,
+      "abstentions": 1010,
+      "offers": 215,
+      "initial": {
+        "n": 132,
+        "correct": 121,
+        "brier": 0.07201889617408958,
+        "motorBrier": 0.1265623498880684,
+        "perceptBrier": 0.07172907612463575
+      },
+      "all": {
+        "n": 502,
+        "correct": 475,
+        "brier": 0.04942547836089692,
+        "motorBrier": 0.0561705224872367,
+        "perceptBrier": 0.04392895192696183
+      },
+      "local": {
+        "n": 24,
+        "correct": 24,
+        "brier": 0.05824074074074074,
+        "motorBrier": 0.0022615725764812762,
+        "perceptBrier": 0.02572549797924074
+      },
+      "context": {
+        "n": 455,
+        "correct": 429,
+        "brier": 0.04862460130817613,
+        "motorBrier": 0.032832109223158774,
+        "perceptBrier": 0.04539514484716376
+      },
+      "nonRecoveryUnattested": 0
+    },
+    "expert": {
+      "stats": {
+        "percept": {
+          "correct": 287,
+          "wrong": 16,
+          "abstain": 170
+        },
+        "strict": {
+          "correct": 133,
+          "wrong": 11,
+          "abstain": 329
+        },
+        "regional": {
+          "correct": 121,
+          "wrong": 11,
+          "abstain": 341
+        },
+        "motor": {
+          "correct": 270,
+          "wrong": 66,
+          "abstain": 137
+        },
+        "adaptive": {
+          "correct": 305,
+          "wrong": 19,
+          "abstain": 149
+        }
+      },
+      "selected": {
+        "percept": 355,
+        "motor": 118
+      },
+      "checks": 3802
+    },
+    "prerequisiteOpportunities": {
+      "no-own-supported-blockage": 171,
+      "no-shared-prerequisite": 2,
+      "eligible-prerequisite-inquiry": 15,
+      "no-distinct-bounded-option": 24,
+      "invalid-live-menu": 3
+    }
+  },
+  "perSite": [
+    {
+      "site": 74247,
+      "seconds": 899.9999999995101,
+      "arm": "shadow",
+      "checks": 2563,
+      "motorReceipts": 126,
+      "attested": 123,
+      "skipped": [
+        {
+          "actor": "mira",
+          "event": 255,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 520,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 526,
+          "recovery": true,
+          "code": "ARRIVED"
+        }
+      ],
+      "paidSegments": 287,
+      "labels": 272,
+      "positive": 209,
+      "initial": {
+        "n": 41,
+        "positive": 21,
+        "correct": 36,
+        "brier": 0.1038146496033384,
+        "motorBrier": 0.26978849660410953,
+        "perceptBrier": 0.10006715455240814
+      },
+      "all": {
+        "n": 95,
+        "positive": 74,
+        "correct": 87,
+        "brier": 0.07093338781116604,
+        "motorBrier": 0.1257187830430289,
+        "perceptBrier": 0.057092295734073074
+      },
+      "local": {
+        "n": 5,
+        "positive": 5,
+        "correct": 5,
+        "brier": 0.0625,
+        "motorBrier": 0.0009870149345409978,
+        "perceptBrier": 0.001124669818272512
+      },
+      "context": {
+        "n": 90,
+        "positive": 69,
+        "correct": 82,
+        "brier": 0.07140190935623081,
+        "motorBrier": 0.13264832571572266,
+        "perceptBrier": 0.06020160828495088
+      },
+      "abstentions": 177,
+      "offers": 69,
+      "eligibility": [
+        {
+          "actor": "aster",
+          "at": 578.0499999998029,
+          "oldIndex": 24,
+          "base": "context-blocked",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "baseTarget": {
+            "x": -5120,
+            "y": 6400
+          },
+          "altStart": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "altTarget": {
+            "x": -5040,
+            "y": 6400
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 579.7166666664681,
+          "oldIndex": 24,
+          "base": "local-warning",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "local-warning",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "baseTarget": {
+            "x": -4960,
+            "y": 6320
+          },
+          "altStart": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "altTarget": {
+            "x": -5120,
+            "y": 6400
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 583.0499999997984,
+          "oldIndex": 24,
+          "base": "context-blocked",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "context-blocked",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "baseTarget": {
+            "x": -5040,
+            "y": 6480
+          },
+          "altStart": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "altTarget": {
+            "x": -5120,
+            "y": 6320
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 635.483333333084,
+          "oldIndex": 24,
+          "base": "insufficient-matching-context",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -4954.890813318415,
+            "y": 6296.423472904305
+          },
+          "baseTarget": {
+            "x": -4960,
+            "y": 6400
+          },
+          "altStart": {
+            "x": -4954.890813318415,
+            "y": 6296.423472904305
+          },
+          "altTarget": {
+            "x": -5040,
+            "y": 6240
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 643.8166666664098,
+          "oldIndex": 24,
+          "base": "insufficient-matching-context",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -4954.970873407131,
+            "y": 6296.423472904305
+          },
+          "baseTarget": {
+            "x": -4800,
+            "y": 6320
+          },
+          "altStart": {
+            "x": -4954.970873407131,
+            "y": 6296.423472904305
+          },
+          "altTarget": {
+            "x": -5040,
+            "y": 6400
+          }
+        }
+      ],
+      "expert": {
+        "seed": 74247,
+        "checks": 955,
+        "initial": 119,
+        "stats": {
+          "percept": {
+            "correct": 72,
+            "wrong": 8,
+            "abstain": 39
+          },
+          "strict": {
+            "correct": 36,
+            "wrong": 5,
+            "abstain": 78
+          },
+          "regional": {
+            "correct": 29,
+            "wrong": 5,
+            "abstain": 85
+          },
+          "motor": {
+            "correct": 43,
+            "wrong": 19,
+            "abstain": 57
+          },
+          "adaptive": {
+            "correct": 72,
+            "wrong": 8,
+            "abstain": 39
+          }
+        },
+        "selected": {
+          "percept": 119
+        }
+      },
+      "opportunityCounts": {
+        "no-own-supported-blockage": 48,
+        "no-shared-prerequisite": 1,
+        "eligible-prerequisite-inquiry": 10,
+        "no-distinct-bounded-option": 10
+      }
+    },
+    {
+      "site": 74248,
+      "seconds": 899.9999999995101,
+      "arm": "shadow",
+      "checks": 1840,
+      "motorReceipts": 87,
+      "attested": 87,
+      "skipped": [],
+      "paidSegments": 221,
+      "labels": 198,
+      "positive": 179,
+      "initial": {
+        "n": 17,
+        "positive": 8,
+        "correct": 15,
+        "brier": 0.10665530395545877,
+        "motorBrier": 0.3746816915896574,
+        "perceptBrier": 0.10265874784873756
+      },
+      "all": {
+        "n": 34,
+        "positive": 25,
+        "correct": 32,
+        "brier": 0.060184583121289506,
+        "motorBrier": 0.1876886878911111,
+        "perceptBrier": 0.053571513877243
+      },
+      "local": {
+        "n": 3,
+        "positive": 3,
+        "correct": 3,
+        "brier": 0.0625,
+        "motorBrier": 0.0004625514403292193,
+        "perceptBrier": 0.021203804307746765
+      },
+      "context": {
+        "n": 31,
+        "positive": 22,
+        "correct": 29,
+        "brier": 0.05996051052012397,
+        "motorBrier": 0.2058073462573158,
+        "perceptBrier": 0.056703872867839414
+      },
+      "abstentions": 164,
+      "offers": 41,
+      "eligibility": [],
+      "expert": {
+        "seed": 74248,
+        "checks": 651,
+        "initial": 81,
+        "stats": {
+          "percept": {
+            "correct": 45,
+            "wrong": 2,
+            "abstain": 34
+          },
+          "strict": {
+            "correct": 15,
+            "wrong": 2,
+            "abstain": 64
+          },
+          "regional": {
+            "correct": 13,
+            "wrong": 2,
+            "abstain": 66
+          },
+          "motor": {
+            "correct": 45,
+            "wrong": 18,
+            "abstain": 18
+          },
+          "adaptive": {
+            "correct": 45,
+            "wrong": 2,
+            "abstain": 34
+          }
+        },
+        "selected": {
+          "percept": 81
+        }
+      },
+      "opportunityCounts": {
+        "no-own-supported-blockage": 29,
+        "no-distinct-bounded-option": 9,
+        "eligible-prerequisite-inquiry": 3
+      }
+    },
+    {
+      "site": 74251,
+      "seconds": 899.9999999995101,
+      "arm": "shadow",
+      "checks": 2249,
+      "motorReceipts": 88,
+      "attested": 83,
+      "skipped": [
+        {
+          "actor": "mira",
+          "event": 510,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 515,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 521,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 549,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "aster",
+          "event": 619,
+          "recovery": true,
+          "code": "ARRIVED"
+        }
+      ],
+      "paidSegments": 325,
+      "labels": 312,
+      "positive": 285,
+      "initial": {
+        "n": 27,
+        "positive": 22,
+        "correct": 23,
+        "brier": 0.12640260494097721,
+        "motorBrier": 0.13176602653352243,
+        "perceptBrier": 0.1394385345857973
+      },
+      "all": {
+        "n": 125,
+        "positive": 114,
+        "correct": 114,
+        "brier": 0.07903229593117721,
+        "motorBrier": 0.0745289625191922,
+        "perceptBrier": 0.07909382618764664
+      },
+      "local": {
+        "n": 5,
+        "positive": 5,
+        "correct": 5,
+        "brier": 0.0625,
+        "motorBrier": 0.005586969435611963,
+        "perceptBrier": 0.08995622912205736
+      },
+      "context": {
+        "n": 120,
+        "positive": 109,
+        "correct": 109,
+        "brier": 0.07972114159497624,
+        "motorBrier": 0.07740154556434137,
+        "perceptBrier": 0.07864122606537953
+      },
+      "abstentions": 187,
+      "offers": 22,
+      "eligibility": [],
+      "expert": {
+        "seed": 74251,
+        "checks": 659,
+        "initial": 82,
+        "stats": {
+          "percept": {
+            "correct": 49,
+            "wrong": 5,
+            "abstain": 28
+          },
+          "strict": {
+            "correct": 23,
+            "wrong": 4,
+            "abstain": 55
+          },
+          "regional": {
+            "correct": 21,
+            "wrong": 4,
+            "abstain": 57
+          },
+          "motor": {
+            "correct": 44,
+            "wrong": 9,
+            "abstain": 29
+          },
+          "adaptive": {
+            "correct": 51,
+            "wrong": 5,
+            "abstain": 26
+          }
+        },
+        "selected": {
+          "percept": 66,
+          "motor": 16
+        }
+      },
+      "opportunityCounts": {
+        "no-own-supported-blockage": 19,
+        "no-distinct-bounded-option": 1,
+        "eligible-prerequisite-inquiry": 2
+      }
+    },
+    {
+      "site": 74254,
+      "seconds": 899.9999999995101,
+      "arm": "shadow",
+      "checks": 2327,
+      "motorReceipts": 94,
+      "attested": 83,
+      "skipped": [
+        {
+          "actor": "aster",
+          "event": 257,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "aster",
+          "event": 433,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 592,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 598,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 604,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 608,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 612,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 616,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 620,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 629,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "mira",
+          "event": 635,
+          "recovery": true,
+          "code": "ARRIVED"
+        }
+      ],
+      "paidSegments": 339,
+      "labels": 329,
+      "positive": 307,
+      "initial": {
+        "n": 29,
+        "positive": 29,
+        "correct": 29,
+        "brier": 0.008433767618672035,
+        "motorBrier": 0.00413501579122553,
+        "perceptBrier": 0.0023280250224116503
+      },
+      "all": {
+        "n": 153,
+        "positive": 149,
+        "correct": 149,
+        "brier": 0.029252318583089645,
+        "motorBrier": 0.026888549035598012,
+        "perceptBrier": 0.026762788622958552
+      },
+      "local": {
+        "n": 6,
+        "positive": 6,
+        "correct": 6,
+        "brier": 0.05499999999999999,
+        "motorBrier": 0.0025936002030243384,
+        "perceptBrier": 0.0012444364348064127
+      },
+      "context": {
+        "n": 147,
+        "positive": 143,
+        "correct": 143,
+        "brier": 0.028201392810970855,
+        "motorBrier": 0.027880179600192855,
+        "perceptBrier": 0.02780435401839333
+      },
+      "abstentions": 176,
+      "offers": 33,
+      "eligibility": [
+        {
+          "actor": "aster",
+          "at": 822.9666666662469,
+          "oldIndex": 24,
+          "base": "context-conflicting",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": 18989.856239510238,
+            "y": -36.692745512240336
+          },
+          "baseTarget": {
+            "x": 18880,
+            "y": -80
+          },
+          "altStart": {
+            "x": 18989.856239510238,
+            "y": -36.692745512240336
+          },
+          "altTarget": {
+            "x": 18880,
+            "y": 0
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 824.633333332912,
+          "oldIndex": 24,
+          "base": "context-conflicting",
+          "alt": "insufficient-matching-context",
+          "indexReasons": [
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "context-conflicting",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": 18989.856239510238,
+            "y": -36.692745512240336
+          },
+          "baseTarget": {
+            "x": 18960,
+            "y": 80
+          },
+          "altStart": {
+            "x": 18989.856239510238,
+            "y": -36.692745512240336
+          },
+          "altTarget": {
+            "x": 18880,
+            "y": -80
+          }
+        }
+      ],
+      "expert": {
+        "seed": 74254,
+        "checks": 643,
+        "initial": 80,
+        "stats": {
+          "percept": {
+            "correct": 50,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "strict": {
+            "correct": 29,
+            "wrong": 0,
+            "abstain": 51
+          },
+          "regional": {
+            "correct": 28,
+            "wrong": 0,
+            "abstain": 52
+          },
+          "motor": {
+            "correct": 60,
+            "wrong": 7,
+            "abstain": 13
+          },
+          "adaptive": {
+            "correct": 58,
+            "wrong": 2,
+            "abstain": 20
+          }
+        },
+        "selected": {
+          "percept": 29,
+          "motor": 51
+        }
+      },
+      "opportunityCounts": {
+        "no-own-supported-blockage": 32,
+        "invalid-live-menu": 1
+      }
+    },
+    {
+      "site": 74255,
+      "seconds": 899.9999999995101,
+      "arm": "shadow",
+      "checks": 1461,
+      "motorReceipts": 58,
+      "attested": 54,
+      "skipped": [
+        {
+          "actor": "mira",
+          "event": 307,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "aster",
+          "event": 593,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "aster",
+          "event": 598,
+          "recovery": true,
+          "code": "ARRIVED"
+        },
+        {
+          "actor": "aster",
+          "event": 602,
+          "recovery": true,
+          "code": "ARRIVED"
+        }
+      ],
+      "paidSegments": 214,
+      "labels": 204,
+      "positive": 200,
+      "initial": {
+        "n": 17,
+        "positive": 17,
+        "correct": 17,
+        "brier": 0.01676344906719332,
+        "motorBrier": 0.000801384960233558,
+        "perceptBrier": 0.006068784336655184
+      },
+      "all": {
+        "n": 63,
+        "positive": 63,
+        "correct": 63,
+        "brier": 0.010242227571366072,
+        "motorBrier": 0.0009911098244165548,
+        "perceptBrier": 0.002689459516485305
+      },
+      "local": {
+        "n": 5,
+        "positive": 5,
+        "correct": 5,
+        "brier": 0.051055555555555555,
+        "motorBrier": 0.0008917128891304273,
+        "perceptBrier": 0.018185885053609917
+      },
+      "context": {
+        "n": 58,
+        "positive": 58,
+        "correct": 58,
+        "brier": 0.006723837227901471,
+        "motorBrier": 0.0009996785257343245,
+        "perceptBrier": 0.0013535607632849033
+      },
+      "abstentions": 141,
+      "offers": 27,
+      "eligibility": [
+        {
+          "actor": "aster",
+          "at": 417.4833333332823,
+          "oldIndex": 16,
+          "base": "local-reached",
+          "alt": "local-reached",
+          "indexReasons": [
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -6677.704432520102,
+            "y": 7335.949110748839
+          },
+          "baseTarget": {
+            "x": -6720,
+            "y": 7360
+          },
+          "altStart": {
+            "x": -6677.704432520102,
+            "y": 7335.949110748839
+          },
+          "altTarget": {
+            "x": -6720,
+            "y": 7360
+          }
+        },
+        {
+          "actor": "aster",
+          "at": 430.1666666666041,
+          "oldIndex": 16,
+          "base": "local-reached",
+          "alt": "local-reached",
+          "indexReasons": [
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "local-reached",
+            "insufficient-matching-context"
+          ],
+          "baseStart": {
+            "x": -6677.824125352841,
+            "y": 7335.96473440058
+          },
+          "baseTarget": {
+            "x": -6720,
+            "y": 7360
+          },
+          "altStart": {
+            "x": -6677.824125352841,
+            "y": 7335.96473440058
+          },
+          "altTarget": {
+            "x": -6720,
+            "y": 7360
+          }
+        }
+      ],
+      "expert": {
+        "seed": 74255,
+        "checks": 435,
+        "initial": 54,
+        "stats": {
+          "percept": {
+            "correct": 37,
+            "wrong": 1,
+            "abstain": 16
+          },
+          "strict": {
+            "correct": 17,
+            "wrong": 0,
+            "abstain": 37
+          },
+          "regional": {
+            "correct": 17,
+            "wrong": 0,
+            "abstain": 37
+          },
+          "motor": {
+            "correct": 45,
+            "wrong": 1,
+            "abstain": 8
+          },
+          "adaptive": {
+            "correct": 43,
+            "wrong": 1,
+            "abstain": 10
+          }
+        },
+        "selected": {
+          "percept": 25,
+          "motor": 29
+        }
+      },
+      "opportunityCounts": {
+        "no-own-supported-blockage": 25,
+        "no-shared-prerequisite": 1,
+        "invalid-live-menu": 1
+      }
+    },
+    {
+      "site": 74256,
+      "seconds": 899.9999999995101,
+      "arm": "shadow",
+      "checks": 1545,
+      "motorReceipts": 64,
+      "attested": 63,
+      "skipped": [
+        {
+          "actor": "mira",
+          "event": 542,
+          "recovery": true,
+          "code": "ARRIVED"
+        }
+      ],
+      "paidSegments": 211,
+      "labels": 197,
+      "positive": 183,
+      "initial": {
+        "n": 13,
+        "positive": 12,
+        "correct": 13,
+        "brier": 0.003589456493312138,
+        "motorBrier": 0.0639934459686168,
+        "perceptBrier": 0.0020884597596141498
+      },
+      "all": {
+        "n": 54,
+        "positive": 52,
+        "correct": 53,
+        "brier": 0.01952189488003555,
+        "motorBrier": 0.03384846865910786,
+        "perceptBrier": 0.018899574519714527
+      },
+      "local": {
+        "n": 0,
+        "positive": 0,
+        "correct": 0,
+        "brier": null,
+        "motorBrier": null,
+        "perceptBrier": null
+      },
+      "context": {
+        "n": 54,
+        "positive": 52,
+        "correct": 53,
+        "brier": 0.01952189488003555,
+        "motorBrier": 0.03384846865910786,
+        "perceptBrier": 0.018899574519714527
+      },
+      "abstentions": 143,
+      "offers": 23,
+      "eligibility": [],
+      "expert": {
+        "seed": 74256,
+        "checks": 459,
+        "initial": 57,
+        "stats": {
+          "percept": {
+            "correct": 34,
+            "wrong": 0,
+            "abstain": 23
+          },
+          "strict": {
+            "correct": 13,
+            "wrong": 0,
+            "abstain": 44
+          },
+          "regional": {
+            "correct": 13,
+            "wrong": 0,
+            "abstain": 44
+          },
+          "motor": {
+            "correct": 33,
+            "wrong": 12,
+            "abstain": 12
+          },
+          "adaptive": {
+            "correct": 36,
+            "wrong": 1,
+            "abstain": 20
+          }
+        },
+        "selected": {
+          "percept": 35,
+          "motor": 22
+        }
+      },
+      "opportunityCounts": {
+        "no-own-supported-blockage": 18,
+        "invalid-live-menu": 1,
+        "no-distinct-bounded-option": 4
+      }
+    }
+  ]
+}

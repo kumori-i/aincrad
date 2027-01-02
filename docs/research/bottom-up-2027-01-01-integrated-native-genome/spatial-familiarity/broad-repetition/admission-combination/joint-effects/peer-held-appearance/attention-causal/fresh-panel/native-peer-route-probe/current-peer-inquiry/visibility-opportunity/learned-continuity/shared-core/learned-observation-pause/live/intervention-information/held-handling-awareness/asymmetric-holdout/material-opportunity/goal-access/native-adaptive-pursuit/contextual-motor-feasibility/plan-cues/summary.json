@@ -1,0 +1,96 @@
+{
+  "sites": [
+    {
+      "seed": 74247,
+      "checks": 2415,
+      "attested": 123,
+      "projected": 69,
+      "knownCues": 953,
+      "totalCues": 953,
+      "entirePlanPredictions": 72,
+      "all": {
+        "actual": 282,
+        "groundPredicted": 251,
+        "groundCorrect": 251,
+        "groundWrong": 0,
+        "rateCovered": 222,
+        "rateMAE": 12.051889944593091,
+        "motorRateMAE": 42.82769811849941,
+        "yieldMAE": 0.10545304105519458,
+        "motorYieldMAE": 0.2456451447418977
+      },
+      "future": {
+        "actual": 164,
+        "groundPredicted": 133,
+        "groundCorrect": 133,
+        "groundWrong": 0,
+        "rateCovered": 127,
+        "rateMAE": 9.369643479842356,
+        "motorRateMAE": 27.41535912551428,
+        "yieldMAE": 0.05914058478444641,
+        "motorYieldMAE": 0.11053122791360662
+      }
+    },
+    {
+      "seed": 74256,
+      "checks": 1308,
+      "attested": 63,
+      "projected": 22,
+      "knownCues": 509,
+      "totalCues": 509,
+      "entirePlanPredictions": 24,
+      "all": {
+        "actual": 208,
+        "groundPredicted": 171,
+        "groundCorrect": 171,
+        "groundWrong": 0,
+        "rateCovered": 148,
+        "rateMAE": 2.835910144806129,
+        "motorRateMAE": 29.907461983482982,
+        "yieldMAE": 0.04101725329457692,
+        "motorYieldMAE": 0.14132568278492383
+      },
+      "future": {
+        "actual": 148,
+        "groundPredicted": 111,
+        "groundCorrect": 111,
+        "groundWrong": 0,
+        "rateCovered": 105,
+        "rateMAE": 2.2985356408274753,
+        "motorRateMAE": 19.70474434777199,
+        "yieldMAE": 0.008270309946990656,
+        "motorYieldMAE": 0.07720980036683367
+      }
+    }
+  ],
+  "aggregate": {
+    "checks": 3723,
+    "attested": 186,
+    "projected": 91,
+    "knownCues": 1462,
+    "totalCues": 1462,
+    "entirePlanPredictions": 96,
+    "all": {
+      "actual": 490,
+      "groundPredicted": 422,
+      "groundCorrect": 422,
+      "groundWrong": 0,
+      "rateCovered": 370,
+      "rateMAE": 8.365498024678308,
+      "motorRateMAE": 37.659603664492835,
+      "yieldMAE": 0.07967872595094752,
+      "motorYieldMAE": 0.20391735995910815
+    },
+    "future": {
+      "actual": 312,
+      "groundPredicted": 244,
+      "groundCorrect": 244,
+      "groundWrong": 0,
+      "rateCovered": 232,
+      "rateMAE": 6.169357604426138,
+      "motorRateMAE": 23.925641230415398,
+      "yieldMAE": 0.03611740005197721,
+      "motorYieldMAE": 0.09545040941183439
+    }
+  }
+}

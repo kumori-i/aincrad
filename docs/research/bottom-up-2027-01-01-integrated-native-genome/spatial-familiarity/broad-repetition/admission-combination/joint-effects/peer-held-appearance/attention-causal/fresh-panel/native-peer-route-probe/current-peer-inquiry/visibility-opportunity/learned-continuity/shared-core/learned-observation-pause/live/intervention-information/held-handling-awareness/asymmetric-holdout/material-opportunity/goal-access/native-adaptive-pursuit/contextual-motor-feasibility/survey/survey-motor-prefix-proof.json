@@ -1,0 +1,3844 @@
+{
+  "checks": 32,
+  "site": 74247,
+  "sameFirst": true,
+  "records": [
+    {
+      "arm": "active",
+      "actor": "aster",
+      "at": 495.69999999987783,
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": -4720,
+          "y": 5840
+        }
+      },
+      "proof": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "event": 406,
+        "motor": "move",
+        "startedAt": 495.69999999987783,
+        "endedAt": 496.6999999998769,
+        "terminal": "blocked",
+        "terminalIndex": 0,
+        "segments": [
+          {
+            "index": 0,
+            "context": {
+              "motor": "move",
+              "ground": "shallow-water",
+              "terrain": "surface-water",
+              "body": {
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "energy": "waning",
+                "wetness": "soaked",
+                "sleepiness": "alert"
+              },
+              "start": {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              },
+              "target": {
+                "x": -5120,
+                "y": 6320
+              },
+              "at": 495.7166666665445
+            },
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "paid": 1.0000000000000013,
+            "propulsion": 0,
+            "signed": 0,
+            "outcome": "blocked"
+          }
+        ]
+      },
+      "receipt": {
+        "epoch": 0,
+        "scene": "valley",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "startedAt": 495.69999999987783,
+        "start": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "path": [
+          {
+            "x": -5120,
+            "y": 6320
+          },
+          {
+            "x": -5040,
+            "y": 6320
+          },
+          {
+            "x": -4960,
+            "y": 6320
+          },
+          {
+            "x": -4880,
+            "y": 6320
+          },
+          {
+            "x": -4800,
+            "y": 6320
+          },
+          {
+            "x": -4720,
+            "y": 6320
+          },
+          {
+            "x": -4720,
+            "y": 6240
+          },
+          {
+            "x": -4720,
+            "y": 6160
+          },
+          {
+            "x": -4720,
+            "y": 6080
+          },
+          {
+            "x": -4720,
+            "y": 6000
+          },
+          {
+            "x": -4720,
+            "y": 5920
+          },
+          {
+            "x": -4720,
+            "y": 5840
+          },
+          {
+            "x": -4720,
+            "y": 5840
+          }
+        ],
+        "recovery": false,
+        "segments": [
+          {
+            "index": 0,
+            "context": {
+              "motor": "move",
+              "ground": "shallow-water",
+              "terrain": "surface-water",
+              "body": {
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "energy": "waning",
+                "wetness": "soaked",
+                "sleepiness": "alert"
+              },
+              "start": {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              },
+              "target": {
+                "x": -5120,
+                "y": 6320
+              },
+              "at": 495.7166666665445
+            },
+            "firstAt": 495.7166666665445,
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "paid": 1.0000000000000013,
+            "propulsion": 0,
+            "signed": 0,
+            "dx": 0,
+            "dy": 0,
+            "steps": 60,
+            "advanced": false,
+            "lastAt": 496.6999999998769,
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            }
+          }
+        ],
+        "actor": "aster",
+        "event": 406,
+        "endAt": 496.6999999998769,
+        "end": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "routeIndex": 0,
+        "result": "ROUTE_BLOCKED",
+        "ok": false
+      },
+      "begin": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "at": 495.69999999987783,
+          "epoch": 0
+        },
+        "recordSequence": 538
+      },
+      "dispatch": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "route": {
+          "length": 13,
+          "index": 0,
+          "endpoint": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "recordSequence": 539
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "result": {
+          "ok": false,
+          "code": "ROUTE_BLOCKED",
+          "durationSeconds": 0.9999999999990905,
+          "distance": 0
+        },
+        "eventId": 406,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "at": 496.6999999998769,
+          "epoch": 0
+        },
+        "route": {
+          "length": 13,
+          "index": 0,
+          "endpoint": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "arrival": null,
+        "recordSequence": 540
+      },
+      "payment": {
+        "actor": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "event": 406,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "startAt": 495.69999999987783,
+        "endAt": 496.6999999998769,
+        "start": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "end": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "paidSeconds": 1.0000000000000013,
+        "ok": false,
+        "code": "ROUTE_BLOCKED"
+      },
+      "gate": {
+        "t": 29742,
+        "actor": "aster",
+        "query": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 495.69999999987783,
+          "goal": "technique:aster:17",
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "options": [
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 422.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 342.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 422.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 422.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6560
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6560
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "swim",
+                "target": {
+                  "x": -4960,
+                  "y": 6320
+                }
+              },
+              "origin": "alternate-motor",
+              "cost": 93.76348679411298,
+              "prefix": [
+                {
+                  "x": -4960,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "swim",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -4960,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            }
+          ],
+          "sourceAlternatives": [
+            {
+              "goal": "technique:aster:27",
+              "source": "object:724",
+              "successes": 2,
+              "failures": 0,
+              "confidence": "supported",
+              "at": 128.94999999999476,
+              "position": {
+                "x": -5560,
+                "y": 6320
+              },
+              "reason": "not-personally-current-visible",
+              "action": null
+            },
+            {
+              "goal": "technique:aster:59",
+              "source": "object:723",
+              "successes": 2,
+              "failures": 0,
+              "confidence": "supported",
+              "at": 193.9500000000465,
+              "position": {
+                "x": -5480,
+                "y": 6400
+              },
+              "reason": "not-personally-current-visible",
+              "action": null
+            },
+            {
+              "goal": "technique:aster:106",
+              "source": "object:720",
+              "successes": 1,
+              "failures": 0,
+              "confidence": "tentative",
+              "at": 131.94999999999715,
+              "position": {
+                "x": -5560,
+                "y": 6320
+              },
+              "reason": "not-personally-current-visible",
+              "action": null
+            }
+          ],
+          "inquiryAlternatives": {
+            "bodySafe": true,
+            "local": [],
+            "frontier": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -4720,
+                  "y": 5840
+                }
+              },
+              "unknown": 17,
+              "travelSeconds": 16,
+              "returnRoute": [
+                {
+                  "x": -4800,
+                  "y": 5840
+                },
+                {
+                  "x": -4880,
+                  "y": 5840
+                },
+                {
+                  "x": -4960,
+                  "y": 5840
+                },
+                {
+                  "x": -5040,
+                  "y": 5840
+                },
+                {
+                  "x": -5120,
+                  "y": 5840
+                },
+                {
+                  "x": -5120,
+                  "y": 5920
+                },
+                {
+                  "x": -5120,
+                  "y": 6000
+                },
+                {
+                  "x": -5120,
+                  "y": 6080
+                },
+                {
+                  "x": -5120,
+                  "y": 6160
+                },
+                {
+                  "x": -5120,
+                  "y": 6240
+                },
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5040,
+                  "y": 6400
+                },
+                {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                }
+              ]
+            }
+          }
+        },
+        "result": {
+          "reason": "uncertain-no-viable-alternative",
+          "authority": false,
+          "signal": {
+            "events": [
+              400,
+              402,
+              404
+            ],
+            "closure": 0,
+            "paid": 3.000000000000004,
+            "baseFailures": [
+              400,
+              402,
+              404
+            ]
+          }
+        },
+        "selected": -1,
+        "prospective": true,
+        "withheld": null,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "lifecycle": "AWAKE",
+        "prior": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:59",
+            "anchor": {
+              "source": "object:723",
+              "seenAt": 193.9500000000465,
+              "position": {
+                "x": -5480,
+                "y": 6400
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6400
+              }
+            },
+            "prefix": [
+              {
+                "x": -5360,
+                "y": 6160
+              },
+              {
+                "x": -5440,
+                "y": 6160
+              }
+            ],
+            "start": {
+              "x": -5279.9974911899135,
+              "y": 6162.227088144379
+            },
+            "end": {
+              "x": -5519.999923964018,
+              "y": 6397.461223925467
+            },
+            "startAt": 240.2000000000833,
+            "endAt": 243.50000000008592,
+            "paid": 3.1666666666666603,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 194,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":87}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 272.21666666674776,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5520,
+                "y": 6160
+              },
+              {
+                "x": -5520,
+                "y": 6240
+              }
+            ],
+            "start": {
+              "x": -5440.000069430798,
+              "y": 6162.458542343879
+            },
+            "end": {
+              "x": -5519.997668867343,
+              "y": 6317.538913929898
+            },
+            "startAt": 272.6500000000807,
+            "endAt": 274.3000000000792,
+            "paid": 1.566666666666666,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 218,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":99}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 372.8666666666562,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5520,
+                "y": 6240
+              },
+              {
+                "x": -5520,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5440.08050682205,
+              "y": 6242.536527030745
+            },
+            "end": {
+              "x": -5519.924370071302,
+              "y": 6317.541387797681
+            },
+            "startAt": 372.91666666665617,
+            "endAt": 374.01666666665517,
+            "paid": 1.0333333333333345,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 304,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":135}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5120,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5027.966508876611,
+              "y": 6370.696470420862
+            },
+            "end": {
+              "x": -5041.225266908661,
+              "y": 6383.649514859007
+            },
+            "startAt": 474.9499999998967,
+            "endAt": 486.96666666655244,
+            "paid": 11.983333333333508,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 396,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":175}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5028.213146779601,
+              "y": 6370.637394729946
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 487.6333333332185,
+            "endAt": 490.0333333332163,
+            "paid": 2.3833333333333298,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 398,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":176}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 490.6999999998824,
+            "endAt": 491.69999999988147,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 400,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":177}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 492.36666666654753,
+            "endAt": 493.3666666665466,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 402,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":178}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 494.0333333332127,
+            "endAt": 495.0333333332118,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 404,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":179}"
+          }
+        ],
+        "surveyGate": {
+          "eligible": true,
+          "needs": [
+            "energy"
+          ],
+          "localSupported": [],
+          "bodySafe": true,
+          "authority": false
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": -4720,
+            "y": 5840
+          }
+        },
+        "need": "food"
+      }
+    },
+    {
+      "arm": "rank-withheld",
+      "actor": "aster",
+      "at": 495.69999999987783,
+      "actual": {
+        "type": "move",
+        "target": {
+          "x": -5520,
+          "y": 6320
+        }
+      },
+      "proof": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "event": 406,
+        "motor": "move",
+        "startedAt": 495.69999999987783,
+        "endedAt": 496.6999999998769,
+        "terminal": "blocked",
+        "terminalIndex": 0,
+        "segments": [
+          {
+            "index": 0,
+            "context": {
+              "motor": "move",
+              "ground": "shallow-water",
+              "terrain": "surface-water",
+              "body": {
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "energy": "waning",
+                "wetness": "soaked",
+                "sleepiness": "alert"
+              },
+              "start": {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              },
+              "target": {
+                "x": -5120,
+                "y": 6320
+              },
+              "at": 495.7166666665445
+            },
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "paid": 1.0000000000000013,
+            "propulsion": 0,
+            "signed": 0,
+            "outcome": "blocked"
+          }
+        ]
+      },
+      "receipt": {
+        "epoch": 0,
+        "scene": "valley",
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "startedAt": 495.69999999987783,
+        "start": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "path": [
+          {
+            "x": -5120,
+            "y": 6320
+          },
+          {
+            "x": -5200,
+            "y": 6320
+          },
+          {
+            "x": -5280,
+            "y": 6320
+          },
+          {
+            "x": -5360,
+            "y": 6320
+          },
+          {
+            "x": -5440,
+            "y": 6320
+          },
+          {
+            "x": -5520,
+            "y": 6320
+          },
+          {
+            "x": -5520,
+            "y": 6320
+          }
+        ],
+        "recovery": false,
+        "segments": [
+          {
+            "index": 0,
+            "context": {
+              "motor": "move",
+              "ground": "shallow-water",
+              "terrain": "surface-water",
+              "body": {
+                "stamina": "breathing hard",
+                "fatigue": "fresh",
+                "energy": "waning",
+                "wetness": "soaked",
+                "sleepiness": "alert"
+              },
+              "start": {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              },
+              "target": {
+                "x": -5120,
+                "y": 6320
+              },
+              "at": 495.7166666665445
+            },
+            "firstAt": 495.7166666665445,
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "paid": 1.0000000000000013,
+            "propulsion": 0,
+            "signed": 0,
+            "dx": 0,
+            "dy": 0,
+            "steps": 60,
+            "advanced": false,
+            "lastAt": 496.6999999998769,
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            }
+          }
+        ],
+        "actor": "aster",
+        "event": 406,
+        "endAt": 496.6999999998769,
+        "end": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "routeIndex": 0,
+        "result": "ROUTE_BLOCKED",
+        "ok": false
+      },
+      "begin": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "at": 495.69999999987783,
+          "epoch": 0
+        },
+        "recordSequence": 538
+      },
+      "dispatch": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "route": {
+          "length": 7,
+          "index": 0,
+          "endpoint": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "recordSequence": 539
+      },
+      "completion": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 180
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "result": {
+          "ok": false,
+          "code": "ROUTE_BLOCKED",
+          "durationSeconds": 0.9999999999990905,
+          "distance": 0
+        },
+        "eventId": 406,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "at": 496.6999999998769,
+          "epoch": 0
+        },
+        "route": {
+          "length": 7,
+          "index": 0,
+          "endpoint": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "arrival": null,
+        "recordSequence": 540
+      },
+      "payment": {
+        "actor": "aster",
+        "epoch": 0,
+        "scene": "valley",
+        "event": 406,
+        "action": {
+          "type": "move",
+          "target": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "startAt": 495.69999999987783,
+        "endAt": 496.6999999998769,
+        "start": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "end": {
+          "x": -5034.8889099315775,
+          "y": 6376.420232408684
+        },
+        "paidSeconds": 1.0000000000000013,
+        "ok": false,
+        "code": "ROUTE_BLOCKED"
+      },
+      "gate": {
+        "t": 29742,
+        "actor": "aster",
+        "query": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 495.69999999987783,
+          "goal": "technique:aster:17",
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "options": [
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 422.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 342.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 422.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 422.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 502.11336973033946,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 582.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6560
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 742.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6560
+                }
+              },
+              "origin": "route",
+              "cost": 662.1133697303394,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5200,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "move",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -5120,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            },
+            {
+              "action": {
+                "type": "swim",
+                "target": {
+                  "x": -4960,
+                  "y": 6320
+                }
+              },
+              "origin": "alternate-motor",
+              "cost": 93.76348679411298,
+              "prefix": [
+                {
+                  "x": -4960,
+                  "y": 6320
+                }
+              ],
+              "initialMotor": {
+                "motor": "swim",
+                "ground": "shallow-water",
+                "terrain": "surface-water",
+                "body": {
+                  "stamina": "breathing hard",
+                  "fatigue": "fresh",
+                  "energy": "waning",
+                  "wetness": "soaked",
+                  "sleepiness": "alert"
+                },
+                "start": {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                },
+                "target": {
+                  "x": -4960,
+                  "y": 6320
+                },
+                "at": 495.69999999987783
+              }
+            }
+          ],
+          "sourceAlternatives": [
+            {
+              "goal": "technique:aster:27",
+              "source": "object:724",
+              "successes": 2,
+              "failures": 0,
+              "confidence": "supported",
+              "at": 128.94999999999476,
+              "position": {
+                "x": -5560,
+                "y": 6320
+              },
+              "reason": "not-personally-current-visible",
+              "action": null
+            },
+            {
+              "goal": "technique:aster:59",
+              "source": "object:723",
+              "successes": 2,
+              "failures": 0,
+              "confidence": "supported",
+              "at": 193.9500000000465,
+              "position": {
+                "x": -5480,
+                "y": 6400
+              },
+              "reason": "not-personally-current-visible",
+              "action": null
+            },
+            {
+              "goal": "technique:aster:106",
+              "source": "object:720",
+              "successes": 1,
+              "failures": 0,
+              "confidence": "tentative",
+              "at": 131.94999999999715,
+              "position": {
+                "x": -5560,
+                "y": 6320
+              },
+              "reason": "not-personally-current-visible",
+              "action": null
+            }
+          ],
+          "inquiryAlternatives": {
+            "bodySafe": true,
+            "local": [],
+            "frontier": {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -4720,
+                  "y": 5840
+                }
+              },
+              "unknown": 17,
+              "travelSeconds": 16,
+              "returnRoute": [
+                {
+                  "x": -4800,
+                  "y": 5840
+                },
+                {
+                  "x": -4880,
+                  "y": 5840
+                },
+                {
+                  "x": -4960,
+                  "y": 5840
+                },
+                {
+                  "x": -5040,
+                  "y": 5840
+                },
+                {
+                  "x": -5120,
+                  "y": 5840
+                },
+                {
+                  "x": -5120,
+                  "y": 5920
+                },
+                {
+                  "x": -5120,
+                  "y": 6000
+                },
+                {
+                  "x": -5120,
+                  "y": 6080
+                },
+                {
+                  "x": -5120,
+                  "y": 6160
+                },
+                {
+                  "x": -5120,
+                  "y": 6240
+                },
+                {
+                  "x": -5120,
+                  "y": 6320
+                },
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5040,
+                  "y": 6400
+                },
+                {
+                  "x": -5034.8889099315775,
+                  "y": 6376.420232408684
+                }
+              ]
+            }
+          }
+        },
+        "result": {
+          "reason": "uncertain-no-viable-alternative",
+          "authority": false,
+          "signal": {
+            "events": [
+              400,
+              402,
+              404
+            ],
+            "closure": 0,
+            "paid": 3.000000000000004,
+            "baseFailures": [
+              400,
+              402,
+              404
+            ]
+          }
+        },
+        "selected": 0,
+        "prospective": true,
+        "withheld": {
+          "reason": "rank-withheld",
+          "authority": false
+        },
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "comfortable",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "lifecycle": "AWAKE",
+        "prior": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:59",
+            "anchor": {
+              "source": "object:723",
+              "seenAt": 193.9500000000465,
+              "position": {
+                "x": -5480,
+                "y": 6400
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6400
+              }
+            },
+            "prefix": [
+              {
+                "x": -5360,
+                "y": 6160
+              },
+              {
+                "x": -5440,
+                "y": 6160
+              }
+            ],
+            "start": {
+              "x": -5279.9974911899135,
+              "y": 6162.227088144379
+            },
+            "end": {
+              "x": -5519.999923964018,
+              "y": 6397.461223925467
+            },
+            "startAt": 240.2000000000833,
+            "endAt": 243.50000000008592,
+            "paid": 3.1666666666666603,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 194,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":87}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 272.21666666674776,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5520,
+                "y": 6160
+              },
+              {
+                "x": -5520,
+                "y": 6240
+              }
+            ],
+            "start": {
+              "x": -5440.000069430798,
+              "y": 6162.458542343879
+            },
+            "end": {
+              "x": -5519.997668867343,
+              "y": 6317.538913929898
+            },
+            "startAt": 272.6500000000807,
+            "endAt": 274.3000000000792,
+            "paid": 1.566666666666666,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 218,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":99}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 372.8666666666562,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5520,
+                "y": 6240
+              },
+              {
+                "x": -5520,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5440.08050682205,
+              "y": 6242.536527030745
+            },
+            "end": {
+              "x": -5519.924370071302,
+              "y": 6317.541387797681
+            },
+            "startAt": 372.91666666665617,
+            "endAt": 374.01666666665517,
+            "paid": 1.0333333333333345,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 304,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":135}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5120,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5027.966508876611,
+              "y": 6370.696470420862
+            },
+            "end": {
+              "x": -5041.225266908661,
+              "y": 6383.649514859007
+            },
+            "startAt": 474.9499999998967,
+            "endAt": 486.96666666655244,
+            "paid": 11.983333333333508,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 396,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":175}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5028.213146779601,
+              "y": 6370.637394729946
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 487.6333333332185,
+            "endAt": 490.0333333332163,
+            "paid": 2.3833333333333298,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 398,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":176}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 490.6999999998824,
+            "endAt": 491.69999999988147,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 400,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":177}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 492.36666666654753,
+            "endAt": 493.3666666665466,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 402,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":178}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 494.0333333332127,
+            "endAt": 495.0333333332118,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 404,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":179}"
+          }
+        ],
+        "surveyGate": {
+          "eligible": true,
+          "needs": [
+            "energy"
+          ],
+          "localSupported": [],
+          "bodySafe": true,
+          "authority": false
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "need": "food"
+      }
+    }
+  ]
+}

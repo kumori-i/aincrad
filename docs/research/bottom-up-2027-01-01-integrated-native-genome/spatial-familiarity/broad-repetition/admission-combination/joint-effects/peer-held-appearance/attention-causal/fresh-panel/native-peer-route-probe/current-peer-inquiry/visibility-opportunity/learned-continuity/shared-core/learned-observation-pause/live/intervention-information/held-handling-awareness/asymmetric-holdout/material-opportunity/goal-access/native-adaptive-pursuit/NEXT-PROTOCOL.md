@@ -48,3 +48,7 @@ broader method goal. Couple these only with current perceived local
 motor state, so a different destination sharing an inaccessible start
 is insufficient evidence that the alternative is feasible. Avoid
 asserting the exact failed edge without actually witnessing its path.
+
+Follow-up completed in contextual-motor-feasibility/RESULT.md.
+Continue from contextual-motor-feasibility/NEXT-PROTOCOL.md rather
+than the older initial motor witness proposal.

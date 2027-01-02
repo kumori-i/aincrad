@@ -331,3 +331,43 @@ native adapter preserves prior bodily care and ordinary recovery. No
 stable/default action authority or hidden target value, plan, or
 nutrition labels are added; the capability index records the specific
 verified native results and remaining limits.
+
+The same optional planned-approach module now includes a
+[private motor-feasibility learner](experimental/own-motor-feasibility.mjs)
+and [shared-prerequisite inquiry](experimental/shared-prerequisite-inquiry.mjs).
+The learner records what an individual actually financed and accomplished on
+each observed route segment, not merely its requested destination or a
+successful motor identity. It separates intentional propulsion, reached
+waypoints, paid blockages and inconclusive episodes. A different planned
+destination with the same first movement can be the same experiment;
+earlier personal contextual evidence allows the genome to recognize that
+bottleneck and sometimes propose a lower-cost genuine alternative. An
+unfamiliar motor is an opportunity for bounded inquiry, not known success,
+and negative evidence is local and revisable. The host continues to own
+the current observed menu, body constraints, admission and physical
+attestation; the portable preference has no standalone action authority.
+Each individual's scene state is separate and closes on retirement.
+The specific native outcomes, conservative abstentions and failed
+comparisons are in the capability index and the research checkpoint.
+
+Two additional read-only experimental helpers develop the physical
+world model needed for plan-level judgment. The [paid-effort yield
+memory](experimental/own-paid-effort-yield.mjs) retains actual useful
+net change per financed effort separately from motor propulsion and
+binary completion, including otherwise unresolved timeouts. The
+[observed cue arrival expectation](experimental/own-sensory-arrival-expectation.mjs)
+learns what a visible cue predicts about a later firsthand contact
+sensation, using prior different target identities. The host attests
+actual personal contact, never remote ground. Both were tested in
+native Aincrad traces with earlier-only memory and independent static
+habitats. Neither controls an action, supplies world semantics, or
+claims an entire chosen route will satisfy an internal need.
+
+The optional [observed-plan expectation](experimental/observed-plan-expectation.mjs)
+composes those two learned memories over a currently observed plan.
+It uses a predicted subsequent contact state only conditionally on
+reaching the previous waypoint and reports unknown suffixes rather
+than hidden physical access. It was verified on actual later paid
+native segments in two read-only lives, with lower physical effect
+prediction error than motor identity alone. No actual path guarantee,
+goal reward, choice authority, or proof of improved long-term survival.

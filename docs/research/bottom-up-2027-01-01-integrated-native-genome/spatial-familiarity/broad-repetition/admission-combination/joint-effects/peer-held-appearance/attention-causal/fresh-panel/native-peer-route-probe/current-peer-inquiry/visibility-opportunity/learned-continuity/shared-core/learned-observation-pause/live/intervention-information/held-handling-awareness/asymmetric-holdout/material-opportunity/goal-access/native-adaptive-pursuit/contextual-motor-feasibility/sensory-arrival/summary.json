@@ -1,0 +1,188 @@
+{
+  "previous": {
+    "checks": 2167,
+    "transitions": 783,
+    "metrics": {
+      "general": {
+        "correct": 639,
+        "wrong": 70,
+        "abstain": 74
+      },
+      "cue": {
+        "correct": 676,
+        "wrong": 0,
+        "abstain": 107
+      },
+      "context": {
+        "correct": 630,
+        "wrong": 0,
+        "abstain": 153
+      }
+    },
+    "perActual": {
+      "dry-land": {
+        "general": {
+          "correct": 639,
+          "wrong": 0,
+          "abstain": 69
+        },
+        "cue": {
+          "correct": 636,
+          "wrong": 0,
+          "abstain": 72
+        },
+        "context": {
+          "correct": 613,
+          "wrong": 0,
+          "abstain": 95
+        }
+      },
+      "shallow-water": {
+        "general": {
+          "correct": 0,
+          "wrong": 70,
+          "abstain": 5
+        },
+        "cue": {
+          "correct": 40,
+          "wrong": 0,
+          "abstain": 35
+        },
+        "context": {
+          "correct": 17,
+          "wrong": 0,
+          "abstain": 58
+        }
+      }
+    },
+    "skipped": {
+      "no-continuous-next-paid-contact": 189,
+      "not-reached": 187,
+      "uncertain-continuity-or-cue": 13
+    }
+  },
+  "fresh": {
+    "checks": 803,
+    "transitions": 300,
+    "metrics": {
+      "general": {
+        "correct": 165,
+        "wrong": 25,
+        "abstain": 110
+      },
+      "cue": {
+        "correct": 235,
+        "wrong": 0,
+        "abstain": 65
+      },
+      "context": {
+        "correct": 213,
+        "wrong": 0,
+        "abstain": 87
+      }
+    },
+    "perActual": {
+      "dry-land": {
+        "general": {
+          "correct": 165,
+          "wrong": 0,
+          "abstain": 93
+        },
+        "cue": {
+          "correct": 214,
+          "wrong": 0,
+          "abstain": 44
+        },
+        "context": {
+          "correct": 201,
+          "wrong": 0,
+          "abstain": 57
+        }
+      },
+      "shallow-water": {
+        "general": {
+          "correct": 0,
+          "wrong": 25,
+          "abstain": 17
+        },
+        "cue": {
+          "correct": 21,
+          "wrong": 0,
+          "abstain": 21
+        },
+        "context": {
+          "correct": 12,
+          "wrong": 0,
+          "abstain": 30
+        }
+      }
+    },
+    "skipped": {
+      "no-continuous-next-paid-contact": 78,
+      "not-reached": 39,
+      "uncertain-continuity-or-cue": 8
+    }
+  },
+  "all": {
+    "checks": 2970,
+    "transitions": 1083,
+    "metrics": {
+      "general": {
+        "correct": 804,
+        "wrong": 95,
+        "abstain": 184
+      },
+      "cue": {
+        "correct": 911,
+        "wrong": 0,
+        "abstain": 172
+      },
+      "context": {
+        "correct": 843,
+        "wrong": 0,
+        "abstain": 240
+      }
+    },
+    "perActual": {
+      "dry-land": {
+        "general": {
+          "correct": 804,
+          "wrong": 0,
+          "abstain": 162
+        },
+        "cue": {
+          "correct": 850,
+          "wrong": 0,
+          "abstain": 116
+        },
+        "context": {
+          "correct": 814,
+          "wrong": 0,
+          "abstain": 152
+        }
+      },
+      "shallow-water": {
+        "general": {
+          "correct": 0,
+          "wrong": 95,
+          "abstain": 22
+        },
+        "cue": {
+          "correct": 61,
+          "wrong": 0,
+          "abstain": 56
+        },
+        "context": {
+          "correct": 29,
+          "wrong": 0,
+          "abstain": 88
+        }
+      }
+    },
+    "skipped": {
+      "no-continuous-next-paid-contact": 267,
+      "not-reached": 226,
+      "uncertain-continuity-or-cue": 21
+    }
+  }
+}

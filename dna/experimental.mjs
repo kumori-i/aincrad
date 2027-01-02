@@ -133,3 +133,8 @@ export {createPrivateHeldGestureMemory,HELD_GESTURE_MEMORY_RULES} from './experi
 export {createOwnCategoricalExpertJudgment,CATEGORICAL_EXPERT_RULES} from './experimental/own-categorical-expert-judgment.mjs';
 
 export {createGoalAccessMemory,GOAL_ACCESS_RULES} from './experimental/own-goal-access-memory.mjs';
+export {createOwnMotorFeasibility,MOTOR_FEASIBILITY_RULES} from './experimental/own-motor-feasibility.mjs';
+export {sharedPrerequisiteInquiry,SHARED_PREREQUISITE_RULES} from './experimental/shared-prerequisite-inquiry.mjs';
+export {createOwnPaidEffortYield,EFFORT_YIELD_RULES} from './experimental/own-paid-effort-yield.mjs';
+export {createOwnSensoryArrivalExpectation,SENSORY_ARRIVAL_RULES} from './experimental/own-sensory-arrival-expectation.mjs';
+export {observedPlanExpectation,OBSERVED_PLAN_RULES} from './experimental/observed-plan-expectation.mjs';

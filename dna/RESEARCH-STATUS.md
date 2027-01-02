@@ -1015,3 +1015,49 @@ new genome default. Survey null plus the fresh swim null point to
 **contextual local motor and route segment feasibility**, not just
 changing destination or increasing curiosity. Frozen next protocol at
 material-opportunity/goal-access/native-adaptive-pursuit/NEXT-PROTOCOL.md.
+
+### Jan2 04:39 UTC: private context, shared prerequisites, and learning from physical consequences
+Six900s shadows incl two newly frozen seeds;493 native token/route/
+physical-payment attested movement receipts,1597 paid segments,
+1512 labels. Calibration119 prior fields exact; fresh assembly50
+queries and private histories exact. Prior survey and ordinary walk
+actually had same initial waypoint,1s paid,zero propulsion. At all
+seven earlier alternate gates24 walking destinations represented one
+initial physical prerequisite. New bounded unfamiliar experiments
+prospectively chose three genuinely different existing motor actions;
+all reached short waypoint, but all lacked original-source nutrition
+or new relief by900s. Two control first waypoints reached despite broad
+initial-blockage forecasts. 74248 Mira had no earlier swim choice;
+first chosen successful swim11.67s before controls, then two ordinary
+independent successful swims; controls later got nutrition while
+active did not. The exploratory selector remains research-only.
+Nine matched arms, 662 causal assertions,10077 live memory replay,
+744 complete controls parity assertions; one fresh active no-gate
+arm exact123 fields.
+
+New private read-only effort yield learns actual net progress per
+funded work, not just motor action or binary success:1564 paid effects,
+77 otherwise unresolved;37 propelled with nonpositive net progress,
+352.45 paid seconds. Contextual useful-yield MAE .0557 vs .1513 motor
+identity; fresh .0471 vs .1079. Learned cue-to-contact expectation
+1083 attested transitions at different target identities; cue-only
+911 correct/0 wrong/172 abstain vs general804/95/184. Fresh235/0/65
+vs165/25/110; only dry/shallow outcome classes observed. No remote
+ground/hidden model. Both optional exported learners have exact pure
+tests; package now82 modules,116 capabilities. Next focus composition
+over actual observed multi-step plans and useful goal progress,
+not just a short locally successful action.
+
+### Jan2 04:43 UTC: first conditional physical sequence expectation
+Two native900s whole-route cue shadows, calibration74247/fresh74256,
+120/123 prior fields exact.186 actual paid admitted routes;91 full
+projected/admitted observed plans exact;1462 resident remembered
+waypoint appearances/timestamps before action. Compose prior own
+cue/contact and continuous effort memories before movement.312 actual
+later funded segments,244 ground forecasts correct/0 wrong/68 unknown;
+232 matched physical closure-rate MAE6.17 vs23.93 motor-only; fresh105
+matched2.30 vs19.70. 96 conditional entire-plan sums but no verified
+total ETA or causal decision value. 3723 replay assertions,16 guards.
+Packaged as read-only optional composer,82 genome modules/117 capability
+entries. Next: real live developmental assembly and prospective
+whole-goal comparison preserving good ordinary progress/body priorities.

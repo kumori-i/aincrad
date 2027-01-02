@@ -1,0 +1,371 @@
+{
+  "previous": {
+    "checks": 3050,
+    "paidEffects": 1147,
+    "unresolved": 56,
+    "negativeNetWithPropulsion": 34,
+    "negativeNetPaid": 325.083333333327,
+    "pairs": {
+      "percept": {
+        "all": {
+          "n": 938,
+          "mae": {
+            "rate": 9.923396016747635,
+            "propulsionRate": 10.47756395007012,
+            "usefulYield": 0.058655427348889476,
+            "completionFraction": 0.08221446753948398
+          }
+        },
+        "motor": {
+          "n": 938,
+          "mae": {
+            "rate": 32.32119521952192,
+            "propulsionRate": 30.119767689956205,
+            "usefulYield": 0.16591643685845725,
+            "completionFraction": 0.18206464740287853
+          }
+        },
+        "initial": {
+          "n": 264,
+          "mae": {
+            "rate": 12.569812842469558,
+            "propulsionRate": 14.429185898180528,
+            "usefulYield": 0.13787131511824208,
+            "completionFraction": 0.16455380466800296
+          }
+        },
+        "motorInitial": {
+          "n": 264,
+          "mae": {
+            "rate": 48.68860310785552,
+            "propulsionRate": 46.735827275463066,
+            "usefulYield": 0.3033885964603032,
+            "completionFraction": 0.3094389239373089
+          }
+        }
+      },
+      "body": {
+        "all": {
+          "n": 467,
+          "mae": {
+            "rate": 12.077945766359738,
+            "propulsionRate": 13.349248586408148,
+            "usefulYield": 0.07328684277059203,
+            "completionFraction": 0.09787390258236503
+          }
+        },
+        "motor": {
+          "n": 467,
+          "mae": {
+            "rate": 34.62676686178747,
+            "propulsionRate": 32.368524191018075,
+            "usefulYield": 0.18836996780716259,
+            "completionFraction": 0.2013709967527086
+          }
+        },
+        "initial": {
+          "n": 151,
+          "mae": {
+            "rate": 14.108642322408647,
+            "propulsionRate": 17.516098717296217,
+            "usefulYield": 0.1392802020353866,
+            "completionFraction": 0.16333888980725808
+          }
+        },
+        "motorInitial": {
+          "n": 151,
+          "mae": {
+            "rate": 55.956251206582394,
+            "propulsionRate": 54.207918063101225,
+            "usefulYield": 0.35968344426286397,
+            "completionFraction": 0.3644823113842157
+          }
+        }
+      },
+      "local": {
+        "all": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "motor": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "initial": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "motorInitial": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        }
+      }
+    }
+  },
+  "fresh": {
+    "checks": 1070,
+    "paidEffects": 417,
+    "unresolved": 21,
+    "negativeNetWithPropulsion": 3,
+    "negativeNetPaid": 27.366666666666795,
+    "pairs": {
+      "percept": {
+        "all": {
+          "n": 316,
+          "mae": {
+            "rate": 6.73964528006233,
+            "propulsionRate": 6.121675128161892,
+            "usefulYield": 0.04706191487670449,
+            "completionFraction": 0.0512491812912564
+          }
+        },
+        "motor": {
+          "n": 316,
+          "mae": {
+            "rate": 25.91536996809538,
+            "propulsionRate": 24.30110937913261,
+            "usefulYield": 0.10792544466549593,
+            "completionFraction": 0.10272441715405725
+          }
+        },
+        "initial": {
+          "n": 80,
+          "mae": {
+            "rate": 6.6118885802439875,
+            "propulsionRate": 7.453378854993844,
+            "usefulYield": 0.09012376200570074,
+            "completionFraction": 0.09240308976917147
+          }
+        },
+        "motorInitial": {
+          "n": 80,
+          "mae": {
+            "rate": 41.79407249358403,
+            "propulsionRate": 38.73818202267053,
+            "usefulYield": 0.19694847729067483,
+            "completionFraction": 0.19432895158368396
+          }
+        }
+      },
+      "body": {
+        "all": {
+          "n": 128,
+          "mae": {
+            "rate": 5.668465769521836,
+            "propulsionRate": 6.113496068644811,
+            "usefulYield": 0.03750806589587162,
+            "completionFraction": 0.03942637863493441
+          }
+        },
+        "motor": {
+          "n": 128,
+          "mae": {
+            "rate": 23.063790725859185,
+            "propulsionRate": 21.114888107166088,
+            "usefulYield": 0.10775154015814604,
+            "completionFraction": 0.10168120103508865
+          }
+        },
+        "initial": {
+          "n": 35,
+          "mae": {
+            "rate": 4.119574753536358,
+            "propulsionRate": 6.734448459038476,
+            "usefulYield": 0.05997534518824842,
+            "completionFraction": 0.03932036094636582
+          }
+        },
+        "motorInitial": {
+          "n": 35,
+          "mae": {
+            "rate": 41.673245285885244,
+            "propulsionRate": 38.61925732200372,
+            "usefulYield": 0.25793249068507657,
+            "completionFraction": 0.22835491622096277
+          }
+        }
+      },
+      "local": {
+        "all": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "motor": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "initial": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "motorInitial": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        }
+      }
+    }
+  },
+  "all": {
+    "checks": 4120,
+    "paidEffects": 1564,
+    "unresolved": 77,
+    "negativeNetWithPropulsion": 37,
+    "negativeNetPaid": 352.4499999999938,
+    "pairs": {
+      "percept": {
+        "all": {
+          "n": 1254,
+          "mae": {
+            "rate": 9.121111142112422,
+            "propulsionRate": 9.37990775571366,
+            "usefulYield": 0.05573393616770092,
+            "completionFraction": 0.07441141295061643
+          }
+        },
+        "motor": {
+          "n": 1254,
+          "mae": {
+            "rate": 30.706968122671213,
+            "propulsionRate": 28.653502916255842,
+            "usefulYield": 0.15130307678431387,
+            "completionFraction": 0.16207141553794432
+          }
+        },
+        "initial": {
+          "n": 344,
+          "mae": {
+            "rate": 11.184249060556635,
+            "propulsionRate": 12.806905190462695,
+            "usefulYield": 0.12676723299904644,
+            "completionFraction": 0.1477745686450189
+          }
+        },
+        "motorInitial": {
+          "n": 344,
+          "mae": {
+            "rate": 47.08522389523424,
+            "propulsionRate": 44.87590977481364,
+            "usefulYield": 0.2786350803743431,
+            "completionFraction": 0.28266916292483796
+          }
+        }
+      },
+      "body": {
+        "all": {
+          "n": 595,
+          "mae": {
+            "rate": 10.69909964939293,
+            "propulsionRate": 11.792649725443933,
+            "usefulYield": 0.06558989581266898,
+            "completionFraction": 0.08530031759871609
+          }
+        },
+        "motor": {
+          "n": 595,
+          "mae": {
+            "rate": 32.13926947456256,
+            "propulsionRate": 29.947573907433107,
+            "usefulYield": 0.17102684387594558,
+            "completionFraction": 0.17992512473278363
+          }
+        },
+        "initial": {
+          "n": 186,
+          "mae": {
+            "rate": 12.228979070201495,
+            "propulsionRate": 15.487293561172446,
+            "usefulYield": 0.12435724510178534,
+            "completionFraction": 0.140002069860316
+          }
+        },
+        "motorInitial": {
+          "n": 186,
+          "mae": {
+            "rate": 53.26858880215013,
+            "propulsionRate": 51.274567923647396,
+            "usefulYield": 0.34053675944983947,
+            "completionFraction": 0.3388669413266144
+          }
+        }
+      },
+      "local": {
+        "all": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "motor": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "initial": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        },
+        "motorInitial": {
+          "n": 0,
+          "mae": {
+            "rate": null,
+            "propulsionRate": null,
+            "usefulYield": null,
+            "completionFraction": null
+          }
+        }
+      }
+    }
+  }
+}

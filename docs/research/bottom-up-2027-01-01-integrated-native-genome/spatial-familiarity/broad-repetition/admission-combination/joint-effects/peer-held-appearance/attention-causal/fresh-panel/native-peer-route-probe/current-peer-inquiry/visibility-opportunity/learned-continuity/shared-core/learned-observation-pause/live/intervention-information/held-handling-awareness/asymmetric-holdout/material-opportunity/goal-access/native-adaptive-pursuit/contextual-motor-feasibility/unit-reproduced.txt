@@ -1,0 +1,53 @@
+native-source-capsule.tar.xz: OK
+CAPSULE.sha256: OK
+runtime-entrypoints.json: OK
+build-native-source-capsule.py: OK
+audit-capsule-prefix.mjs: OK
+capsule-prefix-proof.json: OK
+reproduce-capsule-check.sh: OK
+held-gesture-live-run.mjs: OK
+goal-access-memory.mjs: OK
+native-goal-access-port.mjs: OK
+test-goal-access-memory.mjs: OK
+observation-pause-holdout-panel.json: OK
+source/src/research-goal-access.js: OK
+source/src/discovery.js: OK
+source/src/npc.js: OK
+source/src/ozark-save.js: OK
+source/src/research-fruit-phenotypes.js: OK
+source/src/ecology.js: OK
+source/src/ozark-ecology.js: OK
+source/src/npc.js: OK
+source/src/discovery.js: OK
+source/src/research-motor-feasibility.js: OK
+held-gesture-live-run.mjs: OK
+own-motor-feasibility.mjs: OK
+native-motor-feasibility-port.mjs: OK
+audit-motor-feasibility.mjs: OK
+own-motor-feasibility-regional.mjs: OK
+test-regional-motor-feasibility.mjs: OK
+own-categorical-expert-judgment.mjs: OK
+motor-expert-judgment.mjs: OK
+audit-motor-expert.mjs: OK
+own-paid-effort-yield.mjs: OK
+audit-paid-effort-yield.mjs: OK
+test-paid-effort-yield.mjs: OK
+own-sensory-arrival-expectation.mjs: OK
+audit-sensory-arrival.mjs: OK
+test-sensory-arrival.mjs: OK
+observed-plan-expectation.mjs: OK
+test-observed-plan-expectation.mjs: OK
+audit-observed-plan-expectation.mjs: OK
+audit-observed-plan-parity.mjs: OK
+held-gesture-live-run.mjs: OK
+native-genome-port.mjs: OK
+scene-port-registry.mjs: OK
+observation-pause-holdout-panel.json: OK
+61 private motor feasibility context, evidence, chronology, and abstention assertions passed
+15 local directional and regional transfer guards passed
+9 contextual existing-alternative guards passed
+26 private modular motor memory developmental lifecycle guards passed
+20 shared physical prerequisite and bounded uncertainty inquiry guards passed
+15 continuous paid effect and uncertainty guards passed
+18 observed cue to firsthand contact expectation guards passed
+16 prior-only conditional plan composition and unknown-context guards passed

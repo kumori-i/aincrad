@@ -1,0 +1,926 @@
+{
+  "sites": [
+    {
+      "site": 74247,
+      "actor": "aster",
+      "checks": 206,
+      "gateAt": 474.9499999998967,
+      "old": "insufficient-paid-history",
+      "sharedPlans": 24,
+      "costRatio": 0.053539409415832656,
+      "earlierMotorEvents": 2,
+      "prefixHashes": {
+        "rows": {
+          "count": 1016,
+          "hash": "b51e8f3f1c99d7e17525e1d8f8cf8d57a46dc4a833a7557f7c9e9c068b67c9c2"
+        },
+        "decisions": {
+          "count": 339,
+          "hash": "e3f568b13d1d107be6ad8664e15746f3964c61398c54e96f36a3b8784c16213d"
+        },
+        "menus": {
+          "count": 273,
+          "hash": "5a705aad0cff95630c2edcb9e60c9f85494a125898711ff41e22a8d0d8e12f31"
+        },
+        "menuBodies": {
+          "count": 273,
+          "hash": "a3e5c2aa98c9d9249c6fb725c8316e70889a14ce2d7e538c3e559bfe4d3d1642"
+        },
+        "contacts": {
+          "count": 155,
+          "hash": "1d95d097d5eccc347c16a36b876ee32eabfa30f54f11b5a81cf62e74cfb4fe42"
+        },
+        "goalSnapshots": {
+          "count": 677,
+          "hash": "6de652bff4a11db855cc5040b1fb60ee587ed0dd24cc5dc722790396e0b6436b"
+        },
+        "bodySamples": {
+          "count": 94,
+          "hash": "ccd864cd077a35dae4de8812366c8c2beea3de25cfa73c2cab53d2f1f5130a26"
+        },
+        "authenticBodyFeedback": {
+          "count": 39,
+          "hash": "668f27f1de52a403b1b8be2f26ff1cdcbff0434fcdefc749443996954cf8fda0"
+        },
+        "metabolicReceipts": {
+          "count": 48,
+          "hash": "c4e54d7230f5836ec8aecf0b7dbac45ffeae203934c537340047966f2f0d30e7"
+        },
+        "digestiveTransfers": {
+          "count": 44,
+          "hash": "b51b8b7fe95ee7f6775560088985876c61705ca4a71247db8cfcc79ba7a943b2"
+        },
+        "heldHandlingFrames": {
+          "count": 3798,
+          "hash": "653d8b833f2ea82435d3a31d3d343353f51c95834beac1a33ce7b7bf0ca1d79f"
+        },
+        "frames": {
+          "count": 3798,
+          "hash": "52a4f6dfca696fe5700d35856945eed4148176b147c27808eaa868982dae8580"
+        },
+        "chainReceipts": {
+          "count": 29,
+          "hash": "37c7ea2519033c5b0442eaa547ba5223d2aad1a3515ee1cdf8beec006592cd8c"
+        },
+        "chainQueries": {
+          "count": 72,
+          "hash": "496d3466b2a657d085350a76cee43cc6edbd4577518c3d67a6e76739f1cd221d"
+        },
+        "radialLearned": {
+          "count": 79,
+          "hash": "a11e7716848c836ba1e9c374076146ff48e2ba63eeea3e8159a838b6f91ba6df"
+        },
+        "socialObserved": {
+          "count": 7,
+          "hash": "1486a524edaeb657f0086c3c3c0139b3738260d7bac917531248aa7df9367eca"
+        },
+        "accessOffers": {
+          "count": 10,
+          "hash": "d149dd25b3c6feca4cea0f8299f2d3666ea2fbb8106ab3a084a5c6b019f16038"
+        },
+        "accessDecisions": {
+          "count": 10,
+          "hash": "dec6204aed5f07c7defb857fcf8b3dde6f865bc18a92f1fe9e190ec7595d6e05"
+        },
+        "accessReceipts": {
+          "count": 10,
+          "hash": "0d8e9b6440c13a8875b9cf1cb87a97bc5c668c48b31282be02fffba4e20d6eb8"
+        },
+        "accessPayments": {
+          "count": 57,
+          "hash": "1d80af57166a8e109bf2401e76e046907e521cf82db2f507e7ae874b95f5465c"
+        },
+        "motorReceipts": {
+          "count": 57,
+          "hash": "f9a2d00d9209225346636ccda3d8830ef68cd04074b40e7c02fe9471b7483c02"
+        },
+        "motorOffers": {
+          "count": 10,
+          "hash": "8350593898630465e694365fbec3628994ae8e0755a85c69e8d552f37bd6742e"
+        },
+        "motorAccepted": {
+          "count": 57,
+          "hash": "408fc5fd8a37feb10c6a460d6ce49ca6c9ed0536d73a3db454148d946c24703c"
+        }
+      },
+      "results": [
+        {
+          "arm": "active",
+          "result": "ARRIVED",
+          "paid": 0.3833333333333333,
+          "relativeClosure": 7.993441144435508,
+          "initialReached": true,
+          "initialPaid": 0.3833333333333333,
+          "initialPropulsion": 37.37499999999753,
+          "initialClosure": 28.70992415707411,
+          "routeLength": 1,
+          "routeIndex": 1,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 116.43333333333437,
+          "postChoiceFailedKnownAccess": 46,
+          "postChoiceAllNativeFundedMovement": 130.50000000000102,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 376.1435386490047,
+              "absorbed": 113.99398087357656,
+              "water": 1763.2643226028529,
+              "metabolized": 1265.911553331593,
+              "health": 99.99243306580982,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 22
+            },
+            {
+              "actor": "mira",
+              "energy": 423.9470503073081,
+              "absorbed": 188.70891636689026,
+              "water": 1810.865216771905,
+              "metabolized": 1306.4151993882047,
+              "health": 99.9960415955132,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 36
+            }
+          ],
+          "learnedRecord": {
+            "t": 28522,
+            "actor": "aster",
+            "event": 393,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 0
+          },
+          "laterMatchingContextMentions": 18,
+          "laterMenus": 46,
+          "liveReplayChecks": 1624
+        },
+        {
+          "arm": "rank-withheld",
+          "result": "ACTION_TIMEOUT",
+          "paid": 11.983333333333508,
+          "relativeClosure": 12.518490722400088,
+          "initialReached": true,
+          "initialPaid": 0.3833333333333333,
+          "initialPropulsion": 37.37499999999753,
+          "initialClosure": 28.70992415707411,
+          "routeLength": 9,
+          "routeIndex": 1,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 116.05000000000103,
+          "postChoiceFailedKnownAccess": 46,
+          "postChoiceAllNativeFundedMovement": 130.1166666666677,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 376.7977608712289,
+              "absorbed": 113.99398087357656,
+              "water": 1766.9705910073617,
+              "metabolized": 1265.2573311093765,
+              "health": 99.99240681581088,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 22
+            },
+            {
+              "actor": "mira",
+              "energy": 423.9470503073081,
+              "absorbed": 188.70891636689026,
+              "water": 1810.865216771905,
+              "metabolized": 1306.4151993882047,
+              "health": 99.9960415955132,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 36
+            }
+          ],
+          "learnedRecord": {
+            "t": 29218,
+            "actor": "aster",
+            "event": 396,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 1
+          },
+          "laterMatchingContextMentions": 312,
+          "laterMenus": 45,
+          "liveReplayChecks": 1606
+        },
+        {
+          "arm": "memory-withheld",
+          "result": "ACTION_TIMEOUT",
+          "paid": 11.983333333333508,
+          "relativeClosure": 12.518490722400088,
+          "initialReached": true,
+          "initialPaid": 0.3833333333333333,
+          "initialPropulsion": 37.37499999999753,
+          "initialClosure": 28.70992415707411,
+          "routeLength": 9,
+          "routeIndex": 1,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 116.05000000000103,
+          "postChoiceFailedKnownAccess": 46,
+          "postChoiceAllNativeFundedMovement": 130.1166666666677,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 376.7977608712289,
+              "absorbed": 113.99398087357656,
+              "water": 1766.9705910073617,
+              "metabolized": 1265.2573311093765,
+              "health": 99.99240681581088,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 22
+            },
+            {
+              "actor": "mira",
+              "energy": 423.9470503073081,
+              "absorbed": 188.70891636689026,
+              "water": 1810.865216771905,
+              "metabolized": 1306.4151993882047,
+              "health": 99.9960415955132,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 36
+            }
+          ],
+          "learnedRecord": {
+            "t": 29218,
+            "actor": "aster",
+            "event": 396,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 1
+          },
+          "laterMatchingContextMentions": 312,
+          "laterMenus": 45,
+          "liveReplayChecks": 1607
+        }
+      ]
+    },
+    {
+      "site": 74248,
+      "actor": "mira",
+      "checks": 250,
+      "gateAt": 667.7833333330547,
+      "old": "uncertain-no-repeated-base",
+      "sharedPlans": 24,
+      "costRatio": 0.12043940172648022,
+      "earlierMotorEvents": 0,
+      "prefixHashes": {
+        "rows": {
+          "count": 1289,
+          "hash": "cbb742cf4fe18eb5f06ba40e0ec736eab4d2c736e72714d8cd56933fa0eaf1eb"
+        },
+        "decisions": {
+          "count": 430,
+          "hash": "1770117bb8eda0ccc63aa0a66fa5e4d891e5ec500a37c54c564e92ad1da52750"
+        },
+        "menus": {
+          "count": 313,
+          "hash": "4098b4cdec265e5c5059a684e9f4c296c99b1c7b2c19fc604e538f7c825583e1"
+        },
+        "menuBodies": {
+          "count": 313,
+          "hash": "4e69e2ed02395d12547dfedb2742479f0140bfd2c19b71d41ce5d4b83dc08aea"
+        },
+        "contacts": {
+          "count": 194,
+          "hash": "335c098ce5e8c20010e3c1498e08ec720b2ac03a7edea502c4af924f969b25b1"
+        },
+        "goalSnapshots": {
+          "count": 859,
+          "hash": "b4f733e29f600ff013e93542e8dd6fdbd1453f86e98742c1003d06ce570d6da8"
+        },
+        "bodySamples": {
+          "count": 132,
+          "hash": "e951aadde0b6d0bd0d5aea602f7c6c54eaf508531dcf9fb4479052dfc1daab6c"
+        },
+        "authenticBodyFeedback": {
+          "count": 121,
+          "hash": "bfff4866a9726fe3bba35ef70412e9163748363ddfef4bad5e8e203d5810966e"
+        },
+        "metabolicReceipts": {
+          "count": 81,
+          "hash": "ee014319948e0b6c854f715c470ee3829ce3e4d596b9ca2d49e1358a2a3594fe"
+        },
+        "digestiveTransfers": {
+          "count": 78,
+          "hash": "2773dc29f3a7e59f67beb3ba862160e4c0dc87aaa9d19e71d9460b229b6bce9b"
+        },
+        "heldHandlingFrames": {
+          "count": 5342,
+          "hash": "9398a470d79fe5044d4ac7ce11ffc4927870f9cb5687f5559f31e9bd7c97d622"
+        },
+        "frames": {
+          "count": 5342,
+          "hash": "56b629d92b22350a69fc40d8900e282853d06ebb1fca9ddf83f4a97662f7bfb3"
+        },
+        "chainReceipts": {
+          "count": 110,
+          "hash": "7183915fad31dcfdf042b1a1ba1e610c9593c92f6157aca83d385bd923377b00"
+        },
+        "chainQueries": {
+          "count": 79,
+          "hash": "89ce7326ee2e284f36a8ddcc9429cea82eaa66b2a5461261c3865cd36ef00355"
+        },
+        "radialLearned": {
+          "count": 93,
+          "hash": "3c0d548594c6f659e35fff8466e5a09ec607e261aea8512e1c0056b5b8c50329"
+        },
+        "socialObserved": {
+          "count": 5,
+          "hash": "3434010d75f56b96e5a0bc4efdb3c780b5f11bb77fc870233d9154404beca581"
+        },
+        "accessOffers": {
+          "count": 23,
+          "hash": "b27a61152aaf2ef150c1b77cd9293eb5a8c9997a83eceaa05b6b1fa2afe08dfb"
+        },
+        "accessDecisions": {
+          "count": 23,
+          "hash": "778a75d6e7a201317f2735017ba4497f3b35dad0aa243d8db56b6e28c9ef1f2a"
+        },
+        "accessReceipts": {
+          "count": 23,
+          "hash": "31d870de7f355b29294ec47cc740f45c4205521149bf71ae715c053de9e4211f"
+        },
+        "accessPayments": {
+          "count": 55,
+          "hash": "32b164be2a51646c0890f0a98ef981e33c928a98b78123060e8e822e80f657b6"
+        },
+        "motorReceipts": {
+          "count": 55,
+          "hash": "85c081d55423ce70ad33fff6328e56ea99e41a31da769348d04a2f498e46e829"
+        },
+        "motorOffers": {
+          "count": 23,
+          "hash": "7aa31f36161ac260d9f1a640b8d76d705fb0848217fefddf2a40f91715cc9ae0"
+        },
+        "motorAccepted": {
+          "count": 55,
+          "hash": "a0e436a71b9275e0cef6542b272af383a85869d198c874f163000033dcab15fa"
+        }
+      },
+      "results": [
+        {
+          "arm": "active",
+          "result": "ARRIVED",
+          "paid": 2.8666666666666614,
+          "relativeClosure": 3.6559305392605665,
+          "initialReached": true,
+          "initialPaid": 2.8666666666666614,
+          "initialPropulsion": 163.7374999999997,
+          "initialClosure": 107.22410854796382,
+          "routeLength": 1,
+          "routeIndex": 1,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 62.75000000000087,
+          "postChoiceFailedKnownAccess": 5,
+          "postChoiceAllNativeFundedMovement": 68.06666666666752,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 467.0395382501649,
+              "absorbed": 490.81513561054913,
+              "water": 1596.196677613503,
+              "metabolized": 1293.2089306698604,
+              "health": 99.9991160714643,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 42
+            },
+            {
+              "actor": "mira",
+              "energy": 452.7948859542217,
+              "absorbed": 402.1506807387756,
+              "water": 1772.805866893168,
+              "metabolized": 1271.4391280996192,
+              "health": 99.99876696440097,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 36
+            }
+          ],
+          "learnedRecord": {
+            "t": 40241,
+            "actor": "mira",
+            "event": 495,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 0
+          },
+          "laterMatchingContextMentions": 3,
+          "laterMenus": 6,
+          "liveReplayChecks": 908
+        },
+        {
+          "arm": "rank-withheld",
+          "result": "ROUTE_BLOCKED",
+          "paid": 1.0000000000000013,
+          "relativeClosure": 0.07731952847382217,
+          "initialReached": false,
+          "initialPaid": 1.0000000000000013,
+          "initialPropulsion": 0.13999257672894316,
+          "initialClosure": 0.024037832563777783,
+          "routeLength": 12,
+          "routeIndex": 0,
+          "firstOriginalSourceContact": {
+            "at": 692.6666666663654,
+            "event": 516,
+            "motor": "pull",
+            "code": "piece_detached",
+            "ok": true
+          },
+          "firstOriginalAcquisition": {
+            "start": 688.3166666663693,
+            "end": 692.6666666663654,
+            "source": "object:586",
+            "motor": "pull",
+            "event": 516,
+            "output": "object:744",
+            "appearance": "[\"small elongated clusters\",\"red\",\"soft\"]",
+            "paid": 4.335548201867105,
+            "originalGoal": true
+          },
+          "firstAcquisition": {
+            "start": 688.3166666663693,
+            "end": 692.6666666663654,
+            "source": "object:586",
+            "motor": "pull",
+            "event": 516,
+            "output": "object:744",
+            "appearance": "[\"small elongated clusters\",\"red\",\"soft\"]",
+            "paid": 4.335548201867105,
+            "originalGoal": true
+          },
+          "firstBodyRelief": 728.6999999996659,
+          "firstOriginalRelief": 728.6999999996659,
+          "postChoicePaidKnownAccess": 24.233333333333505,
+          "postChoiceFailedKnownAccess": 8,
+          "postChoiceAllNativeFundedMovement": 77.53333333333401,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 467.0395382501649,
+              "absorbed": 490.81513561054913,
+              "water": 1596.196677613503,
+              "metabolized": 1293.2089306698604,
+              "health": 99.9991160714643,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 42
+            },
+            {
+              "actor": "mira",
+              "energy": 462.05872250207847,
+              "absorbed": 418.2650934375321,
+              "water": 1815.1699931282435,
+              "metabolized": 1278.2897042498985,
+              "health": 99.99911250008296,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 38
+            }
+          ],
+          "learnedRecord": {
+            "t": 40127,
+            "actor": "mira",
+            "event": 493,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 0
+          },
+          "laterMatchingContextMentions": 168,
+          "laterMenus": 8,
+          "liveReplayChecks": 1016
+        },
+        {
+          "arm": "memory-withheld",
+          "result": "ROUTE_BLOCKED",
+          "paid": 1.0000000000000013,
+          "relativeClosure": 0.07731952847382217,
+          "initialReached": false,
+          "initialPaid": 1.0000000000000013,
+          "initialPropulsion": 0.13999257672894316,
+          "initialClosure": 0.024037832563777783,
+          "routeLength": 12,
+          "routeIndex": 0,
+          "firstOriginalSourceContact": {
+            "at": 692.6666666663654,
+            "event": 516,
+            "motor": "pull",
+            "code": "piece_detached",
+            "ok": true
+          },
+          "firstOriginalAcquisition": {
+            "start": 688.3166666663693,
+            "end": 692.6666666663654,
+            "source": "object:586",
+            "motor": "pull",
+            "event": 516,
+            "output": "object:744",
+            "appearance": "[\"small elongated clusters\",\"red\",\"soft\"]",
+            "paid": 4.335548201867105,
+            "originalGoal": true
+          },
+          "firstAcquisition": {
+            "start": 688.3166666663693,
+            "end": 692.6666666663654,
+            "source": "object:586",
+            "motor": "pull",
+            "event": 516,
+            "output": "object:744",
+            "appearance": "[\"small elongated clusters\",\"red\",\"soft\"]",
+            "paid": 4.335548201867105,
+            "originalGoal": true
+          },
+          "firstBodyRelief": 728.6999999996659,
+          "firstOriginalRelief": 728.6999999996659,
+          "postChoicePaidKnownAccess": 24.233333333333505,
+          "postChoiceFailedKnownAccess": 8,
+          "postChoiceAllNativeFundedMovement": 77.53333333333401,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 467.0395382501649,
+              "absorbed": 490.81513561054913,
+              "water": 1596.196677613503,
+              "metabolized": 1293.2089306698604,
+              "health": 99.9991160714643,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 42
+            },
+            {
+              "actor": "mira",
+              "energy": 462.05872250207847,
+              "absorbed": 418.2650934375321,
+              "water": 1815.1699931282435,
+              "metabolized": 1278.2897042498985,
+              "health": 99.99911250008296,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 38
+            }
+          ],
+          "learnedRecord": {
+            "t": 40127,
+            "actor": "mira",
+            "event": 493,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 0
+          },
+          "laterMatchingContextMentions": 168,
+          "laterMenus": 8,
+          "liveReplayChecks": 1017
+        }
+      ]
+    },
+    {
+      "site": 74251,
+      "actor": "mira",
+      "checks": 206,
+      "gateAt": 661.4499999997271,
+      "old": "recent-net-progress",
+      "sharedPlans": 24,
+      "costRatio": 0.03298338729585828,
+      "earlierMotorEvents": 5,
+      "prefixHashes": {
+        "rows": {
+          "count": 1196,
+          "hash": "6ba65efb528099ae7d3a1afd9f135e308240195d6f62ee72bad8e3c3fb66a605"
+        },
+        "decisions": {
+          "count": 399,
+          "hash": "6ff8e00b23fc405f174ef3a7d17bd19594d8a8076dcebc6a08bd2986a47eec81"
+        },
+        "menus": {
+          "count": 313,
+          "hash": "5862ef217d8ce0409ca41e075b6f52afcd789290c9a921f208c37a3c7aebde59"
+        },
+        "menuBodies": {
+          "count": 313,
+          "hash": "e88a947597baed3485a99b461fe331220ef6c29f7afbbb215009bcf633b721ff"
+        },
+        "contacts": {
+          "count": 193,
+          "hash": "f33ce113fc9ae19f61566090f9acee988390ef0014811e4b718953e3ecb503eb"
+        },
+        "goalSnapshots": {
+          "count": 797,
+          "hash": "a330ee98fd1158abfbe49fe19062738fe4bc7689b4b9d2bbc21c3c23a3648cde"
+        },
+        "bodySamples": {
+          "count": 132,
+          "hash": "9d15bb37ec71926c135ede68c56efc74eb064bb552fe89103fddd556ff83ca72"
+        },
+        "authenticBodyFeedback": {
+          "count": 97,
+          "hash": "896f55c5ddf28fdf9382c5631ca55c378feb8acb2e282902a1e23c22485a4ab0"
+        },
+        "metabolicReceipts": {
+          "count": 67,
+          "hash": "c8af43728774f1d27a5d1e1e733c3efb949b529e4eeb67d5aa25b5e99e439766"
+        },
+        "digestiveTransfers": {
+          "count": 63,
+          "hash": "a0c529cf063ccc8a5363d5f504b5b17d202e14d7a28589a024eb35617d458c43"
+        },
+        "heldHandlingFrames": {
+          "count": 5290,
+          "hash": "d73b980304fbdd565f7af5686ad4344341def91c6be4438ad6337be8b38f3f1a"
+        },
+        "frames": {
+          "count": 5290,
+          "hash": "d5e3387f89475ceda160fdf99d10a74fe5bc35b8282d624f6c37705d65281d76"
+        },
+        "chainReceipts": {
+          "count": 65,
+          "hash": "f55f569df65f38e4e25e0be3b7d3b39c009404d79f6fabddd68f0c6e04f632fe"
+        },
+        "chainQueries": {
+          "count": 76,
+          "hash": "1c8a787c38c24b6cde9d86bfd3239d4ecd050dd66dad5398fb40c54c13ef2673"
+        },
+        "radialLearned": {
+          "count": 91,
+          "hash": "b6183215ea87309d3a0e81e90c1b1618916983cbad193a4a70cef167a19b59d8"
+        },
+        "socialObserved": {
+          "count": 4,
+          "hash": "14a0fa46da1b8c4d3adc2d01fd6ac75e1d651629bc856f802f2c4604b60f1c81"
+        },
+        "accessOffers": {
+          "count": 12,
+          "hash": "f2c1f3302f3f1e066cb38955ccf42417f897534364ae2151c254bbf020618530"
+        },
+        "accessDecisions": {
+          "count": 12,
+          "hash": "f35d144578e01b0218936d7450daeaa795cae9cf66cded4ad0264c9f1ec51131"
+        },
+        "accessReceipts": {
+          "count": 12,
+          "hash": "f39fdedb3899817b03c4bf12b10c66a6b9edaaf571e1f2030517a434fb353296"
+        },
+        "accessPayments": {
+          "count": 72,
+          "hash": "1712561e310bc3dc0aef75e1ec6ec33a3c6049653a003ac1517960f7436afd69"
+        },
+        "motorReceipts": {
+          "count": 72,
+          "hash": "be65a2455e910b52d722ac96f7d3d833968349526b2f7d2a6b4005e2604b477f"
+        },
+        "motorOffers": {
+          "count": 12,
+          "hash": "038934a8e12fa41386959f69783d310a02effd75c852e619a2fbd23065138837"
+        },
+        "motorAccepted": {
+          "count": 72,
+          "hash": "3a4c613fb8e195ad2585c4935df390de9ae905456b51231cecb6e872952284dd"
+        }
+      },
+      "results": [
+        {
+          "arm": "active",
+          "result": "ARRIVED",
+          "paid": 0.44999999999999996,
+          "relativeClosure": 22.131981145543932,
+          "initialReached": true,
+          "initialPaid": 0.44999999999999996,
+          "initialPropulsion": 43.87500000000001,
+          "initialClosure": 32.940934154968936,
+          "routeLength": 1,
+          "routeIndex": 1,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 98.3833333333345,
+          "postChoiceFailedKnownAccess": 8,
+          "postChoiceAllNativeFundedMovement": 98.46666666666783,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 504.31239844496105,
+              "absorbed": 348.0124535575403,
+              "water": 1705.36288062735,
+              "metabolized": 1262.821166213519,
+              "health": 100,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 44
+            },
+            {
+              "actor": "mira",
+              "energy": 498.5769040748061,
+              "absorbed": 379.98734548479365,
+              "water": 1802.2366385802745,
+              "metabolized": 1274.8782191717555,
+              "health": 100,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 33
+            }
+          ],
+          "learnedRecord": {
+            "t": 39716,
+            "actor": "mira",
+            "event": 528,
+            "reason": "received",
+            "retained": 1,
+            "unresolved": 0
+          },
+          "laterMatchingContextMentions": 4,
+          "laterMenus": 9,
+          "liveReplayChecks": 778
+        },
+        {
+          "arm": "rank-withheld",
+          "result": "ACTION_TIMEOUT",
+          "paid": 11.883333333333503,
+          "relativeClosure": 286.9605483393311,
+          "initialReached": true,
+          "initialPaid": 0.44999999999999996,
+          "initialPropulsion": 43.87500000000001,
+          "initialClosure": 32.940934154968936,
+          "routeLength": 15,
+          "routeIndex": 7,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 97.86666666666783,
+          "postChoiceFailedKnownAccess": 8,
+          "postChoiceAllNativeFundedMovement": 97.95000000000117,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 504.31239844496105,
+              "absorbed": 348.0124535575403,
+              "water": 1705.36288062735,
+              "metabolized": 1262.821166213519,
+              "health": 100,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 44
+            },
+            {
+              "actor": "mira",
+              "energy": 499.1693485192474,
+              "absorbed": 379.98734548479365,
+              "water": 1799.4563025464315,
+              "metabolized": 1273.5057747273065,
+              "health": 100,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 33
+            }
+          ],
+          "learnedRecord": {
+            "t": 40408,
+            "actor": "mira",
+            "event": 528,
+            "reason": "received",
+            "retained": 7,
+            "unresolved": 1
+          },
+          "laterMatchingContextMentions": 168,
+          "laterMenus": 8,
+          "liveReplayChecks": 760
+        },
+        {
+          "arm": "memory-withheld",
+          "result": "ACTION_TIMEOUT",
+          "paid": 11.883333333333503,
+          "relativeClosure": 286.9605483393311,
+          "initialReached": true,
+          "initialPaid": 0.44999999999999996,
+          "initialPropulsion": 43.87500000000001,
+          "initialClosure": 32.940934154968936,
+          "routeLength": 15,
+          "routeIndex": 7,
+          "firstOriginalSourceContact": null,
+          "firstOriginalAcquisition": null,
+          "firstAcquisition": null,
+          "firstBodyRelief": null,
+          "firstOriginalRelief": null,
+          "postChoicePaidKnownAccess": 97.86666666666783,
+          "postChoiceFailedKnownAccess": 8,
+          "postChoiceAllNativeFundedMovement": 97.95000000000117,
+          "actors": [
+            {
+              "actor": "aster",
+              "energy": 504.31239844496105,
+              "absorbed": 348.0124535575403,
+              "water": 1705.36288062735,
+              "metabolized": 1262.821166213519,
+              "health": 100,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 44
+            },
+            {
+              "actor": "mira",
+              "energy": 499.1693485192474,
+              "absorbed": 379.98734548479365,
+              "water": 1799.4563025464315,
+              "metabolized": 1273.5057747273065,
+              "health": 100,
+              "bodySamples": 90,
+              "depleted": 0,
+              "urgent": 0,
+              "swallowed": 33
+            }
+          ],
+          "learnedRecord": {
+            "t": 40408,
+            "actor": "mira",
+            "event": 528,
+            "reason": "received",
+            "retained": 7,
+            "unresolved": 1
+          },
+          "laterMatchingContextMentions": 168,
+          "laterMenus": 8,
+          "liveReplayChecks": 761
+        }
+      ]
+    }
+  ],
+  "causalChecks": 662,
+  "liveChecks": 10077,
+  "controlsExactFields": 120,
+  "controlsChecks": 744,
+  "nullActive": {
+    "checks": 131,
+    "fields": 123,
+    "site": 74256,
+    "authority": false
+  },
+  "reuse": {
+    "checks": 100,
+    "firstLead": 11.666666666656056,
+    "choices": {
+      "active": [
+        667.7833333330547,
+        671.3499999997181,
+        674.8833333330482
+      ],
+      "rank-withheld": [
+        679.4499999997107,
+        791.6666666662753,
+        807.2166666662612,
+        822.766666666247,
+        824.3333333329123,
+        827.2999999995762,
+        830.2499999995736
+      ],
+      "memory-withheld": [
+        679.4499999997107,
+        791.6666666662753,
+        807.2166666662612,
+        822.766666666247,
+        824.3333333329123,
+        827.2999999995762,
+        830.2499999995736
+      ]
+    }
+  }
+}

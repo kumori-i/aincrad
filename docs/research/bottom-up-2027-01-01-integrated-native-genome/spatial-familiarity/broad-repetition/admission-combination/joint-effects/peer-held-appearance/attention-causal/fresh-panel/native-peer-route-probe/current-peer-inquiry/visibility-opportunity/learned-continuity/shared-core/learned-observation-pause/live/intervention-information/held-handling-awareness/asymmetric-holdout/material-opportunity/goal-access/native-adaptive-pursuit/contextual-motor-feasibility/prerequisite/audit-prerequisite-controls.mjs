@@ -1,0 +1,6 @@
+import a from 'node:assert/strict';import {readFileSync,writeFileSync} from 'node:fs';import {createHash} from 'node:crypto';
+const [rank,memory,shadow]=process.argv.slice(3).map(f=>JSON.parse(readFileSync(f))),hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');let checks=0;const eq=(x,y,k)=>{a.deepEqual(x,y,k);checks++};
+eq(rank.motorArm,'rank-withheld');eq(memory.motorArm,'memory-withheld');eq(shadow.accessArm,'shadow');eq(rank.site,shadow.site);eq(memory.site,shadow.site);eq(rank.proofDiagnostics.length,0);eq(memory.proofDiagnostics.length,0);eq(shadow.proofDiagnostics.length,0);
+const normalize=(v,k,d)=>{const x=structuredClone(v);if(k==='final')for(const n of x)delete n.discovery.changeMemory.worldId;if(['accessOffers','accessDecisions','accessSubstitutions'].includes(k))for(const r of x){delete r.motorChoice;delete r.motorProspective;delete r.motorWithheld;}return x;};
+const hashes={};for(const k of Object.keys(shadow)){const v=normalize(shadow[k],k,shadow);for(const c of [rank,memory])eq(normalize(c[k],k,c),v,'native control parity '+k);hashes[k]=hash(v);}
+const out={checks,fields:Object.keys(hashes).length,site:rank.site.ecologySeed,hashes};writeFileSync(process.argv[2],JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify({checks,fields:out.fields,site:out.site}));
