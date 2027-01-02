@@ -1,0 +1,505 @@
+{
+  "presets": [
+    {
+      "seed": 74269,
+      "band": "mosaic-rich-observed-detail-variety",
+      "low": 0.75,
+      "high": 1
+    },
+    {
+      "seed": 74270,
+      "band": "mosaic-moderate-observed-detail-variety",
+      "low": 0.35,
+      "high": 0.75
+    }
+  ],
+  "excludedStarts": 46,
+  "summaries": [
+    {
+      "seed": 74269,
+      "band": "mosaic-rich-observed-detail-variety",
+      "candidates": 4024,
+      "lowPlantCount": 13,
+      "highPlantCount": 15,
+      "densityQualified": 1472,
+      "diversityQualified": 340,
+      "maxVisible": 6,
+      "maxNear": 4,
+      "minimumVisibleFruitFamilies": 3,
+      "minimumNearFruitFamilies": 1,
+      "selected": {
+        "families": [
+          "b6",
+          "a5",
+          "b5",
+          "a1",
+          "b1",
+          "a7"
+        ],
+        "mFamilies": [
+          "b6",
+          "a5",
+          "b5",
+          "a1",
+          "b1",
+          "a7"
+        ],
+        "aFamilies": [
+          "b5",
+          "a7"
+        ],
+        "nearFamilies": [
+          "a7"
+        ],
+        "mNear": [
+          "object:800"
+        ],
+        "aNear": [
+          "object:800"
+        ],
+        "miraExclusive": [
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"tiny elongated clusters cream yellow growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"long oval striped red and yellow growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"slightly flattened round golden yellow growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]"
+        ],
+        "asterExclusive": [],
+        "miraForms": [
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"tiny elongated clusters cream yellow growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"long oval striped red and yellow growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"slightly flattened round golden yellow growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]"
+        ],
+        "asterForms": [
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]"
+        ],
+        "mira": {
+          "x": -4680,
+          "y": 3880
+        },
+        "aster": {
+          "x": -4600,
+          "y": 3800
+        },
+        "ecologySeed": 74269,
+        "ecologyDigest": "008776b50fee6f0bfe5c0cdd8724084aba40de83f8e4b7c22508fcd7ce12e7b2",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:-59:48",
+            "x": -4720,
+            "y": 3840,
+            "distance": 56.568542494923804
+          },
+          "aster": {
+            "id": "ozark-water:-58:47",
+            "x": -4640,
+            "y": 3760,
+            "distance": 56.568542494923804
+          }
+        },
+        "unionPlantCount": 14,
+        "sharedSources": 9,
+        "sharedForms": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+        ],
+        "sharedVisibleWater": [
+          "ozark-water:-56:45",
+          "ozark-water:-57:46",
+          "ozark-water:-58:47",
+          "ozark-water:-59:48",
+          "ozark-water:-60:49",
+          "ozark-water:-61:50"
+        ],
+        "forms": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"long oval striped red and yellow growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"slightly flattened round golden yellow growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"tiny elongated clusters cream yellow growths\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+        ],
+        "hash": "1387fd5ab08a9b5610eac52ee3809dc218f50e82a2753425c583ea43afb8e5f2",
+        "band": "mosaic-rich-observed-detail-variety",
+        "seed": 88987,
+        "communication": 1887,
+        "initialMobileObservation": {
+          "aster": 2,
+          "mira": 2,
+          "shared": 2,
+          "forms": [
+            "[\"small furry body with long ears\",\"fur\"]"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 74270,
+      "band": "mosaic-moderate-observed-detail-variety",
+      "candidates": 3382,
+      "lowPlantCount": 12,
+      "highPlantCount": 13,
+      "densityQualified": 1722,
+      "diversityQualified": 354,
+      "maxVisible": 6,
+      "maxNear": 4,
+      "minimumVisibleFruitFamilies": 3,
+      "minimumNearFruitFamilies": 1,
+      "selected": {
+        "families": [
+          "b1",
+          "a3",
+          "b4",
+          "a4",
+          "b5",
+          "a6"
+        ],
+        "mFamilies": [
+          "b1",
+          "a3",
+          "b4",
+          "a4",
+          "b5",
+          "a6"
+        ],
+        "aFamilies": [
+          "b1",
+          "b4",
+          "a6"
+        ],
+        "nearFamilies": [
+          "b1"
+        ],
+        "mNear": [
+          "object:510"
+        ],
+        "aNear": [
+          "object:510"
+        ],
+        "miraExclusive": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"ribbed round pale green growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small pear-shaped light russet growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]"
+        ],
+        "asterExclusive": [],
+        "miraForms": [
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"ribbed round pale green growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small pear-shaped light russet growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]"
+        ],
+        "asterForms": [
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]"
+        ],
+        "mira": {
+          "x": 3240,
+          "y": -480
+        },
+        "aster": {
+          "x": 3240,
+          "y": -400
+        },
+        "ecologySeed": 74270,
+        "ecologyDigest": "3b7afdb608e0d51a42af193b08d4582c39d8fb34a971625083e442d3533e3c06",
+        "initialVisibleWater": {
+          "mira": {
+            "id": "ozark-water:40:-5",
+            "x": 3200,
+            "y": -400,
+            "distance": 89.44271909999159
+          },
+          "aster": {
+            "id": "ozark-water:40:-5",
+            "x": 3200,
+            "y": -400,
+            "distance": 40
+          }
+        },
+        "unionPlantCount": 12,
+        "sharedSources": 9,
+        "sharedForms": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+        ],
+        "sharedVisibleWater": [
+          "ozark-water:36:-4",
+          "ozark-water:37:-5",
+          "ozark-water:38:-5",
+          "ozark-water:39:-5",
+          "ozark-water:40:-5",
+          "ozark-water:41:-5",
+          "ozark-water:42:-5",
+          "ozark-water:43:-6",
+          "ozark-water:44:-7"
+        ],
+        "forms": [
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"ribbed round pale green growths\"]",
+          "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small pear-shaped light russet growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+          "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+          "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+        ],
+        "hash": "01c1102fbcd79a492b3348cbaadb964e93cc5f2236c5a02eb92b10d03e8f904f",
+        "band": "mosaic-moderate-observed-detail-variety",
+        "seed": 88988,
+        "communication": 1888,
+        "initialMobileObservation": {
+          "aster": 2,
+          "mira": 2,
+          "shared": 2,
+          "forms": [
+            "[\"small furry body with long ears\",\"fur\"]"
+          ]
+        }
+      }
+    }
+  ],
+  "panel": [
+    {
+      "families": [
+        "b6",
+        "a5",
+        "b5",
+        "a1",
+        "b1",
+        "a7"
+      ],
+      "mFamilies": [
+        "b6",
+        "a5",
+        "b5",
+        "a1",
+        "b1",
+        "a7"
+      ],
+      "aFamilies": [
+        "b5",
+        "a7"
+      ],
+      "nearFamilies": [
+        "a7"
+      ],
+      "mNear": [
+        "object:800"
+      ],
+      "aNear": [
+        "object:800"
+      ],
+      "miraExclusive": [
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"tiny elongated clusters cream yellow growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"long oval striped red and yellow growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"slightly flattened round golden yellow growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]"
+      ],
+      "asterExclusive": [],
+      "miraForms": [
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"tiny elongated clusters cream yellow growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"long oval striped red and yellow growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"slightly flattened round golden yellow growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]"
+      ],
+      "asterForms": [
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]"
+      ],
+      "mira": {
+        "x": -4680,
+        "y": 3880
+      },
+      "aster": {
+        "x": -4600,
+        "y": 3800
+      },
+      "ecologySeed": 74269,
+      "ecologyDigest": "008776b50fee6f0bfe5c0cdd8724084aba40de83f8e4b7c22508fcd7ce12e7b2",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:-59:48",
+          "x": -4720,
+          "y": 3840,
+          "distance": 56.568542494923804
+        },
+        "aster": {
+          "id": "ozark-water:-58:47",
+          "x": -4640,
+          "y": 3760,
+          "distance": 56.568542494923804
+        }
+      },
+      "unionPlantCount": 14,
+      "sharedSources": 9,
+      "sharedForms": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+      ],
+      "sharedVisibleWater": [
+        "ozark-water:-56:45",
+        "ozark-water:-57:46",
+        "ozark-water:-58:47",
+        "ozark-water:-59:48",
+        "ozark-water:-60:49",
+        "ozark-water:-61:50"
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"long oval striped red and yellow growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"slightly flattened round golden yellow growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small round cream with pink flecks growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"tiny elongated clusters cream yellow growths\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+      ],
+      "hash": "1387fd5ab08a9b5610eac52ee3809dc218f50e82a2753425c583ea43afb8e5f2",
+      "band": "mosaic-rich-observed-detail-variety",
+      "seed": 88987,
+      "communication": 1887,
+      "initialMobileObservation": {
+        "aster": 2,
+        "mira": 2,
+        "shared": 2,
+        "forms": [
+          "[\"small furry body with long ears\",\"fur\"]"
+        ]
+      }
+    },
+    {
+      "families": [
+        "b1",
+        "a3",
+        "b4",
+        "a4",
+        "b5",
+        "a6"
+      ],
+      "mFamilies": [
+        "b1",
+        "a3",
+        "b4",
+        "a4",
+        "b5",
+        "a6"
+      ],
+      "aFamilies": [
+        "b1",
+        "b4",
+        "a6"
+      ],
+      "nearFamilies": [
+        "b1"
+      ],
+      "mNear": [
+        "object:510"
+      ],
+      "aNear": [
+        "object:510"
+      ],
+      "miraExclusive": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"ribbed round pale green growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small pear-shaped light russet growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]"
+      ],
+      "asterExclusive": [],
+      "miraForms": [
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"ribbed round pale green growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small pear-shaped light russet growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]"
+      ],
+      "asterForms": [
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]"
+      ],
+      "mira": {
+        "x": 3240,
+        "y": -480
+      },
+      "aster": {
+        "x": 3240,
+        "y": -400
+      },
+      "ecologySeed": 74270,
+      "ecologyDigest": "3b7afdb608e0d51a42af193b08d4582c39d8fb34a971625083e442d3533e3c06",
+      "initialVisibleWater": {
+        "mira": {
+          "id": "ozark-water:40:-5",
+          "x": 3200,
+          "y": -400,
+          "distance": 89.44271909999159
+        },
+        "aster": {
+          "id": "ozark-water:40:-5",
+          "x": 3200,
+          "y": -400,
+          "distance": 40
+        }
+      },
+      "unionPlantCount": 12,
+      "sharedSources": 9,
+      "sharedForms": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+      ],
+      "sharedVisibleWater": [
+        "ozark-water:36:-4",
+        "ozark-water:37:-5",
+        "ozark-water:38:-5",
+        "ozark-water:39:-5",
+        "ozark-water:40:-5",
+        "ozark-water:41:-5",
+        "ozark-water:42:-5",
+        "ozark-water:43:-6",
+        "ozark-water:44:-7"
+      ],
+      "forms": [
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"flattened lobed round dull olive green growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"ribbed round pale green growths\"]",
+        "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\",\"small pear-shaped light russet growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"large irregular clusters pale amber growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small elongated clusters red growths\"]",
+        "[\"low tangled stems\",\"green and purple\",\"prickly stems\",\"small paired ovals dark violet growths\"]",
+        "[\"tuft of narrow blades\",\"green\",\"fibrous\",\"dense blades\"]"
+      ],
+      "hash": "01c1102fbcd79a492b3348cbaadb964e93cc5f2236c5a02eb92b10d03e8f904f",
+      "band": "mosaic-moderate-observed-detail-variety",
+      "seed": 88988,
+      "communication": 1888,
+      "initialMobileObservation": {
+        "aster": 2,
+        "mira": 2,
+        "shared": 2,
+        "forms": [
+          "[\"small furry body with long ears\",\"fur\"]"
+        ]
+      }
+    }
+  ]
+}

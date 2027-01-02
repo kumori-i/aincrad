@@ -1,3 +1,4 @@
+import {SOCIAL_ACCESS_RULES,SOCIAL_ACCESS_ALTERNATIVE_RULES} from '../experimental.mjs';
 import {PEER_RESOURCE_JUDGMENT_RULES,RESOURCE_EXPERT_ARBITRATION_RULES,TENTATIVE_RESOURCE_ALTERNATIVE_RULES} from '../experimental.mjs';
 import {OBSERVED_OUTPUT_INQUIRY_RULES} from '../experimental.mjs';
 import {OBSERVED_SOURCE_OUTPUT_RULES,EPISTEMIC_RULES} from '../experimental.mjs';
@@ -27,6 +28,9 @@ for(const m of g.modules){
  if(m.entry){assert(paths(m.entry));const e=await import(new URL('../../'+m.entry,import.meta.url));assert.equal(typeof e[m.factory],'function');}
 }
 const byId=id=>g.modules.find(m=>m.id===id);
+assert.deepEqual(byId('own-social-access-expectation').parameters,SOCIAL_ACCESS_RULES);
+assert.deepEqual(byId('own-social-access-expectation').alternativeParameters,SOCIAL_ACCESS_ALTERNATIVE_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-social-access-expectation').alternativeEntrypoint],'function');
 assert.deepEqual(byId('firsthand-experience').parameters,EXPERIENCE_RULES);
 assert.deepEqual(byId('private-peer-resource-judgment').parameters,PEER_RESOURCE_JUDGMENT_RULES);
 assert.deepEqual(byId('private-peer-resource-judgment').alternativeParameters,TENTATIVE_RESOURCE_ALTERNATIVE_RULES);

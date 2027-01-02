@@ -1,0 +1,43 @@
+✔ v2 has distinct once-only identity and unchanged v1 physical and evidence contract (57.074065ms)
+✔ workflow is create-only, exact v2 ref and attempt one, with bounded evidence (3.572083ms)
+✔ activation validates only the distinct reviewed v2 receipt and create event (3.111321ms)
+✔ history guard accepts only the indexed current run and rejects failed or deleted predecessors (4.707786ms)
+{"receiptRef":"refs/heads/experiments/character-gate-diagnostic-v2-receipt","receiptCommit":"cccccccccccccccccccccccccccccccccccccccc","receiptSha256":"f57b15383a3282ad85d4f9603245f59c22241a0d586e8ca0a06f014bc5e2f59b","bytes":28}
+✔ receipt helper fetches only the distinct single-file v2 data ref (15.045873ms)
+{"status":"prepared-only","output":"/tmp/aincrad-diagnostic-v2-prepare-e9QkVS/prepared-7wummr","hashes":{"sourceManifestSha256":"286e50eb0662a5eeeb434cdf7a69fac355afd0d6e6ca2982c5e009e3f1762af4","protocolSha256":"1d40860f1aa14d0cca652c1b239192a77c4ab854ee9bde4a56b86d964eb7e271","runnerSha256":"696fe53e8f05e0b7c821b1a83cd5432be02fbb664f1098ec50458becbd455820","generatedRunnerSha256":"7ba947c616def5fe81e910fd5460a9e89202bed0f80502f255657e03ce8c666e","runtimeFingerprint":"4f81fbd91dc7d83eebcb05f35fc93259dbc0daabf261a12c84199543ecc8867f","rendererManifestSha256":"d6134d70144d70f1297b26b9e37120db6779e95613521fabc4633ad3d54d31cd","receiptSha256":null},"nativeExecutionPerformed":false,"activationBound":false,"sourceDirty":false}
+✔ source-only preparation makes an unapproved hashed candidate and parseable observer (2743.139158ms)
+✔ observer projection carries first-failed peer and reply gates with bounded omission (12.248219ms)
+✔ motor v3 runner is a separate inert source and exact approved-create gate (10.46815ms)
+✔ motor v3 activation requires exact separate receipt, source hashes and host (9.695335ms)
+✔ motor v3 external receipt is bounded and terminal causes preserve first observation (9.786961ms)
+{"status":"prepared-only","output":"/tmp/aincrad-motor-v3-prepare-test-TXmOjU/prepared-CzYCKn","hashes":{"sourceManifestSha256":"286e50eb0662a5eeeb434cdf7a69fac355afd0d6e6ca2982c5e009e3f1762af4","protocolSha256":"8d0eecf8638dd4c4df1b58145037fbc479e3abb7de2ef82dff39f762b0ab6a05","runnerSha256":"6895bce38423abdd06b86cdbdc358c7f810da947b714bb5c854edf4372e60061","generatedRunnerSha256":"531e002ea3b8a1b66c0ed8d41463bc66bd19f608555624a8896959ff3924f68d","runtimeFingerprint":"4f81fbd91dc7d83eebcb05f35fc93259dbc0daabf261a12c84199543ecc8867f","rendererManifestSha256":"d6134d70144d70f1297b26b9e37120db6779e95613521fabc4633ad3d54d31cd","receiptSha256":null},"nativeExecutionPerformed":false,"activationBound":false,"sourceDirty":false}
+✔ motor v3 prepare-only produces a bounded unapproved candidate without native launch (2670.851438ms)
+✔ motor v4 runner is a separate inert source and exact approved-create gate (5.801305ms)
+✔ motor v4 activation requires exact separate receipt, source hashes and host (5.282527ms)
+✔ motor v4 external receipt is bounded and terminal causes preserve first observation (9.567335ms)
+✔ motor v4 approved execution stays inert without an external reviewed receipt (3243.583768ms)
+{"status":"prepared-only","output":"/tmp/aincrad-motor-v4-prepare-test-VmwqYK/prepared-GE25T1","hashes":{"sourceManifestSha256":"286e50eb0662a5eeeb434cdf7a69fac355afd0d6e6ca2982c5e009e3f1762af4","protocolSha256":"44060ad175d42fca3ec52930f9a991b56e5f2a384cb56dbabe683e6ad9fa2765","runnerSha256":"98631dabf5d30e2fd7bca9794bee63c5c565c9094779bb3d8f28a90a3bc546ef","generatedRunnerSha256":"fca04846a03c29e2610f9897b1240bd2bfd0dd9e6bd9bf27a2698928b43324b3","runtimeFingerprint":"4f81fbd91dc7d83eebcb05f35fc93259dbc0daabf261a12c84199543ecc8867f","rendererManifestSha256":"d6134d70144d70f1297b26b9e37120db6779e95613521fabc4633ad3d54d31cd","receiptSha256":null},"nativeExecutionPerformed":false,"activationBound":false,"sourceDirty":false}
+✔ motor v4 prepare-only produces a bounded unapproved candidate without native launch (2138.773373ms)
+✔ activation requires exact external receipt, one create event, clean source, approved hashes and host (14.039112ms)
+✔ external receipt is an absolute bounded regular file (42.450073ms)
+✔ missing reviewed receipt blocks execute mode before output directory or native build (2270.574075ms)
+{"status":"prepared-only","output":"/tmp/aincrad-pilot-prepare-test-tyst9G/prepared-Sna3tv","hashes":{"sourceManifestSha256":"286e50eb0662a5eeeb434cdf7a69fac355afd0d6e6ca2982c5e009e3f1762af4","protocolSha256":"3d7c88647e5d61ca79763fac24bcf3dda12a5b83639ee2d91e444cf7bdbdc701","runnerSha256":"1baa19fab991d065c6e27873e3aafaf4c40f372043b679f7bea76953cc703a7c","generatedRunnerSha256":"0915deb238b73802d68ef32807b092db0f2b615e670ccabdb205d1f6b44384a7","runtimeFingerprint":"4f81fbd91dc7d83eebcb05f35fc93259dbc0daabf261a12c84199543ecc8867f","rendererManifestSha256":"d6134d70144d70f1297b26b9e37120db6779e95613521fabc4633ad3d54d31cd","receiptSha256":null},"nativeExecutionPerformed":false,"activationBound":false,"sourceDirty":false}
+✔ default preparation creates only review artifacts, hashes tracked source, and never executes native (2866.601374ms)
+✔ generated observer parses as CJS and contains ordinary read/start/pause only (3.12497ms)
+✔ bounded IPC helper reports closed, synchronous and callback failures without retry (0.446732ms)
+✔ terminal cause preserves witnessed load and renderer failures ahead of generic faults (0.396988ms)
+✔ serialized observer reaches target through clock polling and closes after one pause (7.688932ms)
+✔ clock-to-projection frame advance cannot shorten detailed sample spacing (3.609678ms)
+✔ first threshold in a detailed projection pauses before another clock read (2.662906ms)
+✔ wall stop before readiness never starts the world and still emits terminal evidence (2.839758ms)
+✔ renderer failure and unexpected pause remain explicit noncompletion (4.391376ms)
+✔ prelaunch fresh guard failure stays a no-world-start terminal blocker (1.624797ms)
+✔ pre-ready load and renderer failures close with bounded terminal evidence (3.158209ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5671.989857

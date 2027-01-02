@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';import {forecastHierarchicalAccess as f} from './hierarchical-access.mjs';
+const s={actor:'a',session:'s',epoch:1,scene:'v'},r=(id,event,motor,kind,refused=true)=>({...s,target:id,event,motor,context:{kind},start:event*3,end:event*3+1,refused,paid:refused?0:1}),q={...s,target:'new',motor:'grasp',start:100,context:{kind:'peer-contact'}};
+const xs=[r('a',1,'grasp','peer-contact'),r('b',2,'pull','peer-contact'),r('c',3,'strike','peer-contact')];
+let z=f(s,q,xs);a.equal(z.candidate,'relation');a.equal(z.probability,.8);a.equal(z.calibrated,false);
+a.deepEqual(f(s,{...q,refused:false},xs),z);
+a.equal(f(s,{...q,target:'a'},xs).candidate,null);
+a.equal(f(s,{...q,context:{kind:'unresolved'}},xs).candidate,null);
+a.equal(f(s,{...q,context:{kind:'scene-visible'}},xs).candidate,null);
+a.equal(f(s,{...q,start:5},xs).candidate,null);
+a.equal(f(s,q,xs.map(x=>({...x,actor:'b'}))).candidate,null);
+const sameMotor=[r('d',4,'grasp','recent-peer-contact'),r('e',5,'grasp','recent-peer-contact')];
+a.equal(f(s,q,[xs[0],...sameMotor]).candidate,'motorFamily');
+const well=[...xs,r('d',4,'grasp','peer-contact'),r('e',5,'grasp','peer-contact')];a.equal(f(s,q,well).candidate,'motorRelation');
+const mixed=[r('a',1,'grasp','recent-peer-contact'),r('b',2,'pull','recent-peer-contact'),r('c',3,'strike','peer-contact')];a.equal(f(s,q,mixed).candidate,'family');
+const validation=['v1','v2'].map((target,i)=>({...s,target,event:i+15,end:30+i,refused:true,old:.1,probability:.8,candidate:'relation',context:{kind:'peer-contact'}}));
+a.equal(f(s,q,xs,validation).calibrated,true);a.equal(f(s,q,xs,validation.map(x=>({...x,refused:false}))).calibrated,false);
+console.log('13 scoped hierarchical social access, cross-motor, recency, abstention, and own reliability checks passed');

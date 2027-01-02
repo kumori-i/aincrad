@@ -38,7 +38,9 @@ const receiptKeys=['activationRef','approved','commit','generatedRunnerSha256','
  * never becomes an execution source. */
 export async function characterPilotSourceManifest(root=ROOT){
   const identity=nativeSourceIdentity(root);
-  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer'}).toString('utf8');
+  // Complete tracked inventory can exceed Node's 1 MiB default as research grows.
+  // Keep a finite bound; a failure still aborts rather than truncating inventory.
+  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8');
   const names=git('ls-tree','-r','-z','--name-only',identity.commit).split('\0').filter(Boolean);
   const current=git('ls-files','-z').split('\0').filter(Boolean);
   assert.deepEqual(current,names,'Tracked source inventory differs from HEAD');

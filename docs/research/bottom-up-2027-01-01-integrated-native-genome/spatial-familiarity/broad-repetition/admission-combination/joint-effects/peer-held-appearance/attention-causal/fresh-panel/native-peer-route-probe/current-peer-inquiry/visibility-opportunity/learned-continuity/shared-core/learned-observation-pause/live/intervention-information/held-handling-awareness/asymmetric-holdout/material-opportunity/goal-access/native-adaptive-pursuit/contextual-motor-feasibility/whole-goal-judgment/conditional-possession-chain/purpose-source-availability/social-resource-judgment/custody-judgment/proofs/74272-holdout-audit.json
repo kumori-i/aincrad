@@ -1,0 +1,35 @@
+{
+  "seed": 74272,
+  "rawSha256": "e524e86d1a156a850c11bb2a2d39faa98afab3cde0e344226c268e332efc1f4e",
+  "paidOrRefusedReceipts": 280,
+  "queryContexts": 280,
+  "independentEarlierForecasts": 280,
+  "sensoryFrames": 7200,
+  "liveExactRecords": 7760,
+  "perActor": [
+    {
+      "actor": "aster",
+      "attempts": 149,
+      "receipts": 149,
+      "liveCompared": true,
+      "contexts": {
+        "unresolved": 40,
+        "scene-visible": 105,
+        "peer-contact": 2,
+        "recent-peer-contact": 2
+      }
+    },
+    {
+      "actor": "mira",
+      "attempts": 131,
+      "receipts": 131,
+      "liveCompared": true,
+      "contexts": {
+        "unresolved": 35,
+        "scene-visible": 90,
+        "peer-contact": 4,
+        "recent-peer-contact": 2
+      }
+    }
+  ]
+}

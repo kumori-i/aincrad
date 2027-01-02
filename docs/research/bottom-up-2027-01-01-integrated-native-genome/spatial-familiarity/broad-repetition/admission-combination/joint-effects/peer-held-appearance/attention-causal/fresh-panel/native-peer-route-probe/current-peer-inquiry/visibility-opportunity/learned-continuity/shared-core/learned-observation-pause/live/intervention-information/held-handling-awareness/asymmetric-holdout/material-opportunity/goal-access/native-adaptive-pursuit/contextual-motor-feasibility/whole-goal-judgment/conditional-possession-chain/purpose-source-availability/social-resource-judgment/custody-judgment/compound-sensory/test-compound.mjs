@@ -1,0 +1,17 @@
+import a from 'node:assert/strict';
+import {compoundResourceForecast as f,selectCompoundResourceExpert as select} from './compound-resource-reliability.mjs';
+const s={actor:'a',session:'s',scene:'v',epoch:0},base={...s,v:Array(16).fill(0),frames:8,outline:2,cue:'look',history:1},rows=Array.from({length:8},(_,i)=>({...base,target:'t'+i,event:i+1,start:i*20,end:i*20+10,paid:1,depleted:i<4,outline:i<4?2:3,cue:i<4?'look':'other'})),q={...base,target:'fresh',start:200};
+const z=f(s,rows,q);a.equal(z.reason,'own-prefix-forecast');a.equal(z.prediction.localSupport.appearanceExtent.distinct,4);a.equal(z.prediction.appearanceExtent.probability,5/6);a.equal(z.prediction.historyExtent.probability,5/6);
+a.deepEqual(f(s,rows,{...q,depleted:true}),f(s,rows,{...q,depleted:false}));
+a.equal(f(s,rows,{...q,outline:null}).prediction.localSupport.appearanceExtent.supported,false);
+a.equal(f(s,rows,{...q,target:'t0'}).prediction.localSupport.appearanceExtent.distinct,3);
+a.equal(f(s,rows,{...q,start:1}).prediction.localSupport.appearanceExtent.supported,false);
+const pred=(outcome)=>({pose:{probability:.5},marginal:{probability:.5},appearance:{probability:.5},history:{probability:.5},extent:{probability:.5},appearanceExtent:{probability:outcome?.9:.1},historyExtent:{probability:.5},localSupport:Object.fromEntries(['pose','marginal','appearance','history','extent','appearanceExtent','historyExtent'].map(k=>[k,{supported:true}]))});
+const c=rows.map(x=>({...x,kind:'own-paid-resource-calibration',prediction:pred(x.depleted)}));
+const query={...s,target:'fresh',start:200,prediction:pred(true)};
+a.equal(select(s,query,c).selected,'appearanceExtent');
+a.equal(select(s,{...query,start:5},c).selected,'pose');
+a.equal(select(s,query,c.map(x=>({...x,actor:'b'}))).selected,'pose');
+a.equal(select(s,query,c.filter(x=>x.depleted)).selected,'pose');
+a.equal(select(s,{...query,prediction:{...query.prediction,localSupport:{...query.prediction.localSupport,appearanceExtent:{supported:false}}}},c).selected,'pose');
+console.log('12 compound distinct-target, own-only, prospective reliability and support checks passed');

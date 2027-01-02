@@ -110,7 +110,7 @@ test('default preparation creates only review artifacts, hashes tracked source, 
     assert.equal(manifest.commit,execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim());
     assert.equal(manifest.tree,execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim());
     const tracked=execFileSync('git',['ls-tree','-r','-z','--name-only','HEAD'],
-      {cwd:root,encoding:'buffer'}).toString('utf8').split('\0').filter(Boolean);
+      {cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8').split('\0').filter(Boolean);
     assert.deepEqual(manifest.files.map(row=>row.path),tracked);
     const sourceEntry=manifest.files.find(row=>row.path==='src/ozark-save.js');
     assert(sourceEntry);assert.equal(sourceEntry.sha256,

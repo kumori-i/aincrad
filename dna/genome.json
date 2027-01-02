@@ -2249,6 +2249,44 @@
         "maxOptions": 64
       },
       "alternativeScope": "Optional existing same-motor visible alternative, only after own calibrated high probability and personally attested same-appearance paid competence. Protected care, positive sight, and no default authority."
+    },
+    {
+      "id": "own-social-access-expectation",
+      "name": "Learned social access expectation",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-social-access-expectation.mjs",
+        "dna/experimental/tentative-social-access-alternative.mjs"
+      ],
+      "factory": "createOwnSocialAccessExpectation",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "recordLimit": 128,
+        "sightLimit": 128,
+        "frameTicks": 15,
+        "maxFrameAge": 15,
+        "recentTicks": 240,
+        "minimumDistinct": 3,
+        "priorMass": 2,
+        "highRefusal": 0.8
+      },
+      "capabilities": [
+        "own-social-access-expectation",
+        "tentative-social-access-alternative"
+      ],
+      "scope": "Private earlier own exact paid/no-work contact evidence plus actual local positive scene/peer geometry, generalization on distinct identities; no inferred ownership, permission or private peer outcomes.",
+      "alternativeEntrypoint": "tentativeSocialAccessAlternative",
+      "alternativeParameters": {
+        "maxScoreGap": 1.5,
+        "maxOptions": 64,
+        "minProbability": 0.8
+      }
     }
   ],
   "experimentalRuntime": {

@@ -1,0 +1,1681 @@
+{
+  "all": {
+    "seeds": [
+      74263,
+      74264,
+      74269,
+      74270
+    ],
+    "all": {
+      "n": 1491,
+      "refused": 200,
+      "codes": {
+        "OBJECT_OBSERVED": 487,
+        "fish_unavailable": 116,
+        "piece_displaced": 54,
+        "object_still_attached": 58,
+        "object_struck": 249,
+        "object_held": 135,
+        "piece_detached": 171,
+        "object_resists_pull": 7,
+        "HELD_BY_ANOTHER": 59,
+        "object_resists_grasp": 6,
+        "object_recoiled": 8,
+        "nothing_detached": 106,
+        "OBJECT_GONE": 27,
+        "OUT_OF_REACH": 3,
+        "SHORE_REQUIRED": 4,
+        "MOTOR_RECALL_STALE": 1
+      },
+      "brierBase": 0.06676751285670555,
+      "brierContext": 0.06114095384547455,
+      "relativeErrorReduction": 0.08427090916665653,
+      "high": 74,
+      "highRefused": 74,
+      "highCodes": {
+        "fish_unavailable": 72,
+        "SHORE_REQUIRED": 2
+      }
+    },
+    "supported": {
+      "n": 738,
+      "refused": 75,
+      "codes": {
+        "object_resists_grasp": 3,
+        "fish_unavailable": 72,
+        "object_recoiled": 5,
+        "HELD_BY_ANOTHER": 6,
+        "nothing_detached": 44,
+        "object_held": 102,
+        "OBJECT_OBSERVED": 180,
+        "piece_detached": 118,
+        "object_still_attached": 35,
+        "object_struck": 127,
+        "piece_displaced": 37,
+        "object_resists_pull": 4,
+        "OUT_OF_REACH": 3,
+        "SHORE_REQUIRED": 2
+      },
+      "brierBase": 0.02287697277133066,
+      "brierContext": 0.011509493793355838,
+      "relativeErrorReduction": 0.4968961187128966,
+      "high": 74,
+      "highRefused": 74,
+      "highCodes": {
+        "fish_unavailable": 72,
+        "SHORE_REQUIRED": 2
+      }
+    },
+    "firstSupportedDistinct": {
+      "n": 619,
+      "refused": 75,
+      "codes": {
+        "object_resists_grasp": 3,
+        "fish_unavailable": 72,
+        "object_recoiled": 4,
+        "HELD_BY_ANOTHER": 6,
+        "nothing_detached": 44,
+        "object_held": 88,
+        "OBJECT_OBSERVED": 163,
+        "piece_detached": 47,
+        "object_still_attached": 35,
+        "object_struck": 116,
+        "piece_displaced": 32,
+        "object_resists_pull": 4,
+        "OUT_OF_REACH": 3,
+        "SHORE_REQUIRED": 2
+      },
+      "brierBase": 0.024219108666629987,
+      "brierContext": 0.012438943576514943,
+      "relativeErrorReduction": 0.4863996133080738,
+      "high": 74,
+      "highRefused": 74,
+      "highCodes": {
+        "fish_unavailable": 72,
+        "SHORE_REQUIRED": 2
+      }
+    },
+    "byContext": {
+      "scene-visible": {
+        "all": {
+          "n": 867,
+          "refused": 99,
+          "codes": {
+            "fish_unavailable": 96,
+            "piece_displaced": 47,
+            "OBJECT_OBSERVED": 204,
+            "object_still_attached": 47,
+            "object_struck": 139,
+            "object_held": 113,
+            "piece_detached": 140,
+            "object_resists_pull": 6,
+            "object_resists_grasp": 4,
+            "object_recoiled": 6,
+            "HELD_BY_ANOTHER": 7,
+            "nothing_detached": 53,
+            "OUT_OF_REACH": 3,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.03973925859026416,
+          "brierContext": 0.030063134615932657,
+          "relativeErrorReduction": 0.24349029945672132,
+          "high": 74,
+          "highRefused": 74,
+          "highCodes": {
+            "fish_unavailable": 72,
+            "SHORE_REQUIRED": 2
+          }
+        },
+        "supported": {
+          "n": 738,
+          "refused": 75,
+          "codes": {
+            "object_resists_grasp": 3,
+            "fish_unavailable": 72,
+            "object_recoiled": 5,
+            "HELD_BY_ANOTHER": 6,
+            "nothing_detached": 44,
+            "object_held": 102,
+            "OBJECT_OBSERVED": 180,
+            "piece_detached": 118,
+            "object_still_attached": 35,
+            "object_struck": 127,
+            "piece_displaced": 37,
+            "object_resists_pull": 4,
+            "OUT_OF_REACH": 3,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.02287697277133066,
+          "brierContext": 0.011509493793355838,
+          "relativeErrorReduction": 0.4968961187128966,
+          "high": 74,
+          "highRefused": 74,
+          "highCodes": {
+            "fish_unavailable": 72,
+            "SHORE_REQUIRED": 2
+          }
+        },
+        "firstSupportedDistinct": {
+          "n": 619,
+          "refused": 75,
+          "codes": {
+            "object_resists_grasp": 3,
+            "fish_unavailable": 72,
+            "object_recoiled": 4,
+            "HELD_BY_ANOTHER": 6,
+            "nothing_detached": 44,
+            "object_held": 88,
+            "OBJECT_OBSERVED": 163,
+            "piece_detached": 47,
+            "object_still_attached": 35,
+            "object_struck": 116,
+            "piece_displaced": 32,
+            "object_resists_pull": 4,
+            "OUT_OF_REACH": 3,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.024219108666629987,
+          "brierContext": 0.012438943576514943,
+          "relativeErrorReduction": 0.4863996133080738,
+          "high": 74,
+          "highRefused": 74,
+          "highCodes": {
+            "fish_unavailable": 72,
+            "SHORE_REQUIRED": 2
+          }
+        }
+      },
+      "peer-contact": {
+        "all": {
+          "n": 24,
+          "refused": 24,
+          "codes": {
+            "HELD_BY_ANOTHER": 24
+          },
+          "brierBase": 0.5956549130834863,
+          "brierContext": 0.5956549130834863,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      },
+      "recent-peer-contact": {
+        "all": {
+          "n": 18,
+          "refused": 18,
+          "codes": {
+            "HELD_BY_ANOTHER": 16,
+            "OBJECT_GONE": 2
+          },
+          "brierBase": 0.7876090303495155,
+          "brierContext": 0.7876090303495155,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      },
+      "unresolved": {
+        "all": {
+          "n": 582,
+          "refused": 59,
+          "codes": {
+            "OBJECT_OBSERVED": 283,
+            "object_struck": 110,
+            "nothing_detached": 53,
+            "OBJECT_GONE": 25,
+            "HELD_BY_ANOTHER": 12,
+            "fish_unavailable": 20,
+            "object_held": 22,
+            "piece_detached": 31,
+            "piece_displaced": 7,
+            "object_still_attached": 11,
+            "object_resists_grasp": 2,
+            "object_recoiled": 2,
+            "object_resists_pull": 1,
+            "SHORE_REQUIRED": 2,
+            "MOTOR_RECALL_STALE": 1
+          },
+          "brierBase": 0.06292739520840893,
+          "brierContext": 0.06292739520840893,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      }
+    },
+    "perActor": [
+      {
+        "seed": 74263,
+        "actor": "aster",
+        "all": {
+          "n": 209,
+          "refused": 41,
+          "codes": {
+            "OBJECT_OBSERVED": 64,
+            "fish_unavailable": 19,
+            "piece_displaced": 8,
+            "object_still_attached": 7,
+            "object_struck": 32,
+            "object_held": 18,
+            "piece_detached": 20,
+            "object_resists_pull": 1,
+            "HELD_BY_ANOTHER": 16,
+            "object_resists_grasp": 1,
+            "object_recoiled": 1,
+            "nothing_detached": 15,
+            "OBJECT_GONE": 7
+          },
+          "brierBase": 0.10912716694137399,
+          "brierContext": 0.09453677519288685,
+          "relativeErrorReduction": 0.13370082040456055,
+          "high": 14,
+          "highRefused": 14,
+          "highCodes": {
+            "fish_unavailable": 14
+          }
+        },
+        "supported": {
+          "n": 129,
+          "refused": 15,
+          "codes": {
+            "object_resists_grasp": 1,
+            "fish_unavailable": 14,
+            "object_recoiled": 1,
+            "HELD_BY_ANOTHER": 2,
+            "nothing_detached": 10,
+            "object_held": 15,
+            "OBJECT_OBSERVED": 35,
+            "piece_detached": 18,
+            "object_still_attached": 5,
+            "object_struck": 21,
+            "piece_displaced": 7
+          },
+          "brierBase": 0.039859468998453156,
+          "brierContext": 0.016220772289663926,
+          "relativeErrorReduction": 0.5930509688853755,
+          "high": 14,
+          "highRefused": 14,
+          "highCodes": {
+            "fish_unavailable": 14
+          }
+        }
+      },
+      {
+        "seed": 74263,
+        "actor": "mira",
+        "all": {
+          "n": 154,
+          "refused": 20,
+          "codes": {
+            "OBJECT_OBSERVED": 53,
+            "piece_detached": 13,
+            "object_still_attached": 6,
+            "object_recoiled": 2,
+            "HELD_BY_ANOTHER": 10,
+            "fish_unavailable": 10,
+            "object_resists_pull": 2,
+            "object_struck": 28,
+            "nothing_detached": 8,
+            "object_resists_grasp": 2,
+            "object_held": 11,
+            "piece_displaced": 8,
+            "OBJECT_GONE": 1
+          },
+          "brierBase": 0.08399824047289746,
+          "brierContext": 0.0754181057978898,
+          "relativeErrorReduction": 0.10214660005617733,
+          "high": 7,
+          "highRefused": 7,
+          "highCodes": {
+            "fish_unavailable": 7
+          }
+        },
+        "supported": {
+          "n": 97,
+          "refused": 7,
+          "codes": {
+            "OBJECT_OBSERVED": 33,
+            "object_held": 11,
+            "HELD_BY_ANOTHER": 1,
+            "fish_unavailable": 7,
+            "object_struck": 21,
+            "piece_displaced": 6,
+            "nothing_detached": 4,
+            "object_still_attached": 4,
+            "piece_detached": 7,
+            "object_recoiled": 1,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1
+          },
+          "brierBase": 0.022733736208299216,
+          "brierContext": 0.009111666724266443,
+          "relativeErrorReduction": 0.599200648728381,
+          "high": 7,
+          "highRefused": 7,
+          "highCodes": {
+            "fish_unavailable": 7
+          }
+        }
+      },
+      {
+        "seed": 74264,
+        "actor": "aster",
+        "all": {
+          "n": 271,
+          "refused": 38,
+          "codes": {
+            "OBJECT_OBSERVED": 88,
+            "piece_detached": 28,
+            "object_struck": 42,
+            "piece_displaced": 10,
+            "fish_unavailable": 21,
+            "object_still_attached": 8,
+            "nothing_detached": 21,
+            "HELD_BY_ANOTHER": 14,
+            "object_held": 31,
+            "object_recoiled": 2,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1,
+            "OBJECT_GONE": 4
+          },
+          "brierBase": 0.07454213321727717,
+          "brierContext": 0.06615193544870925,
+          "relativeErrorReduction": 0.11255644836608007,
+          "high": 17,
+          "highRefused": 17,
+          "highCodes": {
+            "fish_unavailable": 17
+          }
+        },
+        "supported": {
+          "n": 161,
+          "refused": 17,
+          "codes": {
+            "OBJECT_OBSERVED": 35,
+            "nothing_detached": 13,
+            "piece_detached": 23,
+            "fish_unavailable": 17,
+            "object_struck": 25,
+            "object_held": 30,
+            "piece_displaced": 8,
+            "HELD_BY_ANOTHER": 1,
+            "object_still_attached": 5,
+            "object_recoiled": 2,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1
+          },
+          "brierBase": 0.022385313513501495,
+          "brierContext": 0.008262682486905811,
+          "relativeErrorReduction": 0.630888239205484,
+          "high": 17,
+          "highRefused": 17,
+          "highCodes": {
+            "fish_unavailable": 17
+          }
+        }
+      },
+      {
+        "seed": 74264,
+        "actor": "mira",
+        "all": {
+          "n": 136,
+          "refused": 10,
+          "codes": {
+            "OBJECT_OBSERVED": 46,
+            "fish_unavailable": 9,
+            "piece_detached": 22,
+            "nothing_detached": 8,
+            "object_still_attached": 6,
+            "piece_displaced": 7,
+            "object_held": 8,
+            "object_struck": 27,
+            "HELD_BY_ANOTHER": 3
+          },
+          "brierBase": 0.0300982549346829,
+          "brierContext": 0.032566154159097194,
+          "relativeErrorReduction": -0.0819947611504373,
+          "high": 6,
+          "highRefused": 6,
+          "highCodes": {
+            "fish_unavailable": 6
+          }
+        },
+        "supported": {
+          "n": 87,
+          "refused": 6,
+          "codes": {
+            "object_held": 6,
+            "OBJECT_OBSERVED": 26,
+            "HELD_BY_ANOTHER": 2,
+            "object_struck": 19,
+            "fish_unavailable": 6,
+            "piece_detached": 18,
+            "object_still_attached": 5,
+            "piece_displaced": 5
+          },
+          "brierBase": 0.007021069476846093,
+          "brierContext": 0.01087893493110293,
+          "relativeErrorReduction": -0.5494697733698848,
+          "high": 6,
+          "highRefused": 6,
+          "highCodes": {
+            "fish_unavailable": 6
+          }
+        }
+      },
+      {
+        "seed": 74269,
+        "actor": "aster",
+        "all": {
+          "n": 135,
+          "refused": 17,
+          "codes": {
+            "OBJECT_OBSERVED": 42,
+            "piece_displaced": 4,
+            "nothing_detached": 13,
+            "object_struck": 25,
+            "fish_unavailable": 13,
+            "object_still_attached": 8,
+            "object_held": 12,
+            "piece_detached": 13,
+            "HELD_BY_ANOTHER": 1,
+            "OBJECT_GONE": 3,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.04891263061582648,
+          "brierContext": 0.049702116273719524,
+          "relativeErrorReduction": -0.0161407319122516,
+          "high": 4,
+          "highRefused": 4,
+          "highCodes": {
+            "fish_unavailable": 4
+          }
+        },
+        "supported": {
+          "n": 23,
+          "refused": 4,
+          "codes": {
+            "object_struck": 3,
+            "object_held": 3,
+            "OBJECT_OBSERVED": 5,
+            "object_still_attached": 2,
+            "piece_displaced": 2,
+            "piece_detached": 3,
+            "fish_unavailable": 4,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.01929939906247369,
+          "brierContext": 0.02393333661967202,
+          "relativeErrorReduction": -0.24010786772157544,
+          "high": 4,
+          "highRefused": 4,
+          "highCodes": {
+            "fish_unavailable": 4
+          }
+        }
+      },
+      {
+        "seed": 74269,
+        "actor": "mira",
+        "all": {
+          "n": 156,
+          "refused": 19,
+          "codes": {
+            "OBJECT_OBSERVED": 53,
+            "fish_unavailable": 12,
+            "object_struck": 26,
+            "piece_displaced": 4,
+            "piece_detached": 16,
+            "object_still_attached": 7,
+            "nothing_detached": 10,
+            "object_held": 16,
+            "OUT_OF_REACH": 1,
+            "OBJECT_GONE": 2,
+            "HELD_BY_ANOTHER": 3,
+            "object_resists_grasp": 1,
+            "object_recoiled": 1,
+            "object_resists_pull": 1,
+            "SHORE_REQUIRED": 2,
+            "MOTOR_RECALL_STALE": 1
+          },
+          "brierBase": 0.05628766733973771,
+          "brierContext": 0.05552839354474962,
+          "relativeErrorReduction": 0.013489167891881326,
+          "high": 2,
+          "highRefused": 2,
+          "highCodes": {
+            "fish_unavailable": 2
+          }
+        },
+        "supported": {
+          "n": 10,
+          "refused": 2,
+          "codes": {
+            "OUT_OF_REACH": 1,
+            "piece_detached": 1,
+            "object_held": 3,
+            "fish_unavailable": 2,
+            "nothing_detached": 2,
+            "object_struck": 1
+          },
+          "brierBase": 0.04425963718820862,
+          "brierContext": 0.03241496598639455,
+          "relativeErrorReduction": 0.2676179009657506,
+          "high": 2,
+          "highRefused": 2,
+          "highCodes": {
+            "fish_unavailable": 2
+          }
+        }
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "all": {
+          "n": 217,
+          "refused": 25,
+          "codes": {
+            "OBJECT_OBSERVED": 77,
+            "piece_displaced": 6,
+            "object_held": 20,
+            "nothing_detached": 15,
+            "piece_detached": 27,
+            "fish_unavailable": 13,
+            "object_struck": 38,
+            "HELD_BY_ANOTHER": 4,
+            "object_still_attached": 5,
+            "object_resists_pull": 1,
+            "OBJECT_GONE": 7,
+            "object_recoiled": 1,
+            "object_resists_grasp": 1,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.04903430575018395,
+          "brierContext": 0.046532298822025975,
+          "relativeErrorReduction": 0.051025641943520106,
+          "high": 9,
+          "highRefused": 9,
+          "highCodes": {
+            "fish_unavailable": 7,
+            "SHORE_REQUIRED": 2
+          }
+        },
+        "supported": {
+          "n": 99,
+          "refused": 9,
+          "codes": {
+            "object_still_attached": 5,
+            "object_held": 16,
+            "OBJECT_OBSERVED": 22,
+            "fish_unavailable": 7,
+            "object_resists_pull": 1,
+            "piece_detached": 18,
+            "object_struck": 19,
+            "piece_displaced": 3,
+            "nothing_detached": 6,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.01767024204509137,
+          "brierContext": 0.012186045040947118,
+          "relativeErrorReduction": 0.3103634341934615,
+          "high": 9,
+          "highRefused": 9,
+          "highCodes": {
+            "fish_unavailable": 7,
+            "SHORE_REQUIRED": 2
+          }
+        }
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "all": {
+          "n": 213,
+          "refused": 30,
+          "codes": {
+            "OBJECT_OBSERVED": 64,
+            "piece_displaced": 7,
+            "object_struck": 31,
+            "HELD_BY_ANOTHER": 8,
+            "fish_unavailable": 19,
+            "object_still_attached": 11,
+            "nothing_detached": 16,
+            "piece_detached": 32,
+            "object_held": 19,
+            "object_resists_pull": 1,
+            "object_recoiled": 1,
+            "OBJECT_GONE": 3,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.06332510979741805,
+          "brierContext": 0.05616287544067622,
+          "relativeErrorReduction": 0.11310259673697176,
+          "high": 15,
+          "highRefused": 15,
+          "highCodes": {
+            "fish_unavailable": 15
+          }
+        },
+        "supported": {
+          "n": 132,
+          "refused": 15,
+          "codes": {
+            "object_held": 18,
+            "OBJECT_OBSERVED": 24,
+            "object_still_attached": 9,
+            "piece_detached": 30,
+            "object_struck": 18,
+            "fish_unavailable": 15,
+            "piece_displaced": 6,
+            "object_resists_pull": 1,
+            "object_recoiled": 1,
+            "nothing_detached": 9,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.020344370903743702,
+          "brierContext": 0.008787129100819387,
+          "relativeErrorReduction": 0.5680805691955602,
+          "high": 15,
+          "highRefused": 15,
+          "highCodes": {
+            "fish_unavailable": 15
+          }
+        }
+      }
+    ]
+  },
+  "fresh": {
+    "seeds": [
+      74269,
+      74270
+    ],
+    "all": {
+      "n": 721,
+      "refused": 91,
+      "codes": {
+        "OBJECT_OBSERVED": 236,
+        "piece_displaced": 21,
+        "nothing_detached": 54,
+        "object_struck": 120,
+        "fish_unavailable": 57,
+        "object_still_attached": 31,
+        "object_held": 67,
+        "piece_detached": 88,
+        "HELD_BY_ANOTHER": 16,
+        "OBJECT_GONE": 15,
+        "OUT_OF_REACH": 3,
+        "object_resists_grasp": 2,
+        "object_recoiled": 3,
+        "object_resists_pull": 3,
+        "SHORE_REQUIRED": 4,
+        "MOTOR_RECALL_STALE": 1
+      },
+      "brierBase": 0.054802737826318476,
+      "brierContext": 0.05191735978249202,
+      "relativeErrorReduction": 0.052650253587162625,
+      "high": 30,
+      "highRefused": 30,
+      "highCodes": {
+        "fish_unavailable": 28,
+        "SHORE_REQUIRED": 2
+      }
+    },
+    "supported": {
+      "n": 264,
+      "refused": 30,
+      "codes": {
+        "object_struck": 41,
+        "object_held": 40,
+        "OBJECT_OBSERVED": 51,
+        "object_still_attached": 16,
+        "piece_displaced": 11,
+        "piece_detached": 52,
+        "fish_unavailable": 28,
+        "OUT_OF_REACH": 3,
+        "nothing_detached": 17,
+        "object_resists_pull": 2,
+        "SHORE_REQUIRED": 2,
+        "object_recoiled": 1
+      },
+      "brierBase": 0.020156414666959076,
+      "brierContext": 0.012276272357872448,
+      "relativeErrorReduction": 0.3909496028578914,
+      "high": 30,
+      "highRefused": 30,
+      "highCodes": {
+        "fish_unavailable": 28,
+        "SHORE_REQUIRED": 2
+      }
+    },
+    "firstSupportedDistinct": {
+      "n": 221,
+      "refused": 30,
+      "codes": {
+        "object_struck": 36,
+        "object_held": 38,
+        "OBJECT_OBSERVED": 47,
+        "object_still_attached": 16,
+        "piece_displaced": 11,
+        "piece_detached": 20,
+        "fish_unavailable": 28,
+        "OUT_OF_REACH": 3,
+        "nothing_detached": 17,
+        "object_resists_pull": 2,
+        "SHORE_REQUIRED": 2,
+        "object_recoiled": 1
+      },
+      "brierBase": 0.022058565642756586,
+      "brierContext": 0.013264803751934964,
+      "relativeErrorReduction": 0.39865519967338614,
+      "high": 30,
+      "highRefused": 30,
+      "highCodes": {
+        "fish_unavailable": 28,
+        "SHORE_REQUIRED": 2
+      }
+    },
+    "byContext": {
+      "scene-visible": {
+        "all": {
+          "n": 328,
+          "refused": 42,
+          "codes": {
+            "piece_displaced": 15,
+            "OBJECT_OBSERVED": 63,
+            "nothing_detached": 24,
+            "object_struck": 48,
+            "fish_unavailable": 40,
+            "object_still_attached": 21,
+            "object_held": 47,
+            "piece_detached": 61,
+            "OUT_OF_REACH": 3,
+            "HELD_BY_ANOTHER": 1,
+            "object_resists_pull": 2,
+            "SHORE_REQUIRED": 2,
+            "object_recoiled": 1
+          },
+          "brierBase": 0.04202460746907004,
+          "brierContext": 0.03568205390321983,
+          "relativeErrorReduction": 0.15092475451479956,
+          "high": 30,
+          "highRefused": 30,
+          "highCodes": {
+            "fish_unavailable": 28,
+            "SHORE_REQUIRED": 2
+          }
+        },
+        "supported": {
+          "n": 264,
+          "refused": 30,
+          "codes": {
+            "object_struck": 41,
+            "object_held": 40,
+            "OBJECT_OBSERVED": 51,
+            "object_still_attached": 16,
+            "piece_displaced": 11,
+            "piece_detached": 52,
+            "fish_unavailable": 28,
+            "OUT_OF_REACH": 3,
+            "nothing_detached": 17,
+            "object_resists_pull": 2,
+            "SHORE_REQUIRED": 2,
+            "object_recoiled": 1
+          },
+          "brierBase": 0.020156414666959076,
+          "brierContext": 0.012276272357872448,
+          "relativeErrorReduction": 0.3909496028578914,
+          "high": 30,
+          "highRefused": 30,
+          "highCodes": {
+            "fish_unavailable": 28,
+            "SHORE_REQUIRED": 2
+          }
+        },
+        "firstSupportedDistinct": {
+          "n": 221,
+          "refused": 30,
+          "codes": {
+            "object_struck": 36,
+            "object_held": 38,
+            "OBJECT_OBSERVED": 47,
+            "object_still_attached": 16,
+            "piece_displaced": 11,
+            "piece_detached": 20,
+            "fish_unavailable": 28,
+            "OUT_OF_REACH": 3,
+            "nothing_detached": 17,
+            "object_resists_pull": 2,
+            "SHORE_REQUIRED": 2,
+            "object_recoiled": 1
+          },
+          "brierBase": 0.022058565642756586,
+          "brierContext": 0.013264803751934964,
+          "relativeErrorReduction": 0.39865519967338614,
+          "high": 30,
+          "highRefused": 30,
+          "highCodes": {
+            "fish_unavailable": 28,
+            "SHORE_REQUIRED": 2
+          }
+        }
+      },
+      "peer-contact": {
+        "all": {
+          "n": 10,
+          "refused": 10,
+          "codes": {
+            "HELD_BY_ANOTHER": 10
+          },
+          "brierBase": 0.6999019994994469,
+          "brierContext": 0.6999019994994469,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      },
+      "recent-peer-contact": {
+        "all": {
+          "n": 5,
+          "refused": 5,
+          "codes": {
+            "OBJECT_GONE": 1,
+            "HELD_BY_ANOTHER": 4
+          },
+          "brierBase": 0.7487165532879819,
+          "brierContext": 0.7487165532879819,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      },
+      "unresolved": {
+        "all": {
+          "n": 378,
+          "refused": 34,
+          "codes": {
+            "OBJECT_OBSERVED": 173,
+            "nothing_detached": 30,
+            "fish_unavailable": 17,
+            "object_struck": 72,
+            "object_still_attached": 10,
+            "piece_detached": 27,
+            "object_held": 20,
+            "OBJECT_GONE": 14,
+            "piece_displaced": 6,
+            "object_resists_grasp": 2,
+            "object_recoiled": 2,
+            "object_resists_pull": 1,
+            "SHORE_REQUIRED": 2,
+            "MOTOR_RECALL_STALE": 1,
+            "HELD_BY_ANOTHER": 1
+          },
+          "brierBase": 0.03964576709387901,
+          "brierContext": 0.03964576709387901,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      }
+    },
+    "perActor": [
+      {
+        "seed": 74269,
+        "actor": "aster",
+        "all": {
+          "n": 135,
+          "refused": 17,
+          "codes": {
+            "OBJECT_OBSERVED": 42,
+            "piece_displaced": 4,
+            "nothing_detached": 13,
+            "object_struck": 25,
+            "fish_unavailable": 13,
+            "object_still_attached": 8,
+            "object_held": 12,
+            "piece_detached": 13,
+            "HELD_BY_ANOTHER": 1,
+            "OBJECT_GONE": 3,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.04891263061582648,
+          "brierContext": 0.049702116273719524,
+          "relativeErrorReduction": -0.0161407319122516,
+          "high": 4,
+          "highRefused": 4,
+          "highCodes": {
+            "fish_unavailable": 4
+          }
+        },
+        "supported": {
+          "n": 23,
+          "refused": 4,
+          "codes": {
+            "object_struck": 3,
+            "object_held": 3,
+            "OBJECT_OBSERVED": 5,
+            "object_still_attached": 2,
+            "piece_displaced": 2,
+            "piece_detached": 3,
+            "fish_unavailable": 4,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.01929939906247369,
+          "brierContext": 0.02393333661967202,
+          "relativeErrorReduction": -0.24010786772157544,
+          "high": 4,
+          "highRefused": 4,
+          "highCodes": {
+            "fish_unavailable": 4
+          }
+        }
+      },
+      {
+        "seed": 74269,
+        "actor": "mira",
+        "all": {
+          "n": 156,
+          "refused": 19,
+          "codes": {
+            "OBJECT_OBSERVED": 53,
+            "fish_unavailable": 12,
+            "object_struck": 26,
+            "piece_displaced": 4,
+            "piece_detached": 16,
+            "object_still_attached": 7,
+            "nothing_detached": 10,
+            "object_held": 16,
+            "OUT_OF_REACH": 1,
+            "OBJECT_GONE": 2,
+            "HELD_BY_ANOTHER": 3,
+            "object_resists_grasp": 1,
+            "object_recoiled": 1,
+            "object_resists_pull": 1,
+            "SHORE_REQUIRED": 2,
+            "MOTOR_RECALL_STALE": 1
+          },
+          "brierBase": 0.05628766733973771,
+          "brierContext": 0.05552839354474962,
+          "relativeErrorReduction": 0.013489167891881326,
+          "high": 2,
+          "highRefused": 2,
+          "highCodes": {
+            "fish_unavailable": 2
+          }
+        },
+        "supported": {
+          "n": 10,
+          "refused": 2,
+          "codes": {
+            "OUT_OF_REACH": 1,
+            "piece_detached": 1,
+            "object_held": 3,
+            "fish_unavailable": 2,
+            "nothing_detached": 2,
+            "object_struck": 1
+          },
+          "brierBase": 0.04425963718820862,
+          "brierContext": 0.03241496598639455,
+          "relativeErrorReduction": 0.2676179009657506,
+          "high": 2,
+          "highRefused": 2,
+          "highCodes": {
+            "fish_unavailable": 2
+          }
+        }
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "all": {
+          "n": 217,
+          "refused": 25,
+          "codes": {
+            "OBJECT_OBSERVED": 77,
+            "piece_displaced": 6,
+            "object_held": 20,
+            "nothing_detached": 15,
+            "piece_detached": 27,
+            "fish_unavailable": 13,
+            "object_struck": 38,
+            "HELD_BY_ANOTHER": 4,
+            "object_still_attached": 5,
+            "object_resists_pull": 1,
+            "OBJECT_GONE": 7,
+            "object_recoiled": 1,
+            "object_resists_grasp": 1,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.04903430575018395,
+          "brierContext": 0.046532298822025975,
+          "relativeErrorReduction": 0.051025641943520106,
+          "high": 9,
+          "highRefused": 9,
+          "highCodes": {
+            "fish_unavailable": 7,
+            "SHORE_REQUIRED": 2
+          }
+        },
+        "supported": {
+          "n": 99,
+          "refused": 9,
+          "codes": {
+            "object_still_attached": 5,
+            "object_held": 16,
+            "OBJECT_OBSERVED": 22,
+            "fish_unavailable": 7,
+            "object_resists_pull": 1,
+            "piece_detached": 18,
+            "object_struck": 19,
+            "piece_displaced": 3,
+            "nothing_detached": 6,
+            "SHORE_REQUIRED": 2
+          },
+          "brierBase": 0.01767024204509137,
+          "brierContext": 0.012186045040947118,
+          "relativeErrorReduction": 0.3103634341934615,
+          "high": 9,
+          "highRefused": 9,
+          "highCodes": {
+            "fish_unavailable": 7,
+            "SHORE_REQUIRED": 2
+          }
+        }
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "all": {
+          "n": 213,
+          "refused": 30,
+          "codes": {
+            "OBJECT_OBSERVED": 64,
+            "piece_displaced": 7,
+            "object_struck": 31,
+            "HELD_BY_ANOTHER": 8,
+            "fish_unavailable": 19,
+            "object_still_attached": 11,
+            "nothing_detached": 16,
+            "piece_detached": 32,
+            "object_held": 19,
+            "object_resists_pull": 1,
+            "object_recoiled": 1,
+            "OBJECT_GONE": 3,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.06332510979741805,
+          "brierContext": 0.05616287544067622,
+          "relativeErrorReduction": 0.11310259673697176,
+          "high": 15,
+          "highRefused": 15,
+          "highCodes": {
+            "fish_unavailable": 15
+          }
+        },
+        "supported": {
+          "n": 132,
+          "refused": 15,
+          "codes": {
+            "object_held": 18,
+            "OBJECT_OBSERVED": 24,
+            "object_still_attached": 9,
+            "piece_detached": 30,
+            "object_struck": 18,
+            "fish_unavailable": 15,
+            "piece_displaced": 6,
+            "object_resists_pull": 1,
+            "object_recoiled": 1,
+            "nothing_detached": 9,
+            "OUT_OF_REACH": 1
+          },
+          "brierBase": 0.020344370903743702,
+          "brierContext": 0.008787129100819387,
+          "relativeErrorReduction": 0.5680805691955602,
+          "high": 15,
+          "highRefused": 15,
+          "highCodes": {
+            "fish_unavailable": 15
+          }
+        }
+      }
+    ]
+  },
+  "earlier": {
+    "seeds": [
+      74263,
+      74264
+    ],
+    "all": {
+      "n": 770,
+      "refused": 109,
+      "codes": {
+        "OBJECT_OBSERVED": 251,
+        "fish_unavailable": 59,
+        "piece_displaced": 33,
+        "object_still_attached": 27,
+        "object_struck": 129,
+        "object_held": 68,
+        "piece_detached": 83,
+        "object_resists_pull": 4,
+        "HELD_BY_ANOTHER": 43,
+        "object_resists_grasp": 4,
+        "object_recoiled": 5,
+        "nothing_detached": 52,
+        "OBJECT_GONE": 12
+      },
+      "brierBase": 0.07797089311243163,
+      "brierContext": 0.06977759192263093,
+      "relativeErrorReduction": 0.10508153572110832,
+      "high": 44,
+      "highRefused": 44,
+      "highCodes": {
+        "fish_unavailable": 44
+      }
+    },
+    "supported": {
+      "n": 474,
+      "refused": 45,
+      "codes": {
+        "object_resists_grasp": 3,
+        "fish_unavailable": 44,
+        "object_recoiled": 4,
+        "HELD_BY_ANOTHER": 6,
+        "nothing_detached": 27,
+        "object_held": 62,
+        "OBJECT_OBSERVED": 129,
+        "piece_detached": 66,
+        "object_still_attached": 19,
+        "object_struck": 86,
+        "piece_displaced": 26,
+        "object_resists_pull": 2
+      },
+      "brierBase": 0.024392220323132555,
+      "brierContext": 0.011082427251093421,
+      "relativeErrorReduction": 0.5456572995700882,
+      "high": 44,
+      "highRefused": 44,
+      "highCodes": {
+        "fish_unavailable": 44
+      }
+    },
+    "firstSupportedDistinct": {
+      "n": 398,
+      "refused": 45,
+      "codes": {
+        "object_resists_grasp": 3,
+        "fish_unavailable": 44,
+        "object_recoiled": 3,
+        "HELD_BY_ANOTHER": 6,
+        "nothing_detached": 27,
+        "object_held": 50,
+        "OBJECT_OBSERVED": 116,
+        "piece_detached": 27,
+        "object_still_attached": 19,
+        "object_struck": 80,
+        "piece_displaced": 21,
+        "object_resists_pull": 2
+      },
+      "brierBase": 0.025418807179886323,
+      "brierContext": 0.011980362926344528,
+      "relativeErrorReduction": 0.5286811516543356,
+      "high": 44,
+      "highRefused": 44,
+      "highCodes": {
+        "fish_unavailable": 44
+      }
+    },
+    "byContext": {
+      "scene-visible": {
+        "all": {
+          "n": 539,
+          "refused": 57,
+          "codes": {
+            "fish_unavailable": 56,
+            "piece_displaced": 32,
+            "OBJECT_OBSERVED": 141,
+            "object_still_attached": 26,
+            "object_struck": 91,
+            "object_held": 66,
+            "piece_detached": 79,
+            "object_resists_pull": 4,
+            "object_resists_grasp": 4,
+            "object_recoiled": 5,
+            "HELD_BY_ANOTHER": 6,
+            "nothing_detached": 29
+          },
+          "brierBase": 0.038348545357892505,
+          "brierContext": 0.026643829372462915,
+          "relativeErrorReduction": 0.30521929518300867,
+          "high": 44,
+          "highRefused": 44,
+          "highCodes": {
+            "fish_unavailable": 44
+          }
+        },
+        "supported": {
+          "n": 474,
+          "refused": 45,
+          "codes": {
+            "object_resists_grasp": 3,
+            "fish_unavailable": 44,
+            "object_recoiled": 4,
+            "HELD_BY_ANOTHER": 6,
+            "nothing_detached": 27,
+            "object_held": 62,
+            "OBJECT_OBSERVED": 129,
+            "piece_detached": 66,
+            "object_still_attached": 19,
+            "object_struck": 86,
+            "piece_displaced": 26,
+            "object_resists_pull": 2
+          },
+          "brierBase": 0.024392220323132555,
+          "brierContext": 0.011082427251093421,
+          "relativeErrorReduction": 0.5456572995700882,
+          "high": 44,
+          "highRefused": 44,
+          "highCodes": {
+            "fish_unavailable": 44
+          }
+        },
+        "firstSupportedDistinct": {
+          "n": 398,
+          "refused": 45,
+          "codes": {
+            "object_resists_grasp": 3,
+            "fish_unavailable": 44,
+            "object_recoiled": 3,
+            "HELD_BY_ANOTHER": 6,
+            "nothing_detached": 27,
+            "object_held": 50,
+            "OBJECT_OBSERVED": 116,
+            "piece_detached": 27,
+            "object_still_attached": 19,
+            "object_struck": 80,
+            "piece_displaced": 21,
+            "object_resists_pull": 2
+          },
+          "brierBase": 0.025418807179886323,
+          "brierContext": 0.011980362926344528,
+          "relativeErrorReduction": 0.5286811516543356,
+          "high": 44,
+          "highRefused": 44,
+          "highCodes": {
+            "fish_unavailable": 44
+          }
+        }
+      },
+      "peer-contact": {
+        "all": {
+          "n": 14,
+          "refused": 14,
+          "codes": {
+            "HELD_BY_ANOTHER": 14
+          },
+          "brierBase": 0.5211927085006572,
+          "brierContext": 0.5211927085006572,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      },
+      "recent-peer-contact": {
+        "all": {
+          "n": 13,
+          "refused": 13,
+          "codes": {
+            "HELD_BY_ANOTHER": 12,
+            "OBJECT_GONE": 1
+          },
+          "brierBase": 0.8025676753731822,
+          "brierContext": 0.8025676753731822,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      },
+      "unresolved": {
+        "all": {
+          "n": 204,
+          "refused": 25,
+          "codes": {
+            "OBJECT_OBSERVED": 110,
+            "object_struck": 38,
+            "nothing_detached": 23,
+            "OBJECT_GONE": 11,
+            "HELD_BY_ANOTHER": 11,
+            "fish_unavailable": 3,
+            "object_held": 2,
+            "piece_detached": 4,
+            "piece_displaced": 1,
+            "object_still_attached": 1
+          },
+          "brierBase": 0.10606688259709669,
+          "brierContext": 0.10606688259709669,
+          "relativeErrorReduction": 0.0,
+          "high": 0,
+          "highRefused": 0,
+          "highCodes": {}
+        },
+        "supported": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        },
+        "firstSupportedDistinct": {
+          "n": 0,
+          "refused": 0,
+          "codes": {}
+        }
+      }
+    },
+    "perActor": [
+      {
+        "seed": 74263,
+        "actor": "aster",
+        "all": {
+          "n": 209,
+          "refused": 41,
+          "codes": {
+            "OBJECT_OBSERVED": 64,
+            "fish_unavailable": 19,
+            "piece_displaced": 8,
+            "object_still_attached": 7,
+            "object_struck": 32,
+            "object_held": 18,
+            "piece_detached": 20,
+            "object_resists_pull": 1,
+            "HELD_BY_ANOTHER": 16,
+            "object_resists_grasp": 1,
+            "object_recoiled": 1,
+            "nothing_detached": 15,
+            "OBJECT_GONE": 7
+          },
+          "brierBase": 0.10912716694137399,
+          "brierContext": 0.09453677519288685,
+          "relativeErrorReduction": 0.13370082040456055,
+          "high": 14,
+          "highRefused": 14,
+          "highCodes": {
+            "fish_unavailable": 14
+          }
+        },
+        "supported": {
+          "n": 129,
+          "refused": 15,
+          "codes": {
+            "object_resists_grasp": 1,
+            "fish_unavailable": 14,
+            "object_recoiled": 1,
+            "HELD_BY_ANOTHER": 2,
+            "nothing_detached": 10,
+            "object_held": 15,
+            "OBJECT_OBSERVED": 35,
+            "piece_detached": 18,
+            "object_still_attached": 5,
+            "object_struck": 21,
+            "piece_displaced": 7
+          },
+          "brierBase": 0.039859468998453156,
+          "brierContext": 0.016220772289663926,
+          "relativeErrorReduction": 0.5930509688853755,
+          "high": 14,
+          "highRefused": 14,
+          "highCodes": {
+            "fish_unavailable": 14
+          }
+        }
+      },
+      {
+        "seed": 74263,
+        "actor": "mira",
+        "all": {
+          "n": 154,
+          "refused": 20,
+          "codes": {
+            "OBJECT_OBSERVED": 53,
+            "piece_detached": 13,
+            "object_still_attached": 6,
+            "object_recoiled": 2,
+            "HELD_BY_ANOTHER": 10,
+            "fish_unavailable": 10,
+            "object_resists_pull": 2,
+            "object_struck": 28,
+            "nothing_detached": 8,
+            "object_resists_grasp": 2,
+            "object_held": 11,
+            "piece_displaced": 8,
+            "OBJECT_GONE": 1
+          },
+          "brierBase": 0.08399824047289746,
+          "brierContext": 0.0754181057978898,
+          "relativeErrorReduction": 0.10214660005617733,
+          "high": 7,
+          "highRefused": 7,
+          "highCodes": {
+            "fish_unavailable": 7
+          }
+        },
+        "supported": {
+          "n": 97,
+          "refused": 7,
+          "codes": {
+            "OBJECT_OBSERVED": 33,
+            "object_held": 11,
+            "HELD_BY_ANOTHER": 1,
+            "fish_unavailable": 7,
+            "object_struck": 21,
+            "piece_displaced": 6,
+            "nothing_detached": 4,
+            "object_still_attached": 4,
+            "piece_detached": 7,
+            "object_recoiled": 1,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1
+          },
+          "brierBase": 0.022733736208299216,
+          "brierContext": 0.009111666724266443,
+          "relativeErrorReduction": 0.599200648728381,
+          "high": 7,
+          "highRefused": 7,
+          "highCodes": {
+            "fish_unavailable": 7
+          }
+        }
+      },
+      {
+        "seed": 74264,
+        "actor": "aster",
+        "all": {
+          "n": 271,
+          "refused": 38,
+          "codes": {
+            "OBJECT_OBSERVED": 88,
+            "piece_detached": 28,
+            "object_struck": 42,
+            "piece_displaced": 10,
+            "fish_unavailable": 21,
+            "object_still_attached": 8,
+            "nothing_detached": 21,
+            "HELD_BY_ANOTHER": 14,
+            "object_held": 31,
+            "object_recoiled": 2,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1,
+            "OBJECT_GONE": 4
+          },
+          "brierBase": 0.07454213321727717,
+          "brierContext": 0.06615193544870925,
+          "relativeErrorReduction": 0.11255644836608007,
+          "high": 17,
+          "highRefused": 17,
+          "highCodes": {
+            "fish_unavailable": 17
+          }
+        },
+        "supported": {
+          "n": 161,
+          "refused": 17,
+          "codes": {
+            "OBJECT_OBSERVED": 35,
+            "nothing_detached": 13,
+            "piece_detached": 23,
+            "fish_unavailable": 17,
+            "object_struck": 25,
+            "object_held": 30,
+            "piece_displaced": 8,
+            "HELD_BY_ANOTHER": 1,
+            "object_still_attached": 5,
+            "object_recoiled": 2,
+            "object_resists_pull": 1,
+            "object_resists_grasp": 1
+          },
+          "brierBase": 0.022385313513501495,
+          "brierContext": 0.008262682486905811,
+          "relativeErrorReduction": 0.630888239205484,
+          "high": 17,
+          "highRefused": 17,
+          "highCodes": {
+            "fish_unavailable": 17
+          }
+        }
+      },
+      {
+        "seed": 74264,
+        "actor": "mira",
+        "all": {
+          "n": 136,
+          "refused": 10,
+          "codes": {
+            "OBJECT_OBSERVED": 46,
+            "fish_unavailable": 9,
+            "piece_detached": 22,
+            "nothing_detached": 8,
+            "object_still_attached": 6,
+            "piece_displaced": 7,
+            "object_held": 8,
+            "object_struck": 27,
+            "HELD_BY_ANOTHER": 3
+          },
+          "brierBase": 0.0300982549346829,
+          "brierContext": 0.032566154159097194,
+          "relativeErrorReduction": -0.0819947611504373,
+          "high": 6,
+          "highRefused": 6,
+          "highCodes": {
+            "fish_unavailable": 6
+          }
+        },
+        "supported": {
+          "n": 87,
+          "refused": 6,
+          "codes": {
+            "object_held": 6,
+            "OBJECT_OBSERVED": 26,
+            "HELD_BY_ANOTHER": 2,
+            "object_struck": 19,
+            "fish_unavailable": 6,
+            "piece_detached": 18,
+            "object_still_attached": 5,
+            "piece_displaced": 5
+          },
+          "brierBase": 0.007021069476846093,
+          "brierContext": 0.01087893493110293,
+          "relativeErrorReduction": -0.5494697733698848,
+          "high": 6,
+          "highRefused": 6,
+          "highCodes": {
+            "fish_unavailable": 6
+          }
+        }
+      }
+    ]
+  }
+}

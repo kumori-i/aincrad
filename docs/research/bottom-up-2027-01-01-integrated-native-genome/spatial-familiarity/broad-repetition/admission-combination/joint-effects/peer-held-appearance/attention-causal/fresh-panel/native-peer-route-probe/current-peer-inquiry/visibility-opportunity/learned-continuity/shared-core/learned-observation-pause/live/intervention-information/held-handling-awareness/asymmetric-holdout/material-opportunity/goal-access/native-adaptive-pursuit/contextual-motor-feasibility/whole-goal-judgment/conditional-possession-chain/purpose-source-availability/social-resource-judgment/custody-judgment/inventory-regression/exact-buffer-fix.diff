@@ -1,0 +1,73 @@
+diff --git a/scripts/prepare-character-ordinary-diagnostic-v2.mjs b/scripts/prepare-character-ordinary-diagnostic-v2.mjs
+index f2d3d93..62319b7 100644
+--- a/scripts/prepare-character-ordinary-diagnostic-v2.mjs
++++ b/scripts/prepare-character-ordinary-diagnostic-v2.mjs
+@@ -35,7 +35,9 @@ const receiptKeys=['activationRef','approved','commit','generatedRunnerSha256','
+  * never becomes an execution source. */
+ export async function characterPilotSourceManifest(root=ROOT){
+   const identity=nativeSourceIdentity(root);
+-  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer'}).toString('utf8');
++  // Complete tracked inventory can exceed Node's 1 MiB default as research grows.
++  // Keep a finite bound; a failure still aborts rather than truncating inventory.
++  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8');
+   const names=git('ls-tree','-r','-z','--name-only',identity.commit).split('\0').filter(Boolean);
+   const current=git('ls-files','-z').split('\0').filter(Boolean);
+   assert.deepEqual(current,names,'Tracked source inventory differs from HEAD');
+diff --git a/scripts/prepare-character-ordinary-motor-v3.mjs b/scripts/prepare-character-ordinary-motor-v3.mjs
+index c7edbc6..14897cc 100644
+--- a/scripts/prepare-character-ordinary-motor-v3.mjs
++++ b/scripts/prepare-character-ordinary-motor-v3.mjs
+@@ -37,7 +37,9 @@ const receiptKeys=['activationRef','approved','commit','generatedRunnerSha256','
+  * never becomes an execution source. */
+ export async function characterPilotSourceManifest(root=ROOT){
+   const identity=nativeSourceIdentity(root);
+-  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer'}).toString('utf8');
++  // Complete tracked inventory can exceed Node's 1 MiB default as research grows.
++  // Keep a finite bound; a failure still aborts rather than truncating inventory.
++  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8');
+   const names=git('ls-tree','-r','-z','--name-only',identity.commit).split('\0').filter(Boolean);
+   const current=git('ls-files','-z').split('\0').filter(Boolean);
+   assert.deepEqual(current,names,'Tracked source inventory differs from HEAD');
+diff --git a/scripts/prepare-character-ordinary-motor-v4.mjs b/scripts/prepare-character-ordinary-motor-v4.mjs
+index b98e4d4..676223b 100644
+--- a/scripts/prepare-character-ordinary-motor-v4.mjs
++++ b/scripts/prepare-character-ordinary-motor-v4.mjs
+@@ -38,7 +38,9 @@ const receiptKeys=['activationRef','approved','commit','generatedRunnerSha256','
+  * never becomes an execution source. */
+ export async function characterPilotSourceManifest(root=ROOT){
+   const identity=nativeSourceIdentity(root);
+-  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer'}).toString('utf8');
++  // Complete tracked inventory can exceed Node's 1 MiB default as research grows.
++  // Keep a finite bound; a failure still aborts rather than truncating inventory.
++  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8');
+   const names=git('ls-tree','-r','-z','--name-only',identity.commit).split('\0').filter(Boolean);
+   const current=git('ls-files','-z').split('\0').filter(Boolean);
+   assert.deepEqual(current,names,'Tracked source inventory differs from HEAD');
+diff --git a/scripts/prepare-character-ordinary-pilot.mjs b/scripts/prepare-character-ordinary-pilot.mjs
+index 57c1bee..bdeb658 100644
+--- a/scripts/prepare-character-ordinary-pilot.mjs
++++ b/scripts/prepare-character-ordinary-pilot.mjs
+@@ -36,7 +36,9 @@ const receiptKeys=['activationRef','approved','commit','generatedRunnerSha256','
+  * never becomes an execution source. */
+ export async function characterPilotSourceManifest(root=ROOT){
+   const identity=nativeSourceIdentity(root);
+-  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer'}).toString('utf8');
++  // Complete tracked inventory can exceed Node's 1 MiB default as research grows.
++  // Keep a finite bound; a failure still aborts rather than truncating inventory.
++  const git=(...args)=>execFileSync('git',args,{cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8');
+   const names=git('ls-tree','-r','-z','--name-only',identity.commit).split('\0').filter(Boolean);
+   const current=git('ls-files','-z').split('\0').filter(Boolean);
+   assert.deepEqual(current,names,'Tracked source inventory differs from HEAD');
+diff --git a/tests/character-ordinary-pilot-runner.test.mjs b/tests/character-ordinary-pilot-runner.test.mjs
+index e797b03..958781d 100644
+--- a/tests/character-ordinary-pilot-runner.test.mjs
++++ b/tests/character-ordinary-pilot-runner.test.mjs
+@@ -110,7 +110,7 @@ test('default preparation creates only review artifacts, hashes tracked source,
+     assert.equal(manifest.commit,execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim());
+     assert.equal(manifest.tree,execFileSync('git',['rev-parse','HEAD^{tree}'],{cwd:root,encoding:'utf8'}).trim());
+     const tracked=execFileSync('git',['ls-tree','-r','-z','--name-only','HEAD'],
+-      {cwd:root,encoding:'buffer'}).toString('utf8').split('\0').filter(Boolean);
++      {cwd:root,encoding:'buffer',maxBuffer:64*1024*1024}).toString('utf8').split('\0').filter(Boolean);
+     assert.deepEqual(manifest.files.map(row=>row.path),tracked);
+     const sourceEntry=manifest.files.find(row=>row.path==='src/ozark-save.js');
+     assert(sourceEntry);assert.equal(sourceEntry.sha256,

@@ -169,3 +169,6 @@ export {createPrivatePeerResourceJudgment,PEER_RESOURCE_JUDGMENT_RULES} from './
 export {forecastOwnResourceFromPrivatePrefix} from './experimental/private-peer-resource-judgment.mjs';
 export {selectOwnResourceExpert,RESOURCE_EXPERT_ARBITRATION_RULES} from './experimental/own-resource-expert-arbitration.mjs';
 export {tentativePeerResourceAlternative,TENTATIVE_RESOURCE_ALTERNATIVE_RULES} from './experimental/tentative-peer-resource-alternative.mjs';
+
+export {createOwnSocialAccessExpectation,SOCIAL_ACCESS_RULES} from './experimental/own-social-access-expectation.mjs';
+export {tentativeSocialAccessAlternative,SOCIAL_ACCESS_ALTERNATIVE_RULES} from './experimental/tentative-social-access-alternative.mjs';

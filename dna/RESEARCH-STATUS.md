@@ -1424,3 +1424,29 @@ custody and access; learn compound sensory reliability, then prove a
 fresh naturally occurring choice. Research-only explicit opt-in,
 no default/world-save/main changes. 84 genome modules,146 capabilities,
 5 ports. Full portable tests and new35+19+17 guards pass.
+
+### Jan 2: private access expectation and authentic social opportunities
+Seven native runs / six unique habitats, four fresh: 2,064 exact
+personal paid or no-work contacts and 1,052 earlier distinct-identity
+supported relation/motor predictions, Brier45.28% lower than own
+motor-only baseline on supported subset;7.41% lower overall. All104
+high supported scene-visible access predictions correct, primarily
+unavailable fish.61,146 exact live shadow records, matched native153
+ordinary fields exact, final only run-local UUID normalized. But all54
+actual positive current/recent peer-contact attempts were refused and
+no same-motor social prediction supported; frozen cross-motor
+hierarchy5 correct tentative calibration cases, zero supported in two
+new holdouts. No causal social access alternative or policy activation.
+
+A more promising direction:155 naturally continuous positive scene ↔
+peer-presentation changes independently linked to exact paid grasp or
+release and inventory changes,21 grasp observations before observer's
+recorded direct contact with that identity.130 later positive loose
+reappearances,56 with later paid own contact. Use own tactile/visible
+relationship learning to interpret another's genuine physical changes
+before experiencing the same failed grasp; distinguish custody from
+intent, permission, exhaustion and existence. New 85 modules148
+capabilities5 ports, experimental only; hierarchical/compound diagnostic
+kept in research archive rather than promoted. No default/save/main
+change. Research source inventory buffer fixed with finite exact all
+tracked-file listing; approval/receipt guards unchanged.
