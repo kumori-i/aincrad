@@ -161,3 +161,13 @@ and optional inspection of an already produced visible output test
 now underway; do not teach a peer motor not recognized. Bounded
 information-pressure prototype separate from action ranking and
 subjective feelings.
+
+Two actual natural mosaics more than doubled material variety encountered
+and exposed33 detail curiosity menu gates vs5 same-start ordinary world
+comparisons. Further81 coarse mistakes were specifically unfamiliar
+visible-detail cases. Observer-local relation correctly forecasts21
+own-unseen cases later; no action causal claim from this read-only data.
+Freeze first new rich-mosaic74264 gate64.7333s Aster source569 and
+74263 first Mira294.8667s source627. Test first in74264 after current
+rich ordinary and social output causal assays, with the same persistent
+genome and identical ecology across arms.

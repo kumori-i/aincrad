@@ -1248,3 +1248,22 @@ output-inquiry gates; independent first live causal underway.
 Functional information pressure shadow resolves after own physical
 evidence; duplicate views do not inflate. No subjective emotion
 or active pressure influence.
+
+### Jan2 07:19 UTC: richer natural environment actually creates opportunity
+Identical genome in two mosaic and ordinary same-start worlds. Actual
+distinct source-detail observations18/18 and16/16 vs10/10 and10/8;
+33 offered optional detail curiosity gates vs5, distinct individual
+source targets14 vs2. Actual outputs7–8 distinct cues per individual
+vs3–4. All81 coarse wrong forecasts in these four lives had novel
+visible details,24 matching-detail pairs correct. Peer-visible
+source/output association29/29 physically verified,40/40 subsequent
+eligible output comparisons,21 own-unseen errors corrected by
+observation. Social temporal predictions34/35 verifiable, many
+unverified. No genome choice intervention in these comparisons,
+mixed actual body outcomes; environment creates more opportunities,
+not proved universal intelligence. Two fresh causal detail gates frozen.
+
+Package capability ID collision between own and observed source-output
+entries caught by full index test. Renamed only observer capability to
+private-peer-visible-source-output-expectation; 128 unique capability
+records and genome manifest validated. Full suite rerunning.

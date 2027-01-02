@@ -37,3 +37,17 @@ improvement. Rich mode broadens actual context and supplies a new
 independent habitat for the next detail causal test; not increased
 gate count in this one pair. Freeze first Mira gate before alternate
 outcomes and test using unchanged persistent genome optional rank.
+
+## Actual natural resource comparison
+Same genome in both mosaic/ordinary resource worlds: richer habitats
+provided 18/18 and16/16 detailed appearances in actual menus, compared
+with10/10 and10/8 ordinary.33 actual detail curiosity gates (14
+distinct individual/source targets) vs5 (2 targets). Distinct output
+cues7–8 per individual vs3–4. Additional own source-detail uncertainty
+evidence:81 wrong coarse predictions all corresponding to novel
+visible details,24 matching detail pairs correct. Observer source-output
+predictions40/40 on qualifying own queries,21 own-unseen cases
+correct observed vs incorrect coarse. Native social next-gesture
+34/35 verifiable incl18/18 mosaic,16/17 ordinary. No action rank
+activated in the comparison; environments differ, not isolated
+DNA evidence. See mosaic/actual/RESULT.md.
