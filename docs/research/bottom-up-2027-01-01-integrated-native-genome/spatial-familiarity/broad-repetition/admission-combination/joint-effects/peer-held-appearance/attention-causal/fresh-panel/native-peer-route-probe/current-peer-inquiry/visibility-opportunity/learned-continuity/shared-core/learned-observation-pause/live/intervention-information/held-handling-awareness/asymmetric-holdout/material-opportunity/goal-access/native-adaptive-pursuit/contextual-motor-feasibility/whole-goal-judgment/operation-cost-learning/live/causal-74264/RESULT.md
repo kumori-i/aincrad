@@ -31,3 +31,24 @@ and paid consequence assertions; reconstructed all actor-scope cost
 receipts, replayed current forecasts, both first two ranks use exact
 same prefix. Rank-withheld all139 ordinary baseline fields identical.
 No default activation or food/action recipe.
+
+Independent follow-up custody check: active inventory unchanged after
+displacement; cost-withheld inventory gained exactly object851. The
+first genuine later body-relief chain in cost-withheld consumed that
+very object from event366, while the active arm's first original-source
+relief came from a later distinct material859. This strengthens the
+specific physical-chain distinction without assuming every other
+downstream difference is attributable solely to custody.
+
+Prior-only custody continuation diagnostic at this same frozen gate:
+Mira had two previously paid same coarse visual-source pulls on one
+distinct source, both yielded custody, and two strikes on two distinct
+matching sources, both displaced without custody. One earlier loose
+output was inspected and grasped later, paying additional manipulation
+work. No verified bodily relief chain for those four specific outputs
+had yet occurred. This is sufficient to frame a tentative distinction
+between information and possession but not confident general motor
+probabilities or known nourishment value. The next genome experiment
+should compare conditional multi-action consequences using firsthand
+custody, operation-cost, and body-effect memories instead of assuming
+the physically cheaper first action is the best overall.

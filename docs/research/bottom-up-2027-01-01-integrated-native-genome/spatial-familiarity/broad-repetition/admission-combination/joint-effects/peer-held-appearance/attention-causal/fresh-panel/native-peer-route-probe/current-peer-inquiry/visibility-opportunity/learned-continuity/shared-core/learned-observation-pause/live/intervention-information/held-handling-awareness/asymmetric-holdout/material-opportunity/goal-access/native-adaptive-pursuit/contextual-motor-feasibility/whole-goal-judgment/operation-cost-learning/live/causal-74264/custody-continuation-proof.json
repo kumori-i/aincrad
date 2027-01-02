@@ -1,0 +1,143 @@
+{
+  "checks": 12,
+  "rows": [
+    {
+      "arm": "active",
+      "event": 366,
+      "source": "object:568",
+      "action": "strike",
+      "paid": 2.769946184882296,
+      "detached": "object:851",
+      "inventoryBefore": [
+        "object:837",
+        "object:844",
+        "object:847"
+      ],
+      "inventoryAfter": [
+        "object:837",
+        "object:844",
+        "object:847"
+      ],
+      "added": [],
+      "firstRelief": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:568",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "firstMotor": "pull",
+        "firstEvent": 475,
+        "acquiredAt": 567.5999999998124,
+        "outputTarget": "object:859",
+        "outputCue": "[\"large irregular clusters\",\"pale amber\",\"soft waxy skin\"]",
+        "secondMotor": "sample",
+        "secondEvent": 486,
+        "sampledAt": 646.0666666664077,
+        "ingestionId": "ingestion:121",
+        "feedbackId": "feedback:126",
+        "recognitionEvent": 521,
+        "recognizedAt": 679.2333333330442,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      "firstReliefMatchesOriginal": false
+    },
+    {
+      "arm": "cost-withheld",
+      "event": 366,
+      "source": "object:568",
+      "action": "pull",
+      "paid": 4.335548201867105,
+      "detached": "object:851",
+      "inventoryBefore": [
+        "object:837",
+        "object:844",
+        "object:847"
+      ],
+      "inventoryAfter": [
+        "object:837",
+        "object:844",
+        "object:847",
+        "object:851"
+      ],
+      "added": [
+        "object:851"
+      ],
+      "firstRelief": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:568",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "firstMotor": "pull",
+        "firstEvent": 366,
+        "acquiredAt": 443.9833333332582,
+        "outputTarget": "object:851",
+        "outputCue": "[\"large irregular clusters\",\"pale amber\",\"soft waxy skin\"]",
+        "secondMotor": "sample",
+        "secondEvent": 384,
+        "sampledAt": 461.1666666665759,
+        "ingestionId": "ingestion:103",
+        "feedbackId": "feedback:106",
+        "recognitionEvent": 408,
+        "recognizedAt": 494.3333333332124,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      "firstReliefMatchesOriginal": true
+    },
+    {
+      "arm": "rank-withheld",
+      "event": 366,
+      "source": "object:843",
+      "action": "strike",
+      "paid": 2.769946184882296,
+      "detached": null,
+      "inventoryBefore": [
+        "object:837",
+        "object:844",
+        "object:847"
+      ],
+      "inventoryAfter": [
+        "object:837",
+        "object:844",
+        "object:847"
+      ],
+      "added": [],
+      "firstRelief": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "sourceTarget": "object:568",
+        "sourceCue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "firstMotor": "pull",
+        "firstEvent": 573,
+        "acquiredAt": 829.6666666662408,
+        "outputTarget": "object:864",
+        "outputCue": "[\"large irregular clusters\",\"pale amber\",\"soft waxy skin\"]",
+        "secondMotor": "sample",
+        "secondEvent": 575,
+        "sampledAt": 832.3999999995716,
+        "ingestionId": "ingestion:140",
+        "feedbackId": "feedback:143",
+        "recognitionEvent": 594,
+        "recognizedAt": 865.5666666662081,
+        "effect": "sustained",
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none"
+      },
+      "firstReliefMatchesOriginal": false
+    }
+  ]
+}

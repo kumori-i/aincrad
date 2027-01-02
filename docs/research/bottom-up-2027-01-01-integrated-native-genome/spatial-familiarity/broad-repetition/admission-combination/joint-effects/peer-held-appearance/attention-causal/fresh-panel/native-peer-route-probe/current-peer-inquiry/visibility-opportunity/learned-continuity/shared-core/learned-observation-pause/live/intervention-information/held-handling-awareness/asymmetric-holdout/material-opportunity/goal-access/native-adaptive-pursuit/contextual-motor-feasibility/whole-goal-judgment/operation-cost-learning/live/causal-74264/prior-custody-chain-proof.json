@@ -1,0 +1,147 @@
+{
+  "checks": 4,
+  "at": 439.63333333326216,
+  "actor": "mira",
+  "options": [
+    {
+      "motor": "pull",
+      "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "target": "object:568"
+    },
+    {
+      "motor": "strike",
+      "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+      "target": "object:568"
+    }
+  ],
+  "rows": [
+    {
+      "motor": "strike",
+      "event": 232,
+      "source": "object:736",
+      "output": "object:839",
+      "at": 277.4333333334097,
+      "paid": 3.139682398169829,
+      "heldAfter": false,
+      "continuation": [
+        {
+          "at": 342.4833333333505,
+          "end": 343.7333333333494,
+          "event": 283,
+          "motor": "inspect_object",
+          "heldAfter": false,
+          "code": "OBJECT_OBSERVED"
+        },
+        {
+          "at": 344.40000000001544,
+          "end": 346.66666666668004,
+          "event": 285,
+          "motor": "grasp",
+          "heldAfter": true,
+          "code": "object_held"
+        },
+        {
+          "at": 376.56666666665285,
+          "end": 379.4999999999835,
+          "event": 311,
+          "motor": "strike",
+          "heldAfter": false,
+          "code": "object_struck"
+        }
+      ],
+      "relief": []
+    },
+    {
+      "motor": "pull",
+      "event": 294,
+      "source": "object:736",
+      "output": "object:846",
+      "at": 354.98333333333915,
+      "paid": 4.502301761910661,
+      "heldAfter": true,
+      "continuation": [
+        {
+          "at": 355.6500000000052,
+          "end": 358.66666666666913,
+          "event": 296,
+          "motor": "strike",
+          "heldAfter": true,
+          "code": "object_struck"
+        },
+        {
+          "at": 361.1166666666669,
+          "end": 362.36666666666576,
+          "event": 300,
+          "motor": "inspect_object",
+          "heldAfter": false,
+          "code": "OBJECT_OBSERVED"
+        }
+      ],
+      "relief": []
+    },
+    {
+      "motor": "pull",
+      "event": 305,
+      "source": "object:736",
+      "output": "object:847",
+      "at": 370.34999999999184,
+      "paid": 4.416840996533865,
+      "heldAfter": true,
+      "continuation": [
+        {
+          "at": 371.0166666666579,
+          "end": 372.2499999999901,
+          "event": 307,
+          "motor": "inspect_object",
+          "heldAfter": true,
+          "code": "OBJECT_OBSERVED"
+        },
+        {
+          "at": 372.91666666665617,
+          "end": 375.8999999999868,
+          "event": 309,
+          "motor": "strike",
+          "heldAfter": true,
+          "code": "object_struck"
+        },
+        {
+          "at": 404.13333333329444,
+          "end": 406.26666666662584,
+          "event": 333,
+          "motor": "grasp",
+          "heldAfter": true,
+          "code": "object_held"
+        }
+      ],
+      "relief": []
+    },
+    {
+      "motor": "strike",
+      "event": 347,
+      "source": "object:733",
+      "output": "object:850",
+      "at": 425.2833333332752,
+      "paid": 2.8298879484000796,
+      "heldAfter": false,
+      "continuation": [
+        {
+          "at": 425.94999999994127,
+          "end": 427.1499999999402,
+          "event": 349,
+          "motor": "inspect_object",
+          "heldAfter": false,
+          "code": "OBJECT_OBSERVED"
+        },
+        {
+          "at": 427.81666666660624,
+          "end": 430.6166666666037,
+          "event": 351,
+          "motor": "strike",
+          "heldAfter": false,
+          "code": "object_struck"
+        }
+      ],
+      "relief": []
+    }
+  ]
+}
