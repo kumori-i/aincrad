@@ -51,3 +51,9 @@ only the validated existing motor index; rank-withheld and own-history-
 withheld preserve native. Verify selected/dispatch/paid physical receipts,
 later sample, authenticated body feedback and actual reuse. Do not
 alter default world, forced target, or earlier priority.
+
+Actual first causal gate completed in all four 600s runs. See
+[live-causal/RESULT.md](live-causal/RESULT.md). Earlier custody without
+later sampling did not establish new nourishment and the active run
+lost peer nourishment observed in controls. Do not promote. Diagnose
+retention and completion of a personally formed uncertain goal.

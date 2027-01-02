@@ -745,3 +745,15 @@ First Mira289.37s, existing inspect vs grasp same unfamiliar appearance;
 two earlier own positive ingestions from another source teach the
 hypothesis, no food label. Freeze next actual 600s matched study, no
 forced action or body-safety relaxation.
+
+### Jan2 00:10 UTC: earlier acquisition alone did not create new nourishment
+Four matched native600s lives,832 exact/receipt checks. Mira's earlier
+own two ingestion consequences selected an existing same-object grasp
+instead of inspection and acquired the unfamiliar object 15.65s sooner.
+But Mira never sampled it in any arm; active then struck and released it,
+despite two close existing sample alternatives. Aster sampled the same
+object six times in both controls, never in active. Earlier acquisition
+alone is not a nourishment benefit and may alter peer access adversely.
+Do not promote. Next test maintaining a tentative personally derived
+goal from a paid successful prerequisite to the next eligible existing
+action; independent fresh long-life holdouts also underway.
