@@ -1,0 +1,10 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {attestLocalCompletion as f} from './native-local-completion-proof.mjs';
+const x=JSON.parse(fs.readFileSync(new URL('./local-completion-fixture.json',import.meta.url))),ok=f(x.actor,x.contact,x.frames);
+a.equal(ok.ok,true);a.equal(ok.initialCount,2);a.equal(ok.beforeCount,1);a.equal(ok.afterCount,0);a.equal(ok.detail,null);a.equal(ok.state,'loose');a.equal(ok.output,'object:902');a.deepEqual(ok.beforeTicks,[58635,58650]);
+a.equal(f('mira',x.contact,x.frames).ok,false);a.equal(f(x.actor,x.contact,x.frames.slice(-1)).reason,'no-two-own-preterminal-perceptions');a.equal(f(x.actor,x.contact,x.frames.slice(0,-1)).reason,'nonlocal-or-stale-perception');
+let y=structuredClone(x);y.frames.at(-1).peerMotor={visibility:'pose'};a.equal(f(y.actor,y.contact,y.frames).reason,'ambiguous-current-peer-motion');
+y=structuredClone(x);y.frames.at(-1).objects.push(structuredClone(y.contact.end.objects.find(z=>z.id==='object:902')));a.equal(f(y.actor,y.contact,y.frames).reason,'output-not-new-in-own-view');
+y=structuredClone(x);y.contact.end.objects.find(z=>z.id==='object:627').count=1;a.equal(f(y.actor,y.contact,y.frames).reason,'no-stable-single-local-decrement-after-earlier-change');
+y=structuredClone(x);y.contact.end.inventory.push('object:902');a.equal(f(y.actor,y.contact,y.frames).reason,'no-exact-local-output-custody');
+y=structuredClone(x);y.frames.at(-2).position.x+=1;a.equal(f(y.actor,y.contact,y.frames).reason,'nonlocal-or-stale-perception');
+console.log('16 actual local-endpoint proof and negative guards passed');

@@ -46,5 +46,21 @@ export function createPrivateOutputStateMemory(sx,attest){
   const options=[...byMotor].map(([motor,rs])=>{const unchanged=records.filter(e=>e.kind==='source-effect'&&e.state==='unchanged'&&e.cue===q.cue&&e.motor===motor&&e.endedAt<q.at);return {motor,distinct:rs.size,targets:[...rs.keys()],events:[...rs.values()].map(r=>r.event),unchangedDistinct:new Set(unchanged.map(r=>r.target)).size,unchangedEvents:unchanged.map(r=>r.event)}}).filter(r=>r.distinct>=R.minDistinct).sort((a,b)=>b.distinct-a.distinct||a.motor.localeCompare(b.motor));
   return no(options.length?'tentative-own-custody-motors':'insufficient-prior-custody',{options,availability:'conditional-on-current-visible-admissibility'});
  }
- return Object.freeze({receive,sourceRead,custodyRead,inspect:()=>records.map(r=>structuredClone(r)),close(){closed=true;records.length=0;seen.clear()}});
+ // Prior-only estimate of a physically observed material output, as
+ // distinct from its conditional custody state or its body value. One
+ // target contributes one averaged vote; repeated exact encounters have
+ // bounded effective weight. Context estimates shrink to other contexts.
+ // No ranking authority or independent-trial guarantee.
+ function readMaterialProbability(q){
+  if(closed||!same(s,q)||!str(q.target)||!str(q.cue)||!str(q.motor)||!(q.detail===null||str(q.detail))||!time(q.at))return no('invalid-query');
+  const earlier=records.filter(e=>e.kind==='source-effect'&&e.endedAt<q.at&&e.motor===q.motor),other=earlier.filter(e=>e.target!==q.target);
+  const cue=other.filter(e=>e.cue===q.cue),detail=q.detail===null?[]:cue.filter(e=>e.detail===q.detail),exact=q.detail===null?[]:earlier.filter(e=>e.target===q.target&&e.cue===q.cue&&e.detail===q.detail);
+  const summarize=xs=>{const by=new Map();for(const e of xs){if(!by.has(e.target))by.set(e.target,[]);by.get(e.target).push(e.state==='unchanged'?0:1);}const vs=[...by.values()].map(x=>x.reduce((a,b)=>a+b,0)/x.length);return {n:vs.length,sum:vs.reduce((a,b)=>a+b,0),events:xs.map(e=>e.event)}};
+  const blend=(s,prior,mass=3)=>(s.sum+mass*prior)/(s.n+mass),general=summarize(other),generalPrior=summarize(other.filter(e=>e.cue!==q.cue)),current=summarize(cue),otherDetail=summarize(cue.filter(e=>q.detail===null||e.detail!==q.detail)),matchingDetail=summarize(detail);
+  const motorProbability=blend(general,.5,2),independentMotorPrior=blend(generalPrior,.5,2),cueProbability=blend(current,independentMotorPrior),detailPrior=blend(otherDetail,independentMotorPrior),detailProbability=q.detail!==null&&matchingDetail.n?blend(matchingDetail,detailPrior):cueProbability;
+  const exactN=Math.min(3,exact.length),exactMean=exact.length?exact.filter(e=>e.state!=='unchanged').length/exact.length:0;
+  const probability=(3*detailProbability+exactN*exactMean)/(3+exactN);
+  return no('tentative-material-output-probability',{motorProbability,cueProbability,detailProbability,probability,general,current,matchingDetail,exact:{count:exact.length,effective:exactN,events:exact.map(e=>e.event)},meaning:'observed-material-output-not-task-success'});
+ }
+ return Object.freeze({receive,sourceRead,custodyRead,readMaterialProbability,inspect:()=>records.map(r=>structuredClone(r)),close(){closed=true;records.length=0;seen.clear()}});
 }

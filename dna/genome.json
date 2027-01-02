@@ -1364,7 +1364,8 @@
         "private-conditional-possession-chain",
         "private-conditional-possession-purpose",
         "private-retained-possession-intent",
-        "private-own-motor-independent-source-appearance"
+        "private-own-motor-independent-source-appearance",
+        "private-material-output-probability"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
@@ -1409,6 +1410,10 @@
       "sourceAppearanceAssociation": {
         "method": "readAppearance",
         "scope": "Motor-independent own observed material appearance; same visible source, or >=2 matching-detail distinct source identities with consistent output, availability and other motor effect unknown."
+      },
+      "materialOutputProbability": {
+        "method": "readMaterialProbability",
+        "scope": "Prior own source-state outcomes only; separate probability of material production from conditional state and body value. Bounded target voting and exact history shrinkage, diagnostic no ranking."
       }
     },
     {

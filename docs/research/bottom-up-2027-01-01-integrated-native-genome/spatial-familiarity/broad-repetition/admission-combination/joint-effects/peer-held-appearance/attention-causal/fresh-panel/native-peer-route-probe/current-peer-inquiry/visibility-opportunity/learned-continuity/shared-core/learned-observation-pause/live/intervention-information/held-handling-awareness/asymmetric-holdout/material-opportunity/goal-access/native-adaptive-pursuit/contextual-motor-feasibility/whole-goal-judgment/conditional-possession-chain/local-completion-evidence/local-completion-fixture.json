@@ -1,0 +1,6511 @@
+{
+  "actor": "aster",
+  "contact": {
+    "t": 58510,
+    "actorId": "aster",
+    "request": {
+      "type": "strike",
+      "targetId": "object:627"
+    },
+    "begin": {
+      "kind": "request",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 354
+      },
+      "requestCapture": "raw request deliberately not inspected",
+      "start": {
+        "scene": "valley",
+        "position": {
+          "x": 6079.99999765025,
+          "y": -1922.5439432642095
+        },
+        "at": 975.1666666661084,
+        "epoch": 0
+      },
+      "recordSequence": 1060
+    },
+    "dispatch": {
+      "kind": "dispatch-return",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 354
+      },
+      "result": {
+        "ok": true,
+        "code": "ACTION_STARTED"
+      },
+      "threw": false,
+      "admitted": true,
+      "synchronousCompletion": false,
+      "normalizedRequest": {
+        "type": "strike",
+        "targetId": "object:627"
+      },
+      "route": null,
+      "recordSequence": 1061
+    },
+    "start": {
+      "actor": "aster",
+      "epoch": 0,
+      "elapsed": 975.1666666661084,
+      "scene": "valley",
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "large irregular clusters pale amber growths"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "tiny elongated clusters cream yellow growths"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "round individual beads deep orange-red growths"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark",
+            "details": "bare branches among leaves"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark",
+            "details": "bare branches among leaves"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "small paired ovals dark violet growths"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark",
+            "details": "bare branches among leaves"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5802.169527827867,
+            "y": -1772.88607768346
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur",
+            "sound": "soft rustling"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:898",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "ribbed round",
+            "color": "pale green",
+            "texture": "fine matte skin",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:856",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "ribbed round",
+            "color": "pale green",
+            "texture": "fine matte skin",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:868",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "ribbed round",
+            "color": "pale green",
+            "texture": "fine matte skin",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:858",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        }
+      ],
+      "inventory": [
+        "object:898",
+        "object:856",
+        "object:868",
+        "object:858"
+      ]
+    },
+    "endTick": 58658,
+    "end": {
+      "actor": "aster",
+      "epoch": 0,
+      "elapsed": 977.6333333327728,
+      "scene": "valley",
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "large irregular clusters pale amber growths"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "leaves and stems"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:902",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "round individual beads deep orange-red growths"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark",
+            "details": "bare branches among leaves"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark",
+            "details": "bare branches among leaves"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems",
+            "details": "small paired ovals dark violet growths"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin",
+            "smell": "faintly sweet"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "details": "dense blades"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark",
+            "details": "bare branches among leaves"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5854.317657676332,
+            "y": -1756.4165627907792
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur",
+            "sound": "soft rustling"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous",
+            "smell": "fresh green"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:898",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "ribbed round",
+            "color": "pale green",
+            "texture": "fine matte skin",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:856",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "ribbed round",
+            "color": "pale green",
+            "texture": "fine matte skin",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:868",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "ribbed round",
+            "color": "pale green",
+            "texture": "fine matte skin",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:858",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth",
+            "smell": "sweet"
+          },
+          "motion": "still",
+          "count": 2
+        }
+      ],
+      "inventory": [
+        "object:898",
+        "object:856",
+        "object:868",
+        "object:858"
+      ]
+    },
+    "completion": {
+      "kind": "completion",
+      "token": {
+        "session": "capture-1",
+        "actor": "aster",
+        "epoch": 0,
+        "sequence": 354
+      },
+      "link": "exact-active-or-synchronous-request",
+      "request": {
+        "type": "strike",
+        "targetId": "object:627"
+      },
+      "result": {
+        "ok": true,
+        "code": "piece_displaced",
+        "durationSeconds": 2.4560933288557245,
+        "resultObjectId": "object:902"
+      },
+      "eventId": 867,
+      "end": {
+        "scene": "valley",
+        "position": {
+          "x": 6079.99999765025,
+          "y": -1922.5439432642095
+        },
+        "at": 977.6333333327728,
+        "epoch": 0
+      },
+      "route": null,
+      "arrival": null,
+      "recordSequence": 1062
+    },
+    "liveExperiment": {
+      "id": 334,
+      "at": 977.6333333327728,
+      "primitive": "strike",
+      "targetId": "object:627",
+      "ok": true,
+      "code": "piece_displaced",
+      "durationSeconds": 2.4560933288557245,
+      "actionId": 867,
+      "resultObjectId": "object:902"
+    },
+    "liveEvent": {
+      "id": 867,
+      "at": 977.6333333327728,
+      "type": "action",
+      "details": {
+        "action": {
+          "type": "strike",
+          "targetId": "object:627"
+        },
+        "result": {
+          "ok": true,
+          "code": "piece_displaced",
+          "resultObjectId": "object:902",
+          "durationSeconds": 2.4560933288557245,
+          "handling": {
+            "source": "experienced",
+            "activeActionSeconds": 2.4560933288557245,
+            "effort": "rising"
+          },
+          "riskCost": 0,
+          "startScene": "valley",
+          "scene": "valley"
+        },
+        "context": "comfortable|empty|known|comfortable|empty|comfortable|outside",
+        "startPosition": {
+          "x": 6079.99999765025,
+          "y": -1922.5439432642095
+        },
+        "scene": "valley",
+        "position": {
+          "x": 6079.99999765025,
+          "y": -1922.5439432642095
+        },
+        "hydration": 99.76716155430263,
+        "nourishment": 98.37777777778012,
+        "thermal": {
+          "hot": 3.044818090285034,
+          "cold": 0,
+          "wetness": 0
+        },
+        "flask": 0
+      }
+    }
+  },
+  "frames": [
+    {
+      "t": 58515,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 975.2499999994417,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5802.169527827867,
+            "y": -1772.88607768346
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6075.817087887328,
+              "y": -1923.4889530221183
+            },
+            {
+              "x": 6082.460238363537,
+              "y": -1919.0315376555156
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "hands": [
+            {
+              "x": 6070.121634221646,
+              "y": -1916.0599639295347
+            },
+            {
+              "x": 6076.849318275798,
+              "y": -1911.731191901868
+            }
+          ]
+        }
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58530,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 975.4999999994415,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5802.169527827867,
+            "y": -1772.88607768346
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6078.247676600302,
+              "y": -1927.1114035316778
+            },
+            {
+              "x": 6084.890827076511,
+              "y": -1922.6539881650751
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "hands": [
+            {
+              "x": 6070.739934875921,
+              "y": -1917.020913461147
+            },
+            {
+              "x": 6077.4676189300735,
+              "y": -1912.6921414334804
+            }
+          ]
+        }
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58545,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 975.7499999994412,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5839.157998269969,
+            "y": -1779.0588448388157
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6080.678265313277,
+              "y": -1930.7338540412372
+            },
+            {
+              "x": 6087.321415789486,
+              "y": -1926.2764386746346
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "hands": [
+            {
+              "x": 6071.244068962453,
+              "y": -1917.8044277773176
+            },
+            {
+              "x": 6077.971753016605,
+              "y": -1913.475655749651
+            }
+          ]
+        }
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58560,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 975.999999999441,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5839.157998269969,
+            "y": -1779.0588448388157
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6083.108854026251,
+              "y": -1934.3563045507967
+            },
+            {
+              "x": 6089.75200450246,
+              "y": -1929.898889184194
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "hands": [
+            {
+              "x": 6071.748203048985,
+              "y": -1918.5879420934882
+            },
+            {
+              "x": 6078.475887103137,
+              "y": -1914.2591700658215
+            }
+          ]
+        }
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58575,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 976.2499999994408,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5817.70648878942,
+            "y": -1748.3003867987045
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6073.215024835228,
+              "y": -1919.6109441353544
+            },
+            {
+              "x": 6079.858175311438,
+              "y": -1915.1535287687518
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "hands": [
+            {
+              "x": 6072.252337135516,
+              "y": -1919.3714564096588
+            },
+            {
+              "x": 6078.980021189669,
+              "y": -1915.042684381992
+            }
+          ]
+        }
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58590,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 976.4999999994405,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5817.70648878942,
+            "y": -1748.3003867987045
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6064.924871823504,
+              "y": -1907.2556374389383
+            },
+            {
+              "x": 6071.568022299713,
+              "y": -1902.7982220723356
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "still"
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58605,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 976.7499999994403,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5854.317657676332,
+            "y": -1756.4165627907792
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6067.169790565348,
+              "y": -1910.6013729790175
+            },
+            {
+              "x": 6073.812941041558,
+              "y": -1906.1439576124149
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "still"
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58620,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 976.9999999994401,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5854.317657676332,
+            "y": -1756.4165627907792
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6069.414709307192,
+              "y": -1913.9471085190967
+            },
+            {
+              "x": 6076.057859783402,
+              "y": -1909.489693152494
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "still"
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58635,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 977.2499999994399,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5854.317657676332,
+            "y": -1756.4165627907792
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6071.659628049038,
+              "y": -1917.2928440591759
+            },
+            {
+              "x": 6078.302778525247,
+              "y": -1912.8354286925733
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "still"
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    },
+    {
+      "t": 58650,
+      "actor": "aster",
+      "epoch": 0,
+      "scene": "valley",
+      "at": 977.4999999994396,
+      "position": {
+        "x": 6079.99999765025,
+        "y": -1922.5439432642095
+      },
+      "awake": true,
+      "peer": {
+        "id": "mira",
+        "position": {
+          "x": 6077.463429385836,
+          "y": -1920.078026822154
+        }
+      },
+      "objects": [
+        {
+          "id": "object:875",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:881",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:896",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:900",
+          "scene": "valley",
+          "position": {
+            "x": 6077.463429385836,
+            "y": -1920.078026822154
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:775",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 19
+        },
+        {
+          "id": "object:884",
+          "scene": "valley",
+          "position": {
+            "x": 6098.304055672685,
+            "y": -1898.661133993229
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:627",
+          "scene": "valley",
+          "position": {
+            "x": 6056.8664374866485,
+            "y": -1888.0666265733032
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:625",
+          "scene": "valley",
+          "position": {
+            "x": 6093.586844077398,
+            "y": -1986.3451142931822
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 39
+        },
+        {
+          "id": "object:886",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002626221051,
+            "y": -1922.6170915180571
+          },
+          "appearance": {
+            "shape": "large irregular clusters",
+            "color": "pale amber",
+            "texture": "soft waxy skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:845",
+          "scene": "valley",
+          "position": {
+            "x": 6000.00261853342,
+            "y": -1922.614392459378
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:855",
+          "scene": "valley",
+          "position": {
+            "x": 6000.002328869245,
+            "y": -1922.4585947346543
+          },
+          "appearance": {
+            "shape": "round individual beads",
+            "color": "deep orange-red",
+            "texture": "smooth firm skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:843",
+          "scene": "valley",
+          "position": {
+            "x": 6160.08326041092,
+            "y": -1917.4559006862983
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:778",
+          "scene": "valley",
+          "position": {
+            "x": 6001.988521464303,
+            "y": -1942.4249497764788
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 7
+        },
+        {
+          "id": "object:623",
+          "scene": "valley",
+          "position": {
+            "x": 6165.180322471428,
+            "y": -1897.864451200351
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:776",
+          "scene": "valley",
+          "position": {
+            "x": 6056.709954057916,
+            "y": -2055.1503663516664
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:777",
+          "scene": "valley",
+          "position": {
+            "x": 6117.57381667936,
+            "y": -1779.9681563089734
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 43
+        },
+        {
+          "id": "object:889",
+          "scene": "valley",
+          "position": {
+            "x": 6079.997675979731,
+            "y": -2077.543943230492
+          },
+          "appearance": {
+            "shape": "tiny elongated clusters",
+            "color": "cream yellow",
+            "texture": "fine dimpled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:626",
+          "scene": "valley",
+          "position": {
+            "x": 6191.659384534103,
+            "y": -1801.867043646012
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 46
+        },
+        {
+          "id": "object:780",
+          "scene": "valley",
+          "position": {
+            "x": 6068.331069829432,
+            "y": -2145.083575877682
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:235",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 45
+        },
+        {
+          "id": "object:236",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "low tangled stems",
+            "color": "green and purple",
+            "texture": "prickly stems"
+          },
+          "motion": "still",
+          "count": 17
+        },
+        {
+          "id": "object:852",
+          "scene": "valley",
+          "position": {
+            "x": 5921.332569895512,
+            "y": -1762.7215765392684
+          },
+          "appearance": {
+            "shape": "small paired ovals",
+            "color": "dark violet",
+            "texture": "slightly wrinkled skin"
+          },
+          "motion": "still",
+          "count": 1
+        },
+        {
+          "id": "object:863",
+          "scene": "valley",
+          "position": {
+            "x": 6079.999930488615,
+            "y": -2157.538917847934
+          },
+          "appearance": {
+            "shape": "round",
+            "color": "red-green",
+            "texture": "smooth"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:624",
+          "scene": "valley",
+          "position": {
+            "x": 6313.645184133503,
+            "y": -1858.242949548483
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 47
+        },
+        {
+          "id": "object:779",
+          "scene": "valley",
+          "position": {
+            "x": 6233.0700520498285,
+            "y": -1718.2460403725852
+          },
+          "appearance": {
+            "shape": "tuft of narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 40
+        },
+        {
+          "id": "object:628",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "branching trunk with a leafy crown",
+            "color": "brown and green",
+            "texture": "rough bark"
+          },
+          "motion": "still",
+          "count": 0
+        },
+        {
+          "id": "object:842",
+          "scene": "valley",
+          "position": {
+            "x": 6296.728128510981,
+            "y": -1763.1714208172339
+          },
+          "appearance": {
+            "shape": "oval",
+            "color": "dark red",
+            "texture": "finely dimpled"
+          },
+          "motion": "still",
+          "count": 2
+        },
+        {
+          "id": "object:630",
+          "scene": "valley",
+          "position": {
+            "x": 5854.317657676332,
+            "y": -1756.4165627907792
+          },
+          "appearance": {
+            "shape": "small furry body with long ears",
+            "color": "brown-grey",
+            "texture": "fur"
+          },
+          "motion": "moving",
+          "count": 1
+        },
+        {
+          "id": "object:840",
+          "scene": "valley",
+          "position": {
+            "x": 5762.61934469126,
+            "y": -2000.083040967063
+          },
+          "appearance": {
+            "shape": "long narrow blades",
+            "color": "green",
+            "texture": "fibrous"
+          },
+          "motion": "still",
+          "count": 1
+        }
+      ],
+      "grips": [
+        {
+          "slot": 0,
+          "visibility": "occupied",
+          "position": {
+            "x": 6067.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:883",
+            "appearance": {
+              "shape": "large irregular clusters",
+              "color": "pale amber",
+              "texture": "soft waxy skin"
+            }
+          }
+        },
+        {
+          "slot": 1,
+          "visibility": "occupied",
+          "position": {
+            "x": 6087.463429385836,
+            "y": -1920.078026822154
+          },
+          "body": {
+            "id": "object:837",
+            "appearance": {
+              "shape": "long narrow blades",
+              "color": "green",
+              "texture": "fibrous"
+            }
+          }
+        }
+      ],
+      "ownMotor": {
+        "visibility": "pose",
+        "geometry": {
+          "body": {
+            "x": 6079.99999765025,
+            "y": -1922.5439432642095
+          },
+          "hands": [
+            {
+              "x": 6073.904546790882,
+              "y": -1920.6385795992549
+            },
+            {
+              "x": 6080.547697267091,
+              "y": -1916.1811642326522
+            }
+          ]
+        }
+      },
+      "peerMotor": {
+        "visibility": "still"
+      },
+      "ownLocalContact": {
+        "visibility": "unknown"
+      },
+      "peerLocalContact": {
+        "visibility": "unknown"
+      }
+    }
+  ]
+}
