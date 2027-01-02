@@ -22,5 +22,16 @@ export function createPrivateSourceOutputMemory(scope,attest){
   const unseenVisibleDetail=q.detail!==null&&!detail&&earlier.some(e=>e.detail!==null&&e.detail!==q.detail);
   return no('tentative-own-source-output-expectation',{basic,detail,unseenVisibleDetail,detailStatus:unseenVisibleDetail?'visible-detail-differs-from-prior':detail?'prior-matching-visible-detail':'no-detail-evidence'});
  }
- return Object.freeze({receive,read,inspect:()=>records.map(e=>structuredClone(e)),close(){closed=true;records.length=0;seen.clear();}});
+ // Keep exact firsthand episodic recall separate from the distinct-source
+ // abstraction test. An earlier paid experience is not current availability.
+ function readEpisodic(q){
+  const abstract=read(q);if(abstract.reason==='invalid-query')return abstract;
+  if(q.detail===null)return no('no-exact-visible-detail');
+  const xs=records.filter(e=>e.completedAt<q.at&&e.source===q.source&&e.sourceCue===q.sourceCue&&e.detail===q.detail&&e.motor===q.motor);
+  if(!xs.length)return no('no-prior-own-source-episode');
+  const cues=new Set(xs.map(x=>x.outputCue));
+  if(cues.size!==1)return no('conflicting-own-source-episodes',{events:xs.map(x=>x.event)});
+  return no('own-source-episodic-expectation',{top:xs[0].outputCue,events:xs.map(x=>x.event),count:xs.length,latestAt:xs.at(-1).completedAt,availability:'unknown',provenance:'own-paid-experience'});
+ }
+ return Object.freeze({receive,read,readEpisodic,inspect:()=>records.map(e=>structuredClone(e)),close(){closed=true;records.length=0;seen.clear();}});
 }

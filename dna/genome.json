@@ -1355,7 +1355,8 @@
         "own-output-continuity",
         "private-observed-source-output-expectation",
         "private-source-detail-inquiry",
-        "private-cost-aware-equivalent-inquiry"
+        "private-cost-aware-equivalent-inquiry",
+        "private-own-source-episodic-recall"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
@@ -1370,7 +1371,11 @@
       },
       "sourceDetailInquiryScope": "Optional candidate curiosity when own familiar coarse source appearance has a visibly unfamiliar detail; only existing host action, prior own experience and safe priority. No encoded material value.",
       "costAwareInquiryEntrypoint": "costAwareSourceInquiry",
-      "costAwareInquiryScope": "Compare different native motor choices for one identical unfamiliar perceptual question only when both already meet inquiry guards, and empirically estimated paid time bands separate. Research-only no default ranking."
+      "costAwareInquiryScope": "Compare different native motor choices for one identical unfamiliar perceptual question only when both already meet inquiry guards, and empirically estimated paid time bands separate. Research-only no default ranking.",
+      "sourceEpisodicRecall": {
+        "method": "readEpisodic",
+        "scope": "Earlier paid same source, currently matching observed detail and motor; consistent outcome only, availability unknown; distinct-source abstraction stays separate."
+      }
     },
     {
       "id": "derive-output-relevance",

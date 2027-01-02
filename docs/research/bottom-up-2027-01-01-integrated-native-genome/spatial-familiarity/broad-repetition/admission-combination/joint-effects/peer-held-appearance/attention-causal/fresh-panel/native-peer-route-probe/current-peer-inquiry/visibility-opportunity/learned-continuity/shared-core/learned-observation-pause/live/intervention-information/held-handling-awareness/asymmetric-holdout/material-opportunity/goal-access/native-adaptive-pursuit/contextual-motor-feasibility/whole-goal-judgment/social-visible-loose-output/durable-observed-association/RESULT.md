@@ -23,3 +23,11 @@ audit only, not supplied to the learner.
 retention, not a causal action/survival test or claim of replicated
 independent population performance. Existing recent read behavior
 unchanged; no default activation.
+
+Follow-up: explicit own same-source episodic recall was added and
+audited separately in source-detail-learning/episodic-recall.
+29 of the30 older observed forecasts were also predictable from earlier
+own episodic memory, even though the distinct-source abstract
+predictor abstained or erred. Only one was incremental to own exact
+source/motor recall. This refines the comparative finding, not the
+30/30 verified retention accuracy.
