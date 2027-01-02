@@ -1636,3 +1636,31 @@ beyond complete acquisition chains;852 paired novel-output time-window
 predictions local Brier0.05786 vs broad0.16401. Positive-only comparator
 better on616 shared forecasts (0.02508 vs0.07728); censor-aware covers
 236 additional paired cases. Preserve mixed result, no active policy.
+
+### Learning which body's timing models to trust (exploratory)
+Reapply the generic private learned sensory expert judgment to earlier
+direct bodily timing forecasts. Completed nonoverlapping individual
+windows only, different channels/horizons scoped independently. New
+retrospective comparison across two previously inspected native lives:
+616 shared novel-output forecasts,38 changes, Brier .06998 versus
+censor-aware .07728, worse than fixed positive-only .02508. None of187
+currently relevant need forecasts changed. Permit earlier repeated
+paid samples to calibrate, not score: exact same novel ledger all
+sites;36 switches including10 current-need forecasts, Brier .07180,
+current-need .07430 vs censor-aware .07777. Mixed, not prospective
+or action proof. Freeze both protocols and new native habitats before
+inspecting next trajectories. No policy change or added reward.
+
+### Independent native temporal-care replication
+74281 zero eligible care gates;74282 Aster 1693.833s with independent
+private earlier 34.3s relief timing, chose an actual5.017s wait instead
+of actual1.941s repeat sample. Both later completed the same three
+paid samples; earlier paid ingestion's authenticated direct
+hunger/energy relief1727.467s identical in both, exact receipt and
+same observed feedback verified even without canonical acquisition
+chain. Prior22 streams and complete173 original withheld native fields
+matched;4,775 care checks. Small final bodily stock differences at
+identical intake/health, no efficiency or survival result. A second
+agent and independent habitat demonstrate same inherited timing
+appraisal applying private experience, not prescribed learned delay.
+Full89-module160-capability5-port package passed.

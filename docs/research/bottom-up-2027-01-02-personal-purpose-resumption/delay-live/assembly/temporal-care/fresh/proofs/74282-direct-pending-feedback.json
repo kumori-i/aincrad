@@ -1,0 +1,126 @@
+[
+  {
+    "seed": 74282,
+    "arm": "active",
+    "rawSha256": "5ad358a913cf1a2684cacd3bc1f835447208ff48c14eb63411e157bb4f7552b5",
+    "gateAt": 1693.8333333321216,
+    "pending": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:896",
+      "motor": "sample",
+      "ingestionId": "ingestion:258",
+      "receipt": "[{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":495},1246]",
+      "sampledAt": 1693.1666666654555,
+      "ok": true,
+      "paid": 1.9416433469045682
+    },
+    "exactPaidReceipt": true,
+    "feedback": [
+      {
+        "t": 103648,
+        "actor": "aster",
+        "epoch": 0,
+        "feedback": {
+          "id": "feedback:263",
+          "ingestionId": "ingestion:258",
+          "at": 1727.4666666654243,
+          "objectId": "object:896",
+          "actionId": 1246,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "authentic": true
+      }
+    ],
+    "canonicalChain": 0,
+    "following": [
+      {
+        "at": 1701.466666665448,
+        "target": "object:896",
+        "paid": 1.940831641297798,
+        "ingestion": "ingestion:259"
+      },
+      {
+        "at": 1704.0833333321123,
+        "target": "object:829",
+        "paid": 1.9400595230406064,
+        "ingestion": "ingestion:260"
+      },
+      {
+        "at": 1706.6999999987765,
+        "target": "object:827",
+        "paid": 1.9393250614351711,
+        "ingestion": "ingestion:262"
+      }
+    ]
+  },
+  {
+    "seed": 74282,
+    "arm": "memory-withheld",
+    "rawSha256": "96ac2f0585040268fbc4d6d95fc43d111f30ff493eae7b7016b3cfbc6dd89b88",
+    "gateAt": 1693.8333333321216,
+    "pending": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:896",
+      "motor": "sample",
+      "ingestionId": "ingestion:258",
+      "receipt": "[{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":495},1246]",
+      "sampledAt": 1693.1666666654555,
+      "ok": true,
+      "paid": 1.9416433469045682
+    },
+    "exactPaidReceipt": true,
+    "feedback": [
+      {
+        "t": 103648,
+        "actor": "aster",
+        "epoch": 0,
+        "feedback": {
+          "id": "feedback:263",
+          "ingestionId": "ingestion:258",
+          "at": 1727.4666666654243,
+          "objectId": "object:896",
+          "actionId": 1246,
+          "provenance": "sampled",
+          "effect": "sustained",
+          "hunger": "easing",
+          "thirst": "unchanged",
+          "energy": "easing",
+          "pain": "none"
+        },
+        "authentic": true
+      }
+    ],
+    "canonicalChain": 0,
+    "following": [
+      {
+        "at": 1695.7833333321198,
+        "target": "object:896",
+        "paid": 1.940831641297798,
+        "ingestion": "ingestion:259"
+      },
+      {
+        "at": 1698.399999998784,
+        "target": "object:829",
+        "paid": 1.9400595230406064,
+        "ingestion": "ingestion:260"
+      },
+      {
+        "at": 1701.0166666654484,
+        "target": "object:827",
+        "paid": 1.9393250614351711,
+        "ingestion": "ingestion:261"
+      }
+    ]
+  }
+]

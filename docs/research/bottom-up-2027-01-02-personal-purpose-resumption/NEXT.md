@@ -72,3 +72,22 @@ do not infer survival/independent generalization until this holds up.
 No runs underway at end of this cycle. The static source and panel are
 durable on the verified research branch, reconstructed in a clean lab
 before publication.
+
+### Next frozen prospective test: individual judgment about predictions
+Temporal-care independent shadows completed: 74281 zero gates; 74282
+one gate at1693.833s. Preserve both. Matched pair proof separately
+archived after actual native completion. The next core genome question
+is not simply more retries but learning when one's own predictions
+are reliable. Earlier direct timing comparison gave mixed findings
+and retrospective reliability selection improved only a little. Two
+new static untouched habitats74283/74284 have been frozen in
+`direct-effect-time/prospective/`. Run both 1800s shadow lives
+and verify all physical paid feedback, exact prior-only nonoverlap,
+same novel-target ledger parity; compare fixed broad, local censor-aware,
+fixed positive-only, and both own learned-reliability alternatives
+with unchanged calibration criteria. No additional choices or bodily
+care effects yet; assess uncertainty and currently relevant need
+coverage, not just aggregate scores. Follow with one actual matched
+native choice only if a real safe existing opportunity and supported
+judgment differ from baseline. Durable social memory remains separate
+from transient intention and private to the individual.

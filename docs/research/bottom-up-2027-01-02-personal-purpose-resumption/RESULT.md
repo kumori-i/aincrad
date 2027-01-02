@@ -212,3 +212,37 @@ benefit or generalized learned skill. Both later two paid contacts,
 no verified new target body effect. Independent 74281/82 social replay
 strict complete sampled visibility13 source candidates12 exact one
 unverified zero wrong; no fresh comparable older info-choice gate.
+
+## Learning which bodily timing representations to trust
+Earlier paid direct samples without complete acquisition lineage still
+provided authenticated bodily effect timing; new independent native
+shadows74281/82 yielded345 actual samples,337 with traced feedback,97
+additional direct-recognized episodes beyond complete chains. Local
+timing beat broad on852 supported novel-output forecasts; positive-only
+still beat censor-aware on616 shared predictions. A subsequent
+exploratory prior-only replay reused generic learned reliability:
+38 of616 shared predictions changed, Brier .06998 vs .07728, but no
+current-need prediction changed. With all earlier paid samples as
+calibration, the exact same novel ledger gave36 changes,10 currently
+needed; overall .07180, relevant-need .07430 vs censor-aware .07777.
+Both adaptive methods still lose to fixed positive-only .02508 overall.
+No action, no claim of independent adaptive validation; see
+direct-effect-time/RESULT.md. Freeze the next two new static lives
+before any outcome and evaluate all representations on them unchanged.
+
+## Independent timing judgment replication
+74282 Aster independently chose existing nonurgent wait at1693.833s
+from prior personal timing; actual wait5.017s vs real sample1.941s.
+The same sample occurred5.683s later, same three paid samples in both;
+identical prior-ingestion authentic direct hunger/energy relief at
+1727.467s. This direct feedback was not captured by full canonical
+acquisition chain reconstruction, but exact actual receipt and
+authentic same-ingestion feedback are verified. Twenty-two before-choice
+streams exact,173 full withheld original shadow fields exact after
+normalizing world UUID;2,387/2,388 independent arm checks. All three
+study sites retained including74281 no gate. Both final health100,
+identical intake; modest final stock differences, no efficiency or
+survival claim. Replicates timing-influenced choice across independent
+Mira and Aster contexts. Full89-module,160-capability,5-port DNA package
+tests passed. Prospective timing-expert panel74283/84 frozen separately,
+no agent outcomes yet.

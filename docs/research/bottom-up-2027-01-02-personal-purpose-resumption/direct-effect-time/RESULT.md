@@ -23,3 +23,47 @@ alternative as universally better. Next study whether the individual
 can select trustworthy forecasting representations based entirely on
 its own earlier completed horizon errors, rather than impose an expert
 globally. No action influence, task reward or survival claim.
+
+## Exploratory prior-only expert reliability replay (not a fresh holdout)
+Replayed the existing shared supported histories with the already
+implemented generic own sensory expert judgment. For each private
+actor/lifetime/channel/horizon, reserve nonoverlapping calibration
+intervals starting at actual completion, advance only from completed
+windows strictly preceding the next decision, and require at least four
+matching-context earlier observations including both event types. No
+future evidence, peer evidence, new reward, action change, or across-life
+memory. This is a retrospective test designed after inspecting the
+representation tradeoff, not independent confirmation.
+
+74275: 100 paired scores,59 earlier nonoverlapping mature calibrations,
+17 skipped overlaps,24 still pending at last query; no selection change.
+74281/74282:616 paired scores,309 earlier mature calibrations,259 skipped
+overlaps,48 pending at last query. Forty-five choices had sufficient mixed
+prior evidence; in 38 the agent selected positive-only. Aggregate
+adaptive Brier0.06998 vs censor-aware0.07728 (9.45% lower), still worse
+than positive-only0.02508. None of the 187 current-need predictions
+changed; no benefit where bodily urgency actually mattered. Earlier
+calibration separated by actor/site, and representations only compared
+where BOTH support a forecast. No selection authority; not a reason to
+hardwire either expert, claim practical decision gain, or relax the
+prior-only evidence gate. Next independent test should build calibration
+from all eligible actual paid sample outcomes (rather than just novel
+objects), then score subsequent never-sampled targets in a new life.
+
+## All-paid calibration, same novel output scores
+A second exploratory replay used earlier repeated paid sample episodes
+for calibration, without scoring repeated objects. Exact novel ledger
+parity: all144,324,528 previously paired novel forecasts unchanged across
+the three histories. Broader calibration provided 493/566/1378 supported
+paired opportunities and 120/183/289 mature nonoverlapping windows.
+74275 now selected an alternative in4 of100 novel shared forecasts,
+lowering Brier .055 to .04961. On the two independent-of-original-
+development but previously inspected histories74281/74282, 36 of616
+novel forecasts used the learned expert (including current need), with
+aggregate Brier .07180, worse than the novel-only adaptive .06998 but
+better than censor-aware .07728. Current-need Brier .07430 vs censor-aware
+.07777; positive-only remains much better. These are exploratory
+later analyses of the same lives, not new prospective confirmation.
+Do not activate or claim that expanding calibration always improves
+judgment. Preserve both methods for a prospectively frozen comparison
+on truly untouched habitats, with uncertainty and urgency safeguards.

@@ -53,3 +53,18 @@ Independent holdout preparation is complete in fresh/: two static
 starts74281/74282, selected by the pre-existing diversity/density
 criterion with all prior starts excluded. Exact source reconstructed.
 No fresh native runs or outcome claims yet.
+
+## Frozen independent replication complete
+74281 no gate (66 offers,1,263 checks);74282 native active vs withheld
+Aster1693.833s, prior isolated relief34.3s, pending0.667s earlier.
+Actual wait5.017s versus sampled1.941s; then same three paid samples
+with next active sample5.683s later. Exactly matching prior direct
+sample's authentic hunger/energy relief1727.467s in both. No full
+canonical acquisition chain for that pending ingestion, but actual
+receipt and matching direct feedback independently verified.
+22 exact before-choice streams,173 previous full withheld shadow
+fields exact except normalized run identity,4,775 arm offer checks.
+Small final body stock differences with identical intake and health;
+not efficiency or survival evidence. The timing-based decision
+replicates across Aster and Mira on distinct native sites. Details
+and full paired ledger in fresh/RESULT.md.
