@@ -33,5 +33,17 @@ export function createPrivateSourceOutputMemory(scope,attest){
   if(cues.size!==1)return no('conflicting-own-source-episodes',{events:xs.map(x=>x.event)});
   return no('own-source-episodic-expectation',{top:xs[0].outputCue,events:xs.map(x=>x.event),count:xs.length,latestAt:xs.at(-1).completedAt,availability:'unknown',provenance:'own-paid-experience'});
  }
- return Object.freeze({receive,read,readEpisodic,inspect:()=>records.map(e=>structuredClone(e)),close(){closed=true;records.length=0;seen.clear();}});
+ // A personally observed source's material appearance is a relation
+ // separate from which motor produced it. Do not claim that another
+ // motor can produce it, or that a particular output is still available.
+ function readAppearance(q){
+  if(closed||!match(s,q)||!str(q.source)||!str(q.sourceCue)||!(q.detail===null||str(q.detail))||!finite(q.at))return no('invalid-query');
+  if(q.detail===null)return no('no-exact-visible-detail');
+  const earlier=records.filter(e=>e.completedAt<q.at&&e.sourceCue===q.sourceCue&&e.detail===q.detail),exact=earlier.filter(e=>e.source===q.source),similar=earlier.filter(e=>e.source!==q.source),xs=exact.length?exact:similar;
+  if(!xs.length||!exact.length&&new Set(xs.map(e=>e.source)).size<2)return no('insufficient-own-appearance-relation');
+  const cues=new Set(xs.map(e=>e.outputCue));
+  if(cues.size!==1)return no('conflicting-own-appearance-relation',{events:xs.map(e=>e.event)});
+  return no('own-source-appearance-association',{level:exact.length?'same-visible-source':'matching-detail-distinct-sources',top:xs[0].outputCue,events:xs.map(e=>e.event),motors:[...new Set(xs.map(e=>e.motor))],distinct:new Set(xs.map(e=>e.source)).size,availability:'unknown',actionEffect:'conditional-on-actually-produced',provenance:'own-paid-experience'});
+ }
+ return Object.freeze({receive,read,readEpisodic,readAppearance,inspect:()=>records.map(e=>structuredClone(e)),close(){closed=true;records.length=0;seen.clear();}});
 }

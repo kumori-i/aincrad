@@ -1363,7 +1363,8 @@
         "private-source-output-state-expectation",
         "private-conditional-possession-chain",
         "private-conditional-possession-purpose",
-        "private-retained-possession-intent"
+        "private-retained-possession-intent",
+        "private-own-motor-independent-source-appearance"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
@@ -1404,7 +1405,11 @@
         "minBodyTargets": 2,
         "maxOptions": 64
       },
-      "retainedPossessionIntentScope": "Retain a tentative personally relevant possession purpose only after actual matching own observed source outcome; query current visible exact output and native optional custody options, discard confirmed/contradicted/expired purpose. No subsequent action template or default authority."
+      "retainedPossessionIntentScope": "Retain a tentative personally relevant possession purpose only after actual matching own observed source outcome; query current visible exact output and native optional custody options, discard confirmed/contradicted/expired purpose. No subsequent action template or default authority.",
+      "sourceAppearanceAssociation": {
+        "method": "readAppearance",
+        "scope": "Motor-independent own observed material appearance; same visible source, or >=2 matching-detail distinct source identities with consistent output, availability and other motor effect unknown."
+      }
     },
     {
       "id": "derive-output-relevance",
@@ -2086,7 +2091,8 @@
         "dna/experimental/private-observed-sequence-memory.mjs",
         "dna/experimental/observed-predecessor-association.mjs",
         "dna/experimental/private-observed-source-output.mjs",
-        "dna/experimental/observed-output-inquiry.mjs"
+        "dna/experimental/observed-output-inquiry.mjs",
+        "dna/experimental/observed-novel-output-inquiry.mjs"
       ],
       "factory": "createPrivateHeldGestureMemory",
       "requires": [
@@ -2111,7 +2117,8 @@
         "tentative-visible-peer-source-association",
         "private-peer-visible-source-output-expectation",
         "private-visible-observed-output-inquiry",
-        "private-durable-visible-source-relation"
+        "private-durable-visible-source-relation",
+        "private-observed-novel-source-inquiry"
       ],
       "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation.",
       "observedSequenceEntrypoint": "createPrivateObservedSequenceMemory",
@@ -2144,7 +2151,13 @@
         "conflict": "abstain",
         "authority": false,
         "availability": "unknown"
-      }
+      },
+      "observedNovelOutputEntrypoint": "observedNovelOutputInquiry",
+      "observedNovelOutputParameters": {
+        "nearTie": 1.5,
+        "maxOptions": 64
+      },
+      "observedNovelOutputScope": "Earlier observer-local appearance expectation not already supported by own material association; own prior paid physical competence, current native menu and safety; no body value, motor copying or default authority."
     }
   ],
   "experimentalRuntime": {
