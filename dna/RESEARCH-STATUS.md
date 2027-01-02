@@ -1160,3 +1160,14 @@ native trajectories exactly reproduce the former native decisions
 causal results do not by themselves prove the extracted version in an
 unseen live case; next frozen 74254 gate will test it. No world/task labels
 or action dispatch within the portable mechanism.
+
+### Jan2 06:28 UTC: private observation of peer action sequences
+Three native lives: ten new visible peer-held appearances, seven followed
+by a continuously visible gesture on the same item. All seven tentative
+own-template gesture labels match actual peer action and target in
+separate evaluation. Mira retains two consistent similar fruit-cue sample
+observations, but no third eligible appearance; no learned prediction or
+choice yet. Source identity inference:8 candidates,5 strictly verified
+all correct;3 additional terminal labels consistent but not strict
+proof,2 abstentions outside own prior reach. Source motor/peer reward
+never input. Two extended ordinary lives underway. Research-only.

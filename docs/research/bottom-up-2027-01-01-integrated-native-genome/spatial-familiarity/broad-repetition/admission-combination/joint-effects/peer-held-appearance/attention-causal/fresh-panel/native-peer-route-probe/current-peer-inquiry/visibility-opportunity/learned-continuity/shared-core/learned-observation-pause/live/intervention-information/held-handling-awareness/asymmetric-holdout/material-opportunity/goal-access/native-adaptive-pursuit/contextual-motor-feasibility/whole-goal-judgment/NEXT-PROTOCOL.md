@@ -63,3 +63,15 @@ the individual's own or verifiably observed peer experience supports
 it, or when bounded inquiry is justified. Do not hardcode food, grass,
 rabbit, producing or harvesting rules. A transport-adapter refinement
 alone is not the project's goal.
+
+The same-endpoint failed-plan reconsideration showed no eligible
+alternative in either 74247 or74256 after identical interruption;
+broader access-choice experiment likewise null at74247. Do not
+keep tuning local route heuristics at the expense of genome development.
+The social observation prototype now checks actual continuous new-held
+appearance, subsequent same-item gesture recognized from own experience,
+and tentative visible source association. Extended ordinary lives
+74258/74257 seek later distinct appearance from existing genuine social
+experience. If no new opportunity, preserve null and pursue a more
+frequent naturally observed manipulation transition rather than seed
+knowledge or loosen proof requirements.
