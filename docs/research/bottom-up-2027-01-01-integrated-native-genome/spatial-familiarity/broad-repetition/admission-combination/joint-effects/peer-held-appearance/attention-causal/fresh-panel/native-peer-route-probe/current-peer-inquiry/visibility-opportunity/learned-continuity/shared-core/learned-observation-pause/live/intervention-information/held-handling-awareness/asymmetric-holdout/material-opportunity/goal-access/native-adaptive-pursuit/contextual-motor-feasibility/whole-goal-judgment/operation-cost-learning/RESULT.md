@@ -34,3 +34,19 @@ personally supported motors with nonoverlap cost bands. The prospective
 first native gate 74264 at439.6333s Mira, object568, pull vs cheaper
 strike, is frozen as the next causal experiment. All earlier gates
 shadow. No task-specific action or target names inside learner.
+
+## Separate physical-effect plausibility from cost
+Reused the existing outcome predictor, not a new task-specific prior.
+Across the six lives,552 later true physically attested outcomes had
+at least two distinct earlier same-cue/motor records. Binary detachment
+Brier sum17.6766 using cue/motor vs21.9718 motor-only vs50 uniform
+four-category prior. No selection authority; the target here is an
+observed physical effect, not reward.
+At the two cost-aware opportunities, diagnostic cost divided by
+tentative effect probability favored the cheaper motor. However
+independent same-cue/motor samples were only1 vs2 and1 vs1. That is
+insufficient for a confident probability or true expected cost per
+success (repeated trials may not be independent). Do not turn cost
+alone, or this division, into a universal decision rule. A combined
+judgment mechanism needs more actual evidence and uncertainty.
+1405 strict chronology/receipt checks.
