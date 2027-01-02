@@ -1,0 +1,29 @@
+const temporalCareArm=process.env.TEMPORAL_CARE_ARM||'shadow';a.ok(['shadow','active','memory-withheld'].includes(temporalCareArm));
+const temporalCareOffers=[],temporalCareDecisions=[];let temporalCareUsed=false,temporalCarePending=null;
+function temporalCare(n,base,alternative){
+ if(temporalCareUsed)return undefined;
+ const body=bodySignals(n),sc=scope.get(n.id),v=view(n),target=base.targetId,o=v.objects.find(x=>x.id===target&&x.scene===v.scene);
+ // Innate body interface only: moderate waning energy, content hunger,
+ // quenched thirst, settled body. Existing more urgent care ran first.
+ if(!sc||sc.epoch!==n.epoch||body.energy!=='waning'||body.hunger!=='content'||body.thirst!=='quenched'||body.overall!=='settled'||!bodyAllows(body,n.lifecycle)||!o||!cue(o)||!v.inventory.includes(target))return undefined;
+ const sx={...sc,scene:v.scene},detail=o.appearance.details??null,need='energy',prior=metabolicReceipts.filter(x=>x.t<tick&&x.actor===n.id&&x.receipt.token.session===sx.session&&x.receipt.token.epoch===sx.epoch&&x.request.type===base.type&&x.request.targetId===target&&x.receipt.result.ok&&x.receipt.result.durationSeconds>0&&x.receipt.result.ingestionId).at(-1);
+ if(!prior)return undefined;
+ const req=rows.find(x=>x.row.kind==='request'&&same(x.row.token,prior.receipt.token)),earlier=delayQueries.find(q=>q.actor===n.id&&q.scope.session===sx.session&&q.scope.epoch===sx.epoch&&q.t===req?.t&&q.target===target&&q.cue===cue(o)&&q.detail===detail);
+ if(!earlier)return undefined;
+ const p=delayPort(sx),q={...sx,at:n.elapsed,target,cue:cue(o),detail,motor:base.type,need,ingestionId:prior.receipt.result.ingestionId,sampledAt:prior.receipt.end.at},timing=p.model.query(q),isolated=[];
+ for(const group of timing.forecast?.instances??[])for(const e of group.examples){
+  const x=chainReceipts.find(x=>x.t<tick&&x.record.actor===n.id&&x.record.session===sx.session&&x.record.epoch===sx.epoch&&x.record.recognitionEvent===e.event&&x.record.ingestionId===e.ingestion&&x.record[need]==='easing'&&x.record.recognizedAt<q.at&&x.record.pain==='none'&&x.record.effect!=='discomfort');
+  if(!x)continue;const r=x.record,sample=metabolicReceipts.find(y=>y.actor===n.id&&y.receipt.token.session===sx.session&&y.receipt.token.epoch===sx.epoch&&y.receipt.result.ingestionId===r.ingestionId&&y.receipt.result.ok&&y.receipt.result.durationSeconds>0);
+  const request=sample&&rows.find(y=>y.row.kind==='request'&&same(y.row.token,sample.receipt.token)),old=request&&delayQueries.find(y=>y.actor===n.id&&y.t===request.t&&y.target===r.outputTarget);if(!old)continue;
+  if(metabolicReceipts.some(y=>y.actor===n.id&&y.receipt.token.session===sx.session&&y.receipt.token.epoch===sx.epoch&&y.receipt.result.ok&&y.receipt.result.durationSeconds>0&&y.receipt.end.at>r.sampledAt&&y.receipt.end.at<r.recognizedAt&&y.receipt.result.ingestionId!==r.ingestionId))continue;
+  isolated.push({...sx,target:r.outputTarget,ingestionId:r.ingestionId,recognitionEvent:r.recognitionEvent,sampledAt:r.sampledAt,recognizedAt:r.recognizedAt,need,eased:true,adverse:false,isolated:true,paid:sample.receipt.result.durationSeconds,context:[old.body[need],old.body.hunger,old.body.overall]});
+ }
+ const args={...sx,at:n.elapsed,nonurgent:true,bodySafe:true,protected:false,need,body,target,base:{kind:'repeat',action:base},alternative:{kind:'elapsed-only',action:alternative,paidDuration:alternative.seconds},pending:{...sx,target,motor:base.type,ingestionId:q.ingestionId,receipt:JSON.stringify([prior.receipt.token,prior.receipt.eventId]),sampledAt:q.sampledAt,ok:true,paid:prior.receipt.result.durationSeconds},timing,context:[body[need],body.hunger,body.overall],isolated},result=appraiseTemporalCare(sx,args);
+ let selected=0,prospective=false,withheld=null;
+ if(result.reason==='eligible-temporal-care-alternative'){
+  console.error('NATURAL-TEMPORAL-CARE',n.id,n.elapsed,JSON.stringify(base),JSON.stringify(alternative),temporalCareArm);
+  if(temporalCareArm!=='shadow'){temporalCareUsed=true;prospective=true;if(temporalCareArm==='active')selected=result.index;else withheld=appraiseTemporalCare(sx,{...args,timing:null,isolated:[]});}
+ }
+ const e={t:tick,actor:n.id,scope:sx,args,result,selected,prospective,withheld};temporalCareOffers.push(e);if(prospective)temporalCarePending=e;
+ return selected||undefined;
+}

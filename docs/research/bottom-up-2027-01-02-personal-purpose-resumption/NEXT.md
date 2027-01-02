@@ -33,3 +33,15 @@ experience only; preserve paid outcomes and measure actual sustained
 hunger/energy/water care tradeoffs. A read-only "awaiting outcome"
 internal appraisal is a natural precursor to frustration/persistence
 regulation, not a claim of emotions or that every earlier bite suffices.
+
+More concrete calibration evidence: of the24 prior nonurgent food-care
+pending-window sample choices,18 lacked two distinct earlier isolated
+single-ingestion positive examples,3 had two earlier isolated examples
+but different bodily context,3 had two distinct earlier isolated
+same-context examples. First actual candidate at803s. The neutral
+existing 5-second elapsed-only motor and repeated sample are exposed in
+an opt-in native nonurgent branch (no invented route or target). A
+matched active/memory-withheld one-choice research calibration is
+underway on 74275. Initial physical result and later body trajectory must
+be independently audited; no dose sufficiency assumption. If verified,
+test genuinely independent natural sites before extending a policy.

@@ -146,3 +146,12 @@ pending timing gate. No decision override. Next work is exposing
 genuine nonurgent care alternatives, preserving urgent bodily care and
 scientific controls. Native genome assembly integration source and
 lifecycle tests are prepared; exact matched run pending.
+
+## Timing memory is now expressed through the genome itself
+Exact inherited developmental assembly calibration 74275 matched every
+one of 173 previous direct native and timing streams except validated
+world UUID. All 3,378 live checks, 94 actual own sample decisions, 136
+authenticated feedback waves, 282 reads and 195 pending reads replicated.
+The scene registry is private to each individual's lifetime; retirement
+and new epoch reset the actual instance. Full package/lifecycle tests
+passed. No default change or behavioral influence.

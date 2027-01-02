@@ -183,3 +183,4 @@ export {appraiseOpportunityFeasibility} from './experimental/opportunity-feasibi
 export {createPrivatePersonalPurpose} from './experimental/private-personal-purpose.mjs';
 export {createOwnDelayedEffectMemory,DELAYED_EFFECT_RULES} from './experimental/own-delayed-effect.mjs';
 export {createDelayedEffectModule} from './experimental/own-delayed-effect-assembly.mjs';
+export {appraiseTemporalCare} from './experimental/temporal-care-alternative.mjs';

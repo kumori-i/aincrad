@@ -1559,3 +1559,16 @@ zero relevant supported pending timing. Next develop genuine available
 nonurgent care alternatives, preserve urgency, no invented action or
 assumed dose. Optional inherited lifecycle assembly created, unit
 tests actor/scene/epoch privacy passed; native parity run underway.
+
+Native inherited timing expression verified: exact same 74275 all 173
+native and timing streams vs runner-owned direct port except validated
+world UUID,3378 independent checks,94 owned sample decisions,136 own
+feedback waves,282 timing reads,195 pending. Declarative assembly now
+constructs the private scene-scoped module inside existing genome factory,
+no acquired initial state; actor/session/epoch/scene isolation and
+retirement tests passed, full package tests passed. A conservative
+temporal-care appraisal (own timing and at least two distinct prior
+isolated, same-current-context effects) guards a real existing elapsed
+motor alternative in the nonurgent food branch.24 screened candidates,
+3 qualified context; matched native calibration pending. No default
+change, prescribed learned duration or asserted dose sufficiency.
