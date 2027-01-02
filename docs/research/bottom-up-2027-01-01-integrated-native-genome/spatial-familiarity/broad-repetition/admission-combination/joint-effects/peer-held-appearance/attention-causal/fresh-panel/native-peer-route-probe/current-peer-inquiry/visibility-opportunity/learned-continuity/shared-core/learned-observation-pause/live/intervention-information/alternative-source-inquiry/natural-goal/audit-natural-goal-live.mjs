@@ -18,6 +18,7 @@ function formationAudit(d){
    const z=queryTentativeTransferGoal(scope,goal,observation,earlier,d.decisions);
    if(z.reason==='tentative-continuation-supported'&&q.actual.type===z.motor&&q.actual.targetId===z.target){
     const sample=d.metabolicReceipts.find(y=>y.actor===scope.actor&&y.request.type===z.motor&&y.request.targetId===z.target&&y.receipt.end.at>q.at),r=sample&&d.chainReceipts.find(y=>y.record.actor===scope.actor&&y.record.firstEvent===receipt.event&&y.record.secondEvent===sample.event&&y.record.effect==='sustained');
+    if(sample){const request=d.rows.find(x=>x.actorId===scope.actor&&x.t===q.t&&x.row.kind==='request'&&same(x.row.token,sample.receipt.token));ok(request&&sample.receipt.result.ok&&sample.receipt.result.durationSeconds>0);eq(sample.receipt.result.code,'SWALLOWED');if(r){const fx=d.authenticBodyFeedback.find(y=>y.actor===scope.actor&&y.epoch===scope.epoch&&y.feedback.id===r.record.feedbackId);ok(fx&&fx.authentic===true);eq(fx.feedback.ingestionId,sample.receipt.result.ingestionId);eq(fx.feedback.actionId,sample.event);eq(fx.feedback.effect,r.record.effect);eq(fx.feedback.energy,r.record.energy);eq(fx.feedback.hunger,r.record.hunger);}}
     natural={at:q.at,t:q.t,actual:q.actual,sample:sample?{event:sample.event,result:sample.receipt.result,at:sample.receipt.end.at}:null,relief:r?.record??null};break;
    }
   }

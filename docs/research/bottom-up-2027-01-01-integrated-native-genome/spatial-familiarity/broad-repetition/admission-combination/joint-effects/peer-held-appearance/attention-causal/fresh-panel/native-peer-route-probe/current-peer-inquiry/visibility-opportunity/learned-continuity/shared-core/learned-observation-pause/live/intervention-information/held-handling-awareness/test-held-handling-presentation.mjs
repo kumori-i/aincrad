@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';import {heldBodyPose,projectHeldHandling,sceneHeldHandling} from './held-handling-presentation.mjs';
+const actor={id:'a',scene:'v',lifecycle:'AWAKE',position:{x:0,y:0},inventory:{items:['x']}},viewer={id:'b',scene:'v',lifecycle:'AWAKE',position:{x:50,y:0}},g=heldBodyPose(actor.position,'sample',.5),item={id:'object:1',appearance:{shape:'round',color:'blue',texture:'smooth'},position:{...g.hands[0]}},pose={visibility:'handling',geometry:g,item};
+let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++};
+eq(projectHeldHandling(viewer,actor,pose,100,()=>true),pose);eq(projectHeldHandling(viewer,actor,pose,100,()=>false).visibility,'unknown');eq(projectHeldHandling(viewer,actor,pose,10,()=>true).visibility,'unknown');eq(projectHeldHandling({...viewer,scene:'else'},actor,pose,100,()=>true).visibility,'unknown');eq(projectHeldHandling({...viewer,lifecycle:'COLLAPSED'},actor,pose,100,()=>true).visibility,'unknown');eq(projectHeldHandling(viewer,actor,pose,100,()=>true,{mask:true}).visibility,'still');eq(projectHeldHandling(actor,actor,pose,100,()=>true).visibility,'unknown');eq(projectHeldHandling(actor,actor,pose,100,()=>true,{self:true}),pose);
+for(const q of [0,1,-1,2,NaN])eq(heldBodyPose(actor.position,'sample',q),null);
+eq(heldBodyPose(actor.position,'none',.5),null);eq(heldBodyPose(null,'sample',.5),null);
+eq(projectHeldHandling(viewer,actor,{...pose,item:{...item,position:{x:3,y:99}}},100,()=>true).visibility,'unknown');
+eq(projectHeldHandling(viewer,actor,{...pose,item:{...item,appearance:{shape:'round'}}},100,()=>true).visibility,'unknown');
+eq(projectHeldHandling(viewer,actor,pose,100,p=>p.y>=0).visibility,'unknown');
+eq(sceneHeldHandling(actor,{}).visibility,'still');eq(sceneHeldHandling({...actor,active:{kind:'interaction',request:{type:'sample',targetId:'object:1'},worked:1,seconds:2}},{}).visibility,'unknown');
+const changed=structuredClone(pose);changed.item.food=true;changed.privateMotor='sample';const view=projectHeldHandling(viewer,actor,changed,100,()=>true);eq(Object.keys(view),['visibility','geometry','item']);eq(Object.keys(view.item),['id','appearance','position']);eq(view.item.food,undefined);eq(view.privateMotor,undefined);
+console.log(JSON.stringify({checks}));

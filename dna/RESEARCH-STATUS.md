@@ -802,3 +802,31 @@ the first action; same calibration site and individual/peer tradeoff.
 Full DNA package regression completed successfully, including the
 39 added portable retention safeguards. 81 modules retained; one
 new capability in existing tentative-own-procedure-transfer.
+
+### Jan2 00:42 UTC: independent fresh acquisition rank failure and natural goal formation
+Independent fixed74241 first actual acquisition near-tie: selected
+grasp, successfully held and formed private portable tentative goal
+but no valid continuation near-tie under existing native guards.
+Active continuation vs withheld exact whole1800s (1072 proof checks);
+neither Mira arm sampled source739, whereas original and both
+acquisition-withheld controls did six times, with twelve effects.
+Mira active360.99 vs569.98 kcal absorbed, Aster417.98 vs398.98
+but both lower available energy. Do not promote acquisition rank.
+Separate fresh ordinary native goal formation replay/observation
+verified both74241/42 exactly,314 checks: six actual goal formations,
+four ordinary follow-up samples with actual sustained bodily relief,
+two nulls, zero opportunities needing intervention. Prefer natural
+prerequisites; don't override what ordinary learning already does.
+
+### Jan2 00:44 UTC: explicit held manipulation sensing supports peer learning
+Read-only visual coverage audit identified 106 of216 physically
+witnessed sampling endpoints across four lives lacking preceding
+explicit source projection. Two actual fresh900s prefix runs with
+paid-held-item sensory projection preserve26 prior timed fields each;
+82618 checks. Recovered45 of47 comparable missing witnessed explicit
+sources. 281 own paid gesture templates and234 complete peer episodes;
+separate frozen offline learner recognized189/190 selected (44
+abstain, one strike/pull error), 112/121 actual sample cases correct
+and nine abstentions. No peer action labels, no bodily value given.
+Authored 2D geometry; explicit read-only inference only, not general
+vision. Actual private online recognition replay underway.
