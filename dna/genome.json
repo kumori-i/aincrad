@@ -164,7 +164,8 @@
       "status": "research-only",
       "implementation": [
         "docs/research/bottom-up-2026-12-30-native-regulation/decision-regulation.mjs",
-        "dna/experimental/physical-discrepancy-regulation.mjs"
+        "dna/experimental/physical-discrepancy-regulation.mjs",
+        "dna/experimental/private-epistemic-regulation.mjs"
       ],
       "requires": [
         "body",
@@ -180,7 +181,8 @@
       },
       "capabilities": [
         "adaptive-persistence-regulation",
-        "private-physical-discrepancy-regulation"
+        "private-physical-discrepancy-regulation",
+        "private-functional-information-pressure"
       ],
       "discrepancyEntrypoint": "createPhysicalDiscrepancyRegulation",
       "discrepancyParameters": {
@@ -188,7 +190,14 @@
         "lowNetFraction": 0.2,
         "requiredConsecutive": 2
       },
-      "discrepancyScope": "Bounded internal numerical pressure from personally experienced paid physical effect discrepancy relative to earlier learned expected effect. Reset on progress, new segment or inadequate prior. Functional only, no subjective feeling or standalone action authority."
+      "discrepancyScope": "Bounded internal numerical pressure from personally experienced paid physical effect discrepancy relative to earlier learned expected effect. Reset on progress, new segment or inadequate prior. Functional only, no subjective feeling or standalone action authority.",
+      "epistemicEntrypoint": "createPrivateEpistemicRegulation",
+      "epistemicParameters": {
+        "gain": 0.5,
+        "halfLifeSeconds": 60,
+        "limit": 64
+      },
+      "epistemicScope": "Bounded individual unresolved visible information pressure, deduplicated repeated views, decay and resolution from paid own consequence; no subjective feeling, task reward or action authority."
     },
     {
       "id": "outcome-prediction",
@@ -2026,7 +2035,8 @@
         "dna/experimental/private-held-gesture-memory.mjs",
         "dna/experimental/gesture-metric.mjs",
         "dna/experimental/private-observed-sequence-memory.mjs",
-        "dna/experimental/observed-predecessor-association.mjs"
+        "dna/experimental/observed-predecessor-association.mjs",
+        "dna/experimental/private-observed-source-output.mjs"
       ],
       "factory": "createPrivateHeldGestureMemory",
       "requires": [
@@ -2048,7 +2058,8 @@
       "capabilities": [
         "own-held-gesture-recognition",
         "private-continuous-peer-sequence",
-        "tentative-visible-peer-source-association"
+        "tentative-visible-peer-source-association",
+        "private-observed-source-output-expectation"
       ],
       "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation.",
       "observedSequenceEntrypoint": "createPrivateObservedSequenceMemory",
@@ -2059,7 +2070,13 @@
         "historyLimit": 128
       },
       "observedPredecessorEntrypoint": "observedPredecessorAssociation",
-      "observedSequenceScope": "Observer-local continuous visible item and personally recognized gesture transitions; new matching item prediction requires distinct earlier witnesses. Candidate source association from co-visible decrement and own prior reach. No peer hidden action or bodily state, no default action authority."
+      "observedSequenceScope": "Observer-local continuous visible item and personally recognized gesture transitions; new matching item prediction requires distinct earlier witnesses. Candidate source association from co-visible decrement and own prior reach. No peer hidden action or bodily state, no default action authority.",
+      "observedSourceOutputEntrypoint": "createPrivateObservedSourceOutput",
+      "observedSourceOutputParameters": {
+        "historyLimit": 128,
+        "maxAgeSeconds": 300
+      },
+      "observedSourceOutputScope": "Tentative observer-local appearance relation from a verified visible co-change, distinct from own paid experience; no peer action or reward supplied."
     }
   ],
   "experimentalRuntime": {

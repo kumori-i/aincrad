@@ -1,3 +1,4 @@
+import {OBSERVED_SOURCE_OUTPUT_RULES,EPISTEMIC_RULES} from '../experimental.mjs';
 import {SOURCE_DETAIL_INQUIRY_RULES} from '../experimental.mjs';
 import {SOURCE_OUTPUT_RULES,OBSERVED_SEQUENCE_RULES} from '../experimental.mjs';
 import {PLAN_FEASIBILITY_RULES} from '../experimental.mjs';
@@ -73,6 +74,8 @@ assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-appr
 assert.deepEqual(byId('own-planned-approach-memory').planExpectationParameters,OBSERVED_PLAN_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').goalContinuationEntrypoint],'function');
 assert.deepEqual(byId('persistence-regulation').discrepancyParameters,PHYSICAL_DISCREPANCY_RULES);
+assert.deepEqual(byId('persistence-regulation').epistemicParameters,EPISTEMIC_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('persistence-regulation').epistemicEntrypoint],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('persistence-regulation').discrepancyEntrypoint],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').planExpectationEntrypoint],'function');
 assert.deepEqual(byId('own-local-sensory-transition').sensoryArrivalParameters,SENSORY_ARRIVAL_RULES);
@@ -88,6 +91,8 @@ assert.deepEqual(byId('own-sensory-expert-judgment').categoricalParameters,CATEG
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-sensory-expert-judgment').categoricalEntrypoint],'function');
 assert.deepEqual(byId('private-held-gesture-memory').parameters,HELD_GESTURE_MEMORY_RULES);
 assert.deepEqual(byId('private-held-gesture-memory').observedSequenceParameters,OBSERVED_SEQUENCE_RULES);
+assert.deepEqual(byId('private-held-gesture-memory').observedSourceOutputParameters,OBSERVED_SOURCE_OUTPUT_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('private-held-gesture-memory').observedSourceOutputEntrypoint],'function');
 assert.deepEqual(byId('own-output-continuity').sourceOutputParameters,SOURCE_OUTPUT_RULES);
 assert.deepEqual(byId('own-output-continuity').sourceDetailInquiryParameters,SOURCE_DETAIL_INQUIRY_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-output-continuity').sourceDetailInquiryEntrypoint],'function');

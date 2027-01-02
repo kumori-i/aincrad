@@ -1223,3 +1223,28 @@ overall but Mira less in divergent active life. No default activation.
 Portable curiosity ranker added to genome; full package suite just
 passed through source memory/social modules, new ranker targeted
 manifest/export and unit tests passed.
+
+### Jan2 07:10 UTC: live source memory, natural diversity, observer source association
+Actual native persistent private source-output port reproduces all135
+earlier fields in 74256 active and control;60 paid receipts and8,215
+actual menu forecasts replayed,10,183 checks. No later distinct
+matching source query after the newly acquired red detail in active
+life. New optional rich fruit phenotype eight families per type,
+conserved physical outcomes, exact original modes; ordinary rich pair
+same7 detail gates, not more gate count. Natural resource mosaic
+adds globally distributed suitable finite producers,107/115/113
+unit-tested additional plants, unchanged old animals/plants and
+accounting, no agent knowledge. Static selected two new worlds with
+7/6 initial visible fruit families and four Mira-exclusive detail
+forms; actual lives underway.
+
+Observer local loose-output relation:19 strictly verified visual
+associations;27 subsequent own output comparisons correctly predicted
+by previous observation, including four own-unseen-detail coarse
+errors on same source across two related trajectories. Aster saw
+Mira's red output about50s before his own trial; observer prediction
+correct red without hidden peer action/body info. Two actual shadow
+output-inquiry gates; independent first live causal underway.
+Functional information pressure shadow resolves after own physical
+evidence; duplicate views do not inflate. No subjective emotion
+or active pressure influence.

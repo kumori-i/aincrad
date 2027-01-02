@@ -138,3 +138,26 @@ same generic uncertainty mechanism leads to new discoveries on
 different source/appearance combinations. Avoid over-tuning the
 original red/blue fruit case. Continue social observation and richer
 natural opportunities as separate mechanisms, no hidden recipes.
+
+Persistent private individual source-output port now reproduces all
+135 ordinary prior fields in matched74256 lives and 8,215 actual
+queries,60 own paid receipts. Source association remains per actor,
+no peer labels. New opt-in worlds: 8 fruit appearance families/type
+with accounted physical water (original modes exact), global finite
+resource mosaics add ~107-115 plants in physically suitable natural
+communities. Static selected two new worlds with7/6 visible families,
+4 unilateral exclusive forms; observe actual learning opportunity
+and not just resource counts. Do not use extra resource knowledge
+inside DNA. New independent source detail gate in74261 at123.7333s
+frozen before outcomes.
+
+Aster actually witnessed Mira produce the unfamiliar red output
+about50s before his own trial. Observer-local visible decrement/
+co-located output relation predicted his later red output correctly
+despite own coarse blue-black prediction. 19/19 strict visual source
+relations and27/27 later output comparisons across available lives
+(several repeated same source, not independent). Live observation port
+and optional inspection of an already produced visible output test
+now underway; do not teach a peer motor not recognized. Bounded
+information-pressure prototype separate from action ranking and
+subjective feelings.

@@ -152,3 +152,6 @@ export {createPrivateObservedSequenceMemory,OBSERVED_SEQUENCE_RULES} from './exp
 export {observedPredecessorAssociation} from './experimental/observed-predecessor-association.mjs';
 
 export {sourceDetailInquiry,SOURCE_DETAIL_INQUIRY_RULES} from './experimental/source-detail-inquiry.mjs';
+
+export {createPrivateObservedSourceOutput,OBSERVED_SOURCE_OUTPUT_RULES} from './experimental/private-observed-source-output.mjs';
+export {createPrivateEpistemicRegulation,EPISTEMIC_RULES} from './experimental/private-epistemic-regulation.mjs';
