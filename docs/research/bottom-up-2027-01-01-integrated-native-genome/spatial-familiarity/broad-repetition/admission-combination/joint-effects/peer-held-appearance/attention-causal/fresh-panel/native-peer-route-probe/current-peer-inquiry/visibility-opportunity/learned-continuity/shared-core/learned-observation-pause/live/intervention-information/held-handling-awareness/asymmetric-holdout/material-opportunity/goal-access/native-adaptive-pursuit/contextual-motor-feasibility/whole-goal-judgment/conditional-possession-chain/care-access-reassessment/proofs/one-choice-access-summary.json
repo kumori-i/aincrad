@@ -1,0 +1,1356 @@
+{
+  "checks": 166,
+  "site": 74266,
+  "firstAt": 944.9166666661359,
+  "actor": "aster",
+  "signal": {
+    "events": [
+      589,
+      591,
+      593
+    ],
+    "closure": 0,
+    "paid": 3.000000000000004,
+    "baseFailures": [
+      589,
+      593
+    ]
+  },
+  "controlOrdinaryFields": 140,
+  "prefixFields": 64,
+  "actors": [
+    {
+      "arm": "shadow",
+      "repeat": false,
+      "eligible": 16,
+      "prospective": 0,
+      "initial": {
+        "t": 56755,
+        "actor": "aster",
+        "decisionTick": 56695,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "goal": "technique:aster:20",
+          "anchor": {
+            "source": "object:566",
+            "seenAt": 691.0833333330335,
+            "position": {
+              "x": -3489.835597811337,
+              "y": 1873.3444206431002
+            }
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "prefix": [
+            {
+              "x": -1440,
+              "y": -80
+            },
+            {
+              "x": -1520,
+              "y": -80
+            }
+          ],
+          "start": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          },
+          "startAt": 944.9166666661359,
+          "endAt": 945.916666666135,
+          "paid": 1.0000000000000013,
+          "ok": false,
+          "outcome": "paid-uncompleted",
+          "event": 595,
+          "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":243}"
+        },
+        "status": "retained",
+        "completion": {
+          "ok": false,
+          "code": "ROUTE_BLOCKED",
+          "durationSeconds": 0.9999999999990905,
+          "distance": 0.14004964140380594
+        },
+        "payment": {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 595,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "startAt": 944.9166666661359,
+          "endAt": 945.916666666135,
+          "start": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          },
+          "paidSeconds": 1.0000000000000013,
+          "ok": false,
+          "code": "ROUTE_BLOCKED"
+        },
+        "begin": {
+          "scene": "valley",
+          "position": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "at": 944.9166666661359,
+          "epoch": 0
+        },
+        "dispatch": {
+          "type": "move",
+          "target": {
+            "x": -2000,
+            "y": 480
+          }
+        }
+      },
+      "arrivals": 0,
+      "failedMoves": 118,
+      "moves": 118,
+      "duration": 361.86666666633755,
+      "funded": 220.9879650686973,
+      "energy": 0,
+      "waterDeficit": 1515.8040500258232,
+      "finalBody": {
+        "hunger": "faint with hunger",
+        "thirst": "thirsty",
+        "thermal": "comfortable",
+        "energy": "depleted",
+        "stamina": "exhausted",
+        "fatigue": "tired",
+        "sleepiness": "sleepy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "urgent",
+        "activity": "walking",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "detached": 0,
+      "water": [],
+      "waterRelief": [],
+      "nourishment": [],
+      "sample": 0,
+      "firstMoves": [
+        {
+          "t": 56755,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0.14004964140380594
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 56855,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 400
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 56955,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57055,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -1920,
+              "y": 320
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57155,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 320
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57255,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -1920,
+              "y": 320
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57355,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63275,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63375,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63475,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63575,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 400
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63675,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        }
+      ]
+    },
+    {
+      "arm": "active",
+      "repeat": false,
+      "eligible": 15,
+      "prospective": 1,
+      "initial": {
+        "t": 56869,
+        "actor": "aster",
+        "decisionTick": 56695,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "goal": "technique:aster:20",
+          "anchor": {
+            "source": "object:566",
+            "seenAt": 691.0833333330335,
+            "position": {
+              "x": -3489.835597811337,
+              "y": 1873.3444206431002
+            }
+          },
+          "action": {
+            "type": "swim",
+            "target": {
+              "x": -1280,
+              "y": 0
+            }
+          },
+          "prefix": [
+            {
+              "x": -1280,
+              "y": 0
+            }
+          ],
+          "start": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "end": {
+            "x": -1277.3444252649208,
+            "y": -2.8832658809466043
+          },
+          "startAt": 944.9166666661359,
+          "endAt": 947.8166666661333,
+          "paid": 2.8666666666666614,
+          "ok": true,
+          "outcome": "effective-completion",
+          "event": 597,
+          "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":243}"
+        },
+        "status": "retained",
+        "completion": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 2.8999999999973625,
+          "distance": 119.46622421062436
+        },
+        "payment": {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 597,
+          "action": {
+            "type": "swim",
+            "target": {
+              "x": -1280,
+              "y": 0
+            }
+          },
+          "startAt": 944.9166666661359,
+          "endAt": 947.8166666661333,
+          "start": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "end": {
+            "x": -1277.3444252649208,
+            "y": -2.8832658809466043
+          },
+          "paidSeconds": 2.8666666666666614,
+          "ok": true,
+          "code": "ARRIVED"
+        },
+        "begin": {
+          "scene": "valley",
+          "position": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "at": 944.9166666661359,
+          "epoch": 0
+        },
+        "dispatch": {
+          "type": "swim",
+          "target": {
+            "x": -1280,
+            "y": 0
+          }
+        }
+      },
+      "arrivals": 6,
+      "failedMoves": 54,
+      "moves": 60,
+      "duration": 471.5333333329045,
+      "funded": 331.1250000000001,
+      "energy": 3.692583155980992,
+      "waterDeficit": 331.26435456662387,
+      "finalBody": {
+        "hunger": "faint with hunger",
+        "thirst": "quenched",
+        "thermal": "comfortable",
+        "energy": "depleted",
+        "stamina": "winded",
+        "fatigue": "tired",
+        "sleepiness": "sleepy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "urgent",
+        "activity": "walking",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "detached": 0,
+      "water": [
+        {
+          "t": 64897,
+          "receipt": {
+            "ok": true,
+            "code": "COLLECTED"
+          },
+          "action": {
+            "type": "fill_flask",
+            "sourceId": "ozark-water:1:-12"
+          },
+          "event": 641
+        },
+        {
+          "t": 64937,
+          "receipt": {
+            "ok": true,
+            "code": "DRANK",
+            "ingestionId": "ingestion:67"
+          },
+          "action": {
+            "type": "drink"
+          },
+          "event": 643
+        },
+        {
+          "t": 80621,
+          "receipt": {
+            "ok": true,
+            "code": "DRANK",
+            "ingestionId": "ingestion:70"
+          },
+          "action": {
+            "type": "drink"
+          },
+          "event": 756
+        },
+        {
+          "t": 96835,
+          "receipt": {
+            "ok": true,
+            "code": "COLLECTED"
+          },
+          "action": {
+            "type": "fill_flask",
+            "sourceId": "ozark-water:19:-30"
+          },
+          "event": 822
+        },
+        {
+          "t": 96875,
+          "receipt": {
+            "ok": true,
+            "code": "DRANK",
+            "ingestionId": "ingestion:72"
+          },
+          "action": {
+            "type": "drink"
+          },
+          "event": 824
+        }
+      ],
+      "waterRelief": [
+        {
+          "drink": {
+            "t": 64937,
+            "receipt": {
+              "ok": true,
+              "code": "DRANK",
+              "ingestionId": "ingestion:67"
+            },
+            "action": {
+              "type": "drink"
+            },
+            "event": 643
+          },
+          "feedback": {
+            "t": 65837,
+            "actor": "aster",
+            "epoch": 0,
+            "feedback": {
+              "id": "feedback:68",
+              "ingestionId": "ingestion:67",
+              "at": 1097.2833333326641,
+              "objectId": null,
+              "actionId": 643,
+              "provenance": "collected",
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            },
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "winded",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "resting",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          }
+        },
+        {
+          "drink": {
+            "t": 80621,
+            "receipt": {
+              "ok": true,
+              "code": "DRANK",
+              "ingestionId": "ingestion:70"
+            },
+            "action": {
+              "type": "drink"
+            },
+            "event": 756
+          },
+          "feedback": {
+            "t": 81521,
+            "actor": "aster",
+            "epoch": 0,
+            "feedback": {
+              "id": "feedback:71",
+              "ingestionId": "ingestion:70",
+              "at": 1358.6833333324264,
+              "objectId": null,
+              "actionId": 756,
+              "provenance": "collected",
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            },
+            "body": {
+              "hunger": "peckish",
+              "thirst": "quenched",
+              "thermal": "warm",
+              "energy": "low",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "awake",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          }
+        },
+        {
+          "drink": {
+            "t": 96875,
+            "receipt": {
+              "ok": true,
+              "code": "DRANK",
+              "ingestionId": "ingestion:72"
+            },
+            "action": {
+              "type": "drink"
+            },
+            "event": 824
+          },
+          "feedback": {
+            "t": 97775,
+            "actor": "aster",
+            "epoch": 0,
+            "feedback": {
+              "id": "feedback:73",
+              "ingestionId": "ingestion:72",
+              "at": 1629.58333333218,
+              "objectId": null,
+              "actionId": 824,
+              "provenance": "collected",
+              "effect": "water relief",
+              "hunger": "unchanged",
+              "thirst": "easing",
+              "energy": "unchanged",
+              "pain": "none"
+            },
+            "body": {
+              "hunger": "faint with hunger",
+              "thirst": "quenched",
+              "thermal": "comfortable",
+              "energy": "depleted",
+              "stamina": "breathing hard",
+              "fatigue": "tired",
+              "sleepiness": "drowsy",
+              "pain": "none",
+              "wetness": "soaked",
+              "overall": "uncomfortable",
+              "activity": "walking",
+              "digestion": "empty",
+              "sleep": "awake",
+              "relief": "easing"
+            }
+          }
+        }
+      ],
+      "nourishment": [],
+      "sample": 0,
+      "firstMoves": [
+        {
+          "t": 56869,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -1280,
+              "y": 0
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 2.8999999999973625,
+            "distance": 119.46622421062436
+          },
+          "end": {
+            "x": -1277.3444252649208,
+            "y": -2.8832658809466043
+          }
+        },
+        {
+          "t": 57081,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -1200,
+              "y": 80
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 2.8666666666640594,
+            "distance": 126.37452034060951
+          },
+          "end": {
+            "x": -1197.4437428026629,
+            "y": 77.18353653981742
+          }
+        },
+        {
+          "t": 57272,
+          "request": {
+            "type": "swim",
+            "target": {
+              "x": -1120,
+              "y": 160
+            }
+          },
+          "result": {
+            "ok": true,
+            "code": "ARRIVED",
+            "durationSeconds": 2.5166666666643778,
+            "distance": 126.32748910822052
+          },
+          "end": {
+            "x": -1118.1554471750162,
+            "y": 157.4308330624458
+          }
+        },
+        {
+          "t": 62574,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -640,
+              "y": -640
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 317.4531089703574
+          },
+          "end": {
+            "x": 84.81006039517627,
+            "y": -1057.5935307873553
+          }
+        },
+        {
+          "t": 63335,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -640,
+              "y": -560
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 306.325377174196
+          },
+          "end": {
+            "x": 84.82028841281156,
+            "y": -1057.5944900907568
+          }
+        },
+        {
+          "t": 64096,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -640,
+              "y": -560
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 429.34392024867196
+          },
+          "end": {
+            "x": 5.162324983093852,
+            "y": -977.5893021924345
+          }
+        },
+        {
+          "t": 64857,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -720,
+              "y": -480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 306.31973151526023
+          },
+          "end": {
+            "x": 4.8581041795215025,
+            "y": -977.5935592067128
+          }
+        },
+        {
+          "t": 65698,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -720,
+              "y": -560
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 454.71060582177216
+          },
+          "end": {
+            "x": -74.71409771107247,
+            "y": -897.5868015911753
+          }
+        },
+        {
+          "t": 71000,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": 640,
+              "y": -1920
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 314.634158049057
+          },
+          "end": {
+            "x": 1444.7816229192981,
+            "y": -2417.592763011798
+          }
+        },
+        {
+          "t": 71761,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": 720,
+              "y": -1920
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 306.3276131683934
+          },
+          "end": {
+            "x": 1444.8201134368257,
+            "y": -2417.594511909539
+          }
+        },
+        {
+          "t": 72522,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": 720,
+              "y": -1920
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 429.3439175982634
+          },
+          "end": {
+            "x": 1365.1623249140962,
+            "y": -2337.5893022010946
+          }
+        },
+        {
+          "t": 73283,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": 640,
+              "y": -1840
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ACTION_TIMEOUT",
+            "durationSeconds": 12.016666666655738,
+            "distance": 306.3197315151096
+          },
+          "end": {
+            "x": 1364.8581041793916,
+            "y": -2337.5935592067303
+          }
+        }
+      ]
+    },
+    {
+      "arm": "memory-withheld",
+      "repeat": false,
+      "eligible": 16,
+      "prospective": 1,
+      "initial": {
+        "t": 56755,
+        "actor": "aster",
+        "decisionTick": 56695,
+        "record": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "goal": "technique:aster:20",
+          "anchor": {
+            "source": "object:566",
+            "seenAt": 691.0833333330335,
+            "position": {
+              "x": -3489.835597811337,
+              "y": 1873.3444206431002
+            }
+          },
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "prefix": [
+            {
+              "x": -1440,
+              "y": -80
+            },
+            {
+              "x": -1520,
+              "y": -80
+            }
+          ],
+          "start": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          },
+          "startAt": 944.9166666661359,
+          "endAt": 945.916666666135,
+          "paid": 1.0000000000000013,
+          "ok": false,
+          "outcome": "paid-uncompleted",
+          "event": 595,
+          "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":243}"
+        },
+        "status": "retained",
+        "completion": {
+          "ok": false,
+          "code": "ROUTE_BLOCKED",
+          "durationSeconds": 0.9999999999990905,
+          "distance": 0.14004964140380594
+        },
+        "payment": {
+          "actor": "aster",
+          "epoch": 0,
+          "scene": "valley",
+          "event": 595,
+          "action": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "startAt": 944.9166666661359,
+          "endAt": 945.916666666135,
+          "start": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          },
+          "paidSeconds": 1.0000000000000013,
+          "ok": false,
+          "code": "ROUTE_BLOCKED"
+        },
+        "begin": {
+          "scene": "valley",
+          "position": {
+            "x": -1326.696013392156,
+            "y": -99.8268293339827
+          },
+          "at": 944.9166666661359,
+          "epoch": 0
+        },
+        "dispatch": {
+          "type": "move",
+          "target": {
+            "x": -2000,
+            "y": 480
+          }
+        }
+      },
+      "arrivals": 0,
+      "failedMoves": 118,
+      "moves": 118,
+      "duration": 361.86666666633755,
+      "funded": 220.9879650686973,
+      "energy": 0,
+      "waterDeficit": 1515.8040500258232,
+      "finalBody": {
+        "hunger": "faint with hunger",
+        "thirst": "thirsty",
+        "thermal": "comfortable",
+        "energy": "depleted",
+        "stamina": "exhausted",
+        "fatigue": "tired",
+        "sleepiness": "sleepy",
+        "pain": "none",
+        "wetness": "soaked",
+        "overall": "urgent",
+        "activity": "walking",
+        "digestion": "empty",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "detached": 0,
+      "water": [],
+      "waterRelief": [],
+      "nourishment": [],
+      "sample": 0,
+      "firstMoves": [
+        {
+          "t": 56755,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0.14004964140380594
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 56855,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 400
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 56955,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57055,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -1920,
+              "y": 320
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57155,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 320
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57255,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -1920,
+              "y": 320
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 57355,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63275,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63375,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63475,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63575,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 400
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        },
+        {
+          "t": 63675,
+          "request": {
+            "type": "move",
+            "target": {
+              "x": -2000,
+              "y": 480
+            }
+          },
+          "result": {
+            "ok": false,
+            "code": "ROUTE_BLOCKED",
+            "durationSeconds": 0.9999999999990905,
+            "distance": 0
+          },
+          "end": {
+            "x": -1326.696013392156,
+            "y": -99.6867796925789
+          }
+        }
+      ]
+    }
+  ]
+}

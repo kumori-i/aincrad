@@ -1292,3 +1292,45 @@ at1,525 mosaic/ordinary menus produced no eligible new goal/choice.
 Need matching own bodily evidence remains limiting, not a reason to
 hardcode task value. Full richer/social package suite passed after
 capability ID fix; new optional output inquiry targeted checks pass.
+
+### Jan2 09:34–09:44 UTC: purpose-preserving access and physical judgment
+Fresh rich74266 extended1800s ordinary Aster had no movement arrivals
+after 944.92s and no later relief. Existing private goal-access
+memory, on the first actual repeated local paid failure, selected
+an already available swim instead of repeating the failed walk
+toward a familiar nourishment source. Actual arrival and two more
+ordinary swimming arrivals, then three verified new collected
+water ingestion relief events vs zero both matched controls.
+140 exact control ordinary fields,64 exact prior timestamped
+streams. Quenched rather than thirsty, still energy depleted and
+no new food sample/relief; higher total movement effort. Nine
+repeat reassessments (3 arrived,6 blocked) increased arrival count
+but brought no extra bodily relief. Preserve actual purpose and
+consider alternative learned nourishment sources, not merely
+repeated route exploration.
+
+A separate water endpoint shadow revealed100 of101 real menus had
+one initial physical prerequisite despite up to64 apparent choices.
+13 actual water-decision local blockage forecasts include personal
+failure evidence from a different (nourishment) purpose. The late
+same-endpoint alternative-entry prototype admitted15 nominal
+alternatives; active first one failed sooner but still exhausted,
+no water or food benefit and more total movement time. Existing
+conservative shared-prerequisite query abstained on all15. Do not
+promote this duplicate heuristic or add a new genome module.
+
+Live actor-local completion observer reproduces three known74266
+strict-proof rejects as own paid endpoint records without altering
+strict memory. Actual subsequent strict source outputs103 permit
+paired forecasts: one additional correct supported whole-state
+and conditional-state estimate; coarse appearance estimates
+7/20→7/23, material probability Brier sum16.034→16.371 (worse).
+Keep provenance and uncertainty; physical effect evidence is not
+proof of unfamiliar material appearance. 22 integration guards and
+1059 live replay checks. Full portable package regression passed.
+Independent fresh long74265 (1800s) yields no additional local
+overlap proof;370 genuine admitted contacts,1,483 live replay
+checks. Both enhanced and strict memories/forecasts identical.
+30 known and30 new fresh earlier900s ordinary streams matched.
+Do not introduce unsupported new genome modules:82 existing modules,
+141 capabilities, five ports; optional hosts in research only.

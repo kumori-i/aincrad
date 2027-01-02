@@ -1,0 +1,11 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createNativeLiveLocalOutput} from './native-live-local-output.mjs';
+const x=JSON.parse(fs.readFileSync(new URL('./local-completion-fixture.json',import.meta.url))),c=x.contact,s={actor:x.actor,session:c.begin.token.session,epoch:c.begin.token.epoch,scene:c.start.scene},p=createNativeLiveLocalOutput(s),q=structuredClone(c);
+q.start.elapsed=c.end.elapsed+1;q.request.targetId='unfamiliar';q.start.objects.find(o=>o.id===c.request.targetId).id='unfamiliar';
+a.equal(p.query(q).enhancedAppearance.reason,'insufficient-prior-source-experience');
+const z=p.receive(c,x.frames);a.equal(z.strict,null);a.equal(z.extra.ok,true);a.equal(z.enhancedResult.state.reason,'retained-own-observed-state');a.equal(z.enhancedResult.output.reason,'retained-own-source-output');
+const state=p.inspect();a.equal(state.strict.length,0);a.equal(state.strictAppearance.length,0);a.equal(state.enhanced.length,1);a.equal(state.enhancedAppearance.length,1);a.equal(state.enhanced[0].detail,null);
+const next=p.query(q);a.equal(next.strict.reason,'insufficient-prior-source-state');a.equal(next.enhanced.level,'one-distinct-source');a.equal(next.enhanced.supported,false);a.equal(next.enhanced.conditionalState,'loose');a.equal(next.enhancedAppearance.basic.top,z.extra.outputCue);a.equal(next.enhancedAppearance.detail,null);
+q.start.elapsed=c.start.elapsed;a.equal(p.query(q).enhancedAppearance.reason,'insufficient-prior-source-experience');
+a.equal(p.receive(c,x.frames).enhancedResult.state.reason,'duplicate-or-stale');a.equal(p.inspect().enhanced.length,1);p.close();a.equal(p.inspect().enhanced.length,0);
+const n=createNativeLiveLocalOutput(s);const y=structuredClone(x.frames);y.at(-1).peerMotor={visibility:'pose'};a.equal(n.receive(c,y).reason,'ambiguous-current-peer-motion');a.equal(n.inspect().enhanced.length,0);n.close();
+console.log('22 live private endpoint integration guards passed');

@@ -1,0 +1,281 @@
+{
+  "checks": 467,
+  "site": 74266,
+  "gate": 1516.4166666656163,
+  "ordinaryCount": {
+    "endpoint-shadow": 137,
+    "entry-shadow": 137,
+    "entry-memory-withheld": 137
+  },
+  "prefixFields": 15,
+  "endpointGroup": {
+    "offers": 101,
+    "counts": {
+      "insufficient-local-failure": 8,
+      "no-distinct-viable-observed-alternative": 93
+    },
+    "receipt": {
+      "retained": 100
+    },
+    "options": {
+      "63": 4,
+      "64": 97
+    },
+    "uniqueFirst": {
+      "1": 100,
+      "3": 1
+    }
+  },
+  "entryGroup": {
+    "offers": 101,
+    "counts": {
+      "insufficient-local-failure": 82,
+      "no-distinct-viable-observed-alternative": 4,
+      "eligible-purpose-reassessment": 15
+    },
+    "receipt": {
+      "retained": 100
+    },
+    "options": {
+      "2": 7,
+      "3": 25,
+      "4": 7,
+      "5": 4,
+      "6": 3,
+      "7": 54,
+      "8": 1
+    },
+    "uniqueFirst": {
+      "1": 4,
+      "2": 28,
+      "3": 7,
+      "4": 4,
+      "5": 3,
+      "6": 55
+    }
+  },
+  "contextGroup": {
+    "queries": 101,
+    "base": {
+      "context-reached": 1,
+      "insufficient-matching-context": 24,
+      "local-warning": 17,
+      "local-blocked": 39,
+      "context-blocked": 20
+    },
+    "priorOtherGoal": 26,
+    "otherGoalBlocked": 13,
+    "knownReachedAlternatives": 1,
+    "prerequisite": {
+      "no-own-supported-blockage": 40,
+      "no-shared-prerequisite": 3,
+      "no-distinct-bounded-option": 58
+    }
+  },
+  "entryGates": [
+    {
+      "t": 90985,
+      "base": "insufficient-matching-context",
+      "alternative": "insufficient-matching-context",
+      "strict": [],
+      "prerequisite": "no-own-supported-blockage"
+    },
+    {
+      "t": 91746,
+      "base": "insufficient-matching-context",
+      "alternative": "insufficient-matching-context",
+      "strict": [],
+      "prerequisite": "no-own-supported-blockage"
+    },
+    {
+      "t": 93107,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 93868,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 94629,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 95390,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 96151,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 97512,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 98273,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 99034,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 99795,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 100556,
+      "base": "insufficient-matching-context",
+      "alternative": "insufficient-matching-context",
+      "strict": [],
+      "prerequisite": "no-own-supported-blockage"
+    },
+    {
+      "t": 101917,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    },
+    {
+      "t": 104339,
+      "base": "insufficient-matching-context",
+      "alternative": "insufficient-matching-context",
+      "strict": [],
+      "prerequisite": "no-own-supported-blockage"
+    },
+    {
+      "t": 107715,
+      "base": "context-blocked",
+      "alternative": "context-blocked",
+      "strict": [],
+      "prerequisite": "no-distinct-bounded-option"
+    }
+  ],
+  "rows": [
+    {
+      "arm": "shadow",
+      "path": [
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        }
+      ],
+      "code": "ACTION_TIMEOUT",
+      "paid": 6.599999999999935,
+      "duration": 12.016666666655738,
+      "energy": 0,
+      "waterDeficit": 1515.8040500258232,
+      "moveSeconds": 246.48333333310916,
+      "moves": 39,
+      "waterFeedback": 0,
+      "fill": 0,
+      "sample": 0
+    },
+    {
+      "arm": "active",
+      "path": [
+        {
+          "x": -1440,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        }
+      ],
+      "code": "ROUTE_BLOCKED",
+      "paid": 1.0083333333333324,
+      "duration": 1.833333333331666,
+      "energy": 0,
+      "waterDeficit": 1515.8040500257905,
+      "moveSeconds": 257.64999999976567,
+      "moves": 34,
+      "waterFeedback": 0,
+      "fill": 0,
+      "sample": 0
+    },
+    {
+      "arm": "memory-withheld",
+      "path": [
+        {
+          "x": -1360,
+          "y": 0
+        },
+        {
+          "x": -1440,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": 0
+        },
+        {
+          "x": -1520,
+          "y": -80
+        },
+        {
+          "x": -1520,
+          "y": -80
+        }
+      ],
+      "code": "ACTION_TIMEOUT",
+      "paid": 6.599999999999935,
+      "duration": 12.016666666655738,
+      "energy": 0,
+      "waterDeficit": 1515.8040500258232,
+      "moveSeconds": 246.48333333310916,
+      "moves": 39,
+      "waterFeedback": 0,
+      "fill": 0,
+      "sample": 0
+    }
+  ]
+}
