@@ -1,3 +1,4 @@
+import {SOURCE_OUTPUT_RULES,OBSERVED_SEQUENCE_RULES} from '../experimental.mjs';
 import {PLAN_FEASIBILITY_RULES} from '../experimental.mjs';
 import {OBSERVED_PLAN_ARBITRATION_RULES} from '../experimental.mjs';
 import {CALIBRATION_RULES} from '../experimental.mjs';
@@ -85,6 +86,9 @@ assert.deepEqual(byId('own-sensory-expert-judgment').parameters,SENSORY_EXPERT_R
 assert.deepEqual(byId('own-sensory-expert-judgment').categoricalParameters,CATEGORICAL_EXPERT_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-sensory-expert-judgment').categoricalEntrypoint],'function');
 assert.deepEqual(byId('private-held-gesture-memory').parameters,HELD_GESTURE_MEMORY_RULES);
+assert.deepEqual(byId('private-held-gesture-memory').observedSequenceParameters,OBSERVED_SEQUENCE_RULES);
+assert.deepEqual(byId('own-output-continuity').sourceOutputParameters,SOURCE_OUTPUT_RULES);
+for(const [id,entry] of [['private-held-gesture-memory','observedSequenceEntrypoint'],['private-held-gesture-memory','observedPredecessorEntrypoint'],['own-output-continuity','sourceOutputEntrypoint']])assert.equal(typeof (await import('../experimental.mjs'))[byId(id)[entry]],'function');
 assert.deepEqual(byId('own-place-sensory-recurrence').parameters,PLACE_SENSORY_RECURRENCE_RULES);
 assert.deepEqual(byId('own-intervention-information').parameters,INTERVENTION_INFORMATION_RULES);
 assert.deepEqual(g.experimentalRuntime.modularAssembly.sceneRegistry.parameters,SCENE_PORT_REGISTRY_RULES);

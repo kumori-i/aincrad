@@ -1182,3 +1182,22 @@ noncompletion (including physical blocks, not completed cost). Across
 Brier42.000 ->30.825 (-26.6%) compared with raw horizon; 110 abstentions.
 Mixed site outcomes; 2 raw shadow sites no added/vetoed candidate choice.
 Read-only and opt-in.
+
+### Jan2 06:44 UTC: longer-life social sequence evidence
+Two ordinary 1800s native lives. Continuous observed gesture transitions:
+79 witnesses,77 correct dual-action/target labels;27 tentative next-use
+predictions from earlier distinct peer observations,15 verified later,
+12 correct. Strict new-held sequence3 predictions,2 verified both
+correct; static appearance alone weaker (2/4). Prior observation,
+not peer private knowledge. No actual observer policy or skill transfer
+causal test yet. Two fresh static habitat selections with bilateral
+exclusive forms had zero candidates, illustrating environment limitations.
+
+### Visible detail instead of overgeneralization
+Four native lives:131 exact own paid detachments,49 distinct-source
+coarse forecasts,36 right. All13 wrong cases had visible details not
+matched in prior own experience; matched-detail36/36. Extended two
+lives had40 supported forecasts all correct but no new-detail mismatch.
+This identifies an uncertainty signal, not knowledge of what a source
+will yield. Four actual optional detail inquiry opportunities in74256,
+first gate frozen for causal test.

@@ -40,3 +40,22 @@ no eligible distinct novel source inspection while preserving prior
 own knowledge and native need/priority. The eight observed source
 candidates were insufficient to create an admissible new inquiry;
 native familiarity and sparse opportunities remain limiting.
+
+Do not equate predicting a peer's next action with recognizing an
+available experiment: separate generic observed-affordance inquiry
+considers previously witnessed actions on similar held cues only if
+the observer has never attempted that motor on the cue or target,
+the actual native menu independently offers that action, and native
+need, priority, known base and near-tie guards permit. 11 unit guards.
+Shadow of the same 1,050 menus across three lives, 40 earlier visible-use
+witnesses: zero eligible distinct novel held actions. Most relevant
+opportunities either lacked a recent observation or prior own handling
+was already present. No social action modification.
+
+Extended ordinary life materially increases evidence: two1800s lives,
+19 new visible held appearances,14 continuous correctly verified uses,
+three tentative predictions, two verifiable and both correct. For richer
+first-gesture context, 79 transitions (77 exact),27 tentative predictions,
+15 verifiable,12 correct. No policy activation; appearance-only use
+predictions remain mixed (2/4 verified correct). Distinct individuals and
+strictly earlier own observation history only. See extended-ordinary.

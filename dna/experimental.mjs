@@ -146,3 +146,7 @@ export {createPrivateCostCalibration,CALIBRATION_RULES} from './experimental/pri
 export {arbitrateObservedPlans,OBSERVED_PLAN_ARBITRATION_RULES} from './experimental/observed-plan-arbitration.mjs';
 
 export {createPrivatePlanFeasibility,PLAN_FEASIBILITY_RULES} from './experimental/private-plan-feasibility.mjs';
+
+export {createPrivateSourceOutputMemory,SOURCE_OUTPUT_RULES} from './experimental/private-source-output-memory.mjs';
+export {createPrivateObservedSequenceMemory,OBSERVED_SEQUENCE_RULES} from './experimental/private-observed-sequence-memory.mjs';
+export {observedPredecessorAssociation} from './experimental/observed-predecessor-association.mjs';

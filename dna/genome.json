@@ -1325,7 +1325,8 @@
       "status": "experimental-opt-in",
       "entry": "dna/experimental.mjs",
       "implementation": [
-        "dna/experimental/own-output-continuity.mjs"
+        "dna/experimental/own-output-continuity.mjs",
+        "dna/experimental/private-source-output-memory.mjs"
       ],
       "factory": "createOwnOutputContinuity",
       "requires": [
@@ -1340,8 +1341,15 @@
         "segments": 128
       },
       "capabilities": [
-        "own-output-continuity"
-      ]
+        "own-output-continuity",
+        "private-observed-source-output-expectation"
+      ],
+      "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
+      "sourceOutputParameters": {
+        "historyLimit": 128,
+        "minDistinct": 1
+      },
+      "sourceOutputScope": "Opaque observed source cue and optional visible detail predict possible material output only from strictly earlier own physical detachments; unfamiliar detail signals uncertainty. No source semantics or task reward."
     },
     {
       "id": "derive-output-relevance",
@@ -2008,7 +2016,9 @@
       "entry": "dna/experimental.mjs",
       "implementation": [
         "dna/experimental/private-held-gesture-memory.mjs",
-        "dna/experimental/gesture-metric.mjs"
+        "dna/experimental/gesture-metric.mjs",
+        "dna/experimental/private-observed-sequence-memory.mjs",
+        "dna/experimental/observed-predecessor-association.mjs"
       ],
       "factory": "createPrivateHeldGestureMemory",
       "requires": [
@@ -2028,9 +2038,20 @@
         "frameTicks": 15
       },
       "capabilities": [
-        "own-held-gesture-recognition"
+        "own-held-gesture-recognition",
+        "private-continuous-peer-sequence",
+        "tentative-visible-peer-source-association"
       ],
-      "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation."
+      "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation.",
+      "observedSequenceEntrypoint": "createPrivateObservedSequenceMemory",
+      "observedSequenceParameters": {
+        "maxGapSeconds": 30,
+        "minDistinct": 2,
+        "minShare": 0.8,
+        "historyLimit": 128
+      },
+      "observedPredecessorEntrypoint": "observedPredecessorAssociation",
+      "observedSequenceScope": "Observer-local continuous visible item and personally recognized gesture transitions; new matching item prediction requires distinct earlier witnesses. Candidate source association from co-visible decrement and own prior reach. No peer hidden action or bodily state, no default action authority."
     }
   ],
   "experimentalRuntime": {

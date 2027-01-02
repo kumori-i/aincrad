@@ -89,3 +89,14 @@ and first-gesture context had one incorrect verified prediction.
 Prefer tentative inquiry rather than declaring deterministic peer
 intent. Continue full naturally occurring extended lives, and report
 actual witness/abstention denominator before any activation.
+
+Two ordinary extended lives made actual peer temporal learning possible:
+15 subsequently verifiable next-gesture predictions,12 correct; no
+active social choice. Keep observations and tentative hypotheses separate
+from known skills/benefits. Visible detail uncertainty newly exposes a
+different kind of independent inquiry: a familiar source silhouette can
+yield a different material, and all13 coarse prediction errors in four
+prior lives corresponded to unseen visible details. Freeze first real
+optional alternative at74256 (Aster251.05s); only if actual funded
+material change verifies new knowledge can we claim causal curiosity
+benefit. No further physical environment staging during this cycle.

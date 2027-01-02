@@ -1,0 +1,48 @@
+{
+  "presets": [
+    {
+      "seed": 74259,
+      "band": "rich-asymmetric-visible-forms",
+      "low": 0.75,
+      "high": 1
+    },
+    {
+      "seed": 74260,
+      "band": "moderate-asymmetric-visible-forms",
+      "low": 0.35,
+      "high": 0.75
+    }
+  ],
+  "excludedStarts": 24,
+  "summaries": [
+    {
+      "seed": 74259,
+      "band": "rich-asymmetric-visible-forms",
+      "candidates": 1022,
+      "lowPlantCount": 7,
+      "highPlantCount": 8,
+      "densityQualified": 406,
+      "diversityQualified": 0,
+      "maxVisible": 3,
+      "maxNear": 2,
+      "minimumVisibleFruitFamilies": 2,
+      "minimumNearFruitFamilies": 1,
+      "selected": null
+    },
+    {
+      "seed": 74260,
+      "band": "moderate-asymmetric-visible-forms",
+      "candidates": 722,
+      "lowPlantCount": 5,
+      "highPlantCount": 6,
+      "densityQualified": 388,
+      "diversityQualified": 0,
+      "maxVisible": 2,
+      "maxNear": 2,
+      "minimumVisibleFruitFamilies": 2,
+      "minimumNearFruitFamilies": 1,
+      "selected": null
+    }
+  ],
+  "panel": []
+}
