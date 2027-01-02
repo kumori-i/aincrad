@@ -1,0 +1,1387 @@
+[
+  {
+    "seed": 74275,
+    "rawSha256": "8f69a4dc0edadbd187955ba90cd2b4ac696bf7154578b034e640c97879af595e",
+    "actualVerifiedBodyChains": 136,
+    "totalNativeBodyChains": 136,
+    "queries": [
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "t": 38728,
+        "at": 645.4666666664083,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "grasp",
+        "offered": false,
+        "priorBodyCount": 1,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.6111111111111112,
+            "targets": 7
+          },
+          "contextual": {
+            "p": 0.2,
+            "targets": 3
+          },
+          "selected": 0.2,
+          "matched": [
+            {
+              "target": "object:599",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:600",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:857",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:858",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:878",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "t": 38728,
+        "at": 645.4666666664083,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "pull",
+        "offered": false,
+        "priorBodyCount": 1,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.6666666666666666,
+            "targets": 7
+          },
+          "contextual": {
+            "p": 0.2,
+            "targets": 3
+          },
+          "selected": 0.2,
+          "matched": [
+            {
+              "target": "object:599",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:774",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:772",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:600",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:857",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:858",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:871",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "t": 38836,
+        "at": 647.2666666664066,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "grasp",
+        "offered": false,
+        "priorBodyCount": 1,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.6111111111111112,
+            "targets": 7
+          },
+          "contextual": {
+            "p": 0.2,
+            "targets": 3
+          },
+          "selected": 0.2,
+          "matched": [
+            {
+              "target": "object:599",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:600",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:857",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:858",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:860",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:773",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:601",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:878",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "t": 38836,
+        "at": 647.2666666664066,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "pull",
+        "offered": false,
+        "priorBodyCount": 1,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.6666666666666666,
+            "targets": 7
+          },
+          "contextual": {
+            "p": 0.2,
+            "targets": 3
+          },
+          "selected": 0.2,
+          "matched": [
+            {
+              "target": "object:599",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:774",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:772",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:600",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:857",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:858",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:871",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:860",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:773",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:601",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:888",
+        "t": 50045,
+        "at": 834.0833333329034,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "context": "3",
+        "motor": "grasp",
+        "offered": true,
+        "priorBodyCount": 2,
+        "reason": "learned-benefit-not-currently-needed",
+        "availability": "offered-now",
+        "readiness": {
+          "baseline": {
+            "p": 0.6363636363636364,
+            "targets": 9
+          },
+          "contextual": {
+            "p": 0.875,
+            "targets": 6
+          },
+          "selected": 0.875,
+          "matched": [
+            {
+              "target": "object:599",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:602",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:850",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:854",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:859",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:866",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:600",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:857",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:858",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:164",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:165",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:872",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:860",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:773",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:601",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:878",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:880",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:885",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:886",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:883",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:887",
+              "votes": [
+                1
+              ]
+            }
+          ],
+          "tentative": 1,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [
+          "thirst"
+        ],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:888",
+        "t": 50045,
+        "at": 834.0833333329034,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "none"
+        },
+        "context": "3",
+        "motor": "pull",
+        "offered": true,
+        "priorBodyCount": 2,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "offered-now",
+        "readiness": {
+          "baseline": {
+            "p": 0.6818181818181818,
+            "targets": 9
+          },
+          "contextual": {
+            "p": 0.8888888888888888,
+            "targets": 7
+          },
+          "selected": 0.8888888888888888,
+          "matched": [
+            {
+              "target": "object:599",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:850",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:771",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:854",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:859",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:774",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:772",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:866",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:600",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:857",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:858",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:871",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:164",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:165",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:872",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:860",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:773",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:601",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:880",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:885",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:886",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:883",
+              "votes": [
+                1
+              ]
+            },
+            {
+              "target": "object:887",
+              "votes": [
+                1
+              ]
+            }
+          ],
+          "tentative": 1,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      }
+    ],
+    "counts": {
+      "insufficient-personal-bodily-support": 5,
+      "learned-benefit-not-currently-needed": 1
+    },
+    "predictions": 6,
+    "correct": 6,
+    "wrong": 0,
+    "unknown": 0
+  },
+  {
+    "seed": 74277,
+    "rawSha256": "272d187ea26e72e926b87b49789ae5321002255079183c64ae173ac028efbc91",
+    "actualVerifiedBodyChains": 160,
+    "totalNativeBodyChains": 160,
+    "queries": [
+      {
+        "actor": "mira",
+        "target": "object:704",
+        "t": 29853,
+        "at": 497.54999999987615,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "grasp",
+        "offered": false,
+        "priorBodyCount": 6,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.6280701754385966,
+            "targets": 17
+          },
+          "contextual": {
+            "p": 0.07142857142857142,
+            "targets": 12
+          },
+          "selected": 0.07142857142857142,
+          "matched": [
+            {
+              "target": "object:544",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:545",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:808",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:701",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:706",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:810",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:809",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:819",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:542",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:703",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:827",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:704",
+        "t": 29853,
+        "at": 497.54999999987615,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "pull",
+        "offered": false,
+        "priorBodyCount": 6,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.6531746031746032,
+            "targets": 19
+          },
+          "contextual": {
+            "p": 0.07142857142857142,
+            "targets": 12
+          },
+          "selected": 0.07142857142857142,
+          "matched": [
+            {
+              "target": "object:544",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:545",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:808",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:701",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:810",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:809",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:819",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:542",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:703",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:827",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:704",
+        "t": 29963,
+        "at": 499.3833333332078,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "grasp",
+        "offered": false,
+        "priorBodyCount": 6,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.375,
+            "targets": 2
+          },
+          "contextual": {
+            "p": 0.25,
+            "targets": 2
+          },
+          "selected": 0.25,
+          "matched": [
+            {
+              "target": "object:544",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:545",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:808",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:701",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:706",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:810",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:809",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:819",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:542",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:703",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:827",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      },
+      {
+        "actor": "mira",
+        "target": "object:704",
+        "t": 29963,
+        "at": 499.3833333332078,
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "dry",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "context": "4",
+        "motor": "pull",
+        "offered": false,
+        "priorBodyCount": 6,
+        "reason": "insufficient-personal-bodily-support",
+        "availability": "learned-currently-unoffered",
+        "readiness": {
+          "baseline": {
+            "p": 0.375,
+            "targets": 2
+          },
+          "contextual": {
+            "p": 0.25,
+            "targets": 2
+          },
+          "selected": 0.25,
+          "matched": [
+            {
+              "target": "object:544",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:545",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:808",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:701",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:810",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:809",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:819",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:542",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:703",
+              "votes": [
+                0
+              ]
+            },
+            {
+              "target": "object:827",
+              "votes": [
+                0
+              ]
+            }
+          ],
+          "tentative": 0,
+          "contextGuaranteed": false
+        },
+        "learnedBenefitAxes": [],
+        "currentNeeds": [
+          "energy"
+        ],
+        "currentSupport": [],
+        "adverse": false,
+        "disagreement": false
+      }
+    ],
+    "counts": {
+      "insufficient-personal-bodily-support": 4
+    },
+    "predictions": 4,
+    "correct": 4,
+    "wrong": 0,
+    "unknown": 0
+  },
+  {
+    "seed": 74278,
+    "rawSha256": "7545e7d9e3280703659fe0ddeeed1fc0d9b7e382b1e90398a9deb49e61b876dc",
+    "actualVerifiedBodyChains": 130,
+    "totalNativeBodyChains": 130,
+    "queries": [],
+    "counts": {},
+    "predictions": 0,
+    "correct": 0,
+    "wrong": 0,
+    "unknown": 0
+  }
+]

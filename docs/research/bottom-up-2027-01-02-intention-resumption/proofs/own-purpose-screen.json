@@ -1,0 +1,1475 @@
+[
+  {
+    "seed": 74275,
+    "seconds": 899.9999999995101,
+    "rawSha256": "8f69a4dc0edadbd187955ba90cd2b4ac696bf7154578b034e640c97879af595e",
+    "counts": {
+      "reachableRoutes": 27,
+      "novelSupportedRoutes": 14,
+      "ownPhysical": 4,
+      "ownRelief": 13,
+      "withPaidCareBeforeFirstAttempt": 2,
+      "withPaidCareAndNativePriorMotor": 1
+    },
+    "findings": [
+      {
+        "actor": "mira",
+        "target": "object:164",
+        "t": 22210,
+        "at": 370.16666666665867,
+        "arrivalTick": 22375,
+        "arrivalAt": 372.91666666665617,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:599"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 31,
+            "feedback": 256,
+            "source": "object:599",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 22415,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 373.58333333332223,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:164"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "aster",
+        "target": "object:774",
+        "t": 30466,
+        "at": 507.7666666665335,
+        "arrivalTick": 30534,
+        "arrivalAt": 508.8999999998658,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:167"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 71,
+            "feedback": 300,
+            "source": "object:167",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 30574,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 509.5666666665319,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:774"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:167",
+        "t": 30495,
+        "at": 508.2499999998664,
+        "arrivalTick": 30660,
+        "arrivalAt": 510.9999999998639,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:599"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 31,
+            "feedback": 256,
+            "source": "object:599",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 30810,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 513.4999999998616,
+          "action": {
+            "type": "strike",
+            "targetId": "object:167"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "t": 31851,
+        "at": 530.8499999998459,
+        "arrivalTick": 31950,
+        "arrivalAt": 532.4999999998444,
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:852",
+          "object:862",
+          "object:873",
+          "object:866"
+        ],
+        "earlierBodily": [
+          "object:862"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 159,
+            "feedback": 399,
+            "source": "object:862",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [
+          {
+            "t": 32125,
+            "motor": "sample",
+            "paid": 2.2429870158415826
+          },
+          {
+            "t": 32299,
+            "motor": "sample",
+            "paid": 2.2274786060776877
+          },
+          {
+            "t": 32472,
+            "motor": "sample",
+            "paid": 2.2127265503830573
+          },
+          {
+            "t": 32644,
+            "motor": "sample",
+            "paid": 2.1986939609344516
+          },
+          {
+            "t": 32963,
+            "motor": "move",
+            "paid": 4.649999999995771
+          },
+          {
+            "t": 33246,
+            "motor": "pull",
+            "paid": 4.048137073356095
+          },
+          {
+            "t": 37787,
+            "motor": "rest",
+            "paid": 75.01666666659844
+          },
+          {
+            "t": 37959,
+            "motor": "sample",
+            "paid": 2.185345748948999
+          }
+        ],
+        "firstOwnTargetChoice": {
+          "t": 38836,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 647.2666666664066,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 2,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:596",
+        "t": 38107,
+        "at": 635.1166666664177,
+        "arrivalTick": 38206,
+        "arrivalAt": 636.7666666664162,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:599"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 31,
+            "feedback": 256,
+            "source": "object:599",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 38246,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 637.4333333330823,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:596"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "t": 38556,
+        "at": 642.5999999997442,
+        "arrivalTick": 38688,
+        "arrivalAt": 644.7999999997422,
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:852",
+          "object:862",
+          "object:873",
+          "object:866"
+        ],
+        "earlierBodily": [
+          "object:862"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 159,
+            "feedback": 399,
+            "source": "object:862",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 38836,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 647.2666666664066,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "aster",
+        "target": "object:164",
+        "t": 39432,
+        "at": 657.199999999731,
+        "arrivalTick": 39597,
+        "arrivalAt": 659.9499999997284,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:167",
+          "object:600"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 71,
+            "feedback": 300,
+            "source": "object:167",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 301,
+            "feedback": 474,
+            "source": "object:600",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 39637,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 660.6166666663945,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:164"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:598",
+        "t": 40339,
+        "at": 672.3166666663839,
+        "arrivalTick": 40405,
+        "arrivalAt": 673.4166666663829,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:599"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 31,
+            "feedback": 256,
+            "source": "object:599",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 40445,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 674.0833333330489,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:598"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "aster",
+        "target": "object:596",
+        "t": 42652,
+        "at": 710.8666666663488,
+        "arrivalTick": 42813,
+        "arrivalAt": 713.5499999996797,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:167",
+          "object:600"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 71,
+            "feedback": 300,
+            "source": "object:167",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 301,
+            "feedback": 474,
+            "source": "object:600",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 42853,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 714.2166666663458,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:596"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "aster",
+        "target": "object:890",
+        "t": 43156,
+        "at": 719.2666666663412,
+        "arrivalTick": 43223,
+        "arrivalAt": 720.3833333330068,
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:856",
+          "object:868",
+          "object:866",
+          "object:879",
+          "object:871"
+        ],
+        "earlierBodily": [],
+        "earlierBodilyEvents": [],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 43263,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 721.0499999996729,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:890"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:888",
+        "t": 49372,
+        "at": 822.8666666662469,
+        "arrivalTick": 49603,
+        "arrivalAt": 826.7166666662434,
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:852",
+          "object:862",
+          "object:873",
+          "object:866"
+        ],
+        "earlierBodily": [
+          "object:862",
+          "object:866"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 159,
+            "feedback": 399,
+            "source": "object:862",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 405,
+            "feedback": 534,
+            "source": "object:866",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [
+          {
+            "t": 49925,
+            "motor": "move",
+            "paid": 0.5666666666661513
+          }
+        ],
+        "firstOwnTargetChoice": {
+          "t": 50045,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 834.0833333329034,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:888"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 4,
+        "afterCareMenus": 1,
+        "priorMotorOffered": [
+          {
+            "t": 50045,
+            "at": 834.0833333329034,
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:888"
+              },
+              "score": 9.975723763462156,
+              "origin": null
+            },
+            "targetOptions": [
+              {
+                "index": 8,
+                "action": {
+                  "type": "grasp",
+                  "targetId": "object:888"
+                },
+                "score": 9.069512791000307,
+                "origin": null
+              }
+            ],
+            "actual": {
+              "type": "inspect_object",
+              "targetId": "object:888"
+            },
+            "sequence": -1,
+            "freeHand": 40
+          }
+        ]
+      },
+      {
+        "actor": "aster",
+        "target": "object:772",
+        "t": 49521,
+        "at": 825.349999999578,
+        "arrivalTick": 49723,
+        "arrivalAt": 828.7166666662416,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:167",
+          "object:600"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 71,
+            "feedback": 300,
+            "source": "object:167",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 301,
+            "feedback": 474,
+            "source": "object:600",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 49763,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 829.3833333329077,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:772"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "aster",
+        "target": "object:95",
+        "t": 51089,
+        "at": 851.4833333328876,
+        "arrivalTick": 51254,
+        "arrivalAt": 854.2333333328851,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:167",
+          "object:600"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 71,
+            "feedback": 300,
+            "source": "object:167",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 301,
+            "feedback": 474,
+            "source": "object:600",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 51294,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 854.8999999995511,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:95"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:95",
+        "t": 52336,
+        "at": 872.266666666202,
+        "arrivalTick": 52501,
+        "arrivalAt": 875.0166666661995,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:599"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 31,
+            "feedback": 256,
+            "source": "object:599",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 52541,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 875.6833333328656,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:95"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      }
+    ]
+  },
+  {
+    "seed": 74277,
+    "seconds": 899.9999999995101,
+    "rawSha256": "272d187ea26e72e926b87b49789ae5321002255079183c64ae173ac028efbc91",
+    "counts": {
+      "reachableRoutes": 12,
+      "novelSupportedRoutes": 3,
+      "ownPhysical": 1,
+      "ownRelief": 3,
+      "withPaidCareBeforeFirstAttempt": 1,
+      "withPaidCareAndNativePriorMotor": 0
+    },
+    "findings": [
+      {
+        "actor": "mira",
+        "target": "object:704",
+        "t": 19559,
+        "at": 325.9833333333655,
+        "arrivalTick": 19724,
+        "arrivalAt": 328.733333333363,
+        "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "detail": "small purple clusters",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:701"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 136,
+            "feedback": 164,
+            "source": "object:701",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 136,
+            "feedback": 169,
+            "source": "object:701",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 218,
+            "feedback": 254,
+            "source": "object:701",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 218,
+            "feedback": 259,
+            "source": "object:701",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [
+          {
+            "t": 19906,
+            "motor": "sample",
+            "paid": 2.35423757402857
+          },
+          {
+            "t": 20086,
+            "motor": "sample",
+            "paid": 2.333303410517279
+          },
+          {
+            "t": 20265,
+            "motor": "sample",
+            "paid": 2.3133902182080304
+          },
+          {
+            "t": 20443,
+            "motor": "sample",
+            "paid": 2.294448203747731
+          },
+          {
+            "t": 20794,
+            "motor": "move",
+            "paid": 5.183333333328619
+          },
+          {
+            "t": 21081,
+            "motor": "pull",
+            "paid": 4.114693984353425
+          },
+          {
+            "t": 21258,
+            "motor": "sample",
+            "paid": 2.276430002233777
+          },
+          {
+            "t": 21434,
+            "motor": "sample",
+            "paid": 2.25929055877712
+          },
+          {
+            "t": 21609,
+            "motor": "sample",
+            "paid": 2.2429870158415826
+          },
+          {
+            "t": 21783,
+            "motor": "sample",
+            "paid": 2.2274786060776877
+          },
+          {
+            "t": 21956,
+            "motor": "sample",
+            "paid": 2.2127265503830573
+          },
+          {
+            "t": 22128,
+            "motor": "sample",
+            "paid": 2.1986939609344516
+          },
+          {
+            "t": 22334,
+            "motor": "move",
+            "paid": 2.7666666666641504
+          },
+          {
+            "t": 22617,
+            "motor": "pull",
+            "paid": 4.048137073356095
+          },
+          {
+            "t": 22789,
+            "motor": "sample",
+            "paid": 2.185345748948999
+          },
+          {
+            "t": 24297,
+            "motor": "sample",
+            "paid": 2.1726485369439636
+          },
+          {
+            "t": 25125,
+            "motor": "sample",
+            "paid": 2.1605705752756506
+          },
+          {
+            "t": 25294,
+            "motor": "sample",
+            "paid": 2.149081662748759
+          },
+          {
+            "t": 25463,
+            "motor": "sample",
+            "paid": 2.138153071097665
+          },
+          {
+            "t": 25631,
+            "motor": "sample",
+            "paid": 2.127757473150792
+          },
+          {
+            "t": 25799,
+            "motor": "sample",
+            "paid": 2.1178688744984466
+          },
+          {
+            "t": 25972,
+            "motor": "move",
+            "paid": 2.2166666666646506
+          },
+          {
+            "t": 26252,
+            "motor": "pull",
+            "paid": 3.98482618121156
+          },
+          {
+            "t": 26419,
+            "motor": "sample",
+            "paid": 2.1084625484932578
+          },
+          {
+            "t": 26783,
+            "motor": "move",
+            "paid": 0.5666666666661513
+          },
+          {
+            "t": 26955,
+            "motor": "move",
+            "paid": 2.199999999997999
+          },
+          {
+            "t": 27127,
+            "motor": "move",
+            "paid": 2.199999999997999
+          },
+          {
+            "t": 27293,
+            "motor": "sample",
+            "paid": 2.0995149744206762
+          },
+          {
+            "t": 27459,
+            "motor": "sample",
+            "paid": 2.0910037786849363
+          },
+          {
+            "t": 27624,
+            "motor": "sample",
+            "paid": 2.0829076788634158
+          },
+          {
+            "t": 27789,
+            "motor": "sample",
+            "paid": 2.075206430489491
+          },
+          {
+            "t": 27995,
+            "motor": "move",
+            "paid": 2.7666666666641504
+          },
+          {
+            "t": 28271,
+            "motor": "pull",
+            "paid": 3.9246029977122863
+          },
+          {
+            "t": 28436,
+            "motor": "sample",
+            "paid": 2.0678807764308247
+          },
+          {
+            "t": 28574,
+            "motor": "move",
+            "paid": 1.6333333333318478
+          },
+          {
+            "t": 28746,
+            "motor": "move",
+            "paid": 2.199999999997999
+          },
+          {
+            "t": 28851,
+            "motor": "release",
+            "paid": 1.0805524228585586
+          },
+          {
+            "t": 29124,
+            "motor": "pull",
+            "paid": 3.8673169335306716
+          },
+          {
+            "t": 29288,
+            "motor": "sample",
+            "paid": 2.0609123987365088
+          },
+          {
+            "t": 29452,
+            "motor": "sample",
+            "paid": 2.0542838728326407
+          }
+        ],
+        "firstOwnTargetChoice": {
+          "t": 29963,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 499.3833333332078,
+          "action": {
+            "type": "strike",
+            "targetId": "object:704"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 2,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:704",
+        "t": 29714,
+        "at": 495.2333333332116,
+        "arrivalTick": 29813,
+        "arrivalAt": 496.8833333332101,
+        "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+        "detail": "small purple clusters",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:701"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 136,
+            "feedback": 164,
+            "source": "object:701",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 136,
+            "feedback": 169,
+            "source": "object:701",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 218,
+            "feedback": 254,
+            "source": "object:701",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 218,
+            "feedback": 259,
+            "source": "object:701",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 309,
+            "feedback": 352,
+            "source": "object:701",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 309,
+            "feedback": 361,
+            "source": "object:701",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 29963,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 499.3833333332078,
+          "action": {
+            "type": "strike",
+            "targetId": "object:704"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:840",
+        "t": 47724,
+        "at": 795.3999999996053,
+        "arrivalTick": 47792,
+        "arrivalAt": 796.5333333329376,
+        "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:812",
+          "object:834",
+          "object:839"
+        ],
+        "earlierBodily": [
+          "object:812",
+          "object:834"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 157,
+            "feedback": 220,
+            "source": "object:812",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 157,
+            "feedback": 225,
+            "source": "object:812",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 157,
+            "feedback": 413,
+            "source": "object:812",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 613,
+            "feedback": 646,
+            "source": "object:834",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 613,
+            "feedback": 650,
+            "source": "object:834",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 48350,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 805.8333333329291,
+          "action": {
+            "type": "strike",
+            "targetId": "object:840"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      }
+    ]
+  },
+  {
+    "seed": 74278,
+    "seconds": 899.9999999995101,
+    "rawSha256": "7545e7d9e3280703659fe0ddeeed1fc0d9b7e382b1e90398a9deb49e61b876dc",
+    "counts": {
+      "reachableRoutes": 11,
+      "novelSupportedRoutes": 4,
+      "ownPhysical": 2,
+      "ownRelief": 4,
+      "withPaidCareBeforeFirstAttempt": 0,
+      "withPaidCareAndNativePriorMotor": 0
+    },
+    "findings": [
+      {
+        "actor": "mira",
+        "target": "object:852",
+        "t": 24232,
+        "at": 403.866666666628,
+        "arrivalTick": 24298,
+        "arrivalAt": 404.966666666627,
+        "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:853",
+          "object:855"
+        ],
+        "earlierBodily": [
+          "object:853",
+          "object:855"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 27,
+            "feedback": 91,
+            "source": "object:853",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 100,
+            "source": "object:853",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 125,
+            "source": "object:853",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 135,
+            "source": "object:853",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 164,
+            "source": "object:853",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 169,
+            "source": "object:853",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 173,
+            "source": "object:853",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 177,
+            "source": "object:853",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 178,
+            "source": "object:853",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 184,
+            "source": "object:853",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 187,
+            "source": "object:853",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 27,
+            "feedback": 191,
+            "source": "object:853",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 185,
+            "feedback": 232,
+            "source": "object:855",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 185,
+            "feedback": 245,
+            "source": "object:855",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 185,
+            "feedback": 288,
+            "source": "object:855",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          },
+          {
+            "firstEvent": 185,
+            "feedback": 295,
+            "source": "object:855",
+            "needs": [
+              "thirst"
+            ]
+          },
+          {
+            "firstEvent": 185,
+            "feedback": 329,
+            "source": "object:855",
+            "needs": [
+              "hunger",
+              "energy"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 24338,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 405.6333333332931,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:852"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:495",
+        "t": 42592,
+        "at": 709.8666666663497,
+        "arrivalTick": 42692,
+        "arrivalAt": 711.5333333330149,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:496"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 89,
+            "feedback": 346,
+            "source": "object:496",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 42839,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 713.9833333330126,
+          "action": {
+            "type": "strike",
+            "targetId": "object:495"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 2,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "mira",
+        "target": "object:702",
+        "t": 45549,
+        "at": 759.1499999996382,
+        "arrivalTick": 45617,
+        "arrivalAt": 760.2833333329705,
+        "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+        "detail": "dense blades",
+        "earlierCustody": [],
+        "earlierBodily": [
+          "object:496"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 89,
+            "feedback": 346,
+            "source": "object:496",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 45657,
+          "actor": "mira",
+          "epoch": 0,
+          "at": 760.9499999996366,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:702"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      },
+      {
+        "actor": "aster",
+        "target": "object:901",
+        "t": 49854,
+        "at": 830.899999999573,
+        "arrivalTick": 49920,
+        "arrivalAt": 831.999999999572,
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "detail": null,
+        "earlierCustody": [
+          "object:850",
+          "object:860",
+          "object:874",
+          "object:869"
+        ],
+        "earlierBodily": [
+          "object:874"
+        ],
+        "earlierBodilyEvents": [
+          {
+            "firstEvent": 338,
+            "feedback": 532,
+            "source": "object:874",
+            "needs": [
+              "thirst"
+            ]
+          }
+        ],
+        "adverseBodily": 0,
+        "paidCare": [],
+        "firstOwnTargetChoice": {
+          "t": 49960,
+          "actor": "aster",
+          "epoch": 0,
+          "at": 832.666666666238,
+          "action": {
+            "type": "inspect_object",
+            "targetId": "object:901"
+          },
+          "need": "understanding"
+        },
+        "reachableOptionalMenus": 1,
+        "afterCareMenus": 0,
+        "priorMotorOffered": []
+      }
+    ]
+  }
+]

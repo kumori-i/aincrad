@@ -177,3 +177,6 @@ export {createOwnSocialCustodyRelation,positiveCustodyRelation,observedCustodyCh
 export {tentativeObservedCustodyInquiry,OBSERVED_CUSTODY_INQUIRY_RULES} from './experimental/tentative-observed-custody-inquiry.mjs';
 
 export {tentativeObservedCustodyApproach,OBSERVED_CUSTODY_APPROACH_RULES} from './experimental/tentative-observed-custody-approach.mjs';
+
+export {createPrivateOpportunityIntention,OPPORTUNITY_INTENTION_RULES} from './experimental/private-opportunity-intention.mjs';
+export {appraiseOpportunityFeasibility} from './experimental/opportunity-feasibility-appraisal.mjs';

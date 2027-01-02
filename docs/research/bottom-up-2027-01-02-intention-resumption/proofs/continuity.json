@@ -1,0 +1,284 @@
+[
+  {
+    "seed": 74275,
+    "forms": [
+      {
+        "actor": "mira",
+        "target": "object:880",
+        "formedAt": 532.4999999998444,
+        "deadlineTick": 38836,
+        "needs": {
+          "food": 7,
+          "rest": 1,
+          "understanding": 7
+        },
+        "actions": {
+          "sample": 5,
+          "move": 3,
+          "pull": 1,
+          "rest": 1,
+          "inspect_object": 4,
+          "strike": 1
+        },
+        "ordinaryOptionalMenus": 7,
+        "visibleMenus": 7,
+        "reachableMenus": 2,
+        "targetMenuCount": 2,
+        "targetOptionMotors": {
+          "inspect_object": 2,
+          "strike": 2
+        },
+        "matchingOwnMotorMenus": 0,
+        "nativeOffers": [
+          {
+            "t": 38728,
+            "at": 645.4666666664083,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:860"
+              },
+              "score": 10.127490633167326,
+              "origin": null
+            },
+            "selected": {
+              "type": "inspect_object",
+              "targetId": "object:860"
+            },
+            "options": [
+              {
+                "index": 1,
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:880"
+                },
+                "score": 10.08348147943616,
+                "origin": null
+              },
+              {
+                "index": 5,
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:880"
+                },
+                "score": 8.481694418471307,
+                "origin": null
+              }
+            ]
+          },
+          {
+            "t": 38836,
+            "at": 647.2666666664066,
+            "body": {
+              "hunger": "content",
+              "thirst": "quenched",
+              "thermal": "hot",
+              "energy": "waning",
+              "stamina": "breathing hard",
+              "fatigue": "fresh",
+              "sleepiness": "alert",
+              "pain": "none",
+              "wetness": "dry",
+              "overall": "settled",
+              "activity": "awake",
+              "digestion": "settled",
+              "sleep": "awake",
+              "relief": "easing"
+            },
+            "base": {
+              "action": {
+                "type": "inspect_object",
+                "targetId": "object:880"
+              },
+              "score": 9.579949884675443,
+              "origin": null
+            },
+            "selected": {
+              "type": "inspect_object",
+              "targetId": "object:880"
+            },
+            "options": [
+              {
+                "index": 0,
+                "action": {
+                  "type": "inspect_object",
+                  "targetId": "object:880"
+                },
+                "score": 9.579949884675443,
+                "origin": null
+              },
+              {
+                "index": 1,
+                "action": {
+                  "type": "strike",
+                  "targetId": "object:880"
+                },
+                "score": 9.553925337735564,
+                "origin": null
+              }
+            ]
+          }
+        ],
+        "readReasons": {
+          "not-currently-reachable": 3,
+          "no-supported-current-alternative": 1,
+          "native-already-resumes": 1
+        },
+        "terminal": {
+          "t": 38836,
+          "actor": "mira",
+          "kind": "decision",
+          "e": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "kind": "decision",
+            "t": 38836,
+            "at": 647.2666666664066,
+            "care": false,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:880"
+            }
+          },
+          "z": {
+            "reason": "own-investigation-selected",
+            "authority": false,
+            "index": 0,
+            "previous": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "target": "object:880",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "formedAt": 532.4999999998444,
+              "formedTick": 31950,
+              "deadline": 712.4999999998444,
+              "arrival": "[{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":179},428]",
+              "observationEnd": 31590,
+              "peer": "aster",
+              "ownExamples": [
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:852",
+                  "motor": "grasp",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "delta": 1,
+                  "ok": true,
+                  "at": 116.31666666666135,
+                  "paid": 2.4451331025633034,
+                  "event": 88
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:862",
+                  "motor": "grasp",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "delta": 1,
+                  "ok": true,
+                  "at": 218.81666666673294,
+                  "paid": 2.2960720972127295,
+                  "event": 159
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:873",
+                  "motor": "grasp",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "delta": 1,
+                  "ok": true,
+                  "at": 474.38333333323055,
+                  "paid": 2.2084204982669324,
+                  "event": 377
+                },
+                {
+                  "actor": "mira",
+                  "session": "capture-2",
+                  "epoch": 0,
+                  "scene": "valley",
+                  "target": "object:866",
+                  "motor": "grasp",
+                  "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "delta": 1,
+                  "ok": true,
+                  "at": 503.98333333320363,
+                  "paid": 2.1677741009335527,
+                  "event": 405
+                }
+              ],
+              "interruption": {
+                "t": 31990,
+                "at": 533.1666666665104,
+                "action": "sample"
+              },
+              "paidCare": {
+                "t": 32125,
+                "at": 535.4166666665084,
+                "receipt": "[{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":180},431]",
+                "paid": 2.2429870158415826
+              }
+            }
+          }
+        },
+        "paidCare": [
+          {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley",
+            "kind": "care-completion",
+            "decisionTick": 31990,
+            "action": "sample",
+            "t": 32125,
+            "startedAt": 533.1666666665104,
+            "at": 535.4166666665084,
+            "paid": 2.2429870158415826,
+            "ok": true,
+            "receipt": "[{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":180},431]"
+          }
+        ]
+      }
+    ],
+    "approachChoices": 1,
+    "rawSha256": "8f69a4dc0edadbd187955ba90cd2b4ac696bf7154578b034e640c97879af595e"
+  },
+  {
+    "seed": 74277,
+    "forms": [],
+    "approachChoices": 0,
+    "rawSha256": "272d187ea26e72e926b87b49789ae5321002255079183c64ae173ac028efbc91"
+  },
+  {
+    "seed": 74278,
+    "forms": [],
+    "approachChoices": 0,
+    "rawSha256": "7545e7d9e3280703659fe0ddeeed1fc0d9b7e382b1e90398a9deb49e61b876dc"
+  }
+]

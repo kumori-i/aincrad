@@ -1,3 +1,4 @@
+import {OPPORTUNITY_INTENTION_RULES} from '../experimental.mjs';
 import {OBSERVED_CUSTODY_APPROACH_RULES} from '../experimental.mjs';
 import {SOCIAL_CUSTODY_RELATION_RULES,OBSERVED_CUSTODY_INQUIRY_RULES} from '../experimental.mjs';
 import {SOCIAL_ACCESS_RULES,SOCIAL_ACCESS_ALTERNATIVE_RULES} from '../experimental.mjs';
@@ -30,6 +31,7 @@ for(const m of g.modules){
  if(m.entry){assert(paths(m.entry));const e=await import(new URL('../../'+m.entry,import.meta.url));assert.equal(typeof e[m.factory],'function');}
 }
 const byId=id=>g.modules.find(m=>m.id===id);
+assert.deepEqual(byId('private-opportunity-intention').parameters,OPPORTUNITY_INTENTION_RULES);
 assert.deepEqual(byId('own-social-custody-relation').approachParameters,OBSERVED_CUSTODY_APPROACH_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-social-custody-relation').approachEntrypoint],'function');
 assert.deepEqual(byId('own-social-custody-relation').parameters,SOCIAL_CUSTODY_RELATION_RULES);

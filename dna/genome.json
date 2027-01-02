@@ -2339,6 +2339,35 @@
         "minimumProgress": 20,
         "maxOptions": 64
       }
+    },
+    {
+      "id": "private-opportunity-intention",
+      "name": "Private pending opportunity intention",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/private-opportunity-intention.mjs",
+        "dna/experimental/opportunity-feasibility-appraisal.mjs"
+      ],
+      "factory": "createPrivateOpportunityIntention",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "maximumAgeSeconds": 180,
+        "maximumScoreGap": 1.5,
+        "maxOptions": 64,
+        "minimumDistinctOwn": 1
+      },
+      "capabilities": [
+        "private-opportunity-intention",
+        "opportunity-feasibility-appraisal"
+      ],
+      "scope": "Own chosen paid arrival, positive current identity, own experience, paid care suspension and optional native resumption. No dispatch, forced behavior or inherited material value.",
+      "appraisalEntrypoint": "appraiseOpportunityFeasibility"
     }
   ],
   "experimentalRuntime": {

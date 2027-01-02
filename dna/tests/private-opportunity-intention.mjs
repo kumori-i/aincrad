@@ -1,0 +1,34 @@
+import a from 'node:assert/strict';
+import {tentativeObservedCustodyApproach} from '../experimental/tentative-observed-custody-approach.mjs';
+import {createPrivateOpportunityIntention as create} from '../experimental/private-opportunity-intention.mjs';
+const s={actor:'a',session:'s',scene:'v',epoch:1},appearance={shape:'r',color:'g',texture:'s'},cue=JSON.stringify(['r','g','s']),visible=(id,x,ap=appearance)=>({id,scene:'v',position:{x,y:0},motion:'still',count:1,appearance:ap}),b=visible('base',200),target=visible('new',300),view={...s,position:{x:0,y:0},objects:[b,target],inventory:[]};
+const route=(o,score)=>({action:{type:'move',target:o.position},origin:{objectId:o.id,scene:'v',position:o.position,observedAt:18},score}),choices=[route(b,5),route(target,4)],obs={reason:'own-learned-relative-custody',authority:false,uncertain:true,supported:true,delta:-1,probabilities:[.8,.1,.1],base:{probabilities:[.3,.3,.4]},local:{distinct:5},observation:{...s,subject:'b',target:'new',relation:'body-scene',cue,begin:75,end:90}},earlier=[{...s,target:'old',motor:'grasp',cue,delta:1,ok:true,at:12,paid:1,event:1}],args={at:20,tick:100,view,choices,sequence:-1,freeHand:-1,bodySafe:true,protectedRank:false,observations:[obs],earlier,previousTargets:[],reach:80};
+const result=tentativeObservedCustodyApproach(s,args),offer={scope:s,result,args,t:100,actualNeed:'understanding',actual:choices[1].action};
+a.equal(result.index,1);
+const arrival={...s,kind:'arrival',target:'new',cue,decisionTick:100,action:offer.actual,t:160,startedAt:20,at:21,paid:1,reached:true,visible:true,receipt:'arrival'};
+const care={...s,kind:'decision',t:161,at:21.1,care:true,action:{type:'sample',targetId:'food-old'}};
+const receipt={...s,kind:'care-completion',decisionTick:161,action:'sample',t:200,startedAt:21.1,at:25,paid:3.9,ok:true,receipt:'care'};
+const local={...view,position:{x:250,y:0}},menu=[{action:{type:'inspect_object',targetId:'base'},score:5},{action:{type:'grasp',targetId:'new'},score:4}];
+const q={...s,t:300,at:26,view:local,choices:menu,sequence:-1,freeHand:-1,bodySafe:true,protectedRank:false,earlier,reach:80};
+const newM=(attest=(_s,_k,x)=>x)=>create(s,attest);
+const formed=()=>{const m=newM();a.equal(m.form(offer,arrival).reason,'retain-chosen-opportunity');return m;};
+const ready=()=>{const m=formed();a.equal(m.record(care).reason,'suspended-for-care');a.equal(m.care(receipt).reason,'care-completed-intention-retained');return m;};
+a.equal(newM().read(q).reason,'no-intention');
+a.equal(newM(()=>null).form(offer,arrival).reason,'unverified-arrival');
+for(const e of [{...arrival,actor:'b'},{...arrival,visible:false},{...arrival,paid:0},{...arrival,at:20},{...arrival,reached:false},{...arrival,t:100},{...arrival,decisionTick:99},{...arrival,cue:'other'},{...arrival,receipt:''}])a.equal(newM().form(offer,e).index,0),a.equal(newM().form(offer,e).reason,'unverified-arrival');
+a.equal(newM().form({...offer,actual:choices[0].action},arrival).reason,'invalid-own-selection');
+a.equal(newM().form({...offer,result:{...result,ownPaidCustodyExamples:[]}},arrival).reason,'no-own-supported-operation');
+a.equal(formed().read(q).reason,'no-actual-care-interruption');
+const m=formed();m.record(care);a.equal(m.read(q).reason,'no-completed-paid-care');
+for(const bad of [{...receipt,actor:'b'},{...receipt,ok:false},{...receipt,paid:0},{...receipt,startedAt:20},{...receipt,t:161},{...receipt,decisionTick:159},{...receipt,action:'walk'}])a.equal(m.care(bad).reason,'unverified-care-completion');
+a.equal(m.care(receipt).reason,'care-completed-intention-retained');
+a.equal(m.read(q).index,1);
+for(const p of [{bodySafe:false},{protectedRank:true},{sequence:0},{freeHand:1},{earlier:[]},{t:160},{view:{...local,objects:[b]}},{view:{...local,objects:[target]}},{view:{...local,position:{x:0,y:0}}},{choices:[menu[0],{...menu[1],score:3}]},{choices:[menu[0],{...menu[1],action:{...menu[1].action,type:'strike'}}]},{actor:'b'},{choices:[{...menu[0],action:{type:'inspect_object',targetId:'new'}},menu[1]]},{earlier:[...earlier,{...earlier[0],motor:'inspect_object',target:'other',event:9}]}])a.equal(ready().read({...q,...p}).index,0);
+for(const [patch,reason] of [[{at:202},'expired'],[{view:{...local,inventory:['new']}},'already-held'],[{view:{...local,objects:[b,visible('new',300,{...appearance,color:'other'})]}},'positive-cue-contradiction']]){
+ const x=ready();a.equal(x.read({...q,...patch}).reason,reason);a.equal(x.inspect(),null);
+}
+const malformed=ready();a.equal(malformed.read({...q,view:{...local,objects:[b,{...target,appearance:null}]}}).reason,'unknown-current-cue');a.ok(malformed.inspect());a.equal(malformed.read(q).index,1);
+const lost=ready();a.equal(lost.read({...q,view:{...local,objects:[b]}}).reason,'not-positively-visible');a.ok(lost.inspect());a.equal(lost.read(q).index,1);
+const x=ready();a.equal(x.record({...care,t:299,at:25.9,care:false,action:{type:'inspect_object',targetId:'new'}}).reason,'own-investigation-selected');a.equal(x.read(q).index,0);
+const copy=ready();const state=copy.inspect();state.target='tampered';a.equal(copy.inspect().target,'new');copy.close();a.equal(copy.read(q).index,0);
+console.log('Private intention, paid arrival/care, positive re-sighting, native priority and lifecycle checks passed');

@@ -1480,3 +1480,22 @@ learn appropriate persistence/resumption of observed opportunity
 through independent personal needs. 86 modules,151 cap and5 ports;
 all research-only, no task reward, subjective, default/save/main
 claim.
+
+### Jan 2: pending individual intention through bodily care and current purpose
+Native 74275 Mira's actual paid observed-opportunity arrival formed a
+private intention using four earlier paid own analogous operations.
+Kept through seven food and one rest decisions, ordinary investigation
+114.77 simulated seconds later; five optional reads, three outside reach,
+one full own inventory with no supported existing motor, one native
+already resumes. No causal behavioral gain. No-care 74273 Aster
+correctly abstained and ordinary investigation retired intent. Two fresh
+900s sites no observed approach gate. Exact whole ordinary native parity,
+all private live transitions/queries independently replayed. Existing
+personal readiness and bodily effect models composed over 426 verified
+actual own body chains and 21 novel supported routes:10/10 pre-choice
+availability predictions (4 fresh),9 insufficient body evidence and
+1 previously learned thirst benefit not current need. No altered action,
+no forced material use. 87 modules,153 capabilities,5 ports, experimental
+only. Next generalize retention to ordinary self-chosen routes and
+test whether a real optional action can fulfill a personally learned
+current need without displacing care.

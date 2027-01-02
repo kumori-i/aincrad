@@ -1,0 +1,75 @@
+{
+  "seed": 74275,
+  "seconds": 899.9999999995101,
+  "rawSha256": "8f69a4dc0edadbd187955ba90cd2b4ac696bf7154578b034e640c97879af595e",
+  "approachOffers": 2,
+  "approachChoices": 1,
+  "events": 17,
+  "offers": 5,
+  "counts": {
+    "retain-chosen-opportunity": 1,
+    "suspended-for-care": 1,
+    "care-completed-intention-retained": 1,
+    "care-still-prioritized": 7,
+    "offer:not-currently-reachable": 3,
+    "retained": 6,
+    "offer:no-supported-current-alternative": 1,
+    "offer:native-already-resumes": 1,
+    "own-investigation-selected": 1
+  },
+  "formations": [
+    {
+      "actor": "mira",
+      "target": "object:880",
+      "paid": 1.6499999999984993,
+      "t": 31950,
+      "at": 532.4999999998444,
+      "observationEnd": 31590,
+      "priorPhysicalCount": 4
+    }
+  ],
+  "carePaid": [
+    {
+      "actor": "mira",
+      "t": 32125,
+      "at": 535.4166666665084,
+      "operation": "sample",
+      "paid": 2.2429870158415826,
+      "receipt": "[{\"session\":\"capture-2\",\"actor\":\"mira\",\"epoch\":0,\"sequence\":180},431]"
+    }
+  ],
+  "eligible": [],
+  "actualDecisions": [],
+  "bodily": [
+    {
+      "actor": "mira",
+      "target": "object:880",
+      "priorMatchingOwnBodilyEffects": [
+        {
+          "t": 19612,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "source": "object:599",
+          "output": "object:852",
+          "recognition": 256
+        },
+        {
+          "t": 29786,
+          "effect": "water relief",
+          "hunger": "unchanged",
+          "thirst": "easing",
+          "energy": "unchanged",
+          "pain": "none",
+          "source": "object:862",
+          "output": "object:862",
+          "recognition": 399
+        }
+      ],
+      "laterSameIdentityBody": []
+    }
+  ],
+  "proofDiagnostics": []
+}
