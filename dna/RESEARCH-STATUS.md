@@ -1267,3 +1267,28 @@ Package capability ID collision between own and observed source-output
 entries caught by full index test. Renamed only observer capability to
 private-peer-visible-source-output-expectation; 128 unique capability
 records and genome manifest validated. Full suite rerunning.
+
+### Jan2 07:28 UTC: replicated detail curiosity and actual peer-output inquiry
+Independent site74261 with persistent memory and physical-rich material
+world, Mira chooses unfamiliar-detail source123.733s and actual
+blue-black output127.283s; both exact controls discover153.333s
+(26.05s later). Active later acquired and sampled same source material
+with authenticated sustained hunger/energy relief; controls no full
+original-source relief. No encoded food value, not universal survival.
+29 matched plus141 actual live assertions;137 exact control-shadow fields.
+
+Separately independent74258 Aster observes peer output and inspects
+existing material733 at123.85s (paid1.561s), both controls first
+reproduce another material by pull4.687s and inspect733 at141.25s.
+17.4s earlier verified observation without previous own material
+production on that choice. No sample of that peer item, later active
+still tries source; no complete skill or bodily transfer claim.29
+matched,41 live assertions and exact visible extraction parity.
+131 earlier ordinary shadow fields exact; extra read-only climate
+diagnostic calls522->524, actual climate episode equal.
+
+Social need-relevance and tentative source goal composition shadows
+at1,525 mosaic/ordinary menus produced no eligible new goal/choice.
+Need matching own bodily evidence remains limiting, not a reason to
+hardcode task value. Full richer/social package suite passed after
+capability ID fix; new optional output inquiry targeted checks pass.

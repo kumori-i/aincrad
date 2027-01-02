@@ -35,3 +35,12 @@ Other74256 Aster251.05s, exact prior peer-created output739, ordinary
 base inspect226, candidate inspect739 rather than repeating source.
 First independent gate frozen for actual causal observation-only
 inquiry; no source motor or food instruction.
+
+Actual observer-guided policy gate in independent74258 succeeded:
+Aster inspected peer-produced material733 at123.85s vs141.25s in
+both controls; controls first redundantly pulled source531 to make
+another material. Actual paid initial inquiry1.561s vs4.687s production.
+Exact controls, strict observer extraction parity. Active later still
+tried source and not sampled peer item, so this is earlier verified
+information acquisition from observation rather than proof of full
+social skill transfer or nourishment.

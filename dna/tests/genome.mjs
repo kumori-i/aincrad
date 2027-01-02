@@ -1,3 +1,4 @@
+import {OBSERVED_OUTPUT_INQUIRY_RULES} from '../experimental.mjs';
 import {OBSERVED_SOURCE_OUTPUT_RULES,EPISTEMIC_RULES} from '../experimental.mjs';
 import {SOURCE_DETAIL_INQUIRY_RULES} from '../experimental.mjs';
 import {SOURCE_OUTPUT_RULES,OBSERVED_SEQUENCE_RULES} from '../experimental.mjs';
@@ -92,6 +93,8 @@ assert.equal(typeof (await import('../experimental.mjs'))[byId('own-sensory-expe
 assert.deepEqual(byId('private-held-gesture-memory').parameters,HELD_GESTURE_MEMORY_RULES);
 assert.deepEqual(byId('private-held-gesture-memory').observedSequenceParameters,OBSERVED_SEQUENCE_RULES);
 assert.deepEqual(byId('private-held-gesture-memory').observedSourceOutputParameters,OBSERVED_SOURCE_OUTPUT_RULES);
+assert.deepEqual(byId('private-held-gesture-memory').observedOutputInquiryParameters,OBSERVED_OUTPUT_INQUIRY_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('private-held-gesture-memory').observedOutputInquiryEntrypoint],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('private-held-gesture-memory').observedSourceOutputEntrypoint],'function');
 assert.deepEqual(byId('own-output-continuity').sourceOutputParameters,SOURCE_OUTPUT_RULES);
 assert.deepEqual(byId('own-output-continuity').sourceDetailInquiryParameters,SOURCE_DETAIL_INQUIRY_RULES);

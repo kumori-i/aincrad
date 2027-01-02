@@ -1,0 +1,20 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {bodyAllows,cue,distance} from './peer-cue.mjs';import {createPrivateObservedSourceOutput} from './private-observed-source-output.mjs';import {observedSourceRelevance} from './observed-source-relevance.mjs';
+const proof=JSON.parse(fs.readFileSync(process.argv[3])),all=[];let checks=0;const ok=x=>{a.ok(x);checks++;},eq=(x,y)=>{a.deepEqual(x,y);checks++;};
+for(const [index,file] of process.argv.slice(4).entries()){
+ const d=JSON.parse(fs.readFileSync(file)),p=proof.lives[index];eq(p.seed,d.site.ecologySeed);
+ const ledger=p.observed.map(x=>x.r).sort((a,b)=>a.at-b.at),models=new Map(),key=x=>JSON.stringify([x.actor,x.session,x.epoch,x.scene]),get=s=>{const k=key(s);if(!models.has(k)){let permit=null;const m=createPrivateObservedSourceOutput({actor:s.actor,session:s.session,epoch:s.epoch,scene:s.scene},(_,x)=>x===permit?x:null);models.set(k,{m,receive(e){permit=e;try{return m.receive(e);}finally{permit=null;}}});}return models.get(k);};
+ const bodyEvidence=d.chainReceipts.map(x=>x.record).map(r=>({actor:r.actor,session:r.session,epoch:r.epoch,scene:r.scene,target:r.outputTarget,cue:r.outputCue,event:r.recognitionEvent,at:r.recognizedAt,eases:['hunger','energy','thirst'].filter(k=>r[k]==='easing'),adverse:r.effect==='discomfort'||r.pain!=='none'||r.effect!=='sustained'}));
+ const counts={},rows=[];let ix=0;
+ for(const m of d.menus.slice().sort((a,b)=>a.at-b.at)){
+  while(ix<ledger.length&&ledger[ix].at<m.at){eq(get(ledger[ix]).receive(ledger[ix]).reason,'retained-tentative-observed-source-output');ix++;}
+  const live=d.sourceQueries.find(x=>x.actor===m.view.actor&&x.t===m.t),body=d.menuBodies.find(x=>x.actor===m.view.actor&&x.t===m.t);if(!body||!live)continue;
+  const s=live.scope,pm=get(s).m,options=m.trace.choices.map((c,i)=>{const o=m.view.objects.find(x=>x.id===c.action?.targetId&&x.scene===s.scene);return {target:c.action?.targetId??null,cue:cue(o),motor:c.action?.type,detail:o?.appearance?.details??null,score:c.score,admissible:!!o&&o.count>0&&o.motion==='still'&&distance(m.view.position,o.position)<=80&&!m.view.inventory.includes(o.id)&&i!==m.trace.sequence&&i!==m.trace.freeHand};});
+  const ownForecasts=options.map((_,i)=>live.queries.find(x=>x.index===i)?.prediction??null),peerForecasts=options.map(o=>pm.read({...s,source:o.target,sourceCue:o.cue,detail:o.detail,at:m.at})),alreadyTried=options.map(o=>d.decisions.some(x=>x.actor===s.actor&&x.epoch===s.epoch&&x.t<m.t&&x.action?.targetId===o.target&&x.action.type===o.motor));
+  const base=options[0],knownBase=d.sourceReceipts.some(r=>r.actor===s.actor&&r.record.session===s.session&&r.record.epoch===s.epoch&&r.record.scene===s.scene&&r.record.completedAt<m.at&&r.record.sourceCue===base.cue&&r.record.detail===base.detail&&r.record.motor===base.motor);
+  const needs=[];if(['waning','low'].includes(body.body.energy))needs.push('energy');if(!['content','ravenous','faint with hunger'].includes(body.body.hunger))needs.push('hunger');if(!['quenched','desperate thirst'].includes(body.body.thirst))needs.push('thirst');
+  const z=observedSourceRelevance(s,{at:m.at,bodySafe:bodyAllows(body.body,body.lifecycle),protectedRank:!m.actualMatch||m.trace.selected!==0||m.need!=='understanding'||m.trace.sequence===0||m.trace.freeHand===0,knownBase,needs,options,ownForecasts,observedForecasts:peerForecasts,bodyEvidence,alreadyTried});
+  counts[z.reason]=(counts[z.reason]??0)+1;if(z.reason==='eligible-tentative-social-relevance'){ok(m.trace.choices[z.index].action.targetId===z.target&&m.trace.choices[z.index].action.type===z.motor);rows.push({actor:s.actor,t:m.t,at:m.at,result:z,base:m.trace.choices[0].action,body:body.body,peerForecast:peerForecasts[z.index]});}
+ }
+ const r={seed:d.site.ecologySeed,mosaic:d.mosaicArm??'ordinary',menus:d.menus.length,counts,eligible:rows.length,rows};all.push(r);console.log(JSON.stringify(r));
+}
+const total={checks,lives:all.length,menus:all.reduce((s,x)=>s+x.menus,0),eligible:all.reduce((s,x)=>s+x.eligible,0)};fs.writeFileSync(process.argv[2],JSON.stringify({total,lives:all},null,2)+'\n');console.log(JSON.stringify(total));

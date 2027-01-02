@@ -1,0 +1,34 @@
+{
+  "checks": 5,
+  "reports": [
+    {
+      "arm": "active",
+      "observations": 2,
+      "strictVerified": 2,
+      "exactEarlierFields": 0,
+      "diagnostic": null
+    },
+    {
+      "arm": "rank-withheld",
+      "observations": 4,
+      "strictVerified": 4,
+      "exactEarlierFields": 131,
+      "diagnostic": {
+        "oldCalls": 522,
+        "newCalls": 524,
+        "episodesEqual": true
+      }
+    },
+    {
+      "arm": "memory-withheld",
+      "observations": 4,
+      "strictVerified": 4,
+      "exactEarlierFields": 131,
+      "diagnostic": {
+        "oldCalls": 522,
+        "newCalls": 524,
+        "episodesEqual": true
+      }
+    }
+  ]
+}

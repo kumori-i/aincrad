@@ -51,3 +51,10 @@ correct observed vs incorrect coarse. Native social next-gesture
 34/35 verifiable incl18/18 mosaic,16/17 ordinary. No action rank
 activated in the comparison; environments differ, not isolated
 DNA evidence. See mosaic/actual/RESULT.md.
+
+Independent detail curiosity in rich phenotype74261: active Mira's
+native existing strike learned a novel actual output26.05s earlier
+than exact controls; later sourced material gave bodily relief.
+No original-source full relief in either control. This independent
+replication uses the same genome in the richer perceptual world,
+persistent own memory, no taught material value.

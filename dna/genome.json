@@ -2036,7 +2036,8 @@
         "dna/experimental/gesture-metric.mjs",
         "dna/experimental/private-observed-sequence-memory.mjs",
         "dna/experimental/observed-predecessor-association.mjs",
-        "dna/experimental/private-observed-source-output.mjs"
+        "dna/experimental/private-observed-source-output.mjs",
+        "dna/experimental/observed-output-inquiry.mjs"
       ],
       "factory": "createPrivateHeldGestureMemory",
       "requires": [
@@ -2059,7 +2060,8 @@
         "own-held-gesture-recognition",
         "private-continuous-peer-sequence",
         "tentative-visible-peer-source-association",
-        "private-peer-visible-source-output-expectation"
+        "private-peer-visible-source-output-expectation",
+        "private-visible-observed-output-inquiry"
       ],
       "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation.",
       "observedSequenceEntrypoint": "createPrivateObservedSequenceMemory",
@@ -2076,7 +2078,14 @@
         "historyLimit": 128,
         "maxAgeSeconds": 300
       },
-      "observedSourceOutputScope": "Tentative observer-local appearance relation from a verified visible co-change, distinct from own paid experience; no peer action or reward supplied."
+      "observedSourceOutputScope": "Tentative observer-local appearance relation from a verified visible co-change, distinct from own paid experience; no peer action or reward supplied.",
+      "observedOutputInquiryEntrypoint": "observedOutputInquiry",
+      "observedOutputInquiryParameters": {
+        "maxAgeSeconds": 60,
+        "nearTie": 1.5,
+        "maxOptions": 64
+      },
+      "observedOutputInquiryScope": "An earlier visible peer-related physical output motivates a currently offered optional information action on the existing unfamiliar output. No inherited motor, value or dispatch authority."
     }
   ],
   "experimentalRuntime": {

@@ -171,3 +171,16 @@ Freeze first new rich-mosaic74264 gate64.7333s Aster source569 and
 74263 first Mira294.8667s source627. Test first in74264 after current
 rich ordinary and social output causal assays, with the same persistent
 genome and identical ecology across arms.
+
+Independent rich74261 detail curiosity replicated earlier discovery
+(26.05s sooner) and later authentic source nourishment; first fresh
+mosaic74264 gate now underway. Actual observer output inquiry74258
+inspects existing peer-produced material17.4s earlier rather than
+first pulling another from source, but no sample of this peer item
+and still later independent source work. Second74256 observed-output
+causal test underway. Do not extrapolate full social skill transfer.
+Tentative observed source relevance and goal-formation shadows yielded
+no novel actual goal: insufficient own need-matched effects or own
+knowledge already present. New direction is observer ability to chain
+an actual prior physical observation with the individual's own
+later appropriate experiment, not importing peer recipe/value.

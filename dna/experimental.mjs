@@ -155,3 +155,5 @@ export {sourceDetailInquiry,SOURCE_DETAIL_INQUIRY_RULES} from './experimental/so
 
 export {createPrivateObservedSourceOutput,OBSERVED_SOURCE_OUTPUT_RULES} from './experimental/private-observed-source-output.mjs';
 export {createPrivateEpistemicRegulation,EPISTEMIC_RULES} from './experimental/private-epistemic-regulation.mjs';
+
+export {observedOutputInquiry,OBSERVED_OUTPUT_INQUIRY_RULES} from './experimental/observed-output-inquiry.mjs';
