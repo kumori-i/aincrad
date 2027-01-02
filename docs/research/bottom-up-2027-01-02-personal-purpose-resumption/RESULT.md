@@ -246,3 +246,10 @@ survival claim. Replicates timing-influenced choice across independent
 Mira and Aster contexts. Full89-module,160-capability,5-port DNA package
 tests passed. Prospective timing-expert panel74283/84 frozen separately,
 no agent outcomes yet.
+
+## Full native regression
+In addition to the complete DNA package, the repository's root
+`npm test` finished successfully: syntax validation526 JavaScript
+modules; 2,441 tests,2,440 passed,0 failed,1 skipped,0 cancelled.
+Complete test output archived in proofs/full-native-regression-20270102.txt.gz;
+no production/default/save changes.
