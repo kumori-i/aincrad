@@ -28,3 +28,11 @@ strike novel-detail source object227 instead of native inspection of
 object226; no encoded source value. That first gate is now frozen for
 three native mutually matched prospective arms; no causal claim before
 actual paid outcome and bodily effects are checked.
+
+Initial live integration reached the frozen first gate exactly, but
+the separate peer-held inspection hook correctly rejected a strike
+because it admits inspections only. No actual paid alternate work
+occurred. Added a distinct, protected research-only existing contact
+hook rather than weakening the prior admission guard. All arms restart
+identically (v2); result pending. This is host integration, not a
+hypothesis or agent failure.

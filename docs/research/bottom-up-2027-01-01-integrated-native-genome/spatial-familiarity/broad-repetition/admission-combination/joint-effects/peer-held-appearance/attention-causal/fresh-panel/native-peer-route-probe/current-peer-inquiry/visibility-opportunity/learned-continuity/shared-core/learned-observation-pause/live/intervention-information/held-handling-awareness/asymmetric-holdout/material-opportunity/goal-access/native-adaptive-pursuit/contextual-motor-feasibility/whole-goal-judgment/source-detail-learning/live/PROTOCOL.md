@@ -21,3 +21,15 @@ no hidden map/food label, no default activation. Note calibration
 site's earlier archived interruption occurred much later than the
 first frozen gate; this experiment uses ordinary route shadow, not
 that interruption.
+
+V1 active reaches the exact frozen gate but existing research
+choosePeerHeld hook intentionally only permits inspect_object; it
+rejected the strike proposal before any physical trial (assertion
+0 vs3). Controls kept ordinary action. This is a host admission mismatch,
+not agent failure. Do not weaken that existing safety/admission hook.
+V2 adds a separately guarded experimental detail-contact hook after it
+with the existing optional physical contact predicates and distinct
+target; no new action, knowledge, or default behavior. Same protected
+care/sequence/free-hand/recovery rules and native actual menu. Rerun
+all three same seed/900s arms; original first gate frozen; no alternate
+physical outcome inspected in V1. Changes and audit frozen in v2.
