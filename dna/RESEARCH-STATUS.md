@@ -1619,3 +1619,20 @@ actions all one new calibration target. Two first reach only247.6/297.08s
 later. Actual older native inquiry matched trial underway. Independent
 temporal-care shadows74281/82 completed, 66/127 care offers, zero/one
 prospective gates, first fresh Aster1693.833s. Matched fresh pair underway.
+
+Durable actual causal social information choice74275: Aster retained
+tentative qualified visible source association297.083s, same-cue new
+visible object, comparable existing inspect choice score gap0.292,
+actual paid1.124s observation at694.217s vs withheld699.583s:
+5.367s earlier.29 exact initial streams;177 full prior withheld
+fields exact except4 archive logs/validated UUID;557 checks over27
+offers per arm;1 actual gate. No new target bodily benefit. New
+independent 74281/82 strict complete visible-source hypotheses13,
+12 exact witnessed peer sample receipts,one ground uncertain,zero
+wrong; 13 memories,834 later recalls,519 older180s. No fresh comparable
+older inquiry gate. Direct paid temporal prediction study:345 fresh
+visible paid samples337 authenticated feedback,97 direct recognized
+beyond complete acquisition chains;852 paired novel-output time-window
+predictions local Brier0.05786 vs broad0.16401. Positive-only comparator
+better on616 shared forecasts (0.02508 vs0.07728); censor-aware covers
+236 additional paired cases. Preserve mixed result, no active policy.

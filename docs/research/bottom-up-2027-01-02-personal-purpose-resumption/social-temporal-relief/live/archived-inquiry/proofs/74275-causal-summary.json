@@ -1,0 +1,189 @@
+{
+  "seed": 74275,
+  "actor": "aster",
+  "t": 41585,
+  "at": 693.0833333330316,
+  "target": "object:886",
+  "priorArchive": {
+    "reason": "tentative-recalled-hypothesis",
+    "authority": false,
+    "guaranteed": false,
+    "level": "single-cue-hypothesis",
+    "distinctSources": [
+      "object:858"
+    ],
+    "possible": [
+      "hunger",
+      "energy"
+    ],
+    "oldestSeconds": 297.08333333306314,
+    "newestSeconds": 297.08333333306314,
+    "provenance": "observed-hypothesis-not-own-effect",
+    "evidence": [
+      {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "identity": "observed-relief:23760:mira",
+        "kind": "visible-relief-source",
+        "source": "object:858",
+        "cue": "[\"small oval clusters\",\"orange\",\"fine matte skin\"]",
+        "peer": "mira",
+        "provenance": "tentative-continuous-visible-source",
+        "at": 395.9999999999685,
+        "possible": [
+          "hunger",
+          "energy"
+        ],
+        "tentative": true,
+        "guaranteed": false
+      }
+    ],
+    "present": true
+  },
+  "gap": 0.2920228270813823,
+  "prefix": {
+    "decisions": 414,
+    "menus": 304,
+    "menuBodies": 304,
+    "rows": 1242,
+    "contacts": 233,
+    "moves": 21,
+    "chainReceipts": 114,
+    "authenticBodyFeedback": 142,
+    "metabolicReceipts": 84,
+    "digestiveTransfers": 81,
+    "goalSnapshots": 828,
+    "personalEvents": 26,
+    "personalOffers": 8,
+    "resumeEvents": 17,
+    "resumeOffers": 5,
+    "custodyApproachOffers": 2,
+    "custodyApproachDecisions": 1,
+    "delayQueries": 81,
+    "delayTraining": 114,
+    "delaySkipped": 0,
+    "bodySamples": 138,
+    "expressionObservations": 27,
+    "contrastObservations": 27,
+    "socialReliefWitnesses": 66,
+    "socialReliefTraining": 61,
+    "socialReliefOffers": 12,
+    "socialReliefSkipped": 0,
+    "hypothesisArchiveRecords": 1,
+    "archivedReliefOffers": 26
+  },
+  "active": {
+    "action": {
+      "type": "inspect_object",
+      "targetId": "object:886"
+    },
+    "paid": 1.1238920994594852,
+    "completedAt": 694.216666666364,
+    "result": {
+      "ok": true,
+      "code": "OBJECT_OBSERVED",
+      "durationSeconds": 1.1238920994594852
+    },
+    "laterTargetContacts": [
+      {
+        "t": 41653,
+        "at": 694.216666666364,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:886"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.1238920994594852
+        }
+      },
+      {
+        "t": 42374,
+        "at": 706.2333333330197,
+        "request": {
+          "type": "strike",
+          "targetId": "object:886"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.643874535094892
+        }
+      }
+    ],
+    "firstTargetInformation": {
+      "t": 41653,
+      "at": 694.216666666364,
+      "request": {
+        "type": "inspect_object",
+        "targetId": "object:886"
+      },
+      "result": {
+        "ok": true,
+        "code": "OBJECT_OBSERVED",
+        "durationSeconds": 1.1238920994594852
+      }
+    },
+    "laterTargetBodyFeedback": []
+  },
+  "control": {
+    "action": {
+      "type": "inspect_object",
+      "targetId": "object:888"
+    },
+    "paid": 1.1238920994594852,
+    "completedAt": 694.216666666364,
+    "result": {
+      "ok": true,
+      "code": "OBJECT_OBSERVED",
+      "durationSeconds": 1.1238920994594852
+    },
+    "laterTargetContacts": [
+      {
+        "t": 41975,
+        "at": 699.5833333330257,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:886"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.105241997985076
+        }
+      },
+      {
+        "t": 42374,
+        "at": 706.2333333330197,
+        "request": {
+          "type": "strike",
+          "targetId": "object:886"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.643874535094892
+        }
+      }
+    ],
+    "firstTargetInformation": {
+      "t": 41975,
+      "at": 699.5833333330257,
+      "request": {
+        "type": "inspect_object",
+        "targetId": "object:886"
+      },
+      "result": {
+        "ok": true,
+        "code": "OBJECT_OBSERVED",
+        "durationSeconds": 1.105241997985076
+      }
+    },
+    "laterTargetBodyFeedback": []
+  },
+  "informationImprovementSeconds": 5.366666666661786,
+  "limit": "One developmental calibration of retained social hypothesis to information action; not a material value, independent fresh generalization, skill transfer or survival claim."
+}

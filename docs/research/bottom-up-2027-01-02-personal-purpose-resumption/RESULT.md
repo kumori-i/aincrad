@@ -198,3 +198,17 @@ offers, zero/one eligible respectively. First fresh eligible care gate
 74282 at1693.833s. All3,681 independent care offer checks passed,
 no active behavior in shadow. Matched same horizon actual timing-care
 pair underway; no fresh causal claim yet.
+
+## Durable observer memory altered an actual later inquiry
+74275 Aster retained a tentative visible peer-relief source association
+from395.999s, then independently chose an existing visible new same-cue
+inspection after297.08s. Both active and withheld actual information
+actions paid1.124s; active examined new target at694.217s, control
+examined different object first then new target699.583s (5.367s earlier).
+29 exact prior streams; full withheld177 earlier fields exact except
+four archive logs and validated random UUID;557 independent archive
+checks. First genuine older-cue hypothesis-guided action, not a food
+benefit or generalized learned skill. Both later two paid contacts,
+no verified new target body effect. Independent 74281/82 social replay
+strict complete sampled visibility13 source candidates12 exact one
+unverified zero wrong; no fresh comparable older info-choice gate.

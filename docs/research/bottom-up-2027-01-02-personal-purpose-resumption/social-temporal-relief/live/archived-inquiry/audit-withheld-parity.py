@@ -6,7 +6,7 @@ raw,previous,module,out=sys.argv[1:]
 spec=importlib.util.spec_from_file_location('native_hash',module);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 x,*_=m.hashes(raw)
 p=json.loads(pathlib.Path(previous).read_text());y=p['newHashes']
-new={'socialReliefWitnesses','socialReliefTraining','socialReliefOffers','socialReliefSkipped'}
+new={'hypothesisArchiveRecords','archivedReliefOffers','archivedReliefDecisions','archivedReliefArm'}
 assert set(x)-new==set(y), (set(x)-new-set(y),set(y)-set(x))
 diff=[k for k in y if x[k]!=y[k]]
 assert set(diff)<={'final'},diff

@@ -1,3 +1,4 @@
+import {TIME_TO_EFFECT_RULES} from '../experimental.mjs';
 import {HYPOTHESIS_ARCHIVE_RULES,ARCHIVED_RELIEF_INQUIRY_RULES} from '../experimental.mjs';
 import {VISIBLE_DELAYED_RELIEF_RULES} from '../experimental.mjs';
 import {DELAYED_EFFECT_RULES} from '../experimental.mjs';
@@ -37,6 +38,7 @@ const byId=id=>g.modules.find(m=>m.id===id);
 assert.deepEqual(byId('private-hypothesis-archive').parameters,HYPOTHESIS_ARCHIVE_RULES);
 assert.deepEqual(byId('private-hypothesis-archive').inquiryParameters,ARCHIVED_RELIEF_INQUIRY_RULES);
 assert.deepEqual(byId('own-delayed-bodily-effect').parameters,DELAYED_EFFECT_RULES);
+assert.deepEqual(byId('own-delayed-bodily-effect').directTimingParameters,TIME_TO_EFFECT_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-delayed-bodily-effect').assemblyFactory],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-delayed-bodily-effect').temporalCareEntrypoint],'function');
 assert.deepEqual(byId('private-opportunity-intention').parameters,OPPORTUNITY_INTENTION_RULES);

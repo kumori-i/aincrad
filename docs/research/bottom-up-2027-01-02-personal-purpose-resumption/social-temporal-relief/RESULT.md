@@ -52,3 +52,25 @@ acquired own knowledge and exact object availability. No imposed
 target or policy in recall replay. Existing short-horizon screen:
 0 eligible optional contact/route menus for all four. The durable
 archive and matching actual older inquiry trial are underway.
+
+## Further independent actual source and durable-recall holdouts
+Two newly frozen native temporal-care shadow lives74281/74282 (1800s)
+also tested the already frozen social timing replay with no effect on
+behavior.65 apparent visible relief matches,64 correct pose categories,
+one uncertain. Old broad single-event8 exact /8; broad grouping13
+proposals12 exact/one wrong. New local timing21 proposals15 exact,5
+wrong,one unknown. Strict no unresolved competing source + observed
+continuous sampled visibility13 hypotheses,12 exact matched actual
+peer ingestion,one not uniquely independently validated, no wrong.
+Conservative uncertainty guards matter; unqualified local candidate
+alone can be wrong even with sampled peer coverage. Strict qualified
+hypotheses created13 private durable memories;834 actual later visible
+cue/menu occurrences,519 older180s,144 older within reach,1 older
+new and offered info alternative. That fresh alternative had a
+different incumbent action on the same target, not the frozen comparable
+information-motor gate; no fresh causal archive result, do not retune.
+The older calibration actual matched archive choice completed:
+Aster recalled a visible social hypothesis after297.08 simulated
+seconds and used it to inspect a different currently visible matching
+material5.367s earlier than control. Both paid real information cost;
+no later bodily relief on that target. See live/archived-inquiry/RESULT.

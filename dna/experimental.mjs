@@ -189,3 +189,4 @@ export {visibleReliefWindow,qualifyVisibleReliefContinuity} from './experimental
 export {createPrivateHypothesisArchive,HYPOTHESIS_ARCHIVE_RULES} from './experimental/private-hypothesis-archive.mjs';
 export {createHypothesisArchiveModule} from './experimental/private-hypothesis-assembly.mjs';
 export {appraiseArchivedReliefInquiry,ARCHIVED_RELIEF_INQUIRY_RULES} from './experimental/archived-relief-inquiry.mjs';
+export {createOwnTimeToEffect,TIME_TO_EFFECT_RULES} from './experimental/own-time-to-effect.mjs';
