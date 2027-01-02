@@ -1124,3 +1124,29 @@ Recovered final native shadow with streaming JSON only: 128 exact
 prior fields, 8315 checks, 33 menus and one further prospective gate.
 Six-site total 245 menus, 237 distinct initial observed routes, 217
 distinct suffix routes, nine gates in four habitats; two no-gate sites.
+
+### Jan2 06:11 UTC: learn calibration of one's own expected physical cost
+New optional cost calibrator uses only earlier paid own prediction outcomes.
+Eight archived continuous lives, exact receipt/plan hashes and 10,527
+checks. Of 324 forecast receipts, 196 arrivals; 132 supported arrival-cost
+forecasts, total paired absolute error 32.571 -> 24.496 seconds (-24.8%).
+Each site improves paired error; 64 arrivals abstain. Two fresh static
+sites 33 paired arrivals (-56.4%). Risk probability separately worsens
+Brier on 133 matched cases; diagnostic only, not active policy. No claim
+of improved actual decisions. Existing genome module, +1 capability.
+The segmented context replay (one receipt-context group per action, no
+unreached cost label) improved 1,066 paired segment forecasts by 50.1%
+over eight lives, one site worsened. Whole-route and segmented forecast
+shadows changed no existing decision eligibility; segmented correction
+changed nine below-threshold cost orderings. No new active decision claim.
+
+### Jan2 06:14 UTC: independent whole-goal replication
+Previously frozen fresh habitat74258, Aster at750.7167s. Learned
+effort ranking chose genuinely distinct observed path to same endpoint.
+Arrived after3.3 paid seconds, pulled original source and received
+sustained nourishment. Both exact controls hit ROUTE_BLOCKED with
+zero closure, never acquired original source. Total post-choice paid
+movement12.15 vs33.62s; final energy504.70 vs476.78, absorbed
+nutrients258.47 vs248.00.117 causal checks;128 earlier-field shadow
+parity and131 matched native control fields. One independent positive
+gate, not broad survival generalization or default integration.

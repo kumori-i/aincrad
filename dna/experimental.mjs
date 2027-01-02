@@ -140,3 +140,5 @@ export {createOwnSensoryArrivalExpectation,SENSORY_ARRIVAL_RULES} from './experi
 export {observedPlanExpectation,OBSERVED_PLAN_RULES} from './experimental/observed-plan-expectation.mjs';
 export {conditionalGoalContinuation} from './experimental/conditional-goal-continuation.mjs';
 export {createPhysicalDiscrepancyRegulation,PHYSICAL_DISCREPANCY_RULES} from './experimental/physical-discrepancy-regulation.mjs';
+
+export {createPrivateCostCalibration,CALIBRATION_RULES} from './experimental/private-cost-calibration.mjs';

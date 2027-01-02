@@ -56,3 +56,13 @@ slightly lower. Predicted base 19.312s substantially overestimated
 actual 4.417s; this verifies the ordering, not calibration of the
 magnitude. One calibration habitat, no eligible contrast on the two
 fresh static habitats. See contrast/causal/RESULT.md and exact proofs.
+
+## Independent frozen 74258 causal gate
+Both ordinary controls were blocked; the alternate path physically
+arrived, detached original material and produced sustained bodily relief.
+117 causal assertions, strict prior streams, 131 exact control fields;
+shadow 128 prior fields and 11,299 checks. Post-choice Aster movement
+12.15 vs 33.617s, +27.92 final energy, +10.47 absorbed kcal.
+Neither control obtained the selected original material or its food
+relief. This independently replicates source-goal benefit; still one
+fresh positive habitat and no universal guarantee. See causal/fresh-74258.

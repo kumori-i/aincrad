@@ -1791,7 +1791,8 @@
         "dna/experimental/shared-prerequisite-inquiry.mjs",
         "dna/experimental/own-paid-effort-yield.mjs",
         "dna/experimental/observed-plan-expectation.mjs",
-        "dna/experimental/conditional-goal-continuation.mjs"
+        "dna/experimental/conditional-goal-continuation.mjs",
+        "dna/experimental/private-cost-calibration.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1811,7 +1812,8 @@
         "shared-prerequisite-inquiry",
         "private-paid-effort-yield",
         "conditional-observed-plan-expectation",
-        "conditional-shared-goal-continuation"
+        "conditional-shared-goal-continuation",
+        "private-paid-prediction-error-calibration"
       ],
       "goalAccessParameters": {
         "window": 3,
@@ -1866,7 +1868,18 @@
       ],
       "planExpectationScope": "Compose earlier private cue/contact and continuous effort estimates over a current personally observed plan. Every future state is conditional on arrival; abstain on unknown cue, no action authority.",
       "goalContinuationEntrypoint": "conditionalGoalContinuation",
-      "goalContinuationScope": "Compose personally observed candidate prefixes and a tentative continuation to the same currently known intermediate goal. Future state/route conditional, unknown remains unknown, no action authority."
+      "goalContinuationScope": "Compose personally observed candidate prefixes and a tentative continuation to the same currently known intermediate goal. Future state/route conditional, unknown remains unknown, no action authority.",
+      "costCalibrationEntrypoint": "createPrivateCostCalibration",
+      "costCalibrationParameters": {
+        "exactMinimum": 4,
+        "contextMinimum": 6,
+        "globalMinimum": 8,
+        "historyLimit": 128,
+        "shrinkage": 4,
+        "minimumScale": 0.5,
+        "maximumScale": 2
+      },
+      "costCalibrationScope": "Earlier own completed physical forecasts calibrate later conditional arrival cost. Neutral/censored outcomes are not full cost. Read-only; empirical arrival-risk diagnostic is unverified and must not guide actions."
     },
     {
       "id": "own-observed-window-prediction",

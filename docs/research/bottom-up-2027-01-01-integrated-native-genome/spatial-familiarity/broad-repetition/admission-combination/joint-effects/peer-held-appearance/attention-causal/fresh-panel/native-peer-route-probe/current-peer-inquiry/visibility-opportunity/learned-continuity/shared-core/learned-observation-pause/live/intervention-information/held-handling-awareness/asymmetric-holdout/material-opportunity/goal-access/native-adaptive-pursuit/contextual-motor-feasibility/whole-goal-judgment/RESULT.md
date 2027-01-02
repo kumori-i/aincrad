@@ -70,3 +70,9 @@ The sixth frozen route shadow was recovered with serialization only:
 additional prospective gate. Across six sites, 245 menus, 237 distinct
 initial routes, 217 distinct suffix opportunities, nine gates in four
 sites. The two no-gate sites remain null.
+
+Independent fresh seed 74258 confirmed a genuine whole original-goal
+outcome: Aster's alternative observed route arrived, acquired material
+and produced relief; both exact controls hit a route block and never
+acquired that source. Total subsequent paid movement decreased 21.47s.
+Fresh site gate selection frozen earlier; proof 117 causal assertions.

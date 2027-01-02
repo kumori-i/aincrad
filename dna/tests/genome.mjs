@@ -1,3 +1,4 @@
+import {CALIBRATION_RULES} from '../experimental.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {EXPERIENCE_RULES} from '../index.mjs';
@@ -59,6 +60,8 @@ assert.deepEqual(byId('own-planned-approach-memory').parameters,PLANNED_APPROACH
 assert.deepEqual(byId('own-planned-approach-memory').goalAccessParameters,GOAL_ACCESS_RULES);
 assert.deepEqual(byId('own-planned-approach-memory').motorFeasibilityParameters,MOTOR_FEASIBILITY_RULES);
 assert.deepEqual(byId('own-planned-approach-memory').effortYieldParameters,EFFORT_YIELD_RULES);
+assert.deepEqual(byId('own-planned-approach-memory').costCalibrationParameters,CALIBRATION_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').costCalibrationEntrypoint],'function');
 assert.deepEqual(byId('own-planned-approach-memory').planExpectationParameters,OBSERVED_PLAN_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').goalContinuationEntrypoint],'function');
 assert.deepEqual(byId('persistence-regulation').discrepancyParameters,PHYSICAL_DISCREPANCY_RULES);

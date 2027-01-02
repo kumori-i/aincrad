@@ -41,3 +41,13 @@ Recovered additional frozen site74254 also has a strictly eligible
 prospective observed-route gate (Mira at 730.8167s). Both her and
 Aster's prior independent histories provide next tests; use site74258
 first per prior frozen selection, then site74254.
+
+Prototype now isolates a common neutral interruption and privately
+remembers only its attested unachieved prerequisite; both controls
+interrupt identically. Reconsideration at the next ordinary retained
+goal menu must use a supported alternative without that prerequisite.
+No action override if absent; do not confuse null eligible alternatives
+with a failure of agent curiosity. A separate future extension may admit
+a physically distinct existing action and evaluate its partial-plan
+information value when the remainder is uncertain, within safe actual paid
+work; do not claim full-goal feasibility from partial support.

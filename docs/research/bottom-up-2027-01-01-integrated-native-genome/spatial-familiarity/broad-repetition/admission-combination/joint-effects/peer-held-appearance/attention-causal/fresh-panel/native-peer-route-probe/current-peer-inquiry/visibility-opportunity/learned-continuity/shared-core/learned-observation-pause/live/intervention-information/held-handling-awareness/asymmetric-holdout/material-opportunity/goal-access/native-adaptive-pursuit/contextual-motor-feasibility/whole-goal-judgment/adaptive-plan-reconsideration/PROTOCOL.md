@@ -31,3 +31,10 @@ and report null; do not relax threshold after seeing results.
 Site 74247 calibration first; previously independent 74256 second if
 resources allow. Separately, unchanged observed route choice tests
 fresh 74258 as frozen earlier. No production/default/save/main modifications.
+
+Initial combined-host run stopped on the first net window with a missing
+readEffect method: the route host had the earlier port shape. Corrected by
+restoring the exact previously verified discrepancy port (one added method,
+same learning implementation). This is a host integration defect, not an
+agent or hypothesis failure; restart all three arms from their original
+seed. No gate results were used to choose the correction.

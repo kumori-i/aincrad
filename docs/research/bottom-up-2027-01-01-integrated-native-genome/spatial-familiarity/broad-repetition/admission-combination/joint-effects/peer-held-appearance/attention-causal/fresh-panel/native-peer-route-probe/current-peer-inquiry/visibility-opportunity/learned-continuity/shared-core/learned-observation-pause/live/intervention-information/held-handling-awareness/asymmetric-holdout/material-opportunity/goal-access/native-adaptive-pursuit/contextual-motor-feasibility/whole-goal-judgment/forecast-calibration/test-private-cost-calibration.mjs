@@ -1,0 +1,8 @@
+import a from 'node:assert/strict';import {createPrivateCostCalibration} from './private-cost-calibration.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'world'},q={...s,family:'operation',context:'sensed-context',at:20,predicted:8,horizon:12},m=createPrivateCostCalibration(s,(_,e)=>e),event=(i,extra={})=>({...s,family:q.family,context:q.context,event:String(i),predictedAt:i*2,completedAt:i*2+1,predicted:2,paid:1,horizon:12,outcome:'arrived',...extra});
+a.equal(m.read(q).reason,'insufficient-prior-outcomes');a.equal(m.receive(event(1,{actor:'b'})).reason,'invalid-attested-forecast-outcome');a.equal(m.receive(event(1,{paid:0})).reason,'invalid-attested-forecast-outcome');
+for(let i=1;i<=4;i++)a.equal(m.receive(event(i)).reason,'retained-own-forecast-outcome');
+const z=m.read(q);a.ok(z.estimatedPaidSeconds<8&&z.estimatedPaidSeconds>4);a.equal(z.costEvidence.count,4);a.equal(z.arrivalProbability,5/6);a.equal(z.authority,false);a.equal(m.read({...q,at:9}).reason,'insufficient-prior-outcomes');
+a.equal(m.receive(event(4)).reason,'duplicate-event');a.equal(m.receive(event(3,{event:'out-of-order'})).reason,'nonchronological-completion');
+a.equal(m.receive(event(5,{outcome:'interrupted'})).reason,'retained-own-forecast-outcome');a.equal(m.read(q).arrivalProbability,5/6);
+a.equal(m.receive(event(6,{outcome:'horizon-censored',predictedAt:10.1,completedAt:22.1,paid:12})).reason,'retained-own-forecast-outcome');const b=m.read({...q,at:23});a.equal(b.costEvidence.count,4);a.equal(b.arrivalProbability,5/7);a.equal(m.read({...q,context:'new'}).reason,'insufficient-prior-outcomes');a.equal(m.read({...q,epoch:1}).reason,'invalid-query');m.close();a.equal(m.read(q).reason,'invalid-query');console.log('20 private prediction calibration guards passed');
