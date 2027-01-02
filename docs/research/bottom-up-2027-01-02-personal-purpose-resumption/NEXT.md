@@ -45,3 +45,17 @@ matched active/memory-withheld one-choice research calibration is
 underway on 74275. Initial physical result and later body trajectory must
 be independently audited; no dose sufficiency assumption. If verified,
 test genuinely independent natural sites before extending a policy.
+
+Matched development calibration completed: Mira chose the existing
+five-second waiting motor from her independently learned timing evidence
+at803s; the memory-influence-withheld control sampled immediately.
+Actual paid actions and identical earlier pending ingestion relief
+verified. Ordinary sampling resumed afterward; single decision only.
+Now prioritize a genuinely independent static fresh habitat test with
+the exact temporal-care gate and both arms, preserving all no-opportunity
+cases. Evaluate current body pressure, paid options, sampling frequency,
+inefficiencies, and actual later body trajectories. Avoid extending
+timing deferral merely because final water/energy were slightly better
+in this one matched trajectory. Consolidate learned state into shared
+developmental assembly and general body port interfaces rather than
+adding one-off behaviors.

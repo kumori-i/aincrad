@@ -4,7 +4,7 @@ No parsing of unrelated enormous arrays or memory/cpu-dependent filtering.
 """
 import sys, json, re, hashlib, gzip
 src,dst=sys.argv[1:3]
-wanted={'temporalCareArm','temporalCareOffers','temporalCareDecisions','delayTraining','delayQueries','delaySkipped','personalArm','personalEvents','personalOffers','personalDecisions','resumeArm','resumeEvents','resumeOffers','resumeDecisions','moves','chainReceipts','authenticBodyFeedback','proofDiagnostics','custodyApproachOffers','custodyApproachDecisions','selfCustodyFrames','custodyRelationLive','custodyRelationOffers','custodyRelationDecisions','contacts','menus','menuBodies','detailOffers','socialAccessOffers','socialAccessDecisions','socialAccessLive','heldHandlingFrames','peerResourceLive','socialResourceOffers','socialResourceDecisions','frames','rows','availabilityEvents','metabolicReceipts','digestiveTransfers','availabilityQueries','decisions','goalSnapshots','site','seconds','final'}
+wanted={'bodySamples','temporalCareArm','temporalCareOffers','temporalCareDecisions','delayTraining','delayQueries','delaySkipped','personalArm','personalEvents','personalOffers','personalDecisions','resumeArm','resumeEvents','resumeOffers','resumeDecisions','moves','chainReceipts','authenticBodyFeedback','proofDiagnostics','custodyApproachOffers','custodyApproachDecisions','selfCustodyFrames','custodyRelationLive','custodyRelationOffers','custodyRelationDecisions','contacts','menus','menuBodies','detailOffers','socialAccessOffers','socialAccessDecisions','socialAccessLive','heldHandlingFrames','peerResourceLive','socialResourceOffers','socialResourceDecisions','frames','rows','availabilityEvents','metabolicReceipts','digestiveTransfers','availabilityQueries','decisions','goalSnapshots','site','seconds','final'}
 # The native writeLargeJson writes each array entry at exactly four spaces.
 out={k:[] for k in wanted}; key=None; buf=None; H=hashlib.sha256()
 with open(src,'rb') as f:
@@ -42,6 +42,9 @@ with open(src,'rb') as f:
     x={k:x[k] for k in ('t','actor','query','offer','result') if k in x}
    if key=='metabolicReceipts':
     x={k:x[k] for k in ('t','actor','event','request','receipt')}
+   if key=='bodySamples':
+    x={k:x[k] for k in ('t','actor','epoch','lifecycle','body','physiology','position')}
+    x['physiology']={k:x['physiology'][k] for k in ('availableEnergyKcal','storedEnergyKcal','waterDeficitMl','health','condition','stamina','fatigue','satietyHours') if k in x['physiology']}
    if key=='final':
     x={k:x[k] for k in ('id','epoch','elapsed','physiology')}
    out[key].append(x)

@@ -155,3 +155,19 @@ authenticated feedback waves, 282 reads and 195 pending reads replicated.
 The scene registry is private to each individual's lifetime; retirement
 and new epoch reset the actual instance. Full package/lifecycle tests
 passed. No default change or behavioral influence.
+
+## Initial causal learned nonurgent care choice
+Matched native 74275 calibration (900s each), first qualifying choice
+at803s. Mira's own timing evidence indicated 44.817s remained in the
+earlier observed delay window of a previous paid sample; two distinct
+earlier isolated samples in matching moderate body context had brought
+need-specific relief. The host exposed the already-existing five-second
+wait motor alongside the repeat-sample motor. The timing-based choice
+paid5.017s waiting; the memory-influence-withheld control paid2.138s
+sampling immediately. Active next same material sample at808.683s vs
+control initial803s and repeat805.817s. Previous paid sample's sustained
+energy/hunger feedback occurred at847.817s in both; water at878.367s in
+both.22 exact initial evidence streams;173 exact earlier full withheld
+native/timing fields except random UUID;2,253 independent care offer
+checks over59 offers each, final stricter guards exact. One real learned
+decision difference, not a generalized waiting or survival improvement.

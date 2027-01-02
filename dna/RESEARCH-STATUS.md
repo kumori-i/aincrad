@@ -1572,3 +1572,23 @@ isolated, same-current-context effects) guards a real existing elapsed
 motor alternative in the nonurgent food branch.24 screened candidates,
 3 qualified context; matched native calibration pending. No default
 change, prescribed learned duration or asserted dose sufficiency.
+
+### Jan 2: learned timing controls one actual native nonurgent decision
+Calibration74275, same900s two arms. First genuine care gate803s:
+Mira content hunger,quenched thirst,waning energy,settled body; own
+latest paid ingestion pending,44.817s remains prior observed delay
+window, two distinct earlier isolated matching context samples each
+45.483s later energy relief. Host provided already existing basic wait
+motor (5s) alongside ordinary repeat sample. Active actually paid
+5.017s wait instead of control2.138s sample. Next active sample808.683
+vs control803 (subsequent805.817); prior sample generated same true
+sustained hunger/energy relief847.817 and water878.367 in both.
+59 care offers/arm,37 no supported pending window,21 insufficient
+matched isolated prior context,one first actual gate.22 exact initial
+streams,173 full withheld prior fields exact except final UUID;2,253
+independent care checks; final stronger input guards exact. Health100
+both, slightly better active Mira final energy/water/stamina but later
+world trajectories differed, no generalized survival/efficiency claim.
+88 modules,156 capabilities,5 ports; full package regression passed.
+Research only, no main/default/save/production change. Next independent
+fresh native replication of actual nonurgent timing-guided judgment.
