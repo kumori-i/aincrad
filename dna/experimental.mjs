@@ -190,3 +190,6 @@ export {createPrivateHypothesisArchive,HYPOTHESIS_ARCHIVE_RULES} from './experim
 export {createHypothesisArchiveModule} from './experimental/private-hypothesis-assembly.mjs';
 export {appraiseArchivedReliefInquiry,ARCHIVED_RELIEF_INQUIRY_RULES} from './experimental/archived-relief-inquiry.mjs';
 export {createOwnTimeToEffect,TIME_TO_EFFECT_RULES} from './experimental/own-time-to-effect.mjs';
+export {createOwnTimedExpertWindow,TIMED_EXPERT_WINDOW_RULES} from './experimental/own-timed-expert-window.mjs';
+export {createTimedExpertModule,TIMED_EXPERT_ASSEMBLY_RULES} from './experimental/own-timed-expert-assembly.mjs';
+export {createOwnTimingRepresentations,createTimingRepresentationsModule,TIMING_REPRESENTATION_NAMES} from './experimental/own-timing-representations.mjs';

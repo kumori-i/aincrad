@@ -1666,3 +1666,19 @@ appraisal applying private experience, not prescribed learned delay.
 Full89-module160-capability5-port package passed.
 Whole native repository `npm test` also finished successfully:
 526 syntax-checked JS modules;2,441 tests,2,440 pass,0 fail,1 skip.
+
+### Developmental private timing judgment (controlled tests)
+Two previously separate research mechanisms are now composable inherited
+private ports: direct timing representations (both supported
+censor-aware and conditional-positive descriptions of exact earlier own
+physical/feedback history) and timed forecast evidence binding.
+Capture current observed forecast BEFORE actual paid action; receipt
+must match, mature only a fully attested nonoverlapping sensory window,
+incomplete unknown. Individually scoped per channel/horizon/scene,
+retirement clears state; no learned facts inherited from another.
+68 timing-window safeguards and21 representation safeguards passed,
+native host shadow bridge fixture and frozen source reconstruction
+passed. Actual two-site prospective forecasts and optional live native
+shadow equivalence pending. 89 modules,162 indexed capabilities,5 ports.
+No fixed expert winner, new motor authority, task reward or policy change.
+Full DNA package regression completed successfully after both additions.

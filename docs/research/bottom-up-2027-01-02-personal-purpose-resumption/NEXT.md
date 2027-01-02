@@ -91,3 +91,18 @@ coverage, not just aggregate scores. Follow with one actual matched
 native choice only if a real safe existing opportunity and supported
 judgment differ from baseline. Durable social memory remains separate
 from transient intention and private to the individual.
+
+### Express the two timing representations and learned evaluation
+The new private timed forecast binding and dual-representation ports
+are unit-tested and integrated in a frozen experimental native shadow
+adapter. First finish both untouched prospective life comparisons
+74283/84 with original frozen direct and expert scoring; then verify
+exact portable representation ledger parity and independent own-window
+lifecycle replay (recorded and awake-only diagnostic). Engineering
+same-site live shadow74283 prepared at
+`direct-effect-time/lifecycle/live/`: actual native genome construction,
+own observed held-sample forecast before dispatch, actual paid receipt
+and own body feedback, exact mature window. Compare all prior raw native
+fields and independently replay decisions; no policy influence. If
+native time/capacity insufficient this cycle, run next rather than
+claim a result.

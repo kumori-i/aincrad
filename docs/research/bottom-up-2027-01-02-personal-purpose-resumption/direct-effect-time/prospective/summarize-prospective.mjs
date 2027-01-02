@@ -1,0 +1,14 @@
+// Aggregate only identical scored denominators; no threshold adjustment.
+import fs from 'node:fs';import a from 'node:assert/strict';
+const [out,...dirs]=process.argv.slice(2),read=p=>JSON.parse(fs.readFileSync(p)),data=[];
+for(const dir of dirs){
+ const [direct]=read(dir+'/direct-effect-time.json'),[all]=read(dir+'/direct-effect-time-all-paid.json'),[novel]=read(dir+'/direct-timing-expert-replay.json'),[allExpert]=read(dir+'/direct-timing-expert-all-paid.json'),[parity]=read(dir+'/novel-ledger-parity.json'),care=read(dir+'/temporal-care-audit.json');
+ a.ok([all,novel,allExpert,parity,care].every(x=>x.rawSha256===direct.rawSha256));a.equal(parity.exactNovelLedgerParity,true);
+ a.equal(novel.stats.paired,direct.stats.positiveOnlyPaired);a.equal(allExpert.stats.paired,novel.stats.paired);a.equal(allExpert.stats.needPaired,novel.stats.needPaired);
+ a.ok(Math.abs(novel.stats.baseSum-allExpert.stats.baseSum)<1e-9);a.ok(Math.abs(novel.stats.positiveOnlySum-allExpert.stats.positiveOnlySum)<1e-9);
+ data.push({seed:direct.seed,rawSha256:direct.rawSha256,direct:direct.stats,allPaid:all.stats,novelExpert:novel.stats,allPaidExpert:allExpert.stats,care,parity});
+}
+const sum=(k,f)=>data.reduce((v,x)=>v+(x[k][f]??0),0),mean=(k,n,d)=>sum(k,d)?sum(k,n)/sum(k,d):null;
+const aggregate={sites:data.map(x=>x.seed),paidSamples:sum('direct','paidSamples'),registered:sum('direct','registered'),withFeedback:sum('direct','withFeedback'),directFeedbackWithoutChain:sum('direct','directFeedbackWithoutChain'),noFeedbackByEnd:sum('direct','noFeedbackByEnd'),novelSampleDecisions:sum('direct','novelSampleDecisions'),pairedLocalBroad:sum('direct','paired'),localBrier:mean('direct','localBrierSum','paired'),broadBrier:mean('direct','globalBrierSum','paired'),needLocalBroad:sum('direct','needPaired'),needLocalBrier:mean('direct','needLocalSum','needPaired'),needBroadBrier:mean('direct','needGlobalSum','needPaired'),commonSupported:sum('direct','positiveOnlyPaired'),commonCensorAware:mean('direct','localAgainstPositiveOnlySum','positiveOnlyPaired'),commonPositiveOnly:mean('direct','positiveOnlyBrierSum','positiveOnlyPaired'),extraCensorAwareSupport:sum('direct','paired')-sum('direct','positiveOnlyPaired')};
+for(const k of ['novelExpert','allPaidExpert'])aggregate[k]={paired:sum(k,'paired'),switches:sum(k,'switches'),mixedSupport:sum(k,'supportedMixed'),calibrationRetained:sum(k,'calibrationRetained'),overlapSkipped:sum(k,'overlappingSkipped'),baseBrier:mean(k,'baseSum','paired'),positiveOnlyBrier:mean(k,'positiveOnlySum','paired'),adaptiveBrier:mean(k,'adaptiveSum','paired'),needPaired:sum(k,'needPaired'),needBaseBrier:mean(k,'needBaseSum','needPaired'),needPositiveOnlyBrier:mean(k,'needPositiveSum','needPaired'),needAdaptiveBrier:mean(k,'needAdaptiveSum','needPaired')};
+fs.writeFileSync(out,JSON.stringify({aggregate,sites:data},null,2)+'\n');console.log(JSON.stringify(aggregate,null,2));

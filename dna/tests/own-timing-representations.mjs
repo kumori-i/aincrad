@@ -1,0 +1,16 @@
+import a from 'node:assert/strict';
+import {createOwnTimingRepresentations as make,createTimingRepresentationsModule,createModularDevelopmentalGenome,TIMING_REPRESENTATION_NAMES} from '../experimental.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'v'},channels=['axis'],sample=(i,paidAt,extra={})=>({...s,identity:'i'+i,target:'o'+i,cue:'cue',detail:'dots',motor:'action',receipt:'r'+i,startedAt:paidAt-1,paidAt,paid:1,...extra}),effect=(i,at,extra={})=>({...s,identity:'i'+i,event:'e'+i,at,positive:['axis'],adverse:false,...extra}),q=(extra={})=>({...s,at:50,target:'new',cue:'cue',detail:'dots',motor:'action',channel:'axis',horizon:20,...extra}),m=make(s,channels,(_,r)=>r,(_,r)=>r);
+let n=0;const eq=(x,y)=>{a.deepEqual(x,y);n++};
+eq(m.query(q()).pairedForecasts,null);
+a.ok(m.register(sample(1,1)));a.ok(m.register(sample(2,2)));a.ok(m.register(sample(3,3)));a.ok(m.observe(effect(1,11)));a.ok(m.observe(effect(2,12)));
+let z=m.query(q());eq(z.timing.detail.probability,2/3);eq(z.positiveOnly,{p:1,count:2});eq(z.pairedForecasts.map(x=>x.name),TIMING_REPRESENTATION_NAMES);eq(z.pairedForecasts.map(x=>x.p),[2/3,1]);eq(z.authority,false);
+eq(m.query(q({target:'o1'})).positiveOnly,null);eq(m.query(q({at:12,horizon:5})).positiveOnly,null);eq(m.query(q({actor:'peer'})).pairedForecasts,null);
+eq(m.query(q({channel:'unknown'})).pairedForecasts,null);
+a.ok(m.observe(effect(3,31,{positive:[],adverse:true})));eq(m.query(q()).pairedForecasts,null);eq(m.query(q()).timing.reason,'own-adverse-or-older-adverse-unresolved');
+m.close();eq(m.query(q()).pairedForecasts,null);
+const opts={categories:['observed','unresolved'],attestOutcome:(_,r)=>r.record,createProofPort:s=>({scope:s,close(){}}),createLifetimePort:(s,outcome)=>({scope:s,outcome,close(){}}),createBodyPort:(s,make)=>{const m=make((_,r)=>r);return {memory:m,close(){m.close();}}}};
+const G=createModularDevelopmentalGenome(opts,{modules:[createTimingRepresentationsModule(channels,(_,r)=>r,(_,r)=>r)]}),A=G.open({actor:'a',session:'s',epoch:0}),B=G.open({actor:'b',session:'b1',epoch:0}),av=A.lifetime.timingRepresentations.get(s),bv=B.lifetime.timingRepresentations.get({...s,actor:'b',session:'b1'}),c=A.lifetime.timingRepresentations.get({...s,scene:'c'});
+a.ok(av.register(sample(1,1)));a.ok(av.register(sample(2,2)));a.ok(av.observe(effect(1,11)));a.ok(av.observe(effect(2,12)));eq(av.query(q()).positiveOnly.p,1);eq(bv.register(sample(1,1)),null);eq(bv.inspect(),[]);eq(c.inspect(),[]);
+eq(A.lifetime.timingRepresentations.get({...s,actor:'b'}),null);eq(G.retire('a'),true);eq(av.inspect(),[]);eq(av.query(q()).pairedForecasts,null);G.dispose();
+console.log(n+' representation support, private distinct-outcome weighting, adverse/temporal scope and inherited lifecycle checks passed');

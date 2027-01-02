@@ -2081,7 +2081,9 @@
       "implementation": [
         "dna/experimental/own-sensory-expert-judgment.mjs",
         "dna/experimental/own-categorical-expert-judgment.mjs",
-        "dna/experimental/own-resource-expert-arbitration.mjs"
+        "dna/experimental/own-resource-expert-arbitration.mjs",
+        "dna/experimental/own-timed-expert-window.mjs",
+        "dna/experimental/own-timed-expert-assembly.mjs"
       ],
       "factory": "createOwnSensoryExpertJudgment",
       "requires": [
@@ -2097,7 +2099,8 @@
       "capabilities": [
         "own-learned-sensory-expert-reliability",
         "own-categorical-expert-reliability",
-        "own-resource-expert-calibration"
+        "own-resource-expert-calibration",
+        "private-timed-forecast-binding"
       ],
       "categoricalParameters": {
         "historyLimit": 64,
@@ -2117,7 +2120,17 @@
         ],
         "baseline": "pose"
       },
-      "resourceExpertScope": "Variable-duration paid private sensory calibration, distinct own targets and paired Brier error, no actual peer labels or policy authority."
+      "resourceExpertScope": "Variable-duration paid private sensory calibration, distinct own targets and paired Brier error, no actual peer labels or policy authority.",
+      "timedWindowFactory": "createOwnTimedExpertWindow",
+      "timedWindowParameters": {
+        "openForecastLimit": 1,
+        "activeWindowLimit": 1,
+        "maxExperts": 8
+      },
+      "timedAssemblyFactory": "createTimedExpertModule",
+      "timedAssemblyParameters": {
+        "maxStreams": 128
+      }
     },
     {
       "id": "private-held-gesture-memory",
@@ -2391,7 +2404,8 @@
         "dna/experimental/own-delayed-effect.mjs",
         "dna/experimental/own-delayed-effect-assembly.mjs",
         "dna/experimental/temporal-care-alternative.mjs",
-        "dna/experimental/own-time-to-effect.mjs"
+        "dna/experimental/own-time-to-effect.mjs",
+        "dna/experimental/own-timing-representations.mjs"
       ],
       "factory": "createOwnDelayedEffectMemory",
       "requires": [
@@ -2408,7 +2422,8 @@
       "capabilities": [
         "own-delayed-bodily-effect",
         "temporal-care-alternative",
-        "own-direct-time-to-effect"
+        "own-direct-time-to-effect",
+        "own-direct-timing-representations"
       ],
       "scope": "Private firsthand attested physical episode, multiple independently recognized later sensory waves; prior distinct experiences predict empirical delay for relevant observed dimensions. No prescribed biological duration, action label, or dispatch.",
       "assemblyFactory": "createDelayedEffectModule",
@@ -2419,7 +2434,13 @@
         "maxWaves": 16,
         "maxChannels": 32,
         "minDistinct": 2
-      }
+      },
+      "representationFactory": "createOwnTimingRepresentations",
+      "representationAssemblyFactory": "createTimingRepresentationsModule",
+      "representationNames": [
+        "censor-aware",
+        "positive-only"
+      ]
     },
     {
       "id": "private-hypothesis-archive",

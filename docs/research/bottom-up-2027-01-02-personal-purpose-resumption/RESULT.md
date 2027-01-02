@@ -253,3 +253,17 @@ In addition to the complete DNA package, the repository's root
 modules; 2,441 tests,2,440 passed,0 failed,1 skipped,0 cancelled.
 Complete test output archived in proofs/full-native-regression-20270102.txt.gz;
 no production/default/save changes.
+
+## Portable developmental representation and temporal evidence lifecycle
+A direct timing learner now exposes two alternative private statistical
+representations (rather than training a globally preferred rule). Generic
+timed evidence binding captures the then-observed prediction before
+actual physical work, binds only the actual matching paid receipt and
+matures only fully observed nonoverlapping windows. Incomplete remains
+unknown; private actor/scene/channel/horizon lifecycle, blank and
+retired state. Controlled68+21 safeguards passed. The optional native
+bridge constructs both modules inside the existing inherited genome
+factory; controlled host fixture and exact research source reconstruction
+pass. Native shadow and prospective independent calibration comparisons
+running/prepared, not yet evidence of changed native behavior. No
+production/default/save change, goal reward, or sensory label from peer.
