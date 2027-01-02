@@ -1,0 +1,3548 @@
+{
+  "seed": 74275,
+  "t": 31851,
+  "at": 530.8499999998459,
+  "actor": "mira",
+  "observation": {
+    "actor": "mira",
+    "session": "capture-2",
+    "epoch": 0,
+    "scene": "valley",
+    "subject": "aster",
+    "target": "object:880",
+    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+    "begin": 31575,
+    "end": 31590,
+    "relation": "body-scene",
+    "from": {
+      "x": 5138.536577586992,
+      "y": -5673.567799058668
+    },
+    "to": {
+      "x": 5120.080245297488,
+      "y": -5682.538687251671
+    }
+  },
+  "learnedProbability": 0.8333333333333334,
+  "ownEvidence": [
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:850",
+        "cue": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+        "begin": 1470,
+        "end": 1485,
+        "relation": "body-scene",
+        "from": {
+          "x": 5458.166666666667,
+          "y": -5831.222222222223
+        },
+        "to": {
+          "x": 5440,
+          "y": -5840
+        },
+        "event": 19,
+        "completion": 1481,
+        "paid": 1.2,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "insufficient-own-relation-support",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:850",
+          "cue": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+          "begin": 1470,
+          "end": 1485,
+          "relation": "body-scene",
+          "from": {
+            "x": 5458.166666666667,
+            "y": -5831.222222222223
+          },
+          "to": {
+            "x": 5440,
+            "y": -5840
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "distinct": 2,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": false
+        },
+        "local": {
+          "probabilities": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "distinct": 0,
+          "examples": [],
+          "supported": false
+        },
+        "probabilities": [
+          0.2,
+          0.6,
+          0.2
+        ],
+        "supported": false,
+        "delta": null
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 9
+        },
+        "requestRecord": 25,
+        "dispatchRecord": 26,
+        "completionRecord": 27
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:855",
+        "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+        "begin": 6225,
+        "end": 6240,
+        "relation": "body-scene",
+        "from": {
+          "x": 5539.67874442308,
+          "y": -5752.699113360733
+        },
+        "to": {
+          "x": 5519.920693309274,
+          "y": -5762.537814103271
+        },
+        "event": 77,
+        "completion": 6227,
+        "paid": 1.1736638892303854,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "insufficient-own-relation-support",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:855",
+          "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+          "begin": 6225,
+          "end": 6240,
+          "relation": "body-scene",
+          "from": {
+            "x": 5539.67874442308,
+            "y": -5752.699113360733
+          },
+          "to": {
+            "x": 5519.920693309274,
+            "y": -5762.537814103271
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.10909090909090909,
+            0.7818181818181817,
+            0.10909090909090909
+          ],
+          "distinct": 8,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "distinct": 1,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": false
+        },
+        "probabilities": [
+          0.10909090909090909,
+          0.7818181818181817,
+          0.10909090909090909
+        ],
+        "supported": false,
+        "delta": null
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 37
+        },
+        "requestRecord": 109,
+        "dispatchRecord": 110,
+        "completionRecord": 111
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:852",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 6330,
+        "end": 6345,
+        "relation": "body-scene",
+        "from": {
+          "x": 5538.890453109004,
+          "y": -5753.224640903451
+        },
+        "to": {
+          "x": 5519.920693309274,
+          "y": -5762.537814103271
+        },
+        "event": 79,
+        "completion": 6336,
+        "paid": 1.1486122057394181,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "insufficient-own-relation-support",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:852",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 6330,
+          "end": 6345,
+          "relation": "body-scene",
+          "from": {
+            "x": 5538.890453109004,
+            "y": -5753.224640903451
+          },
+          "to": {
+            "x": 5519.920693309274,
+            "y": -5762.537814103271
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.2,
+            0.6909090909090909,
+            0.10909090909090909
+          ],
+          "distinct": 8,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "distinct": 2,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": false
+        },
+        "probabilities": [
+          0.2,
+          0.6909090909090909,
+          0.10909090909090909
+        ],
+        "supported": false,
+        "delta": null
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 38
+        },
+        "requestRecord": 112,
+        "dispatchRecord": 113,
+        "completionRecord": 114
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:859",
+        "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+        "begin": 9810,
+        "end": 9825,
+        "relation": "body-scene",
+        "from": {
+          "x": 5538.589424425013,
+          "y": -5753.425326692777
+        },
+        "to": {
+          "x": 5519.920693309274,
+          "y": -5762.537814103271
+        },
+        "event": 116,
+        "completion": 9818,
+        "paid": 1.1247823072695313,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:859",
+          "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+          "begin": 9810,
+          "end": 9825,
+          "relation": "body-scene",
+          "from": {
+            "x": 5538.589424425013,
+            "y": -5753.425326692777
+          },
+          "to": {
+            "x": 5519.920693309274,
+            "y": -5762.537814103271
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.13472222222222222,
+            0.7513888888888888,
+            0.11388888888888889
+          ],
+          "distinct": 9,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40,
+                79,
+                88,
+                95,
+                106
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49,
+                93
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75,
+                108,
+                110
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73,
+                99
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77,
+                82,
+                84,
+                91
+              ],
+              "probabilities": [
+                0.25,
+                0.75,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "distinct": 3,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                79
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 54
+        },
+        "requestRecord": 160,
+        "dispatchRecord": 161,
+        "completionRecord": 162
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:854",
+        "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+        "begin": 10095,
+        "end": 10110,
+        "relation": "body-scene",
+        "from": {
+          "x": 5538.445914488523,
+          "y": -5753.520999983771
+        },
+        "to": {
+          "x": 5519.920693309274,
+          "y": -5762.537814103271
+        },
+        "event": 120,
+        "completion": 10104,
+        "paid": 1.1021146066621101,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:854",
+          "cue": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+          "begin": 10095,
+          "end": 10110,
+          "relation": "body-scene",
+          "from": {
+            "x": 5538.445914488523,
+            "y": -5753.520999983771
+          },
+          "to": {
+            "x": 5519.920693309274,
+            "y": -5762.537814103271
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.21805555555555556,
+            0.6680555555555555,
+            0.11388888888888889
+          ],
+          "distinct": 9,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40,
+                79,
+                88,
+                95,
+                106
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49,
+                93
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75,
+                108,
+                110
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77,
+                82,
+                84,
+                91
+              ],
+              "probabilities": [
+                0.25,
+                0.75,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.7142857142857143,
+            0.14285714285714285,
+            0.14285714285714285
+          ],
+          "distinct": 4,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                79
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 56
+        },
+        "requestRecord": 166,
+        "dispatchRecord": 167,
+        "completionRecord": 168
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:862",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 12945,
+        "end": 12960,
+        "relation": "body-scene",
+        "from": {
+          "x": 5458.737505733534,
+          "y": -5908.384561804443
+        },
+        "to": {
+          "x": 5440.002256101394,
+          "y": -5917.541394892536
+        },
+        "event": 156,
+        "completion": 12952,
+        "paid": 1.0805524228585586,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:862",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 12945,
+          "end": 12960,
+          "relation": "body-scene",
+          "from": {
+            "x": 5458.737505733534,
+            "y": -5908.384561804443
+          },
+          "to": {
+            "x": 5440.002256101394,
+            "y": -5917.541394892536
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.20119047619047617,
+            0.7011904761904761,
+            0.09761904761904762
+          ],
+          "distinct": 11,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42,
+                136
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40,
+                79,
+                88,
+                95,
+                106
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49,
+                93,
+                125,
+                127,
+                129
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75,
+                108,
+                110
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73,
+                99,
+                120
+              ],
+              "probabilities": [
+                0.25,
+                0.75,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77,
+                82,
+                84,
+                91,
+                140
+              ],
+              "probabilities": [
+                0.2,
+                0.8,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:774",
+              "events": [
+                144,
+                150,
+                152
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.75,
+            0.125,
+            0.125
+          ],
+          "distinct": 5,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                79
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                120
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.75,
+          0.125,
+          0.125
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 72
+        },
+        "requestRecord": 214,
+        "dispatchRecord": 215,
+        "completionRecord": 216
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:866",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 16875,
+        "end": 16890,
+        "relation": "body-scene",
+        "from": {
+          "x": 5538.376872810836,
+          "y": -5753.62085616602
+        },
+        "to": {
+          "x": 5519.999923907921,
+          "y": -5762.538822101296
+        },
+        "event": 210,
+        "completion": 16884,
+        "paid": 1.0600418391681277,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:866",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 16875,
+          "end": 16890,
+          "relation": "body-scene",
+          "from": {
+            "x": 5538.376872810836,
+            "y": -5753.62085616602
+          },
+          "to": {
+            "x": 5519.999923907921,
+            "y": -5762.538822101296
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.20787037037037037,
+            0.7162037037037037,
+            0.07592592592592592
+          ],
+          "distinct": 15,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42,
+                136
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40,
+                79,
+                88,
+                95,
+                106
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49,
+                93,
+                125,
+                127,
+                129
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75,
+                108,
+                110
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73,
+                99,
+                120
+              ],
+              "probabilities": [
+                0.25,
+                0.75,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77,
+                82,
+                84,
+                91,
+                140,
+                184,
+                187,
+                190
+              ],
+              "probabilities": [
+                0.125,
+                0.875,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:774",
+              "events": [
+                144,
+                150,
+                152,
+                162
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:862",
+              "events": [
+                156
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:604",
+              "events": [
+                170
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:597",
+              "events": [
+                172,
+                174
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:772",
+              "events": [
+                178,
+                197,
+                199,
+                201
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.7777777777777778,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          "distinct": 6,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                79
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                120
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:862",
+              "events": [
+                156
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.7777777777777778,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 93
+        },
+        "requestRecord": 277,
+        "dispatchRecord": 278,
+        "completionRecord": 279
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:871",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 21390,
+        "end": 21405,
+        "relation": "body-scene",
+        "from": {
+          "x": 5539.722378072326,
+          "y": -5752.72016439012
+        },
+        "to": {
+          "x": 5519.99760165041,
+          "y": -5762.536682004731
+        },
+        "event": 280,
+        "completion": 21392,
+        "paid": 1.0405315684481053,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:871",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 21390,
+          "end": 21405,
+          "relation": "body-scene",
+          "from": {
+            "x": 5539.722378072326,
+            "y": -5752.72016439012
+          },
+          "to": {
+            "x": 5519.99760165041,
+            "y": -5762.536682004731
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.16268115942028985,
+            0.7778985507246376,
+            0.059420289855072465
+          ],
+          "distinct": 20,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42,
+                136,
+                240
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40,
+                79,
+                88,
+                95,
+                106
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49,
+                93,
+                125,
+                127,
+                129
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75,
+                108,
+                110
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73,
+                99,
+                120
+              ],
+              "probabilities": [
+                0.25,
+                0.75,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77,
+                82,
+                84,
+                91,
+                140,
+                184,
+                187,
+                190
+              ],
+              "probabilities": [
+                0.125,
+                0.875,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116,
+                221
+              ],
+              "probabilities": [
+                0.5,
+                0.5,
+                0
+              ]
+            },
+            {
+              "target": "object:774",
+              "events": [
+                144,
+                150,
+                152,
+                162
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:862",
+              "events": [
+                156,
+                250
+              ],
+              "probabilities": [
+                0.5,
+                0.5,
+                0
+              ]
+            },
+            {
+              "target": "object:604",
+              "events": [
+                170,
+                257,
+                259
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:597",
+              "events": [
+                172,
+                174
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:772",
+              "events": [
+                178,
+                197,
+                199,
+                201
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "events": [
+                210
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:861",
+              "events": [
+                224,
+                227,
+                230
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:600",
+              "events": [
+                254,
+                261,
+                264
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:857",
+              "events": [
+                270,
+                278
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:858",
+              "events": [
+                273
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.8,
+            0.1,
+            0.1
+          ],
+          "distinct": 7,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                79
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                120
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:862",
+              "events": [
+                156
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "events": [
+                210
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 118
+        },
+        "requestRecord": 352,
+        "dispatchRecord": 353,
+        "completionRecord": 354
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "mira",
+        "target": "object:878",
+        "cue": "[\"small pear-shaped\",\"light russet\",\"slightly rough skin\"]",
+        "begin": 28275,
+        "end": 28290,
+        "relation": "body-scene",
+        "from": {
+          "x": 5537.195489379435,
+          "y": -5754.404997664222
+        },
+        "to": {
+          "x": 5519.9975931425215,
+          "y": -5762.53692848883
+        },
+        "event": 375,
+        "completion": 28290,
+        "paid": 1.0219728248592452,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "mira",
+          "session": "capture-2",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "mira",
+          "target": "object:878",
+          "cue": "[\"small pear-shaped\",\"light russet\",\"slightly rough skin\"]",
+          "begin": 28275,
+          "end": 28290,
+          "relation": "body-scene",
+          "from": {
+            "x": 5537.195489379435,
+            "y": -5754.404997664222
+          },
+          "to": {
+            "x": 5519.9975931425215,
+            "y": -5762.53692848883
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.12853535353535356,
+            0.830050505050505,
+            0.04141414141414142
+          ],
+          "distinct": 30,
+          "examples": [
+            {
+              "target": "object:599",
+              "events": [
+                3,
+                7,
+                17,
+                31
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:602",
+              "events": [
+                5,
+                9,
+                21,
+                42,
+                136,
+                240,
+                344
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:850",
+              "events": [
+                11,
+                13,
+                19,
+                27,
+                29
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                38,
+                40,
+                79,
+                88,
+                95,
+                106
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:853",
+              "events": [
+                44,
+                47,
+                49,
+                93,
+                125,
+                127,
+                129
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                55
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:771",
+              "events": [
+                57,
+                67,
+                75,
+                108,
+                110
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                71,
+                73,
+                99,
+                120
+              ],
+              "probabilities": [
+                0.25,
+                0.75,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77,
+                82,
+                84,
+                91,
+                140,
+                184,
+                187,
+                190
+              ],
+              "probabilities": [
+                0.125,
+                0.875,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116,
+                221
+              ],
+              "probabilities": [
+                0.5,
+                0.5,
+                0
+              ]
+            },
+            {
+              "target": "object:774",
+              "events": [
+                144,
+                150,
+                152,
+                162
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:862",
+              "events": [
+                156,
+                250
+              ],
+              "probabilities": [
+                0.5,
+                0.5,
+                0
+              ]
+            },
+            {
+              "target": "object:604",
+              "events": [
+                170,
+                257,
+                259
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:597",
+              "events": [
+                172,
+                174
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:772",
+              "events": [
+                178,
+                197,
+                199,
+                201
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "events": [
+                210
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:861",
+              "events": [
+                224,
+                227,
+                230
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:600",
+              "events": [
+                254,
+                261,
+                264
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:857",
+              "events": [
+                270,
+                278
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:858",
+              "events": [
+                273
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:871",
+              "events": [
+                280,
+                289
+              ],
+              "probabilities": [
+                0.5,
+                0.5,
+                0
+              ]
+            },
+            {
+              "target": "object:164",
+              "events": [
+                296,
+                306
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:165",
+              "events": [
+                301,
+                303
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:872",
+              "events": [
+                308,
+                310
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:601",
+              "events": [
+                322
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:868",
+              "events": [
+                324,
+                329
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:773",
+              "events": [
+                326,
+                332
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:775",
+              "events": [
+                353,
+                355,
+                359
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:877",
+              "events": [
+                357
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:873",
+              "events": [
+                367,
+                372
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.8181818181818182,
+            0.09090909090909091,
+            0.09090909090909091
+          ],
+          "distinct": 8,
+          "examples": [
+            {
+              "target": "object:850",
+              "events": [
+                19
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                77
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                79
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                116
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                120
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:862",
+              "events": [
+                156
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:866",
+              "events": [
+                210
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:871",
+              "events": [
+                280
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.8181818181818182,
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 156
+        },
+        "requestRecord": 466,
+        "dispatchRecord": 467,
+        "completionRecord": 468
+      }
+    }
+  ],
+  "actualPeerRelease": {
+    "receipt": {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "kind": "own-paid-contact-delta",
+      "event": 428,
+      "target": "object:880",
+      "completion": 31583,
+      "paid": 0.9563582834907743,
+      "delta": -1
+    },
+    "request": {
+      "t": 31525,
+      "actorId": "aster",
+      "row": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 172
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 5120.080245297488,
+            "y": -5682.538687251671
+          },
+          "at": 525.4166666665175,
+          "epoch": 0
+        },
+        "recordSequence": 514
+      }
+    },
+    "dispatch": {
+      "t": 31525,
+      "actorId": "aster",
+      "row": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 172
+        },
+        "result": {
+          "ok": true,
+          "code": "ACTION_STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "release",
+          "targetId": "object:880"
+        },
+        "route": null,
+        "recordSequence": 515
+      }
+    },
+    "completion": {
+      "t": 31583,
+      "actorId": "aster",
+      "row": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 172
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "release",
+          "targetId": "object:880"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_released",
+          "durationSeconds": 0.9563582834907743
+        },
+        "eventId": 428,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 5120.080245297488,
+            "y": -5682.538687251671
+          },
+          "at": 526.3833333331833,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 516
+      }
+    },
+    "before": [
+      "object:856",
+      "object:868",
+      "object:879",
+      "object:880"
+    ],
+    "after": [
+      "object:856",
+      "object:868",
+      "object:879"
+    ]
+  },
+  "prefix": {
+    "frames": 4246,
+    "heldHandlingFrames": 4246,
+    "selfCustodyFrames": 4246,
+    "rows": 1052,
+    "decisions": 351,
+    "goalSnapshots": 701,
+    "availabilityEvents": 14,
+    "metabolicReceipts": 75,
+    "digestiveTransfers": 72,
+    "availabilityQueries": 268,
+    "menus": 260,
+    "menuBodies": 260,
+    "contacts": 195,
+    "private-training": 212,
+    "private-queries": 18
+  },
+  "active": {
+    "source": {
+      "objectId": "object:880",
+      "scene": "valley",
+      "position": {
+        "x": 5120.080245297488,
+        "y": -5682.538687251671
+      },
+      "observedAt": 530.4499999998462
+    },
+    "request": {
+      "t": 31851,
+      "actorId": "mira",
+      "row": {
+        "kind": "request",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 179
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 5200.080502095023,
+            "y": -5837.461074622051
+          },
+          "at": 530.8499999998459,
+          "epoch": 0
+        },
+        "recordSequence": 535
+      }
+    },
+    "dispatch": {
+      "t": 31851,
+      "actorId": "mira",
+      "row": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 179
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": 5120,
+            "y": -5680
+          }
+        },
+        "route": {
+          "length": 4,
+          "index": 0,
+          "endpoint": {
+            "x": 5120,
+            "y": -5680
+          }
+        },
+        "recordSequence": 536
+      }
+    },
+    "completion": {
+      "t": 31950,
+      "actorId": "mira",
+      "row": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 179
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 5120,
+            "y": -5680
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 1.6499999999984993,
+          "distance": 235.00000000000807
+        },
+        "eventId": 428,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 5120.002402677286,
+            "y": -5682.458586643296
+          },
+          "at": 532.4999999998444,
+          "epoch": 0
+        },
+        "route": {
+          "length": 4,
+          "index": 4,
+          "endpoint": {
+            "x": 5120,
+            "y": -5680
+          }
+        },
+        "arrival": {
+          "reported": true,
+          "position": {
+            "x": 5120.002402677286,
+            "y": -5682.458586643296
+          },
+          "scene": "valley"
+        },
+        "recordSequence": 537
+      }
+    },
+    "result": {
+      "ok": true,
+      "code": "ARRIVED",
+      "durationSeconds": 1.6499999999984993,
+      "distance": 235.00000000000807
+    },
+    "paid": 1.6499999999984993,
+    "progress": 174.2470945576103,
+    "arrived": true,
+    "positiveAtArrival": true,
+    "arrivalFrame": {
+      "t": 31950,
+      "position": {
+        "x": 5120.002402677286,
+        "y": -5682.458586643296
+      }
+    }
+  },
+  "control": {
+    "source": {
+      "objectId": "object:596",
+      "scene": "valley",
+      "position": {
+        "x": 5376.763809020505,
+        "y": -5726.814834742187
+      },
+      "observedAt": 530.4499999998462
+    },
+    "request": {
+      "t": 31851,
+      "actorId": "mira",
+      "row": {
+        "kind": "request",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 179
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 5200.080502095023,
+            "y": -5837.461074622051
+          },
+          "at": 530.8499999998459,
+          "epoch": 0
+        },
+        "recordSequence": 535
+      }
+    },
+    "dispatch": {
+      "t": 31851,
+      "actorId": "mira",
+      "row": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 179
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": 5360,
+            "y": -5760
+          }
+        },
+        "route": {
+          "length": 4,
+          "index": 0,
+          "endpoint": {
+            "x": 5360,
+            "y": -5760
+          }
+        },
+        "recordSequence": 536
+      }
+    },
+    "completion": {
+      "t": 31950,
+      "actorId": "mira",
+      "row": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 179
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 5360,
+            "y": -5760
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 1.6499999999984993,
+          "distance": 234.9999999999757
+        },
+        "eventId": 428,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 5359.922113609939,
+            "y": -5762.534246625851
+          },
+          "at": 532.4999999998444,
+          "epoch": 0
+        },
+        "route": {
+          "length": 4,
+          "index": 4,
+          "endpoint": {
+            "x": 5360,
+            "y": -5760
+          }
+        },
+        "arrival": {
+          "reported": true,
+          "position": {
+            "x": 5359.922113609939,
+            "y": -5762.534246625851
+          },
+          "scene": "valley"
+        },
+        "recordSequence": 537
+      }
+    },
+    "result": {
+      "ok": true,
+      "code": "ARRIVED",
+      "durationSeconds": 1.6499999999984993,
+      "distance": 234.9999999999757
+    },
+    "paid": 1.6499999999984993,
+    "progress": 168.97887043427158,
+    "arrived": true,
+    "positiveAtArrival": true,
+    "arrivalFrame": {
+      "t": 31950,
+      "position": {
+        "x": 5359.922113609939,
+        "y": -5762.534246625851
+      }
+    }
+  },
+  "activeLaterContact": {
+    "firstPaid": {
+      "receipt": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "kind": "own-paid-contact-delta",
+        "event": 473,
+        "target": "object:880",
+        "completion": 38903,
+        "paid": 1.1111505815703344,
+        "delta": 0
+      },
+      "request": {
+        "t": 38836,
+        "actorId": "mira",
+        "row": {
+          "kind": "request",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 194
+          },
+          "requestCapture": "raw request deliberately not inspected",
+          "start": {
+            "scene": "valley",
+            "position": {
+              "x": 5120.080589309322,
+              "y": -5682.539081326085
+            },
+            "at": 647.2666666664066,
+            "epoch": 0
+          },
+          "recordSequence": 580
+        }
+      },
+      "dispatch": {
+        "t": 38836,
+        "actorId": "mira",
+        "row": {
+          "kind": "dispatch-return",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 194
+          },
+          "result": {
+            "ok": true,
+            "code": "ACTION_STARTED"
+          },
+          "threw": false,
+          "admitted": true,
+          "synchronousCompletion": false,
+          "normalizedRequest": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          },
+          "route": null,
+          "recordSequence": 581
+        }
+      },
+      "completion": {
+        "t": 38903,
+        "actorId": "mira",
+        "row": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 194
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          },
+          "result": {
+            "ok": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.1111505815703344
+          },
+          "eventId": 473,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": 5120.080589309322,
+              "y": -5682.539081326085
+            },
+            "at": 648.3833333330723,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 582
+        }
+      },
+      "before": [
+        "object:852",
+        "object:862",
+        "object:866",
+        "object:884"
+      ],
+      "after": [
+        "object:852",
+        "object:862",
+        "object:866",
+        "object:884"
+      ]
+    },
+    "firstCustody": null,
+    "all": [
+      {
+        "t": 38903,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:880"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.1111505815703344
+        },
+        "delta": 0
+      },
+      {
+        "t": 39804,
+        "request": {
+          "type": "strike",
+          "targetId": "object:880"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.601634288267174
+        },
+        "delta": 0
+      }
+    ]
+  },
+  "controlLaterContact": {
+    "firstPaid": {
+      "receipt": {
+        "actor": "mira",
+        "session": "capture-2",
+        "epoch": 0,
+        "scene": "valley",
+        "kind": "own-paid-contact-delta",
+        "event": 472,
+        "target": "object:880",
+        "completion": 38723,
+        "paid": 1.1111505815703344,
+        "delta": 0
+      },
+      "request": {
+        "t": 38656,
+        "actorId": "mira",
+        "row": {
+          "kind": "request",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 194
+          },
+          "requestCapture": "raw request deliberately not inspected",
+          "start": {
+            "scene": "valley",
+            "position": {
+              "x": 5120.083138175623,
+              "y": -5682.61965102713
+            },
+            "at": 644.2666666664094,
+            "epoch": 0
+          },
+          "recordSequence": 580
+        }
+      },
+      "dispatch": {
+        "t": 38656,
+        "actorId": "mira",
+        "row": {
+          "kind": "dispatch-return",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 194
+          },
+          "result": {
+            "ok": true,
+            "code": "ACTION_STARTED"
+          },
+          "threw": false,
+          "admitted": true,
+          "synchronousCompletion": false,
+          "normalizedRequest": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          },
+          "route": null,
+          "recordSequence": 581
+        }
+      },
+      "completion": {
+        "t": 38723,
+        "actorId": "mira",
+        "row": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-2",
+            "actor": "mira",
+            "epoch": 0,
+            "sequence": 194
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          },
+          "result": {
+            "ok": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.1111505815703344
+          },
+          "eventId": 472,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": 5120.083138175623,
+              "y": -5682.61965102713
+            },
+            "at": 645.383333333075,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 582
+        }
+      },
+      "before": [
+        "object:852",
+        "object:862",
+        "object:866",
+        "object:884"
+      ],
+      "after": [
+        "object:852",
+        "object:862",
+        "object:866",
+        "object:884"
+      ]
+    },
+    "firstCustody": null,
+    "all": [
+      {
+        "t": 38723,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:880"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.1111505815703344
+        },
+        "delta": 0
+      },
+      {
+        "t": 39122,
+        "request": {
+          "type": "strike",
+          "targetId": "object:880"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.643874535094892
+        },
+        "delta": 0
+      }
+    ]
+  },
+  "scoreGap": 0.14584063158485705,
+  "ownPaidExamples": [
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:852",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 116.31666666666135,
+      "paid": 2.4451331025633034,
+      "event": 88
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:862",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 218.81666666673294,
+      "paid": 2.2960720972127295,
+      "event": 159
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:873",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 474.38333333323055,
+      "paid": 2.2084204982669324,
+      "event": 377
+    },
+    {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:866",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 503.98333333320363,
+      "paid": 2.1677741009335527,
+      "event": 405
+    }
+  ]
+}

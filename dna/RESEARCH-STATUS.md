@@ -1450,3 +1450,33 @@ capabilities5 ports, experimental only; hierarchical/compound diagnostic
 kept in research archive rather than promoted. No default/save/main
 change. Research source inventory buffer fixed with finite exact all
 tracked-file listing; approval/receipt guards unchanged.
+
+### Jan 2: own physical relationship learned and applied socially
+Five unique sensory habitats, four fresh; 1,537 exact own paid
+sensor/receipt custody-delta windows and105 independently physically
+audited visible peer changes.59 supported all59 correct;46 before
+earlier recorded own exact target attempt,23 novel appearance,
+15 both. Four fresh26/26 supported correct release predictions,
+20 before own,6 novel appearance+before own; unsupported46 all sites
+retained. Same physical self/peer body-relative positive geometry,
+private own evidence only, no peer action/result label or hidden
+inventory. Fresh conditional Brier93% lower than own marginal,
+no fresh supported acquisition yet. 11 native runs total;
+59,557 private live exact replay records across seven, matched
+ordinary raw157/158/159 fields exact (only extra research log fields
+and validated random UUID normalized).
+Two actual matched optional route choices: calibration Aster retained
+Mira release38.78s, learned p.8 from7 prior distinct own targets;
+chose and positively reached a new loose object using already offered
+route, independently inspected and struck it; control went to other
+visible object and never contacted that material in horizon.
+Independent Mira retained Aster release4.35s, learned p.833 from9
+distinct own targets; changed to genuine actual existing route and
+reached target with same1.65s paid cost as control. Both later
+inspected/struck target; control inspected3s earlier, so route choice
+replication is not efficiency improvement. Ordinary food/rest care
+and waning energy properly preempted immediate exploration; next
+learn appropriate persistence/resumption of observed opportunity
+through independent personal needs. 86 modules,151 cap and5 ports;
+all research-only, no task reward, subjective, default/save/main
+claim.

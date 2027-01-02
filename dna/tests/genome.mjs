@@ -1,3 +1,5 @@
+import {OBSERVED_CUSTODY_APPROACH_RULES} from '../experimental.mjs';
+import {SOCIAL_CUSTODY_RELATION_RULES,OBSERVED_CUSTODY_INQUIRY_RULES} from '../experimental.mjs';
 import {SOCIAL_ACCESS_RULES,SOCIAL_ACCESS_ALTERNATIVE_RULES} from '../experimental.mjs';
 import {PEER_RESOURCE_JUDGMENT_RULES,RESOURCE_EXPERT_ARBITRATION_RULES,TENTATIVE_RESOURCE_ALTERNATIVE_RULES} from '../experimental.mjs';
 import {OBSERVED_OUTPUT_INQUIRY_RULES} from '../experimental.mjs';
@@ -28,6 +30,11 @@ for(const m of g.modules){
  if(m.entry){assert(paths(m.entry));const e=await import(new URL('../../'+m.entry,import.meta.url));assert.equal(typeof e[m.factory],'function');}
 }
 const byId=id=>g.modules.find(m=>m.id===id);
+assert.deepEqual(byId('own-social-custody-relation').approachParameters,OBSERVED_CUSTODY_APPROACH_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-social-custody-relation').approachEntrypoint],'function');
+assert.deepEqual(byId('own-social-custody-relation').parameters,SOCIAL_CUSTODY_RELATION_RULES);
+assert.deepEqual(byId('own-social-custody-relation').inquiryParameters,OBSERVED_CUSTODY_INQUIRY_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-social-custody-relation').inquiryEntrypoint],'function');
 assert.deepEqual(byId('own-social-access-expectation').parameters,SOCIAL_ACCESS_RULES);
 assert.deepEqual(byId('own-social-access-expectation').alternativeParameters,SOCIAL_ACCESS_ALTERNATIVE_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-social-access-expectation').alternativeEntrypoint],'function');

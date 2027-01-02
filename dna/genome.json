@@ -2287,6 +2287,58 @@
         "maxOptions": 64,
         "minProbability": 0.8
       }
+    },
+    {
+      "id": "own-social-custody-relation",
+      "name": "Own-learned physical relation analogy",
+      "status": "experimental-opt-in",
+      "entry": "dna/experimental.mjs",
+      "implementation": [
+        "dna/experimental/own-social-custody-relation.mjs",
+        "dna/experimental/tentative-observed-custody-inquiry.mjs",
+        "dna/experimental/tentative-observed-custody-approach.mjs"
+      ],
+      "factory": "createOwnSocialCustodyRelation",
+      "requires": [
+        "senses",
+        "action",
+        "experience",
+        "development"
+      ],
+      "parameters": {
+        "frameTicks": 15,
+        "maxObserverTravel": 8,
+        "maxSubjectTravel": 20,
+        "maxRelativeContact": 24,
+        "perRelationLimit": 64,
+        "minimumDistinct": 3,
+        "classes": [
+          -1,
+          0,
+          1
+        ]
+      },
+      "capabilities": [
+        "own-social-custody-relation",
+        "tentative-observed-custody-inquiry",
+        "tentative-observed-custody-approach"
+      ],
+      "scope": "Positive continuous own and peer geometry with shared relation features; actual own paid custody delta only. Learned physical inference, not permission or ownership. No peer private labels.",
+      "inquiryEntrypoint": "tentativeObservedCustodyInquiry",
+      "inquiryParameters": {
+        "minimumProbability": 0.75,
+        "maximumAgeTicks": 3600,
+        "maximumScoreGap": 1.5,
+        "maxOptions": 64
+      },
+      "approachEntrypoint": "tentativeObservedCustodyApproach",
+      "approachParameters": {
+        "minimumProbability": 0.75,
+        "maximumAgeTicks": 3600,
+        "maximumScoreGap": 1.5,
+        "minimumProgress": 20,
+        "maxOptions": 64
+      }
     }
   ],
   "experimentalRuntime": {

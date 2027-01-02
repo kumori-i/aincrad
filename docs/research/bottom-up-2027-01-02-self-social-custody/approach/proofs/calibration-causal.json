@@ -1,0 +1,2314 @@
+{
+  "seed": 74273,
+  "t": 19652,
+  "at": 327.5333333333641,
+  "actor": "aster",
+  "observation": {
+    "actor": "aster",
+    "session": "capture-1",
+    "epoch": 0,
+    "scene": "valley",
+    "subject": "mira",
+    "target": "object:861",
+    "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+    "begin": 17310,
+    "end": 17325,
+    "relation": "body-scene",
+    "from": {
+      "x": 6659.156927134744,
+      "y": -2068.0745417526628
+    },
+    "to": {
+      "x": 6640.080502172463,
+      "y": -2077.4588250608504
+    }
+  },
+  "learnedProbability": 0.8,
+  "ownEvidence": [
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:848",
+        "cue": "[\"small paired ovals\",\"dark violet\",\"slightly wrinkled skin\"]",
+        "begin": 2565,
+        "end": 2580,
+        "relation": "body-scene",
+        "from": {
+          "x": 6698.666666666667,
+          "y": -1990.888888888889
+        },
+        "to": {
+          "x": 6680,
+          "y": -2000
+        },
+        "event": 37,
+        "completion": 2573,
+        "paid": 1.2,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "insufficient-own-relation-support",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:848",
+          "cue": "[\"small paired ovals\",\"dark violet\",\"slightly wrinkled skin\"]",
+          "begin": 2565,
+          "end": 2580,
+          "relation": "body-scene",
+          "from": {
+            "x": 6698.666666666667,
+            "y": -1990.888888888889
+          },
+          "to": {
+            "x": 6680,
+            "y": -2000
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.14285714285714285,
+            0.7142857142857143,
+            0.14285714285714285
+          ],
+          "distinct": 4,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "distinct": 0,
+          "examples": [],
+          "supported": false
+        },
+        "probabilities": [
+          0.14285714285714285,
+          0.7142857142857143,
+          0.14285714285714285
+        ],
+        "supported": false,
+        "delta": null
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 18
+        },
+        "requestRecord": 52,
+        "dispatchRecord": 53,
+        "completionRecord": 54
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:855",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 5835,
+        "end": 5850,
+        "relation": "body-scene",
+        "from": {
+          "x": 6698.394798810757,
+          "y": -1991.0701341261622
+        },
+        "to": {
+          "x": 6680,
+          "y": -2000
+        },
+        "event": 71,
+        "completion": 5845,
+        "paid": 1.1736638892303854,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "insufficient-own-relation-support",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:855",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 5835,
+          "end": 5850,
+          "relation": "body-scene",
+          "from": {
+            "x": 6698.394798810757,
+            "y": -1991.0701341261622
+          },
+          "to": {
+            "x": 6680,
+            "y": -2000
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.1388888888888889,
+            0.7,
+            0.1611111111111111
+          ],
+          "distinct": 6,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23,
+                54,
+                67
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25,
+                52
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17,
+                59
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:848",
+              "events": [
+                13,
+                35,
+                37,
+                65
+              ],
+              "probabilities": [
+                0.25,
+                0.5,
+                0.25
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33,
+                41,
+                43,
+                50
+              ],
+              "probabilities": [
+                0,
+                0.8,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                57,
+                61
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "distinct": 1,
+          "examples": [
+            {
+              "target": "object:848",
+              "events": [
+                37
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": false
+        },
+        "probabilities": [
+          0.1388888888888889,
+          0.7,
+          0.1611111111111111
+        ],
+        "supported": false,
+        "delta": null
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 34
+        },
+        "requestRecord": 100,
+        "dispatchRecord": 101,
+        "completionRecord": 102
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:852",
+        "cue": "[\"slightly flattened round\",\"golden yellow\",\"smooth\"]",
+        "begin": 5940,
+        "end": 5955,
+        "relation": "body-scene",
+        "from": {
+          "x": 6697.576774428336,
+          "y": -1991.6154837144427
+        },
+        "to": {
+          "x": 6680,
+          "y": -2000
+        },
+        "event": 73,
+        "completion": 5954,
+        "paid": 1.1486122057394181,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "insufficient-own-relation-support",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:852",
+          "cue": "[\"slightly flattened round\",\"golden yellow\",\"smooth\"]",
+          "begin": 5940,
+          "end": 5955,
+          "relation": "body-scene",
+          "from": {
+            "x": 6697.576774428336,
+            "y": -1991.6154837144427
+          },
+          "to": {
+            "x": 6680,
+            "y": -2000
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.25,
+            0.5888888888888889,
+            0.1611111111111111
+          ],
+          "distinct": 6,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23,
+                54,
+                67
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25,
+                52
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17,
+                59
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:848",
+              "events": [
+                13,
+                35,
+                37,
+                65
+              ],
+              "probabilities": [
+                0.25,
+                0.5,
+                0.25
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33,
+                41,
+                43,
+                50
+              ],
+              "probabilities": [
+                0,
+                0.8,
+                0.2
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "distinct": 2,
+          "examples": [
+            {
+              "target": "object:848",
+              "events": [
+                37
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": false
+        },
+        "probabilities": [
+          0.25,
+          0.5888888888888889,
+          0.1611111111111111
+        ],
+        "supported": false,
+        "delta": null
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 35
+        },
+        "requestRecord": 103,
+        "dispatchRecord": 104,
+        "completionRecord": 105
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:854",
+        "cue": "[\"small paired ovals\",\"dark violet\",\"slightly wrinkled skin\"]",
+        "begin": 6375,
+        "end": 6390,
+        "relation": "body-scene",
+        "from": {
+          "x": 6698.490918930477,
+          "y": -1991.0060540463485
+        },
+        "to": {
+          "x": 6680,
+          "y": -2000
+        },
+        "event": 78,
+        "completion": 6384,
+        "paid": 1.1247823072695313,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:854",
+          "cue": "[\"small paired ovals\",\"dark violet\",\"slightly wrinkled skin\"]",
+          "begin": 6375,
+          "end": 6390,
+          "relation": "body-scene",
+          "from": {
+            "x": 6698.490918930477,
+            "y": -1991.0060540463485
+          },
+          "to": {
+            "x": 6680,
+            "y": -2000
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.20833333333333331,
+            0.6466666666666667,
+            0.145
+          ],
+          "distinct": 7,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23,
+                54,
+                67
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25,
+                52
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17,
+                59
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:848",
+              "events": [
+                13,
+                35,
+                37,
+                65
+              ],
+              "probabilities": [
+                0.25,
+                0.5,
+                0.25
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33,
+                41,
+                43,
+                50
+              ],
+              "probabilities": [
+                0,
+                0.8,
+                0.2
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                57,
+                61,
+                73
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71,
+                76
+              ],
+              "probabilities": [
+                0.5,
+                0.5,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.6666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "distinct": 3,
+          "examples": [
+            {
+              "target": "object:848",
+              "events": [
+                37
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                73
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 37
+        },
+        "requestRecord": 109,
+        "dispatchRecord": 110,
+        "completionRecord": 111
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:859",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 11850,
+        "end": 11865,
+        "relation": "body-scene",
+        "from": {
+          "x": 6898.6273838192,
+          "y": -1913.4000204299725
+        },
+        "to": {
+          "x": 6879.920693309274,
+          "y": -1922.5378141032566
+        },
+        "event": 137,
+        "completion": 11858,
+        "paid": 1.1021146066621101,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:859",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 11850,
+          "end": 11865,
+          "relation": "body-scene",
+          "from": {
+            "x": 6898.6273838192,
+            "y": -1913.4000204299725
+          },
+          "to": {
+            "x": 6879.920693309274,
+            "y": -1922.5378141032566
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.1564102564102564,
+            0.7299145299145301,
+            0.11367521367521369
+          ],
+          "distinct": 10,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23,
+                54,
+                67
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25,
+                52
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17,
+                59
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:848",
+              "events": [
+                13,
+                35,
+                37,
+                65,
+                105
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33,
+                41,
+                43,
+                50,
+                84,
+                116,
+                118,
+                120
+              ],
+              "probabilities": [
+                0,
+                0.8888888888888888,
+                0.1111111111111111
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                57,
+                61,
+                73,
+                87,
+                89,
+                103
+              ],
+              "probabilities": [
+                0.16666666666666666,
+                0.6666666666666666,
+                0.16666666666666666
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71,
+                76,
+                80
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                78,
+                82,
+                91
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:711",
+              "events": [
+                109
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:501",
+              "events": [
+                111,
+                114,
+                130,
+                132
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.7142857142857143,
+            0.14285714285714285,
+            0.14285714285714285
+          ],
+          "distinct": 4,
+          "examples": [
+            {
+              "target": "object:848",
+              "events": [
+                37
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                73
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                78
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 64
+        },
+        "requestRecord": 190,
+        "dispatchRecord": 191,
+        "completionRecord": 192
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:860",
+        "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+        "begin": 12900,
+        "end": 12915,
+        "relation": "body-scene",
+        "from": {
+          "x": 6899.21121447411,
+          "y": -1913.0107999933655
+        },
+        "to": {
+          "x": 6879.920693309274,
+          "y": -1922.5378141032566
+        },
+        "event": 149,
+        "completion": 12904,
+        "paid": 1.0805524228585586,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:860",
+          "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+          "begin": 12900,
+          "end": 12915,
+          "relation": "body-scene",
+          "from": {
+            "x": 6899.21121447411,
+            "y": -1913.0107999933655
+          },
+          "to": {
+            "x": 6879.920693309274,
+            "y": -1922.5378141032566
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.21496598639455783,
+            0.6811791383219956,
+            0.10385487528344671
+          ],
+          "distinct": 11,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23,
+                54,
+                67
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25,
+                52
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17,
+                59
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:848",
+              "events": [
+                13,
+                35,
+                37,
+                65,
+                105
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33,
+                41,
+                43,
+                50,
+                84,
+                116,
+                118,
+                120
+              ],
+              "probabilities": [
+                0,
+                0.8888888888888888,
+                0.1111111111111111
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                57,
+                61,
+                73,
+                87,
+                89,
+                103,
+                139
+              ],
+              "probabilities": [
+                0.14285714285714285,
+                0.7142857142857143,
+                0.14285714285714285
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71,
+                76,
+                80
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                78,
+                82,
+                91
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:711",
+              "events": [
+                109,
+                142,
+                144,
+                147
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:501",
+              "events": [
+                111,
+                114,
+                130,
+                132
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                137
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.75,
+            0.125,
+            0.125
+          ],
+          "distinct": 5,
+          "examples": [
+            {
+              "target": "object:848",
+              "events": [
+                37
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                73
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                78
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                137
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.75,
+          0.125,
+          0.125
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 69
+        },
+        "requestRecord": 205,
+        "dispatchRecord": 206,
+        "completionRecord": 207
+      }
+    },
+    {
+      "reason": "retained-own-relative-custody",
+      "authority": false,
+      "uncertain": true,
+      "record": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "subject": "aster",
+        "target": "object:865",
+        "cue": "[\"small paired ovals\",\"dark violet\",\"slightly wrinkled skin\"]",
+        "begin": 16110,
+        "end": 16125,
+        "relation": "body-scene",
+        "from": {
+          "x": 6658.942973354212,
+          "y": -1992.1904028720523
+        },
+        "to": {
+          "x": 6640.000009056592,
+          "y": -2001.485712403799
+        },
+        "event": 193,
+        "completion": 16116,
+        "paid": 1.0600418391681277,
+        "delta": -1,
+        "kind": "own-paid-contact-delta"
+      },
+      "beforeLearning": {
+        "reason": "own-learned-relative-custody",
+        "authority": false,
+        "uncertain": true,
+        "observation": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "subject": "aster",
+          "target": "object:865",
+          "cue": "[\"small paired ovals\",\"dark violet\",\"slightly wrinkled skin\"]",
+          "begin": 16110,
+          "end": 16125,
+          "relation": "body-scene",
+          "from": {
+            "x": 6658.942973354212,
+            "y": -1992.1904028720523
+          },
+          "to": {
+            "x": 6640.000009056592,
+            "y": -2001.485712403799
+          }
+        },
+        "base": {
+          "probabilities": [
+            0.2644444444444444,
+            0.6414814814814815,
+            0.09407407407407407
+          ],
+          "distinct": 12,
+          "examples": [
+            {
+              "target": "object:502",
+              "events": [
+                3,
+                23,
+                54,
+                67
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:712",
+              "events": [
+                5,
+                21,
+                25,
+                52
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:707",
+              "events": [
+                7,
+                9,
+                17,
+                59,
+                191
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:848",
+              "events": [
+                13,
+                35,
+                37,
+                65,
+                105
+              ],
+              "probabilities": [
+                0.2,
+                0.6,
+                0.2
+              ]
+            },
+            {
+              "target": "object:851",
+              "events": [
+                29,
+                33,
+                41,
+                43,
+                50,
+                84,
+                116,
+                118,
+                120
+              ],
+              "probabilities": [
+                0,
+                0.8888888888888888,
+                0.1111111111111111
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                57,
+                61,
+                73,
+                87,
+                89,
+                103,
+                139,
+                182,
+                184,
+                186
+              ],
+              "probabilities": [
+                0.1,
+                0.8,
+                0.1
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71,
+                76,
+                80
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                78,
+                82,
+                91
+              ],
+              "probabilities": [
+                0.3333333333333333,
+                0.6666666666666666,
+                0
+              ]
+            },
+            {
+              "target": "object:711",
+              "events": [
+                109,
+                142,
+                144,
+                147
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:501",
+              "events": [
+                111,
+                114,
+                130,
+                132
+              ],
+              "probabilities": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                137
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:860",
+              "events": [
+                149
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "local": {
+          "probabilities": [
+            0.7777777777777778,
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          "distinct": 6,
+          "examples": [
+            {
+              "target": "object:848",
+              "events": [
+                37
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:855",
+              "events": [
+                71
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:852",
+              "events": [
+                73
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:854",
+              "events": [
+                78
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:859",
+              "events": [
+                137
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "target": "object:860",
+              "events": [
+                149
+              ],
+              "probabilities": [
+                1,
+                0,
+                0
+              ]
+            }
+          ],
+          "supported": true
+        },
+        "probabilities": [
+          0.7777777777777778,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "supported": true,
+        "delta": -1
+      },
+      "audit": {
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 86
+        },
+        "requestRecord": 256,
+        "dispatchRecord": 257,
+        "completionRecord": 258
+      }
+    }
+  ],
+  "actualPeerRelease": {
+    "receipt": {
+      "actor": "mira",
+      "session": "capture-2",
+      "epoch": 0,
+      "scene": "valley",
+      "kind": "own-paid-contact-delta",
+      "event": 230,
+      "target": "object:861",
+      "completion": 17316,
+      "paid": 1.1736638892303854,
+      "delta": -1
+    },
+    "request": {
+      "t": 17245,
+      "actorId": "mira",
+      "row": {
+        "kind": "request",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 94
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 6640.080502172463,
+            "y": -2077.4588250608504
+          },
+          "at": 287.41666666673393,
+          "epoch": 0
+        },
+        "recordSequence": 280
+      }
+    },
+    "dispatch": {
+      "t": 17245,
+      "actorId": "mira",
+      "row": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 94
+        },
+        "result": {
+          "ok": true,
+          "code": "ACTION_STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "release",
+          "targetId": "object:861"
+        },
+        "route": null,
+        "recordSequence": 281
+      }
+    },
+    "completion": {
+      "t": 17316,
+      "actorId": "mira",
+      "row": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-2",
+          "actor": "mira",
+          "epoch": 0,
+          "sequence": 94
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "release",
+          "targetId": "object:861"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_released",
+          "durationSeconds": 1.1736638892303854
+        },
+        "eventId": 230,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 6640.080502172463,
+            "y": -2077.4588250608504
+          },
+          "at": 288.6000000000662,
+          "epoch": 0
+        },
+        "route": null,
+        "arrival": null,
+        "recordSequence": 282
+      }
+    },
+    "before": [
+      "object:861",
+      "object:862",
+      "object:864",
+      "object:867"
+    ],
+    "after": [
+      "object:862",
+      "object:864",
+      "object:867"
+    ]
+  },
+  "prefix": {
+    "frames": 2620,
+    "heldHandlingFrames": 2620,
+    "selfCustodyFrames": 2620,
+    "rows": 641,
+    "decisions": 214,
+    "goalSnapshots": 427,
+    "availabilityEvents": 7,
+    "metabolicReceipts": 53,
+    "digestiveTransfers": 50,
+    "availabilityQueries": 35,
+    "menus": 156,
+    "menuBodies": 156,
+    "contacts": 119,
+    "private-training": 134,
+    "private-queries": 11
+  },
+  "active": {
+    "source": {
+      "objectId": "object:861",
+      "scene": "valley",
+      "position": {
+        "x": 6640.080502172463,
+        "y": -2077.4588250608504
+      },
+      "observedAt": 327.1166666666978
+    },
+    "request": {
+      "t": 19652,
+      "actorId": "aster",
+      "row": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 108
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 6799.919400335852,
+            "y": -1997.542952545719
+          },
+          "at": 327.5333333333641,
+          "epoch": 0
+        },
+        "recordSequence": 322
+      }
+    },
+    "dispatch": {
+      "t": 19652,
+      "actorId": "aster",
+      "row": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 108
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": 6640,
+            "y": -2080
+          }
+        },
+        "route": {
+          "length": 4,
+          "index": 0,
+          "endpoint": {
+            "x": 6640,
+            "y": -2080
+          }
+        },
+        "recordSequence": 323
+      }
+    },
+    "completion": {
+      "t": 19751,
+      "actorId": "aster",
+      "row": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 108
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 6640,
+            "y": -2080
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 1.6499999999984993,
+          "distance": 234.99999999999255
+        },
+        "eventId": 248,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 6640.077938331213,
+            "y": -2077.461256273671
+          },
+          "at": 329.1833333333626,
+          "epoch": 0
+        },
+        "route": {
+          "length": 4,
+          "index": 4,
+          "endpoint": {
+            "x": 6640,
+            "y": -2080
+          }
+        },
+        "arrival": {
+          "reported": true,
+          "position": {
+            "x": 6640.077938331213,
+            "y": -2077.461256273671
+          },
+          "scene": "valley"
+        },
+        "recordSequence": 324
+      }
+    },
+    "result": {
+      "ok": true,
+      "code": "ARRIVED",
+      "durationSeconds": 1.6499999999984993,
+      "distance": 234.99999999999255
+    },
+    "paid": 1.6499999999984993,
+    "progress": 178.70018812900224,
+    "arrived": true,
+    "positiveAtArrival": true,
+    "arrivalFrame": {
+      "t": 19755,
+      "position": {
+        "x": 6640.077938331213,
+        "y": -2077.461256273671
+      }
+    }
+  },
+  "control": {
+    "source": {
+      "objectId": "object:498",
+      "scene": "valley",
+      "position": {
+        "x": 6785.564835623105,
+        "y": -1839.4970703125
+      },
+      "observedAt": 327.1166666666978
+    },
+    "request": {
+      "t": 19652,
+      "actorId": "aster",
+      "row": {
+        "kind": "request",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 108
+        },
+        "requestCapture": "raw request deliberately not inspected",
+        "start": {
+          "scene": "valley",
+          "position": {
+            "x": 6799.919400335852,
+            "y": -1997.542952545719
+          },
+          "at": 327.5333333333641,
+          "epoch": 0
+        },
+        "recordSequence": 322
+      }
+    },
+    "dispatch": {
+      "t": 19652,
+      "actorId": "aster",
+      "row": {
+        "kind": "dispatch-return",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 108
+        },
+        "result": {
+          "ok": true,
+          "code": "STARTED"
+        },
+        "threw": false,
+        "admitted": true,
+        "synchronousCompletion": false,
+        "normalizedRequest": {
+          "type": "move",
+          "target": {
+            "x": 6800,
+            "y": -1840
+          }
+        },
+        "route": {
+          "length": 3,
+          "index": 0,
+          "endpoint": {
+            "x": 6800,
+            "y": -1840
+          }
+        },
+        "recordSequence": 323
+      }
+    },
+    "completion": {
+      "t": 19718,
+      "actorId": "aster",
+      "row": {
+        "kind": "completion",
+        "token": {
+          "session": "capture-1",
+          "actor": "aster",
+          "epoch": 0,
+          "sequence": 108
+        },
+        "link": "exact-active-or-synchronous-request",
+        "request": {
+          "type": "move",
+          "target": {
+            "x": 6800,
+            "y": -1840
+          }
+        },
+        "result": {
+          "ok": true,
+          "code": "ARRIVED",
+          "durationSeconds": 1.0999999999989996,
+          "distance": 154.99999999998897
+        },
+        "eventId": 248,
+        "end": {
+          "scene": "valley",
+          "position": {
+            "x": 6799.999918566886,
+            "y": -1842.5429931014555
+          },
+          "at": 328.6333333333631,
+          "epoch": 0
+        },
+        "route": {
+          "length": 3,
+          "index": 3,
+          "endpoint": {
+            "x": 6800,
+            "y": -1840
+          }
+        },
+        "arrival": {
+          "reported": true,
+          "position": {
+            "x": 6799.999918566886,
+            "y": -1842.5429931014555
+          },
+          "scene": "valley"
+        },
+        "recordSequence": 324
+      }
+    },
+    "result": {
+      "ok": true,
+      "code": "ARRIVED",
+      "durationSeconds": 1.0999999999989996,
+      "distance": 154.99999999998897
+    },
+    "paid": 1.0999999999989996,
+    "progress": 143.94348129859,
+    "arrived": true,
+    "positiveAtArrival": true,
+    "arrivalFrame": {
+      "t": 19725,
+      "position": {
+        "x": 6799.999918566886,
+        "y": -1842.5429931014555
+      }
+    }
+  },
+  "activeLaterContact": {
+    "firstPaid": {
+      "receipt": {
+        "actor": "aster",
+        "session": "capture-1",
+        "epoch": 0,
+        "scene": "valley",
+        "kind": "own-paid-contact-delta",
+        "event": 250,
+        "target": "object:861",
+        "completion": 19869,
+        "paid": 1.2879823473488683,
+        "delta": 0
+      },
+      "request": {
+        "t": 19791,
+        "actorId": "aster",
+        "row": {
+          "kind": "request",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 109
+          },
+          "requestCapture": "raw request deliberately not inspected",
+          "start": {
+            "scene": "valley",
+            "position": {
+              "x": 6640.077938331213,
+              "y": -2077.461256273671
+            },
+            "at": 329.8500000000287,
+            "epoch": 0
+          },
+          "recordSequence": 325
+        }
+      },
+      "dispatch": {
+        "t": 19791,
+        "actorId": "aster",
+        "row": {
+          "kind": "dispatch-return",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 109
+          },
+          "result": {
+            "ok": true,
+            "code": "ACTION_STARTED"
+          },
+          "threw": false,
+          "admitted": true,
+          "synchronousCompletion": false,
+          "normalizedRequest": {
+            "type": "inspect_object",
+            "targetId": "object:861"
+          },
+          "route": null,
+          "recordSequence": 326
+        }
+      },
+      "completion": {
+        "t": 19869,
+        "actorId": "aster",
+        "row": {
+          "kind": "completion",
+          "token": {
+            "session": "capture-1",
+            "actor": "aster",
+            "epoch": 0,
+            "sequence": 109
+          },
+          "link": "exact-active-or-synchronous-request",
+          "request": {
+            "type": "inspect_object",
+            "targetId": "object:861"
+          },
+          "result": {
+            "ok": true,
+            "code": "OBJECT_OBSERVED",
+            "durationSeconds": 1.2879823473488683
+          },
+          "eventId": 250,
+          "end": {
+            "scene": "valley",
+            "position": {
+              "x": 6640.077938331213,
+              "y": -2077.461256273671
+            },
+            "at": 331.1500000000275,
+            "epoch": 0
+          },
+          "route": null,
+          "arrival": null,
+          "recordSequence": 327
+        }
+      },
+      "before": [
+        "object:855",
+        "object:860",
+        "object:859",
+        "object:866"
+      ],
+      "after": [
+        "object:855",
+        "object:860",
+        "object:859",
+        "object:866"
+      ]
+    },
+    "firstCustody": null,
+    "all": [
+      {
+        "t": 19869,
+        "request": {
+          "type": "inspect_object",
+          "targetId": "object:861"
+        },
+        "result": {
+          "ok": true,
+          "code": "OBJECT_OBSERVED",
+          "durationSeconds": 1.2879823473488683
+        },
+        "delta": 0
+      },
+      {
+        "t": 20083,
+        "request": {
+          "type": "strike",
+          "targetId": "object:861"
+        },
+        "result": {
+          "ok": true,
+          "code": "object_struck",
+          "durationSeconds": 2.896133842218102
+        },
+        "delta": 0
+      }
+    ]
+  },
+  "controlLaterContact": {
+    "firstPaid": null,
+    "firstCustody": null,
+    "all": []
+  },
+  "scoreGap": 0.38534638530755494,
+  "ownPaidExamples": [
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:855",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 135.78333333333353,
+      "paid": 2.3432964734781905,
+      "event": 93
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:860",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 217.98333333339895,
+      "paid": 2.2511508809553304,
+      "event": 152
+    },
+    {
+      "actor": "aster",
+      "session": "capture-1",
+      "epoch": 0,
+      "scene": "valley",
+      "target": "object:859",
+      "motor": "grasp",
+      "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "delta": 1,
+      "ok": true,
+      "at": 228.78333333340754,
+      "paid": 2.2084204982669324,
+      "event": 163
+    }
+  ]
+}

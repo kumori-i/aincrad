@@ -1,0 +1,11 @@
+--- held-gesture-live-run.mjs
++++ held-gesture-live-run.mjs
+@@ -88,7 +88,7 @@
+ a.equal(mode,'admission-active');a.ok(Number.isSafeInteger(i)&&i>=0&&!!site);a.ok([900,1800].includes(seconds));a.equal(panel,"observation-pause-holdout");const recessArm=process.argv[10];a.equal(recessArm,'physical');const thermalArm=process.argv[11];a.ok(['active','withheld'].includes(thermalArm));const activation=process.argv[6];a.equal(activation,'shadow');const capacityArm=process.argv[8];a.equal(capacityArm,'active');const preparedArm=process.argv[9];a.equal(preparedArm,'shadow');
+ const g=createOzarkWorldGeometry(),s=createOzarkState(g,{communicationSeed:site.communication});
+ // Register two newly frozen static-only social holdout seeds; all ecology digest and integrity guards below unchanged.
+-a.ok([74247,74248,74249,74250,74251,74252,74253,74254,74255,74256,74257,74258,74261,74262,74263,74264,74265,74266,74267,74268,74269,74270].includes(site.ecologySeed));
++a.ok([74247,74248,74249,74250,74251,74252,74253,74254,74255,74256,74257,74258,74261,74262,74263,74264,74265,74266,74267,74268,74269,74270,74273,74274].includes(site.ecologySeed));
+ const mosaicArm=process.argv[20]??'ordinary';a.ok(['ordinary','mosaic'].includes(mosaicArm));const eco=createOzarkEcology(g,site.ecologySeed,0,{finiteAquatic:true,resourceMosaic:mosaicArm==='mosaic'}),digest=createHash('sha256').update(JSON.stringify(eco)).digest('hex');a.equal(digest,site.ecologyDigest);validateOzarkEcology(eco,g,{seed:site.ecologySeed,elapsed:0,finiteAquatic:true});a.equal(createHash('sha256').update(JSON.stringify(eco)).digest('hex'),digest);s.environment.ecology=eco;const phenotypeArm=process.argv[16];a.ok(['ordinary','appearance','physical','physical-rich'].includes(phenotypeArm));if(phenotypeArm!=='ordinary')enableResearchFruitPhenotypes(eco,phenotypeArm);a.equal(createHash('sha256').update(JSON.stringify(eco)).digest('hex'),digest);
+ enableResearchRecesses(s.environment,g,recessArm);
+ const recessFrames=[],recessVisibility=new Map(),transitionModels=new Map(),transitionPrevious=new Map(),recessTransitions=[],recessForecasts=[];

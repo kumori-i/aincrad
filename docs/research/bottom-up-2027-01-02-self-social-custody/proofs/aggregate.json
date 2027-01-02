@@ -1,0 +1,1708 @@
+{
+  "earlier": {
+    "seeds": [
+      74270
+    ],
+    "verified": {
+      "n": 46,
+      "baseBrierSum": 62.088617136072344,
+      "relationBrierSum": 18.355521377303926,
+      "relativeReduction": 0.7043657561727251,
+      "supported": 33,
+      "correct": 33,
+      "supportedBeforeOwn": 26,
+      "supportedNewCue": 14,
+      "correctNewCue": 14
+    },
+    "supported": {
+      "n": 33,
+      "baseBrierSum": 45.61253312062506,
+      "relationBrierSum": 1.8794373618566425,
+      "relativeReduction": 0.9587955933759179,
+      "supported": 33,
+      "correct": 33,
+      "supportedBeforeOwn": 26,
+      "supportedNewCue": 14,
+      "correctNewCue": 14
+    },
+    "firstDistinct": {
+      "n": 32,
+      "baseBrierSum": 44.33378983351393,
+      "relationBrierSum": 1.8586761161819019,
+      "relativeReduction": 0.9580754065203592,
+      "supported": 32,
+      "correct": 32,
+      "supportedBeforeOwn": 25,
+      "supportedNewCue": 14,
+      "correctNewCue": 14
+    },
+    "beforeOwn": {
+      "n": 26,
+      "baseBrierSum": 35.64582777867492,
+      "relationBrierSum": 1.6034409100160347,
+      "relativeReduction": 0.9550174309326801,
+      "supported": 26,
+      "correct": 26,
+      "supportedBeforeOwn": 26,
+      "supportedNewCue": 9,
+      "correctNewCue": 9
+    },
+    "newCue": {
+      "n": 14,
+      "baseBrierSum": 18.689960143721912,
+      "relationBrierSum": 0.8625459605329735,
+      "relativeReduction": 0.9538497699352929,
+      "supported": 14,
+      "correct": 14,
+      "supportedBeforeOwn": 9,
+      "supportedNewCue": 14,
+      "correctNewCue": 14
+    },
+    "both": {
+      "n": 9,
+      "baseBrierSum": 11.510388807562176,
+      "relationBrierSum": 0.631734693877551,
+      "relativeReduction": 0.9451161290518258,
+      "supported": 9,
+      "correct": 9,
+      "supportedBeforeOwn": 9,
+      "supportedNewCue": 9,
+      "correctNewCue": 9
+    },
+    "byRelation": {
+      "scene-body": {
+        "n": 10,
+        "baseBrierSum": 15.092436652712587,
+        "relationBrierSum": 0.7020833333333333,
+        "relativeReduction": 0.9534811144489949,
+        "supported": 10,
+        "correct": 10,
+        "supportedBeforeOwn": 7,
+        "supportedNewCue": 4,
+        "correctNewCue": 4
+      },
+      "body-scene": {
+        "n": 23,
+        "baseBrierSum": 30.520096467912474,
+        "relationBrierSum": 1.177354028523309,
+        "relativeReduction": 0.9614236465549469,
+        "supported": 23,
+        "correct": 23,
+        "supportedBeforeOwn": 19,
+        "supportedNewCue": 10,
+        "correctNewCue": 10
+      }
+    },
+    "cases": [
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:836",
+        "at": 104.0,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:838",
+        "at": 155.0,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:842",
+        "at": 192.5,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:843",
+        "at": 282.5,
+        "kind": "body-scene",
+        "distinct": 7,
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:852",
+        "at": 775.25,
+        "kind": "body-scene",
+        "distinct": 8,
+        "probabilities": [
+          0.8181818181818182,
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:876",
+        "at": 834.5,
+        "kind": "body-scene",
+        "distinct": 9,
+        "probabilities": [
+          0.8333333333333334,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:873",
+        "at": 851.75,
+        "kind": "body-scene",
+        "distinct": 9,
+        "probabilities": [
+          0.8333333333333334,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:888",
+        "at": 1223.75,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:892",
+        "at": 1256.0,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:893",
+        "at": 1292.75,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:894",
+        "at": 1301.0,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:847",
+        "at": 1338.75,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:846",
+        "at": 1341.5,
+        "kind": "scene-body",
+        "distinct": 7,
+        "probabilities": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "actual": 1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:862",
+        "at": 1363.5,
+        "kind": "scene-body",
+        "distinct": 7,
+        "probabilities": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "actual": 1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:862",
+        "at": 1365.25,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:888",
+        "at": 1367.75,
+        "kind": "scene-body",
+        "distinct": 7,
+        "probabilities": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:841",
+        "at": 1682.25,
+        "kind": "body-scene",
+        "distinct": 15,
+        "probabilities": [
+          0.8888888888888888,
+          0.05555555555555555,
+          0.05555555555555555
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:893",
+        "at": 1685.0,
+        "kind": "scene-body",
+        "distinct": 12,
+        "probabilities": [
+          0.06666666666666667,
+          0.06666666666666667,
+          0.8666666666666667
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:873",
+        "at": 1687.5,
+        "kind": "scene-body",
+        "distinct": 12,
+        "probabilities": [
+          0.06666666666666667,
+          0.06666666666666667,
+          0.8666666666666667
+        ],
+        "actual": 1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:845",
+        "at": 281.0,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:851",
+        "at": 788.25,
+        "kind": "body-scene",
+        "distinct": 6,
+        "probabilities": [
+          0.7777777777777778,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:887",
+        "at": 1216.25,
+        "kind": "body-scene",
+        "distinct": 8,
+        "probabilities": [
+          0.8181818181818182,
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:897",
+        "at": 1412.5,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:897",
+        "at": 1415.0,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:898",
+        "at": 1416.75,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:898",
+        "at": 1430.5,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:898",
+        "at": 1435.5,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:902",
+        "at": 1568.25,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:902",
+        "at": 1576.5,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:901",
+        "at": 1614.25,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:901",
+        "at": 1616.75,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:905",
+        "at": 1635.75,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:905",
+        "at": 1641.25,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      }
+    ]
+  },
+  "fresh": {
+    "seeds": [
+      74273,
+      74274
+    ],
+    "verified": {
+      "n": 24,
+      "baseBrierSum": 32.23880500264002,
+      "relationBrierSum": 21.724191185243953,
+      "relativeReduction": 0.326147753197894,
+      "supported": 9,
+      "correct": 9,
+      "supportedBeforeOwn": 5,
+      "supportedNewCue": 2,
+      "correctNewCue": 2
+    },
+    "supported": {
+      "n": 9,
+      "baseBrierSum": 11.620252517320482,
+      "relationBrierSum": 1.1056386999244143,
+      "relativeReduction": 0.9048524377352031,
+      "supported": 9,
+      "correct": 9,
+      "supportedBeforeOwn": 5,
+      "supportedNewCue": 2,
+      "correctNewCue": 2
+    },
+    "firstDistinct": {
+      "n": 9,
+      "baseBrierSum": 11.620252517320482,
+      "relationBrierSum": 1.1056386999244143,
+      "relativeReduction": 0.9048524377352031,
+      "supported": 9,
+      "correct": 9,
+      "supportedBeforeOwn": 5,
+      "supportedNewCue": 2,
+      "correctNewCue": 2
+    },
+    "beforeOwn": {
+      "n": 5,
+      "baseBrierSum": 6.156191094242446,
+      "relationBrierSum": 0.62,
+      "relativeReduction": 0.8992883764475972,
+      "supported": 5,
+      "correct": 5,
+      "supportedBeforeOwn": 5,
+      "supportedNewCue": 0,
+      "correctNewCue": 0
+    },
+    "newCue": {
+      "n": 2,
+      "baseBrierSum": 2.8957165944058274,
+      "relationBrierSum": 0.1965230536659108,
+      "relativeReduction": 0.9321331880179263,
+      "supported": 2,
+      "correct": 2,
+      "supportedBeforeOwn": 0,
+      "supportedNewCue": 2,
+      "correctNewCue": 2
+    },
+    "both": {
+      "n": 0
+    },
+    "byRelation": {
+      "scene-body": {
+        "n": 0
+      },
+      "body-scene": {
+        "n": 9,
+        "baseBrierSum": 11.620252517320482,
+        "relationBrierSum": 1.1056386999244143,
+        "relativeReduction": 0.9048524377352031,
+        "supported": 9,
+        "correct": 9,
+        "supportedBeforeOwn": 5,
+        "supportedNewCue": 2,
+        "correctNewCue": 2
+      }
+    },
+    "cases": [
+      {
+        "seed": 74273,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:850",
+        "at": 102.5,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74273,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:861",
+        "at": 288.5,
+        "kind": "body-scene",
+        "distinct": 7,
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74273,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:862",
+        "at": 347.5,
+        "kind": "body-scene",
+        "distinct": 7,
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:845",
+        "at": 162.5,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:850",
+        "at": 324.5,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:839",
+        "at": 117.75,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:841",
+        "at": 150.75,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:840",
+        "at": 160.25,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:847",
+        "at": 387.0,
+        "kind": "body-scene",
+        "distinct": 6,
+        "probabilities": [
+          0.7777777777777778,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      }
+    ]
+  },
+  "all": {
+    "seeds": [
+      74270,
+      74273,
+      74274
+    ],
+    "verified": {
+      "n": 70,
+      "baseBrierSum": 94.32742213871236,
+      "relationBrierSum": 40.079712562547876,
+      "relativeReduction": 0.5751000965169067,
+      "supported": 42,
+      "correct": 42,
+      "supportedBeforeOwn": 31,
+      "supportedNewCue": 16,
+      "correctNewCue": 16
+    },
+    "supported": {
+      "n": 42,
+      "baseBrierSum": 57.23278563794554,
+      "relationBrierSum": 2.9850760617810566,
+      "relativeReduction": 0.9478432505336252,
+      "supported": 42,
+      "correct": 42,
+      "supportedBeforeOwn": 31,
+      "supportedNewCue": 16,
+      "correctNewCue": 16
+    },
+    "firstDistinct": {
+      "n": 41,
+      "baseBrierSum": 55.95404235083441,
+      "relationBrierSum": 2.964314816106316,
+      "relativeReduction": 0.9470223295482402,
+      "supported": 41,
+      "correct": 41,
+      "supportedBeforeOwn": 30,
+      "supportedNewCue": 16,
+      "correctNewCue": 16
+    },
+    "beforeOwn": {
+      "n": 31,
+      "baseBrierSum": 41.802018872917365,
+      "relationBrierSum": 2.2234409100160346,
+      "relativeReduction": 0.9468102027135211,
+      "supported": 31,
+      "correct": 31,
+      "supportedBeforeOwn": 31,
+      "supportedNewCue": 9,
+      "correctNewCue": 9
+    },
+    "newCue": {
+      "n": 16,
+      "baseBrierSum": 21.585676738127738,
+      "relationBrierSum": 1.0590690141988843,
+      "relativeReduction": 0.9509364924228573,
+      "supported": 16,
+      "correct": 16,
+      "supportedBeforeOwn": 9,
+      "supportedNewCue": 16,
+      "correctNewCue": 16
+    },
+    "both": {
+      "n": 9,
+      "baseBrierSum": 11.510388807562176,
+      "relationBrierSum": 0.631734693877551,
+      "relativeReduction": 0.9451161290518258,
+      "supported": 9,
+      "correct": 9,
+      "supportedBeforeOwn": 9,
+      "supportedNewCue": 9,
+      "correctNewCue": 9
+    },
+    "byRelation": {
+      "scene-body": {
+        "n": 10,
+        "baseBrierSum": 15.092436652712587,
+        "relationBrierSum": 0.7020833333333333,
+        "relativeReduction": 0.9534811144489949,
+        "supported": 10,
+        "correct": 10,
+        "supportedBeforeOwn": 7,
+        "supportedNewCue": 4,
+        "correctNewCue": 4
+      },
+      "body-scene": {
+        "n": 32,
+        "baseBrierSum": 42.140348985232954,
+        "relationBrierSum": 2.282992728447723,
+        "relativeReduction": 0.9458240668759591,
+        "supported": 32,
+        "correct": 32,
+        "supportedBeforeOwn": 24,
+        "supportedNewCue": 12,
+        "correctNewCue": 12
+      }
+    },
+    "cases": [
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:836",
+        "at": 104.0,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:838",
+        "at": 155.0,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:842",
+        "at": 192.5,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:843",
+        "at": 282.5,
+        "kind": "body-scene",
+        "distinct": 7,
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:852",
+        "at": 775.25,
+        "kind": "body-scene",
+        "distinct": 8,
+        "probabilities": [
+          0.8181818181818182,
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:876",
+        "at": 834.5,
+        "kind": "body-scene",
+        "distinct": 9,
+        "probabilities": [
+          0.8333333333333334,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:873",
+        "at": 851.75,
+        "kind": "body-scene",
+        "distinct": 9,
+        "probabilities": [
+          0.8333333333333334,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:888",
+        "at": 1223.75,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:892",
+        "at": 1256.0,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:893",
+        "at": 1292.75,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:894",
+        "at": 1301.0,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:847",
+        "at": 1338.75,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:846",
+        "at": 1341.5,
+        "kind": "scene-body",
+        "distinct": 7,
+        "probabilities": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "actual": 1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:862",
+        "at": 1363.5,
+        "kind": "scene-body",
+        "distinct": 7,
+        "probabilities": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "actual": 1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:862",
+        "at": 1365.25,
+        "kind": "body-scene",
+        "distinct": 11,
+        "probabilities": [
+          0.8571428571428571,
+          0.07142857142857142,
+          0.07142857142857142
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:888",
+        "at": 1367.75,
+        "kind": "scene-body",
+        "distinct": 7,
+        "probabilities": [
+          0.1,
+          0.1,
+          0.8
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:841",
+        "at": 1682.25,
+        "kind": "body-scene",
+        "distinct": 15,
+        "probabilities": [
+          0.8888888888888888,
+          0.05555555555555555,
+          0.05555555555555555
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:893",
+        "at": 1685.0,
+        "kind": "scene-body",
+        "distinct": 12,
+        "probabilities": [
+          0.06666666666666667,
+          0.06666666666666667,
+          0.8666666666666667
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": true
+      },
+      {
+        "seed": 74270,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:873",
+        "at": 1687.5,
+        "kind": "scene-body",
+        "distinct": 12,
+        "probabilities": [
+          0.06666666666666667,
+          0.06666666666666667,
+          0.8666666666666667
+        ],
+        "actual": 1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:845",
+        "at": 281.0,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:851",
+        "at": 788.25,
+        "kind": "body-scene",
+        "distinct": 6,
+        "probabilities": [
+          0.7777777777777778,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:887",
+        "at": 1216.25,
+        "kind": "body-scene",
+        "distinct": 8,
+        "probabilities": [
+          0.8181818181818182,
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:897",
+        "at": 1412.5,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:897",
+        "at": 1415.0,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:898",
+        "at": 1416.75,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:898",
+        "at": 1430.5,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:898",
+        "at": 1435.5,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:902",
+        "at": 1568.25,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:902",
+        "at": 1576.5,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:901",
+        "at": 1614.25,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:901",
+        "at": 1616.75,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:905",
+        "at": 1635.75,
+        "kind": "body-scene",
+        "distinct": 14,
+        "probabilities": [
+          0.8823529411764706,
+          0.058823529411764705,
+          0.058823529411764705
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74270,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:905",
+        "at": 1641.25,
+        "kind": "scene-body",
+        "distinct": 5,
+        "probabilities": [
+          0.125,
+          0.125,
+          0.75
+        ],
+        "actual": 1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74273,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:850",
+        "at": 102.5,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74273,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:861",
+        "at": 288.5,
+        "kind": "body-scene",
+        "distinct": 7,
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74273,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:862",
+        "at": 347.5,
+        "kind": "body-scene",
+        "distinct": 7,
+        "probabilities": [
+          0.8,
+          0.1,
+          0.1
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:845",
+        "at": 162.5,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "aster",
+        "peer": "mira",
+        "target": "object:850",
+        "at": 324.5,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:839",
+        "at": 117.75,
+        "kind": "body-scene",
+        "distinct": 3,
+        "probabilities": [
+          0.6666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "actual": -1,
+        "beforeOwn": true,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:841",
+        "at": 150.75,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:840",
+        "at": 160.25,
+        "kind": "body-scene",
+        "distinct": 4,
+        "probabilities": [
+          0.7142857142857143,
+          0.14285714285714285,
+          0.14285714285714285
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": false
+      },
+      {
+        "seed": 74274,
+        "actor": "mira",
+        "peer": "aster",
+        "target": "object:847",
+        "at": 387.0,
+        "kind": "body-scene",
+        "distinct": 6,
+        "probabilities": [
+          0.7777777777777778,
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "actual": -1,
+        "beforeOwn": false,
+        "newCue": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+import a from 'node:assert/strict';
+import {createCarriedPresentation as create} from './carried-presentation.mjs';
+const p=create(),a0={id:'a',epoch:0,scene:'v',position:{x:0,y:0}},b0={id:'b',epoch:0,scene:'v',position:{x:20,y:0}},look={shape:'round',color:'red',texture:'smooth'},m=(i,by)=>({id:'object:'+i,kind:'material',heldBy:by,scene:'v',massGrams:20}),describe=(id)=>({id,appearance:look});p.update({actors:[a0,b0],materials:[m(1,'a'),m(2,'a'),m(3,'a'),m(4,'b')],describe});
+const self=p.observeSelf({observer:a0,awake:true,range:100,canSee:()=>true}),peer=p.observe({observer:b0,peer:a0,awake:true,peerAwake:true,range:100,canSee:()=>true});a.deepEqual(self,peer);a.deepEqual(self.map(x=>x.body.id),['object:1','object:2']);a.equal(self.some(x=>x.body?.id==='object:3'),false);a.equal(self.some(x=>x.body?.id==='object:4'),false);
+a.equal(p.observeSelf({observer:{...a0},awake:true,range:100,canSee:()=>true}),null);
+a.equal(p.observeSelf({observer:a0,awake:false,range:100,canSee:()=>true}),null);
+a.equal(p.observeSelf({observer:a0,awake:true,range:100,canSee:()=>false})[0].visibility,'unknown');
+a.equal(p.observeSelf({observer:a0,awake:true,range:5,canSee:()=>true})[0].visibility,'unknown');
+p.update({actors:[a0,b0],materials:[m(2,'a'),m(3,'a'),m(4,'b')],describe});
+a.deepEqual(p.observeSelf({observer:a0,awake:true,range:100,canSee:()=>true}).map(x=>x.body.id),['object:3','object:2']);
+a.equal(p.observe({observer:a0,peer:a0,awake:true,peerAwake:true,range:100,canSee:()=>true}),null);
+console.log('10 own/peer physical presentation equality, slot capacity, visibility, scope and no self-peer leak checks passed');
