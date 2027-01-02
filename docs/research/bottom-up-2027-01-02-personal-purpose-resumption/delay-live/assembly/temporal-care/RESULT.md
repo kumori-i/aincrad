@@ -48,3 +48,8 @@ and frozen/final guard audit. No main/default/save/production change.
 Next: freeze independent native habitat starts and replicate a real
 eligible care option; evaluate long-run bodily/effort outcomes and do
 not expand wait duration or suppress urgent care solely from this case.
+
+Independent holdout preparation is complete in fresh/: two static
+starts74281/74282, selected by the pre-existing diversity/density
+criterion with all prior starts excluded. Exact source reconstructed.
+No fresh native runs or outcome claims yet.

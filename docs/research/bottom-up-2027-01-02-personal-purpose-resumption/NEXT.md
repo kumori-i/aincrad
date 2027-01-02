@@ -59,3 +59,16 @@ timing deferral merely because final water/energy were slightly better
 in this one matched trajectory. Consolidate learned state into shared
 developmental assembly and general body port interfaces rather than
 adding one-off behaviors.
+
+**Ready next cycle:** independent static seeds74281 and74282, frozen
+exactly in `delay-live/assembly/temporal-care/fresh/`. No outcome
+inspected; cabinet of prior start positions excluded. Use the archive's
+reproduce.sh for index0 and index1 shadow 1800s concurrently. If
+`NATURAL-TEMPORAL-CARE` appears, matched active and withheld same site
+and horizon; compare withheld whole earlier fields vs shadow and exact
+before-choice streams, paid physical results and full bodily trajectory.
+The prior calibration has one actual causal five-second wait;
+do not infer survival/independent generalization until this holds up.
+No runs underway at end of this cycle. The static source and panel are
+durable on the verified research branch, reconstructed in a clean lab
+before publication.

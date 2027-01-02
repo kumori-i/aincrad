@@ -1592,3 +1592,8 @@ world trajectories differed, no generalized survival/efficiency claim.
 88 modules,156 capabilities,5 ports; full package regression passed.
 Research only, no main/default/save/production change. Next independent
 fresh native replication of actual nonurgent timing-guided judgment.
+Independent temporal-care holdout prepared: static seeds74281/74282
+(14/12 visible plants union), exclusions and exact source frozen in
+personal-purpose-resumption/delay-live/assembly/temporal-care/fresh/.
+No fresh outcomes yet. Next run both ordinary 1800s shadows, matched
+active/withheld only for actual eligible optional gate.
