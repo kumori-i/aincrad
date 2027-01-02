@@ -1001,3 +1001,17 @@ frontier diagnosis:13/15 safe uncertainty opportunities with existing
 bounded native exploration at calibration, no viable other known or
 local supported source. First495.7s; separate prospective investigation
 comparison underway, no causal survey inference yet.
+
+### Jan2 03:45 UTC: early bounded exploration choice, verified null
+Three matched900s native lives, one actual survey alternative at495.7s
+when no other local supported source or same-goal motor was available.
+Firsthand observed frontier17 unknown cells, estimated16s round trip.
+Active chose that existing frontier, but paid1s and blocked at route
+index0, zero movement; both continuation controls exact112 native
+fields vs independent shadow.334 causal/physical checks, 16 prior
+streams identical. No new menu-visible identity, acquisition or
+nourishment, identical final body outcome. No source skill penalty or
+new genome default. Survey null plus the fresh swim null point to
+**contextual local motor and route segment feasibility**, not just
+changing destination or increasing curiosity. Frozen next protocol at
+material-opportunity/goal-access/native-adaptive-pursuit/NEXT-PROTOCOL.md.

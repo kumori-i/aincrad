@@ -1,8 +1,8 @@
 # Private goal-access judgment, native validation
 
 **Verified outcome:** one evidence-guided alternative motor decision
-restored Aster’s access to a remembered source and resolved his energy
-depletion in a full matched calibration. An independent fresh causal
+restored Aster’s access to a remembered source and prevented later
+sampled energy depletion in a full matched calibration. An independent fresh causal
 holdout reproduced the eligibility and alternate action but not
 nourishment improvement; both routes blocked there. The optional
 portable capability is assembled in the same shared genome and
@@ -185,3 +185,22 @@ The independently frozen observer-only substitute/frontier study found
 zero supported local substitute in calibration. See inquiry-options
 proof and separate prospective survey protocol; these are not evidence
 of a food benefit until separately controlled.
+
+## Separate early survey experiment: verified null
+
+All three900s bounded investigation arms completed with exact112-field
+rank/memory controls against original observer-only life and16 exact
+pre-choice streams,334 causal assertions. The first uncertainty at
+495.7s offered a real native bounded survey; the active arm selected it
+rather than repeat the old route, but spent one actually funded second
+and blocked at the first waypoint with zero movement, exactly as both
+controls. No new visible identity, acquisition, nourishment or body
+benefit through the horizon. Distant endpoint alternatives alone are
+insufficient if the current local approach is physically inaccessible.
+The separate survey is recorded separately, not scored as a failure of
+the known original source/skill. See `inquiry-options/prospective-survey/RESULT.md`.
+The core access module remains opt-in only. Next research on contextual
+motor/initial segment feasibility and adaptive choice after an alternate
+also fails is frozen in `NEXT-PROTOCOL.md`; no task labels or veto
+loosening. The project has one full causal nourishment recovery,
+one fresh causal nourishment null, and one separate early survey null.
