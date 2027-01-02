@@ -1,0 +1,482 @@
+{
+  "checks": 24,
+  "rules": {
+    "window": 3,
+    "maxGapSeconds": 60,
+    "minClosure": 0
+  },
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74248,
+      "arm": "cohort-appearance",
+      "actors": [
+        {
+          "actor": "aster",
+          "considered": 24,
+          "windows": [
+            {
+              "actor": "aster",
+              "source": "object:586",
+              "technique": "technique:aster:185",
+              "lastSeen": {
+                "t": 44647,
+                "at": 744.1166666663186,
+                "position": {
+                  "x": -1889.8355978113368,
+                  "y": 273.3444206431001
+                },
+                "count": 12
+              },
+              "at": 836.8166666662343,
+              "energy": "waning",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": 0,
+              "paid": 2.9999999999972715,
+              "events": [
+                581,
+                583,
+                585
+              ],
+              "index": 5,
+              "following": [
+                {
+                  "event": 587,
+                  "at": 837.4833333329003,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.6901826919394
+                },
+                {
+                  "event": 589,
+                  "at": 839.1499999995655,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.6901826919394
+                },
+                {
+                  "event": 591,
+                  "at": 840.8166666662306,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.6901826919394
+                }
+              ],
+              "laterNetClosure": 0,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            },
+            {
+              "actor": "aster",
+              "source": "object:586",
+              "technique": "technique:aster:185",
+              "lastSeen": {
+                "t": 44647,
+                "at": 744.1166666663186,
+                "position": {
+                  "x": -1889.8355978113368,
+                  "y": 273.3444206431001
+                },
+                "count": 12
+              },
+              "at": 977.0333333327734,
+              "energy": "low",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": 0,
+              "paid": 2.9999999999972715,
+              "events": [
+                636,
+                638,
+                640
+              ],
+              "index": 19,
+              "following": [
+                {
+                  "event": 642,
+                  "at": 977.6999999994395,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.5432671022581
+                },
+                {
+                  "event": 646,
+                  "at": 979.3666666661046,
+                  "code": "ACTION_TIMEOUT",
+                  "distance": 672.9749365218273
+                },
+                {
+                  "event": 649,
+                  "at": 992.0499999994264,
+                  "code": "ACTION_TIMEOUT",
+                  "distance": 672.9749348464993
+                }
+              ],
+              "laterNetClosure": 2.5683322557588326,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            },
+            {
+              "actor": "aster",
+              "source": "object:586",
+              "technique": "technique:aster:185",
+              "lastSeen": {
+                "t": 44647,
+                "at": 744.1166666663186,
+                "position": {
+                  "x": -1889.8355978113368,
+                  "y": 273.3444206431001
+                },
+                "count": 12
+              },
+              "at": 1012.3999999994079,
+              "energy": "low",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": 0,
+              "paid": 2.9999999999972715,
+              "events": [
+                655,
+                657,
+                659
+              ],
+              "index": 27,
+              "following": [
+                {
+                  "event": 661,
+                  "at": 1013.066666666074,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.4129389233212
+                },
+                {
+                  "event": 663,
+                  "at": 1014.7333333327391,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.4129389233212
+                },
+                {
+                  "event": 665,
+                  "at": 1016.3999999994043,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 675.4129389233212
+                }
+              ],
+              "laterNetClosure": 0,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "considered": 71,
+          "windows": [
+            {
+              "actor": "mira",
+              "source": "object:586",
+              "technique": "technique:mira:119",
+              "lastSeen": {
+                "t": 58208,
+                "at": 970.1333333327797,
+                "position": {
+                  "x": -1889.8355978113368,
+                  "y": 273.3444206431001
+                },
+                "count": 11
+              },
+              "at": 1111.633333332651,
+              "energy": "low",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": -40.95014724807879,
+              "paid": 25.683333333309974,
+              "events": [
+                671,
+                673,
+                675
+              ],
+              "index": 20,
+              "following": [
+                {
+                  "event": 677,
+                  "at": 1112.2999999993172,
+                  "code": "ACTION_TIMEOUT",
+                  "distance": 2270.650213755075
+                },
+                {
+                  "event": 684,
+                  "at": 1126.316666665971,
+                  "code": "ACTION_TIMEOUT",
+                  "distance": 2270.2098102950054
+                }
+              ],
+              "laterNetClosure": 111.12294536374748,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": false
+            },
+            {
+              "actor": "mira",
+              "source": "object:586",
+              "technique": "technique:mira:119",
+              "lastSeen": {
+                "t": 58208,
+                "at": 970.1333333327797,
+                "position": {
+                  "x": -1889.8355978113368,
+                  "y": 273.3444206431001
+                },
+                "count": 11
+              },
+              "at": 1367.8999999990847,
+              "energy": "low",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": -66.22336125603579,
+              "paid": 2.9999999999972715,
+              "events": [
+                756,
+                758,
+                760
+              ],
+              "index": 31,
+              "following": [
+                {
+                  "event": 762,
+                  "at": 1368.5666666657507,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 3695.125120711837
+                },
+                {
+                  "event": 764,
+                  "at": 1370.233333332416,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 3695.125120711837
+                },
+                {
+                  "event": 766,
+                  "at": 1371.899999999081,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 3695.1342093236362
+                }
+              ],
+              "laterNetClosure": -0.00908861179914311,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            },
+            {
+              "actor": "mira",
+              "source": "object:586",
+              "technique": "technique:mira:119",
+              "lastSeen": {
+                "t": 58208,
+                "at": 970.1333333327797,
+                "position": {
+                  "x": -1889.8355978113368,
+                  "y": 273.3444206431001
+                },
+                "count": 11
+              },
+              "at": 1444.7499999990148,
+              "energy": "low",
+              "need": "food",
+              "overall": "uncomfortable",
+              "netClosure": -80.95269004282727,
+              "paid": 14.016666666653919,
+              "events": [
+                814,
+                816,
+                818
+              ],
+              "index": 47,
+              "following": [
+                {
+                  "event": 820,
+                  "at": 1445.4166666656809,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 3695.5967981349386
+                },
+                {
+                  "event": 823,
+                  "at": 1447.083333332346,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 3695.5967981349386
+                },
+                {
+                  "event": 825,
+                  "at": 1448.7499999990112,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 3695.5967981349386
+                }
+              ],
+              "laterNetClosure": -0.03320069873279863,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74248,
+      "arm": "cohort-physical",
+      "actors": [
+        {
+          "actor": "aster",
+          "considered": 11,
+          "windows": [
+            {
+              "actor": "aster",
+              "source": "object:721",
+              "technique": "technique:aster:111",
+              "lastSeen": {
+                "t": 24059,
+                "at": 400.9833333332973,
+                "position": {
+                  "x": -1919.9142456261588,
+                  "y": 237.37575640573533
+                },
+                "count": 1
+              },
+              "at": 419.7833333332802,
+              "energy": "waning",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": 0,
+              "paid": 2.9999999999972715,
+              "events": [
+                335,
+                337,
+                340
+              ],
+              "index": 3,
+              "following": [
+                {
+                  "event": 342,
+                  "at": 420.4499999999463,
+                  "code": "ACTION_TIMEOUT",
+                  "distance": 679.7067155845532
+                },
+                {
+                  "event": 345,
+                  "at": 433.13333333326807,
+                  "code": "ACTION_TIMEOUT",
+                  "distance": 679.7067171519009
+                },
+                {
+                  "event": 347,
+                  "at": 445.81666666658987,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.3320096427956
+                }
+              ],
+              "laterNetClosure": -0.049465599768268476,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            },
+            {
+              "actor": "aster",
+              "source": "object:721",
+              "technique": "technique:aster:111",
+              "lastSeen": {
+                "t": 24059,
+                "at": 400.9833333332973,
+                "position": {
+                  "x": -1919.9142456261588,
+                  "y": 237.37575640573533
+                },
+                "count": 1
+              },
+              "at": 446.81666666658896,
+              "energy": "waning",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": -0.049465599768268476,
+              "paid": 25.033333333310566,
+              "events": [
+                342,
+                345,
+                347
+              ],
+              "index": 6,
+              "following": [
+                {
+                  "event": 349,
+                  "at": 447.483333333255,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.2628670018576
+                },
+                {
+                  "event": 351,
+                  "at": 449.14999999992017,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.2628670018576
+                },
+                {
+                  "event": 354,
+                  "at": 450.8166666665853,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.2628670018576
+                }
+              ],
+              "laterNetClosure": 0.06914264093802558,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            },
+            {
+              "actor": "aster",
+              "source": "object:721",
+              "technique": "technique:aster:111",
+              "lastSeen": {
+                "t": 24059,
+                "at": 400.9833333332973,
+                "position": {
+                  "x": -1919.9142456261588,
+                  "y": 237.37575640573533
+                },
+                "count": 1
+              },
+              "at": 453.48333333324956,
+              "energy": "waning",
+              "need": "food",
+              "overall": "settled",
+              "netClosure": 0,
+              "paid": 2.9999999999972715,
+              "events": [
+                351,
+                354,
+                356
+              ],
+              "index": 10,
+              "following": [
+                {
+                  "event": 359,
+                  "at": 454.1499999999156,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.2628670018576
+                },
+                {
+                  "event": 361,
+                  "at": 455.8166666665808,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.2628670018576
+                },
+                {
+                  "event": 364,
+                  "at": 457.4833333332459,
+                  "code": "ROUTE_BLOCKED",
+                  "distance": 682.2628670018576
+                }
+              ],
+              "laterNetClosure": 0,
+              "laterWaypointArrival": false,
+              "laterThreeAvailable": true
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "considered": 2,
+          "windows": []
+        }
+      ]
+    }
+  ]
+}

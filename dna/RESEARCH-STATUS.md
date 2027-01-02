@@ -912,3 +912,45 @@ actual matched controls; production/default unchanged.
 Full genome regression passed with 82 modules, including 100 new
 categorical expert safeguards and earlier bounded held recognition
 proofs. Main unchanged.
+
+### Jan2 02:33 UTC: environmental novelty, unchanged genome
+Research-only natural plant-fixed fruit phenotypes, four pre-frozen
+1800s site pairs, increase individually held appearances 25→32,
+actually tried24→29, sustained own bodily evidence appearances14→21
+(six of eight individuals improved), in 48,729 independent audit
+assertions. Paid successful samples440→438, no general efficiency
+claim. At74250 both agents independently pulled/sampled tissue and
+learned hunger/energy relief, each with eight later complete purposeful
+relief chains on another material identity after an earlier relief;
+same carcass, not hunting or a causal choice intervention. Neither
+ordinary control had a verified tissue-relief chain. Important negative:
+Aster at74247 was depleted for60 ten-second sample readings vs0 in
+ordinary; aggregate depleted49→91. More environmental complexity is
+useful to test generalization but not sufficient for robust judgment.
+No qualifying social or differential-need choice in these eight arms;
+no gates loosened. Coarse visual-cue collision groups0→5, exact extra
+visible source detail did not improve strict prior-two-source prediction.
+Disabled same full live run all110 fields exact (119 assertions),
+separate cohort disabled180s prefix28 timed fields (92 checks).
+Genome remains82 modules/111 capabilities; no default/main changes.
+See the material-opportunity research subdirectory for reproducible
+sources, full compact evidence, nulls, and comparisons.
+
+### Jan2 02:45 UTC: repeated within-parent morphology and access confidence
+Completed14 full 1800s native site-arms,28 individual histories. In
+within-parent morphology only cohort at two fixed seeds, four individuals
+held12→29 distinct cues, tried11→26, learned sustained bodily feedback
+7→22 cues (all4 improved), same nutrition/individual genome. Depleted
+readings49→25 and urgent9→0, but purposeful distinct-object verified
+relief repetition84→63 and water absorption lower. Physical cohort
+7→19 learned cues but depleted49→88, urgent9→42. No qualifying social
+or differential-need choices. All native strict conservation and 90,426
+physical/learning audit checks passed incl7752 serial/water checks.
+Full unchanged82-module suite exit0. Aster at74247 in both same-seed
+water-changing arms retained7 prior successes/0 failures of source
+pull→sample skill yet paid463.13s across46 unsuccessful approaches while
+depleted, no sample. Access-uncertainty shadow flagged before crisis;
+three independent seed pairs also had some later recoverable movement,
+so no hard veto. Next implement/test **separate private goal-access
+confidence** and reversible need-preserving reassessment, not technique
+penalty. See material-opportunity/goal-access/NEXT-PROTOCOL.md.

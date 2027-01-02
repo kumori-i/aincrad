@@ -1,0 +1,80 @@
+{
+  "presets": [
+    {
+      "seed": 74247,
+      "band": "rich-visible-phenotype-families",
+      "low": 0.75,
+      "high": 1
+    },
+    {
+      "seed": 74248,
+      "band": "moderate-visible-phenotype-families",
+      "low": 0.35,
+      "high": 0.75
+    },
+    {
+      "seed": 74249,
+      "band": "rich-visible-phenotype-families",
+      "low": 0.75,
+      "high": 1
+    },
+    {
+      "seed": 74250,
+      "band": "moderate-visible-phenotype-families",
+      "low": 0.35,
+      "high": 0.75
+    }
+  ],
+  "excludedStarts": 192,
+  "summaries": [
+    {
+      "seed": 74247,
+      "band": "rich-visible-phenotype-families",
+      "candidates": 468,
+      "lowPlantCount": 6,
+      "highPlantCount": 8,
+      "densityQualified": 232,
+      "diversityQualified": 0,
+      "minimumVisibleFruitFamilies": 3,
+      "minimumNearFruitFamilies": 2,
+      "selected": null
+    },
+    {
+      "seed": 74248,
+      "band": "moderate-visible-phenotype-families",
+      "candidates": 680,
+      "lowPlantCount": 6,
+      "highPlantCount": 6,
+      "densityQualified": 436,
+      "diversityQualified": 0,
+      "minimumVisibleFruitFamilies": 3,
+      "minimumNearFruitFamilies": 2,
+      "selected": null
+    },
+    {
+      "seed": 74249,
+      "band": "rich-visible-phenotype-families",
+      "candidates": 502,
+      "lowPlantCount": 7,
+      "highPlantCount": 8,
+      "densityQualified": 196,
+      "diversityQualified": 0,
+      "minimumVisibleFruitFamilies": 3,
+      "minimumNearFruitFamilies": 2,
+      "selected": null
+    },
+    {
+      "seed": 74250,
+      "band": "moderate-visible-phenotype-families",
+      "candidates": 420,
+      "lowPlantCount": 4,
+      "highPlantCount": 6,
+      "densityQualified": 224,
+      "diversityQualified": 0,
+      "minimumVisibleFruitFamilies": 3,
+      "minimumNearFruitFamilies": 2,
+      "selected": null
+    }
+  ],
+  "panel": []
+}

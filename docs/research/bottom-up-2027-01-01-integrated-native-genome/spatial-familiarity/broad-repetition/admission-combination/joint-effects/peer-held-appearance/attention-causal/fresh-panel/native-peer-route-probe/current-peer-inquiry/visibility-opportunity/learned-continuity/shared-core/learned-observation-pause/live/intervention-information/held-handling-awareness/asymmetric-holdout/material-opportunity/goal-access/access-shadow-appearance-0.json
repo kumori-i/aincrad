@@ -1,0 +1,28 @@
+{
+  "checks": 6,
+  "rules": {
+    "window": 3,
+    "maxGapSeconds": 60,
+    "minClosure": 0
+  },
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74247,
+      "arm": "appearance",
+      "actors": [
+        {
+          "actor": "aster",
+          "considered": 0,
+          "windows": []
+        },
+        {
+          "actor": "mira",
+          "considered": 0,
+          "windows": []
+        }
+      ]
+    }
+  ]
+}

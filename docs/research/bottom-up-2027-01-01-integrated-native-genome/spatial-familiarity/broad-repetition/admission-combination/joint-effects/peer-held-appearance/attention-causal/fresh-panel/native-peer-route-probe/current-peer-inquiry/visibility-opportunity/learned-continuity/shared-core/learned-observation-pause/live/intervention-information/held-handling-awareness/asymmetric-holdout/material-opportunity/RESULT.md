@@ -52,3 +52,43 @@ Avoid altering native food recognition or importing hidden type.
 Test all validators, conservation, physical sample receipts, same
 seed disabled exact, no prototype save/default changes; report
 unknowns rather than asserting actual richer learning before trials.
+
+## Jan2 02:45 UTC: environmental complexity tested, genome unchanged
+
+Implemented two opt-in natural material phenotype variants and matched
+the same native genome across **14 full 1800s site-arms (28 individual
+lives)** plus one independent full disabled replay and one 180s
+cohort-disabled prefix. All completed without collapse and with strict
+native ecological validator accepted. Full unchanged genome suite exit0.
+90,426 physical/chain/component/differential/social/stock assertions,
+plus independent route/uncertainty checks, unit checks and exact parity.
+Combined compact `panel-summary.json.gz` and reproducible sources saved.
+
+- Four-site plant-fixed physical: 14→21 distinct actor/appearance
+  sustained bodily chains. Six of eight individuals improved, one
+  unchanged, one lower. Soil/plant/actual material water real, not
+  reward. Same valid pull-and-sample skill; both agents discovered
+  tissue nourishment in one habitat and later repeated verified relief,
+  neither matched ordinary life had a certified tissue-relief chain.
+- Two-site within-parent morphology-only cohort: 7→22 distinct learned
+  sustained cue pairs across four individuals, all four improved;
+  actual held12→29, tried11→26, depleted body readings49→25 and urgent9→0.
+  Same material nutrition and genome; not new biological functions.
+  With physical water variation7→19 but depleted49→88, urgent9→42.
+- Plant-fixed morphology-only two-site control:7→8 sustained cue pairs.
+  Same genome, no forced encounters; opportunities rather than policy
+  changes account for richer observed learning history in this experiment.
+- No qualifying recognized-social or differential-need action choice
+  in all14 arms. Do not claim causally improved social learning.
+- Severe matched route failure in two same-seed physical variants:
+  valid skill retained (seven successes/zero failures) but46 paid
+  unsuccessfully completed approaches during depletion,463.13s; no
+  sample. Read-only shadow signals 495s before crisis, but other
+  histories showed recoverable detours. **Separate current access
+  confidence from knowing a skill**, test only actual alternatives and
+  continue keeping needs intact. Frozen next protocol in `goal-access`.
+
+See [plant-fixed result](plant-phenotype/RESULT.md), [cohort result](fruit-cohorts/RESULT.md),
+[access diagnosis](goal-access/RESULT.md), [next protocol](goal-access/NEXT-PROTOCOL.md)
+and [reproduction](REPRODUCTION.md). Production defaults, main and
+stable genome entry remain unchanged, all research save guards intact.
