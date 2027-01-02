@@ -1,0 +1,1150 @@
+{
+  "checks": 1114,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74243,
+      "actors": [
+        {
+          "actor": "aster",
+          "seen": [
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 1.5333333333333328
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 7.19999999999998
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 22.300000000000015
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 161.06666666668698
+            },
+            {
+              "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+              "at": 477.61666666656095
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 7.19999999999998,
+              "ids": [
+                "object:733",
+                "object:735",
+                "object:737",
+                "object:743",
+                "object:744",
+                "object:749",
+                "object:755",
+                "object:756",
+                "object:762",
+                "object:765",
+                "object:770",
+                "object:775"
+              ],
+              "firstSample": 66.6
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 113.64999999999483,
+              "ids": [
+                "object:740",
+                "object:746",
+                "object:747",
+                "object:752",
+                "object:754",
+                "object:766",
+                "object:761",
+                "object:768",
+                "object:771",
+                "object:772"
+              ],
+              "firstSample": 113.65
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 1414.6666666657088,
+              "ids": [
+                "object:742",
+                "object:779",
+                "object:741",
+                "object:780",
+                "object:781"
+              ],
+              "firstSample": 1417.9833333333333
+            }
+          ],
+          "samples": 58,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 66.6
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 113.65
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 1417.9833333333333
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 6,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 300,
+              "everSeen": 7,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 8,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 900,
+              "everSeen": 8,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1200,
+              "everSeen": 8,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "seen": [
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 16.616666666667005
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 53.94999999999822
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 162.58333333335486
+            },
+            {
+              "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+              "at": 584.6999999997969
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 16.616666666667005,
+              "ids": [
+                "object:734",
+                "object:736",
+                "object:738",
+                "object:739",
+                "object:750",
+                "object:754",
+                "object:761",
+                "object:767",
+                "object:768",
+                "object:776",
+                "object:777",
+                "object:778"
+              ],
+              "firstSample": 34.9
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 223.1666666667364,
+              "ids": [
+                "object:745",
+                "object:737",
+                "object:744",
+                "object:751",
+                "object:753",
+                "object:757",
+                "object:756",
+                "object:763",
+                "object:764",
+                "object:769",
+                "object:773",
+                "object:774",
+                "object:783"
+              ],
+              "firstSample": 223.16666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 1461.6333333323328,
+              "ids": [
+                "object:741",
+                "object:781",
+                "object:782"
+              ],
+              "firstSample": 1464.7
+            }
+          ],
+          "samples": 58,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 34.9
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 223.16666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 1464.7
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 6,
+              "everHeld": 1,
+              "tried": 1,
+              "heldNotTried": 0
+            },
+            {
+              "t": 300,
+              "everSeen": 7,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 8,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 900,
+              "everSeen": 8,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1200,
+              "everSeen": 8,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74244,
+      "actors": [
+        {
+          "actor": "aster",
+          "seen": [
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 7.233333333333313
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 7.233333333333313
+            },
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 39.89999999999902
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 39.89999999999902
+            },
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 39.89999999999902
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 54.866666666664834
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 173.7500000000304
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 54.866666666664834,
+              "ids": [
+                "object:735",
+                "object:736",
+                "object:738",
+                "object:745",
+                "object:758",
+                "object:759"
+              ],
+              "firstSample": 57.266666666666666
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 173.7500000000304,
+              "ids": [
+                "object:740",
+                "object:743",
+                "object:756",
+                "object:757",
+                "object:763",
+                "object:765",
+                "object:767",
+                "object:769",
+                "object:771",
+                "object:772",
+                "object:775",
+                "object:777"
+              ],
+              "firstSample": 1065.0666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 319.6666666667046,
+              "ids": [
+                "object:748",
+                "object:732",
+                "object:749",
+                "object:747",
+                "object:750"
+              ],
+              "firstSample": 338.1333333333333
+            }
+          ],
+          "samples": 51,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 57.266666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 338.1333333333333
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 1065.0666666666666
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 6,
+              "everHeld": 1,
+              "tried": 1,
+              "heldNotTried": 0
+            },
+            {
+              "t": 300,
+              "everSeen": 7,
+              "everHeld": 2,
+              "tried": 1,
+              "heldNotTried": 1
+            },
+            {
+              "t": 600,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 900,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 1200,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "seen": [
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 7.14999999999998
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 98.46666666666236
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 202.4833333333866
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 18.600000000000225,
+              "ids": [
+                "object:732",
+                "object:733",
+                "object:734",
+                "object:748"
+              ],
+              "firstSample": 49.833333333333336
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 98.46666666666236,
+              "ids": [
+                "object:737",
+                "object:739",
+                "object:744",
+                "object:751",
+                "object:752",
+                "object:755",
+                "object:762",
+                "object:773",
+                "object:774"
+              ],
+              "firstSample": 98.46666666666667
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 621.1166666664304,
+              "ids": [
+                "object:740",
+                "object:743",
+                "object:753",
+                "object:741",
+                "object:760",
+                "object:754",
+                "object:761",
+                "object:766",
+                "object:768",
+                "object:770"
+              ],
+              "firstSample": 843.3
+            }
+          ],
+          "samples": 50,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 49.833333333333336
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 98.46666666666667
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 843.3
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 6,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 300,
+              "everSeen": 7,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 7,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 900,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1200,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74245,
+      "actors": [
+        {
+          "actor": "aster",
+          "seen": [
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 16.616666666667005
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 16.616666666667005
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 118.53333333332789
+            },
+            {
+              "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+              "at": 260.08333333342546
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 16.616666666667005,
+              "ids": [
+                "object:720",
+                "object:722",
+                "object:728",
+                "object:729",
+                "object:723",
+                "object:753",
+                "object:754",
+                "object:756",
+                "object:761"
+              ],
+              "firstSample": 34.9
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 56.383333333331414,
+              "ids": [
+                "object:721",
+                "object:746",
+                "object:752",
+                "object:757",
+                "object:758",
+                "object:760"
+              ],
+              "firstSample": 56.38333333333333
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 118.53333333332789,
+              "ids": [
+                "object:724",
+                "object:727",
+                "object:736",
+                "object:740",
+                "object:735",
+                "object:743",
+                "object:742",
+                "object:748",
+                "object:749",
+                "object:751"
+              ],
+              "firstSample": 155.85
+            }
+          ],
+          "samples": 67,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 34.9
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 56.38333333333333
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 155.85
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 300,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 900,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1200,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "seen": [
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 11.300000000000141
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 25.799999999999816
+            },
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 73.89999999999709
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 122.76666666666098
+            },
+            {
+              "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+              "at": 273.9500000000795
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 11.300000000000141,
+              "ids": [
+                "object:719",
+                "object:721",
+                "object:758"
+              ],
+              "firstSample": 54.85
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 84.86666666666314,
+              "ids": [
+                "object:723",
+                "object:730",
+                "object:731",
+                "object:728",
+                "object:738",
+                "object:739",
+                "object:747",
+                "object:755",
+                "object:756",
+                "object:762"
+              ],
+              "firstSample": 84.86666666666666
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 122.76666666666098,
+              "ids": [
+                "object:725",
+                "object:734",
+                "object:726",
+                "object:737",
+                "object:735",
+                "object:741",
+                "object:742",
+                "object:744",
+                "object:750",
+                "object:759"
+              ],
+              "firstSample": 163.3
+            }
+          ],
+          "samples": 38,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 54.85
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 84.86666666666666
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 163.3
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 300,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 900,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1200,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 74246,
+      "actors": [
+        {
+          "actor": "aster",
+          "seen": [
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 1.4
+            },
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 1.4
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 1.4
+            },
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 4.166666666666657
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 11.950000000000173
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 33.46666666666605
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 307.51666666671565
+            },
+            {
+              "cue": "[\"small streamlined body with fins\",\"silver-grey\",\"smooth scales\"]",
+              "at": 565.6499999998142
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 19.700000000000163,
+              "ids": [
+                "object:723",
+                "object:725",
+                "object:726",
+                "object:729",
+                "object:733",
+                "object:740",
+                "object:745",
+                "object:749"
+              ],
+              "firstSample": 35.86666666666667
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 72.13333333333053,
+              "ids": [
+                "object:728",
+                "object:731",
+                "object:735",
+                "object:736",
+                "object:743"
+              ],
+              "firstSample": 72.13333333333334
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 312.4166666667112,
+              "ids": [
+                "object:741"
+              ],
+              "firstSample": null
+            }
+          ],
+          "samples": 20,
+          "unknownSamples": 4,
+          "first": [
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 35.86666666666667
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 72.13333333333334
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 6,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 300,
+              "everSeen": 6,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 900,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 1200,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            },
+            {
+              "t": 1800,
+              "everSeen": 8,
+              "everHeld": 3,
+              "tried": 2,
+              "heldNotTried": 1
+            }
+          ]
+        },
+        {
+          "actor": "mira",
+          "seen": [
+            {
+              "cue": "[\"tuft of narrow blades\",\"green\",\"fibrous\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small furry body with long ears\",\"brown-grey\",\"fur\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"low tangled stems\",\"green and purple\",\"prickly stems\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"branching trunk with a leafy crown\",\"brown and green\",\"rough bark\"]",
+              "at": 0.016666666666666666
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 16.63333333333367
+            },
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 16.63333333333367
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 306.83333333338294
+            }
+          ],
+          "held": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "firstAt": 16.63333333333367,
+              "ids": [
+                "object:724",
+                "object:730",
+                "object:731",
+                "object:737",
+                "object:735"
+              ],
+              "firstSample": 34.25
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "firstAt": 71.4666666666639,
+              "ids": [
+                "object:727",
+                "object:723",
+                "object:732",
+                "object:739",
+                "object:744",
+                "object:746",
+                "object:747",
+                "object:752",
+                "object:753",
+                "object:754"
+              ],
+              "firstSample": 73.8
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "firstAt": 332.5500000000262,
+              "ids": [
+                "object:742"
+              ],
+              "firstSample": 344.96666666666664
+            }
+          ],
+          "samples": 32,
+          "unknownSamples": 0,
+          "first": [
+            {
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "at": 34.25
+            },
+            {
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "at": 73.8
+            },
+            {
+              "cue": "[\"round\",\"red-green\",\"smooth\"]",
+              "at": 344.96666666666664
+            }
+          ],
+          "bins": [
+            {
+              "t": 150,
+              "everSeen": 6,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 300,
+              "everSeen": 6,
+              "everHeld": 2,
+              "tried": 2,
+              "heldNotTried": 0
+            },
+            {
+              "t": 600,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 900,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1200,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            },
+            {
+              "t": 1800,
+              "everSeen": 7,
+              "everHeld": 3,
+              "tried": 3,
+              "heldNotTried": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

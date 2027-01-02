@@ -129,3 +129,5 @@ export {createOwnSensoryExpertJudgment,SENSORY_EXPERT_RULES} from './experimenta
 export {formTentativeTransferGoal,queryTentativeTransferGoal,TENTATIVE_TRANSFER_GOAL_RULES} from './experimental/tentative-transfer-goal.mjs';
 
 export {createPrivateHeldGestureMemory,HELD_GESTURE_MEMORY_RULES} from './experimental/private-held-gesture-memory.mjs';
+
+export {createOwnCategoricalExpertJudgment,CATEGORICAL_EXPERT_RULES} from './experimental/own-categorical-expert-judgment.mjs';

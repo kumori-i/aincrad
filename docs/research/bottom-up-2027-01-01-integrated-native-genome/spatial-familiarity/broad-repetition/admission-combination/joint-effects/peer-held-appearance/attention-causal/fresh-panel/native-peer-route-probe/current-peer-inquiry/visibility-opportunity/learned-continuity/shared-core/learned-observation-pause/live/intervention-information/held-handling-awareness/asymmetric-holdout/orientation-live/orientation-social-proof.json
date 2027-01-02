@@ -1,0 +1,221 @@
+{
+  "checks": 696,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74243,
+      "records": {
+        "adaptive": 32,
+        "raw": 17,
+        "normalized": 37
+      },
+      "counts": {},
+      "opportunities": []
+    },
+    {
+      "seed": 74244,
+      "records": {
+        "adaptive": 9,
+        "raw": 5,
+        "normalized": 27
+      },
+      "counts": {
+        "normalized-eligible": 2
+      },
+      "opportunities": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 9095,
+          "at": 151.5833333333461,
+          "ordinary": {
+            "type": "inspect_object",
+            "targetId": "object:739"
+          },
+          "adaptive": null,
+          "raw": null,
+          "normalized": {
+            "index": 4,
+            "gap": 1.4150494816713035,
+            "action": {
+              "type": "strike",
+              "targetId": "object:737"
+            },
+            "witness": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "target": "object:735",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "t": 8295,
+              "at": 138.25000000000216,
+              "events": [
+                37,
+                23
+              ],
+              "expert": "raw"
+            }
+          },
+          "authority": false
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 9223,
+          "at": 153.71666666668114,
+          "ordinary": {
+            "type": "strike",
+            "targetId": "object:739"
+          },
+          "adaptive": null,
+          "raw": null,
+          "normalized": {
+            "index": 4,
+            "gap": 1.133420580998063,
+            "action": {
+              "type": "strike",
+              "targetId": "object:737"
+            },
+            "witness": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "target": "object:735",
+              "cue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+              "motor": "strike",
+              "t": 8295,
+              "at": 138.25000000000216,
+              "events": [
+                37,
+                23
+              ],
+              "expert": "raw"
+            }
+          },
+          "authority": false
+        }
+      ]
+    },
+    {
+      "seed": 74245,
+      "records": {
+        "adaptive": 35,
+        "raw": 21,
+        "normalized": 42
+      },
+      "counts": {
+        "normalized-eligible": 2
+      },
+      "opportunities": [
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 7366,
+          "at": 122.76666666666098,
+          "ordinary": {
+            "type": "pull",
+            "targetId": "object:725"
+          },
+          "adaptive": null,
+          "raw": null,
+          "normalized": {
+            "index": 1,
+            "gap": 0.11215798649936914,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:725"
+            },
+            "witness": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "target": "object:724",
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "motor": "inspect_object",
+              "t": 7215,
+              "at": 120.24999999999446,
+              "events": [
+                9,
+                65
+              ],
+              "expert": "raw"
+            }
+          },
+          "authority": false
+        },
+        {
+          "scope": {
+            "actor": "mira",
+            "session": "capture-2",
+            "epoch": 0,
+            "scene": "valley"
+          },
+          "t": 7687,
+          "at": 128.11666666666076,
+          "ordinary": {
+            "type": "inspect_object",
+            "targetId": "object:609"
+          },
+          "adaptive": null,
+          "raw": null,
+          "normalized": {
+            "index": 4,
+            "gap": 1.060186062939465,
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:725"
+            },
+            "witness": {
+              "actor": "mira",
+              "session": "capture-2",
+              "epoch": 0,
+              "scene": "valley",
+              "peer": "aster",
+              "target": "object:724",
+              "cue": "[\"small round clusters\",\"purple\",\"soft\"]",
+              "motor": "inspect_object",
+              "t": 7215,
+              "at": 120.24999999999446,
+              "events": [
+                9,
+                65
+              ],
+              "expert": "raw"
+            }
+          },
+          "authority": false
+        }
+      ]
+    },
+    {
+      "seed": 74246,
+      "records": {
+        "adaptive": 19,
+        "raw": 15,
+        "normalized": 27
+      },
+      "counts": {},
+      "opportunities": []
+    }
+  ]
+}

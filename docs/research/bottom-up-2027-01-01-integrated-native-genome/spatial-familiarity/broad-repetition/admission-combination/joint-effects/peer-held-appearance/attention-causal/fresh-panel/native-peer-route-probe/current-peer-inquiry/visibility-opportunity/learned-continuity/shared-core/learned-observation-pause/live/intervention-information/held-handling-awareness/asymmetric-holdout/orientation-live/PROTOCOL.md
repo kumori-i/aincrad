@@ -25,3 +25,9 @@ calibrations and current expert choices, compare raw vs alternative
 vs adaptive peer predictions, including abstentions/errors.
 No new rank. This is 2D host facing variation, not arbitrary
 human vision. Do not promote if adaptive representation fails.
+
+Before viewing the first-pair outcomes, additionally froze the two
+remaining fixed asymmetric sites74245/46, same900s duration and
+same exact source/rules, to evaluate actual representation choice
+on further independent native lives. All four are retained, whether
+or not adaptive selection improves recognition.

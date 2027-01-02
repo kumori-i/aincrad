@@ -1857,7 +1857,8 @@
       "status": "experimental-opt-in",
       "entry": "dna/experimental.mjs",
       "implementation": [
-        "dna/experimental/own-sensory-expert-judgment.mjs"
+        "dna/experimental/own-sensory-expert-judgment.mjs",
+        "dna/experimental/own-categorical-expert-judgment.mjs"
       ],
       "factory": "createOwnSensoryExpertJudgment",
       "requires": [
@@ -1871,8 +1872,15 @@
         "maxExperts": 8
       },
       "capabilities": [
-        "own-learned-sensory-expert-reliability"
-      ]
+        "own-learned-sensory-expert-reliability",
+        "own-categorical-expert-reliability"
+      ],
+      "categoricalParameters": {
+        "historyLimit": 64,
+        "minCalibration": 4,
+        "maxExperts": 8
+      },
+      "categoricalEntrypoint": "createOwnCategoricalExpertJudgment"
     },
     {
       "id": "private-held-gesture-memory",

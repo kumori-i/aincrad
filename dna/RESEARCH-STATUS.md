@@ -865,3 +865,50 @@ or actual learning of representation selection.
 Full DNA package regression completed successfully (82 modules,
 95 bounded memory guards and 18 scene/developmental isolation
 guards). Held gesture memory is optional and separately scoped.
+
+### Jan2 01:42 UTC: actual independent socially guided experiment
+Strict recognized Aster earlier own-template-matched inspection at
+120.25s; Mira122.77s existing inspect held different matching725
+instead of failed pull. Three full native1800s exact controls,448
+checks. Actual subsequent ordinary swallowed130.48 vs166.58s,
+physical sustained hunger/energy feedback163.65 vs199.75 (36.10s
+earlier), second ordinary food-purpose sample168.33 vs217.22.
+No supplied value label or further new rank; both controls
+eventually sample. No retained acquisition chain proof for target,
+do not claim new technique representation. Mira absorbed417.98 vs
+284.99 kcal, Aster588.98 vs721.97; combined equal, distribution
+and available energy tradeoff. One real social inquiry benefit.
+
+Four actual body-facing rotated native900s prefixes exact26 old
+fields,9736 checks;502 earlier own calibration records,430 peer
+queries,427 evaluated. Raw208 correct/2 wrong/217 abstain;
+normalized360/3/64; own adaptive283/1/143. Seven of eight
+individuals independently selected alternative (241 queries),
+one preserved raw. Portable categorical expert exact replay of
+all430 online selections,2732 checks; 100 generic guards.
+Four fixed-normalized-only social candidates but none raw/adaptive,
+so recognition-quality improvement doesn't imply greater useful
+action coverage. Actual categorical portable live replay underway.
+
+### Jan2 01:44 UTC: actual portable categorical appraisal parity
+Actual first oriented native900s bounded private categorical expert
+live module reproduces all110 prior output fields (118 assertions),
+same own calibration, peer query and selected representation.
+Added separate capability to existing own-sensory-expert-judgment,
+not duplicate module; full regression underway.
+
+### Jan2 01:46 UTC: direct material diversity bottleneck
+Four ordinary1800s independent asymmetric habitats, eight actor
+histories: exactly3 physically held appearance cues each, same
+fibrous blades/purple clusters/red-green smooth round forms.
+23/24 actor-cue pairs physically sampled; other actor has unresolved
+cue attempts. 1120/1189 optional samples had earlier own cue/target
+attempt. Opportunity scarcity is structural at current ecology
+complexity. Next pursue versioned natural material phenotype
+diversity (multiple repeated forms and actual physical consequences),
+not loosen social gates or force world placement. Same DNA and
+actual matched controls; production/default unchanged.
+
+Full genome regression passed with 82 modules, including 100 new
+categorical expert safeguards and earlier bounded held recognition
+proofs. Main unchanged.

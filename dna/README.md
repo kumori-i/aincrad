@@ -303,3 +303,15 @@ replay support learned recognition, not action ranking or a claim of
 general visual intelligence. Host body-relative geometry and
 individual memory are separate. The private scene state closes on
 retirement and retains at most 64 own templates per scene.
+
+The existing private expert-judgment module also supports categorical
+predictions: compare earlier personally calibrated correct and
+incorrect predictions while preserving abstention as a distinct
+outcome. Select an alternative only if earlier own evidence improves
+correct predictions without increasing errors. In four actual
+native body-facing sensor variants, different individuals developed
+different representation preferences, and adaptive recognition
+improved over the raw coordinate model without external task
+rewards or peer action labels. The stronger fixed normalized
+representation still had higher coverage at a modest error cost.
+No behavioral rank or default activation is implied.
