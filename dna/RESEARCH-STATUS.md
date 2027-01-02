@@ -1171,3 +1171,14 @@ choice yet. Source identity inference:8 candidates,5 strictly verified
 all correct;3 additional terminal labels consistent but not strict
 proof,2 abstentions outside own prior reach. Source motor/peer reward
 never input. Two extended ordinary lives underway. Research-only.
+
+### Jan2 06:35 UTC: distinguish predicted effort from actual feasibility
+Generic plan arbitration directly ran in independent74254, exact native
+shadow and control parity,132 further menu equalities. Both paths
+hit physical block; alternate saved0.8s but no original-source relief.
+A new private feasibility learner separately retains true earlier paid
+noncompletion (including physical blocks, not completed cost). Across
+8 lives,324 exact forecast receipts,214 paired classified outcomes,
+Brier42.000 ->30.825 (-26.6%) compared with raw horizon; 110 abstentions.
+Mixed site outcomes; 2 raw shadow sites no added/vetoed candidate choice.
+Read-only and opt-in.

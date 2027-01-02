@@ -144,3 +144,5 @@ export {createPhysicalDiscrepancyRegulation,PHYSICAL_DISCREPANCY_RULES} from './
 export {createPrivateCostCalibration,CALIBRATION_RULES} from './experimental/private-cost-calibration.mjs';
 
 export {arbitrateObservedPlans,OBSERVED_PLAN_ARBITRATION_RULES} from './experimental/observed-plan-arbitration.mjs';
+
+export {createPrivatePlanFeasibility,PLAN_FEASIBILITY_RULES} from './experimental/private-plan-feasibility.mjs';

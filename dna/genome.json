@@ -1793,7 +1793,8 @@
         "dna/experimental/observed-plan-expectation.mjs",
         "dna/experimental/conditional-goal-continuation.mjs",
         "dna/experimental/private-cost-calibration.mjs",
-        "dna/experimental/observed-plan-arbitration.mjs"
+        "dna/experimental/observed-plan-arbitration.mjs",
+        "dna/experimental/private-plan-feasibility.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1815,7 +1816,8 @@
         "conditional-observed-plan-expectation",
         "conditional-shared-goal-continuation",
         "private-paid-prediction-error-calibration",
-        "portable-observed-plan-arbitration"
+        "portable-observed-plan-arbitration",
+        "private-conditional-plan-feasibility"
       ],
       "goalAccessParameters": {
         "window": 3,
@@ -1889,7 +1891,16 @@
         "maxOptions": 15,
         "maxPrerequisites": 128
       },
-      "planArbitrationScope": "Compare genuinely different host-offered same-goal prerequisites and individual learned conditional costs, preserving recent progress and physiological priority. Generic opaque keys; no world action authority."
+      "planArbitrationScope": "Compare genuinely different host-offered same-goal prerequisites and individual learned conditional costs, preserving recent progress and physiological priority. Generic opaque keys; no world action authority.",
+      "planFeasibilityEntrypoint": "createPrivatePlanFeasibility",
+      "planFeasibilityParameters": {
+        "exactMinimum": 4,
+        "regimeMinimum": 6,
+        "historyLimit": 128,
+        "lowFraction": 0.5,
+        "highFraction": 0.9
+      },
+      "planFeasibilityScope": "Earlier actual own paid terminal evidence calibrates tentative chance that a plan completes separately from conditional effort. Abstain on unknown, no reward or default action authority."
     },
     {
       "id": "own-observed-window-prediction",

@@ -12,3 +12,10 @@ the frozen condition (candidate physical path must differ in addition to
 the projected prerequisite sequence). All 12 original native route
 guards and all 15 abstract guards now pass; reran all 858 menu equality
 checks after this correction, unchanged.
+
+Direct live independent site74254 followed exactly the old expected
+first-gate ranking, exact matched controls and native shadow, plus
+132 menu parity (264 checks) on all four new trajectories. Both routes
+physically blocked; alternate saved0.8s of initial funded work but no
+original goal relief. World-independent module successfully integrated,
+not a new positive whole-goal behavior in this habitat.

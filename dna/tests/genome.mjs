@@ -1,3 +1,4 @@
+import {PLAN_FEASIBILITY_RULES} from '../experimental.mjs';
 import {OBSERVED_PLAN_ARBITRATION_RULES} from '../experimental.mjs';
 import {CALIBRATION_RULES} from '../experimental.mjs';
 import assert from 'node:assert/strict';
@@ -63,6 +64,8 @@ assert.deepEqual(byId('own-planned-approach-memory').motorFeasibilityParameters,
 assert.deepEqual(byId('own-planned-approach-memory').effortYieldParameters,EFFORT_YIELD_RULES);
 assert.deepEqual(byId('own-planned-approach-memory').costCalibrationParameters,CALIBRATION_RULES);
 assert.deepEqual(byId('own-planned-approach-memory').planArbitrationParameters,OBSERVED_PLAN_ARBITRATION_RULES);
+assert.deepEqual(byId('own-planned-approach-memory').planFeasibilityParameters,PLAN_FEASIBILITY_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').planFeasibilityEntrypoint],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').planArbitrationEntrypoint],'function');
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-planned-approach-memory').costCalibrationEntrypoint],'function');
 assert.deepEqual(byId('own-planned-approach-memory').planExpectationParameters,OBSERVED_PLAN_RULES);

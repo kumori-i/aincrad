@@ -75,3 +75,17 @@ and tentative visible source association. Extended ordinary lives
 experience. If no new opportunity, preserve null and pursue a more
 frequent naturally observed manipulation transition rather than seed
 knowledge or loosen proof requirements.
+
+Generic plan arbitration now verified in live native74254 with exact
+old diagnostic parity; both paths blocked at their common downstream
+suffix. Distinguish known paid-time estimates conditioned on success
+from separately learned completion likelihood including actual physical
+noncompletion. The new private feasibility read-only model reduces
+paired Brier over previous horizon threshold, but two raw shadow lives
+show no newly eligible choice. No active integration until real gate.
+Social observations likewise require context: matching held appearance
+alone gave one correct and one incorrect next-gesture prediction,
+and first-gesture context had one incorrect verified prediction.
+Prefer tentative inquiry rather than declaring deterministic peer
+intent. Continue full naturally occurring extended lives, and report
+actual witness/abstention denominator before any activation.

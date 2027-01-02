@@ -20,3 +20,23 @@ consistent at label level, only five established by strict proof.
 20 independent source correspondence checks. This is a useful sensory
 association, not proof of causality or recognition of peer acquisition
 motor. Two full extended ordinary lives now test repeated opportunity.
+
+A broader precondition, first continuous view of already-held items (no
+claim of observed acquisition), increased natural opportunities:74 distinct
+exposures,40 continuous later gestures,39/40 independently matching native
+actor/target. Six predictions from earlier distinct similar instances,
+only two later verifiable: one correct, one peer inspected where the
+observer expected sample. Four lacked continuous verified next use.
+A still richer context (first recognizable gesture, then next use of same
+continuously visible object) yielded 279 first gestures,42 transitions,
+40/42 exact dual-gesture matches. Three tentative next-use predictions,
+one verifiable and incorrect; other two lacked verified next use. Do not
+promote either association to policy. An individual's use of a familiar
+material depends on context, not appearance alone. These are observed
+candidate experiences, not shared innate task recipes.
+
+Current source-relation-guided inspection shadow: 1,050 native menus,
+no eligible distinct novel source inspection while preserving prior
+own knowledge and native need/priority. The eight observed source
+candidates were insufficient to create an admissible new inquiry;
+native familiarity and sparse opportunities remain limiting.
