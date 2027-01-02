@@ -1,0 +1,34 @@
+{
+  "checks": 283,
+  "results": [
+    {
+      "arm": "active",
+      "observations": 7,
+      "strictVerified": 7,
+      "exactEarlierFields": 0,
+      "diagnostic": null
+    },
+    {
+      "arm": "rank-withheld",
+      "observations": 7,
+      "strictVerified": 7,
+      "exactEarlierFields": 135,
+      "diagnostic": {
+        "oldCalls": 30,
+        "newCalls": 30,
+        "otherFieldsEqual": true
+      }
+    },
+    {
+      "arm": "memory-withheld",
+      "observations": 7,
+      "strictVerified": 7,
+      "exactEarlierFields": 135,
+      "diagnostic": {
+        "oldCalls": 30,
+        "newCalls": 30,
+        "otherFieldsEqual": true
+      }
+    }
+  ]
+}

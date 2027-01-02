@@ -1612,7 +1612,7 @@
       "parameters": {
         "recentLimit": 8,
         "maximumReceiptGap": 8,
-        "epsilon": 1e-09
+        "epsilon": 1e-9
       },
       "capabilities": [
         "own-ambient-persistence"
@@ -2061,7 +2061,8 @@
         "private-continuous-peer-sequence",
         "tentative-visible-peer-source-association",
         "private-peer-visible-source-output-expectation",
-        "private-visible-observed-output-inquiry"
+        "private-visible-observed-output-inquiry",
+        "private-durable-visible-source-relation"
       ],
       "scope": "Actor-private own paid motion templates, bounded per scene, only earlier own experiences transferred to recognition of visible peer gesture. Host sensory projection separate. No default activation.",
       "observedSequenceEntrypoint": "createPrivateObservedSequenceMemory",
@@ -2078,14 +2079,23 @@
         "historyLimit": 128,
         "maxAgeSeconds": 300
       },
-      "observedSourceOutputScope": "Tentative observer-local appearance relation from a verified visible co-change, distinct from own paid experience; no peer action or reward supplied.",
+      "observedSourceOutputScope": "Tentative observer-local appearance relation from a verified visible co-change, distinct from own paid experience; no peer action or reward supplied. Optional readConsolidated retains consistent older visible relations while keeping current output availability unknown.",
       "observedOutputInquiryEntrypoint": "observedOutputInquiry",
       "observedOutputInquiryParameters": {
         "maxAgeSeconds": 60,
         "nearTie": 1.5,
         "maxOptions": 64
       },
-      "observedOutputInquiryScope": "An earlier visible peer-related physical output motivates a currently offered optional information action on the existing unfamiliar output. No inherited motor, value or dispatch authority."
+      "observedOutputInquiryScope": "An earlier visible peer-related physical output motivates a currently offered optional information action on the existing unfamiliar output. No inherited motor, value or dispatch authority.",
+      "durableObservedSourceOutput": {
+        "method": "readConsolidated",
+        "sameSourceMin": 1,
+        "distinctMatchingSourcesMin": 2,
+        "requiresVisibleDetail": true,
+        "conflict": "abstain",
+        "authority": false,
+        "availability": "unknown"
+      }
     }
   ],
   "experimentalRuntime": {

@@ -21,5 +21,20 @@ export function createPrivateObservedSourceOutput(scope,attest){
   const options=[...counts.entries()].map(([cue,rs])=>({cue,count:rs.length,events:rs.map(x=>x.event)})).sort((a,b)=>b.count-a.count||a.cue.localeCompare(b.cue));
   return no('tentative-observed-source-output',{level:exact.length?'same-visible-source':'similar-visible-detail',options,top:options.length===1||options[0].count>options[1].count?options[0].cue:null,provenance:'observed-not-experienced'});
  }
- return Object.freeze({receive,read,inspect:()=>records.map(r=>structuredClone(r)),close(){closed=true;records.length=0;seen.clear();}});
+ // The recent association and a durable perceptual relation are separate:
+ // decaying salience must not erase what the individual observed. This never
+ // asserts that an output still exists. Recent conflicting evidence wins;
+ // older generalization needs at least two distinct matching sources.
+ function readConsolidated(q){
+  const current=read(q);if(current.reason!=='no-prior-visible-relation')return current;
+  if(q.detail===null)return current;
+  const earlier=records.filter(x=>x.at<q.at&&x.sourceCue===q.sourceCue&&x.detail===q.detail);
+  const exact=earlier.filter(x=>x.source===q.source),similar=earlier.filter(x=>x.source!==q.source);
+  const base=exact.length?exact:similar;
+  const sources=new Set(base.map(x=>x.source)),cues=new Set(base.map(x=>x.outputCue));
+  if(!base.length||!exact.length&&sources.size<2||cues.size!==1)return current;
+  const top=base[0].outputCue;
+  return no('consolidated-observed-source-output',{level:exact.length?'remembered-source':'repeated-visible-detail',top,options:[{cue:top,count:sources.size,events:base.map(x=>x.event)}],oldestSeconds:q.at-base[0].at,newestSeconds:q.at-base.at(-1).at,provenance:'observed-not-experienced',availability:'unknown'});
+ }
+ return Object.freeze({receive,read,readConsolidated,inspect:()=>records.map(r=>structuredClone(r)),close(){closed=true;records.length=0;seen.clear();}});
 }

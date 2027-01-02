@@ -1,0 +1,11 @@
+import a from 'node:assert/strict';import {createPrivateObservedSourceOutput as make} from '../experimental.mjs';
+const s={actor:'a',session:'s',epoch:0,scene:'world'},e={...s,event:'1',peer:'b',source:'s1',sourceCue:'appearance',detail:'detail-A',output:'o1',outputCue:'material-X',at:1,continuous:true,provenance:'visible-cochange-not-own-experience'},q={...s,source:'s1',sourceCue:'appearance',detail:'detail-A',at:302};let m=make(s,(_,e)=>e);
+a.equal(m.readConsolidated(q).reason,'no-prior-visible-relation');m.receive(e);
+a.equal(m.read(q).reason,'no-prior-visible-relation');a.equal(m.readConsolidated(q).reason,'consolidated-observed-source-output');a.equal(m.readConsolidated(q).top,'material-X');a.equal(m.readConsolidated(q).availability,'unknown');a.equal(m.readConsolidated(q).authority,false);
+a.equal(m.readConsolidated({...q,source:'s2'}).reason,'no-prior-visible-relation');a.equal(m.readConsolidated({...q,detail:null}).reason,'no-prior-visible-relation');a.equal(m.readConsolidated({...q,at:1}).reason,'no-prior-visible-relation');a.equal(m.readConsolidated({...q,actor:'other'}).reason,'invalid-query');m.receive({...e,event:'2',at:2,source:'s2',output:'o2'});
+a.equal(m.readConsolidated({...q,at:303,source:'s3'}).level,'repeated-visible-detail');a.equal(m.readConsolidated({...q,at:303,source:'s3'}).options[0].count,2);
+m.receive({...e,event:'3',at:3,source:'s3',output:'o3',outputCue:'other'});
+a.equal(m.readConsolidated({...q,at:304,source:'s4'}).reason,'no-prior-visible-relation');
+m.receive({...e,event:'4',at:304,output:'o4',outputCue:'other'});
+a.equal(m.readConsolidated({...q,at:305}).top,'other');a.equal(m.readConsolidated({...q,at:605}).reason,'no-prior-visible-relation');
+m.close();a.equal(m.readConsolidated(q).reason,'invalid-query');console.log('16 durable observation, no availability, independent evidence, conflict, scope and recency guards passed');
