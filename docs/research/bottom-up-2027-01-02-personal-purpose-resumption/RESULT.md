@@ -267,3 +267,21 @@ factory; controlled host fixture and exact research source reconstruction
 pass. Native shadow and prospective independent calibration comparisons
 running/prepared, not yet evidence of changed native behavior. No
 production/default/save change, goal reward, or sensory label from peer.
+
+## Prospectively replicated independent prediction judgment
+Two frozen new native habitats74283/84 completed1800s each. 264 actual
+paid samples,250 recognized feedback;61 beyond canonical acquisition
+chains. Cue-local timing Brier0.07972 vs broad0.19912 on1,013 novel
+forecasts. Both fixed representations supported748 queries; fixed
+positive-only0.04082 beats censor-aware0.10797. Own prior-only reliability
+selection using only novel calibration improved to0.09654 (72 changes,
+none current need); actual repeated samples also calibrating improved
+to0.10031 (102 changes,35 current-need), current-need0.10073 vs
+base0.10566. Fixed positive-only remains better on common support,
+censor-aware supports265 additional paired forecasts. No policy
+activation, no survival/efficiency inference. Both genuine temporal-care
+shadows zero additional gate (69 opportunities). Portable representation
+exact parity all2,100 paired rows; inherited private lifecycle audited
+1,673 actual shared forecasts,463 mature nonoverlap windows,0 clock
+label differences and all748 novel judgment results exact frozen
+parity. Actual native live genome shadow underway separately.

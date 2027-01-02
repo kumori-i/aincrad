@@ -1682,3 +1682,16 @@ passed. Actual two-site prospective forecasts and optional live native
 shadow equivalence pending. 89 modules,162 indexed capabilities,5 ports.
 No fixed expert winner, new motor authority, task reward or policy change.
 Full DNA package regression completed successfully after both additions.
+
+Prospective 74283/74284 1800s native shadows complete. Same two fixed
+predictions differ on748 actual matched novel horizon forecasts; prior
+own learned reliability improved censor-aware Brier0.10797 to0.09654
+using novel calibrations; including all-paid earlier experiences0.10031,
+102 changed predictions,35 current-need; need0.10073 vs base0.10566.
+Fixed conditional-positive0.04082 overall remains better on supported
+intersection, censor-aware covers265 additional local/broad pairs.
+Portable exact 2100-row all-paid ledger parity, 1673 actual shared
+forecast/receipt/label binding,463 mature windows, no clock-label
+differences, all748 novel judgment results equal frozen chronological
+replay. No live behavior or survival improvement. Native same-site
+integrated private timing reliability shadow underway.
