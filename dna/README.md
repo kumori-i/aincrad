@@ -315,3 +315,19 @@ improved over the raw coordinate model without external task
 rewards or peer action labels. The stronger fixed normalized
 representation still had higher coverage at a modest error cost.
 No behavioral rank or default activation is implied.
+
+The existing private planned-approach module now has an optional
+[goal-access confidence learner](experimental/own-goal-access-memory.mjs).
+A valid technique and its current physical accessibility are different
+beliefs. The genome retains actual individually funded movement
+outcomes, notices when repeated approaches fail to close distance to
+a personally observed goal, and can return a tentative preference among
+existing host-projected alternatives. Elapsed passive movement time is
+not funded evidence. A new sighting or effective progress changes the
+assessment; a previous blockage is not a permanent map rule. The
+experimental factory opens the learner in each individual's own
+actor/session/epoch/scene registry and closes it on retirement. Its
+native adapter preserves prior bodily care and ordinary recovery. No
+stable/default action authority or hidden target value, plan, or
+nutrition labels are added; the capability index records the specific
+verified native results and remaining limits.

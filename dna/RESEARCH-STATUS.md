@@ -948,9 +948,56 @@ or differential-need choices. All native strict conservation and 90,426
 physical/learning audit checks passed incl7752 serial/water checks.
 Full unchanged82-module suite exit0. Aster at74247 in both same-seed
 water-changing arms retained7 prior successes/0 failures of source
-pull→sample skill yet paid463.13s across46 unsuccessful approaches while
+pull→sample skill yet spent463.13 active elapsed seconds across46 unsuccessful approaches while
 depleted, no sample. Access-uncertainty shadow flagged before crisis;
 three independent seed pairs also had some later recoverable movement,
 so no hard veto. Next implement/test **separate private goal-access
 confidence** and reversible need-preserving reassessment, not technique
 penalty. See material-opportunity/goal-access/NEXT-PROTOCOL.md.
+
+Jan2 03:10: movement duration clarification. Native completion
+`durationSeconds` is elapsed active movement time, not the actual
+physiological funding for walking. Prior 463.13s is valid spent time,
+not verified paid energy. New prototype records exact funded motion
+seconds separately; no unverified negative outcome is promoted.
+
+### Jan2 03:26 UTC: private goal-access confidence, actual genome assembly
+Optional extension of own-planned-approach module (82 modules,112
+capabilities) preserves learned method and independently learns doubt
+about present access; uses exact native paid movement funding, prior
+own source observation, net closure and existing native feasible
+alternatives. No default actuation, semantic food or route rewards.
+64 host guards,40 package pure,26 modular lifecycle, actual 900s full
+assembly exact119 fields (131 assertions), shadow all112 native fields
+exact vs independently unpatched/disabled. Full package suite exit0.
+Six corrected900s site-arms (four new independent natural seeds):191
+queries,188 funded native results (74 arrivals/114 noncompletion),
+129 funded shorter than elapsed; 4426 exact prior replay assertions;
+all191 own visible source anchors independently verified.5 calibration
+and2 independent fresh same-goal alternate opportunities, four no-gate
+cases. First signal native existing swim at578.05s and822.9667s in
+74247/74254. Full causal matched controls underway; no benefit claim
+from shadow. Other known source alternatives at two sites had zero
+viable current source among22 access uncertainty opportunities; pure
+optional local substitute/frontier observer is next separate diagnostic.
+
+### Jan2 03:39 UTC: two full causal access-choice comparisons
+At calibration74247 one prospectively selected existing swim instead
+of a repeatedly blocked walk (after three certified funded failure
+seconds, no progress). Aster personally swam successfully earlier in
+this same life. He reached former source and pulled629.68s, sampled
+632.80s, sustained actual hunger/energy easing665.97s; both identical
+memory/rank-withheld controls never acquired/reached original source
+or obtained new post-choice nutritional relief by1800s. Active depletion
+60→0 samples, urgent35→0, available energy0→261.03kcal, known-access
+funding421.39→108.45s; water absorbed slightly lower. Independent
+fresh74254 alternative swim physically moved30.28 units but blocked;
+no original source contact or post-choice hunger/energy relief in
+any arm, equal absorbed calories and higher movement funding. Both
+causal sites have exact controls and pre-choice histories, no universal
+transfer claim. Optional access capability added to existing planned-
+approach genome;82 modules/112 capability records. Separate observed
+frontier diagnosis:13/15 safe uncertainty opportunities with existing
+bounded native exploration at calibration, no viable other known or
+local supported source. First495.7s; separate prospective investigation
+comparison underway, no causal survey inference yet.

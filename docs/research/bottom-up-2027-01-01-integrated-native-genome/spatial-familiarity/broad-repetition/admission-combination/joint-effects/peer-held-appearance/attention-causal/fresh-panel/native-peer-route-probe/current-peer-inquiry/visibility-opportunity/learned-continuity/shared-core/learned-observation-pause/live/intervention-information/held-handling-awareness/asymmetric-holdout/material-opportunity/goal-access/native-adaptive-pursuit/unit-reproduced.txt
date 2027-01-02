@@ -1,0 +1,21 @@
+native-source-capsule.tar.xz: OK
+CAPSULE.sha256: OK
+runtime-entrypoints.json: OK
+build-native-source-capsule.py: OK
+audit-capsule-prefix.mjs: OK
+capsule-prefix-proof.json: OK
+reproduce-capsule-check.sh: OK
+held-gesture-live-run.mjs: OK
+goal-access-memory.mjs: OK
+native-goal-access-port.mjs: OK
+test-goal-access-memory.mjs: OK
+observation-pause-holdout-panel.json: OK
+source/src/research-goal-access.js: OK
+source/src/discovery.js: OK
+source/src/npc.js: OK
+source/src/ozark-save.js: OK
+source/src/research-fruit-phenotypes.js: OK
+source/src/ecology.js: OK
+source/src/ozark-ecology.js: OK
+{"checks":64,"scope":"private","authority":false}
+{"checks":20,"authority":false}

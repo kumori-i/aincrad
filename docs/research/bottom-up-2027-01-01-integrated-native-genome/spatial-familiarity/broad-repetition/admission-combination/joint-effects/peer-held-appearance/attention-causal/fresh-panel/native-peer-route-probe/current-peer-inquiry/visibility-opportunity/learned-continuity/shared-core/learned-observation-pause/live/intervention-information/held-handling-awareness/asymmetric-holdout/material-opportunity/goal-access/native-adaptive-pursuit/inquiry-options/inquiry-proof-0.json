@@ -1,0 +1,1354 @@
+{
+  "checks": 154,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74247,
+      "phenotype": "physical",
+      "counts": {
+        "access-uncertain": 15,
+        "existing-bounded-novel-survey": 13
+      },
+      "reasons": {},
+      "events": [
+        {
+          "actor": "aster",
+          "t": 29742,
+          "at": 495.69999999987783,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "comfortable",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 16,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5120,
+                "y": 5840
+              },
+              {
+                "x": -5120,
+                "y": 5920
+              },
+              {
+                "x": -5120,
+                "y": 6000
+              },
+              {
+                "x": -5120,
+                "y": 6080
+              },
+              {
+                "x": -5120,
+                "y": 6160
+              },
+              {
+                "x": -5120,
+                "y": 6240
+              },
+              {
+                "x": -5120,
+                "y": 6320
+              },
+              {
+                "x": -5120,
+                "y": 6400
+              },
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 34683,
+          "at": 578.0499999998029,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "eligible-reassessment",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 16,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5120,
+                "y": 5840
+              },
+              {
+                "x": -5120,
+                "y": 5920
+              },
+              {
+                "x": -5120,
+                "y": 6000
+              },
+              {
+                "x": -5120,
+                "y": 6080
+              },
+              {
+                "x": -5120,
+                "y": 6160
+              },
+              {
+                "x": -5120,
+                "y": 6240
+              },
+              {
+                "x": -5120,
+                "y": 6320
+              },
+              {
+                "x": -5120,
+                "y": 6400
+              },
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 34783,
+          "at": 579.7166666664681,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "eligible-reassessment",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 14,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5920
+              },
+              {
+                "x": -4960,
+                "y": 6000
+              },
+              {
+                "x": -4960,
+                "y": 6080
+              },
+              {
+                "x": -4960,
+                "y": 6160
+              },
+              {
+                "x": -4960,
+                "y": 6240
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6480
+              },
+              {
+                "x": -5040,
+                "y": 6480
+              },
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 34883,
+          "at": 581.3833333331332,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 15,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5920
+              },
+              {
+                "x": -4960,
+                "y": 6000
+              },
+              {
+                "x": -4960,
+                "y": 6080
+              },
+              {
+                "x": -4960,
+                "y": 6160
+              },
+              {
+                "x": -4960,
+                "y": 6240
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6480
+              },
+              {
+                "x": -5040,
+                "y": 6480
+              },
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 34983,
+          "at": 583.0499999997984,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "eligible-reassessment",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 16,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5920
+              },
+              {
+                "x": -4960,
+                "y": 6000
+              },
+              {
+                "x": -4960,
+                "y": 6080
+              },
+              {
+                "x": -4960,
+                "y": 6160
+              },
+              {
+                "x": -4960,
+                "y": 6240
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6480
+              },
+              {
+                "x": -5040,
+                "y": 6480
+              },
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5034.8889099315775,
+                "y": 6376.420232408684
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 35423,
+          "at": 590.383333333125,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": null,
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 35523,
+          "at": 592.0499999997902,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": null,
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 36023,
+          "at": 600.383333333116,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "currentReason": "uncertain-no-repeated-base",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 11,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5920
+              },
+              {
+                "x": -4960,
+                "y": 6000
+              },
+              {
+                "x": -4960,
+                "y": 6080
+              },
+              {
+                "x": -4960,
+                "y": 6160
+              },
+              {
+                "x": -4960,
+                "y": 6240
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4943.80665641039,
+                "y": 6302.823483636169
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 36784,
+          "at": 613.0666666664378,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "uncertain-no-repeated-base",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 11,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5920
+              },
+              {
+                "x": -4960,
+                "y": 6000
+              },
+              {
+                "x": -4960,
+                "y": 6080
+              },
+              {
+                "x": -4960,
+                "y": 6160
+              },
+              {
+                "x": -4960,
+                "y": 6240
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4948.276875885219,
+                "y": 6290.622120002931
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 37545,
+          "at": 625.7499999997596,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "uncertain-no-repeated-base",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 11,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5920
+              },
+              {
+                "x": -4960,
+                "y": 6000
+              },
+              {
+                "x": -4960,
+                "y": 6080
+              },
+              {
+                "x": -4960,
+                "y": 6160
+              },
+              {
+                "x": -4960,
+                "y": 6240
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4948.233853867618,
+                "y": 6290.633674596886
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 38029,
+          "at": 633.8166666664189,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 13,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5920
+              },
+              {
+                "x": -5040,
+                "y": 6000
+              },
+              {
+                "x": -5040,
+                "y": 6080
+              },
+              {
+                "x": -5040,
+                "y": 6160
+              },
+              {
+                "x": -5040,
+                "y": 6240
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4954.890813318415,
+                "y": 6296.423472904305
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 38129,
+          "at": 635.483333333084,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "eligible-reassessment",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 13,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5920
+              },
+              {
+                "x": -5040,
+                "y": 6000
+              },
+              {
+                "x": -5040,
+                "y": 6080
+              },
+              {
+                "x": -5040,
+                "y": 6160
+              },
+              {
+                "x": -5040,
+                "y": 6240
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4954.890813318415,
+                "y": 6296.423472904305
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 38529,
+          "at": 642.1499999997446,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 13,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5920
+              },
+              {
+                "x": -5040,
+                "y": 6000
+              },
+              {
+                "x": -5040,
+                "y": 6080
+              },
+              {
+                "x": -5040,
+                "y": 6160
+              },
+              {
+                "x": -5040,
+                "y": 6240
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4954.970873407131,
+                "y": 6296.423472904305
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 38629,
+          "at": 643.8166666664098,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "currentReason": "eligible-reassessment",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 13,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5920
+              },
+              {
+                "x": -5040,
+                "y": 6000
+              },
+              {
+                "x": -5040,
+                "y": 6080
+              },
+              {
+                "x": -5040,
+                "y": 6160
+              },
+              {
+                "x": -5040,
+                "y": 6240
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4954.970873407131,
+                "y": 6296.423472904305
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        },
+        {
+          "actor": "aster",
+          "t": 40434,
+          "at": 673.8999999997158,
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "needs": [
+            "energy"
+          ],
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "low",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "soaked",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "currentReason": "uncertain-no-viable-alternative",
+          "frontier": {
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -4720,
+                "y": 5840
+              }
+            },
+            "unknown": 17,
+            "travelSeconds": 13,
+            "returnRoute": [
+              {
+                "x": -4800,
+                "y": 5840
+              },
+              {
+                "x": -4880,
+                "y": 5840
+              },
+              {
+                "x": -4960,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5840
+              },
+              {
+                "x": -5040,
+                "y": 5920
+              },
+              {
+                "x": -5040,
+                "y": 6000
+              },
+              {
+                "x": -5040,
+                "y": 6080
+              },
+              {
+                "x": -5040,
+                "y": 6160
+              },
+              {
+                "x": -5040,
+                "y": 6240
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -4954.970873407131,
+                "y": 6296.423472904305
+              }
+            ]
+          },
+          "options": [],
+          "localCount": 0
+        }
+      ]
+    }
+  ]
+}

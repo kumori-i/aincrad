@@ -1765,7 +1765,8 @@
       "status": "experimental-opt-in",
       "entry": "dna/experimental.mjs",
       "implementation": [
-        "dna/experimental/own-planned-approach-memory.mjs"
+        "dna/experimental/own-planned-approach-memory.mjs",
+        "dna/experimental/own-goal-access-memory.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1779,8 +1780,20 @@
         "pathLimit": 128
       },
       "capabilities": [
-        "own-planned-approach-memory"
-      ]
+        "own-planned-approach-memory",
+        "private-goal-access-confidence"
+      ],
+      "goalAccessParameters": {
+        "window": 3,
+        "maxGapSeconds": 60,
+        "priorBaseFailures": 2,
+        "originRelative": 0.05,
+        "maximumPathCostRatio": 1.5,
+        "historyLimit": 128,
+        "maximumOptions": 25
+      },
+      "goalAccessEntrypoint": "createGoalAccessMemory",
+      "goalAccessScope": "Separate private actor/session/epoch/scene goal-access evidence from paid native approach outcomes and existing observed alternatives; no action authority or stable/default activation."
     },
     {
       "id": "own-observed-window-prediction",

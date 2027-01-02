@@ -81,8 +81,8 @@ Combined compact `panel-summary.json.gz` and reproducible sources saved.
 - No qualifying recognized-social or differential-need action choice
   in all14 arms. Do not claim causally improved social learning.
 - Severe matched route failure in two same-seed physical variants:
-  valid skill retained (seven successes/zero failures) but46 paid
-  unsuccessfully completed approaches during depletion,463.13s; no
+  valid skill retained (seven successes/zero failures) but46 admitted
+  unsuccessfully completed approaches during depletion,463.13 active elapsed seconds; no
   sample. Read-only shadow signals 495s before crisis, but other
   histories showed recoverable detours. **Separate current access
   confidence from knowing a skill**, test only actual alternatives and

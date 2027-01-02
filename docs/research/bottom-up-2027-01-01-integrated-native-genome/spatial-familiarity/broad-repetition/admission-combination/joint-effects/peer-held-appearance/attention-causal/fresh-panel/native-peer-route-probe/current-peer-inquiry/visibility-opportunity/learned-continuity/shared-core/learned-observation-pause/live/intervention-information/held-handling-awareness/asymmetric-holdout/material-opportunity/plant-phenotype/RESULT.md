@@ -86,7 +86,7 @@ are separate fixed tests; see sibling protocol and combined final
 summary when available.
 
 Follow-up exact route diagnosis: the energy-depleted case spent a further
-463.13 simulated seconds on46 completed but unsuccessful approaches,
+463.13 simulated seconds of actual active-time on46 completed but unsuccessful approaches,
 while retaining seven successes and zero failures for its valid learned
 skill. See sibling `goal-access/RESULT.md` and `NEXT-PROTOCOL.md`.
 This is a current access/decision problem, not a lack of food knowledge.

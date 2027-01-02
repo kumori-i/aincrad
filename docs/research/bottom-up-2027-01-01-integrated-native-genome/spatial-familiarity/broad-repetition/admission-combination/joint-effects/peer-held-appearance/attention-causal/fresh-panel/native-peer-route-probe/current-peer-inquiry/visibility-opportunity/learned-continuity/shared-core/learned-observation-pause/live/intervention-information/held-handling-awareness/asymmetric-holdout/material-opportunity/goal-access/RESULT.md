@@ -7,9 +7,9 @@ last seen at455.317s with count12. Last actual swallowed sample447.20s.
 His ordinary counterpart had no depletion. From the first sampled
 energy-depleted state1210s through horizon1800s, the actual chosen
 need-specific travel continued under the same supported skill. A strict
-paid receipt audit found 46 complete, actor-token-matched moves during
+actual admitted-completion receipt audit found 46 complete, actor-token-matched moves during
 that depleted interval: 41 ACTION_TIMEOUT, 5 ROUTE_BLOCKED, 463.13
-sim seconds of paid movement and about5735 world units of traveled
+sim seconds of elapsed active movement attempts and about5735 world units of traveled
 distance. No sample during the depleted interval. Distances from the
 last individually seen source increased from2449.81 to6098.01 net;
 23 moves came closer,23 farther. Timeouts did not imply immobility.
@@ -66,3 +66,17 @@ water-changing variants trigger the same travel pathology at this
 site, whereas visual variation alone does not reproduce it. This is
 matched environmental evidence, not a claim that an exact nutrient
 signal is the sole cause of a later nonlinear trajectory.
+
+**Measurement clarification on January 2, 03:10 UTC:** native
+`npc.js` records `durationSeconds` for a movement completion as
+`elapsed - active.startedAt` rather than biological funded time. The
+463.13s earlier field named `paid` is the sum of this elapsed active
+time; it remains an exact actual admitted-completion measurement,
+not a certified metabolic-energy debit. Passive drift and zero-energy
+time can contribute. The prior shadow’s positive-duration criterion
+was therefore a preliminary uncertainty signal only. The new native
+adaptive-pursuit experiment captures actual funded motion slices at
+the native payment site, binds them to exact action completions and
+requires positive funded seconds. Do not conflate this clarification
+with a new demonstrated behavior change. Raw earlier proofs retained
+unchanged for provenance.

@@ -131,3 +131,5 @@ export {formTentativeTransferGoal,queryTentativeTransferGoal,TENTATIVE_TRANSFER_
 export {createPrivateHeldGestureMemory,HELD_GESTURE_MEMORY_RULES} from './experimental/private-held-gesture-memory.mjs';
 
 export {createOwnCategoricalExpertJudgment,CATEGORICAL_EXPERT_RULES} from './experimental/own-categorical-expert-judgment.mjs';
+
+export {createGoalAccessMemory,GOAL_ACCESS_RULES} from './experimental/own-goal-access-memory.mjs';

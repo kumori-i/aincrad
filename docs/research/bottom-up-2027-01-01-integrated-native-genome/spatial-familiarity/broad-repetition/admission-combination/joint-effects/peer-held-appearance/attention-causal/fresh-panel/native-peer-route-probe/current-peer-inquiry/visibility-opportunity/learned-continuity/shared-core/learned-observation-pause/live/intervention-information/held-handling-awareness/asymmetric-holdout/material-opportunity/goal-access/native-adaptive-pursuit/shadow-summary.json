@@ -1,0 +1,2491 @@
+{
+  "checks": 4426,
+  "counts": {
+    "offers": 191,
+    "insufficient-paid-history": 148,
+    "independent-prior-visible-anchor": 191,
+    "terminal-receipts": 188,
+    "retained": 188,
+    "paid-waypoint-arrival": 74,
+    "funded-less-than-elapsed": 129,
+    "paid-uncompleted": 114,
+    "recent-net-progress": 23,
+    "uncertain-no-viable-alternative": 8,
+    "eligible-reassessment": 7,
+    "uncertain-no-repeated-base": 5
+  },
+  "cases": [
+    {
+      "seed": 74247,
+      "phenotype": "appearance",
+      "counts": {
+        "offers": 19,
+        "insufficient-paid-history": 19,
+        "independent-prior-visible-anchor": 19,
+        "terminal-receipts": 18,
+        "retained": 18,
+        "paid-waypoint-arrival": 16,
+        "funded-less-than-elapsed": 16,
+        "paid-uncompleted": 2
+      },
+      "eligible": 0,
+      "first": null,
+      "actors": [
+        {
+          "actor": "aster",
+          "available": 506.0539041027101,
+          "absorbedKcal": 249.93008926675097,
+          "absorbedWater": 1631.7519708657023,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 35,
+          "chains": 36,
+          "accessPaid": 23.08333333333329
+        },
+        {
+          "actor": "mira",
+          "available": 411.04962459286304,
+          "absorbedKcal": 156.75312380039253,
+          "absorbedWater": 1800.599479322317,
+          "health": 99.99117581563127,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 33,
+          "chains": 30,
+          "accessPaid": 24.83333333333329
+        }
+      ]
+    },
+    {
+      "seed": 74247,
+      "phenotype": "physical",
+      "counts": {
+        "offers": 69,
+        "insufficient-paid-history": 42,
+        "independent-prior-visible-anchor": 69,
+        "terminal-receipts": 69,
+        "retained": 69,
+        "paid-waypoint-arrival": 13,
+        "funded-less-than-elapsed": 30,
+        "paid-uncompleted": 56,
+        "recent-net-progress": 12,
+        "uncertain-no-viable-alternative": 7,
+        "eligible-reassessment": 5,
+        "uncertain-no-repeated-base": 3
+      },
+      "eligible": 5,
+      "first": {
+        "t": 34683,
+        "actor": "aster",
+        "q": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 578.0499999998029,
+          "goal": "technique:aster:17",
+          "anchor": {
+            "source": "object:647",
+            "seenAt": 459.2833333332443,
+            "position": {
+              "x": -5499.691795987369,
+              "y": 6351.3343193753335
+            }
+          },
+          "position": {
+            "x": -5034.8889099315775,
+            "y": 6376.420232408684
+          },
+          "options": [
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 568.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 488.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 488.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 408.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 648.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 568.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 648.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 568.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 568.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 488.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 408.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 328.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 728.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 648.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 488.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6320
+                }
+              },
+              "origin": "route",
+              "cost": 728.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6400
+                }
+              },
+              "origin": "route",
+              "cost": 648.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5360,
+                  "y": 6480
+                }
+              },
+              "origin": "route",
+              "cost": 408.3170600297339,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 728.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 648.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5520,
+                  "y": 6560
+                }
+              },
+              "origin": "route",
+              "cost": 648.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5680,
+                  "y": 6240
+                }
+              },
+              "origin": "route",
+              "cost": 808.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5600,
+                  "y": 6160
+                }
+              },
+              "origin": "route",
+              "cost": 808.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": -5440,
+                  "y": 6560
+                }
+              },
+              "origin": "route",
+              "cost": 568.317060029734,
+              "prefix": [
+                {
+                  "x": -5120,
+                  "y": 6400
+                },
+                {
+                  "x": -5200,
+                  "y": 6400
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "swim",
+                "target": {
+                  "x": -5040,
+                  "y": 6400
+                }
+              },
+              "origin": "alternate-motor",
+              "cost": 24.127343022969185,
+              "prefix": [
+                {
+                  "x": -5040,
+                  "y": 6400
+                }
+              ]
+            }
+          ]
+        },
+        "result": {
+          "reason": "eligible-reassessment",
+          "authority": false,
+          "signal": {
+            "events": [
+              415,
+              417,
+              419
+            ],
+            "closure": 0,
+            "paid": 3.000000000000004,
+            "baseFailures": [
+              415,
+              417,
+              419
+            ]
+          },
+          "options": [
+            {
+              "i": 24,
+              "score": 0.13340526135992622,
+              "advance": 3.2187145018997967,
+              "cost": 24.127343022969185,
+              "distinctMotor": true,
+              "distinctPrefix": true
+            }
+          ],
+          "index": 24
+        },
+        "prospective": false,
+        "selected": 0,
+        "withheld": null,
+        "prior": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:59",
+            "anchor": {
+              "source": "object:723",
+              "seenAt": 193.9500000000465,
+              "position": {
+                "x": -5480,
+                "y": 6400
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6400
+              }
+            },
+            "prefix": [
+              {
+                "x": -5360,
+                "y": 6160
+              },
+              {
+                "x": -5440,
+                "y": 6160
+              }
+            ],
+            "start": {
+              "x": -5279.9974911899135,
+              "y": 6162.227088144379
+            },
+            "end": {
+              "x": -5519.999923964018,
+              "y": 6397.461223925467
+            },
+            "startAt": 240.2000000000833,
+            "endAt": 243.50000000008592,
+            "paid": 3.1666666666666603,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 194,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":87}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 272.21666666674776,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5520,
+                "y": 6160
+              },
+              {
+                "x": -5520,
+                "y": 6240
+              }
+            ],
+            "start": {
+              "x": -5440.000069430798,
+              "y": 6162.458542343879
+            },
+            "end": {
+              "x": -5519.997668867343,
+              "y": 6317.538913929898
+            },
+            "startAt": 272.6500000000807,
+            "endAt": 274.3000000000792,
+            "paid": 1.566666666666666,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 218,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":99}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 372.8666666666562,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5520,
+                "y": 6240
+              },
+              {
+                "x": -5520,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5440.08050682205,
+              "y": 6242.536527030745
+            },
+            "end": {
+              "x": -5519.924370071302,
+              "y": 6317.541387797681
+            },
+            "startAt": 372.91666666665617,
+            "endAt": 374.01666666665517,
+            "paid": 1.0333333333333345,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 304,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":135}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5120,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5027.966508876611,
+              "y": 6370.696470420862
+            },
+            "end": {
+              "x": -5041.225266908661,
+              "y": 6383.649514859007
+            },
+            "startAt": 474.9499999998967,
+            "endAt": 486.96666666655244,
+            "paid": 11.983333333333508,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 396,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":175}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5028.213146779601,
+              "y": 6370.637394729946
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 487.6333333332185,
+            "endAt": 490.0333333332163,
+            "paid": 2.3833333333333298,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 398,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":176}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 490.6999999998824,
+            "endAt": 491.69999999988147,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 400,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":177}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -4960,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 492.36666666654753,
+            "endAt": 493.3666666665466,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 402,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":178}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6320
+              },
+              {
+                "x": -5040,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 494.0333333332127,
+            "endAt": 495.0333333332118,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 404,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":179}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5120,
+                "y": 6320
+              },
+              {
+                "x": -5200,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 495.69999999987783,
+            "endAt": 496.6999999998769,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 406,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":180}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6400
+              },
+              {
+                "x": -5120,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 573.0499999998075,
+            "endAt": 574.0499999998066,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 415,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":182}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -5040,
+                "y": 6320
+              },
+              {
+                "x": -5120,
+                "y": 6320
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 574.7166666664726,
+            "endAt": 575.7166666664717,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 417,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":183}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:17",
+            "anchor": {
+              "source": "object:647",
+              "seenAt": 459.2833333332443,
+              "position": {
+                "x": -5499.691795987369,
+                "y": 6351.3343193753335
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": -5520,
+                "y": 6320
+              }
+            },
+            "prefix": [
+              {
+                "x": -4960,
+                "y": 6400
+              },
+              {
+                "x": -5040,
+                "y": 6400
+              }
+            ],
+            "start": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "end": {
+              "x": -5034.8889099315775,
+              "y": 6376.420232408684
+            },
+            "startAt": 576.3833333331378,
+            "endAt": 577.3833333331369,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 419,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":184}"
+          }
+        ],
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "warm",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": -5520,
+            "y": 6320
+          }
+        },
+        "independentAnchor": {
+          "t": 26952,
+          "at": 449.1999999999201,
+          "kind": "own-contact"
+        }
+      },
+      "actors": [
+        {
+          "actor": "aster",
+          "available": 376.7977608712289,
+          "absorbedKcal": 113.99398087357656,
+          "absorbedWater": 1766.9705910073617,
+          "health": 99.99240681581088,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 22,
+          "chains": 19,
+          "accessPaid": 121.8166666666677
+        },
+        {
+          "actor": "mira",
+          "available": 423.9470503073081,
+          "absorbedKcal": 188.70891636689026,
+          "absorbedWater": 1810.865216771905,
+          "health": 99.9960415955132,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 36,
+          "chains": 30,
+          "accessPaid": 108.96666666666744
+        }
+      ]
+    },
+    {
+      "seed": 74251,
+      "phenotype": "physical",
+      "counts": {
+        "offers": 22,
+        "insufficient-paid-history": 17,
+        "independent-prior-visible-anchor": 22,
+        "terminal-receipts": 22,
+        "retained": 22,
+        "paid-waypoint-arrival": 10,
+        "funded-less-than-elapsed": 22,
+        "paid-uncompleted": 12,
+        "recent-net-progress": 5
+      },
+      "eligible": 0,
+      "first": null,
+      "actors": [
+        {
+          "actor": "aster",
+          "available": 504.31239844496105,
+          "absorbedKcal": 348.0124535575403,
+          "absorbedWater": 1705.36288062735,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 44,
+          "chains": 44,
+          "accessPaid": 12.583333333333318
+        },
+        {
+          "actor": "mira",
+          "available": 499.1693485192474,
+          "absorbedKcal": 379.98734548479365,
+          "absorbedWater": 1799.4563025464315,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 33,
+          "chains": 29,
+          "accessPaid": 129.65000000000128
+        }
+      ]
+    },
+    {
+      "seed": 74252,
+      "phenotype": "physical",
+      "counts": {
+        "offers": 37,
+        "insufficient-paid-history": 37,
+        "independent-prior-visible-anchor": 37,
+        "terminal-receipts": 35,
+        "retained": 35,
+        "paid-waypoint-arrival": 9,
+        "funded-less-than-elapsed": 25,
+        "paid-uncompleted": 26
+      },
+      "eligible": 0,
+      "first": null,
+      "actors": [
+        {
+          "actor": "aster",
+          "available": 356.0815285785392,
+          "absorbedKcal": 124.36522364807313,
+          "absorbedWater": 1668.8635359325444,
+          "health": 99.99366633859557,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 22,
+          "chains": 25,
+          "accessPaid": 12.149999999999983
+        },
+        {
+          "actor": "mira",
+          "available": 523.2520408569836,
+          "absorbedKcal": 264.6371059771661,
+          "absorbedWater": 1586.8180730522038,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 34,
+          "chains": 30,
+          "accessPaid": 178.05000000000206
+        }
+      ]
+    },
+    {
+      "seed": 74253,
+      "phenotype": "physical",
+      "counts": {
+        "offers": 11,
+        "insufficient-paid-history": 11,
+        "independent-prior-visible-anchor": 11,
+        "terminal-receipts": 11,
+        "retained": 11,
+        "paid-waypoint-arrival": 10,
+        "funded-less-than-elapsed": 11,
+        "paid-uncompleted": 1
+      },
+      "eligible": 0,
+      "first": null,
+      "actors": [
+        {
+          "actor": "aster",
+          "available": 442.81843271039907,
+          "absorbedKcal": 131.0493459530016,
+          "absorbedWater": 1775.5817563890248,
+          "health": 99.9977368630565,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 30,
+          "chains": 24,
+          "accessPaid": 21.633333333333276
+        },
+        {
+          "actor": "mira",
+          "available": 557.1954732526142,
+          "absorbedKcal": 571.8667616460218,
+          "absorbedWater": 1565.306657725371,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 50,
+          "chains": 58,
+          "accessPaid": 23.31666666666666
+        }
+      ]
+    },
+    {
+      "seed": 74254,
+      "phenotype": "physical",
+      "counts": {
+        "offers": 33,
+        "insufficient-paid-history": 22,
+        "independent-prior-visible-anchor": 33,
+        "terminal-receipts": 33,
+        "retained": 33,
+        "paid-waypoint-arrival": 16,
+        "funded-less-than-elapsed": 25,
+        "paid-uncompleted": 17,
+        "recent-net-progress": 6,
+        "uncertain-no-repeated-base": 2,
+        "eligible-reassessment": 2,
+        "uncertain-no-viable-alternative": 1
+      },
+      "eligible": 2,
+      "first": {
+        "t": 49378,
+        "actor": "aster",
+        "q": {
+          "actor": "aster",
+          "session": "capture-1",
+          "epoch": 0,
+          "scene": "valley",
+          "at": 822.9666666662469,
+          "goal": "technique:aster:164",
+          "anchor": {
+            "source": "object:765",
+            "seenAt": 768.3499999996299,
+            "position": {
+              "x": 16482.318305280398,
+              "y": -1758.4247247192977
+            }
+          },
+          "position": {
+            "x": 18989.856239510238,
+            "y": -36.692745512240336
+          },
+          "options": [
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18240,
+                  "y": -480
+                }
+              },
+              "origin": "route",
+              "cost": 1158.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18320,
+                  "y": -560
+                }
+              },
+              "origin": "route",
+              "cost": 1158.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": -320
+                }
+              },
+              "origin": "route",
+              "cost": 1078.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18400,
+                  "y": -640
+                }
+              },
+              "origin": "route",
+              "cost": 1158.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18240,
+                  "y": -400
+                }
+              },
+              "origin": "route",
+              "cost": 1078.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18320,
+                  "y": -480
+                }
+              },
+              "origin": "route",
+              "cost": 1078.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18400,
+                  "y": -560
+                }
+              },
+              "origin": "route",
+              "cost": 1078.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": -240
+                }
+              },
+              "origin": "route",
+              "cost": 998.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18240,
+                  "y": -320
+                }
+              },
+              "origin": "route",
+              "cost": 998.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18320,
+                  "y": -400
+                }
+              },
+              "origin": "route",
+              "cost": 998.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18480,
+                  "y": -640
+                }
+              },
+              "origin": "route",
+              "cost": 1078.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18400,
+                  "y": -480
+                }
+              },
+              "origin": "route",
+              "cost": 998.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": -160
+                }
+              },
+              "origin": "route",
+              "cost": 918.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18240,
+                  "y": -240
+                }
+              },
+              "origin": "route",
+              "cost": 918.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18480,
+                  "y": -560
+                }
+              },
+              "origin": "route",
+              "cost": 998.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18320,
+                  "y": -320
+                }
+              },
+              "origin": "route",
+              "cost": 918.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18400,
+                  "y": -400
+                }
+              },
+              "origin": "route",
+              "cost": 918.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18560,
+                  "y": -640
+                }
+              },
+              "origin": "route",
+              "cost": 998.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18480,
+                  "y": -480
+                }
+              },
+              "origin": "route",
+              "cost": 918.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18160,
+                  "y": -80
+                }
+              },
+              "origin": "route",
+              "cost": 838.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18240,
+                  "y": -160
+                }
+              },
+              "origin": "route",
+              "cost": 838.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18320,
+                  "y": -240
+                }
+              },
+              "origin": "route",
+              "cost": 838.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18400,
+                  "y": -320
+                }
+              },
+              "origin": "route",
+              "cost": 838.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "move",
+                "target": {
+                  "x": 18560,
+                  "y": -560
+                }
+              },
+              "origin": "route",
+              "cost": 918.0843412591119,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": -80
+                },
+                {
+                  "x": 18800,
+                  "y": -80
+                }
+              ]
+            },
+            {
+              "action": {
+                "type": "swim",
+                "target": {
+                  "x": 18880,
+                  "y": 0
+                }
+              },
+              "origin": "alternate-motor",
+              "cost": 115.82206582753057,
+              "prefix": [
+                {
+                  "x": 18880,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        },
+        "result": {
+          "reason": "eligible-reassessment",
+          "authority": false,
+          "signal": {
+            "events": [
+              582,
+              584,
+              586
+            ],
+            "closure": 0,
+            "paid": 3.000000000000004,
+            "baseFailures": [
+              582,
+              584,
+              586
+            ]
+          },
+          "options": [
+            {
+              "i": 24,
+              "score": 0.5901874530111278,
+              "advance": 68.35673003323745,
+              "cost": 115.82206582753057,
+              "distinctMotor": true,
+              "distinctPrefix": true
+            }
+          ],
+          "index": 24
+        },
+        "prospective": false,
+        "selected": 0,
+        "withheld": null,
+        "prior": [
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:18",
+            "anchor": {
+              "source": "object:672",
+              "seenAt": 173.95000000003057,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 16480,
+                "y": -1760
+              }
+            },
+            "prefix": [
+              {
+                "x": 16880,
+                "y": -1760
+              },
+              {
+                "x": 16800,
+                "y": -1760
+              }
+            ],
+            "start": {
+              "x": 16846.76180852279,
+              "y": -1725.6644653019187
+            },
+            "end": {
+              "x": 16867.42073893307,
+              "y": -1705.9957364417942
+            },
+            "startAt": 174.500000000031,
+            "endAt": 175.5000000000318,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 117,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":51}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:18",
+            "anchor": {
+              "source": "object:672",
+              "seenAt": 175.95000000003216,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 16480,
+                "y": -1760
+              }
+            },
+            "prefix": [
+              {
+                "x": 16880,
+                "y": -1680
+              },
+              {
+                "x": 16800,
+                "y": -1680
+              }
+            ],
+            "start": {
+              "x": 16880.233779805305,
+              "y": -1693.1826955696588
+            },
+            "end": {
+              "x": 16480.095627677816,
+              "y": -1757.4457429908523
+            },
+            "startAt": 176.15000000003232,
+            "endAt": 179.86666666670195,
+            "paid": 3.566666666666659,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 119,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":52}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:18",
+            "anchor": {
+              "source": "object:672",
+              "seenAt": 292.5500000000626,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 16480,
+                "y": -1760
+              }
+            },
+            "prefix": [
+              {
+                "x": 16480,
+                "y": -1760
+              }
+            ],
+            "start": {
+              "x": 16562.53428255734,
+              "y": -1759.9976083493127
+            },
+            "end": {
+              "x": 16482.534282590866,
+              "y": -1759.9999265624112
+            },
+            "startAt": 292.866666666729,
+            "endAt": 293.4500000000618,
+            "paid": 0.5333333333333333,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 204,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":91}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:18",
+            "anchor": {
+              "source": "object:672",
+              "seenAt": 354.56666666667286,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 16480,
+                "y": -1760
+              }
+            },
+            "prefix": [
+              {
+                "x": 16960,
+                "y": -1600
+              },
+              {
+                "x": 16880,
+                "y": -1600
+              }
+            ],
+            "start": {
+              "x": 16990.64271342057,
+              "y": -1582.2182477658412
+            },
+            "end": {
+              "x": 16480.001061529296,
+              "y": -1757.492475199466
+            },
+            "startAt": 386.69999999997697,
+            "endAt": 391.8499999999723,
+            "paid": 4.966666666666654,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 286,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":121}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:18",
+            "anchor": {
+              "source": "object:672",
+              "seenAt": 532.4833333331777,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 16480,
+                "y": -1760
+              }
+            },
+            "prefix": [
+              {
+                "x": 16640,
+                "y": -1600
+              },
+              {
+                "x": 16560,
+                "y": -1600
+              }
+            ],
+            "start": {
+              "x": 16719.99752336644,
+              "y": -1602.5389044054662
+            },
+            "end": {
+              "x": 16480.00247616044,
+              "y": -1757.46111047802
+            },
+            "startAt": 532.7166666665108,
+            "endAt": 535.4666666665083,
+            "paid": 2.633333333333329,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 346,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":145}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:120",
+            "anchor": {
+              "source": "object:751",
+              "seenAt": 597.5499999997852,
+              "position": {
+                "x": 16722.17999630473,
+                "y": -1633.5295189632284
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 16720,
+                "y": -1600
+              }
+            },
+            "prefix": [
+              {
+                "x": 16560,
+                "y": -1760
+              },
+              {
+                "x": 16640,
+                "y": -1760
+              }
+            ],
+            "start": {
+              "x": 16480.0778863427,
+              "y": -1762.5342443740844
+            },
+            "end": {
+              "x": 16719.997601507584,
+              "y": -1602.5367519696713
+            },
+            "startAt": 601.2166666664485,
+            "endAt": 603.966666666446,
+            "paid": 2.633333333333329,
+            "ok": true,
+            "outcome": "effective-completion",
+            "event": 414,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":174}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:164",
+            "anchor": {
+              "source": "object:765",
+              "seenAt": 768.3499999996299,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18240,
+                "y": -480
+              }
+            },
+            "prefix": [
+              {
+                "x": 18960,
+                "y": -80
+              },
+              {
+                "x": 18880,
+                "y": -80
+              }
+            ],
+            "start": {
+              "x": 18989.856239510238,
+              "y": -36.692745512240336
+            },
+            "end": {
+              "x": 18989.856239510238,
+              "y": -36.692745512240336
+            },
+            "startAt": 817.9666666662514,
+            "endAt": 818.9666666662505,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 582,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":220}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:164",
+            "anchor": {
+              "source": "object:765",
+              "seenAt": 768.3499999996299,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18240,
+                "y": -480
+              }
+            },
+            "prefix": [
+              {
+                "x": 18960,
+                "y": 0
+              },
+              {
+                "x": 18880,
+                "y": 0
+              }
+            ],
+            "start": {
+              "x": 18989.856239510238,
+              "y": -36.692745512240336
+            },
+            "end": {
+              "x": 18989.856239510238,
+              "y": -36.692745512240336
+            },
+            "startAt": 819.6333333329165,
+            "endAt": 820.6333333329156,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 584,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":221}"
+          },
+          {
+            "actor": "aster",
+            "session": "capture-1",
+            "epoch": 0,
+            "scene": "valley",
+            "goal": "technique:aster:164",
+            "anchor": {
+              "source": "object:765",
+              "seenAt": 768.3499999996299,
+              "position": {
+                "x": 16482.318305280398,
+                "y": -1758.4247247192977
+              }
+            },
+            "action": {
+              "type": "move",
+              "target": {
+                "x": 18240,
+                "y": -480
+              }
+            },
+            "prefix": [
+              {
+                "x": 18880,
+                "y": 0
+              },
+              {
+                "x": 18800,
+                "y": 0
+              }
+            ],
+            "start": {
+              "x": 18989.856239510238,
+              "y": -36.692745512240336
+            },
+            "end": {
+              "x": 18989.856239510238,
+              "y": -36.692745512240336
+            },
+            "startAt": 821.2999999995817,
+            "endAt": 822.2999999995808,
+            "paid": 1.0000000000000013,
+            "ok": false,
+            "outcome": "paid-uncompleted",
+            "event": 586,
+            "receipt": "{\"session\":\"capture-1\",\"actor\":\"aster\",\"epoch\":0,\"sequence\":222}"
+          }
+        ],
+        "body": {
+          "hunger": "content",
+          "thirst": "quenched",
+          "thermal": "hot",
+          "energy": "waning",
+          "stamina": "breathing hard",
+          "fatigue": "fresh",
+          "sleepiness": "alert",
+          "pain": "none",
+          "wetness": "soaked",
+          "overall": "settled",
+          "activity": "awake",
+          "digestion": "settled",
+          "sleep": "awake",
+          "relief": "easing"
+        },
+        "actual": {
+          "type": "move",
+          "target": {
+            "x": 18240,
+            "y": -480
+          }
+        },
+        "independentAnchor": {
+          "t": 40614,
+          "at": 676.899999999713,
+          "kind": "own-contact"
+        }
+      },
+      "actors": [
+        {
+          "actor": "aster",
+          "available": 559.787627585166,
+          "absorbedKcal": 339.676881268542,
+          "absorbedWater": 1661.4475387707132,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 36,
+          "chains": 34,
+          "accessPaid": 21.333333333333307
+        },
+        {
+          "actor": "mira",
+          "available": 559.9953364495698,
+          "absorbedKcal": 587.719682012843,
+          "absorbedWater": 1603.0475704474331,
+          "health": 100,
+          "bodySamples": 90,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 52,
+          "chains": 70,
+          "accessPaid": 68.68333333333325
+        }
+      ]
+    }
+  ]
+}

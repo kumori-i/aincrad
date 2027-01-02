@@ -1,0 +1,335 @@
+{
+  "checks": 617,
+  "testedSites": 2,
+  "authority": false,
+  "comparisons": [
+    {
+      "site": 74247,
+      "actor": "aster",
+      "gate": 578.0499999998029,
+      "base": {
+        "type": "move",
+        "target": {
+          "x": -5520,
+          "y": 6320
+        }
+      },
+      "chosen": {
+        "type": "swim",
+        "target": {
+          "x": -5040,
+          "y": 6400
+        }
+      },
+      "selectedNativeOutcome": {
+        "active": {
+          "status": "retained",
+          "code": "ARRIVED",
+          "fundedSeconds": 0.2833333333333333,
+          "closureToPriorAnchor": 1.7425831536908731
+        },
+        "rank-withheld": {
+          "status": "retained",
+          "code": "ROUTE_BLOCKED",
+          "fundedSeconds": 1.0000000000000013,
+          "closureToPriorAnchor": 0
+        },
+        "memory-withheld": {
+          "status": "retained",
+          "code": "ROUTE_BLOCKED",
+          "fundedSeconds": 1.0000000000000013,
+          "closureToPriorAnchor": 0
+        }
+      },
+      "horizons": {
+        "active": 1799.9999999986917,
+        "rank-withheld": 1799.9999999986917,
+        "memory-withheld": 1799.9999999986917
+      },
+      "timeComparison": {
+        "firstOriginalSourceContact": {
+          "active": 629.6833333330893,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        },
+        "firstOriginalAcquisition": {
+          "active": 629.6833333330893,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        },
+        "firstAcquisition": {
+          "active": 629.6833333330893,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        },
+        "firstBodyRelief": {
+          "active": 665.9666666663896,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        },
+        "firstFullLearnedRelief": {
+          "active": 665.9666666663896,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        },
+        "firstFullOriginalGoalRelief": {
+          "active": 665.9666666663896,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        }
+      },
+      "goalActor": {
+        "active": {
+          "actor": "aster",
+          "energy": 261.03195181419545,
+          "absorbed": 332.96582254061474,
+          "water": 2883.6616179345333,
+          "metabolized": 2379.9949818370064,
+          "health": 99.98278083015835,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 45
+        },
+        "control": {
+          "actor": "aster",
+          "energy": 0,
+          "absorbed": 113.99398087357656,
+          "water": 2987.8051970991423,
+          "metabolized": 2422.0550919877282,
+          "health": 99.99126827737753,
+          "bodySamples": 180,
+          "depleted": 60,
+          "urgent": 35,
+          "swallowed": 22
+        },
+        "difference": {
+          "energy": 261.03195181419545,
+          "absorbed": 218.97184166703818,
+          "water": -104.14357916460904,
+          "metabolized": -42.06011015072181,
+          "health": -0.008487447219181377,
+          "depleted": -60,
+          "urgent": -35,
+          "swallowed": 23
+        }
+      },
+      "peer": {
+        "active": {
+          "actor": "mira",
+          "energy": 470.7820101721002,
+          "absorbed": 472.5805442281314,
+          "water": 2991.945611530357,
+          "metabolized": 2323.451867388229,
+          "health": 99.99159309566284,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 62
+        },
+        "control": {
+          "actor": "mira",
+          "energy": 370.6460824915311,
+          "absorbed": 374.7863851042305,
+          "water": 2873.7699923579676,
+          "metabolized": 2325.7936359441064,
+          "health": 99.98448019543413,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 56
+        }
+      },
+      "knownAccessAfterGate": {
+        "active": {
+          "certifiedFundedSeconds": 108.4500000000003,
+          "allFunding": 308.83333333333576,
+          "paidUncompleted": 20,
+          "attempts": 30
+        },
+        "rank-withheld": {
+          "certifiedFundedSeconds": 421.3853807183404,
+          "allFunding": 435.452047385007,
+          "paidUncompleted": 96,
+          "attempts": 96
+        },
+        "memory-withheld": {
+          "certifiedFundedSeconds": 421.3853807183404,
+          "allFunding": 435.452047385007,
+          "paidUncompleted": 96,
+          "attempts": 96
+        }
+      }
+    },
+    {
+      "site": 74254,
+      "actor": "aster",
+      "gate": 822.9666666662469,
+      "base": {
+        "type": "move",
+        "target": {
+          "x": 18240,
+          "y": -480
+        }
+      },
+      "chosen": {
+        "type": "swim",
+        "target": {
+          "x": 18880,
+          "y": 0
+        }
+      },
+      "selectedNativeOutcome": {
+        "active": {
+          "status": "retained",
+          "code": "ROUTE_BLOCKED",
+          "fundedSeconds": 1.0000000000000013,
+          "closureToPriorAnchor": -17.24080205070095
+        },
+        "rank-withheld": {
+          "status": "retained",
+          "code": "ROUTE_BLOCKED",
+          "fundedSeconds": 1.0000000000000013,
+          "closureToPriorAnchor": 0
+        },
+        "memory-withheld": {
+          "status": "retained",
+          "code": "ROUTE_BLOCKED",
+          "fundedSeconds": 1.0000000000000013,
+          "closureToPriorAnchor": 0
+        }
+      },
+      "horizons": {
+        "active": 1799.9999999986917,
+        "rank-withheld": 1799.9999999986917,
+        "memory-withheld": 1799.9999999986917
+      },
+      "timeComparison": {
+        "firstOriginalSourceContact": {
+          "active": null,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "neither"
+        },
+        "firstOriginalAcquisition": {
+          "active": null,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "neither"
+        },
+        "firstAcquisition": {
+          "active": 1440.0333333323524,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "active-only"
+        },
+        "firstBodyRelief": {
+          "active": null,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "neither"
+        },
+        "firstFullLearnedRelief": {
+          "active": null,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "neither"
+        },
+        "firstFullOriginalGoalRelief": {
+          "active": null,
+          "controls": null,
+          "earlierSeconds": null,
+          "availability": "neither"
+        }
+      },
+      "goalActor": {
+        "active": {
+          "actor": "aster",
+          "energy": 254.9216946756646,
+          "absorbed": 341.98564724087186,
+          "water": 2929.676235008129,
+          "metabolized": 2356.2117303251985,
+          "health": 99.9969794999594,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 39
+        },
+        "control": {
+          "actor": "aster",
+          "energy": 229.85444087418807,
+          "absorbed": 341.98564724087186,
+          "water": 2051.8774746063586,
+          "metabolized": 2383.792317461425,
+          "health": 100,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 36
+        },
+        "difference": {
+          "energy": 25.06725380147654,
+          "absorbed": 0.0,
+          "water": 877.7987604017703,
+          "metabolized": -27.580587136226313,
+          "health": -0.0030205000406056115,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 3
+        }
+      },
+      "peer": {
+        "active": {
+          "actor": "mira",
+          "energy": 560.0078037053713,
+          "absorbed": 1153.7035271273944,
+          "water": 2708.097964904963,
+          "metabolized": 2300.680167822195,
+          "health": 100,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 92
+        },
+        "control": {
+          "actor": "mira",
+          "energy": 560.0078037053713,
+          "absorbed": 1153.7035271273944,
+          "water": 2708.097964904963,
+          "metabolized": 2300.680167822195,
+          "health": 100,
+          "bodySamples": 180,
+          "depleted": 0,
+          "urgent": 0,
+          "swallowed": 92
+        }
+      },
+      "knownAccessAfterGate": {
+        "active": {
+          "certifiedFundedSeconds": 35.18333333333326,
+          "allFunding": 306.41666666666816,
+          "paidUncompleted": 2,
+          "attempts": 6
+        },
+        "rank-withheld": {
+          "certifiedFundedSeconds": 32.00000000000003,
+          "allFunding": 69.00000000000003,
+          "paidUncompleted": 32,
+          "attempts": 32
+        },
+        "memory-withheld": {
+          "certifiedFundedSeconds": 32.00000000000003,
+          "allFunding": 69.00000000000003,
+          "paidUncompleted": 32,
+          "attempts": 32
+        }
+      }
+    }
+  ]
+}
