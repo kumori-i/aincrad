@@ -150,3 +150,5 @@ export {createPrivatePlanFeasibility,PLAN_FEASIBILITY_RULES} from './experimenta
 export {createPrivateSourceOutputMemory,SOURCE_OUTPUT_RULES} from './experimental/private-source-output-memory.mjs';
 export {createPrivateObservedSequenceMemory,OBSERVED_SEQUENCE_RULES} from './experimental/private-observed-sequence-memory.mjs';
 export {observedPredecessorAssociation} from './experimental/observed-predecessor-association.mjs';
+
+export {sourceDetailInquiry,SOURCE_DETAIL_INQUIRY_RULES} from './experimental/source-detail-inquiry.mjs';

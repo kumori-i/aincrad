@@ -100,3 +100,41 @@ prior lives corresponded to unseen visible details. Freeze first real
 optional alternative at74256 (Aster251.05s); only if actual funded
 material change verifies new knowledge can we claim causal curiosity
 benefit. No further physical environment staging during this cycle.
+
+Next cycle after first actual detail inquiry:
+1. Inspect exact physical receipt and source-output change; a mismatched
+coarse hypothesis followed by a new visible result is useful curiosity
+evidence, even absent food benefit. Compare own discovery times and
+subsequent source-output association; no inferred finding from an offered
+or refused action. If the action fails, retain genuine observed
+noncompletion and do not code the desired technique.
+2. Persist the source-output module in the individual developmental
+scene port and update it directly from own physical receipts; current
+single-gate native adapter reconstructs exactly prior individual receipts
+at query time. Do not claim its post-action persistent memory already
+runs in native policy. Verify exact read-only/closed-scope parity and
+new distinct-source query before expanding influence.
+3. Current static environment had zero bilateral distinct-form starts;
+use a new explicitly opt-in, naturally generated material-variation
+world test with more observable distinctions and differing physical
+properties before the agent's first experience. Do not furnish task
+solutions. The core genome stays unchanged across host variants.
+4. Social visible action-relation memory can guide optional inquiry
+when genuinely novel cue/action combinations become available, but
+do not predict peer intent from appearance alone or force action under
+body priorities. Prior three ordinary lives had no eligible active
+affordance gate; longer sequence prediction was supported but not yet
+causal social learning. A richer actual visible world may resolve that
+opportunity bottleneck.
+
+Causal initial detail result succeeded: Aster's voluntary earlier
+existing strike physically detached an unfamiliar red output (coarse
+expectation blue-black) 3.983s sooner than both controls, without
+original-source nourishment. Next cycle freeze fresh habitat
+independent detail-choice opportunity: integrate persistent private
+source-output native port so experiential record is retained live;
+test actual later distinct source cue predictions and whether the
+same generic uncertainty mechanism leads to new discoveries on
+different source/appearance combinations. Avoid over-tuning the
+original red/blue fruit case. Continue social observation and richer
+natural opportunities as separate mechanisms, no hidden recipes.

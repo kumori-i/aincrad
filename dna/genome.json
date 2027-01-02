@@ -1326,7 +1326,8 @@
       "entry": "dna/experimental.mjs",
       "implementation": [
         "dna/experimental/own-output-continuity.mjs",
-        "dna/experimental/private-source-output-memory.mjs"
+        "dna/experimental/private-source-output-memory.mjs",
+        "dna/experimental/source-detail-inquiry.mjs"
       ],
       "factory": "createOwnOutputContinuity",
       "requires": [
@@ -1342,14 +1343,21 @@
       },
       "capabilities": [
         "own-output-continuity",
-        "private-observed-source-output-expectation"
+        "private-observed-source-output-expectation",
+        "private-source-detail-inquiry"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
         "historyLimit": 128,
         "minDistinct": 1
       },
-      "sourceOutputScope": "Opaque observed source cue and optional visible detail predict possible material output only from strictly earlier own physical detachments; unfamiliar detail signals uncertainty. No source semantics or task reward."
+      "sourceOutputScope": "Opaque observed source cue and optional visible detail predict possible material output only from strictly earlier own physical detachments; unfamiliar detail signals uncertainty. No source semantics or task reward.",
+      "sourceDetailInquiryEntrypoint": "sourceDetailInquiry",
+      "sourceDetailInquiryParameters": {
+        "nearTie": 1.5,
+        "maxOptions": 64
+      },
+      "sourceDetailInquiryScope": "Optional candidate curiosity when own familiar coarse source appearance has a visibly unfamiliar detail; only existing host action, prior own experience and safe priority. No encoded material value."
     },
     {
       "id": "derive-output-relevance",

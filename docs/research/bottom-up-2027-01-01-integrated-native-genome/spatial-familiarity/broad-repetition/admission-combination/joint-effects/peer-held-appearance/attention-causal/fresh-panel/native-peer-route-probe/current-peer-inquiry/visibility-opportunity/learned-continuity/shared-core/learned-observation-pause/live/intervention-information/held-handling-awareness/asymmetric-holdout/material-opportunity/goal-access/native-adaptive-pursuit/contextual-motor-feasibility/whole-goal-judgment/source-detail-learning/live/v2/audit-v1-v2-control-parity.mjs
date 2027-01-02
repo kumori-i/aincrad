@@ -1,0 +1,3 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';
+const h=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex'),ordinary=d=>Object.fromEntries(Object.entries(d).filter(([k])=>!['detailArm','detailOffers','detailDecisions'].includes(k)).map(([k,v])=>{if(k==='final'){v=structuredClone(v);for(const n of v)delete n.discovery.changeMemory.worldId;}return [k,h(v)];}));
+const [old,newer]=process.argv.slice(2,4).map(f=>JSON.parse(fs.readFileSync(f)));a.equal(old.detailArm,newer.detailArm);a.deepEqual(ordinary(old),ordinary(newer));const r={fields:Object.keys(ordinary(old)).length,arm:old.detailArm};fs.writeFileSync(process.argv[4],JSON.stringify(r,null,2)+'\n');console.log(JSON.stringify(r));

@@ -1,3 +1,4 @@
+import {SOURCE_DETAIL_INQUIRY_RULES} from '../experimental.mjs';
 import {SOURCE_OUTPUT_RULES,OBSERVED_SEQUENCE_RULES} from '../experimental.mjs';
 import {PLAN_FEASIBILITY_RULES} from '../experimental.mjs';
 import {OBSERVED_PLAN_ARBITRATION_RULES} from '../experimental.mjs';
@@ -88,6 +89,8 @@ assert.equal(typeof (await import('../experimental.mjs'))[byId('own-sensory-expe
 assert.deepEqual(byId('private-held-gesture-memory').parameters,HELD_GESTURE_MEMORY_RULES);
 assert.deepEqual(byId('private-held-gesture-memory').observedSequenceParameters,OBSERVED_SEQUENCE_RULES);
 assert.deepEqual(byId('own-output-continuity').sourceOutputParameters,SOURCE_OUTPUT_RULES);
+assert.deepEqual(byId('own-output-continuity').sourceDetailInquiryParameters,SOURCE_DETAIL_INQUIRY_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('own-output-continuity').sourceDetailInquiryEntrypoint],'function');
 for(const [id,entry] of [['private-held-gesture-memory','observedSequenceEntrypoint'],['private-held-gesture-memory','observedPredecessorEntrypoint'],['own-output-continuity','sourceOutputEntrypoint']])assert.equal(typeof (await import('../experimental.mjs'))[byId(id)[entry]],'function');
 assert.deepEqual(byId('own-place-sensory-recurrence').parameters,PLACE_SENSORY_RECURRENCE_RULES);
 assert.deepEqual(byId('own-intervention-information').parameters,INTERVENTION_INFORMATION_RULES);

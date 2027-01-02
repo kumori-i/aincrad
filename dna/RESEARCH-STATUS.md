@@ -1201,3 +1201,25 @@ lives had40 supported forecasts all correct but no new-detail mismatch.
 This identifies an uncertainty signal, not knowledge of what a source
 will yield. Four actual optional detail inquiry opportunities in74256,
 first gate frozen for causal test.
+
+### Jan2 06:53 UTC: source-output port and full suite
+Full package test suite passed including the extended observed-sequence,
+visible predecessor and source-detail modules. Separate native private
+source-output port replayed131 own source queries/records over four
+lives with544 exact equality/retirement checks. Actual actor curiosity
+test uses earlier receipt reconstruction; persistent port prepared for
+next integration.
+
+### Jan2 06:55 UTC: causal curiosity from personally noticed unfamiliar detail
+In the frozen74256 gate at251.05s, Aster chose strike on the different
+visible detail source rather than the ordinary inspection. Actual paid
+piece displacement yielded a strictly verified detached red material
+at254.200s; previous coarse expectation blue-black. Both exact controls
+discovered same source at258.183s (3.983s later).29 cross-arm plus77
+per-arm checks; all132 ordinary V1/V2 control fields exact. No original
+source nourishment in any arm. Improvement in physical discovery and
+earlier new experience, not survival generalization; Aster absorbed more
+overall but Mira less in divergent active life. No default activation.
+Portable curiosity ranker added to genome; full package suite just
+passed through source memory/social modules, new ranker targeted
+manifest/export and unit tests passed.
