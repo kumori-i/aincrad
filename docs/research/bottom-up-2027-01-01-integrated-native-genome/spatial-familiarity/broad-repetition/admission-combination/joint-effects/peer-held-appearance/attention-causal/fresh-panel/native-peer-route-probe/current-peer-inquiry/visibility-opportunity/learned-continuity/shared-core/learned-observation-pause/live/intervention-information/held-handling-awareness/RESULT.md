@@ -36,3 +36,9 @@ by the host, and read-only inference was not yet an actual live
 memory used in decisions. Next verify actual online private
 formation and recognition against frozen offline predictions without
 changing behavior, then test consequences in independent life.
+
+The subsequent actual online native memory replay succeeded in both
+fixed lives, all109 output fields exact,2122 checks, same234
+observations and same 189/190 selected recognition result. No
+qualifying new peer-informed sample decision emerged in either
+life under unchanged safeguards; see [live result](live-gesture/RESULT.md).

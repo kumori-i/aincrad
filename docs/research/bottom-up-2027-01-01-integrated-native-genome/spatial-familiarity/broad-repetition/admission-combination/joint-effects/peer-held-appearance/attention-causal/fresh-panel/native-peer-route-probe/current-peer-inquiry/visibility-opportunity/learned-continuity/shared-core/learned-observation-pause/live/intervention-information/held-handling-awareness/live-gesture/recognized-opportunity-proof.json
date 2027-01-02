@@ -1,0 +1,41 @@
+{
+  "checks": 450,
+  "authority": false,
+  "analysisOnly": true,
+  "out": [
+    {
+      "seed": 74241,
+      "recognized": 55,
+      "counts": {
+        "no-visible-prior-peer-sample": 77,
+        "endpoint-no-visible-prior-peer-sample": 50,
+        "endpoint-no-native-held-novel-sample": 119,
+        "preserve-known-base": 22,
+        "endpoint-preserve-known-base": 22,
+        "not-actual-unprotected-ordinary": 1,
+        "not-optional-contact": 22,
+        "endpoint-not-optional-contact": 22,
+        "no-native-held-novel-sample": 92,
+        "priority-or-scope": 9,
+        "endpoint-priority-or-scope": 9
+      },
+      "opportunities": []
+    },
+    {
+      "seed": 74242,
+      "recognized": 57,
+      "counts": {
+        "no-visible-prior-peer-sample": 50,
+        "endpoint-no-visible-prior-peer-sample": 33,
+        "preserve-known-base": 23,
+        "endpoint-preserve-known-base": 23,
+        "not-actual-unprotected-ordinary": 1,
+        "not-optional-contact": 16,
+        "endpoint-not-optional-contact": 16,
+        "endpoint-no-native-held-novel-sample": 162,
+        "no-native-held-novel-sample": 145
+      },
+      "opportunities": []
+    }
+  ]
+}
