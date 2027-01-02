@@ -159,3 +159,5 @@ export {createPrivateEpistemicRegulation,EPISTEMIC_RULES} from './experimental/p
 export {observedOutputInquiry,OBSERVED_OUTPUT_INQUIRY_RULES} from './experimental/observed-output-inquiry.mjs';
 export {createPrivateOperationCost,OPERATION_COST_RULES} from './experimental/private-operation-cost.mjs';
 export {costAwareSourceInquiry} from './experimental/cost-aware-source-inquiry.mjs';
+export {createPrivateOutputStateMemory,OUTPUT_STATE_RULES} from './experimental/private-output-state-memory.mjs';
+export {conditionalPossessionPlans,proposeConditionalPossessionGoal,POSSESSION_PLAN_RULES} from './experimental/conditional-possession-plans.mjs';

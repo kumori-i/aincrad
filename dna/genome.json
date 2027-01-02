@@ -1337,7 +1337,9 @@
         "dna/experimental/own-output-continuity.mjs",
         "dna/experimental/private-source-output-memory.mjs",
         "dna/experimental/source-detail-inquiry.mjs",
-        "dna/experimental/cost-aware-source-inquiry.mjs"
+        "dna/experimental/cost-aware-source-inquiry.mjs",
+        "dna/experimental/private-output-state-memory.mjs",
+        "dna/experimental/conditional-possession-plans.mjs"
       ],
       "factory": "createOwnOutputContinuity",
       "requires": [
@@ -1356,7 +1358,10 @@
         "private-observed-source-output-expectation",
         "private-source-detail-inquiry",
         "private-cost-aware-equivalent-inquiry",
-        "private-own-source-episodic-recall"
+        "private-own-source-episodic-recall",
+        "private-source-output-state-expectation",
+        "private-conditional-possession-chain",
+        "private-conditional-possession-purpose"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
@@ -1375,7 +1380,21 @@
       "sourceEpisodicRecall": {
         "method": "readEpisodic",
         "scope": "Earlier paid same source, currently matching observed detail and motor; consistent outcome only, availability unknown; distinct-source abstraction stays separate."
-      }
+      },
+      "outputStateEntrypoint": "createPrivateOutputStateMemory",
+      "outputStateParameters": {
+        "historyLimit": 128,
+        "minDistinct": 2
+      },
+      "outputStateScope": "Attested earlier own paid visible output and inventory-state outcomes, exact recall and distinct-source conditional state separate, no-change evidence not silently dropped. General motor-only diagnostic.",
+      "conditionalPossessionEntrypoint": "conditionalPossessionPlans",
+      "conditionalPossessionPurposeEntrypoint": "proposeConditionalPossessionGoal",
+      "conditionalPossessionParameters": {
+        "nearTie": 1.5,
+        "minBodyTargets": 2,
+        "maxOptions": 64
+      },
+      "conditionalPossessionScope": "Compose prior physical output/custody, appearance, empirical paid work and current own-body relevance. Future state and admission conditional. Optional current native alternatives only; no default authority."
     },
     {
       "id": "derive-output-relevance",
