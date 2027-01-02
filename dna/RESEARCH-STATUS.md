@@ -1499,3 +1499,18 @@ no forced material use. 87 modules,153 capabilities,5 ports, experimental
 only. Next generalize retention to ordinary self-chosen routes and
 test whether a real optional action can fulfill a personally learned
 current need without displacing care.
+
+### Jan 2: personal-purpose private intention (first calibration)
+87 modules,154 capabilities,5 ports. Generalize previous observed-route
+intention to ordinary actual base-selected paid reached approach with
+same visible detail and earlier own actual acquisition/sample/body
+relief. A tentative intent forms with one own source, action promotion
+requires distinct supporting sources for current need, paid care and
+a genuine offered motor; never force action or material value.
+74275 calibration: 26 actual arrivals,12 formations,14 optional reads,
+one after paid care. Mira formed from two previously helpful materials
+but thirst was quenched and energy waning; correctly did not promote
+grasp. 2,105 independent receipt/state checks,136 own bodily chains,
+166 prior native streams exact except final validated UUID. Full package
+regression passed, fresh holdout/native social matched control pending.
+No default/main/save/production changes.

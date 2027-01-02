@@ -12,3 +12,12 @@ and replays the private states and optional reads. Previous calibration
 full-stream hashes independently retained in the preceding archive can be
 compared with audit-calibration-parity.py. No active behavior unless a
 prospectively defined genuine gate exists; preserve all nulls.
+
+74275 calibration completed and full raw SHA, independent evidence replay
+and exact native calibration parity archived. The new native shadow is
+bitwise equivalent in all 166 prior streams except the validated unique
+world UUID; no old policy was altered. Additional independent 74280
+social control uses the same frozen host:
+`CUSTODY_APPROACH_ARM=memory-withheld bash reproduce.sh SCRATCH fresh 1 shadow 1800`.
+This paired control was selected when a genuine new observed opportunity
+route appeared, not based on downstream benefit.

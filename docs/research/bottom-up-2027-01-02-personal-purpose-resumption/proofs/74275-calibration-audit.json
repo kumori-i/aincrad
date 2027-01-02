@@ -1,0 +1,4849 @@
+{
+  "seed": 74275,
+  "seconds": 899.9999999995101,
+  "arm": "shadow",
+  "rawSha256": "fc6e78723b5bb3e41a74f60fe29add6bd6efd883d42b069ed6a72499de6d5f78",
+  "checks": 2105,
+  "verifiedBodyChains": 136,
+  "prospectiveBodyPurpose": {
+    "coarse": {
+      "chains": 73,
+      "needs": 23,
+      "conditionalPredictions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unmatchedPath": 0,
+      "abstainedAxes": 23
+    },
+    "detail": {
+      "chains": 73,
+      "needs": 23,
+      "conditionalPredictions": 0,
+      "correct": 0,
+      "wrong": 0,
+      "unmatchedPath": 0,
+      "abstainedAxes": 23
+    }
+  },
+  "bodyPurposeForecasts": [
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:848",
+      "motor": "grasp",
+      "t": 3466,
+      "at": 57.76666666666467,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:849",
+      "motor": "grasp",
+      "t": 4095,
+      "at": 68.24999999999741,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:602",
+      "motor": "pull",
+      "t": 3210,
+      "at": 53.499999999998245,
+      "sourceDetail": "oval dark red growths",
+      "actualOutput": "[\"oval\",\"dark red\",\"finely dimpled\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:773",
+      "motor": "pull",
+      "t": 13467,
+      "at": 224.45000000007076,
+      "sourceDetail": "small oval clusters orange growths",
+      "actualOutput": "[\"small oval clusters\",\"orange\",\"fine matte skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:851",
+      "motor": "grasp",
+      "t": 4818,
+      "at": 80.29999999999673,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:773",
+      "motor": "pull",
+      "t": 13467,
+      "at": 224.45000000007076,
+      "sourceDetail": "small oval clusters orange growths",
+      "actualOutput": "[\"small oval clusters\",\"orange\",\"fine matte skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:855",
+      "motor": "grasp",
+      "t": 7839,
+      "at": 130.6499999999961,
+      "sourceDetail": null,
+      "actualOutput": "[\"flattened lobed round\",\"dull olive green\",\"lightly ridged skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:599",
+      "motor": "pull",
+      "t": 2398,
+      "at": 39.96666666666568,
+      "sourceDetail": "dense blades",
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:167",
+      "motor": "pull",
+      "t": 5843,
+      "at": 97.38333333332909,
+      "sourceDetail": "dense blades",
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:858",
+      "motor": "grasp",
+      "t": 21432,
+      "at": 357.2000000000038,
+      "sourceDetail": null,
+      "actualOutput": "[\"small oval clusters\",\"orange\",\"fine matte skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:858",
+      "motor": "grasp",
+      "t": 21432,
+      "at": 357.2000000000038,
+      "sourceDetail": null,
+      "actualOutput": "[\"small oval clusters\",\"orange\",\"fine matte skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:862",
+      "motor": "grasp",
+      "t": 12991,
+      "at": 216.5166666667311,
+      "sourceDetail": null,
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:858",
+      "motor": "grasp",
+      "t": 21432,
+      "at": 357.2000000000038,
+      "sourceDetail": null,
+      "actualOutput": "[\"small oval clusters\",\"orange\",\"fine matte skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:600",
+      "motor": "pull",
+      "t": 22457,
+      "at": 374.2833333333216,
+      "sourceDetail": "dense blades",
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:868",
+      "motor": "grasp",
+      "t": 26500,
+      "at": 441.66666666659364,
+      "sourceDetail": null,
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "aster",
+      "source": "object:879",
+      "motor": "grasp",
+      "t": 28635,
+      "at": 477.2499999998946,
+      "sourceDetail": null,
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:866",
+      "motor": "grasp",
+      "t": 30108,
+      "at": 501.7999999998723,
+      "sourceDetail": null,
+      "actualOutput": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "unchanged",
+        "thirst": "easing",
+        "energy": "unchanged",
+        "pain": "none",
+        "effect": "water relief"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    },
+    {
+      "actor": "mira",
+      "source": "object:893",
+      "motor": "grasp",
+      "t": 50893,
+      "at": 848.2166666662239,
+      "sourceDetail": null,
+      "actualOutput": "[\"tiny round clusters\",\"blue-black\",\"firm skin\"]",
+      "secondMotor": "sample",
+      "feedback": {
+        "hunger": "easing",
+        "thirst": "unchanged",
+        "energy": "easing",
+        "pain": "none",
+        "effect": "sustained"
+      },
+      "forecasts": {
+        "coarse": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        },
+        "detail": {
+          "needs": [
+            "energy"
+          ],
+          "eligible": false,
+          "conditional": [],
+          "matchingActualPath": [],
+          "adverse": false
+        }
+      }
+    }
+  ],
+  "arrivals": 26,
+  "formations": [
+    {
+      "actor": "mira",
+      "target": "object:164",
+      "at": 372.91666666665617,
+      "t": 22375,
+      "priorSources": [
+        "object:599"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 373.58333333332223,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:164"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 22415,
+          "at": 373.58333333332223,
+          "target": "object:164",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:164"
+            },
+            "score": 10.901422052178532,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:164"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:774",
+      "at": 508.8999999998658,
+      "t": 30534,
+      "priorSources": [
+        "object:167"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 509.5666666665319,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:774"
+        }
+      },
+      "queries": [
+        {
+          "actor": "aster",
+          "t": 30574,
+          "at": 509.5666666665319,
+          "target": "object:774",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:774"
+            },
+            "score": 9.993076285347342,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:774"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:167",
+      "at": 510.9999999998639,
+      "t": 30660,
+      "priorSources": [
+        "object:599"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 513.4999999998616,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "strike",
+          "targetId": "object:167"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 30700,
+          "at": 511.66666666653,
+          "target": "object:167",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:770"
+            },
+            "score": 10.845282819122076,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:770"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:596",
+      "at": 636.7666666664162,
+      "t": 38206,
+      "priorSources": [
+        "object:599"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 637.4333333330823,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:596"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 38246,
+          "at": 637.4333333330823,
+          "target": "object:596",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:596"
+            },
+            "score": 10.323756599798799,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:596"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:880",
+      "at": 644.7999999997422,
+      "t": 38688,
+      "priorSources": [
+        "object:862"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 647.2666666664066,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:880"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 38728,
+          "at": 645.4666666664083,
+          "target": "object:880",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:860"
+            },
+            "score": 10.127490633167326,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:860"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 38836,
+          "at": 647.2666666664066,
+          "target": "object:880",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:880"
+            },
+            "score": 9.579949884675443,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:880"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:164",
+      "at": 659.9499999997284,
+      "t": 39597,
+      "priorSources": [
+        "object:167",
+        "object:600"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 660.6166666663945,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:164"
+        }
+      },
+      "queries": [
+        {
+          "actor": "aster",
+          "t": 39637,
+          "at": 660.6166666663945,
+          "target": "object:164",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:164"
+            },
+            "score": 10.749704033602029,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:164"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:598",
+      "at": 673.4166666663829,
+      "t": 40405,
+      "priorSources": [
+        "object:599"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 674.0833333330489,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:598"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 40445,
+          "at": 674.0833333330489,
+          "target": "object:598",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:598"
+            },
+            "score": 10.682078490965068,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:598"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:596",
+      "at": 713.5499999996797,
+      "t": 42813,
+      "priorSources": [
+        "object:167",
+        "object:600"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 714.2166666663458,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:596"
+        }
+      },
+      "queries": [
+        {
+          "actor": "aster",
+          "t": 42853,
+          "at": 714.2166666663458,
+          "target": "object:596",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "damp",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:596"
+            },
+            "score": 10.571673713158816,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:596"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:888",
+      "at": 826.7166666662434,
+      "t": 49603,
+      "priorSources": [
+        "object:862",
+        "object:866"
+      ],
+      "paidCare": {
+        "at": 832.0833333329052,
+        "paid": 0.5666666666661513,
+        "motor": "move"
+      },
+      "retired": {
+        "at": 834.0833333329034,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:888"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 49643,
+          "at": 827.3833333329095,
+          "target": "object:888",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:892"
+            },
+            "score": 10.65144348051399,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:892"
+          }
+        },
+        {
+          "actor": "mira",
+          "t": 50045,
+          "at": 834.0833333329034,
+          "target": "object:888",
+          "reason": "no-current-supported-purpose",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "none"
+          },
+          "appraisals": [
+            {
+              "motor": "grasp",
+              "index": 8,
+              "appraisal": {
+                "reason": "learned-benefit-not-currently-needed",
+                "authority": false,
+                "uncertain": true,
+                "purpose": {
+                  "needs": [
+                    "energy"
+                  ],
+                  "adverse": false,
+                  "support": [],
+                  "eligible": false
+                },
+                "potentialReliefAxes": [
+                  "thirst"
+                ],
+                "availability": "offered-now",
+                "readiness": {
+                  "baseline": {
+                    "p": 0.6363636363636364,
+                    "targets": 9
+                  },
+                  "contextual": {
+                    "p": 0.875,
+                    "targets": 6
+                  },
+                  "selected": 0.875,
+                  "matched": [
+                    {
+                      "target": "object:599",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:602",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:850",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:854",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:859",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:866",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:600",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:857",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:858",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:164",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:165",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:872",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:860",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:773",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:601",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:878",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:880",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:885",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:886",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:883",
+                      "votes": [
+                        1
+                      ]
+                    },
+                    {
+                      "target": "object:887",
+                      "votes": [
+                        1
+                      ]
+                    }
+                  ],
+                  "tentative": 1,
+                  "contextGuaranteed": false
+                },
+                "expectation": {
+                  "paths": [
+                    {
+                      "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                      "secondMotor": "sample",
+                      "effects": {
+                        "hunger": {
+                          "reason": "insufficient-evidence",
+                          "supports": [],
+                          "harms": []
+                        },
+                        "thirst": {
+                          "reason": "conditional-relief",
+                          "supports": [
+                            {
+                              "sourceTarget": "object:862",
+                              "recognitionEvent": 399,
+                              "recognizedAt": 496.4333333332105
+                            },
+                            {
+                              "sourceTarget": "object:866",
+                              "recognitionEvent": 534,
+                              "recognizedAt": 776.9333333329554
+                            }
+                          ],
+                          "harms": []
+                        },
+                        "energy": {
+                          "reason": "insufficient-evidence",
+                          "supports": [],
+                          "harms": []
+                        }
+                      }
+                    }
+                  ],
+                  "guaranteed": false
+                },
+                "disagreement": false,
+                "guaranteed": false
+              }
+            }
+          ],
+          "incumbent": {
+            "reason": "insufficient-personal-bodily-support",
+            "authority": false,
+            "uncertain": true,
+            "purpose": {
+              "needs": [
+                "energy"
+              ],
+              "adverse": false,
+              "support": [],
+              "eligible": false
+            },
+            "potentialReliefAxes": [],
+            "availability": "offered-now",
+            "readiness": {
+              "baseline": {
+                "p": 0.9090909090909091,
+                "targets": 9
+              },
+              "contextual": {
+                "p": 0.8888888888888888,
+                "targets": 7
+              },
+              "selected": 0.9090909090909091,
+              "matched": [],
+              "tentative": null,
+              "contextGuaranteed": false
+            },
+            "expectation": {
+              "paths": [],
+              "guaranteed": false
+            },
+            "disagreement": false,
+            "guaranteed": false
+          },
+          "frozenAtFormation": {
+            "reason": "no-current-supported-purpose",
+            "appraisals": [
+              {
+                "motor": "grasp",
+                "index": 8,
+                "appraisal": {
+                  "reason": "learned-benefit-not-currently-needed",
+                  "authority": false,
+                  "uncertain": true,
+                  "purpose": {
+                    "needs": [
+                      "energy"
+                    ],
+                    "adverse": false,
+                    "support": [],
+                    "eligible": false
+                  },
+                  "potentialReliefAxes": [
+                    "thirst"
+                  ],
+                  "availability": "offered-now",
+                  "readiness": {
+                    "baseline": {
+                      "p": 0.6363636363636364,
+                      "targets": 9
+                    },
+                    "contextual": {
+                      "p": 0.875,
+                      "targets": 6
+                    },
+                    "selected": 0.875,
+                    "matched": [
+                      {
+                        "target": "object:599",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:602",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:850",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:854",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:859",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:866",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:600",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:857",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:858",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:164",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:165",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:872",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:860",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:773",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:601",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:878",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:880",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:885",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:886",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:883",
+                        "votes": [
+                          1
+                        ]
+                      },
+                      {
+                        "target": "object:887",
+                        "votes": [
+                          1
+                        ]
+                      }
+                    ],
+                    "tentative": 1,
+                    "contextGuaranteed": false
+                  },
+                  "expectation": {
+                    "paths": [
+                      {
+                        "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                        "secondMotor": "sample",
+                        "effects": {
+                          "hunger": {
+                            "reason": "insufficient-evidence",
+                            "supports": [],
+                            "harms": []
+                          },
+                          "thirst": {
+                            "reason": "conditional-relief",
+                            "supports": [
+                              {
+                                "sourceTarget": "object:862",
+                                "recognitionEvent": 399,
+                                "recognizedAt": 496.4333333332105
+                              },
+                              {
+                                "sourceTarget": "object:866",
+                                "recognitionEvent": 534,
+                                "recognizedAt": 776.9333333329554
+                              }
+                            ],
+                            "harms": []
+                          },
+                          "energy": {
+                            "reason": "insufficient-evidence",
+                            "supports": [],
+                            "harms": []
+                          }
+                        }
+                      }
+                    ],
+                    "guaranteed": false
+                  },
+                  "disagreement": false,
+                  "guaranteed": false
+                }
+              }
+            ]
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:888"
+            },
+            "score": 9.975723763462156,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:888"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:772",
+      "at": 828.7166666662416,
+      "t": 49723,
+      "priorSources": [
+        "object:167",
+        "object:600"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 829.3833333329077,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:772"
+        }
+      },
+      "queries": [
+        {
+          "actor": "aster",
+          "t": 49763,
+          "at": 829.3833333329077,
+          "target": "object:772",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "hot",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:772"
+            },
+            "score": 9.821431989781559,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:772"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "aster",
+      "target": "object:95",
+      "at": 854.2333333328851,
+      "t": 51254,
+      "priorSources": [
+        "object:167",
+        "object:600"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 854.8999999995511,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:95"
+        }
+      },
+      "queries": [
+        {
+          "actor": "aster",
+          "t": 51294,
+          "at": 854.8999999995511,
+          "target": "object:95",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:95"
+            },
+            "score": 9.41097268043086,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:95"
+          }
+        }
+      ]
+    },
+    {
+      "actor": "mira",
+      "target": "object:95",
+      "at": 875.0166666661995,
+      "t": 52501,
+      "priorSources": [
+        "object:599"
+      ],
+      "paidCare": null,
+      "retired": {
+        "at": 875.6833333328656,
+        "reason": "own-investigation-selected",
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:95"
+        }
+      },
+      "queries": [
+        {
+          "actor": "mira",
+          "t": 52541,
+          "at": 875.6833333328656,
+          "target": "object:95",
+          "reason": "no-actual-care-interruption",
+          "body": {
+            "hunger": "content",
+            "thirst": "quenched",
+            "thermal": "warm",
+            "energy": "waning",
+            "stamina": "breathing hard",
+            "fatigue": "fresh",
+            "sleepiness": "alert",
+            "pain": "none",
+            "wetness": "dry",
+            "overall": "settled",
+            "activity": "awake",
+            "digestion": "settled",
+            "sleep": "awake",
+            "relief": "easing"
+          },
+          "appraisals": [],
+          "incumbent": null,
+          "frozenAtFormation": {
+            "reason": "no-actual-care-interruption",
+            "appraisals": []
+          },
+          "selection": 0,
+          "base": {
+            "action": {
+              "type": "inspect_object",
+              "targetId": "object:95"
+            },
+            "score": 9.587512028869241,
+            "origin": null
+          },
+          "actual": {
+            "type": "inspect_object",
+            "targetId": "object:95"
+          }
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "actor": "mira",
+      "t": 22415,
+      "at": 373.58333333332223,
+      "target": "object:164",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:164"
+        },
+        "score": 10.901422052178532,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:164"
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 30574,
+      "at": 509.5666666665319,
+      "target": "object:774",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:774"
+        },
+        "score": 9.993076285347342,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:774"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 30700,
+      "at": 511.66666666653,
+      "target": "object:167",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:770"
+        },
+        "score": 10.845282819122076,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:770"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38246,
+      "at": 637.4333333330823,
+      "target": "object:596",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:596"
+        },
+        "score": 10.323756599798799,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:596"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38728,
+      "at": 645.4666666664083,
+      "target": "object:880",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:860"
+        },
+        "score": 10.127490633167326,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:860"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 38836,
+      "at": 647.2666666664066,
+      "target": "object:880",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:880"
+        },
+        "score": 9.579949884675443,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:880"
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 39637,
+      "at": 660.6166666663945,
+      "target": "object:164",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:164"
+        },
+        "score": 10.749704033602029,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:164"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 40445,
+      "at": 674.0833333330489,
+      "target": "object:598",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:598"
+        },
+        "score": 10.682078490965068,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:598"
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 42853,
+      "at": 714.2166666663458,
+      "target": "object:596",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "damp",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:596"
+        },
+        "score": 10.571673713158816,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:596"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 49643,
+      "at": 827.3833333329095,
+      "target": "object:888",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:892"
+        },
+        "score": 10.65144348051399,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:892"
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 49763,
+      "at": 829.3833333329077,
+      "target": "object:772",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:772"
+        },
+        "score": 9.821431989781559,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:772"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 50045,
+      "at": 834.0833333329034,
+      "target": "object:888",
+      "reason": "no-current-supported-purpose",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "hot",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "none"
+      },
+      "appraisals": [
+        {
+          "motor": "grasp",
+          "index": 8,
+          "appraisal": {
+            "reason": "learned-benefit-not-currently-needed",
+            "authority": false,
+            "uncertain": true,
+            "purpose": {
+              "needs": [
+                "energy"
+              ],
+              "adverse": false,
+              "support": [],
+              "eligible": false
+            },
+            "potentialReliefAxes": [
+              "thirst"
+            ],
+            "availability": "offered-now",
+            "readiness": {
+              "baseline": {
+                "p": 0.6363636363636364,
+                "targets": 9
+              },
+              "contextual": {
+                "p": 0.875,
+                "targets": 6
+              },
+              "selected": 0.875,
+              "matched": [
+                {
+                  "target": "object:599",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:602",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:850",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:854",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:859",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:866",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:600",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:857",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:858",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:164",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:165",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:872",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:860",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:773",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:601",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:878",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:880",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:885",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:886",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:883",
+                  "votes": [
+                    1
+                  ]
+                },
+                {
+                  "target": "object:887",
+                  "votes": [
+                    1
+                  ]
+                }
+              ],
+              "tentative": 1,
+              "contextGuaranteed": false
+            },
+            "expectation": {
+              "paths": [
+                {
+                  "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                  "secondMotor": "sample",
+                  "effects": {
+                    "hunger": {
+                      "reason": "insufficient-evidence",
+                      "supports": [],
+                      "harms": []
+                    },
+                    "thirst": {
+                      "reason": "conditional-relief",
+                      "supports": [
+                        {
+                          "sourceTarget": "object:862",
+                          "recognitionEvent": 399,
+                          "recognizedAt": 496.4333333332105
+                        },
+                        {
+                          "sourceTarget": "object:866",
+                          "recognitionEvent": 534,
+                          "recognizedAt": 776.9333333329554
+                        }
+                      ],
+                      "harms": []
+                    },
+                    "energy": {
+                      "reason": "insufficient-evidence",
+                      "supports": [],
+                      "harms": []
+                    }
+                  }
+                }
+              ],
+              "guaranteed": false
+            },
+            "disagreement": false,
+            "guaranteed": false
+          }
+        }
+      ],
+      "incumbent": {
+        "reason": "insufficient-personal-bodily-support",
+        "authority": false,
+        "uncertain": true,
+        "purpose": {
+          "needs": [
+            "energy"
+          ],
+          "adverse": false,
+          "support": [],
+          "eligible": false
+        },
+        "potentialReliefAxes": [],
+        "availability": "offered-now",
+        "readiness": {
+          "baseline": {
+            "p": 0.9090909090909091,
+            "targets": 9
+          },
+          "contextual": {
+            "p": 0.8888888888888888,
+            "targets": 7
+          },
+          "selected": 0.9090909090909091,
+          "matched": [],
+          "tentative": null,
+          "contextGuaranteed": false
+        },
+        "expectation": {
+          "paths": [],
+          "guaranteed": false
+        },
+        "disagreement": false,
+        "guaranteed": false
+      },
+      "frozenAtFormation": {
+        "reason": "no-current-supported-purpose",
+        "appraisals": [
+          {
+            "motor": "grasp",
+            "index": 8,
+            "appraisal": {
+              "reason": "learned-benefit-not-currently-needed",
+              "authority": false,
+              "uncertain": true,
+              "purpose": {
+                "needs": [
+                  "energy"
+                ],
+                "adverse": false,
+                "support": [],
+                "eligible": false
+              },
+              "potentialReliefAxes": [
+                "thirst"
+              ],
+              "availability": "offered-now",
+              "readiness": {
+                "baseline": {
+                  "p": 0.6363636363636364,
+                  "targets": 9
+                },
+                "contextual": {
+                  "p": 0.875,
+                  "targets": 6
+                },
+                "selected": 0.875,
+                "matched": [
+                  {
+                    "target": "object:599",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:602",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:850",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:854",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:859",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:866",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:600",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:857",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:858",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:164",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:165",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:872",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:860",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:773",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:601",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:878",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:880",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:885",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:886",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:883",
+                    "votes": [
+                      1
+                    ]
+                  },
+                  {
+                    "target": "object:887",
+                    "votes": [
+                      1
+                    ]
+                  }
+                ],
+                "tentative": 1,
+                "contextGuaranteed": false
+              },
+              "expectation": {
+                "paths": [
+                  {
+                    "outputCue": "[\"long narrow blades\",\"green\",\"fibrous\"]",
+                    "secondMotor": "sample",
+                    "effects": {
+                      "hunger": {
+                        "reason": "insufficient-evidence",
+                        "supports": [],
+                        "harms": []
+                      },
+                      "thirst": {
+                        "reason": "conditional-relief",
+                        "supports": [
+                          {
+                            "sourceTarget": "object:862",
+                            "recognitionEvent": 399,
+                            "recognizedAt": 496.4333333332105
+                          },
+                          {
+                            "sourceTarget": "object:866",
+                            "recognitionEvent": 534,
+                            "recognizedAt": 776.9333333329554
+                          }
+                        ],
+                        "harms": []
+                      },
+                      "energy": {
+                        "reason": "insufficient-evidence",
+                        "supports": [],
+                        "harms": []
+                      }
+                    }
+                  }
+                ],
+                "guaranteed": false
+              },
+              "disagreement": false,
+              "guaranteed": false
+            }
+          }
+        ]
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:888"
+        },
+        "score": 9.975723763462156,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:888"
+      }
+    },
+    {
+      "actor": "aster",
+      "t": 51294,
+      "at": 854.8999999995511,
+      "target": "object:95",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:95"
+        },
+        "score": 9.41097268043086,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:95"
+      }
+    },
+    {
+      "actor": "mira",
+      "t": 52541,
+      "at": 875.6833333328656,
+      "target": "object:95",
+      "reason": "no-actual-care-interruption",
+      "body": {
+        "hunger": "content",
+        "thirst": "quenched",
+        "thermal": "warm",
+        "energy": "waning",
+        "stamina": "breathing hard",
+        "fatigue": "fresh",
+        "sleepiness": "alert",
+        "pain": "none",
+        "wetness": "dry",
+        "overall": "settled",
+        "activity": "awake",
+        "digestion": "settled",
+        "sleep": "awake",
+        "relief": "easing"
+      },
+      "appraisals": [],
+      "incumbent": null,
+      "frozenAtFormation": {
+        "reason": "no-actual-care-interruption",
+        "appraisals": []
+      },
+      "selection": 0,
+      "base": {
+        "action": {
+          "type": "inspect_object",
+          "targetId": "object:95"
+        },
+        "score": 9.587512028869241,
+        "origin": null
+      },
+      "actual": {
+        "type": "inspect_object",
+        "targetId": "object:95"
+      }
+    }
+  ],
+  "counts": {
+    "no-own-bodily-purpose": 14,
+    "retain-personal-purpose": 12,
+    "no-actual-care-interruption": 13,
+    "own-investigation-selected": 12,
+    "retained": 5,
+    "suspended-for-care": 1,
+    "care-completed-intention-retained": 1,
+    "care-still-prioritized": 2,
+    "no-current-supported-purpose": 1
+  },
+  "actualChoices": 0
+}
