@@ -1,0 +1,132 @@
+--- held-gesture-live-run.mjs
++++ held-gesture-live-run.mjs
+@@ -1,3 +1,6 @@
++import {createPrivatePersonalPurpose} from './private-personal-purpose.mjs';
++import {createOwnReadinessMemory} from './own-readiness.mjs';
++import {ownMenuBatch} from './native-readiness-port.mjs';
+ import {createPrivateOpportunityIntention} from './private-opportunity-intention.mjs';
+ import {tentativeObservedCustodyApproach} from './tentative-observed-custody-approach.mjs';
+ import {createNativeCustodyRelationPort} from './native-custody-relation-port.mjs';
+@@ -353,6 +356,59 @@
+  const rec={t:tick,actor:n.id,scope:p.sx,args,result,selected,prospective,withheld};resumeOffers.push(rec);if(prospective)resumePending=rec;
+  return selected||undefined;
+ }
++const personalArm=process.env.PERSONAL_ARM||'shadow';a.ok(['shadow','active','memory-withheld'].includes(personalArm));
++const personalPorts=new Map(),personalEvents=[],personalOffers=[],personalDecisions=[];let personalPending=null,personalUsed=false;
++function personalPort(sx){
++ const k=JSON.stringify(sx),old=personalPorts.get(sx.actor);if(old&&old.k===k)return old;
++ if(old){old.model.close();old.readiness.close();}
++ let permit=null;const model=createPrivatePersonalPurpose(sx,(_,kind,raw)=>raw===permit&&kind===permit.kind?raw:null);
++ const readiness=createOwnReadinessMemory(sx,(_,m)=>ownMenuBatch(sx,m,DISCOVERY_RULES.reach));
++ const p={k,sx,model,readiness,call(method,e){permit=e;try{return model[method](e);}finally{permit=null;}}};personalPorts.set(sx.actor,p);return p;
++}
++function personalPrior(sx,atTick){
++ return chainReceipts.filter(x=>x.t<atTick&&x.record.actor===sx.actor&&x.record.session===sx.session&&x.record.epoch===sx.epoch&&x.record.scene===sx.scene).flatMap(x=>{
++  const r=x.record,c=contacts.find(c=>c.actorId===r.actor&&c.completion.token.session===r.session&&c.completion.token.epoch===r.epoch&&c.completion.eventId===r.firstEvent&&c.request.targetId===r.sourceTarget&&c.end.elapsed===r.acquiredAt&&c.start.scene===r.scene&&c.completion.result.ok&&c.completion.result.durationSeconds>0&&c.end.inventory.includes(r.outputTarget));
++  const src=c?.start.objects.find(o=>o.id===r.sourceTarget&&cue(o)===r.sourceCue),output=c?.end.objects.find(o=>o.id===r.outputTarget&&cue(o)===r.outputCue);
++  if(!src||!output)return [];
++  const sample=metabolicReceipts.find(y=>y.actor===r.actor&&y.event===r.secondEvent&&y.receipt.token.session===r.session&&y.receipt.token.epoch===r.epoch&&y.request.targetId===r.outputTarget&&y.receipt.end.at===r.sampledAt&&y.receipt.result.ingestionId===r.ingestionId&&y.receipt.result.ok&&y.receipt.result.durationSeconds>0);
++  const f=authenticBodyFeedback.find(y=>y.t<atTick&&y.actor===r.actor&&y.epoch===r.epoch&&y.authentic&&y.feedback.id===r.feedbackId&&y.feedback.ingestionId===r.ingestionId&&y.feedback.actionId===r.secondEvent);
++  return sample&&f&&['effect','hunger','thirst','energy','pain'].every(k=>f.feedback[k]===r[k])?[{t:x.t,record:r,sourceDetail:src.appearance.details??null}]:[];
++ });
++}
++function personalArrival(n,m){
++ const target=m.choice.origin?.objectId,sc=scope.get(n.id);if(!target||!sc||m.entry.trace.selected!==0||m.outcome.reason!=='reached'||m.completion.result.ok!==true||m.completion.result.code!=='ARRIVED'||m.end.scene!==m.entry.view.scene||m.completion.token.session!==sc.session||m.completion.token.epoch!==sc.epoch)return;
++ const sx={...sc,scene:m.end.scene},d=decisions.find(e=>e.actor===n.id&&e.epoch===sx.epoch&&e.t===m.entry.t&&same(e.action,m.choice.action)),before=m.entry.view.objects.find(o=>o.id===target),after=m.end.objects.find(o=>o.id===target);
++ if(!d||d.need!=='understanding'||!before||!after)return;
++ const receipt=m.completion,e={...sx,kind:'arrival',t:m.endTick,at:m.end.elapsed,decisionTick:m.entry.t,startedAt:m.entry.at,paid:receipt.result.durationSeconds,receipt:JSON.stringify([receipt.token,receipt.eventId]),target,before,after,selected:m.entry.trace.selected,need:d.need,action:m.choice.action,actual:d.action,reached:true,novel:!decisions.some(x=>x.actor===n.id&&x.epoch===sx.epoch&&x.t<m.entry.t&&x.action?.targetId===target),own:personalPrior(sx,m.entry.t)};
++ const p=personalPort(sx),z=p.call('form',e);personalEvents.push({t:tick,actor:n.id,kind:'arrival',e,z});
++}
++function personalRecord(n,d){
++ const p=personalPorts.get(n.id);if(!p?.model.inspect())return;
++ if(n.epoch!==p.sx.epoch||n.scene!==p.sx.scene||scope.get(n.id)?.session!==p.sx.session){p.model.close();p.readiness.close();personalPorts.delete(n.id);return;}
++ const e={...p.sx,kind:'decision',t:tick,at:n.elapsed,care:['food','rest','water','thermal','safety','survival'].includes(d.need),action:structuredClone(d.action)};
++ const z=p.call('record',e);personalEvents.push({t:tick,actor:n.id,kind:'decision',e,z});
++}
++function personalCare(n,r,rs){
++ const p=personalPorts.get(n.id),g=p?.model.inspect();if(!g?.interruption||g.paidCare||r.token.session!==p.sx.session||r.token.epoch!==p.sx.epoch||r.end.scene!==p.sx.scene)return;
++ const request=rs.find(x=>x.row.kind==='request'),dispatch=rs.find(x=>x.row.kind==='dispatch-return')?.row;
++ const d=request&&decisions.find(x=>x.actor===n.id&&x.epoch===p.sx.epoch&&x.t===request.t&&x.t===g.interruption.t&&x.at===request.row.start.at&&same(x.action,r.request));
++ if(!d||!dispatch||dispatch.admitted!==true||dispatch.threw!==false||r.link!=='exact-active-or-synchronous-request'||!same(dispatch.normalizedRequest,r.request)||!(request.row.recordSequence<dispatch.recordSequence&&dispatch.recordSequence<r.recordSequence)||r.result.ok!==true||!(r.result.durationSeconds>0))return;
++ const e={...p.sx,kind:'care-completion',decisionTick:d.t,action:d.action.type,t:tick,startedAt:request.row.start.at,at:r.end.at,paid:r.result.durationSeconds,ok:true,receipt:JSON.stringify([r.token,r.eventId])};
++ const z=p.call('care',e);personalEvents.push({t:tick,actor:n.id,kind:'care-completion',e,z});
++}
++function personalInquiry(n,cs,sequence,freeHand){
++ const p=personalPorts.get(n.id),g=p?.model.inspect();
++ if(!g||personalUsed||resumePending||proposal||agencyPending||capacityPending||preparedPending||detailPending||socialResourcePending||socialAccessPending||capacityOffers.some(o=>o.actor===n.id)||n.epoch!==p.sx.epoch||n.scene!==p.sx.scene)return undefined;
++ const args={...p.sx,t:tick,at:n.elapsed,view:view(n),choices:cs,sequence,freeHand,bodySafe:bodyAllows(bodySignals(n),n.lifecycle),body:bodySignals(n),protectedRank:false,own:personalPrior(p.sx,tick),reach:DISCOVERY_RULES.reach};
++ const result=p.model.read(args,p.readiness);let selected=0,prospective=false;
++ if(result.reason==='eligible-resumed-personal-purpose'){
++  console.error('NATURAL-PERSONAL-PURPOSE',n.id,n.elapsed,JSON.stringify(result.base),JSON.stringify(result.choice),personalArm);
++  if(personalArm!=='shadow'){personalUsed=true;prospective=true;if(personalArm==='active')selected=result.index;}
++ }
++ const rec={t:tick,actor:n.id,scope:p.sx,args,result,selected,prospective};personalOffers.push(rec);if(prospective)personalPending=rec;
++ return selected||undefined;
++}
++
+ const selfCustodyFrames=[],custodyRelationPorts=new Map(),custodyRelationRetired=[];let custodyRowCursor=0,custodySnapshotCursor=0;
+ const frames=[],menuBodies=[],presentation=createCarriedPresentation(),radialLearned=[],radialFull=[],radialPrefix=[],socialPredictions=[],socialRegistered=[],socialObserved=[],appraisalEvents=[],expressionObservations=[],expressionCalibrations=[],expressionWitnesses=[],archiveForecasts=[];
+ const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+@@ -623,7 +679,7 @@
+   const sx={...sc,scene:v.scene},entry={t:tick,at:n.elapsed,view:v,records:memories.get(n.id).inspect(),trace:{choices:cs,selected:0,sequence,freeHand},body:bodySignals(n),lifecycle:n.lifecycle};
+   const prior=maybeDetailInquiry(n,entry,sx);if(prior!==undefined||detailPending)return prior;const social=maybeSocialResourceAlternative(n,entry,sx);if(social!==undefined||socialResourcePending)return social;return maybeSocialAccessAlternative(n,entry,sx);
+  },
+- chooseResumedOpportunity(n,cs,sequence,freeHand){return resumeInquiry(n,cs,sequence,freeHand);},
++ chooseResumedOpportunity(n,cs,sequence,freeHand){const z=resumeInquiry(n,cs,sequence,freeHand);return z??personalInquiry(n,cs,sequence,freeHand);},
+  chooseObservedCustodyRoute(n,cs,sequence,freeHand){return custodyApproach(n,cs,sequence,freeHand);},
+  observeLate(n,trace){
+   menuBodies.push({t:tick,actor:n.id,body:bodySignals(n),lifecycle:n.lifecycle});
+@@ -652,7 +708,8 @@
+  decision(n,d){
+   linkAccessDecision(n,d);
+   if(resumePending){const r=resumePending;resumePending=null;a.equal(r.t,tick);a.equal(r.actor,n.id);a.equal(d.need,'understanding');a.deepEqual(d.action,r.args.choices[r.selected].action);resumeDecisions.push({...r,actual:structuredClone(d.action),need:d.need});}
+-  resumeRecord(n,d);
++  if(personalPending){const r=personalPending;personalPending=null;a.equal(r.t,tick);a.equal(r.actor,n.id);a.equal(d.need,"understanding");a.deepEqual(d.action,r.args.choices[r.selected].action);personalDecisions.push({...r,actual:structuredClone(d.action),need:d.need});}
++  resumeRecord(n,d);personalRecord(n,d);
+   if(custodyApproachPending){const r=custodyApproachPending;custodyApproachPending=null;a.equal(r.t,tick);a.equal(r.actor,n.id);custodyApproachDecisions.push({...r,actual:structuredClone(d.action),actualNeed:d.need,exact:same(d.action,r.args.choices[r.selected].action)&&d.need==='understanding'});}
+   if(socialAccessPending){const r=socialAccessPending;socialAccessPending=null;a.equal(r.t,tick);a.equal(r.actor,n.id);socialAccessDecisions.push({...r,actual:structuredClone(d.action),actualNeed:d.need,exact:same(d.action,r.args.choices[r.selected].action)&&d.need==='understanding'});}
+   if(socialResourcePending){const r=socialResourcePending;socialResourcePending=null;a.equal(r.t,tick);a.equal(r.actor,n.id);socialResourceDecisions.push({...r,actual:structuredClone(d.action),actualNeed:d.need,exact:same(d.action,r.args.choices[r.selected].action)&&d.need==='understanding'});}
+@@ -693,6 +750,7 @@
+ 
+   const ownInterventionScope=scope.get(n.id);if(ownInterventionScope)interventionPorts.get(JSON.stringify({...ownInterventionScope,scene:n.scene}))?.decision(event,actualMatch);
+   menus.push({...entry,alternatives,actual:structuredClone(d.action),actualMatch,need:d.need});
++  if(scope.get(n.id))personalPort({...scope.get(n.id),scene:entry.view.scene}).readiness.receive(menus.at(-1));
+   if(proposal){
+    a.equal(proposal.actor,n.id);a.equal(proposal.t,tick);
+    a.ok(actualMatch&&d.need==='understanding');a.equal(entry.trace.selected,(mode==='admission-active'&&proposal.proposal.kind==='admission-reuse'||peerAppearanceArm==='active'&&proposal.proposal.kind==='peer-held-appearance-inquiry'||socialArm==='active'&&proposal.proposal.kind==='social-custody-choice'||sampleArm!=='withheld'&&proposal.proposal.kind==='observed-sample-inquiry'||needArm==='active'&&proposal.proposal.kind==='need-matched-held-sample')?proposal.proposal.index:0);
+@@ -775,7 +833,7 @@
+     if(row.kind==='censored'){motionSamples.delete(k);learners.get(actorId)?.appraisal?.censored(row.token);active.delete(k);if(inFlight.has(k)){moves.push({...inFlight.get(k),outcome:{reason:'censored'}});inFlight.delete(k);}}
+     if(row.kind==='completion'){
+      goalSnapshots.push(goalSnapshot(n,'completion',row.request??null,null,{token:row.token,eventId:row.eventId,result:row.result}));
+-     const receiptRows=rows.filter(x=>x.actorId===actorId&&key(x.row.token)===k);resumeCare(n,row,receiptRows);
++     const receiptRows=rows.filter(x=>x.actorId===actorId&&key(x.row.token)===k);resumeCare(n,row,receiptRows);personalCare(n,row,receiptRows);
+      const thermalReq=receiptRows.find(x=>x.row.kind==='request'),thermalDec=thermalReq?thermalDecisions.find(x=>x.actor===actorId&&x.matched&&x.t===thermalReq.t&&same(x.action,row.request)):null;
+      if(thermalDec){
+       const dis=receiptRows.find(x=>x.row.kind==='dispatch-return')?.row,g=thermalGoals.get(thermalDec.k);
+@@ -811,7 +869,7 @@
+   const intention=formBodyIntention(scope.get(actorId),plan,acq);
+   if(intention){intentionEvents.push({t,actor:actorId,intention});if(mode==='unified-active')a(genome.get(actorId).setIntention(intention));}
+  }}
+-     if(inFlight.has(k)){const m={...inFlight.get(k),endTick:t,end:view(n),completion:row};inFlight.delete(k);const z={...m,outcome:verifyMove(m,DISCOVERY_RULES.reach)};moves.push(z);resumeArrival(n,z);}
++     if(inFlight.has(k)){const m={...inFlight.get(k),endTick:t,end:view(n),completion:row};inFlight.delete(k);const z={...m,outcome:verifyMove(m,DISCOVERY_RULES.reach)};moves.push(z);resumeArrival(n,z);personalArrival(n,z);}
+     }
+    }
+    const m=menus.findLast(z=>z.t===t&&z.view.actor===actorId),b=menuBodies.findLast(z=>z.t===t&&z.actor===actorId);
+@@ -901,5 +959,5 @@
+  const finalEco=s.environment.ecology,hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex'),finalEcologyDigest=hash(finalEco);
+  validateOzarkEcology(finalEco,g,{seed:site.ecologySeed,elapsed:s.environment.elapsed,finiteAquatic:true});a.equal(hash(finalEco),finalEcologyDigest);
+  const ecologyValidation={accepted:true,digest:finalEcologyDigest,elapsed:s.environment.elapsed,plants:finalEco.plants.length,animals:finalEco.animals.length,materials:finalEco.materials.length};
+- writeLargeJson(panel+'-mosaic-'+mosaicArm+'-'+detailArm+'-'+phenotypeArm+'-'+i+'.json',{site,phenotypeArm,mosaicArm,accessArm,routeArm,detailArm,purposeArm,purposeProbes,purposeOffers,purposeDecisions,availabilityArm,availabilityEvents,availabilityQueries,availabilityDecisions,availabilityFinal:Object.fromEntries([...availabilityModels].map(([k,p])=>[k,p.p.inspect()])),detailOffers,detailDecisions,sourceReceipts,sourceQueries,sourceRetired,sourceCounts,sourceFinal:[...sourcePorts.values()].map(x=>({scope:x.scope,records:x.port.inspect()})),routeOffers,routeDecisions,routeReceipts,accessOffers,accessDecisions,accessReceipts,accessPayments,accessSubstitutions,continuationOffers,planOffers,planAdmissions,planAccepted,planHistory:Object.fromEntries([...planPorts].map(([k,p])=>[k,p.inspect()])),motorReceipts,motorOffers,motorAccepted,motorHistory:Object.fromEntries([...motorPorts].map(([k,p])=>[k,p.inspect()])),accessHistory:Object.fromEntries([...accessPorts].map(([k,p])=>[k,p.inspect()])),phenotypeReport:researchFruitReport(s.environment.ecology),resumeArm,resumeEvents,resumeOffers,resumeDecisions,custodyApproachArm,custodyApproachOffers,custodyApproachDecisions,selfCustodyFrames,custodyRelationLive:[...custodyRelationRetired,...[...custodyRelationPorts.values()].map(x=>x.port.finish())],socialAccessArm,socialAccessOffers,socialAccessDecisions,socialAccessLive:[...socialAccessRetired,...[...socialAccessPorts.values()].map(p=>p.finish())],heldHandlingFrames,socialResourceArm,socialResourceOffers,socialResourceDecisions,peerResourceLive:[...peerResourceRetired,...[...peerResourcePorts.values()].map(p=>p.finish())],heldGestureLive:[...heldGesturePorts.values()].map(p=>p.finish()),interventionLive:[...interventionPorts.values()].map(x=>x.finish()),observedChangeLive:[...changeWindowPorts.values()].map(x=>x.finish()),visibilityLive:[...visibilityPorts.values()].map(x=>x.finish()),peerRouteQueries,peerRouteCounts,jointArm,jointChoices,peerAppearanceArm,peerAppearanceObserved,peerAppearanceSelections,locationFrames,noveltyArm,noveltyQueries,noveltyDecisions,ownSelectionRecords,shadowReservations,spatialQueries,spatialRoutes,needArm,needQueries,needCounts,goalSnapshots,sampleArm,sampleQueries,sampleCounts,socialArm,socialQueries,socialCounts,contrastObservations,contrastCalibrations,contrastStats:Object.fromEntries([...contrastScopes].map(([a,p])=>[a,{stats:p.stats(),memory:p.inspect()}])),bindingReports,bindingStats:Object.fromEntries([...bindingSlots].map(([k,v])=>[k,v.model.inspect()])),plannedSeconds:seconds,seconds:s.elapsed,residueArm,capacityArm,capacityOffers,recessArm,thermalArm,thermalQueries,thermalCounts,thermalOffers,thermalDecisions,thermalReceipts,thermalGoals:Object.fromEntries(thermalGoals),recessFrames,recessTransitions,recessForecasts,recessReport:researchRecessReport(s.environment),preparedArm,preparedOffers,preparedEvents,noChangeObservations,noChangeStats:Object.fromEntries([...noChangePorts].map(([actor,p])=>[actor,{stats:p.stats(),records:p.inspect()}])),metabolicReceipts,digestiveTransfers,authenticBodyFeedback,ecologyValidation,looseRecords,looseQueries,motionReceipts,admissionAccepted,admissionStats:Object.fromEntries([...admission].map(([actor,m])=>[actor,m.stats()])),contacts,rows,final:s.agents.map(n=>({id:n.id,epoch:n.epoch,elapsed:n.elapsed,position:n.position,physiology:n.physiology,inventory:n.inventory,discovery:n.discovery,experience:n.memory.experience})),accepted,menus,decisions,moves,proofDiagnostics,frames,menuBodies,hypotheses,stateHypotheses,proposals,forecasts,bodySamples,chainReceipts,chainQueries,chainEnded,intentionEvents,agencyOnsets,agencyEnded,agencyOffers,radialLearned,radialFull,radialPrefix,socialPredictions,socialRegistered,socialObserved,appraisalEvents,expressionObservations,expressionCalibrations,expressionWitnesses,expressionStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.expression?.stats(),state:l.expression?.inspect()}])),appraisalStats:Object.fromEntries([...learners].map(([a,l])=>[a,l.appraisal?.stats()])),archiveForecasts,archiveStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.consolidation?.stats(),memory:l.consolidation?.inspect()}])),socialStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.social?.stats(),memory:l.social?.inspect()}])),radialStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.radial?.stats(),memory:l.radial?.inspect()}])),agencyStats:Object.fromEntries([...learners].map(([actor,l])=>[actor,{stats:l.agency?.stats(),records:l.agency?.inspect()}])),waterEndpoints,waterFeedback,chainStats:Object.fromEntries([...chain].map(([actor,l])=>[actor,{stats:l.stats(),records:l.inspect()}])),learnerStats:Object.fromEntries([...learners].map(([actor,l])=>[actor,l.stats()]))});
++ writeLargeJson(panel+'-mosaic-'+mosaicArm+'-'+detailArm+'-'+phenotypeArm+'-'+i+'.json',{site,phenotypeArm,mosaicArm,accessArm,routeArm,detailArm,purposeArm,purposeProbes,purposeOffers,purposeDecisions,availabilityArm,availabilityEvents,availabilityQueries,availabilityDecisions,availabilityFinal:Object.fromEntries([...availabilityModels].map(([k,p])=>[k,p.p.inspect()])),detailOffers,detailDecisions,sourceReceipts,sourceQueries,sourceRetired,sourceCounts,sourceFinal:[...sourcePorts.values()].map(x=>({scope:x.scope,records:x.port.inspect()})),routeOffers,routeDecisions,routeReceipts,accessOffers,accessDecisions,accessReceipts,accessPayments,accessSubstitutions,continuationOffers,planOffers,planAdmissions,planAccepted,planHistory:Object.fromEntries([...planPorts].map(([k,p])=>[k,p.inspect()])),motorReceipts,motorOffers,motorAccepted,motorHistory:Object.fromEntries([...motorPorts].map(([k,p])=>[k,p.inspect()])),accessHistory:Object.fromEntries([...accessPorts].map(([k,p])=>[k,p.inspect()])),phenotypeReport:researchFruitReport(s.environment.ecology),resumeArm,resumeEvents,resumeOffers,resumeDecisions,personalArm,personalEvents,personalOffers,personalDecisions,custodyApproachArm,custodyApproachOffers,custodyApproachDecisions,selfCustodyFrames,custodyRelationLive:[...custodyRelationRetired,...[...custodyRelationPorts.values()].map(x=>x.port.finish())],socialAccessArm,socialAccessOffers,socialAccessDecisions,socialAccessLive:[...socialAccessRetired,...[...socialAccessPorts.values()].map(p=>p.finish())],heldHandlingFrames,socialResourceArm,socialResourceOffers,socialResourceDecisions,peerResourceLive:[...peerResourceRetired,...[...peerResourcePorts.values()].map(p=>p.finish())],heldGestureLive:[...heldGesturePorts.values()].map(p=>p.finish()),interventionLive:[...interventionPorts.values()].map(x=>x.finish()),observedChangeLive:[...changeWindowPorts.values()].map(x=>x.finish()),visibilityLive:[...visibilityPorts.values()].map(x=>x.finish()),peerRouteQueries,peerRouteCounts,jointArm,jointChoices,peerAppearanceArm,peerAppearanceObserved,peerAppearanceSelections,locationFrames,noveltyArm,noveltyQueries,noveltyDecisions,ownSelectionRecords,shadowReservations,spatialQueries,spatialRoutes,needArm,needQueries,needCounts,goalSnapshots,sampleArm,sampleQueries,sampleCounts,socialArm,socialQueries,socialCounts,contrastObservations,contrastCalibrations,contrastStats:Object.fromEntries([...contrastScopes].map(([a,p])=>[a,{stats:p.stats(),memory:p.inspect()}])),bindingReports,bindingStats:Object.fromEntries([...bindingSlots].map(([k,v])=>[k,v.model.inspect()])),plannedSeconds:seconds,seconds:s.elapsed,residueArm,capacityArm,capacityOffers,recessArm,thermalArm,thermalQueries,thermalCounts,thermalOffers,thermalDecisions,thermalReceipts,thermalGoals:Object.fromEntries(thermalGoals),recessFrames,recessTransitions,recessForecasts,recessReport:researchRecessReport(s.environment),preparedArm,preparedOffers,preparedEvents,noChangeObservations,noChangeStats:Object.fromEntries([...noChangePorts].map(([actor,p])=>[actor,{stats:p.stats(),records:p.inspect()}])),metabolicReceipts,digestiveTransfers,authenticBodyFeedback,ecologyValidation,looseRecords,looseQueries,motionReceipts,admissionAccepted,admissionStats:Object.fromEntries([...admission].map(([actor,m])=>[actor,m.stats()])),contacts,rows,final:s.agents.map(n=>({id:n.id,epoch:n.epoch,elapsed:n.elapsed,position:n.position,physiology:n.physiology,inventory:n.inventory,discovery:n.discovery,experience:n.memory.experience})),accepted,menus,decisions,moves,proofDiagnostics,frames,menuBodies,hypotheses,stateHypotheses,proposals,forecasts,bodySamples,chainReceipts,chainQueries,chainEnded,intentionEvents,agencyOnsets,agencyEnded,agencyOffers,radialLearned,radialFull,radialPrefix,socialPredictions,socialRegistered,socialObserved,appraisalEvents,expressionObservations,expressionCalibrations,expressionWitnesses,expressionStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.expression?.stats(),state:l.expression?.inspect()}])),appraisalStats:Object.fromEntries([...learners].map(([a,l])=>[a,l.appraisal?.stats()])),archiveForecasts,archiveStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.consolidation?.stats(),memory:l.consolidation?.inspect()}])),socialStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.social?.stats(),memory:l.social?.inspect()}])),radialStats:Object.fromEntries([...learners].map(([a,l])=>[a,{stats:l.radial?.stats(),memory:l.radial?.inspect()}])),agencyStats:Object.fromEntries([...learners].map(([actor,l])=>[actor,{stats:l.agency?.stats(),records:l.agency?.inspect()}])),waterEndpoints,waterFeedback,chainStats:Object.fromEntries([...chain].map(([actor,l])=>[actor,{stats:l.stats(),records:l.inspect()}])),learnerStats:Object.fromEntries([...learners].map(([actor,l])=>[actor,l.stats()]))});
+ }finally{try{for(const x of sourcePorts.values()){sourceRetired.push({t:tick,scope:x.scope,records:x.port.inspect()});x.port.close();}for(const f of accessDisposers)f();for(const p of accessPorts.values())p.close();stopTransferAudit();stopExpressionWitness();rt.dispose();}finally{genome.dispose();}}
+--- source/src/discovery.js
++++ source/src/discovery.js
+@@ -901,7 +901,7 @@
+       const menu=structuredClone(choices.map(c=>({action:c.action,score:c.score,origin:routeOrigins.get(c)??null})));
+       const index=chooseResumedOpportunityOptional(menu,choices.indexOf(sequence),choices.indexOf(freeHand));
+       const candidate=Number.isInteger(index)&&index>0&&index<choices.length?choices[index]:null;
+-      if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate)&&candidate.action.targetId!==selected.action.targetId&&!npc.inventory.items.includes(candidate.action.targetId))selected=candidate;
++      if(candidate&&candidate!==sequence&&candidate!==freeHand&&contact(candidate)&&(candidate.action.targetId!==selected.action.targetId||candidate.action.type!==selected.action.type)&&!npc.inventory.items.includes(candidate.action.targetId))selected=candidate;
+     }
+     // Research-only route arbitration after all earlier protected ranks.
+     // Only existing observed-object move options may be exchanged.

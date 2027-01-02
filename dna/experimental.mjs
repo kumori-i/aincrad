@@ -180,3 +180,4 @@ export {tentativeObservedCustodyApproach,OBSERVED_CUSTODY_APPROACH_RULES} from '
 
 export {createPrivateOpportunityIntention,OPPORTUNITY_INTENTION_RULES} from './experimental/private-opportunity-intention.mjs';
 export {appraiseOpportunityFeasibility} from './experimental/opportunity-feasibility-appraisal.mjs';
+export {createPrivatePersonalPurpose} from './experimental/private-personal-purpose.mjs';

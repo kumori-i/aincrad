@@ -32,6 +32,8 @@ for(const m of g.modules){
 }
 const byId=id=>g.modules.find(m=>m.id===id);
 assert.deepEqual(byId('private-opportunity-intention').parameters,OPPORTUNITY_INTENTION_RULES);
+assert.equal(typeof (await import('../experimental.mjs'))[byId('private-opportunity-intention').personalPurposeFactory],'function');
+assert.equal(readFileSync(new URL('../experimental/private-personal-purpose.mjs',import.meta.url),'utf8'),readFileSync(new URL('../../docs/research/bottom-up-2027-01-02-personal-purpose-resumption/host/private-personal-purpose.mjs',import.meta.url),'utf8'));
 assert.deepEqual(byId('own-social-custody-relation').approachParameters,OBSERVED_CUSTODY_APPROACH_RULES);
 assert.equal(typeof (await import('../experimental.mjs'))[byId('own-social-custody-relation').approachEntrypoint],'function');
 assert.deepEqual(byId('own-social-custody-relation').parameters,SOCIAL_CUSTODY_RELATION_RULES);

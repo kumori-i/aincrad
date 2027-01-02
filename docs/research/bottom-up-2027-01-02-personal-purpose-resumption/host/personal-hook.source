@@ -1,0 +1,52 @@
+const personalArm=process.env.PERSONAL_ARM||'shadow';a.ok(['shadow','active','memory-withheld'].includes(personalArm));
+const personalPorts=new Map(),personalEvents=[],personalOffers=[],personalDecisions=[];let personalPending=null,personalUsed=false;
+function personalPort(sx){
+ const k=JSON.stringify(sx),old=personalPorts.get(sx.actor);if(old&&old.k===k)return old;
+ if(old){old.model.close();old.readiness.close();}
+ let permit=null;const model=createPrivatePersonalPurpose(sx,(_,kind,raw)=>raw===permit&&kind===permit.kind?raw:null);
+ const readiness=createOwnReadinessMemory(sx,(_,m)=>ownMenuBatch(sx,m,DISCOVERY_RULES.reach));
+ const p={k,sx,model,readiness,call(method,e){permit=e;try{return model[method](e);}finally{permit=null;}}};personalPorts.set(sx.actor,p);return p;
+}
+function personalPrior(sx,atTick){
+ return chainReceipts.filter(x=>x.t<atTick&&x.record.actor===sx.actor&&x.record.session===sx.session&&x.record.epoch===sx.epoch&&x.record.scene===sx.scene).flatMap(x=>{
+  const r=x.record,c=contacts.find(c=>c.actorId===r.actor&&c.completion.token.session===r.session&&c.completion.token.epoch===r.epoch&&c.completion.eventId===r.firstEvent&&c.request.targetId===r.sourceTarget&&c.end.elapsed===r.acquiredAt&&c.start.scene===r.scene&&c.completion.result.ok&&c.completion.result.durationSeconds>0&&c.end.inventory.includes(r.outputTarget));
+  const src=c?.start.objects.find(o=>o.id===r.sourceTarget&&cue(o)===r.sourceCue),output=c?.end.objects.find(o=>o.id===r.outputTarget&&cue(o)===r.outputCue);
+  if(!src||!output)return [];
+  const sample=metabolicReceipts.find(y=>y.actor===r.actor&&y.event===r.secondEvent&&y.receipt.token.session===r.session&&y.receipt.token.epoch===r.epoch&&y.request.targetId===r.outputTarget&&y.receipt.end.at===r.sampledAt&&y.receipt.result.ingestionId===r.ingestionId&&y.receipt.result.ok&&y.receipt.result.durationSeconds>0);
+  const f=authenticBodyFeedback.find(y=>y.t<atTick&&y.actor===r.actor&&y.epoch===r.epoch&&y.authentic&&y.feedback.id===r.feedbackId&&y.feedback.ingestionId===r.ingestionId&&y.feedback.actionId===r.secondEvent);
+  return sample&&f&&['effect','hunger','thirst','energy','pain'].every(k=>f.feedback[k]===r[k])?[{t:x.t,record:r,sourceDetail:src.appearance.details??null}]:[];
+ });
+}
+function personalArrival(n,m){
+ const target=m.choice.origin?.objectId,sc=scope.get(n.id);if(!target||!sc||m.entry.trace.selected!==0||m.outcome.reason!=='reached'||m.completion.result.ok!==true||m.completion.result.code!=='ARRIVED'||m.end.scene!==m.entry.view.scene||m.completion.token.session!==sc.session||m.completion.token.epoch!==sc.epoch)return;
+ const sx={...sc,scene:m.end.scene},d=decisions.find(e=>e.actor===n.id&&e.epoch===sx.epoch&&e.t===m.entry.t&&same(e.action,m.choice.action)),before=m.entry.view.objects.find(o=>o.id===target),after=m.end.objects.find(o=>o.id===target);
+ if(!d||d.need!=='understanding'||!before||!after)return;
+ const receipt=m.completion,e={...sx,kind:'arrival',t:m.endTick,at:m.end.elapsed,decisionTick:m.entry.t,startedAt:m.entry.at,paid:receipt.result.durationSeconds,receipt:JSON.stringify([receipt.token,receipt.eventId]),target,before,after,selected:m.entry.trace.selected,need:d.need,action:m.choice.action,actual:d.action,reached:true,novel:!decisions.some(x=>x.actor===n.id&&x.epoch===sx.epoch&&x.t<m.entry.t&&x.action?.targetId===target),own:personalPrior(sx,m.entry.t)};
+ const p=personalPort(sx),z=p.call('form',e);personalEvents.push({t:tick,actor:n.id,kind:'arrival',e,z});
+}
+function personalRecord(n,d){
+ const p=personalPorts.get(n.id);if(!p?.model.inspect())return;
+ if(n.epoch!==p.sx.epoch||n.scene!==p.sx.scene||scope.get(n.id)?.session!==p.sx.session){p.model.close();p.readiness.close();personalPorts.delete(n.id);return;}
+ const e={...p.sx,kind:'decision',t:tick,at:n.elapsed,care:['food','rest','water','thermal','safety','survival'].includes(d.need),action:structuredClone(d.action)};
+ const z=p.call('record',e);personalEvents.push({t:tick,actor:n.id,kind:'decision',e,z});
+}
+function personalCare(n,r,rs){
+ const p=personalPorts.get(n.id),g=p?.model.inspect();if(!g?.interruption||g.paidCare||r.token.session!==p.sx.session||r.token.epoch!==p.sx.epoch||r.end.scene!==p.sx.scene)return;
+ const request=rs.find(x=>x.row.kind==='request'),dispatch=rs.find(x=>x.row.kind==='dispatch-return')?.row;
+ const d=request&&decisions.find(x=>x.actor===n.id&&x.epoch===p.sx.epoch&&x.t===request.t&&x.t===g.interruption.t&&x.at===request.row.start.at&&same(x.action,r.request));
+ if(!d||!dispatch||dispatch.admitted!==true||dispatch.threw!==false||r.link!=='exact-active-or-synchronous-request'||!same(dispatch.normalizedRequest,r.request)||!(request.row.recordSequence<dispatch.recordSequence&&dispatch.recordSequence<r.recordSequence)||r.result.ok!==true||!(r.result.durationSeconds>0))return;
+ const e={...p.sx,kind:'care-completion',decisionTick:d.t,action:d.action.type,t:tick,startedAt:request.row.start.at,at:r.end.at,paid:r.result.durationSeconds,ok:true,receipt:JSON.stringify([r.token,r.eventId])};
+ const z=p.call('care',e);personalEvents.push({t:tick,actor:n.id,kind:'care-completion',e,z});
+}
+function personalInquiry(n,cs,sequence,freeHand){
+ const p=personalPorts.get(n.id),g=p?.model.inspect();
+ if(!g||personalUsed||resumePending||proposal||agencyPending||capacityPending||preparedPending||detailPending||socialResourcePending||socialAccessPending||capacityOffers.some(o=>o.actor===n.id)||n.epoch!==p.sx.epoch||n.scene!==p.sx.scene)return undefined;
+ const args={...p.sx,t:tick,at:n.elapsed,view:view(n),choices:cs,sequence,freeHand,bodySafe:bodyAllows(bodySignals(n),n.lifecycle),body:bodySignals(n),protectedRank:false,own:personalPrior(p.sx,tick),reach:DISCOVERY_RULES.reach};
+ const result=p.model.read(args,p.readiness);let selected=0,prospective=false;
+ if(result.reason==='eligible-resumed-personal-purpose'){
+  console.error('NATURAL-PERSONAL-PURPOSE',n.id,n.elapsed,JSON.stringify(result.base),JSON.stringify(result.choice),personalArm);
+  if(personalArm!=='shadow'){personalUsed=true;prospective=true;if(personalArm==='active')selected=result.index;}
+ }
+ const rec={t:tick,actor:n.id,scope:p.sx,args,result,selected,prospective};personalOffers.push(rec);if(prospective)personalPending=rec;
+ return selected||undefined;
+}

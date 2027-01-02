@@ -2347,7 +2347,8 @@
       "entry": "dna/experimental.mjs",
       "implementation": [
         "dna/experimental/private-opportunity-intention.mjs",
-        "dna/experimental/opportunity-feasibility-appraisal.mjs"
+        "dna/experimental/opportunity-feasibility-appraisal.mjs",
+        "dna/experimental/private-personal-purpose.mjs"
       ],
       "factory": "createPrivateOpportunityIntention",
       "requires": [
@@ -2364,10 +2365,12 @@
       },
       "capabilities": [
         "private-opportunity-intention",
-        "opportunity-feasibility-appraisal"
+        "opportunity-feasibility-appraisal",
+        "private-personal-purpose"
       ],
       "scope": "Own chosen paid arrival, positive current identity, own experience, paid care suspension and optional native resumption. No dispatch, forced behavior or inherited material value.",
-      "appraisalEntrypoint": "appraiseOpportunityFeasibility"
+      "appraisalEntrypoint": "appraiseOpportunityFeasibility",
+      "personalPurposeFactory": "createPrivatePersonalPurpose"
     }
   ],
   "experimentalRuntime": {
