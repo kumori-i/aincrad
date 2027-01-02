@@ -41,3 +41,32 @@ physical-discrepancy-regulation. Research route choice and actual
 behavioral regulation remain experimental; no default, production,
 stable path, save or main branch changes. Full package test suite
 passed. No external world-specific skill or source/food reward supplied.
+
+## Causal checkpoint: discrepancy regulation
+
+Two gate-isolated native interventions stop a failing movement 8.60s
+and 8.00s sooner than both exact matched controls, respectively.
+Both agents retry their underlying goal; subsequent movement work
+increases, and neither produces new original-goal acquisition or
+bodily relief. Do not activate the prototype as a global policy.
+
+## Causal checkpoint: observing different paths to the same goal
+Site 74247, 524 causal checks: the first memory-guided alternate
+physical route reached its same endpoint 0.317s earlier and original
+material nourishment also occurred 0.317s earlier. Later life had
+32.18s less movement and 210.10kcal more absorbed by Aster, but Mira
+absorbed 50.31kcal less. Single-site divergence, not a replicated
+survival effect. The chosen route was geometrically shorter.
+
+A separate choice in the same ordinary calibration lifetime was selected
+without seeing alternate outcomes: Mira used prior physical experience to
+choose a 16.5% longer geometric path, but physically arrived with 25.3%
+less funded movement and obtained the original material and nourishment
+1.117s earlier. 230 causal checks, exact controls; forecast magnitude
+overstated the difference, and one life is not independent reproduction.
+
+The sixth frozen route shadow was recovered with serialization only:
+128 exact earlier fields, 8315 checks, 33 more current menus and one
+additional prospective gate. Across six sites, 245 menus, 237 distinct
+initial routes, 217 distinct suffix opportunities, nine gates in four
+sites. The two no-gate sites remain null.

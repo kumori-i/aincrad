@@ -1090,3 +1090,37 @@ retained goal routes,4 ordinary understanding actions. Numeric temporary
 pressure from actual mismatch; no subjective feeling, no reward or
 permanent skill failure. Prospective neutral one-choice interruption
 comparison underway; do not infer actual cost/goal benefit from shadow.
+
+### Jan2 05:42 UTC: causal numerical discrepancy regulation
+Two matched lives with exact native control fields and strict prior
+streams independently stop failing paid movement 8.60s/8.00s sooner.
+Both later retry the same goal and have greater subsequent movement
+work, no new original-goal acquisition/nourishment. End energy changes
+only about +1.05 each. Earlier reconsideration is causal; survival
+benefit is not shown. Genome mechanism remains opt-in; next evaluation
+connects discrepancy with alternative actual observed plans rather
+than merely repeating a failed plan.
+
+### Jan2 05:43 UTC: first causal observed alternate route
+At one calibrated native site, Aster's earlier physical effort memory
+selected an observed alternative to the same endpoint and materially
+reached it, acquired and eventually consumed original target 0.317s
+earlier. 524 checks, 131 exact ordinary fields. Later trajectory paid
+32.18s less movement and absorbed 210.10kcal more for Aster, but Mira
+absorbed 50.31kcal less. Single-site divergence only, and the chosen
+route was geometrically shorter. Stronger independent context-over-
+geometry and whole-need comparisons are still needed.
+
+### Jan2 05:44 UTC: context rather than shortest distance
+At a separate frozen gate in the same calibration life, Mira chose a
+16.5% longer observed geometric route to her original goal based on her
+own earlier learned effect predictions. Actual paid traversal 3.30 vs
+4.417s (25.3% less), original physical acquisition and nourishment 1.117s
+earlier than both fully matched controls. 230 matched checks, 131 exact
+native fields. Forecast markedly overestimated base cost. Total nutrient
+absorption slightly lower; no general survival claim. Two fresh habitats
+had no eligible longer-geometric contrast; no default activation.
+Recovered final native shadow with streaming JSON only: 128 exact
+prior fields, 8315 checks, 33 menus and one further prospective gate.
+Six-site total 245 menus, 237 distinct initial observed routes, 217
+distinct suffix routes, nine gates in four habitats; two no-gate sites.
