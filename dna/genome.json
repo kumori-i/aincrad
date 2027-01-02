@@ -1339,7 +1339,8 @@
         "dna/experimental/source-detail-inquiry.mjs",
         "dna/experimental/cost-aware-source-inquiry.mjs",
         "dna/experimental/private-output-state-memory.mjs",
-        "dna/experimental/conditional-possession-plans.mjs"
+        "dna/experimental/conditional-possession-plans.mjs",
+        "dna/experimental/private-possession-intent.mjs"
       ],
       "factory": "createOwnOutputContinuity",
       "requires": [
@@ -1361,7 +1362,8 @@
         "private-own-source-episodic-recall",
         "private-source-output-state-expectation",
         "private-conditional-possession-chain",
-        "private-conditional-possession-purpose"
+        "private-conditional-possession-purpose",
+        "private-retained-possession-intent"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
@@ -1394,7 +1396,15 @@
         "minBodyTargets": 2,
         "maxOptions": 64
       },
-      "conditionalPossessionScope": "Compose prior physical output/custody, appearance, empirical paid work and current own-body relevance. Future state and admission conditional. Optional current native alternatives only; no default authority."
+      "conditionalPossessionScope": "Compose prior physical output/custody, appearance, empirical paid work and current own-body relevance. Future state and admission conditional. Optional current native alternatives only; no default authority.",
+      "retainedPossessionIntentEntrypoint": "createPrivatePossessionIntent",
+      "retainedPossessionIntentParameters": {
+        "maxAgeSeconds": 60,
+        "nearTie": 1.5,
+        "minBodyTargets": 2,
+        "maxOptions": 64
+      },
+      "retainedPossessionIntentScope": "Retain a tentative personally relevant possession purpose only after actual matching own observed source outcome; query current visible exact output and native optional custody options, discard confirmed/contradicted/expired purpose. No subsequent action template or default authority."
     },
     {
       "id": "derive-output-relevance",

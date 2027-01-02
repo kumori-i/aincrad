@@ -161,3 +161,4 @@ export {createPrivateOperationCost,OPERATION_COST_RULES} from './experimental/pr
 export {costAwareSourceInquiry} from './experimental/cost-aware-source-inquiry.mjs';
 export {createPrivateOutputStateMemory,OUTPUT_STATE_RULES} from './experimental/private-output-state-memory.mjs';
 export {conditionalPossessionPlans,proposeConditionalPossessionGoal,POSSESSION_PLAN_RULES} from './experimental/conditional-possession-plans.mjs';
+export {createPrivatePossessionIntent,POSSESSION_INTENT_RULES} from './experimental/private-possession-intent.mjs';

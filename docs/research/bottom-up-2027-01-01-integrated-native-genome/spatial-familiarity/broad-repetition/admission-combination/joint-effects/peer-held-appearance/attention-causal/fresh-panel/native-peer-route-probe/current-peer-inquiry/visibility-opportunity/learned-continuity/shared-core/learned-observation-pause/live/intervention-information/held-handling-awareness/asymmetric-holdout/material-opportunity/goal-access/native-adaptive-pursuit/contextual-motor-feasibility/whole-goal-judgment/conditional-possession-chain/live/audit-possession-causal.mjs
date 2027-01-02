@@ -1,0 +1,8 @@
+import fs from 'node:fs';import a from 'node:assert/strict';import {createHash} from 'node:crypto';
+const [out,baseline,...files]=process.argv.slice(2),ds=files.map(f=>JSON.parse(fs.readFileSync(f))),[active,rank,suffix]=ds,b=JSON.parse(fs.readFileSync(baseline));let checks=0;const eq=(x,y)=>{a.deepEqual(x,y);checks++},h=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+eq(ds.map(x=>x.arm),['active','rank-withheld','suffix-withheld']);
+for(const d of ds.slice(1)){eq(d.site,active.site);eq(d.prefix,active.prefix);for(const k of ['t','actor','at','scope','body','args','result','choices','statePrior','appearancePrior','costPrior'])eq(d.g[k],active.g[k]);}
+eq(rank.ordinaryHashes,suffix.ordinaryHashes);
+const norm=Object.fromEntries(Object.entries(b).map(([k,v])=>{if(k==='final'){v=structuredClone(v);for(const n of v)delete n.discovery.changeMemory.worldId;}return [k,h(v)];}));eq(rank.ordinaryHashes,norm);
+const rows=ds.map(d=>({arm:d.arm,actual:d.decision.actual,immediate:d.immediate,custody:d.custody,targetUses:d.targetUses,sample:d.sample,relief:d.relief.filter(x=>x.r.effect==='sustained'&&x.r.pain==='none'),actors:d.actors}));
+const result={checks,site:active.site.ecologySeed,at:active.g.at,ordinaryFields:Object.keys(norm).length,gate:active.g.result,results:rows};fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks,ordinaryFields:result.ordinaryFields,site:result.site,at:result.at,results:rows.map(x=>({arm:x.arm,actual:x.actual,paid:x.immediate.paid,state:x.immediate.state.state,cue:x.immediate.state.outputCue,output:x.immediate.state.output,custody:x.custody,sample:x.sample.map(y=>y.receipt.end.at),relief:x.relief.map(y=>y.r.recognizedAt),actors:x.actors}))}));
