@@ -157,3 +157,5 @@ export {createPrivateObservedSourceOutput,OBSERVED_SOURCE_OUTPUT_RULES} from './
 export {createPrivateEpistemicRegulation,EPISTEMIC_RULES} from './experimental/private-epistemic-regulation.mjs';
 
 export {observedOutputInquiry,OBSERVED_OUTPUT_INQUIRY_RULES} from './experimental/observed-output-inquiry.mjs';
+export {createPrivateOperationCost,OPERATION_COST_RULES} from './experimental/private-operation-cost.mjs';
+export {costAwareSourceInquiry} from './experimental/cost-aware-source-inquiry.mjs';

@@ -1336,7 +1336,8 @@
       "implementation": [
         "dna/experimental/own-output-continuity.mjs",
         "dna/experimental/private-source-output-memory.mjs",
-        "dna/experimental/source-detail-inquiry.mjs"
+        "dna/experimental/source-detail-inquiry.mjs",
+        "dna/experimental/cost-aware-source-inquiry.mjs"
       ],
       "factory": "createOwnOutputContinuity",
       "requires": [
@@ -1353,7 +1354,8 @@
       "capabilities": [
         "own-output-continuity",
         "private-observed-source-output-expectation",
-        "private-source-detail-inquiry"
+        "private-source-detail-inquiry",
+        "private-cost-aware-equivalent-inquiry"
       ],
       "sourceOutputEntrypoint": "createPrivateSourceOutputMemory",
       "sourceOutputParameters": {
@@ -1366,7 +1368,9 @@
         "nearTie": 1.5,
         "maxOptions": 64
       },
-      "sourceDetailInquiryScope": "Optional candidate curiosity when own familiar coarse source appearance has a visibly unfamiliar detail; only existing host action, prior own experience and safe priority. No encoded material value."
+      "sourceDetailInquiryScope": "Optional candidate curiosity when own familiar coarse source appearance has a visibly unfamiliar detail; only existing host action, prior own experience and safe priority. No encoded material value.",
+      "costAwareInquiryEntrypoint": "costAwareSourceInquiry",
+      "costAwareInquiryScope": "Compare different native motor choices for one identical unfamiliar perceptual question only when both already meet inquiry guards, and empirically estimated paid time bands separate. Research-only no default ranking."
     },
     {
       "id": "derive-output-relevance",
@@ -1819,7 +1823,8 @@
         "dna/experimental/conditional-goal-continuation.mjs",
         "dna/experimental/private-cost-calibration.mjs",
         "dna/experimental/observed-plan-arbitration.mjs",
-        "dna/experimental/private-plan-feasibility.mjs"
+        "dna/experimental/private-plan-feasibility.mjs",
+        "dna/experimental/private-operation-cost.mjs"
       ],
       "factory": "createOwnPlannedApproachMemory",
       "requires": [
@@ -1842,7 +1847,8 @@
         "conditional-shared-goal-continuation",
         "private-paid-prediction-error-calibration",
         "portable-observed-plan-arbitration",
-        "private-conditional-plan-feasibility"
+        "private-conditional-plan-feasibility",
+        "private-terminal-operation-cost"
       ],
       "goalAccessParameters": {
         "window": 3,
@@ -1925,7 +1931,16 @@
         "lowFraction": 0.5,
         "highFraction": 0.9
       },
-      "planFeasibilityScope": "Earlier actual own paid terminal evidence calibrates tentative chance that a plan completes separately from conditional effort. Abstain on unknown, no reward or default action authority."
+      "planFeasibilityScope": "Earlier actual own paid terminal evidence calibrates tentative chance that a plan completes separately from conditional effort. Abstain on unknown, no reward or default action authority.",
+      "operationCostEntrypoint": "createPrivateOperationCost",
+      "operationCostParameters": {
+        "historyLimit": 128,
+        "recent": 3,
+        "minDistinctTargets": 2,
+        "minResiduals": 4,
+        "residualQuantile": 0.9
+      },
+      "operationCostScope": "Estimate paid time to native terminal action from strictly earlier own complete payment receipts. Empirical residual band diagnostic, not guaranteed uncertainty or action authority."
     },
     {
       "id": "own-observed-window-prediction",
